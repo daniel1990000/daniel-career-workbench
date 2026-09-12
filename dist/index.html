@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#102e36">
+  <title>Daniel Spurr | Career search</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to jobs</a>
+  <aside class="sidebar" aria-label="Career routes">
+    <a href="#" id="brand" class="brand"><span class="monogram">DS</span><span>Daniel Spurr<small>CAREER SEARCH</small></span></a>
+    <div class="scope">Toronto. Markham.<br>Ontario-eligible remote.</div>
+    <nav id="main-nav" class="main-nav" aria-label="Dashboard views">
+      <button class="nav-item active" data-view="jobs"><span>New jobs</span><b id="nav-new">71</b></button>
+      <button class="nav-item" data-view="applications"><span>Applications</span><b id="nav-apps">0</b></button>
+      <button class="nav-item" data-view="history"><span>Previous work</span><b>239</b></button>
+      <button class="nav-item" data-view="audit"><span>Screening log</span><b>108</b></button>
+    </nav>
+    <p class="nav-label">EXPLORE A ROUTE</p>
+    <nav id="lanes" class="lane-nav" aria-label="Filter career route"></nav>
+    <div class="sidebar-bottom"><span class="status-dot"></span>Private workspace<small>Prepared files are not applications.</small></div>
+  </aside>
+  <main id="main">
+    <header class="topbar"><div class="breadcrumbs">Career search <span>/</span> September 2026</div><div class="top-actions"><button id="backup" class="quiet">Export backup</button><button id="restore" class="quiet">Import backup</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></header>
+    <section class="intro">
+      <div><p class="eyebrow">YOUR NEXT CAREER ROLE</p><h1>Daniel’s career search</h1><p class="lede">71 new leads, tailored documents and a record of what happens next.</p></div>
+      <a href="Daniel_Spurr_Career_Batch_2026-09-12.zip" class="button primary" id="download-batch" download>Download all 61 pairs <span aria-hidden="true">↓</span></a>
+    </section>
+    <div class="stats" id="stats" aria-label="Batch summary"></div>
+    <section id="time-sensitive" class="deadline-section" aria-label="Time-sensitive opportunities"></section>
+    <section class="workspace">
+      <div class="workspace-heading"><div><p class="eyebrow" id="view-eyebrow">NEW WORK · CHECKED 12 SEP 2026</p><h2 id="view-title">Your shortlist</h2></div><button class="quiet" id="export-csv">Export this view ↗</button></div>
+      <p class="view-help" id="view-help"></p>
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search employer, role, skill or keyword…" aria-label="Search jobs"><kbd>/</kbd></label>
+        <label class="filter-label"><span class="sr-only">Career route</span><select id="lane-select"><option value="">Every route</option></select></label>
+        <label class="filter-label"><span class="sr-only">Location</span><select id="location"><option value="">Every location</option><option value="Toronto">Toronto</option><option value="Markham">Markham</option><option value="Remote">Remote</option></select></label>
+        <label class="filter-label"><span class="sr-only">Priority</span><select id="priority"><option value="">Every priority</option><option>Start here</option><option>Next</option><option>Selective</option><option>Verify first</option></select></label>
+        <label class="filter-label"><span class="sr-only">Application stage</span><select id="stage"><option value="">Every stage</option></select></label>
+        <label class="filter-label"><span class="sr-only">Sort order</span><select id="sort"><option value="priority">Sort: priority</option><option value="deadline">Sort: deadline</option><option value="employer">Sort: employer</option><option value="next_due">Sort: next action</option></select></label>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div id="cohort" class="cohort" hidden><label>Submitted from <input id="cohort-from" type="date"></label><label>to <input id="cohort-to" type="date"></label><label class="check"><input id="mature-only" type="checkbox">At least 21 days old</label><span>Each dated application counts once.</span></div>
+      <div id="cohort-stats"></div>
+      <div class="results-line"><span id="result-count" aria-live="polite"></span><button id="clear" class="text-button">Clear filters</button></div>
+      <div class="table-wrap" id="results"></div>
+    </section>
+    <section class="notes-grid" aria-label="Search notes">
+      <article><p class="eyebrow">BEFORE THE FIRST UPLOAD</p><h3>Use the strongest evidence.</h3><p>Each packet uses your MSc research, Outlier review work and client website projects where they fit. Keep academic methods distinct from paid professional experience.</p><p>Confirm that <strong>danielspurr60@gmail.com</strong> and <strong>(437) 432-1860</strong> are the application contacts you monitor. Check permit terms against the employer’s actual questions.</p></article>
+      <article><p class="eyebrow">KEEP THE RECORD USEFUL</p><h3>Record what actually happened.</h3><p>Add the submission date, address used and receipt when you apply. Keep invitation and interview dates after a rejection. The tracker only calculates screen rates from dated submissions.</p><p>Your updates stay in this browser. <strong>Export a backup</strong> to move them to another device or protect them before clearing browser data.</p></article>
+      <article><p class="eyebrow">SEARCH COVERAGE</p><h3>New against the recovered history.</h3><p>179 documented screening decisions. 71 new leads, with 61 PDF pairs and 10 holds. Checked against 252 earlier records, merged into 239 employer/title groups from eight job files plus explicit prior-role notes.</p><p>Closed posts, talent pools and duplicates appear in the screening log. Most final screening forms require login. This is a dated search snapshot, not a claim to cover every vacancy in the market.</p></article>
+    </section>
+    <footer><span>Daniel Spurr · Career search · 12 September 2026</span><span>Toronto / Markham / eligible remote · Career roles only</span></footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
