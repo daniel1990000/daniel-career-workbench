@@ -14,8 +14,8 @@ let script=fs.readFileSync(path.join(root,'app.js'),'utf8');
 assert(!/<form\b|record-form|formInput|cohort-from|mature-only|name="submitted_date"/.test(html+script));
 script=script.replace(/\}\)\(\);\s*$/,'window.QA={state,setView,filteredRows,changeApplied,openDetail,byUID,getRecords:()=>records,getUndo:()=>undoAction};})();');
 vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREER_DATA;
-// 130 previous dashboard packs, 61 earlier completions and the dated PAST-231 submission.
-for(const [view,count] of [['pending',26],['imports',16],['applied',192],['history',239],['review',56],['audit',122]]){
+// 61 user-reported completions plus the preserved PAST-231 dated submission.
+for(const [view,count] of [['pending',156],['imports',16],['applied',62],['history',239],['review',56],['audit',122]]){
  q.setView(view);assert.equal(q.filteredRows().length,count,view);
  assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,count,view+' markup');
 }
@@ -25,8 +25,8 @@ q.setView('imports');q.changeApplied(uid,true);
 assert.equal(q.filteredRows().length,15);assert.equal(q.getRecords()[uid].applied,true);
 assert(T.validTime(q.getRecords()[uid].applied_at));assert(T.appliedLabel(fresh,q.getRecords()).includes('Toronto'));
 assert.equal(JSON.parse(stored)[uid].applied,true);
-q.setView('applied');assert.equal(q.filteredRows().length,193);assert(q.filteredRows().some(j=>j.uid===uid));
-q.getUndo()();assert.equal(q.filteredRows().length,192);assert(!q.getRecords()[uid]);
+q.setView('applied');assert.equal(q.filteredRows().length,63);assert(q.filteredRows().some(j=>j.uid===uid));
+q.getUndo()();assert.equal(q.filteredRows().length,62);assert(!q.getRecords()[uid]);
 q.changeApplied(uid,true);q.changeApplied(uid,false);assert(!T.isApplied(fresh,q.getRecords()));
 q.setView('pending');assert(q.filteredRows().some(j=>j.uid===uid));
 q.changeApplied(older.uid,false);assert(q.filteredRows().some(j=>j.uid===older.uid));q.getUndo()();assert(!q.filteredRows().some(j=>j.uid===older.uid));
@@ -42,15 +42,7 @@ assert.deepEqual(T.mergeBackup({},JSON.parse(JSON.stringify(backup)),known).reco
 assert.equal(T.mergeBackup(ticked,{format:'daniel-career-tracker',version:1,records:legacy},known).kept,1);
 assert.equal(T.mergeBackup({}, {format:'daniel-career-tracker',version:1,records:legacy},known).records[uid].receipt,'saved receipt');
 assert.throws(()=>T.parseRecords('{broken'));assert.throws(()=>T.mergeBackup({}, {records:[]},known));assert(!T.validDay('2026-02-30'));
-q.setView('pending');q.state.cohort='new';assert.equal(q.filteredRows().length,0);q.state.cohort='reopened';assert.equal(q.filteredRows().length,0);q.state.cohort='held';assert.equal(q.filteredRows().length,10);q.state.cohort='import';assert.equal(q.filteredRows().length,16);
-q.setView('pending');q.state.query='Amphenol';assert.equal(q.filteredRows().length,1);
+q.setView('pending');q.state.cohort='new';assert.equal(q.filteredRows().length,51);q.state.cohort='reopened';assert.equal(q.filteredRows().length,79);q.state.cohort='held';assert.equal(q.filteredRows().length,10);q.state.cohort='import';assert.equal(q.filteredRows().length,16);
+q.setView('pending');q.state.query='sustainability';assert(q.filteredRows().length>=5);
 const humber=D.imports.find(j=>j.claude_ref==='DS26-310');q.openDetail(humber.uid);assert(get('detail-content').innerHTML.includes('Academic CV'));assert(get('detail-content').innerHTML.includes('Combined application PDF'));assert(!get('detail-content').innerHTML.includes('<form'));
 console.log('PASS: six views; saved checkbox state; timestamp and Toronto day conversion; Applied movement; untick; Undo; old dates and records preserved; failed-save rollback; legacy and new backups; source cohorts; search; detail documents. No browser session run.');
-
-const prior=D.jobs[0],held=D.held[0];
-assert(T.isApplied(prior,{[prior.uid]:{applied:false}}));
-assert(!T.isApplied(held,{[held.uid]:{applied:true,applied_at:"2026-09-12T10:00:00Z"}}));
-assert(!T.isApplied(prior,T.withApplied({},prior,false)));
-assert(T.isApplied(held,T.withApplied({},held,true)));
-assert(!T.record(prior,{}).applied_at);
-console.log("PASS: previous-dashboard report overrides older checkbox state once; later ticks and unticks are respected; held jobs stay pending.");

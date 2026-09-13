@@ -8,7 +8,7 @@
   const KEY='daniel-career-search-records-v1';
   const TIMEZONE='America/Toronto';
   const APPLIED_STAGES=new Set(['Completed (user reported)','Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn']);
-  const STRING_FIELDS=new Set(['stage','submitted_date','email','receipt','first_screen_date','last_response_date','interview_dates','test_date','offer_date','outcome','contact_route','document_version','next_action','next_due','feedback','notes','updated_at','applied_at','applied_timezone','applied_report_revision']);
+  const STRING_FIELDS=new Set(['stage','submitted_date','email','receipt','first_screen_date','last_response_date','interview_dates','test_date','offer_date','outcome','contact_route','document_version','next_action','next_due','feedback','notes','updated_at','applied_at','applied_timezone']);
   const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const validUID=s=>/^[a-f0-9]{20}$/.test(s);
   function validDay(s){
@@ -24,16 +24,7 @@
     for(const [uid,value] of Object.entries(data))if(validUID(uid)&&object(value))result[uid]=value;
     return result;
   }
-  function record(job,records){
-    const local=records[job.uid]||{};
-    const r={stage:job.initial_stage||'Previously found',...(job.initial_record||{}),...local};
-    if(job.reported_applied_revision&&local.applied_report_revision!==job.reported_applied_revision){
-      if(!job.reported_applied_state||local.applied!==true)r.applied_at='';
-      r.applied=job.reported_applied_state;
-      r.stage=r.applied?'Completed (user reported)':'Prepared';
-    }
-    return r;
-  }
+  function record(job,records){return {stage:job.initial_stage||'Previously found',...(job.initial_record||{}),...(records[job.uid]||{})};}
   function isApplied(job,records){
     const r=record(job,records);
     if(typeof r.applied==='boolean')return r.applied;
@@ -57,7 +48,6 @@
     if(typeof checked!=='boolean'||!validUID(job.uid))throw Error('Invalid application update.');
     const stamp=now.toISOString();
     const r={...(records[job.uid]||{}),applied:checked,updated_at:stamp};
-    if(job.reported_applied_revision)r.applied_report_revision=job.reported_applied_revision;
     if(checked){r.applied_at=stamp;r.applied_timezone=TIMEZONE;}
     return {...records,[job.uid]:r};
   }
