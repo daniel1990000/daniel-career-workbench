@@ -90,9 +90,9 @@ function refreshStats(){
 }
 function render(){
  const titles={
-  pending:['To apply','Open the documents and application link. Tick the box once you have submitted.'],
+  pending:['To apply','The 10 formerly held roles and 16 Claude additions are here. Your previous dashboard jobs are in Applied. Tick each remaining job after submitting.'],
   imports:['Claude additions','16 new document pairs, after duplicate and location checks. Ticked roles move to Applied. Most are substantial stretches; read the gaps first.'],
-  applied:['Applied','Your ticked jobs and the earlier batch you reported completed. Untick a job to remove it from this section.'],
+  applied:['Applied','Your previous dashboard jobs are marked applied as requested. Existing dates are preserved; unknown dates stay blank. Untick a job to return its pack to To apply.'],
   history:['Previous work','All 239 earlier records, with availability checks and links to the 79 recovered packs. Check an existing application before submitting again.'],
   review:['Claude list review','56 rows reviewed: 16 additions, 19 already recorded, 4 outside your area, 16 unconfirmed and 1 speculative entry.'],
   audit:['Earlier screening','Earlier search exclusions remain here for duplicate checks. Each decision has its own date.']
