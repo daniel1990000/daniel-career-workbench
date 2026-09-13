@@ -26,7 +26,8 @@
     let out=jobs.filter(j=>Boolean(records[j.id]?.applied)===(state.view==='applied'));
     const q=(state.query||'').trim().toLowerCase();
     out=out.filter(j=>(!q||[j.id,j.employer,j.title,j.noc,j.route,j.mode,j.match,j.gap].join(' ').toLowerCase().includes(q))&&(!state.route||j.route===state.route)&&(!state.location||j.location===state.location)&&(!state.fit||j.fit===state.fit)&&(!state.teer||String(j.teer)===state.teer));
-    return out.sort((a,b)=>state.sort==='employer'?a.employer.localeCompare(b.employer):state.sort==='recent'?(Date.parse(records[b.id]?.applied_at)||0)-(Date.parse(records[a.id]?.applied_at)||0)||a.id.localeCompare(b.id):a.id.localeCompare(b.id));
+    const priority={'Start here':0,'Check conditions':1,'Experience gap':2,'Licence required':3};
+    return out.sort((a,b)=>state.sort==='employer'?a.employer.localeCompare(b.employer):state.sort==='recent'?(Date.parse(records[b.id]?.applied_at)||0)-(Date.parse(records[a.id]?.applied_at)||0)||a.id.localeCompare(b.id):(priority[a.fit]??4)-(priority[b.fit]??4)||a.id.localeCompare(b.id));
   }
   function label(r){return r?.applied&&validTime(r.applied_at)?new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',dateStyle:'medium',timeStyle:'short'}).format(new Date(r.applied_at))+' · Toronto time':'';}
   return {KEY,FORMAT,parse,validate,change,merge,rows,label,validTime};
