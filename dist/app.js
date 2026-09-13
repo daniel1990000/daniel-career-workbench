@@ -4,17 +4,19 @@ const D=window.CAREER_DATA;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL=u=>{try{const v=new URL(u);return v.protocol==='https:'?v.href:'#';}catch{return '#';}};
-const STAGES=['Prepared','Verify first','Previously found','Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn','Archived'];
+const STAGES=['Completed (user reported)','Prepared','Verify first','Previously found','Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn','Archived'];
 const KEY='daniel-career-search-records-v1';
-const state={view:'jobs',lane:'',query:'',location:'',priority:'',stage:'',sort:'priority',from:'',to:'',mature:false};
+const state={view:'packets',lane:'',query:'',location:'',priority:'',stage:'',availability:'',sort:'number',from:'',to:'',mature:false};
 let records={},activeUID=null,toastTimer;
 try{const stored=JSON.parse(localStorage.getItem(KEY)||'{}');if(stored&&typeof stored==='object'&&!Array.isArray(stored))records=stored;}catch{setTimeout(()=>toast('Browser storage is unavailable. Export your updates before closing.'),500);}
-const all=[...D.jobs,...D.history];
+const packets=[...D.jobs,...D.history.filter(j=>j.reopened),...D.held];
+const all=[...D.jobs,...D.history,...D.held,...D.completed];
 const byUID=new Map(all.map(j=>[j.uid,j]));
-const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3};
+const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3,'Deprioritize':4,'Archive':9};
 const day=iso=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(iso||''))return null;const t=Date.parse(iso+'T12:00:00Z');return Number.isFinite(t)?t:null;};
 const formatDate=iso=>day(iso)?new Intl.DateTimeFormat('en-CA',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(day(iso))):'Not stated';
 const isOld=j=>j.kind==='history';
+function sourceGroup(j){const s=(j.source_status||'').toLowerCase();if(s.includes('form issue'))return 'issue';if(s.includes('form inspected'))return 'form';if(j.availability==='closed')return 'closed';if(j.availability==='duplicate')return 'duplicate';if(j.availability==='unconfirmed')return 'unconfirmed';if(j.availability==='advert_available_form_unverified')return 'advert';if(s.includes('unconfirmed'))return 'unconfirmed';return 'advert';}
 function record(j){return {...(j.initial_record||{}),stage:j.initial_stage||'Previously found',...(j.initial_record||{}),...(records[j.uid]||{})};}
 function locationGroup(j){if(/markham/i.test(j.location||''))return 'Markham';if(/^remote/i.test(j.mode||'')||/^remote/i.test(j.location||''))return 'Remote';return /toronto|north york|etobicoke|scarborough/i.test(j.location||'')?'Toronto':'Other';}
 const initials=name=>String(name).replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('');
@@ -24,29 +26,27 @@ function toast(message){$('toast').textContent=message;$('toast').classList.add(
 function saveRecords(){try{localStorage.setItem(KEY,JSON.stringify(records));return true;}catch{toast('Could not save in this browser. Use Export backup before closing.');return false;}}
 function download(name,content,type){const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function refreshStats(){
- const dated=D.jobs.filter(j=>day(record(j).submitted_date)).length;
  $('nav-apps').textContent=all.filter(j=>day(record(j).submitted_date)).length;
+ const counts={'nav-packets':packets.length,'nav-new':D.jobs.length,'nav-reopened':D.history.filter(j=>j.reopened).length,'nav-held':D.held.length,'nav-completed':D.completed.length,'nav-history':D.history.length,'nav-audit':D.audit.length};
+ for(const [id,n] of Object.entries(counts))$(id).textContent=n;
  $('stats').innerHTML=[
- ['NEW LEADS',D.jobs.length,'Separate from the recovered previous work','↗'],
- ['PDF PAIRS',D.jobs.filter(j=>j.packet).length,'One resume + one letter per role','↓'],
- ['VERIFY FIRST',D.jobs.filter(j=>!j.packet).length,'Specific checks before packet preparation','◇'],
- ['SUBMITTED · THIS BATCH',dated,'Counted from actual submission dates','✓']
- ].map(([label,value,note,mark])=>`<div class="stat"><span class="stat-label">${label}</span><span class="stat-mark" aria-hidden="true">${mark}</span><div class="stat-value">${value}</div><span class="stat-note">${note}</span></div>`).join('');
+ ['NEW ROLES',D.jobs.length,D.meta.new_employers+' employers; includes 12 Vosyn placements'],
+ ['PREVIOUS ADVERTS FOUND',D.meta.reopened_count,'Filtered from all 239 earlier records'],
+ ['HELD PAIRS COMPLETED',D.held.length,'Both documents added; gaps remain visible'],
+ ['NUMBERED PDF PAIRS',packets.length,'Folders 001–140 match this dashboard']
+ ].map(([label,value,note])=>`<div class="stat"><span class="stat-label">${label}</span><div class="stat-value">${value}</div><span class="stat-note">${note}</span></div>`).join('');
 }
-function renderLanes(){const lanes=[...new Set(D.jobs.map(j=>j.lane))];lanes.sort((a,b)=>a==='Environment & policy'?-1:b==='Environment & policy'?1:a.localeCompare(b));$('lanes').innerHTML=lanes.map(l=>`<button data-lane="${esc(l)}" class="${state.lane===l?'active':''}"><span>${esc(l)}</span><b>${D.jobs.filter(j=>j.lane===l).length}</b></button>`).join('');}
+function renderLanes(){const lanes=[...new Set(packets.map(j=>j.lane))];lanes.sort((a,b)=>a==='Environment & policy'?-1:b==='Environment & policy'?1:a.localeCompare(b));$('lanes').innerHTML=lanes.map(l=>`<button data-lane="${esc(l)}" class="${state.lane===l?'active':''}"><span>${esc(l)}</span><b>${packets.filter(j=>j.lane===l).length}</b></button>`).join('');}
 function renderDates(){
- const keys=['support_clio','mkt_wealthsimple','content_bell','env_canrea'];
- $('time-sensitive').innerHTML=keys.map(k=>{
-  const j=D.jobs.find(j=>j.key===k);if(!j)return '';
-  const date=j.event?.date||j.deadline;
-  const label=j.event?'15 SEP · INVITED EVENT':formatDate(date).replace(' 2026','').toUpperCase()+' · DEADLINE';
-  const text=j.event?'Phone screen required before event invitation.':j.packet?'Documents prepared. Check the live form.':'Held: eligibility and extra materials need checking.';
-  return `<button class="deadline-card" data-open="${j.uid}"><span class="deadline-date">${label}</span><span class="arrow" aria-hidden="true">↗</span><strong>${esc(j.employer)}</strong><small>${text}</small></button>`;
+ const picks=['amnesty_campaigns','past_045','past_140','past_232'];
+ $('time-sensitive').innerHTML=picks.map(k=>{
+  const j=packets.find(j=>j.key===k);if(!j)return '';
+  return `<button class="deadline-card" data-open="${j.uid}"><span class="deadline-date">${esc(formatDate(j.deadline))} · DEADLINE</span><strong>${esc(j.id)} · ${esc(j.employer)}</strong><small>${esc(j.priority)} · ${j.kind==='history'?'Check your existing application first.':'Resume and cover letter prepared.'}</small></button>`;
  }).join('');
 }
-function resetFilters(){Object.assign(state,{lane:'',query:'',location:'',priority:'',stage:'',sort:'priority',from:'',to:'',mature:false});for(const id of ['search','location','priority','stage','cohort-from','cohort-to','lane-select'])$(id).value='';$('sort').value='priority';$('mature-only').checked=false;}
+function resetFilters(){Object.assign(state,{lane:'',query:'',location:'',priority:'',stage:'',availability:'',sort:'number',from:'',to:'',mature:false});for(const id of ['search','location','priority','stage','availability','cohort-from','cohort-to','lane-select'])$(id).value='';$('sort').value='number';$('mature-only').checked=false;}
 function setView(view){state.view=view;resetFilters();render();}
-function baseRows(){if(state.view==='history')return D.history;if(state.view==='audit')return D.audit;if(state.view==='applications')return all.filter(j=>day(record(j).submitted_date)||['Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn'].includes(record(j).stage));return D.jobs;}
+function baseRows(){if(state.view==='packets')return packets;if(state.view==='reopened')return D.history.filter(j=>j.reopened);if(state.view==='held')return D.held;if(state.view==='completed')return D.completed;if(state.view==='history')return D.history;if(state.view==='audit')return D.audit;if(state.view==='applications')return all.filter(j=>day(record(j).submitted_date)||['Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn'].includes(record(j).stage));return D.jobs;}
 function filteredRows(){
  let rows=baseRows().filter(j=>{
   const r=state.view==='audit'?{}:record(j);
@@ -54,13 +54,15 @@ function filteredRows(){
   if(state.location&&locationGroup(j)!==state.location)return false;
   if(state.priority&&j.priority!==state.priority&&j.decision!==state.priority)return false;
   if(state.stage&&r.stage!==state.stage)return false;
+  if(state.availability&&sourceGroup(j)!==state.availability)return false;
   if(state.from&&(!r.submitted_date||r.submitted_date<state.from))return false;
   if(state.to&&(!r.submitted_date||r.submitted_date>state.to))return false;
   if(state.mature&&(!day(r.submitted_date)||Date.now()-day(r.submitted_date)<21*86400000))return false;
-  if(state.query){const hay=[j.employer,j.title,j.location,j.lane,j.duties,j.requirements,j.assets,j.gap,j.reason,j.pay,j.requisition,j.id,r.notes,r.next_action].filter(Boolean).join(' ').toLowerCase();if(!hay.includes(state.query.toLowerCase()))return false;}
+  if(state.query){const hay=[j.employer,j.title,j.location,j.lane,j.duties,j.requirements,j.assets,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.source_status,j.status_reason,j.cohort,r.notes,r.next_action].filter(Boolean).join(' ').toLowerCase();if(!hay.includes(state.query.toLowerCase()))return false;}
   return true;
  });
  rows.sort((a,b)=>{
+  if(state.sort==='number'){if(state.view==='history')return String(a.prior_id||a.id).localeCompare(String(b.prior_id||b.id));return (a.batch_number??99999)-(b.batch_number??99999)||String(a.id||a.employer).localeCompare(String(b.id||b.employer));}
   if(state.sort==='employer')return a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title);
   if(state.sort==='deadline')return (a.deadline||'9999').localeCompare(b.deadline||'9999')||a.employer.localeCompare(b.employer);
   if(state.sort==='next_due')return (record(a).next_due||'9999').localeCompare(record(b).next_due||'9999');
@@ -68,15 +70,15 @@ function filteredRows(){
  });
  return rows;
 }
-function docs(j){return j.packet?`<div class="docs-inline"><a href="${esc(j.resume_path)}" target="_blank" rel="noopener" aria-label="Resume for ${esc(j.employer)}">Resume ↗</a><a href="${esc(j.letter_path)}" target="_blank" rel="noopener" aria-label="Cover letter for ${esc(j.employer)}">Letter ↗</a></div>`:'';}
+function docs(j){return j.packet?`<div class="docs-inline"><a href="${esc(j.resume_path)}" target="_blank" rel="noopener" aria-label="Resume for ${esc(j.employer)}">Resume</a><a href="${esc(j.letter_path)}" target="_blank" rel="noopener" aria-label="Cover letter for ${esc(j.employer)}">Cover letter</a></div>`:'';}
 function renderJobs(rows){
  if(!rows.length){$('results').innerHTML=`<div class="empty"><strong>${state.view==='applications'?'No matching applications recorded.':'No matches in this view.'}</strong>${state.view==='applications'?'Open a job and enter its actual submission date when you apply.':'Try another route or clear a filter.'}</div>`;return;}
  if(state.view==='audit'){
-  $('results').innerHTML=`<table><thead><tr><th style="width:31%">EMPLOYER / ROLE</th><th style="width:17%">DECISION</th><th style="width:44%">REASON</th><th style="width:8%">SOURCE</th></tr></thead><tbody>${rows.map(j=>`<tr><td><div class="employer-name">${esc(j.employer)}</div><div style="margin-top:5px;color:#254d49">${esc(j.title)}</div></td><td>${badge(j.decision)}</td><td class="archive-reason">${esc(j.reason)}</td><td><a class="source-link" href="${safeURL(j.url)}" target="_blank" rel="noopener noreferrer">Advert ↗</a></td></tr>`).join('')}</tbody></table>`;return;
+  $('results').innerHTML=`<table><thead><tr><th style="width:30%">EMPLOYER / ROLE</th><th style="width:17%">DECISION</th><th style="width:43%">REASON</th><th style="width:10%">SOURCE</th></tr></thead><tbody>${rows.map(j=>`<tr><td><div class="employer-name">${esc(j.employer)}</div><div class="subline">${esc(j.title)}</div></td><td>${badge(j.decision)}</td><td class="archive-reason">${esc(j.reason)}<span class="subline">Checked ${formatDate(j.checked)}</span></td><td>${j.url?`<a class="source-link" href="${safeURL(j.url)}" target="_blank" rel="noopener noreferrer">Advert</a>`:'No exact link'}</td></tr>`).join('')}</tbody></table>`;return;
  }
- $('results').innerHTML=`<table><thead><tr><th class="job-col">EMPLOYER / ROLE</th><th class="location-col">LOCATION / WORKING PATTERN</th><th class="pay-col">ADVERTISED PAY</th><th class="priority-col">PRIORITY</th><th class="stage-col">YOUR RECORD</th></tr></thead><tbody>${rows.map(j=>{
-  const r=record(j),historical=isOld(j);
-  return `<tr><td><div class="employer-line"><span class="initials" aria-hidden="true">${esc(initials(j.employer))}</span><span class="employer-name">${esc(j.employer)}</span></div><button class="job-title" data-open="${j.uid}">${esc(j.title)}</button><div class="job-meta">${esc(j.id||'PREVIOUS WORK')} · ${esc(j.lane||'Recovered earlier lead')}${j.deadline?' · Due '+formatDate(j.deadline):''}</div></td><td>${esc(j.location||'Not recorded')}<span class="subline">${esc(j.mode||(historical?'Historical record; availability not refreshed':'Confirm working arrangement'))}</span></td><td>${esc(j.pay||'Not recorded in recovered history')}<span class="subline">${esc(j.employment||'')}</span></td><td>${historical?'<span class="badge next">Previous lead</span>':badge(j.priority)}<span class="subline">${j.packet?'PDF pair prepared':historical?'Excluded from new batch':'Packet on hold'}</span></td><td>${stageBadge(r.stage)}${r.submitted_date?`<span class="subline">Applied ${formatDate(r.submitted_date)}</span>`:''}${r.next_due?`<span class="subline">Next: ${formatDate(r.next_due)}</span>`:''}${docs(j)}</td></tr>`;
+ $('results').innerHTML=`<table><thead><tr><th class="job-col">FOLDER / EMPLOYER / ROLE</th><th class="location-col">LOCATION / PATTERN</th><th class="pay-col">ADVERTISED PAY</th><th class="priority-col">FIT / SOURCE CHECK</th><th class="stage-col">YOUR RECORD / FILES</th></tr></thead><tbody>${rows.map(j=>{
+  const r=record(j);const status=j.source_status||'Earlier record';
+  return `<tr><td><div class="employer-line"><span class="folder-number">${esc(j.id||j.prior_id)}</span><span class="employer-name">${esc(j.employer)}</span></div><button class="job-title" data-open="${j.uid}">${esc(j.title)}</button><div class="job-meta">${esc(j.cohort||'Earlier work')}${j.prior_id&&j.id!==j.prior_id?' · '+esc(j.prior_id):''}${j.deadline?' · Due '+formatDate(j.deadline):''}</div></td><td>${esc(j.location||'Not established')}<span class="subline">${esc(j.mode||'See record for availability')}</span></td><td>${esc(j.pay||'Not recorded')}<span class="subline">${esc(j.kind==='completed'?'Earlier completed batch':j.employment||'')}</span></td><td>${badge(j.priority)}<span class="subline source-state ${sourceGroup(j)==='closed'?'closed':''}">${esc(status)}</span></td><td>${stageBadge(r.stage)}${r.submitted_date?`<span class="subline">Applied ${formatDate(r.submitted_date)}</span>`:''}${r.next_due?`<span class="subline">Next: ${formatDate(r.next_due)}</span>`:''}${docs(j)}${!j.packet?'<span class="subline">Historical record only</span>':''}</td></tr>`;
  }).join('')}</tbody></table>`;
 }
 function renderCohort(rows){
@@ -88,13 +90,21 @@ function renderCohort(rows){
  $('cohort-stats').innerHTML=[['Dated submissions',submittedCount],['At least one screen',screened.length],['Screen rate',rate]].map(([label,value])=>`<div class="mini-stat"><b>${value}</b>${esc(label)}${label==='Screen rate'&&dated.length?` (${screened.length}/${dated.length})`:''}</div>`).join('');
 }
 function render(){
- const titles={jobs:['NEW WORK · CHECKED 12 SEP 2026','Your shortlist','Start here = strongest evidence match. Next = reasonable adjacent route. Selective = a deliberate stretch with the main gap stated. Verify first = a material check before documents. Priority is a judgement, not a hiring probability.'],applications:['YOUR ACTUAL ACTIVITY','Applications & follow-through','Record actual submission and first-screen dates. Filter the submission cohort below; a generated PDF does not count as a submission. Historical applications retain their dates and outcomes.'],history:['DEDUPLICATION HISTORY','Previous work','239 employer/title groups from 252 recovered records. These are excluded from the new batch. Most were previously found; submission status is unknown unless evidence exists. Open a row to record an outcome.'],audit:['SCREENING DECISIONS','Why other adverts were set aside','108 additional decisions from this search. Closed posts, talent pools, duplicates, material requirements and inaccessible adverts stay visible here, with the reason for each decision.']};
- const [eye,title,help]=titles[state.view];$('view-eyebrow').textContent=eye;$('view-title').textContent=title;$('view-help').textContent=help;
+ const titles={
+ packets:['All numbered application packs','Folders 001–140 match the ZIP and index. Start here and Next identify the closer matches; Selective and Verify first retain specific gaps. Deprioritize marks a substantial mismatch, even where a requested draft is included.'],
+ jobs:['51 new career roles','Distinct from the previous batch, the 239 historical groups and identifiable earlier screening records. Includes 12 separate Vosyn internships; choose the best fits first. An available advert does not prove that every application step is open.'],
+ reopened:['Previous roles with adverts available','79 in-scope roles recovered from the previous 239. Check your existing application before submitting again. Qualification gaps and application-form checks are shown separately.'],
+ held:['Previously held, now with both documents','All 10 held roles have a resume and cover letter. Unknown credentials, software proficiency, work-authorization details and personal answers remain explicit in the private notes.'],
+ completed:['Earlier batch completed','Your report that the previous prepared roles are completed is preserved here. No submission date, receipt or outcome has been invented; existing browser records remain in place. The 10 formerly held roles have their own view.'],
+ applications:['Applications & follow-through','Record actual submission and first-screen dates. Filter the submission cohort below; preparing a PDF never counts as submitting an application.'],
+ history:['All 239 previous records','Every earlier group was rechecked. The audit distinguishes available adverts, closed or expired roles, unresolved links, duplicate aliases and roles outside the requested locations. Current packet folders are cross-referenced to their PAST identifiers.'],
+ audit:['Screening decisions','Earlier screening decisions and the new search exclusions remain available for future duplicate checks. Read each decision date; an old exclusion is not a current availability check.']};
+ const [title,help]=titles[state.view];$('view-title').textContent=title;$('view-help').textContent=help;
  document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===state.view));
- const special=state.view==='audit';$('stage').disabled=special;$('location').disabled=special;$('lane-select').disabled=state.view!=='jobs';$('lane-select').value=state.lane;
+ const special=state.view==='audit';$('stage').disabled=special;$('location').disabled=special;$('availability').disabled=special;$('lane-select').disabled=special;$('lane-select').value=state.lane;
  const chips=[];
- if(state.view==='jobs'){
-  for(const p of ['Start here','Next','Selective','Verify first'])chips.push(`<button class="chip ${state.priority===p?'active':''}" data-priority="${p}">${p}<b>${D.jobs.filter(j=>j.priority===p).length}</b></button>`);
+ if(['jobs','packets','reopened','held'].includes(state.view)){
+  for(const p of ['Start here','Next','Selective','Verify first','Deprioritize']){const n=baseRows().filter(j=>j.priority===p).length;if(n)chips.push(`<button class="chip ${state.priority===p?'active':''}" data-priority="${p}">${p}<b>${n}</b></button>`);}
   if(state.lane)chips.push(`<button class="chip active" data-clear-lane="true">${esc(state.lane)} ×</button>`);
  }
  $('chips').innerHTML=chips.join('');$('chips').hidden=!chips.length;
@@ -105,14 +115,11 @@ function fact(label,text,cls=''){if(!text)return '';return `<section class="deta
 function formInput(name,label,value,opts={}){const full=opts.full?' full':'';if(opts.area)return `<label class="${full}">${label}<textarea name="${name}" maxlength="12000">${esc(value||'')}</textarea></label>`;return `<label class="${full}">${label}<input type="${opts.type||'text'}" name="${name}" value="${esc(value||'')}" maxlength="2500"></label>`;}
 function openDetail(uid){
  const j=byUID.get(uid);if(!j)return;activeUID=uid;const r=record(j),historical=isOld(j);
- const sourceInfo=historical?'Recovered from: '+(j.source_files||[]).join('; '):j.form_note;
- const body=historical?
-  fact('Prior status',j.prior_stage)+fact('History note','This entry was found in earlier work and is excluded from the new batch. The old advert’s current availability has not been refreshed.')+fact('Source files',sourceInfo):
-  fact('Central work',j.duties)+fact('Required',j.requirements)+fact('Preferred / assets',j.assets)+fact('Largest gap',j.gap,'detail-note')+fact('Evidence to use',j.evidence,'detail-evidence')+fact('Application route',j.source_status+'. '+j.form_note)+fact('Before upload',j.application_note)+fact('Additional material',j.missing_attachment);
- const titleMeta=historical?'PREVIOUS WORK':j.id+' · '+j.priority;
- $('detail-content').innerHTML=`<header class="detail-top"><button class="close" id="close-detail" aria-label="Close role details">×</button><p class="eyebrow">${esc(titleMeta)}</p><h2 id="detail-title">${esc(j.title)}</h2><p>${esc(j.employer)} · ${esc(j.location||'Location not recorded')}</p><p>${esc(j.pay||'Pay not recorded')}${j.employment?' · '+esc(j.employment):''}</p>${j.deadline?`<p>Deadline: ${formatDate(j.deadline)}</p>`:''}${j.event?`<p>${esc(j.event.text)}</p>`:''}</header>
- <div class="detail-actions">${j.packet?`<a class="button primary" href="${esc(j.resume_path)}" target="_blank" rel="noopener">Open resume ↗</a><a class="button" href="${esc(j.letter_path)}" target="_blank" rel="noopener">Open cover letter ↗</a>`:!historical?'<span class="badge verify">Packet held for the check below</span>':''}<a class="button" href="${safeURL(j.application_url||j.url)}" target="_blank" rel="noopener noreferrer">Open application route ↗</a></div>
- <div class="detail-body"><div>${body}${fact('Vacancy identity',j.requisition?'Employer requisition: '+j.requisition:j.linkedin_id?'LinkedIn advert ID: '+j.linkedin_id+'; employer requisition not exposed.':'Employer requisition not recorded.')}<section class="detail-section"><h3>Source & check</h3><p>${historical?'Historical source; not reverified':esc(j.source_type)+' · checked '+formatDate(j.checked)}</p><a class="source-link" href="${safeURL(j.url)}" target="_blank" rel="noopener noreferrer">${esc(j.employer)} vacancy ↗</a>${j.document_version?`<p style="margin-top:7px">Document version: ${esc(j.document_version)}</p>`:''}</section></div>
+ const body=fact('Record',j.cohort)+fact('Current availability',j.source_status)+fact('Central work',j.duties)+fact('Required',j.requirements)+fact('Preferred / assets',j.assets)+fact('Largest gap',j.gap,'detail-note')+fact('Evidence to use',j.evidence,'detail-evidence')+fact('Application route',j.form_note)+fact('Before upload',j.application_note)+fact('Additional material',j.missing_attachment)+fact('Earlier identifier',j.prior_id)+fact('History note',j.status_reason)+fact('Completion report',j.completion_note);
+ const titleMeta=(j.id||j.prior_id)+' · '+(j.priority||'History');
+ $('detail-content').innerHTML=`<header class="detail-top"><button class="close" id="close-detail" aria-label="Close role details">×</button><h2 id="detail-title">${esc(j.title)}</h2><p class="detail-meta">${esc(titleMeta)}</p><p>${esc(j.employer)} · ${esc(j.location||'Location not recorded')}</p><p>${esc(j.pay||'Pay not recorded')}${j.employment?' · '+esc(j.employment):''}</p>${j.deadline?`<p>Deadline: ${formatDate(j.deadline)}</p>`:''}${j.event?`<p>${esc(j.event.text)}</p>`:''}</header>
+ <div class="detail-actions">${j.packet?`<a class="button primary" href="${esc(j.resume_path)}" target="_blank" rel="noopener">Open resume</a><a class="button" href="${esc(j.letter_path)}" target="_blank" rel="noopener">Open cover letter</a>`:!historical?'<span class="badge verify">Historical record</span>':''}${j.notes_path?`<a class="button" href="${esc(j.notes_path)}" target="_blank" rel="noopener">Private notes</a>`:''}${j.application_combined_path?`<a class="button" href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined application PDF</a>`:''}<a class="button" href="${safeURL(j.application_url||j.url)}" target="_blank" rel="noopener noreferrer">Open application route</a></div>
+ <div class="detail-body"><div>${body}${fact('Vacancy identity',j.requisition?'Employer requisition: '+j.requisition:j.linkedin_id?'LinkedIn advert ID: '+j.linkedin_id+'; employer requisition not exposed.':'Employer requisition not recorded.')}<section class="detail-section"><h3>Source & check</h3><p>${esc(j.source_type||'Recovered record')} · checked ${formatDate(j.checked||j.checked_date)}</p><a class="source-link" href="${safeURL(j.url)}" target="_blank" rel="noopener noreferrer">${esc(j.employer)} vacancy</a>${j.document_version?`<p style="margin-top:7px">Document version: ${esc(j.document_version)}</p>`:''}</section></div>
  <form id="record-form" class="record-form"><h3>Your application record</h3><p class="form-hint">Keep actual dates and receipt details. Changing a stage does not invent an application date. Your updates save in this browser.</p><div class="form-grid">
  <label>Current stage<select name="stage">${STAGES.map(s=>`<option${s===r.stage?' selected':''}>${s}</option>`).join('')}</select></label>
  ${formInput('submitted_date','Submission date',r.submitted_date,{type:'date'})}
@@ -138,14 +145,14 @@ function openDetail(uid){
 document.addEventListener('click',e=>{
  const opener=e.target.closest('[data-open]');if(opener){openDetail(opener.dataset.open);return;}
  const nav=e.target.closest('[data-view]');if(nav){setView(nav.dataset.view);return;}
- const lane=e.target.closest('[data-lane]');if(lane){state.view='jobs';state.lane=state.lane===lane.dataset.lane?'':lane.dataset.lane;render();return;}
+ const lane=e.target.closest('[data-lane]');if(lane){state.view='packets';state.lane=state.lane===lane.dataset.lane?'':lane.dataset.lane;render();return;}
  const chip=e.target.closest('[data-priority]');if(chip){state.priority=state.priority===chip.dataset.priority?'':chip.dataset.priority;$('priority').value=state.priority;render();return;}
  if(e.target.closest('[data-clear-lane]')){state.lane='';render();}
 });
-$('brand').addEventListener('click',e=>{e.preventDefault();setView('jobs');window.scrollTo({top:0,behavior:'smooth'});});
+$('brand').addEventListener('click',e=>{e.preventDefault();setView('packets');window.scrollTo({top:0,behavior:'smooth'});});
 $('clear').addEventListener('click',()=>{resetFilters();render();});
 $('search').addEventListener('input',e=>{state.query=e.target.value;render();});
-for(const key of ['location','priority','stage','sort'])$(key).addEventListener('change',e=>{state[key]=e.target.value;render();});
+for(const key of ['location','priority','stage','availability','sort'])$(key).addEventListener('change',e=>{state[key]=e.target.value;render();});
 $('lane-select').addEventListener('change',e=>{state.lane=e.target.value;render();});
 for(const [id,key] of [['cohort-from','from'],['cohort-to','to']])$(id).addEventListener('change',e=>{state[key]=e.target.value;render();});
 $('mature-only').addEventListener('change',e=>{state.mature=e.target.checked;render();});
@@ -175,10 +182,10 @@ const csvValue=v=>{let s=String(v??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return 
 $('export-csv').addEventListener('click',()=>{
  const rows=filteredRows();let cols,values;
  if(state.view==='audit'){cols=['Employer','Role','Decision','Reason','Source','Checked'];values=rows.map(j=>[j.employer,j.title,j.decision,j.reason,j.url,j.checked]);}
- else{cols=['ID','Employer','Role','Lane','Location','Working pattern','Advertised pay','Employment','Priority','Stage','Source','Requisition','Checked','Deadline','Gap','Resume','Cover letter','Submitted date','Email used','Receipt','First screen invitation','Interview dates','Outcome','Next action','Next due','Feedback','Notes'];values=rows.map(j=>{const r=record(j);return[j.id,j.employer,j.title,j.lane,j.location,j.mode,j.pay,j.employment,j.priority,r.stage,j.url,j.requisition,j.checked,j.deadline,j.gap,j.resume_path,j.letter_path,r.submitted_date,r.email,r.receipt,r.first_screen_date,r.interview_dates,r.outcome,r.next_action,r.next_due,r.feedback,r.notes];});}
+ else{cols=['Folder number','Earlier ID','Cohort','Source status','Employer','Role','Lane','Location','Working pattern','Advertised pay','Employment','Priority','Stage','Source','Requisition','Checked','Deadline','Gap','Resume','Cover letter','Submitted date','Email used','Receipt','First screen invitation','Interview dates','Outcome','Next action','Next due','Feedback','Notes'];values=rows.map(j=>{const r=record(j);return[j.id,j.prior_id,j.cohort,j.source_status,j.employer,j.title,j.lane,j.location,j.mode,j.pay,j.employment,j.priority,r.stage,j.url,j.requisition,j.checked,j.deadline,j.gap,j.resume_path,j.letter_path,r.submitted_date,r.email,r.receipt,r.first_screen_date,r.interview_dates,r.outcome,r.next_action,r.next_due,r.feedback,r.notes];});}
  download('Daniel_Spurr_'+state.view+'_'+new Date().toISOString().slice(0,10)+'.csv','\uFEFF'+[cols,...values].map(r=>r.map(csvValue).join(',')).join('\r\n'),'text/csv;charset=utf-8');
 });
 for(const s of STAGES){const o=document.createElement('option');o.value=s;o.textContent=s;$('stage').appendChild(o);}
-for(const l of [...new Set(D.jobs.map(j=>j.lane))].sort()){const o=document.createElement('option');o.value=l;o.textContent=l;$('lane-select').appendChild(o);}
+for(const l of [...new Set(packets.map(j=>j.lane))].sort()){const o=document.createElement('option');o.value=l;o.textContent=l;$('lane-select').appendChild(o);}
 renderDates();render();
 })();

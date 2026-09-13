@@ -1,0 +1,16 @@
+{
+  "pairs": 140,
+  "single_page_pdfs": {
+    "1": 280
+  },
+  "additional_combined_pdfs": 1,
+  "errors": [],
+  "checks": [
+    "page count",
+    "readable selectable text",
+    "contact facts",
+    "degree dates",
+    "bounds",
+    "unsupported factual claims"
+  ]
+}
