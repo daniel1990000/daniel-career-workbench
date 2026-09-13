@@ -1,7 +1,7 @@
-# September 13 application batch authoring
+# Application batch authoring
 
-The published dist/batch_2026-09-13 folders contain the final editable content and PDFs. publication_data.json is the cleaned dashboard dataset, with source links and no copied advert bodies. packet_jobs.json defines the fixed numbering.
+The published dist/batch_2026-09-13 folders contain the final editable content and PDFs. publication_data.json is the dashboard dataset, with source links and no copied advert bodies. packet_jobs.json contains all 156 numbered jobs. claude_packet_jobs.json and claude_import_review.json record this 16-pair addition and all 56 import decisions.
 
-To regenerate an existing range after editing its editable_content.json, use Python with reportlab and PyMuPDF installed: `python authoring/build_documents.py START COUNT` (START is zero based). Use the required PDF artifact-operation marker before regeneration. The generator loads font files from dist/assets/fonts and does not retrieve new job information. The Harlequin combined application is regenerated with its pair.
+To regenerate an existing range from its editable_content.json, use Python with reportlab and PyMuPDF: `python authoring/build_documents.py START COUNT` (START is zero based). Use the required PDF artifact-operation marker before authoring. The generator uses dist/assets/fonts and does not retrieve vacancies. Combined applications are regenerated with the pair; Humber’s separately supplied academic CV is retained as the second component. If changing that CV, update and visually check it as well.
 
-All final individual documents were checked for one-page layout, selectable text, confirmed contact and degree facts, and page boundaries. Recheck source status before applying. The published batch's README and RESEARCH_NOTES document count, selection and personal-answer limitations.
+The one-page individual documents were checked for selectable text, confirmed contact and education facts, page boundaries and representative visual layout. Read the published README.md and RESEARCH_NOTES.md for scope, source-status and fit limitations. Legacy tracking fields remain in browser backups while the interface uses a checkbox.

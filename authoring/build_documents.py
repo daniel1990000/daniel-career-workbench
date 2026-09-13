@@ -268,9 +268,9 @@ def build(start,limit):
     for j in jobs[start:start+limit]:
         folder=PACK/j['folder'];content=json.loads((folder/'editable_content.json').read_text())
         y1=resume_pdf(folder/'Daniel_Spurr_resume.pdf',j,content['resume']);y2=letter_pdf(folder/'Daniel_Spurr_cover_letter.pdf',j,content['cover_letter'])
-        if j['key']=='new_harper_intern':
+        if j.get('application_combined_path') or j.get('combined') or j['key']=='new_harper_intern':
             combo=fitz.open()
-            for name in ['Daniel_Spurr_resume.pdf','Daniel_Spurr_cover_letter.pdf']:
+            for name in j.get('combined_order',['Daniel_Spurr_resume.pdf','Daniel_Spurr_cover_letter.pdf']):
                 d=fitz.open(folder/name);combo.insert_pdf(d);d.close()
             combo.save(folder/'Daniel_Spurr_application.pdf');combo.close()
         reports.append({'id':j['id'],'key':j['key'],'resume_bottom':y1,'cover_bottom':y2,'cover_words':content['cover_letter']['word_count']})

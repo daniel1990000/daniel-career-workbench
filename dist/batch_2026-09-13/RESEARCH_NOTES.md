@@ -1,3 +1,38 @@
+# Claude additions and dashboard update: 13 September 2026
+
+All 56 supplied rows were checked against the existing dashboard, the 239 earlier records and identifiable earlier screening records. Employer, role, URL and requisition were used for duplicate checks. A second title with a generic careers-page link did not automatically establish another vacancy.
+
+## Import outcome
+
+| Decision | Rows |
+| --- | ---: |
+| Added, with documents | 16 |
+| Already recorded | 19 |
+| Outside requested area | 4 |
+| Unconfirmed individual vacancy, location or application route | 16 |
+| Speculative entry with no vacancy | 1 |
+| Total | 56 |
+
+Folders 141–156 add 16 pairs across 12 employers, bringing the numbered collection to 156 pairs. The 361 existing dashboard identifiers are preserved; the 16 additions bring the job/history record total to 377. All 239 historical records remain available. The 61 earlier roles reported completed are shown in Applied without invented submission dates.
+
+## What changed after source checks
+
+Many Claude entries linked to general careers pages, and its priority ratings overstated Daniel’s fit. The 16 additions include 13 substantial mismatches labelled Deprioritize, two IESO contracts roles labelled Verify first, and one LabX role labelled Selective. The requested documents use confirmed experience; these ratings remain visible.
+
+MTE’s official advert asks for 0–3 years and a licence plus vehicle; its pay differs from the supplied list. Humber is a temporary three-year role requiring a PhD and established research-team and publication experience. Metcalf is an 18-month parental-leave contract and ideally seeks eight or more years of relevant experience. LabX pay was not stated in the retrieved advert, so the supplied estimate was removed. Separate IESO contract requisitions 21250 and 21248 are retained as separate adverts. IESO Resource Acquisition’s deadline was extended to 22 September. Metcalf’s deadline is 24 September at 2 PM Eastern and requires a combined PDF by email. Humber requests a combined cover-letter/academic-CV PDF. No application or email was sent.
+
+Each addition links its individual source and separates advert availability from later form verification. MTE’s employer upload form was inspected. Metcalf’s email instructions were verified. Most other additions have an available advert but unverified later application steps. The 16 unconfirmed rows are kept in the review, not labelled closed or counted as prepared vacancies.
+
+## Dashboard tracking
+
+The user requested removal of the detailed tracking forms. A single Applied checkbox now records a new timestamp in Toronto time and moves the role into Applied. Unticking and Undo reverse the status. The earlier storage key and identifiers are retained so browser records survive the interface update. Actual old submission dates remain date-only when no time was recorded. JSON backups preserve older record fields even though the forms are hidden. Checkboxes save in the current browser; export/import transfers them between devices.
+
+## Earlier batch research record
+
+The following is the earlier 140-pair release record, retained for its original scope and evidence. Its counts describe that release; the updated collection above has 156 pairs. Any older instructions about entering tracking forms are superseded by the checkbox workflow above.
+
+---
+
 # Career search — 13 September 2026
 
 ## What is included
