@@ -8,14 +8,16 @@ const nodes=new Map(),listeners=new Map();let stored='{}',failSave=false;
 function node(){return {innerHTML:'',textContent:'',value:'',hidden:false,checked:false,disabled:false,open:false,tagName:'DIV',dataset:{},parentElement:{hidden:false},children:[],classList:{add(){},remove(){},toggle(){}},addEventListener(k,fn){this.events??={};this.events[k]=fn;},appendChild(n){this.children.push(n);},querySelectorAll(){return [];},querySelector(){return null;},contains(){return false;},setAttribute(){},removeAttribute(){},showModal(){this.open=true;},close(){this.open=false;},focus(){}};}
 function get(id){assert(ids.has(id)||['close-detail','detail-title'].includes(id),'Missing HTML element '+id);if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);}
 const document={getElementById:get,querySelectorAll(){return [];},addEventListener(k,fn){listeners.set(k,fn);},createElement:node,activeElement:node()};
-const context={window:{CareerTracker:T,addEventListener(){},matchMedia(){return {matches:false};}},document,URL,Intl,Date,Blob,console,setTimeout(){},clearTimeout(){},localStorage:{getItem(){return stored;},setItem(key,value){if(failSave)throw Error('Quota exceeded');assert.equal(key,T.KEY);stored=value;}}};
+const context={window:{CareerTracker:T,location:{search:'?view=sept17',href:'https://example.com/?view=sept17'},history:{replaceState(_state,_title,url){context.window.location.href=url.href;}},addEventListener(){},matchMedia(){return {matches:false};}},document,URL,URLSearchParams,Intl,Date,Blob,console,setTimeout(){},clearTimeout(){},localStorage:{getItem(){return stored;},setItem(key,value){if(failSave)throw Error('Quota exceeded');assert.equal(key,T.KEY);stored=value;}}};
 vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(root,'data.js'),'utf8'),context);
 let script=fs.readFileSync(path.join(root,'app.js'),'utf8');
 assert(!/<form\b|record-form|formInput|cohort-from|mature-only|name="submitted_date"/.test(html+script));
 script=script.replace(/\}\)\(\);\s*$/,'window.QA={state,setView,filteredRows,changeApplied,openDetail,byUID,getRecords:()=>records,getUndo:()=>undoAction};})();');
 vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREER_DATA;
+assert.equal(q.state.view,'sept17');assert.equal(q.filteredRows().length,8);
+for(const job of q.filteredRows()){assert(job.packet_zip_path);assert(job.teer_note);for(const key of ['resume_path','letter_path','notes_path','packet_zip_path'])assert(fs.existsSync(path.join(root,job[key])),job.id+' '+key);}
 // 61 user-reported completions plus the preserved PAST-231 dated submission.
-for(const [view,count] of [['pending',156],['imports',16],['applied',62],['history',239],['review',56],['audit',122]]){
+for(const [view,count] of [['pending',161],['sept17',8],['imports',16],['applied',62],['history',239],['review',56],['audit',122]]){
  q.setView(view);assert.equal(q.filteredRows().length,count,view);
  assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,count,view+' markup');
 }
@@ -43,6 +45,12 @@ assert.equal(T.mergeBackup(ticked,{format:'daniel-career-tracker',version:1,reco
 assert.equal(T.mergeBackup({}, {format:'daniel-career-tracker',version:1,records:legacy},known).records[uid].receipt,'saved receipt');
 assert.throws(()=>T.parseRecords('{broken'));assert.throws(()=>T.mergeBackup({}, {records:[]},known));assert(!T.validDay('2026-02-30'));
 q.setView('pending');q.state.cohort='new';assert.equal(q.filteredRows().length,51);q.state.cohort='reopened';assert.equal(q.filteredRows().length,79);q.state.cohort='held';assert.equal(q.filteredRows().length,10);q.state.cohort='import';assert.equal(q.filteredRows().length,16);
+q.setView('sept17');const newJob=D.additions[0],refreshed=D.jobs.find(j=>j.id==='041');
+q.changeApplied(newJob.uid,true);assert.equal(q.filteredRows().length,7);q.getUndo()();assert.equal(q.filteredRows().length,8);
+q.changeApplied(refreshed.uid,true);assert.equal(q.filteredRows().length,7);q.getUndo()();assert.equal(q.filteredRows().length,8);
+q.openDetail(newJob.uid);assert(get('detail-content').innerHTML.includes('TEER assessment'));assert(get('detail-content').innerHTML.includes('Download pair'));
+q.setView('sept17');q.state.location='Ajax';assert.equal(q.filteredRows().length,1);assert.equal(q.filteredRows()[0].employer,'Amazon');
+q.setView('pending');q.state.cohort='addition';assert.equal(q.filteredRows().length,5);
 q.setView('pending');q.state.query='sustainability';assert(q.filteredRows().length>=5);
 const humber=D.imports.find(j=>j.claude_ref==='DS26-310');q.openDetail(humber.uid);assert(get('detail-content').innerHTML.includes('Academic CV'));assert(get('detail-content').innerHTML.includes('Combined application PDF'));assert(!get('detail-content').innerHTML.includes('<form'));
-console.log('PASS: six views; saved checkbox state; timestamp and Toronto day conversion; Applied movement; untick; Undo; old dates and records preserved; failed-save rollback; legacy and new backups; source cohorts; search; detail documents. No browser session run.');
+console.log('PASS: seven views and latest-batch deep link; eight document pairs; new and refreshed record movement; saved checkbox state; timestamp and Toronto day conversion; Applied movement; untick; Undo; old dates and records preserved; failed-save rollback; legacy and new backups; source cohorts; search; detail documents. No browser session run.');

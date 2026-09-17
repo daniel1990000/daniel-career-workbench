@@ -20,7 +20,8 @@
     <nav class="dashboard-switch" aria-label="Select dashboard"><a href="index.html" aria-current="page">Career search</a><a href="pr.html">PR job routes</a></nav>
     <p class="scope">Toronto. Markham.<br>Eligible remote.</p>
     <nav class="main-nav" aria-label="Dashboard views">
-      <button class="nav-item active" data-view="pending"><span>To apply</span><b id="nav-pending">156</b></button>
+      <button class="nav-item active" data-view="pending"><span>To apply</span><b id="nav-pending">161</b></button>
+      <button class="nav-item" data-view="sept17"><span>17 September</span><b id="nav-sept17">8</b></button>
       <button class="nav-item" data-view="applied"><span>Applied</span><b id="nav-applied">62</b></button>
       <button class="nav-item" data-view="imports"><span>Claude additions</span><b id="nav-imports">16</b></button>
       <button class="nav-item" data-view="history"><span>Previous work</span><b id="nav-history">239</b></button>
@@ -33,7 +34,7 @@
     <header class="topbar"><span class="breadcrumbs">September 2026</span><div class="top-actions"><button id="backup" class="quiet">Export backup</button><button id="restore" class="quiet">Import backup</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></header>
     <section class="intro">
       <div><h1>Daniel’s career search</h1><p class="lede">Tick a job after you apply. It saves the date and time and moves to Applied.</p></div>
-      <div class="downloads"><a href="Daniel_Spurr_Claude_Additions_2026-09-13.zip" class="button primary" download>Download 16 new pairs</a><a href="Daniel_Spurr_Career_Batch_2026-09-13_Updated.zip" class="text-link" download>Get all 156 numbered pairs</a></div>
+      <div class="downloads"><a href="Daniel_Spurr_Applications_2026-09-17.zip" class="button primary" download>Download these 8 pairs</a><a href="Daniel_Spurr_Career_Batch_2026-09-13_Updated.zip" class="text-link" download>Previous 156 pairs</a></div>
     </section>
     <div class="stats" id="stats" aria-label="Application summary"></div>
     <section class="workspace" aria-labelledby="view-title">
@@ -43,9 +44,9 @@
         <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search employer, role or keyword…" aria-label="Search jobs"><kbd>/</kbd></label>
         <details class="filters"><summary>Filters &amp; sort</summary><div class="filter-fields">
         <label><span class="sr-only">Career route</span><select id="lane"><option value="">Every route</option></select></label>
-        <label><span class="sr-only">Location</span><select id="location"><option value="">Every location</option><option>Toronto</option><option>Markham</option><option>Remote</option></select></label>
+        <label><span class="sr-only">Location</span><select id="location"><option value="">Every location</option><option>Toronto</option><option>Markham</option><option>Ajax</option><option>Remote</option><option value="Other">Other locations</option></select></label>
         <label><span class="sr-only">Priority</span><select id="priority"><option value="">Every priority</option><option>Start here</option><option>Next</option><option>Selective</option><option>Verify first</option><option>Deprioritize</option><option>Archive</option></select></label>
-        <label><span class="sr-only">Batch</span><select id="cohort"><option value="">Every batch</option><option value="new">First 51 new roles</option><option value="reopened">79 previous adverts</option><option value="held">10 formerly held</option><option value="import">16 Claude additions</option><option value="completed">Earlier completed batch</option></select></label>
+        <label><span class="sr-only">Batch</span><select id="cohort"><option value="">Every batch</option><option value="addition">5 September 17 additions</option><option value="new">First 51 new roles</option><option value="reopened">79 previous adverts</option><option value="held">10 formerly held</option><option value="import">16 Claude additions</option><option value="completed">Earlier completed batch</option></select></label>
         <label><span class="sr-only">Sort order</span><select id="sort"><option value="number">Folder number</option><option value="priority">Best fit first</option><option value="deadline">Soonest deadline</option><option value="recent">Recently applied</option><option value="employer">Employer A–Z</option></select></label>
         </div></details>
       </div>
@@ -53,11 +54,11 @@
       <div id="results" class="results"></div>
     </section>
     <section class="notes-grid" aria-label="Using the dashboard">
-      <article><h3>Same number, everywhere.</h3><p>Folders 141–156 are the new additions. Each has a resume, cover letter and preparation notes. The full ZIP keeps folders 001–140 in their existing order.</p><p><a href="batch_2026-09-13/INDEX.html">Browse the numbered index</a> · <a href="batch_2026-09-13/Claude_Import_Review.csv" download>Download Claude list review</a></p></article>
+      <article><h3>Eight updated application packs.</h3><p>Folders 157–161 are new. Owner 041, Shirley Parsons 042 and Okta 125 have refreshed documents under their existing records. Each pair has a tailored resume, cover letter and private preparation notes.</p><p><a href="batch_2026-09-17/MANIFEST.csv" download>Download the eight-role index</a> · <a href="batch_2026-09-13/INDEX.html">Earlier numbered index</a></p></article>
       <article><h3>Your ticks stay saved.</h3><p>New ticks record the time in Toronto. Untick a job or use Undo to correct a mistake. Your earlier application records stay intact.</p><p>Updates save in this browser. Use Export backup and Import backup to carry them to another device.</p></article>
-      <article><h3>Check the fit before applying.</h3><p>Several requested additions have substantial experience gaps. Open a role to see its requirements and current application route. Roles you reported completed are in Applied; missing dates stay blank.</p><p><a href="batch_2026-09-13/RESEARCH_NOTES.md">Read the search notes</a> · <a href="Daniel_Spurr_Career_Batch_2026-09-12.zip" download>Earlier completed batch</a></p></article>
+      <article><h3>Check the fit before applying.</h3><p>Open each role for its pay, requirements, location and TEER assessment where checked. Any unresolved conditions are in the role notes. Roles you reported completed are in Applied; missing dates stay blank.</p><p><a href="batch_2026-09-17/README.md">Latest application notes</a> · <a href="Daniel_Spurr_Career_Batch_2026-09-12.zip" download>Earlier completed batch</a></p></article>
     </section>
-    <footer><span>Checked 13 September 2026</span><span>Toronto / Markham / Ontario-eligible remote</span></footer>
+    <footer><span>Latest batch checked 17 September 2026</span><span>Markham / Toronto / GTA</span></footer>
   </main>
   <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"><span id="toast-message"></span><button id="undo" hidden>Undo</button></div>

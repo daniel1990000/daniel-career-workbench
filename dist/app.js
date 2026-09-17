@@ -3,10 +3,12 @@
 const D=window.CAREER_DATA,T=window.CareerTracker,$=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL=u=>{try{const url=new URL(u);return url.protocol==='https:'?url.href:'';}catch{return '';}};
-const all=[...D.jobs,...D.history,...D.held,...D.completed,...(D.imports||[])];
+const all=[...D.jobs,...D.history,...D.held,...D.completed,...(D.imports||[]),...(D.additions||[])];
 const byUID=new Map(all.map(j=>[j.uid,j]));
 const numbered=all.filter(j=>j.batch_number&&j.packet);
-const state={view:'pending',query:'',lane:'',location:'',priority:'',cohort:'',sort:'number'};
+const latestUIDs=new Set(D.meta.latest_batch_uids||[]);
+const requestedView=new URLSearchParams(window.location.search).get('view');
+const state={view:['pending','sept17','imports','applied','history','review','audit'].includes(requestedView)?requestedView:'pending',query:'',lane:'',location:'',priority:'',cohort:'',sort:'number'};
 const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3,'Deprioritize':4,'Archive':9};
 let records={},storageReady=true,activeUID=null,toastTimer,undoAction=null;
 try{records=T.parseRecords(localStorage.getItem(T.KEY));}catch{storageReady=false;setTimeout(()=>toast('Saved ticks could not be read. Import a backup to restore them.'),300);}
@@ -14,7 +16,7 @@ const applied=j=>T.isApplied(j,records);
 const pending=()=>all.filter(j=>j.packet&&!applied(j));
 const auditView=()=>['audit','review'].includes(state.view);
 const cohort=j=>j.kind==='history'&&j.reopened?'reopened':j.kind;
-function locationGroup(j){if(/^remote/i.test(j.mode||'')||/^remote/i.test(j.location||''))return 'Remote';if(/markham/i.test(j.location||''))return 'Markham';return /toronto|north york|etobicoke|scarborough/i.test(j.location||'')?'Toronto':'Other';}
+function locationGroup(j){if(/^remote/i.test(j.mode||'')||/^remote/i.test(j.location||''))return 'Remote';if(/markham/i.test(j.location||''))return 'Markham';if(/ajax/i.test(j.location||''))return 'Ajax';return /toronto|north york|etobicoke|scarborough/i.test(j.location||'')?'Toronto':'Other';}
 function badge(value){const style=({'Start here':'start','Next':'next','Selective':'selective','Verify first':'verify','Deprioritize':'gap','Archive':'archive','Added':'next','Already recorded':'archive','Unconfirmed':'verify','Outside requested area':'gap','Speculative, no vacancy':'archive'})[value]||'archive';return `<span class="badge ${style}">${esc(value||'Earlier record')}</span>`;}
 function toast(message,undo=null){
  $('toast-message').textContent=message;undoAction=undo;$('undo').hidden=!undo;
@@ -27,9 +29,10 @@ function save(next){
  try{records=T.persist(localStorage,next);return true;}catch{toast('Couldn’t save this change in your browser. Your previous ticks are unchanged.');return false;}
 }
 function resetFilters(){for(const key of ['query','lane','location','priority','cohort'])state[key]='';state.sort=state.view==='applied'?'recent':'number';$('search').value='';for(const key of ['lane','location','priority','cohort','sort'])$(key).value=state[key];}
-function setView(view){state.view=view;resetFilters();render();}
+function setView(view){state.view=view;resetFilters();const url=new URL(window.location.href);url.searchParams.set('view',view);window.history.replaceState(null,'',url);render();}
 function baseRows(){
  if(state.view==='pending')return pending();
+ if(state.view==='sept17')return all.filter(j=>latestUIDs.has(j.uid)&&!applied(j));
  if(state.view==='imports')return (D.imports||[]).filter(j=>!applied(j));
  if(state.view==='applied')return all.filter(applied);
  if(state.view==='history')return D.history;
@@ -59,11 +62,11 @@ function checkControl(j,detail=false){
  const checked=applied(j),label=checked?'Applied':'Mark applied';
  return `<label class="apply-check${checked?' checked':''}"><input type="checkbox" data-applied="${j.uid}" ${checked?'checked':''} aria-label="${label}: ${esc(j.employer)}, ${esc(j.title)}"><span>${detail?label:'Applied'}</span></label>`;
 }
-function docLinks(j){return j.packet?`<div class="doc-links"><a href="${esc(j.resume_path)}" target="_blank" rel="noopener">Resume</a><a href="${esc(j.letter_path)}" target="_blank" rel="noopener">Cover letter</a>${j.application_combined_path?`<a href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined PDF</a>`:''}</div>`:'<span class="metadata">Historical record; no current pack</span>';}
+function docLinks(j){return j.packet?`<div class="doc-links"><a href="${esc(j.resume_path)}" target="_blank" rel="noopener">Resume</a><a href="${esc(j.letter_path)}" target="_blank" rel="noopener">Cover letter</a>${j.packet_zip_path?`<a href="${esc(j.packet_zip_path)}" download>Download pair</a>`:''}${j.application_combined_path?`<a href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined PDF</a>`:''}</div>`:'<span class="metadata">Historical record; no current pack</span>';}
 function renderJobs(rows){
  if(!rows.length){
   const noFilters=!['query','lane','location','priority','cohort'].some(k=>state[k]);
-  const done=noFilters&&['pending','imports'].includes(state.view);
+  const done=noFilters&&['pending','imports','sept17'].includes(state.view);
   $('results').innerHTML=`<div class="empty"><h3>${done?'All done in this list.':state.view==='applied'&&noFilters?'Your applications will appear here.':'No matching roles.'}</h3><p>${done?'Your ticked jobs are in Applied.':state.view==='applied'&&noFilters?'Tick a job after you submit it.':'Try another keyword or clear the filters.'}</p>${done?'<button class="button" data-view="applied">Go to Applied</button>':''}</div>`;return;
  }
  $('results').innerHTML=`<div class="job-list">${rows.map(j=>{
@@ -84,13 +87,14 @@ function renderAudit(rows){
  }).join('')}</div>`;
 }
 function refreshStats(){
- const counts={pending:pending().length,imports:(D.imports||[]).filter(j=>!applied(j)).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:D.audit.length};
+ const counts={pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&!applied(j)).length,imports:(D.imports||[]).filter(j=>!applied(j)).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:D.audit.length};
  for(const [id,n] of Object.entries(counts))$('nav-'+id).textContent=n;
- $('stats').innerHTML=[['To apply',counts.pending,'Documents ready','pending'],['Applied',counts.applied,'Your saved and reported applications','applied'],['Claude additions',(D.imports||[]).length,'Folders 141–156','imports']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
+ $('stats').innerHTML=[['To apply',counts.pending,'Documents ready','pending'],['Applied',counts.applied,'Your saved and reported applications','applied'],['17 September',latestUIDs.size,'5 new roles · 3 refreshed document pairs','sept17']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
 }
 function render(){
  const titles={
   pending:['To apply','Open the documents and application link. Tick the box once you have submitted.'],
+  sept17:['17 September applications','Eight tailored pairs: five added roles and three refreshed records. Read the pay and eligibility notes before applying. Ticked roles move to Applied.'],
   imports:['Claude additions','16 new document pairs, after duplicate and location checks. Ticked roles move to Applied. Most are substantial stretches; read the gaps first.'],
   applied:['Applied','Your ticked jobs and the earlier batch you reported completed. Untick a job to remove it from this section.'],
   history:['Previous work','All 239 earlier records, with availability checks and links to the 79 recovered packs. Check an existing application before submitting again.'],
@@ -109,8 +113,8 @@ function openDetail(uid){
  const j=byUID.get(uid);if(!j)return;activeUID=uid;const url=safeURL(j.application_url||j.url),source=safeURL(j.url);
  $('detail-content').innerHTML=`<header class="detail-top"><button class="close" id="close-detail" aria-label="Close role details">×</button><h2 id="detail-title">${esc(j.title)}</h2><p>${esc(j.id||j.prior_id)} · ${esc(j.employer)}</p><p>${esc(j.location||'Location not recorded')} · ${esc(j.mode||'')}</p><p>${esc(j.pay||'Pay not stated')}${j.employment?' · '+esc(j.employment):''}</p>${j.deadline?`<p><strong>Deadline: ${esc(T.dateLabel(j.deadline))}</strong></p>`:''}</header>
   <div class="detail-check">${checkControl(j,true)}<span>${applied(j)?esc(T.appliedLabel(j,records)):'Tick after submitting. Date and time save automatically.'}</span></div>
-  <div class="detail-actions">${j.packet?`<a class="button" href="${esc(j.resume_path)}" target="_blank" rel="noopener">Open resume</a><a class="button" href="${esc(j.letter_path)}" target="_blank" rel="noopener">Open cover letter</a>`:''}${j.application_combined_path?`<a class="button" href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined application PDF</a>`:''}${j.academic_cv_path?`<a class="button" href="${esc(j.academic_cv_path)}" target="_blank" rel="noopener">Academic CV</a>`:''}${url?`<a class="button primary" href="${url}" target="_blank" rel="noopener noreferrer">Open application ↗</a>`:''}</div>
-  <div class="detail-body">${fact('Fit and main gap',j.gap,'detail-note')}${fact('Central work',j.duties)}${fact('Required experience',j.requirements)}${fact('Preferred experience',j.assets)}${fact('Evidence in your documents',j.evidence)}${fact('Application instructions',[j.form_note,j.application_note,j.missing_attachment].filter(Boolean).join(' '))}${fact('Availability',[j.source_status,j.status_reason].filter(Boolean).join('. '))}${fact('Earlier record',[j.prior_id,j.completion_note].filter(Boolean).join(' · '))}${j.event?fact('Timing',j.event.text):''}<section class="detail-section"><h3>Source and check</h3><p>${esc(j.source_type||'Earlier record')} · ${esc(T.dateLabel(j.checked||j.checked_date))}${j.requisition?' · Requisition '+esc(j.requisition):''}</p>${source?`<a href="${source}" target="_blank" rel="noopener noreferrer">Open source advert ↗</a>`:''}${j.notes_path?`<p><a href="${esc(j.notes_path)}" target="_blank" rel="noopener">Read private preparation notes</a></p>`:''}</section></div>`;
+  <div class="detail-actions">${j.packet?`<a class="button" href="${esc(j.resume_path)}" target="_blank" rel="noopener">Open resume</a><a class="button" href="${esc(j.letter_path)}" target="_blank" rel="noopener">Open cover letter</a>`:''}${j.packet_zip_path?`<a class="button" href="${esc(j.packet_zip_path)}" download>Download pair</a>`:''}${j.application_combined_path?`<a class="button" href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined application PDF</a>`:''}${j.academic_cv_path?`<a class="button" href="${esc(j.academic_cv_path)}" target="_blank" rel="noopener">Academic CV</a>`:''}${url?`<a class="button primary" href="${url}" target="_blank" rel="noopener noreferrer">Open application ↗</a>`:''}</div>
+  <div class="detail-body">${fact('Fit and main gap',j.gap,'detail-note')}${fact('Central work',j.duties)}${fact('Required experience',j.requirements)}${fact('Preferred experience',j.assets)}${fact('Evidence in your documents',j.evidence)}${fact('TEER assessment',j.teer_note)}${fact('Application instructions',[j.form_note,j.application_note,j.missing_attachment].filter(Boolean).join(' '))}${fact('Availability',[j.source_status,j.status_reason].filter(Boolean).join('. '))}${fact('Earlier record',[j.prior_id,j.completion_note].filter(Boolean).join(' · '))}${j.event?fact('Timing',j.event.text):''}<section class="detail-section"><h3>Source and check</h3><p>${esc(j.source_type||'Earlier record')} · ${esc(T.dateLabel(j.checked||j.checked_date))}${j.requisition?' · Requisition '+esc(j.requisition):''}</p>${source?`<a href="${source}" target="_blank" rel="noopener noreferrer">Open source advert ↗</a>`:''}${j.notes_path?`<p><a href="${esc(j.notes_path)}" target="_blank" rel="noopener">Read private preparation notes</a></p>`:''}</section></div>`;
  $('close-detail').addEventListener('click',()=>$('detail').close());
  if(!$('detail').open){$('detail').showModal();$('detail').scrollTop=0;}
 }

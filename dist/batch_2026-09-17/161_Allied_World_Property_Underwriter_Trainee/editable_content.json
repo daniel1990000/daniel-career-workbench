@@ -1,0 +1,89 @@
+{
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Markham, ON",
+    "email": "danielspurr60@gmail.com",
+    "phone": "(437) 432-1860",
+    "website": "sciencedaniel.ca"
+  },
+  "education": {
+    "ba": {
+      "org": "University of Greenwich",
+      "date": "2023",
+      "role": "BA (Hons) Marketing Management | 2:1",
+      "detail": "Exchange study at Hochschule München, Germany."
+    },
+    "msc": {
+      "org": "King's College London",
+      "date": "Award Jan 2025",
+      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
+      "detail": "Coursework and dissertation completed in 2024."
+    }
+  },
+  "resume": {
+    "label": "Climate Science & Risk Research Graduate",
+    "summary": "MSc graduate with academic training in climate science, GIS and research methods. Reviews scientific information for factual accuracy and data consistency at Outlier. Seeking property underwriting training that uses evidence assessment, careful documentation and quantitative research skills.",
+    "experience": [
+      {
+        "org": "Outlier.AI",
+        "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+        "date": "Nov 2024 - present",
+        "bullets": [
+          "Check earth-science and policy-related AI content against source evidence and project criteria.",
+          "Review numerical statements for consistency and document unsupported claims or data errors.",
+          "Explain findings to project leads across assignments with different specifications."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "org": "Climate-attitude survey analysis",
+        "role": "MSc coursework | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Used IBM SPSS for demographic summaries, cross-tabulations and Pearson chi-square tests.",
+          "Assessed survey methodology and documented limits in interpreting the results."
+        ]
+      },
+      {
+        "org": "Satellite imagery and GIS",
+        "role": "Academic project | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Compared Sentinel-2 imagery for vegetation change using Google Earth Engine, with map output in QGIS."
+        ]
+      },
+      {
+        "org": "Blue Belt governance in St Helena",
+        "role": "MSc dissertation | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Combined stakeholder interviews and policy-document analysis in a 9,850-word governance study."
+        ]
+      }
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ],
+    "skills": [
+      [
+        "Analysis",
+        "Source and numerical consistency checks; research documentation; SPSS survey analysis (academic)."
+      ],
+      [
+        "Tools",
+        "Excel, Word and PowerPoint; NVivo, QGIS and Google Earth Engine (academic/project use)."
+      ]
+    ]
+  },
+  "cover_letter": {
+    "greeting": "Hi Allied World team,",
+    "paragraphs": [
+      "I'm applying for the Underwriter Trainee role in North American Property. I completed an MSc in Climate Change: Environment, Science & Policy at King's College London and now review scientific information at Outlier.",
+      "My review work involves checking source evidence and numerical consistency, documenting discrepancies and explaining findings to project leads. During my MSc, I used SPSS to analyse survey data and completed GIS and satellite-imagery projects. I also wrote a 9,850-word dissertation using stakeholder interviews and policy documents. Across that work, I had to distinguish a supported conclusion from an assumption.",
+      "I want to bring that approach to learning property underwriting: reviewing submissions, checking information for pricing and catastrophe models, and keeping account records accurate under the team's technical direction. I have a Marketing Management BA as well as the MSc and am based in Markham, within the GTA."
+    ],
+    "closing": "Thanks for your time,"
+  }
+}
