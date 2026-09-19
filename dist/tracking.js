@@ -27,7 +27,7 @@
   function record(job,records){return {stage:job.initial_stage||'Previously found',...(job.initial_record||{}),...(records[job.uid]||{})};}
   function isApplied(job,records){
     const r=record(job,records);
-    if(r.status==='closed')return false;
+    if(r.status==='closed'||r.status==='done')return false;
     if(typeof r.applied==='boolean')return r.applied;
     return validDay(r.submitted_date)||APPLIED_STAGES.has(r.stage);
   }
@@ -53,6 +53,17 @@
     return {...records,[job.uid]:r};
   }
   function isClosed(job,records){return record(job,records).status==='closed';}
+  function isDone(job,records){
+    if(isApplied(job,records)||isClosed(job,records))return false;
+    const r=records[job.uid]||{};
+    if(r.status==='done')return true;
+    if(r.status==='pending'&&validTime(r.updated_at)&&validTime(job.done_marked_at)&&Date.parse(r.updated_at)>=Date.parse(job.done_marked_at))return false;
+    return !!job.done_marked_at;
+  }
+  function withDone(records,job,done,now=new Date()){
+    if(typeof done!=='boolean'||!validUID(job.uid))throw Error('Invalid status update.');
+    return {...records,[job.uid]:{...(records[job.uid]||{}),status:done?'done':'pending',applied:false,closed_at:null,updated_at:now.toISOString()}};
+  }
   function withClosed(records,job,closed,now=new Date()){
     if(typeof closed!=='boolean'||!validUID(job.uid))throw Error('Invalid status update.');
     const stamp=now.toISOString();
@@ -73,7 +84,7 @@
       if(clean.applied_at&&!validTime(clean.applied_at))delete clean.applied_at;
       if(clean.updated_at&&!validTime(clean.updated_at))delete clean.updated_at;
       if(clean.closed_at&&!validTime(clean.closed_at))delete clean.closed_at;
-      if(clean.status&&!['applied','pending','closed'].includes(clean.status))delete clean.status;
+      if(clean.status&&!['applied','pending','closed','done'].includes(clean.status))delete clean.status;
       if(!Object.keys(clean).length)continue;
       const local=records[uid]||{};
       if(validTime(local.updated_at)&&(!validTime(clean.updated_at)||Date.parse(local.updated_at)>Date.parse(clean.updated_at))){kept++;continue;}
@@ -82,10 +93,10 @@
         clean.applied_at='';clean.applied_timezone='';
       }
       if(!clean.status && (typeof clean.applied==='boolean'||clean.stage||clean.submitted_date)){clean.status=(typeof clean.applied==='boolean'?clean.applied:validDay(clean.submitted_date)||APPLIED_STAGES.has(clean.stage))?'applied':'pending';clean.closed_at=null;}
-      if(clean.status==='closed')clean.applied=false;
+      if(clean.status==='closed'||clean.status==='done')clean.applied=false;
       next[uid]={...local,...clean};imported++;
     }
     return {records:next,imported,kept};
   }
-  return {KEY,TIMEZONE,parseRecords,record,isApplied,isClosed,withClosed,validDay,validTime,dateLabel,timeLabel,appliedLabel,appliedOrder,withApplied,persist,mergeBackup};
+  return {KEY,TIMEZONE,parseRecords,record,isApplied,isClosed,isDone,withDone,withClosed,validDay,validTime,dateLabel,timeLabel,appliedLabel,appliedOrder,withApplied,persist,mergeBackup};
 });

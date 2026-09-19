@@ -1,10 +1,10 @@
 # Weekend applications: 19 September 2026
 
-15 new roles with numbered resume and cover-letter pairs. No SDR or cold-calling roles.
+25 numbered application pairs: the original 15 plus 10 further roles. All 25 cover letters are now brief, around 100-150 words.
 
-Availability: individual adverts were readable and displayed an Apply entry point on 19 September. DoctorCare also had an employer application form visible. Other application forms remain unverified. Check before investing time in long answers.
+Individual adverts were read on 19 September. The existence of a readable advert does not confirm every later application screen. Email instructions are provided where specified. No applications have been sent.
 
-Scores rank documented fit, not hiring probability. Lower-ranked roles contain material experience gaps. No PR eligibility is promised. Hourly annual equivalents are comparison figures; actual pay depends on paid hours and contract duration.
+The score is documented fit, not a percentage chance of being hired. Start with the higher scores and read the gaps. No TEER or PR outcome is assumed.
 
 | Folder | Employer | Role | Score | Source |
 |---|---|---|---|---|
@@ -23,6 +23,19 @@ Scores rank documented fit, not hiring probability. Lower-ranked roles contain m
 | 174 | RBC | Operations Associate | 64 | [Advert](https://ca.linkedin.com/jobs/view/operations-associate-at-rbc-4469266762) |
 | 175 | Public Health Ontario | Program Coordinator, Antimicrobial Resistance | 58 | [Advert](https://ca.linkedin.com/jobs/view/program-coordinator-at-public-health-ontario-4465150798) |
 | 176 | Edelman | Marketing Analyst | 60 | [Advert](https://ca.linkedin.com/jobs/view/marketing-analyst-at-edelman-4446814279) |
+| 177 | Equal Routes | Researcher (Contract) | 82 | [Advert](https://www.goodwork.ca/jobs/sustainability-research-jobs-maritime-shipping-oceans-and-marine-biodiversity-76707) |
+| 178 | Sentrex Health Solutions | Program Coordinator - West Coast (Remote) | 79 | [Advert](https://www.jobs.ca/sentrex-health-solutions/jobs/program-coordinator-west-coast-remote-remote-canada-1b25f9d11150) |
+| 179 | St. Michael's Hospital / Unity Health Toronto | Research Assistant II, MAP UpstreamLab | 77 | [Advert](https://ca.linkedin.com/jobs/view/research-assistant-ii-map-upstreamlab-at-st-michael-s-hospital-4463522209) |
+| 180 | Bayshore HealthCare | Client Service Coordinator | 84 | [Advert](https://ca.linkedin.com/jobs/view/client-service-coordinator-at-bayshore-healthcare-4463497763) |
+| 181 | telMAX Inc. | Construction Program Coordinator | 72 | [Advert](https://ca.linkedin.com/jobs/view/construction-program-coordinator-at-telmax-inc-4452707368) |
+| 182 | 1Click Energy Solutions | Operations Administrator | 74 | [Advert](https://ca.linkedin.com/jobs/view/operations-administrator-at-1click-energy-solutions-4467275632) |
+| 183 | Scene+ | Coordinator, Marketing Communications | 72 | [Advert](https://ca.linkedin.com/jobs/view/coordinator-marketing-communications-at-scene%2B-4465594074) |
+| 184 | Canadian Centre for Food & Ecology | Project Coordinator | 64 | [Advert](https://www.goodwork.ca/jobs/program-manager-and-coordinator-jobs-local-food-and-food-security-programs-76717) |
+| 185 | Canadian Cancer Society | Communications Coordinator | 62 | [Advert](https://www.jobs.ca/canadian-cancer-society/jobs/communications-coordinator-ottawa-on-e97b28ab8a2e) |
+| 186 | Property.ca Inc. Brokerage | Operations Coordinator | 64 | [Advert](https://ca.linkedin.com/jobs/view/operations-co-ordinator-at-property-ca-inc-brokerage-4451901805) |
 
-Upload only the two PDFs. Private notes and editable JSON are for your preparation.
-Your old application records are preserved. A Closed action corrects a false Applied tick without deleting earlier timestamps from backups.
+Folders 177-186 are the 10 further additions. Folders 162-176 preserve the original 15; their letters were shortened.
+For Equal Routes, upload/email the combined CV-and-letter PDF and attach your dissertation research sample separately.
+Canadian Cancer Society also requests salary expectations. Supply your own in the application; none has been guessed.
+Upload only employer-facing PDFs. Private notes and editable JSON stay with you.
+Older dashboard roles are Done unless already marked Applied or Closed. Done is not evidence of submission.
