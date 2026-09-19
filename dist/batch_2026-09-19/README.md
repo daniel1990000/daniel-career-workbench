@@ -1,8 +1,8 @@
 # Weekend applications: 19 September 2026
 
-48 numbered application pairs. Folders 195-209 are the 15 additions from the wider search; the previous 33 pairs are preserved.
+58 numbered application pairs. Folders 210-219 are the 10 extra additions; the previous 48 pairs are preserved.
 
-Individual adverts were readable with application entry points on 19 September. Initial forms were checked where readable; later screens remain unverified. No applications have been submitted. eDecree omits detailed duties and pay; verify these. APF needs your reference details before the combined application is complete.
+Individual adverts were readable with application entry points on 19 September. Initial forms were checked where readable; later screens remain unverified. No applications have been submitted. ZS requires actual academic transcripts. Galderma internship eligibility must be confirmed. eDecree omits detailed duties and pay; verify these. APF needs your reference details before the combined application is complete.
 
 Scores represent documented fit, not hiring probabilities. Read the experience gaps.
 
@@ -56,6 +56,16 @@ Scores represent documented fit, not hiring probabilities. Read the experience g
 | 207 | CDI College | Administrative Assistant | 69 | [Advert](https://ca.linkedin.com/jobs/view/administrative-assistant-at-cdi-college-4467234318) |
 | 208 | FedEx Canada | Ops Agent Admin | 67 | [Advert](https://ca.linkedin.com/jobs/view/ops-agent-admin-at-fedex-canada-4467241281) |
 | 209 | Honda Canada | Analyst, Sales Operations & Marketing - Power Sports & Power Equipment | 65 | [Advert](https://ca.linkedin.com/jobs/view/analyst-sales-operations-marketing-power-sports-power-equipment-at-honda-canada-inc-4469261904) |
+| 210 | Second Harvest | Partner Relations Coordinator (Toronto) | 84 | [Advert](https://ca.linkedin.com/jobs/view/partner-relations-coordinator-toronto-at-second-harvest-4460355667) |
+| 211 | Cella | Project Coordinator | 84 | [Advert](https://ca.linkedin.com/jobs/view/project-coordinator-at-cella-4467119248) |
+| 212 | ZS | Strategy Insights & Planning Associate | 82 | [Advert](https://ca.linkedin.com/jobs/view/strategy-insights-planning-associate-at-zs-4458917761) |
+| 213 | EcoOnline | Onboarding Consultant - NAM | 77 | [Advert](https://ca.linkedin.com/jobs/view/onboarding-consultant-nam-at-ecoonline-4465768696) |
+| 214 | Galderma | GAIN Customer Education Intern (Sep 26 - Mar 27) | 73 | [Advert](https://ca.indeed.com/viewjob?jk=18c8f6c1d26ba4f7) |
+| 215 | MLSE | Coordinator, Integrated Fan Development | 71 | [Advert](https://ca.linkedin.com/jobs/view/coordinator-integrated-fan-development-at-mlse-maple-leaf-sports-entertainment-partnership-4468694673) |
+| 216 | St. Joseph’s Health Centre / Unity Health Toronto | Research Assistant II, Department of Psychiatry | 70 | [Advert](https://ca.linkedin.com/jobs/view/research-assistant-ii-department-of-psychiatry-at-st-joseph-s-health-centre-toronto-4464803484) |
+| 217 | Ascend Fundraising Solutions | Program Specialist | 70 | [Advert](https://ca.linkedin.com/jobs/view/program-specialist-at-ascend-fs-4466571417) |
+| 218 | Collabera | Project Coordinator (Transformation) | 66 | [Advert](https://ca.linkedin.com/jobs/view/project-coordinator-transformation-at-collabera-4468050524) |
+| 219 | Stalwart Insurance Group | Generalist | 67 | [Advert](https://ca.linkedin.com/jobs/view/generalist-at-stalwart-insurance-group-4437302575) |
 
 Urgent: FedEx lists 21 September at 9 a.m. (zone unspecified); aim for Sunday. APF requires availability by 21 September and closes that day at 11:59 p.m. Pacific. APF: merge the cover, CV, portfolio link and TWO ACTUAL REFERENCES into one PDF before submission. Its preparation-only combined file is incomplete without references. Drug Intelligence requires a separate assessment; see role notes.
 
