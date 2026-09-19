@@ -53,7 +53,7 @@ function filteredRows(){
   if(!review&&state.lane&&j.lane!==state.lane)return false;
   if(!review&&state.location&&locationGroup(j)!==state.location)return false;
   if(!review&&state.priority&&j.priority!==state.priority)return false;
-  if(!review&&state.cohort&&cohort(j)!==state.cohort)return false;
+  if(!review&&state.cohort&&(state.cohort==='latest8'?!j.latest_search:cohort(j)!==state.cohort))return false;
   const hay=[j.employer,j.title,j.location,j.lane,j.requirements,j.duties,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.ref,j.claude_ref,j.decision,j.existing_record,j.packet_number,j.cohort].filter(Boolean).join(' ').toLowerCase();
   return !state.query||hay.includes(state.query.toLowerCase());
  }).sort((a,b)=>{
@@ -104,7 +104,7 @@ function refreshStats(){
 }
 function render(){
  const titles={
-  weekend:['This weekend','25 adverts: the original 15 plus 10 further additions, checked 19 September. Highest fit first. Open the requirements before applying; use Closed for unavailable adverts.'],
+  weekend:['This weekend','33 adverts: your previous 25 plus eight new additions, checked 19 September. Use the Newest 8 batch filter for this search. Highest fit first. Open the requirements before applying; use Closed for unavailable adverts.'],
   done:['Done','Earlier roles cleared at your request, including jobs you skipped or decided against. No application date has been invented. Reopen a role if you want to revisit it.'],
   closed:['Closed','Unavailable adverts you marked. Reopen returns a role to To apply. Earlier application timestamps remain in your backup.'],
   skipped:['Sales roles set aside','Earlier sales and prospecting roles, kept out of To apply. Your application ticks remain intact.'],

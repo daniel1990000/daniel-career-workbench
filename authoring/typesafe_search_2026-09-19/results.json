@@ -1,0 +1,2754 @@
+[
+  {
+    "id": "aceinnovation",
+    "url": "https://ca.linkedin.com/jobs/view/innovation-coordinator-at-ace-beverage-group-4464666598",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2195,
+      "output_tokens": 311
+    },
+    "seconds": 7.65,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "elsewhere": 0.01,
+          "toronto_markham": 0.98,
+          "remote_canada": 0.0,
+          "unclear": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.98,
+        "probabilities": {
+          "incidental": 0.01,
+          "heavy": 0.0,
+          "unclear": 0.0,
+          "none": 0.99
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 1.0,
+          "two_three": 0.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.56,
+        "probabilities": {
+          "sector": 0.35,
+          "general": 0.65,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "technical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "altus",
+    "url": "https://ca.linkedin.com/jobs/view/market-analyst-toronto-at-altus-group-4465581381",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2556,
+      "output_tokens": 310
+    },
+    "seconds": 7.659,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.83,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.88,
+          "unclear": 0.12,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 0.0,
+          "preferred": 0.0,
+          "required": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.95,
+        "probabilities": {
+          "incidental": 0.03,
+          "unclear": 0.0,
+          "heavy": 0.0,
+          "none": 0.97
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "unspecified": 0.99,
+          "two_three": 0.0,
+          "four_plus": 0.0,
+          "zero_one": 0.01
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.97,
+        "probabilities": {
+          "clinical": 0.0,
+          "technical": 0.0,
+          "unclear": 0.0,
+          "sector": 0.03,
+          "general": 0.97
+        }
+      }
+    }
+  },
+  {
+    "id": "asus",
+    "url": "https://ca.linkedin.com/jobs/view/marketplace-operations-coordinator-at-asus-4466882040",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2236,
+      "output_tokens": 311
+    },
+    "seconds": 7.721,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 1.0,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "toronto_markham": 1.0,
+          "remote_canada": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.35,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.48,
+          "unclear": 0.0,
+          "none": 0.52
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "four_plus": 0.0,
+          "zero_one": 1.0,
+          "two_three": 0.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.79,
+        "probabilities": {
+          "clinical": 0.0,
+          "technical": 0.0,
+          "sector": 0.83,
+          "unclear": 0.0,
+          "general": 0.17
+        }
+      }
+    }
+  },
+  {
+    "id": "bgis_facility",
+    "url": "https://ca.linkedin.com/jobs/view/facility-coordinator-at-bgis-4462900094",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 1896,
+      "output_tokens": 311
+    },
+    "seconds": 5.279,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.71,
+        "probabilities": {
+          "unclear": 0.21,
+          "toronto_markham": 0.78,
+          "elsewhere": 0.01,
+          "remote_canada": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.84,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.12,
+          "unclear": 0.0,
+          "none": 0.88
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.97,
+        "probabilities": {
+          "unspecified": 0.01,
+          "two_three": 0.02,
+          "zero_one": 0.97,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.8,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.15,
+          "unclear": 0.0,
+          "sector": 0.85,
+          "clinical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "bmo_research",
+    "url": "https://ca.linkedin.com/jobs/view/research-coordinator-global-markets-at-bmo-capital-markets-4468650514",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2727,
+      "output_tokens": 313
+    },
+    "seconds": 5.448,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.94,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "remote_canada": 0.0,
+          "unclear": 0.04,
+          "toronto_markham": 0.96
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "incidental",
+        "confidence": 0.72,
+        "probabilities": {
+          "unclear": 0.0,
+          "incidental": 0.79,
+          "none": 0.21,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "two_three",
+        "confidence": 0.99,
+        "probabilities": {
+          "four_plus": 0.0,
+          "zero_one": 0.0,
+          "two_three": 1.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.83,
+        "probabilities": {
+          "unclear": 0.01,
+          "general": 0.87,
+          "technical": 0.02,
+          "clinical": 0.0,
+          "sector": 0.1
+        }
+      }
+    }
+  },
+  {
+    "id": "camh_new",
+    "url": "https://ca.linkedin.com/jobs/view/research-analyst-institute-for-mental-health-policy-research-at-camh-4467106838",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2583,
+      "output_tokens": 311
+    },
+    "seconds": 5.379,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "toronto_markham": 0.99,
+          "unclear": 0.0,
+          "remote_canada": 0.0,
+          "elsewhere": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "none": 1.0,
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "two_three": 0.0,
+          "unspecified": 0.0,
+          "zero_one": 1.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.38,
+        "probabilities": {
+          "unclear": 0.0,
+          "clinical": 0.06,
+          "sector": 0.51,
+          "technical": 0.0,
+          "general": 0.43
+        }
+      }
+    }
+  },
+  {
+    "id": "canadalife",
+    "url": "https://ca.linkedin.com/jobs/view/experience-research-analyst-at-canada-life-4463571157",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2568,
+      "output_tokens": 309
+    },
+    "seconds": 7.419,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "toronto_markham": 0.98,
+          "elsewhere": 0.01,
+          "unclear": 0.01,
+          "remote_canada": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "required": 0.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "preferred",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 0.0,
+          "preferred": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "none": 1.0,
+          "incidental": 0.0,
+          "unclear": 0.0,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.98,
+        "probabilities": {
+          "two_three": 0.01,
+          "zero_one": 0.98,
+          "four_plus": 0.0,
+          "unspecified": 0.01
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.52,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.62,
+          "unclear": 0.0,
+          "clinical": 0.0,
+          "sector": 0.38
+        }
+      }
+    }
+  },
+  {
+    "id": "cdsonter",
+    "url": "https://ca.linkedin.com/jobs/view/specialist-sustainability-services-at-cd-sonter-ltd-4466857610",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2032,
+      "output_tokens": 309
+    },
+    "seconds": 7.322,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.69,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "remote_canada": 0.13,
+          "toronto_markham": 0.77,
+          "unclear": 0.1
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "required",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 1.0,
+          "not_stated": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "none": 1.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 1.0,
+          "two_three": 0.0,
+          "unspecified": 0.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.95,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.04,
+          "sector": 0.96,
+          "clinical": 0.0,
+          "unclear": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "ci_policy",
+    "url": "https://ca.linkedin.com/jobs/view/policy-service-coordinator-at-ci-financial-4466522927",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2317,
+      "output_tokens": 311
+    },
+    "seconds": 7.164,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.96,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.97,
+          "elsewhere": 0.01,
+          "unclear": 0.02
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "incidental": 0.01,
+          "heavy": 0.0,
+          "none": 0.99,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 1.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0,
+          "two_three": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.79,
+        "probabilities": {
+          "general": 0.83,
+          "technical": 0.0,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "sector": 0.17
+        }
+      }
+    }
+  },
+  {
+    "id": "gracorp",
+    "url": "https://ca.linkedin.com/jobs/view/research-analyst-gracorp-at-graham-4462091000",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2048,
+      "output_tokens": 309
+    },
+    "seconds": 5.845,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "unclear",
+        "confidence": 0.53,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.35,
+          "unclear": 0.64,
+          "elsewhere": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "unclear": 0.0,
+          "none": 0.99,
+          "heavy": 0.0,
+          "incidental": 0.01
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.74,
+        "probabilities": {
+          "unspecified": 0.19,
+          "four_plus": 0.0,
+          "zero_one": 0.81,
+          "two_three": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.99,
+        "probabilities": {
+          "general": 0.99,
+          "sector": 0.01,
+          "unclear": 0.0,
+          "clinical": 0.0,
+          "technical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "manulife",
+    "url": "https://ca.linkedin.com/jobs/view/operations-vendor-coordinator-print-post-at-manulife-4466878816",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2401,
+      "output_tokens": 312
+    },
+    "seconds": 5.866,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.95,
+        "probabilities": {
+          "toronto_markham": 0.97,
+          "unclear": 0.03,
+          "remote_canada": 0.0,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "heavy": 0.0,
+          "none": 1.0,
+          "unclear": 0.0,
+          "incidental": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "two_three": 0.0,
+          "zero_one": 0.0,
+          "unspecified": 1.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "technical",
+        "confidence": 0.55,
+        "probabilities": {
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "technical": 0.65,
+          "general": 0.21,
+          "sector": 0.14
+        }
+      }
+    }
+  },
+  {
+    "id": "omnicom",
+    "url": "https://ca.linkedin.com/jobs/view/research-analyst-media-at-omnicom-media-4459050448",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 1972,
+      "output_tokens": 311
+    },
+    "seconds": 5.885,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.87,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "toronto_markham": 0.9,
+          "remote_canada": 0.0,
+          "unclear": 0.1
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "required": 0.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "required": 0.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "none": 0.99,
+          "incidental": 0.01,
+          "heavy": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "two_three": 0.0,
+          "zero_one": 1.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.85,
+        "probabilities": {
+          "sector": 0.12,
+          "general": 0.88,
+          "technical": 0.0,
+          "clinical": 0.0,
+          "unclear": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "scotia_case",
+    "url": "https://ca.linkedin.com/jobs/view/insurance-case-coordinator-at-scotiabank-4444600435",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2138,
+      "output_tokens": 311
+    },
+    "seconds": 6.083,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.97,
+        "probabilities": {
+          "toronto_markham": 0.98,
+          "unclear": 0.02,
+          "remote_canada": 0.0,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.61,
+        "probabilities": {
+          "none": 0.71,
+          "heavy": 0.0,
+          "unclear": 0.0,
+          "incidental": 0.29
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "two_three",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 0.0,
+          "unspecified": 0.0,
+          "two_three": 1.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.98,
+        "probabilities": {
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "sector": 0.99,
+          "technical": 0.0,
+          "general": 0.01
+        }
+      }
+    }
+  },
+  {
+    "id": "sunnybrook18754",
+    "url": "https://ca.linkedin.com/jobs/view/research-assistant-sri-evaluative-clinical-sciences-casual-2026-18754-2026-18754-at-sunnybrook-4465560986",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 1750,
+      "output_tokens": 312
+    },
+    "seconds": 5.88,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.99,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "unclear": 0.0,
+          "toronto_markham": 1.0,
+          "remote_canada": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "unclear": 0.0,
+          "none": 1.0,
+          "incidental": 0.0,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.98,
+        "probabilities": {
+          "unspecified": 0.99,
+          "zero_one": 0.01,
+          "four_plus": 0.0,
+          "two_three": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 0.99,
+        "probabilities": {
+          "required": 0.01,
+          "not_required": 0.99
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "clinical",
+        "confidence": 0.47,
+        "probabilities": {
+          "unclear": 0.0,
+          "technical": 0.01,
+          "general": 0.41,
+          "clinical": 0.58,
+          "sector": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "sunnybrook18762",
+    "url": "https://ca.linkedin.com/jobs/view/research-coordinator-sri-evaluative-clinical-sciences-regular-full-time-2026-18762-2026-18762-at-sunnybrook-4468246542",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2784,
+      "output_tokens": 312
+    },
+    "seconds": 5.857,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "elsewhere": 0.01,
+          "remote_canada": 0.0,
+          "toronto_markham": 0.99,
+          "unclear": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "none": 1.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.98,
+        "probabilities": {
+          "zero_one": 0.02,
+          "two_three": 0.0,
+          "unspecified": 0.98,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.87,
+        "probabilities": {
+          "sector": 0.0,
+          "general": 0.9,
+          "technical": 0.0,
+          "clinical": 0.1,
+          "unclear": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "sunnybrook18777",
+    "url": "https://ca.linkedin.com/jobs/view/research-assistant-sri-physical-sciences-casual-2026-18777-2026-18777-at-sunnybrook-4467904372",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 1756,
+      "output_tokens": 312
+    },
+    "seconds": 6.163,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.99,
+        "probabilities": {
+          "unclear": 0.01,
+          "remote_canada": 0.0,
+          "toronto_markham": 0.99,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "incidental": 0.0,
+          "none": 1.0,
+          "heavy": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.97,
+        "probabilities": {
+          "four_plus": 0.0,
+          "two_three": 0.0,
+          "unspecified": 0.98,
+          "zero_one": 0.02
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 0.98,
+        "probabilities": {
+          "required": 0.01,
+          "not_required": 0.99
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.6,
+        "probabilities": {
+          "general": 0.68,
+          "technical": 0.01,
+          "unclear": 0.0,
+          "clinical": 0.28,
+          "sector": 0.03
+        }
+      }
+    }
+  },
+  {
+    "id": "thornhill",
+    "url": "https://ca.linkedin.com/jobs/view/research-assistant-12-month-temporary-contract-at-thornhill-medical-4467110952",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2084,
+      "output_tokens": 311
+    },
+    "seconds": 6.214,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.99,
+          "unclear": 0.0,
+          "elsewhere": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "unclear": 0.0,
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "none": 1.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.98,
+        "probabilities": {
+          "zero_one": 0.98,
+          "unspecified": 0.02,
+          "two_three": 0.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.94,
+        "probabilities": {
+          "unclear": 0.0,
+          "general": 0.96,
+          "technical": 0.0,
+          "sector": 0.0,
+          "clinical": 0.04
+        }
+      }
+    }
+  },
+  {
+    "id": "zynga",
+    "url": "https://ca.linkedin.com/jobs/view/business-operations-and-contracts-coordinator-at-zynga-4467932492",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 3019,
+      "output_tokens": 311
+    },
+    "seconds": 6.226,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.77,
+        "probabilities": {
+          "unclear": 0.17,
+          "toronto_markham": 0.83,
+          "elsewhere": 0.0,
+          "remote_canada": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.0,
+          "unclear": 0.0,
+          "none": 1.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.99,
+        "probabilities": {
+          "unspecified": 0.0,
+          "two_three": 0.01,
+          "zero_one": 0.99,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.94,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.96,
+          "unclear": 0.0,
+          "sector": 0.04,
+          "clinical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "bgis_service",
+    "url": "https://ca.linkedin.com/jobs/view/service-delivery-coordinator-at-bgis-4465172610",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2291,
+      "output_tokens": 311
+    },
+    "seconds": 10.211,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.76,
+        "probabilities": {
+          "elsewhere": 0.01,
+          "toronto_markham": 0.8099999999999999,
+          "remote_canada": 0.0,
+          "unclear": 0.18
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.95,
+        "probabilities": {
+          "incidental": 0.03,
+          "heavy": 0.0,
+          "none": 0.97,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "four_plus": 0.0,
+          "two_three": 0.0,
+          "unspecified": 0.0,
+          "zero_one": 1.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.73,
+        "probabilities": {
+          "technical": 0.0,
+          "clinical": 0.0,
+          "general": 0.79,
+          "sector": 0.21,
+          "unclear": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "ey_documents",
+    "url": "https://ca.linkedin.com/jobs/view/team-and-intake-coordinator-document-services-at-ey-4467581701",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2960,
+      "output_tokens": 312
+    },
+    "seconds": 10.464,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.92,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.95,
+          "elsewhere": 0.0,
+          "unclear": 0.05
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "preferred": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.73,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.2,
+          "none": 0.8,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "two_three": 0.0,
+          "zero_one": 0.01,
+          "unspecified": 0.99,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.99,
+        "probabilities": {
+          "clinical": 0.0,
+          "sector": 0.01,
+          "general": 0.99,
+          "technical": 0.0,
+          "unclear": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "papas",
+    "url": "https://ca.linkedin.com/jobs/view/supply-chain-commercialization-coordinator-at-papa-s-herb-4467233805",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2308,
+      "output_tokens": 313
+    },
+    "seconds": 10.262,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.99,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 1.0,
+          "unclear": 0.0,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "incidental",
+        "confidence": 0.68,
+        "probabilities": {
+          "none": 0.24,
+          "heavy": 0.0,
+          "incidental": 0.76,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "two_three",
+        "confidence": 1.0,
+        "probabilities": {
+          "two_three": 1.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0,
+          "zero_one": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.95,
+        "probabilities": {
+          "general": 0.96,
+          "technical": 0.0,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "sector": 0.04
+        }
+      }
+    }
+  },
+  {
+    "id": "trane",
+    "url": "https://ca.linkedin.com/jobs/view/service-coordinator-ii-at-trane-technologies-4464129284",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2184,
+      "output_tokens": 311
+    },
+    "seconds": 5.92,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 1.0,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "unclear": 0.0,
+          "remote_canada": 0.0,
+          "toronto_markham": 1.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "required": 0.0,
+          "not_stated": 1.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "none": 1.0,
+          "incidental": 0.0,
+          "unclear": 0.0,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.95,
+        "probabilities": {
+          "unspecified": 0.0,
+          "two_three": 0.04,
+          "four_plus": 0.0,
+          "zero_one": 0.96
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.83,
+        "probabilities": {
+          "clinical": 0.0,
+          "sector": 0.13,
+          "general": 0.86,
+          "unclear": 0.0,
+          "technical": 0.01
+        }
+      }
+    }
+  },
+  {
+    "id": "bss",
+    "url": "https://ca.linkedin.com/jobs/view/junior-school-co-ordinator-at-the-bishop-strachan-school-4467104736",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2435,
+      "output_tokens": 312
+    },
+    "seconds": 8.391,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "elsewhere": 0.01,
+          "toronto_markham": 0.98,
+          "unclear": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "heavy": 0.0,
+          "none": 1.0,
+          "incidental": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "zero_one": 0.01,
+          "unspecified": 0.99,
+          "two_three": 0.0,
+          "four_plus": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.81,
+        "probabilities": {
+          "clinical": 0.0,
+          "technical": 0.0,
+          "unclear": 0.01,
+          "sector": 0.15,
+          "general": 0.84
+        }
+      }
+    }
+  },
+  {
+    "id": "dentsu",
+    "url": "https://ca.linkedin.com/jobs/view/account-coordinator-at-dentsu-4466122777",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2346,
+      "output_tokens": 311
+    },
+    "seconds": 8.28,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.97,
+        "probabilities": {
+          "elsewhere": 0.0,
+          "toronto_markham": 0.98,
+          "remote_canada": 0.0,
+          "unclear": 0.02
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.98,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.02,
+          "unclear": 0.0,
+          "none": 0.98
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.92,
+        "probabilities": {
+          "four_plus": 0.0,
+          "zero_one": 0.94,
+          "two_three": 0.0,
+          "unspecified": 0.06
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.7,
+        "probabilities": {
+          "clinical": 0.0,
+          "technical": 0.0,
+          "sector": 0.23,
+          "unclear": 0.0,
+          "general": 0.77
+        }
+      }
+    }
+  },
+  {
+    "id": "magiccircle",
+    "url": "https://ca.linkedin.com/jobs/view/production-admin-coordinator-at-magic-circle-workshop-4466391317",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2795,
+      "output_tokens": 310
+    },
+    "seconds": 8.139,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.94,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.96,
+          "unclear": 0.04,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "preferred": 0.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "preferred",
+        "confidence": 0.94,
+        "probabilities": {
+          "not_stated": 0.04,
+          "preferred": 0.96,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "none": 1.0,
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "unspecified": 0.99,
+          "four_plus": 0.0,
+          "two_three": 0.0,
+          "zero_one": 0.01
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.83,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.87,
+          "clinical": 0.0,
+          "unclear": 0.03,
+          "sector": 0.1
+        }
+      }
+    }
+  },
+  {
+    "id": "rednucleus",
+    "url": "https://ca.linkedin.com/jobs/view/project-coordinator-medical-communications-at-red-nucleus-4466534906",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2420,
+      "output_tokens": 311
+    },
+    "seconds": 5.675,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.98,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.99,
+          "elsewhere": 0.0,
+          "unclear": 0.01
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "incidental": 0.0,
+          "heavy": 0.0,
+          "none": 1.0,
+          "unclear": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "two_three": 0.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0,
+          "zero_one": 1.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.99,
+        "probabilities": {
+          "technical": 0.0,
+          "unclear": 0.0,
+          "general": 0.99,
+          "clinical": 0.0,
+          "sector": 0.01
+        }
+      }
+    }
+  },
+  {
+    "id": "rvanderson",
+    "url": "https://ca.linkedin.com/jobs/view/administrative-assistant-water-at-r-v-anderson-associates-limited-4460359595",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2580,
+      "output_tokens": 314
+    },
+    "seconds": 5.571,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.94,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.96,
+          "elsewhere": 0.01,
+          "unclear": 0.03
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "incidental",
+        "confidence": 0.45,
+        "probabilities": {
+          "unclear": 0.0,
+          "none": 0.41,
+          "incidental": 0.59,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "unspecified": 0.99,
+          "zero_one": 0.01,
+          "four_plus": 0.0,
+          "two_three": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.99,
+        "probabilities": {
+          "unclear": 0.0,
+          "clinical": 0.0,
+          "general": 1.0,
+          "technical": 0.0,
+          "sector": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "trisura",
+    "url": "https://ca.linkedin.com/jobs/view/operations-assistant-association-affinity-business-at-trisura-4464584482",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2070,
+      "output_tokens": 309
+    },
+    "seconds": 5.418,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.92,
+        "probabilities": {
+          "elsewhere": 0.02,
+          "remote_canada": 0.0,
+          "unclear": 0.04,
+          "toronto_markham": 0.94
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "preferred",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 1.0,
+          "not_stated": 0.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "incidental": 0.01,
+          "unclear": 0.0,
+          "heavy": 0.0,
+          "none": 0.99
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "two_three",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 0.0,
+          "unspecified": 0.0,
+          "four_plus": 0.0,
+          "two_three": 1.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "sector",
+        "confidence": 0.99,
+        "probabilities": {
+          "sector": 0.99,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "general": 0.01,
+          "technical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "fidelity",
+    "url": "https://ca.linkedin.com/jobs/view/administrative-assistant-at-fidelity-canada-4463935364",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 3109,
+      "output_tokens": 311
+    },
+    "seconds": 7.539,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.93,
+        "probabilities": {
+          "toronto_markham": 0.95,
+          "elsewhere": 0.0,
+          "remote_canada": 0.0,
+          "unclear": 0.05
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "heavy": 0.0,
+          "incidental": 0.0,
+          "unclear": 0.0,
+          "none": 1.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 0.99,
+        "probabilities": {
+          "four_plus": 0.0,
+          "zero_one": 0.99,
+          "two_three": 0.01,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_required": 1.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.97,
+        "probabilities": {
+          "clinical": 0.0,
+          "technical": 0.0,
+          "sector": 0.02,
+          "unclear": 0.0,
+          "general": 0.98
+        }
+      }
+    }
+  },
+  {
+    "id": "humber",
+    "url": "https://ca.linkedin.com/jobs/view/program-support-representative-at-humber-river-health-4468018494",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2348,
+      "output_tokens": 311
+    },
+    "seconds": 7.557,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.73,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "unclear": 0.12,
+          "toronto_markham": 0.79,
+          "elsewhere": 0.09
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "required": 0.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_stated": 1.0,
+          "required": 0.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "unclear": 0.0,
+          "heavy": 0.0,
+          "none": 1.0,
+          "incidental": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "two_three",
+        "confidence": 1.0,
+        "probabilities": {
+          "two_three": 1.0,
+          "zero_one": 0.0,
+          "four_plus": 0.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.98,
+        "probabilities": {
+          "unclear": 0.0,
+          "general": 0.98,
+          "sector": 0.02,
+          "clinical": 0.0,
+          "technical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "marsh",
+    "url": "https://ca.linkedin.com/jobs/view/administrative-coordinator-at-marsh-4468368275",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2252,
+      "output_tokens": 311
+    },
+    "seconds": 7.532,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.71,
+        "probabilities": {
+          "toronto_markham": 0.79,
+          "unclear": 0.21,
+          "remote_canada": 0.0,
+          "elsewhere": 0.0
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "required": 0.0,
+          "not_stated": 1.0,
+          "preferred": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 1.0,
+        "probabilities": {
+          "unclear": 0.0,
+          "heavy": 0.0,
+          "none": 1.0,
+          "incidental": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "zero_one",
+        "confidence": 1.0,
+        "probabilities": {
+          "zero_one": 1.0,
+          "four_plus": 0.0,
+          "two_three": 0.0,
+          "unspecified": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.95,
+        "probabilities": {
+          "general": 0.96,
+          "sector": 0.04,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "technical": 0.0
+        }
+      }
+    }
+  },
+  {
+    "id": "rbc_training",
+    "url": "https://ca.linkedin.com/jobs/view/training-associate-programs-performance-development-team-at-rbc-dominion-securities-4462720395",
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 2686,
+      "output_tokens": 312
+    },
+    "seconds": 5.325,
+    "answers": {
+      "location": {
+        "type": "choice",
+        "choice": "toronto_markham",
+        "confidence": 0.94,
+        "probabilities": {
+          "remote_canada": 0.0,
+          "toronto_markham": 0.96,
+          "elsewhere": 0.01,
+          "unclear": 0.03
+        }
+      },
+      "driving": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "french": {
+        "type": "choice",
+        "choice": "not_stated",
+        "confidence": 1.0,
+        "probabilities": {
+          "preferred": 0.0,
+          "not_stated": 1.0,
+          "required": 0.0
+        }
+      },
+      "sales": {
+        "type": "choice",
+        "choice": "none",
+        "confidence": 0.99,
+        "probabilities": {
+          "unclear": 0.0,
+          "none": 1.0,
+          "incidental": 0.0,
+          "heavy": 0.0
+        }
+      },
+      "experience": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1.0,
+        "probabilities": {
+          "unspecified": 1.0,
+          "four_plus": 0.0,
+          "zero_one": 0.0,
+          "two_three": 0.0
+        }
+      },
+      "student": {
+        "type": "choice",
+        "choice": "not_required",
+        "confidence": 1.0,
+        "probabilities": {
+          "not_required": 1.0,
+          "required": 0.0
+        }
+      },
+      "specialism": {
+        "type": "choice",
+        "choice": "general",
+        "confidence": 0.98,
+        "probabilities": {
+          "technical": 0.0,
+          "general": 0.99,
+          "clinical": 0.0,
+          "unclear": 0.0,
+          "sector": 0.01
+        }
+      }
+    }
+  }
+]

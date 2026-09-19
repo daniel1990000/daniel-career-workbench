@@ -1,10 +1,10 @@
 # Weekend applications: 19 September 2026
 
-25 numbered application pairs: the original 15 plus 10 further roles. All 25 cover letters are now brief, around 100-150 words.
+33 numbered application pairs. Folders 187-194 are the eight new additions from this search; the previous 25 pairs are preserved.
 
-Individual adverts were read on 19 September. The existence of a readable advert does not confirm every later application screen. Email instructions are provided where specified. No applications have been sent.
+Individual adverts were readable with Apply links on 19 September. Later application screens are unverified. No applications have been submitted.
 
-The score is documented fit, not a percentage chance of being hired. Start with the higher scores and read the gaps. No TEER or PR outcome is assumed.
+Scores represent documented fit, not hiring probabilities. Read the experience gaps.
 
 | Folder | Employer | Role | Score | Source |
 |---|---|---|---|---|
@@ -33,9 +33,15 @@ The score is documented fit, not a percentage chance of being hired. Start with 
 | 184 | Canadian Centre for Food & Ecology | Project Coordinator | 64 | [Advert](https://www.goodwork.ca/jobs/program-manager-and-coordinator-jobs-local-food-and-food-security-programs-76717) |
 | 185 | Canadian Cancer Society | Communications Coordinator | 62 | [Advert](https://www.jobs.ca/canadian-cancer-society/jobs/communications-coordinator-ottawa-on-e97b28ab8a2e) |
 | 186 | Property.ca Inc. Brokerage | Operations Coordinator | 64 | [Advert](https://ca.linkedin.com/jobs/view/operations-co-ordinator-at-property-ca-inc-brokerage-4451901805) |
+| 187 | Trane Technologies | Service Coordinator II | 78 | [Advert](https://ca.linkedin.com/jobs/view/service-coordinator-ii-at-trane-technologies-4464129284) |
+| 188 | BGIS | Service Delivery Coordinator | 76 | [Advert](https://ca.linkedin.com/jobs/view/service-delivery-coordinator-at-bgis-4465172610) |
+| 189 | Red Nucleus | Project Coordinator (Medical Communications) | 74 | [Advert](https://ca.linkedin.com/jobs/view/project-coordinator-medical-communications-at-red-nucleus-4466534906) |
+| 190 | CI Financial | Policy Service Coordinator | 72 | [Advert](https://ca.linkedin.com/jobs/view/policy-service-coordinator-at-ci-financial-4466522927) |
+| 191 | Thornhill Medical | Research Assistant (12-month temporary contract) | 68 | [Advert](https://ca.linkedin.com/jobs/view/research-assistant-12-month-temporary-contract-at-thornhill-medical-4467110952) |
+| 192 | Ace Beverage Group | Innovation Coordinator | 67 | [Advert](https://ca.linkedin.com/jobs/view/innovation-coordinator-at-ace-beverage-group-4464666598) |
+| 193 | Zynga | Business Operations and Contracts Coordinator | 65 | [Advert](https://ca.linkedin.com/jobs/view/business-operations-and-contracts-coordinator-at-zynga-4467932492) |
+| 194 | EY | Team and Intake Coordinator, Document Services | 63 | [Advert](https://ca.linkedin.com/jobs/view/team-and-intake-coordinator-document-services-at-ey-4467581701) |
 
-Folders 177-186 are the 10 further additions. Folders 162-176 preserve the original 15; their letters were shortened.
-For Equal Routes, upload/email the combined CV-and-letter PDF and attach your dissertation research sample separately.
-Canadian Cancer Society also requests salary expectations. Supply your own in the application; none has been guessed.
-Upload only employer-facing PDFs. Private notes and editable JSON stay with you.
-Older dashboard roles are Done unless already marked Applied or Closed. Done is not evidence of submission.
+All covers are brief. Upload only the employer-facing PDFs. Private notes and editable JSON are for your preparation.
+Equal Routes: attach your actual dissertation as the requested separate research sample. Canadian Cancer Society: supply your own salary expectation.
+Applied, Closed and Done are distinct. Previous tracking statuses are preserved.
