@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pr.css">
   <script defer src="data.js"></script>
+  <script defer src="ranking.js"></script>
   <script defer src="tracking.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -20,9 +21,11 @@
     <nav class="dashboard-switch" aria-label="Select dashboard"><a href="index.html" aria-current="page">Career search</a><a href="pr.html">PR job routes</a></nav>
     <p class="scope">Toronto. Markham.<br>Eligible remote.</p>
     <nav class="main-nav" aria-label="Dashboard views">
-      <button class="nav-item active" data-view="pending"><span>To apply</span><b id="nav-pending">161</b></button>
+      <button class="nav-item active" data-view="weekend"><span>This weekend</span><b id="nav-weekend">0</b></button>
+      <button class="nav-item" data-view="pending"><span>To apply</span><b id="nav-pending">161</b></button>
       <button class="nav-item" data-view="sept17"><span>17 September</span><b id="nav-sept17">8</b></button>
       <button class="nav-item" data-view="applied"><span>Applied</span><b id="nav-applied">62</b></button>
+      <button class="nav-item" data-view="closed"><span>Closed</span><b id="nav-closed">0</b></button><button class="nav-item" data-view="skipped"><span>Sales set aside</span><b id="nav-skipped">0</b></button>
       <button class="nav-item" data-view="imports"><span>Claude additions</span><b id="nav-imports">16</b></button>
       <button class="nav-item" data-view="history"><span>Previous work</span><b id="nav-history">239</b></button>
       <button class="nav-item" data-view="review"><span>Claude list review</span><b id="nav-review">56</b></button>
@@ -33,8 +36,8 @@
   <main id="main">
     <header class="topbar"><span class="breadcrumbs">September 2026</span><div class="top-actions"><button id="backup" class="quiet">Export backup</button><button id="restore" class="quiet">Import backup</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></header>
     <section class="intro">
-      <div><h1>Daniel’s career search</h1><p class="lede">Tick a job after you apply. It saves the date and time and moves to Applied.</p></div>
-      <div class="downloads"><a href="Daniel_Spurr_Applications_2026-09-17.zip" class="button primary" download>Download these 8 pairs</a><a href="Daniel_Spurr_Career_Batch_2026-09-13_Updated.zip" class="text-link" download>Previous 156 pairs</a></div>
+      <div><h1>Daniel’s career search</h1><p class="lede">Fresh roles for this weekend. Mark Applied after submitting, or Closed when an advert is unavailable.</p></div>
+      <div class="downloads"><a href="Daniel_Spurr_Applications_2026-09-19.zip" class="button primary" download>Download 15 new pairs</a><a href="Daniel_Spurr_Applications_2026-09-17.zip" class="text-link" download>17 September: 8 pairs</a><a href="Daniel_Spurr_Career_Batch_2026-09-13_Updated.zip" class="text-link" download>Previous 156 pairs</a></div>
     </section>
     <div class="stats" id="stats" aria-label="Application summary"></div>
     <section class="workspace" aria-labelledby="view-title">
@@ -46,19 +49,19 @@
         <label><span class="sr-only">Career route</span><select id="lane"><option value="">Every route</option></select></label>
         <label><span class="sr-only">Location</span><select id="location"><option value="">Every location</option><option>Toronto</option><option>Markham</option><option>Ajax</option><option>Remote</option><option value="Other">Other locations</option></select></label>
         <label><span class="sr-only">Priority</span><select id="priority"><option value="">Every priority</option><option>Start here</option><option>Next</option><option>Selective</option><option>Verify first</option><option>Deprioritize</option><option>Archive</option></select></label>
-        <label><span class="sr-only">Batch</span><select id="cohort"><option value="">Every batch</option><option value="addition">5 September 17 additions</option><option value="new">First 51 new roles</option><option value="reopened">79 previous adverts</option><option value="held">10 formerly held</option><option value="import">16 Claude additions</option><option value="completed">Earlier completed batch</option></select></label>
-        <label><span class="sr-only">Sort order</span><select id="sort"><option value="number">Folder number</option><option value="priority">Best fit first</option><option value="deadline">Soonest deadline</option><option value="recent">Recently applied</option><option value="employer">Employer A–Z</option></select></label>
+        <label><span class="sr-only">Batch</span><select id="cohort"><option value="">Every batch</option><option value="weekend">19 September additions</option><option value="addition">5 September 17 additions</option><option value="new">First 51 new roles</option><option value="reopened">79 previous adverts</option><option value="held">10 formerly held</option><option value="import">16 Claude additions</option><option value="completed">Earlier completed batch</option></select></label>
+        <label><span class="sr-only">Minimum salary</span><select id="salary"><option value="">Every salary</option><option value="known">Comparable pay stated</option><option value="40000">$40k+ minimum</option><option value="50000">$50k+ minimum</option><option value="60000">$60k+ minimum</option><option value="70000">$70k+ minimum</option><option value="80000">$80k+ minimum</option></select></label><label><span class="sr-only">Sort order</span><select id="sort"><option value="number">Folder number</option><option value="priority" selected>Highest fit score</option><option value="salary">Salary: highest minimum first</option><option value="deadline">Soonest deadline</option><option value="recent">Recently applied</option><option value="employer">Employer A–Z</option></select></label>
         </div></details>
       </div>
       <div class="results-line"><span id="result-count" aria-live="polite"></span><button id="clear" class="text-button">Clear filters</button></div>
-      <div id="results" class="results"></div>
+      <details class="score-guide"><summary>How scores and salary sorting work</summary><p>Scores rank evidence fit, not your percentage chance of being hired. New roles use requirements (40), relevant evidence (30), tools (20) and location/work arrangement (10). Any unresolved gate appears in the role notes. Older roles use their previous screening category and are labelled accordingly.</p><p>Salary sorting uses the advertised minimum base pay, not the top of a range or commission targets. Full-time hourly rates use stated weekly hours, or 37.5 hours × 52 weeks when unstated; this is a comparison, not guaranteed annual income. Unknown or ambiguous pay sorts last and is excluded by minimum-pay filters.</p></details><div id="results" class="results"></div>
     </section>
     <section class="notes-grid" aria-label="Using the dashboard">
-      <article><h3>Eight updated application packs.</h3><p>Folders 157–161 are new. Owner 041, Shirley Parsons 042 and Okta 125 have refreshed documents under their existing records. Each pair has a tailored resume, cover letter and private preparation notes.</p><p><a href="batch_2026-09-17/MANIFEST.csv" download>Download the eight-role index</a> · <a href="batch_2026-09-13/INDEX.html">Earlier numbered index</a></p></article>
-      <article><h3>Your ticks stay saved.</h3><p>New ticks record the time in Toronto. Untick a job or use Undo to correct a mistake. Your earlier application records stay intact.</p><p>Updates save in this browser. Use Export backup and Import backup to carry them to another device.</p></article>
-      <article><h3>Check the fit before applying.</h3><p>Open each role for its pay, requirements, location and TEER assessment where checked. Any unresolved conditions are in the role notes. Roles you reported completed are in Applied; missing dates stay blank.</p><p><a href="batch_2026-09-17/README.md">Latest application notes</a> · <a href="Daniel_Spurr_Career_Batch_2026-09-12.zip" download>Earlier completed batch</a></p></article>
+      <article><h3>15 new application pairs.</h3><p>Folders 162–176 contain the new non-sales roles. Each has a resume, cover letter and private notes. The weekend list shows the strongest evidence fit first; material experience gaps are shown in the details.</p><p><a href="batch_2026-09-19/README.md">Read the new role index</a> · <a href="batch_2026-09-13/INDEX.html">Earlier numbered index</a></p></article>
+      <article><h3>Your ticks stay saved.</h3><p>Applied and Closed record the time in Toronto. If you used Applied to hide an unavailable advert, press Closed on that row. Use Reopen or Undo to correct a mistake. Your earlier application records stay intact.</p><p>Updates save in this browser. Use Export backup and Import backup to carry them to another device.</p></article>
+      <article><h3>Check the fit before applying.</h3><p>Open each role for its pay, requirements, location and TEER assessment where checked. Any unresolved conditions are in the role notes. Roles you reported completed are in Applied; missing dates stay blank.</p><p><a href="batch_2026-09-19/README.md">Latest application notes</a> · <a href="Daniel_Spurr_Career_Batch_2026-09-12.zip" download>Earlier completed batch</a></p></article>
     </section>
-    <footer><span>Latest batch checked 17 September 2026</span><span>Markham / Toronto / GTA</span></footer>
+    <footer><span>Latest batch checked 19 September 2026</span><span>Toronto / Markham / eligible remote</span></footer>
   </main>
   <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"><span id="toast-message"></span><button id="undo" hidden>Undo</button></div>

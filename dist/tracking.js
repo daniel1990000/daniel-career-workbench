@@ -8,7 +8,7 @@
   const KEY='daniel-career-search-records-v1';
   const TIMEZONE='America/Toronto';
   const APPLIED_STAGES=new Set(['Completed (user reported)','Submitted','Screen invited','Interviewing','Test','Offer','Accepted','Rejected','Withdrawn']);
-  const STRING_FIELDS=new Set(['stage','submitted_date','email','receipt','first_screen_date','last_response_date','interview_dates','test_date','offer_date','outcome','contact_route','document_version','next_action','next_due','feedback','notes','updated_at','applied_at','applied_timezone']);
+  const STRING_FIELDS=new Set(['status','closed_at','stage','submitted_date','email','receipt','first_screen_date','last_response_date','interview_dates','test_date','offer_date','outcome','contact_route','document_version','next_action','next_due','feedback','notes','updated_at','applied_at','applied_timezone']);
   const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const validUID=s=>/^[a-f0-9]{20}$/.test(s);
   function validDay(s){
@@ -27,6 +27,7 @@
   function record(job,records){return {stage:job.initial_stage||'Previously found',...(job.initial_record||{}),...(records[job.uid]||{})};}
   function isApplied(job,records){
     const r=record(job,records);
+    if(r.status==='closed')return false;
     if(typeof r.applied==='boolean')return r.applied;
     return validDay(r.submitted_date)||APPLIED_STAGES.has(r.stage);
   }
@@ -47,9 +48,15 @@
   function withApplied(records,job,checked,now=new Date()){
     if(typeof checked!=='boolean'||!validUID(job.uid))throw Error('Invalid application update.');
     const stamp=now.toISOString();
-    const r={...(records[job.uid]||{}),applied:checked,updated_at:stamp};
+    const r={...(records[job.uid]||{}),applied:checked,status:checked?'applied':'pending',closed_at:null,updated_at:stamp};
     if(checked){r.applied_at=stamp;r.applied_timezone=TIMEZONE;}
     return {...records,[job.uid]:r};
+  }
+  function isClosed(job,records){return record(job,records).status==='closed';}
+  function withClosed(records,job,closed,now=new Date()){
+    if(typeof closed!=='boolean'||!validUID(job.uid))throw Error('Invalid status update.');
+    const stamp=now.toISOString();
+    return {...records,[job.uid]:{...(records[job.uid]||{}),status:closed?'closed':'pending',applied:false,closed_at:closed?stamp:null,updated_at:stamp}};
   }
   function persist(storage,next){storage.setItem(KEY,JSON.stringify(next));return next;}
   function mergeBackup(records,data,knownUIDs){
@@ -59,11 +66,14 @@
       if(!validUID(uid)||!object(value)||!knownUIDs.has(uid))continue;
       const clean={};
       for(const [key,val] of Object.entries(value)){
-        if(key==='applied'&&typeof val==='boolean')clean.applied=val;
+        if(key==='closed_at'&&val===null)clean.closed_at=null;
+        else if(key==='applied'&&typeof val==='boolean')clean.applied=val;
         else if(STRING_FIELDS.has(key)&&typeof val==='string'&&val.length<=12000)clean[key]=val;
       }
       if(clean.applied_at&&!validTime(clean.applied_at))delete clean.applied_at;
       if(clean.updated_at&&!validTime(clean.updated_at))delete clean.updated_at;
+      if(clean.closed_at&&!validTime(clean.closed_at))delete clean.closed_at;
+      if(clean.status&&!['applied','pending','closed'].includes(clean.status))delete clean.status;
       if(!Object.keys(clean).length)continue;
       const local=records[uid]||{};
       if(validTime(local.updated_at)&&(!validTime(clean.updated_at)||Date.parse(local.updated_at)>Date.parse(clean.updated_at))){kept++;continue;}
@@ -71,9 +81,11 @@
         clean.applied=validDay(clean.submitted_date)||APPLIED_STAGES.has(clean.stage);
         clean.applied_at='';clean.applied_timezone='';
       }
+      if(!clean.status && (typeof clean.applied==='boolean'||clean.stage||clean.submitted_date)){clean.status=(typeof clean.applied==='boolean'?clean.applied:validDay(clean.submitted_date)||APPLIED_STAGES.has(clean.stage))?'applied':'pending';clean.closed_at=null;}
+      if(clean.status==='closed')clean.applied=false;
       next[uid]={...local,...clean};imported++;
     }
     return {records:next,imported,kept};
   }
-  return {KEY,TIMEZONE,parseRecords,record,isApplied,validDay,validTime,dateLabel,timeLabel,appliedLabel,appliedOrder,withApplied,persist,mergeBackup};
+  return {KEY,TIMEZONE,parseRecords,record,isApplied,isClosed,withClosed,validDay,validTime,dateLabel,timeLabel,appliedLabel,appliedOrder,withApplied,persist,mergeBackup};
 });
