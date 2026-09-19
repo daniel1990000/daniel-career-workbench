@@ -1,8 +1,8 @@
 # Weekend applications: 19 September 2026
 
-33 numbered application pairs. Folders 187-194 are the eight new additions from this search; the previous 25 pairs are preserved.
+48 numbered application pairs. Folders 195-209 are the 15 additions from the wider search; the previous 33 pairs are preserved.
 
-Individual adverts were readable with Apply links on 19 September. Later application screens are unverified. No applications have been submitted.
+Individual adverts were readable with application entry points on 19 September. Initial forms were checked where readable; later screens remain unverified. No applications have been submitted. eDecree omits detailed duties and pay; verify these. APF needs your reference details before the combined application is complete.
 
 Scores represent documented fit, not hiring probabilities. Read the experience gaps.
 
@@ -41,6 +41,23 @@ Scores represent documented fit, not hiring probabilities. Read the experience g
 | 192 | Ace Beverage Group | Innovation Coordinator | 67 | [Advert](https://ca.linkedin.com/jobs/view/innovation-coordinator-at-ace-beverage-group-4464666598) |
 | 193 | Zynga | Business Operations and Contracts Coordinator | 65 | [Advert](https://ca.linkedin.com/jobs/view/business-operations-and-contracts-coordinator-at-zynga-4467932492) |
 | 194 | EY | Team and Intake Coordinator, Document Services | 63 | [Advert](https://ca.linkedin.com/jobs/view/team-and-intake-coordinator-document-services-at-ey-4467581701) |
+| 195 | Drug Intelligence | Business Analyst | 83 | [Advert](https://ca.linkedin.com/jobs/view/business-analyst-at-drug-intelligence-4467572329) |
+| 196 | Swanson Reed Canada | Technical Writer | 83 | [Advert](https://ca.linkedin.com/jobs/view/technical-writer-at-swanson-reed-canada-4459145609) |
+| 197 | E&C Group | Energy Cost Analyst - North American Market | 80 | [Advert](https://ecconsultants.recruitee.com/o/energy-cost-analyst) |
+| 198 | MAP | Project Coordinator | 78 | [Advert](https://ca.linkedin.com/jobs/view/project-coordinator-at-map-4462158344) |
+| 199 | Englobe | Proposal Administrator | 75 | [Advert](https://ca.linkedin.com/jobs/view/proposal-administrator-at-englobe-4438397265) |
+| 200 | EXP | Proposal / Admin Coordinator | 72 | [Advert](https://ca.linkedin.com/jobs/view/proposal-admin-coordinator-at-exp-4423590550) |
+| 201 | Asia Pacific Foundation of Canada | CIAC Project Coordinator | 72 | [Advert](https://www.asiapacific.ca/about-us/employment-opportunities) |
+| 202 | Pet Valu | Events Administrator | 74 | [Advert](https://ca.linkedin.com/jobs/view/events-administrator-at-pet-valu-4464800258) |
+| 203 | Demant | Project Administrator | 71 | [Advert](https://ca.linkedin.com/jobs/view/project-administrator-at-demant-4465145641) |
+| 204 | Deloitte | Knowledge Specialist, Global Knowledge Services | 73 | [Advert](https://ca.linkedin.com/jobs/view/knowledge-specialist-deloitte-global-knowledge-services-at-deloitte-4469286178) |
+| 205 | eDecree | Administrative Assistant | 73 | [Advert](https://ca.linkedin.com/jobs/view/administrative-assistant-at-edecree-4463865104) |
+| 206 | ZenaTech | Administrative Assistant | 70 | [Advert](https://ca.linkedin.com/jobs/view/administrative-assistant-at-zenatech-inc-4461296012) |
+| 207 | CDI College | Administrative Assistant | 69 | [Advert](https://ca.linkedin.com/jobs/view/administrative-assistant-at-cdi-college-4467234318) |
+| 208 | FedEx Canada | Ops Agent Admin | 67 | [Advert](https://ca.linkedin.com/jobs/view/ops-agent-admin-at-fedex-canada-4467241281) |
+| 209 | Honda Canada | Analyst, Sales Operations & Marketing - Power Sports & Power Equipment | 65 | [Advert](https://ca.linkedin.com/jobs/view/analyst-sales-operations-marketing-power-sports-power-equipment-at-honda-canada-inc-4469261904) |
+
+Urgent: FedEx lists 21 September at 9 a.m. (zone unspecified); aim for Sunday. APF requires availability by 21 September and closes that day at 11:59 p.m. Pacific. APF: merge the cover, CV, portfolio link and TWO ACTUAL REFERENCES into one PDF before submission. Its preparation-only combined file is incomplete without references. Drug Intelligence requires a separate assessment; see role notes.
 
 All covers are brief. Upload only the employer-facing PDFs. Private notes and editable JSON are for your preparation.
 Equal Routes: attach your actual dissertation as the requested separate research sample. Canadian Cancer Society: supply your own salary expectation.

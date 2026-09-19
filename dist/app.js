@@ -53,7 +53,7 @@ function filteredRows(){
   if(!review&&state.lane&&j.lane!==state.lane)return false;
   if(!review&&state.location&&locationGroup(j)!==state.location)return false;
   if(!review&&state.priority&&j.priority!==state.priority)return false;
-  if(!review&&state.cohort&&(state.cohort==='latest8'?!j.latest_search:cohort(j)!==state.cohort))return false;
+  if(!review&&state.cohort&&(state.cohort==='wide'?!j.wide_search:state.cohort==='latest8'?!j.latest_search:cohort(j)!==state.cohort))return false;
   const hay=[j.employer,j.title,j.location,j.lane,j.requirements,j.duties,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.ref,j.claude_ref,j.decision,j.existing_record,j.packet_number,j.cohort].filter(Boolean).join(' ').toLowerCase();
   return !state.query||hay.includes(state.query.toLowerCase());
  }).sort((a,b)=>{
@@ -84,7 +84,7 @@ function renderJobs(rows){
   const done=applied(j),url=safeURL(j.application_url||j.url);
   return `<article class="job-row${done?' is-applied':''}" aria-label="${esc(j.employer)}: ${esc(j.title)}">
    <div class="check-cell">${checkControl(j)}${closedControl(j)}${doneControl(j)}</div>
-   <div class="job-main"><div class="employer-line"><span class="folder-number">${esc(j.id||j.prior_id)}</span><strong>${esc(j.employer)}</strong></div><button class="job-title" data-open="${j.uid}">${esc(j.title)}</button><p class="metadata">${esc(j.location||'Location not confirmed')} · ${esc(j.mode||'See role details')}${j.deadline?' · <strong>Due '+esc(T.dateLabel(j.deadline))+'</strong>':''}</p><p class="metadata">${esc(j.cohort||'Previous work')}${j.prior_id&&j.id!==j.prior_id?' · '+esc(j.prior_id):''}</p>${closed(j)?`<p class="closed-time">Closed ${esc(T.timeLabel(T.record(j,records).closed_at))}</p>`:''}${finished(j)?'<p class="metadata">Done · outcome not recorded</p>':''}${done?`<p class="applied-time">${esc(T.appliedLabel(j,records))}</p>`:''}</div>
+   <div class="job-main"><div class="employer-line"><span class="folder-number">${esc(j.id||j.prior_id)}</span><strong>${esc(j.employer)}</strong></div><button class="job-title" data-open="${j.uid}">${esc(j.title)}</button><p class="metadata">${esc(j.location||'Location not confirmed')} · ${esc(j.mode||'See role details')}${j.deadline?' · <strong>Due '+esc(T.dateLabel(j.deadline))+'</strong>':''}</p><p class="metadata">${esc(j.cohort||'Previous work')}${j.prior_id&&j.id!==j.prior_id?' · '+esc(j.prior_id):''}</p>${j.missing_attachment?`<p class="metadata"><strong>${esc(j.missing_attachment)}</strong></p>`:''}${closed(j)?`<p class="closed-time">Closed ${esc(T.timeLabel(T.record(j,records).closed_at))}</p>`:''}${finished(j)?'<p class="metadata">Done · outcome not recorded</p>':''}${done?`<p class="applied-time">${esc(T.appliedLabel(j,records))}</p>`:''}</div>
    <div class="job-fit"><strong class="fit-score" title="Priority score, not hiring probability">${R.score(j)}/100 fit</strong>${badge(j.priority)}<p>${esc(j.pay||'Pay not stated')}</p><span class="metadata">${esc(j.source_status||j.status_reason||'Earlier record')}</span></div>
    <div class="job-actions">${docLinks(j)}${url?`<a class="application-link" href="${url}" target="_blank" rel="noopener noreferrer">Open application <span aria-hidden="true">↗</span></a>`:''}<button class="text-button detail-link" data-open="${j.uid}">Role details & gaps</button></div>
   </article>`;
@@ -104,7 +104,7 @@ function refreshStats(){
 }
 function render(){
  const titles={
-  weekend:['This weekend','33 adverts: your previous 25 plus eight new additions, checked 19 September. Use the Newest 8 batch filter for this search. Highest fit first. Open the requirements before applying; use Closed for unavailable adverts.'],
+  weekend:['This weekend','48 adverts: your previous 33 plus 15 additions from the wider search, checked 19 September. Use the Newest 15 batch filter for this search. Highest fit first. Open the requirements before applying; use Closed for unavailable adverts.'],
   done:['Done','Earlier roles cleared at your request, including jobs you skipped or decided against. No application date has been invented. Reopen a role if you want to revisit it.'],
   closed:['Closed','Unavailable adverts you marked. Reopen returns a role to To apply. Earlier application timestamps remain in your backup.'],
   skipped:['Sales roles set aside','Earlier sales and prospecting roles, kept out of To apply. Your application ticks remain intact.'],
