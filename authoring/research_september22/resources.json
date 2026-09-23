@@ -36,7 +36,20 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 15,
+    "transport": {
+      "category": "western",
+      "label": "BC pickup • Ontario acceptance unconfirmed",
+      "gateway": "Prince George / Vanderhoof, BC",
+      "journey": "Markham → Toronto airport → BC gateway → regional transfer → SGS shuttle. Exact flight and transfer itinerary unverified. Local candidates preferred.",
+      "employer_leg": "Advert includes shuttle, accommodation and meals; no Toronto flight coverage stated.",
+      "costs": "Ontario-to-BC travel each 14/14 rotation is not promised. Do not book unless Ontario recruitment and pickup are agreed.",
+      "licence": "No driving licence listed in the reviewed advert; confirm application requirements.",
+      "camp": "Accommodation and meals stated.",
+      "rotation": "14 on /14 off",
+      "questions": "Will SGS accept a Markham-based applicant without a driving licence, arriving as a passenger? What is the exact pickup and any travel reimbursement?"
+    }
   },
   {
     "employer": "SGS",
@@ -60,6 +73,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "DIDO advert recruits from Winnipeg; no passenger shuttle or Ontario access confirmed. Not a usable no-driving route from Markham.",
       "Employer recruits Winnipeg applicants and describes drive-in/drive-out. Confirm a passenger transport option and acceptance from Ontario before spending on travel. No laboratory experience required; LIMS training needed."
     ],
     "decision": "Verify first",
@@ -75,7 +89,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "DIDO advert recruits from Winnipeg; no passenger shuttle or Ontario access confirmed. Not a usable no-driving route from Markham.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "SGS",
@@ -99,6 +121,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "Lakefield is a local shift job, not FIFO. No workable car-free commute from Markham established; relocation would be needed.",
       "Relocation unsupported and public transit limited. Confirm a reliable shift commute before applying; no laboratory experience required but hands-on training needed."
     ],
     "decision": "Verify first",
@@ -114,7 +137,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "Lakefield is a local shift job, not FIFO. No workable car-free commute from Markham established; relocation would be needed.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "SGS",
@@ -138,6 +169,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "Lakefield is a local shift job, not FIFO. No workable car-free commute from Markham established; relocation would be needed.",
       "Laboratory experience is an asset, not established. Confirm practical training and a viable Lakefield commute or relocation; not a Toronto commute."
     ],
     "decision": "Verify first",
@@ -153,7 +185,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "Lakefield is a local shift job, not FIFO. No workable car-free commute from Markham established; relocation would be needed.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "SGS",
@@ -177,6 +217,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "Burnaby local laboratory job, not FIFO. Requires relocation; not a camp route from Markham.",
       "Requires relocation at low starting pay. Chemistry diploma preferred; hands-on chemistry, acid digestion and reagent preparation not established. Confirm entry training and shift transport."
     ],
     "decision": "Verify first",
@@ -192,7 +233,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "Burnaby local laboratory job, not FIFO. Requires relocation; not a camp route from Markham.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "SGS",
@@ -216,6 +265,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "Fort McMurray local site bus is not travel from Ontario. No Toronto FIFO package established; local accommodation and relocation unresolved.",
       "Employer requires a related science credential; confirm climate-policy MSc acceptance. Bus is local to Fort McMurray, not FIFO from Toronto. Housing, relocation, lab training and lifting 20 kg need checking."
     ],
     "decision": "Verify first",
@@ -231,7 +281,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "Fort McMurray local site bus is not travel from Ontario. No Toronto FIFO package established; local accommodation and relocation unresolved.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "SGS",
@@ -255,6 +313,7 @@
       "Tesco stock handling and KFC shift work"
     ],
     "gaps": [
+      "Advert says workers must drive to the Sudbury or Timmins depot. Without a driving licence, the stated requirement fails. Passenger exception is not confirmed.",
       "Advert says staff must drive to shuttle depots. No full licence established: pursue only if SGS confirms passenger arrival is acceptable. Confirm laboratory training and physical requirements; this is conditional, not an eligible no-licence placement."
     ],
     "decision": "Verify first",
@@ -270,7 +329,15 @@
       "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=5&CPV=22100&CST=01052021&CVD=1322870&Function=getVD&MLV=5&TVD=1322554"
     ],
     "applicationFocus": "sample records and supervised laboratory procedures",
-    "labEntry": true
+    "labEntry": true,
+    "practicalScore": 0,
+    "access_blocked": true,
+    "transport": {
+      "category": "blocked",
+      "label": "Not accessible under current constraints",
+      "journey": "Advert says workers must drive to the Sudbury or Timmins depot. Without a driving licence, the stated requirement fails. Passenger exception is not confirmed.",
+      "questions": "Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change."
+    }
   },
   {
     "employer": "Kinross Gold Corporation",
@@ -309,6 +376,16 @@
     "sourceUrls": [
       "https://www.jobs.ca/job/76c49e98-95fb-43cc-91c3-aa4851705ec7"
     ],
-    "applicationFocus": "investor research, briefing material and website updates"
+    "applicationFocus": "investor research, briefing material and website updates",
+    "practicalScore": 75,
+    "transport": {
+      "category": "local",
+      "label": "Toronto office • not FIFO",
+      "gateway": "Toronto office near Union",
+      "journey": "Markham → Toronto Union → office. Exact door-to-door commute depends on home location and office days.",
+      "costs": "Ordinary GTA commuting; no camp or FIFO package.",
+      "licence": "No licence requirement identified in the source reviewed.",
+      "questions": "Check the live contract vacancy and hybrid attendance requirement; the earlier source was a job-board mirror."
+    }
   }
 ]

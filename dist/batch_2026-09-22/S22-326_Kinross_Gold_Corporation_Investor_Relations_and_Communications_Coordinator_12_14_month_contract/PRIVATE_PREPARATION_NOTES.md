@@ -20,3 +20,14 @@ No CRM proficiency, outbound-sales history, insurance experience, staff-manageme
 Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
 XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
 ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+
+
+## Markham access review — 23 September 2026
+
+category: local
+label: Toronto office • not FIFO
+gateway: Toronto office near Union
+journey: Markham → Toronto Union → office. Exact door-to-door commute depends on home location and office days.
+costs: Ordinary GTA commuting; no camp or FIFO package.
+licence: No licence requirement identified in the source reviewed.
+questions: Check the live contract vacancy and hybrid attendance requirement; the earlier source was a job-board mirror.

@@ -19,3 +19,9 @@ dialog{width:min(900px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding
 
 .check-cell [data-done]{padding:6px 8px;max-width:100%;overflow-wrap:anywhere;}
 @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* Evidence-based access labels, kept prominent on narrow screens. */
+.access-note{font-size:.84rem;line-height:1.55;color:var(--ink,#20342d);padding:9px 11px;border-left:3px solid #9d7851;background:#f4efe5;border-radius:3px;max-width:65ch}
+.access-review{padding:14px 18px;margin:16px 0;background:#f4efe5;border:1px solid #d9cebb;border-radius:10px;line-height:1.6}
+.access-review[hidden]{display:none}.access-review p{margin:5px 0 10px}.access-review summary{cursor:pointer;font-weight:600}
+.travel-summary{padding:16px;border:1px solid #d9cebb;background:#faf7f0;border-radius:10px;margin-bottom:20px}.travel-summary .detail-section{margin-top:16px}

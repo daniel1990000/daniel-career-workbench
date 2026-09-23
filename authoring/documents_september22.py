@@ -5,8 +5,9 @@ import fitz
 from september17_content import CONTACT,EDUCATION,entry,outlier,tesco,websites,dissertation,COMMON_NOTES
 
 ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist';BATCH=DIST/'batch_2026-09-22';QA=ROOT/'authoring/qa_september22'
-if BATCH.exists():shutil.rmtree(BATCH)
-BATCH.mkdir();QA.mkdir(exist_ok=True)
+INCREMENTAL='--only-new' in sys.argv
+if BATCH.exists() and not INCREMENTAL:shutil.rmtree(BATCH)
+BATCH.mkdir(exist_ok=True);QA.mkdir(exist_ok=True)
 layout=types.ModuleType('layout22');layout.__file__=str(ROOT/'authoring/build_september17.py')
 code=(ROOT/'authoring/build_september17.py').read_text().split('def load_data():')[0].replace("'17 September 2026'","'23 September 2026'")
 code=code.replace("    section(c, 'Projects', y)\n    for i, item in enumerate(r['projects']):\n        y = draw_entry(c, item, y) - (6 if i < len(r['projects'])-1 else 0)\n    y -= 17","    if r['projects']:\n        section(c, 'Projects', y)\n        for i, item in enumerate(r['projects']):\n            y = draw_entry(c, item, y) - (6 if i < len(r['projects'])-1 else 0)\n        y -= 17")
@@ -16,6 +17,7 @@ D=json.loads((DIST/'data.js').read_text().split('=',1)[1].rstrip(';\n'))
 def clean(s):return s.replace('—','-').replace('–','-').replace('\u2011','-')
 def route(j):
  t=(j['title']+' '+j['lane']).lower();n=j.get('noc')
+ if j.get('raw_research',{}).get('campEntry'):return 'operations'
  if n=='43201' or 'correctional officer' in t:return 'safety'
  if 'pharmacy assistant' in t or n=='33103':return 'pharmacy'
  if re.search('gis|geospatial|remote sensing',t):return 'gis'
@@ -102,11 +104,23 @@ def content(j):
   paras=[f"I'm applying for the {clean(j['title'])} opening. I have an MSc in Climate Change: Environment, Science & Policy from King's College London. At Outlier, I check scientific information against its sources and record corrections. My earlier jobs at Tesco and KFC involved stock work and service shifts.","I would need training in your laboratory methods and equipment. I can bring experience following written specifications and keeping clear records, alongside academic data analysis. I'd like to discuss the sample-handling duties and the training available. I'm based in Markham, so I would also need to agree the travel or relocation arrangements before starting."]
  if j['employer']=='Kinross Gold Corporation' and j.get('raw_research',{}).get('_sector')=='resources':
   paras=["I'm applying for the Investor Relations and Communications Coordinator contract. I have a Marketing Management BA and an MSc in climate policy. I've built WordPress websites for two business clients, working through their briefs and revisions, and I now review scientific content at Outlier.","Your role includes investor profiles, research summaries and website updates. I can contribute source checking and clear writing, and would need to learn your investor-relations systems. My dissertation involved stakeholder interviews and a 9,850-word report. I'm based in Markham and can discuss the downtown hybrid schedule and the coordination experience you need."]
+ if raw.get('campEntry'):
+  supervisor=j['employer']=='Dexterra'
+  j['resume']['label']='Food Service & Customer Support'
+  j['resume']['summary']='Food-service experience as a KFC team member, alongside retail customer service, payments and stock replenishment at Tesco. Current freelance work involves following written specifications and recording corrections. Interested in rotational camp work.'
+  j['resume']['experience']=[entry('KFC | Dartford, UK','Team Member','2020 - 2022',['Worked in food service and served customers as part of the restaurant team.']),tesco(),outlier(['Follow written project specifications, check source information and document corrections for project leads.'])]
+  j['resume']['skills']=[('Service','Food-service team experience; customer enquiries; cash and card payments; stock replenishment.'),('Records','Following written specifications; source checks; Word, Excel and PowerPoint.')]
+  location='Northern Manitoba' if supervisor else ('Cochrane' if 'Cochrane' in j['title'] else 'Geraldton' if 'Geraldton' in j['title'] else 'Fort McMurray')
+  paras=[f"I'm applying for the {'Food and Beverage Supervisor' if supervisor else 'third-cook'} role in {location}. I worked at KFC from 2020 to 2022 as a team member in food service. At Tesco, I also handled customer questions, payments and stock replenishment.","Your advert lists customer-service experience and the ability to obtain FoodSafe. I would bring my service background and experience following written instructions, and would welcome training in the camp's procedures. I am based in Markham and interested in the 14-on, 7-off rotation. I'd like to discuss the Winnipeg pickup and travel arrangements." if supervisor else f"I would bring that service experience and a willingness to learn your recipes and kitchen procedures. My current freelance work involves following written instructions and checking details. I am interested in the posted rotation and can discuss the physical work and training involved. I live in Markham and would like to agree the journey to your {j['transport']['gateway']} pickup before starting."]
  j['letter']={'greeting':'Hi,','paragraphs':paras,'closing':'Thanks for your time,'}
  return k
 
 report=[];manifest=[]
 for j in D['expansion']:
+ if INCREMENTAL and j.get('packet') and j.get('resume_path') and (DIST/j['resume_path']).exists():
+  if j.get('document_version')=='22 September 2026':
+   manifest.append(j);report.append({'id':j['id'],'route':route(j),'letter_words':j.get('letter_words',100),'retained':True})
+  continue
  # Retain earlier packets for already-handled entries; prepare all new/reviewable adverts.
  if not j.get('new_vacancy') and j.get('packet') and j.get('document_version')!='22 September 2026' and (j.get('done_marked_at') or j.get('initial_stage')=='Completed (user reported)'):
   j['document_note']='Earlier application files retained. Check the recorded outcome before submitting again.'
@@ -121,6 +135,7 @@ for j in D['expansion']:
  (folder/'cover_letter.txt').write_text(text)
  (folder/'editable_content.json').write_text(json.dumps({'employer':j['employer'],'title':j['title'],'resume':j['resume'],'letter':j['letter']},ensure_ascii=False,indent=2))
  notes=['# Private application notes','',j['employer']+' | '+j['title'],'','Screening decision: '+j['eligibility'],f'Priority {j["priority_score"]}/100; hiring fit {j["fit_score"]}/100; not probability.','',j['gap'],'',j['teer_note'],'','Advert: '+j['url'],'Advert evidence checked '+j['checked']+'. Application form unverified.','',*COMMON_NOTES]
+ if j.get('transport'):notes+=['','Travel from Markham',*[(key+': '+str(value)) for key,value in j['transport'].items() if key!='links']]
  (folder/'PRIVATE_PREPARATION_NOTES.md').write_text('\n'.join(notes)+'\n')
  with zipfile.ZipFile(folder/'Daniel_Spurr_application_pair.zip','w',zipfile.ZIP_DEFLATED) as z:
   for name in ['Daniel_Spurr_resume.pdf','Daniel_Spurr_cover_letter.pdf']:z.write(folder/name,name)
@@ -136,7 +151,7 @@ for j in D['expansion']:
  report.append({'id':j['id'],'route':k,'letter_words':words,'resume_bottom':bottom})
  manifest.append(j)
 
-lines=['# Career search: 22–23 September 2026','',f'{len(D["expansion"])} distinct reviewed vacancies: {D["meta"]["expansion_new"]} new to the recovered dashboard and {D["meta"]["expansion_previous"]} prior records.',f'{len(manifest)} new resume/letter pairs. Previous files and application outcomes are preserved.','', 'A role in Verify first is a candidate lead, not confirmed eligibility. Provisional TEER classifications require a duty check. The source advert was available when checked; later application forms remain unverified. No application has been submitted.','', 'Letters use supported experience only and remain brief. Upload only the PDFs; private notes are for your own use.','', '| Priority | Employer | Role | Decision | Hiring fit | TEER | Source |','|---|---|---|---|---|---|---|']
+lines=['# Career search: 22–23 September 2026','',f'{len(D["expansion"])} distinct reviewed vacancies: {D["meta"]["expansion_new"]} new to the recovered dashboard and {D["meta"]["expansion_previous"]} prior records.',f'{len(manifest)} prepared resume/letter pairs. Previous files and application outcomes are preserved.','', 'A role in Verify first is a candidate lead, not confirmed eligibility. Provisional TEER classifications require a duty check. The source advert was available when checked; later application forms remain unverified. No application has been submitted.','', 'Letters use supported experience only and remain brief. Upload only the PDFs; private notes are for your own use.','', '| Priority | Employer | Role | Decision | Hiring fit | TEER | Source |','|---|---|---|---|---|---|---|']
 for j in D['expansion']:lines.append(f'| {j["priority_score"]} | {j["employer"]} | {j["title"]} | {j["eligibility"]} | {j["fit_score"]} | {j.get("teer")} ({j["noc_confidence"]}) | [Advert]({j["url"]}) |')
 (BATCH/'README.md').write_text('\n'.join(lines)+'\n')
 with (BATCH/'ranked_vacancies.csv').open('w',newline='',encoding='utf-8-sig') as f:

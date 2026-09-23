@@ -37,7 +37,7 @@ def same_advert(a,b):
  return norm(a.get('location',''))==norm(b.get('location',''))
 
 raw=[]
-for name in ['environment','office_operations','research_editorial','business_sales','blue_collar','previous_audit','supplemental','category_assistants','correctional','other_routes','wave2','wave3','resources']:
+for name in ['environment','office_operations','research_editorial','business_sales','blue_collar','previous_audit','supplemental','category_assistants','correctional','other_routes','wave2','wave3','resources','fifo']:
  path=INPUT/(name+'.json')
  if path.exists():
   rows=json.loads(path.read_text());rows=rows.get('jobs',[]) if isinstance(rows,dict) else rows
@@ -45,7 +45,7 @@ for name in ['environment','office_operations','research_editorial','business_sa
   raw.extend(rows)
 if not raw:raise SystemExit('Research is not yet ready.')
 exclusions=[];merged={};decisions=[]
-for name in ['environment-exclusions','business_sales-excluded','previous_exclusions','blue_collar-excluded-shoppers','wave2-exclusions','wave3-exclusions','resources-exclusions']:
+for name in ['environment-exclusions','business_sales-excluded','previous_exclusions','blue_collar-excluded-shoppers','wave2-exclusions','wave3-exclusions','resources-exclusions','fifo-exclusions']:
  path=INPUT/(name+'.json')
  if path.exists():
   more=json.loads(path.read_text())
@@ -64,6 +64,7 @@ for r in raw:
    if same_advert(r,candidate):
     prior=candidate;break
  if not prior:prior=previous_expansion.get(knownuid) or previous_expansion_urls.get(urlkey(r['url']))
+ if prior and prior['uid'] in previous_expansion:prior=previous_expansion[prior['uid']]
  pr=next((j for j in P['jobs'] if r.get('existingId')==j['id'] or r.get('existingPrId')==j['id']),None) or prurl.get(urlkey(r['url']))
  if not pr:pr=next((j for j in prtitle.get((norm(r['employer']),norm(r['title'])),[]) if same_advert(r,j)),None)
  key=prior['uid'] if prior else hashlib.sha256((norm(r['employer'])+'|'+(r.get('requisition') or urlkey(r['url']))).encode()).hexdigest()[:20]
@@ -81,9 +82,13 @@ for idx,(uid,r) in enumerate(merged.items(),1):
  if r.get('verification')=='Search evidence only' or noc is None:decision='Verify first'
  fit=max(0,min(100,int(r.get('fitScore',50))));career=max(0,min(100,int(r.get('careerScore',40))))
  practical=90 if re.search('markham|remote',r.get('location',''),re.I) else 75 if re.search('toronto|north york|scarborough|richmond hill|vaughan',r.get('location',''),re.I) else 50
+ practical=max(0,min(100,int(r.get('practicalScore',practical))))
  score=math.floor(.6*fit+.25*career+.15*practical+.5)
  new=prior.get('new_vacancy',False) if prior else not pr
  j.update(uid=uid,id=prior.get('id') if prior else f'S22-{idx:03}',kind=prior.get('kind','expansion') if prior else 'expansion',cohort='22–23 September search',employer=r['employer'],title=r['title'],url=r['url'],application_url=r['url'],requisition=r.get('requisition'),location=r.get('location',''),mode=r.get('schedule','See advert'),employment=r.get('schedule','See advert'),pay=r.get('salary','Not stated'),salary_floor=r.get('salaryMinAnnual'),checked=r.get('checkedDate') or DATE,deadline=r.get('deadline'),source_type=r.get('sourceType','Source not classified'),source_status=r.get('verification','Search evidence only'),duties=r.get('sourceExcerpt',''),requirements='; '.join(r.get('essentialRequirements',[])),gap='; '.join(r.get('gaps',[])) or 'No additional gap identified in the available advert. Final application screens are unverified.',evidence='; '.join(r.get('fitEvidence',[])),fit_score=fit,career_score=career,practical_score=practical,priority_score=score,priority=decision,decision=decision,eligibility=decision,noc=noc,teer=teer,noc_confidence=r.get('nocConfidence','Unconfirmed'),teer_note=r.get('nocReason','Duties need confirmation.'),new_vacancy=new,lane=r.get('category',r['_sector']),blue_collar=r['_sector']=='blue_collar',source_urls=r.get('sourceUrls',[r['url']]),raw_research=r,form_note='The listed advert evidence was checked on the date shown below. Later application screens and current acceptance are unverified.',score_reason=f'Individual evidence-fit judgement from the current advert review. Relevant evidence: {"; ".join(r.get("fitEvidence",[]))}. Main gap: {"; ".join(r.get("gaps",[])) or "Final screening remains unverified"}.',application_note='Review the live advert, duty classification and private notes. Use actual permit dates on the form. Nothing has been submitted.',next_action='Check the listed conditions, then review the documents and apply.',initial_stage=prior.get('initial_stage','Prepared') if prior else 'Prepared')
+ j['transport']=r.get('transport')
+ j['access_blocked']=bool(r.get('access_blocked'))
+ j['blue_collar']=j['blue_collar'] or bool(r.get('blueCollar'))
  # Restore a deliberately set-aside outcome. A fresh source check is not a request to reapply.
  if pr:
   j['legacy_pr_id']=pr['id']

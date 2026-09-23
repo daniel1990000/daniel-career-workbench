@@ -20,3 +20,11 @@ No CRM proficiency, outbound-sales history, insurance experience, staff-manageme
 Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
 XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
 ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+
+
+## Markham access review — 23 September 2026
+
+category: blocked
+label: Not accessible under current constraints
+journey: Fort McMurray local site bus is not travel from Ontario. No Toronto FIFO package established; local accommodation and relocation unresolved.
+questions: Retained for review history; excluded from actionable lists. Revisit only if the employer confirms a workable passenger route or your circumstances change.

@@ -23,7 +23,8 @@
     <nav class="dashboard-switch" aria-label="Select dashboard"><a href="index.html" aria-current="page">Career search</a><a href="pr.html">PR job routes</a><a href="index.html?view=blue">Blue-collar</a></nav>
     <p class="scope">Toronto. Markham.<br>Eligible remote.</p>
     <nav class="main-nav" aria-label="Dashboard views">
-      <button class="nav-item" data-view="resources"><span>Mining &amp; natural resources</span><b id="nav-resources">0</b></button>
+      <button class="nav-item" data-view="fifo"><span>Camp routes from Markham</span><b id="nav-fifo">0</b></button>
+      <button class="nav-item" data-view="resources"><span>Mining, resources &amp; camp support</span><b id="nav-resources">0</b></button>
       <button class="nav-item" data-view="fresh"><span>New on 23 September</span><b id="nav-fresh">0</b></button>
       <button class="nav-item active" data-view="expanded"><span>22–23 September search</span><b id="nav-expanded">0</b></button>
       <button class="nav-item" data-view="career"><span>ESG &amp; environment</span><b id="nav-career">0</b></button>
@@ -52,6 +53,10 @@
     <section class="workspace" aria-labelledby="view-title">
       <div class="workspace-heading"><h2 id="view-title" tabindex="-1">To apply</h2><button class="quiet" id="export-csv">Export this view</button></div>
       <p class="view-help" id="view-help"></p>
+      <section id="access-review" class="access-review" hidden aria-label="Markham transport review">
+        <p><strong>Start with Ontario pickup.</strong> The Cochrane route has a coach option through North Bay; Geraldton has a Toronto–Thunder Bay flight option. Ask about the travel allowance, exact pickup, room and meals. No fully funded Markham-to-camp package is confirmed.</p>
+        <details><summary>What was checked, and why the list is smaller</summary><p>Screened current title lists containing 599 Dexterra and 414 Sodexo postings, then inspected relevant adverts alongside mining employers and Aramark. Catalog totals are search coverage, not suitable jobs. Many remote roles require a licence, trade certification or previous camp experience.</p><p>Four new conditional records were added. The three cook/prep adverts remain TEER unknown because cooking and helper duties can classify differently. Six earlier SGS records are now excluded from actionable lists. Western pickups are labelled separately; travel from Ontario is not assumed paid.</p><p><button class="text-button" data-view="audit">Read the individual screening decisions</button> · <button class="text-button" data-view="checked">See all reviewed records</button></p></details>
+      </section>
       <div class="toolbar">
         <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search employer, role or keyword…" aria-label="Search jobs"><kbd>/</kbd></label>
         <details class="filters"><summary>Filters &amp; sort</summary><div class="filter-fields">

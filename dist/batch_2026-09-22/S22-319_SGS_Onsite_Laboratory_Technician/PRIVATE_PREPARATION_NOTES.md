@@ -20,3 +20,17 @@ No CRM proficiency, outbound-sales history, insurance experience, staff-manageme
 Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
 XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
 ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+
+
+## Markham access review — 23 September 2026
+
+category: western
+label: BC pickup • Ontario acceptance unconfirmed
+gateway: Prince George / Vanderhoof, BC
+journey: Markham → Toronto airport → BC gateway → regional transfer → SGS shuttle. Exact flight and transfer itinerary unverified. Local candidates preferred.
+employer_leg: Advert includes shuttle, accommodation and meals; no Toronto flight coverage stated.
+costs: Ontario-to-BC travel each 14/14 rotation is not promised. Do not book unless Ontario recruitment and pickup are agreed.
+licence: No driving licence listed in the reviewed advert; confirm application requirements.
+camp: Accommodation and meals stated.
+rotation: 14 on /14 off
+questions: Will SGS accept a Markham-based applicant without a driving licence, arriving as a passenger? What is the exact pickup and any travel reimbursement?
