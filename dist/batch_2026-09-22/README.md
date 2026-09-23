@@ -1,7 +1,7 @@
 # Career search: 22–23 September 2026
 
-318 distinct reviewed vacancies: 193 new to the recovered dashboard and 125 prior records.
-245 new resume/letter pairs. Previous files and application outcomes are preserved.
+326 distinct reviewed vacancies: 201 new to the recovered dashboard and 125 prior records.
+253 new resume/letter pairs. Previous files and application outcomes are preserved.
 
 A role in Verify first is a candidate lead, not confirmed eligibility. Provisional TEER classifications require a duty check. The source advert was available when checked; later application forms remain unverified. No application has been submitted.
 
@@ -30,6 +30,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 76 | Drug Intelligence | Business Analyst | Consider | 83 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/business-analyst-at-drug-intelligence-4467572329) |
 | 76 | Swanson Reed Canada | Technical Writer | Consider | 83 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/technical-writer-at-swanson-reed-canada-4459145609) |
 | 75 | ZS | Strategy Insights & Planning Associate | Consider | 82 | 1 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/strategy-insights-planning-associate-at-zs-4458917761) |
+| 75 | SGS | Laboratory Technician Environmental | Verify first | 77 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000150396309-laboratory-technician-environmental) |
 | 75 | Vosyn | ESG & CSR Content Writer – Master's Level Internship | Verify first | 65 | 1 (Duties matched) | [Advert](https://careers.vosyn.ai/?job=17) |
 | 75 | Vosyn | ESG & CSR Investor Research Specialist – Master's Level Internship | Verify first | 65 | 1 (Tentative) | [Advert](https://careers.vosyn.ai/?job=18) |
 | 74 | Ipsos | Syndicated Research Analyst, Financial Services | Consider | 86 | 1 (Tentative) | [Advert](https://ca.indeed.com/viewjob?jk=546373666d3d891c) |
@@ -48,6 +49,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 72 | KCI Philanthropy | Project Coordinator, Search + Talent | Consider | 78 | 3 (Duties matched) | [Advert](https://www.charityvillage.com/job/project-coordinator-search-talent-340953) |
 | 72 | St. Michael's Hospital / Unity Health Toronto | Research Assistant II, MAP UpstreamLab | Consider | 77 | 1 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/research-assistant-ii-map-upstreamlab-at-st-michael-s-hospital-4463522209) |
 | 72 | Unity Health Toronto | Research Assistant II — MAP Upstream Lab | Verify first | 76 | None (Tentative) | [Advert](https://ca.indeed.com/viewjob?jk=06c36671b2ef733d) |
+| 72 | SGS | Laboratory Technician - DIDO - Winnipeg, MB to Red Lake, ON | Verify first | 75 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-) |
 | 72 | Samsara | Account Development Representative – Canada | Verify first | 75 | None (Unconfirmed) | [Advert](https://ca.linkedin.com/jobs/view/account-development-representative-canada-at-samsara-4466640028) |
 | 72 | Green Oil Incorporated | energy policy analyst | Verify first | 62 | 1 (Tentative) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50178030) |
 | 71 | McLean & Company | Learning Solutions, Coordinator | Consider | 83 | 3 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/learning-solutions-coordinator-at-mclean-company-4467580556) |
@@ -60,6 +62,8 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 71 | Rexall Pharmacy Group | Pharmacy Assistant · part-time | Consider | 75 | 3 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/pharmacy-assistant-at-rexall-pharmacy-group-ltd-4464675759) |
 | 71 | Shoppers Drug Mart | Pharmacy Assistant | Consider | 75 | 3 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/pharmacy-assistant-at-shoppers-drug-mart-4452001425) |
 | 71 | Walmart Canada | Pharmacy Assistant · R-2640921 | Consider | 75 | 3 (Duties matched) | [Advert](https://careers.walmart.ca/job/scarborough-village/can-pharmacy-assistant/4853/100442088768) |
+| 71 | SGS | Laboratory Technician - Geochemistry | Verify first | 73 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000147330538-laboratory-technician-geochemistry) |
+| 71 | SGS | Onsite Laboratory Technician | Verify first | 72 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician) |
 | 70 | Stagers Choice Inc. | marketing coordinator | Consider | 87 | 1 (Duties matched) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/49895022) |
 | 70 | HarperCollins Publishers | Marketing Coordinator, Inshipment | Consider | 85 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/marketing-coordinator-inshipment-toronto-hybrid-at-harpercollins-publishers-4454326695) |
 | 70 | PharmAchieve | Operations and Marketing Coordinator | Verify first | 84 | None (Unconfirmed) | [Advert](https://ca.linkedin.com/jobs/view/operations-and-marketing-coordinator-at-pharmachieve-4450029391) |
@@ -78,6 +82,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 69 | TD Insurance | Auto Claims Advisor — Toronto East Auto Centre | Consider | 75 | 2 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/auto-claims-advisor-%E2%80%93-td-insurance-auto-centre-toronto-east-on-site-at-td-4465879276) |
 | 69 | dentsu | Account Coordinator | Consider | 75 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/account-coordinator-at-dentsu-4449783999) |
 | 69 | Chiefs of Ontario | Policy Analyst — Economic Development | Stretch | 62 | 1 (Tentative) | [Advert](https://chiefs-of-ontario.org/economic-development-policy-analyst/) |
+| 69 | Kinross Gold Corporation | Investor Relations and Communications Coordinator (12–14 month contract) | Verify first | 62 | 3 (Tentative) | [Advert](https://www.jobs.ca/job/76c49e98-95fb-43cc-91c3-aa4851705ec7) |
 | 68 | TEKsystems | Technical Staffing Recruiter — Toronto | Consider | 83 | 2 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/technical-staffing-recruiter-toronto-at-teksystems-4447168398) |
 | 68 | Pantos Logistics Canada Inc. | Logistics Coordinator (Contract) | Consider | 82 | 3 (Duties matched) | [Advert](https://ca.indeed.com/viewjob?jk=32c2480ceaf08516) |
 | 68 | Sales Dynamics Inc. | office administrator | Consider | 82 | 3 (Tentative) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50324395) |
@@ -102,6 +107,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 67 | Foresight Recruitment Group | Sales Marketing Coordinator | Consider | 78 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/sales-marketing-coordinator-at-foresight-recruitment-group-4462079142) |
 | 67 | Resolver | Sales Development Representative | Verify first | 77 | None (Unconfirmed) | [Advert](https://ca.linkedin.com/jobs/view/sales-development-representative-at-resolver-a-kroll-business-4466618335) |
 | 67 | Auvik | Business Development Representative | Verify first | 76 | 2 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/business-development-representative-at-auvik-4452460885) |
+| 67 | SGS | Laboratory Technician (Remote Mine Site) Assayer | Verify first | 65 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000146745319-laboratory-technician-remote-mine-site-assayer) |
 | 66 | dentsu / iProspect | Coordinator, Performance | Consider | 81 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/coordinator-performance-at-dentsu-4445415048) |
 | 66 | PheedLoop | Marketing and Communications Specialist | Consider | 80 | 1 (Duties matched) | [Advert](https://ca.linkedin.com/jobs/view/marketing-and-communications-specialist-at-pheedloop-4455454297) |
 | 66 | Richmond Hill Deli | marketing specialist | Consider | 80 | 1 (Duties matched) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50120988) |
@@ -167,6 +173,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 63 | eDecree | Administrative Assistant | Verify first | 73 | 3 (Tentative) | [Advert](https://ca.linkedin.com/jobs/view/administrative-assistant-at-edecree-4463865104) |
 | 63 | EMCO Corporation | Strategic Development Program Trainee | Verify first | 72 | None (Unconfirmed) | [Advert](https://ca.linkedin.com/jobs/view/strategic-development-program-trainee-at-emco-corporation-plumbing-hvac-waterworks-industrial-irrigation-fire-protection-4463471713) |
 | 63 | illumin | Business Development Representative, AdTech | Verify first | 71 | None (Unconfirmed) | [Advert](https://ca.linkedin.com/jobs/view/business-development-representative-adtech-at-illumin-4468252787) |
+| 63 | SGS | Wet Laboratory Technician | Verify first | 62 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician) |
 | 63 | Vosyn | ESG & CSR Community Engagement Specialist – Master's Level Internship | Verify first | 45 | 1 (Tentative) | [Advert](https://careers.vosyn.ai/?job=16) |
 | 63 | Vosyn | ESG & CSR Sustainability Strategy Specialist – Master's Level Internship | Verify first | 45 | 1 (Duties matched) | [Advert](https://careers.vosyn.ai/?job=21) |
 | 63 | Vosyn | ESG & CSR – Master's Level Internship | Verify first | 45 | 1 (Duties matched) | [Advert](https://careers.vosyn.ai/?job=14) |
@@ -208,6 +215,7 @@ Letters use supported experience only and remain brief. Upload only the PDFs; pr
 | 61 | International Music Academy | Office Administrator | Verify first | 65 | None (Unconfirmed) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/49659500) |
 | 61 | RC Best Choice Realty Corp. | Office Administrator | Verify first | 65 | 3 (Duties matched) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50236012) |
 | 61 | Canadian Cancer Society | Communications Coordinator | Verify first | 62 | 1 (Duties matched) | [Advert](https://www.jobs.ca/canadian-cancer-society/jobs/communications-coordinator-ottawa-on-e97b28ab8a2e) |
+| 61 | SGS | Laboratory Technician - Contract | Verify first | 58 | 2 (Tentative) | [Advert](https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract) |
 | 60 | Partners in Credit Inc | administrative assistant | Consider | 76 | 3 (Tentative) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50261902) |
 | 60 | Holiday Inn Express & Suites Vaughan Southwest | sales and marketing consultant | Consider | 75 | 1 (Duties matched) | [Advert](https://www.jobbank.gc.ca/jobsearch/jobposting/50332780) |
 | 60 | Shoppers Drug Mart | Pharmacy Assistant, Hourly Part Time Day | Consider | 72 | 3 (Duties matched) | [Advert](https://careers.shoppersdrugmart.ca/pharmacy-assistant-hourly-part-time-day/job/PAF-LCL-570C0259-E135-46B4-B2BC-2D46863339BA_7580_1789423811_0) |

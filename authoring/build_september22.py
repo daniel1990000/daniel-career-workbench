@@ -37,7 +37,7 @@ def same_advert(a,b):
  return norm(a.get('location',''))==norm(b.get('location',''))
 
 raw=[]
-for name in ['environment','office_operations','research_editorial','business_sales','blue_collar','previous_audit','supplemental','category_assistants','correctional','other_routes','wave2','wave3']:
+for name in ['environment','office_operations','research_editorial','business_sales','blue_collar','previous_audit','supplemental','category_assistants','correctional','other_routes','wave2','wave3','resources']:
  path=INPUT/(name+'.json')
  if path.exists():
   rows=json.loads(path.read_text());rows=rows.get('jobs',[]) if isinstance(rows,dict) else rows
@@ -45,7 +45,7 @@ for name in ['environment','office_operations','research_editorial','business_sa
   raw.extend(rows)
 if not raw:raise SystemExit('Research is not yet ready.')
 exclusions=[];merged={};decisions=[]
-for name in ['environment-exclusions','business_sales-excluded','previous_exclusions','blue_collar-excluded-shoppers','wave2-exclusions','wave3-exclusions']:
+for name in ['environment-exclusions','business_sales-excluded','previous_exclusions','blue_collar-excluded-shoppers','wave2-exclusions','wave3-exclusions','resources-exclusions']:
  path=INPUT/(name+'.json')
  if path.exists():
   more=json.loads(path.read_text())
