@@ -8,7 +8,7 @@ const byUID=new Map(all.map(j=>[j.uid,j]));
 const numbered=all.filter(j=>j.batch_number&&j.packet);
 const latestUIDs=new Set(D.meta.latest_batch_uids||[]);
 const requestedView=new URLSearchParams(window.location.search).get('view');
-const state={view:['expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'expanded',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
+const state={view:['fresh','expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'expanded',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
 const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3,'Deprioritize':4,'Archive':9};
 let records={},storageReady=true,activeUID=null,toastTimer,undoAction=null;
 function mergePR(raw){
@@ -45,6 +45,7 @@ function save(next){
 function resetFilters(){for(const key of ['query','lane','location','priority','cohort','salary','teer','eligibility'])state[key]='';state.sort=state.view==='applied'?'recent':'priority';$('search').value='';for(const key of ['lane','location','priority','cohort','salary','teer','eligibility','sort'])$(key).value=state[key];}
 function setView(view){state.view=view;resetFilters();const url=new URL(window.location.href);url.searchParams.set('view',view);window.history.replaceState(null,'',url);render();}
 function baseRows(){
+ if(state.view==='fresh')return (D.expansion||[]).filter(j=>['wave2','wave3'].includes(j.raw_research?._sector)&&available(j));
  if(state.view==='expanded')return (D.expansion||[]).filter(available);
  if(state.view==='career')return (D.expansion||[]).filter(j=>j.career_score>=85&&available(j));
  if(state.view==='checked')return D.expansion||[];
@@ -95,7 +96,7 @@ function docLinks(j){return j.packet?`<div class="doc-links"><a href="${esc(j.re
 function renderJobs(rows){
  if(!rows.length){
   const noFilters=!['query','lane','location','priority','cohort','salary','teer','eligibility'].some(k=>state[k]);
-  const done=noFilters&&['expanded','career','blue','weekend','pending','imports','sept17'].includes(state.view);
+  const done=noFilters&&['fresh','expanded','career','blue','weekend','pending','imports','sept17'].includes(state.view);
   $('results').innerHTML=`<div class="empty"><h3>${done?'All done in this list.':state.view==='applied'&&noFilters?'Your applications will appear here.':'No matching roles.'}</h3><p>${done?'Handled roles are in Applied, Closed or Done.':state.view==='applied'&&noFilters?'Tick a job after you submit it.':'Try another keyword or clear the filters.'}</p>${done?'<button class="button" data-view="applied">Go to Applied</button>':''}</div>`;return;
  }
  $('results').innerHTML=`<div class="job-list">${rows.map(j=>{
@@ -116,12 +117,13 @@ function renderAudit(rows){
  }).join('')}</div>`;
 }
 function refreshStats(){
- const counts={expanded:(D.expansion||[]).filter(available).length,career:(D.expansion||[]).filter(j=>j.career_score>=85&&available(j)).length,checked:(D.expansion||[]).length,blue:blueRows().length,done:all.filter(finished).length,weekend:(D.weekend||[]).filter(available).length,closed:all.filter(closed).length,skipped:all.filter(j=>j.excluded_sales&&!applied(j)&&!closed(j)&&!finished(j)).length,pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&available(j)).length,imports:(D.imports||[]).filter(available).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:D.audit.length};
+ const counts={fresh:(D.expansion||[]).filter(j=>['wave2','wave3'].includes(j.raw_research?._sector)&&available(j)).length,expanded:(D.expansion||[]).filter(available).length,career:(D.expansion||[]).filter(j=>j.career_score>=85&&available(j)).length,checked:(D.expansion||[]).length,blue:blueRows().length,done:all.filter(finished).length,weekend:(D.weekend||[]).filter(available).length,closed:all.filter(closed).length,skipped:all.filter(j=>j.excluded_sales&&!applied(j)&&!closed(j)&&!finished(j)).length,pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&available(j)).length,imports:(D.imports||[]).filter(available).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:D.audit.length};
  for(const [id,n] of Object.entries(counts))$('nav-'+id).textContent=n;
  $('stats').innerHTML=[['22–23 September',counts.expanded,'Ranked vacancies to review','expanded'],['ESG & environment',counts.career,'Your first priority','career'],['Applied',counts.applied,'Your saved and reported applications','applied'],['Closed',counts.closed,'Unavailable adverts you have marked','closed']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
 }
 function render(){
  const titles={
+  fresh:['New on 23 September',`Thirty additional adverts screened across marketing, climate, office, property, pharmacy, retail and food service. The best evidence matches appear first. Consider is a closer match; Verify first flags a real gap or unchecked application condition. No application has been submitted.`],
   expanded:['22–23 September search',`${D.meta.expansion_new||0} new vacancies and ${D.meta.expansion_previous||0} earlier records checked. ${D.meta.expansion_consider||0} closer matches; the remaining leads need conditions checked. Scores guide effort, not hiring odds. Handled jobs stay in Applied, Closed or Done.`],
   career:['ESG, sustainability & environment','Environmental and climate roles first. Review the experience and duty requirements before investing time in an application.'],
   checked:['All reviewed vacancies','Includes earlier records and jobs you have handled. New vacancy means absent from the recovered dashboard, not newly posted. No application status has been reset.'],
