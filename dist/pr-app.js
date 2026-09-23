@@ -6,8 +6,19 @@
   let records={},undoAction=null,timer=null,storageBlocked=false;
   const state={view:'done',query:'',route:'',location:'',fit:'',teer:'',salary:'',sort:'priority'};
   const status=id=>T.status(records,id,D.jobs.find(j=>j.id===id));
+  function mergeCareer(raw){
+    const career=window.CareerTracker.parseRecords(raw);
+    for(const j of D.jobs){const r=career[j.career_uid];if(!r||!T.validTime(r.updated_at)||r.applied&&!T.validTime(r.applied_at))continue;
+      if(!records[j.id]||Date.parse(r.updated_at)>Date.parse(records[j.id].updated_at||0))records[j.id]={applied:!!r.applied,status:r.status|| (r.applied?'applied':'pending'),closed_at:r.closed_at||null,applied_at:r.applied_at||null,updated_at:r.updated_at};
+    }
+  }
+  function restorePrevious(id,previous){
+    const prior=previous?.status||T.status({},id,D.jobs.find(j=>j.id===id));
+    return {...(previous||{}),applied:prior==='applied',status:prior,closed_at:prior==='closed'?previous?.closed_at||null:null,applied_at:previous?.applied_at||null,updated_at:new Date().toISOString()};
+  }
   function warning(message){$('storage-warning').textContent=message;$('storage-warning').hidden=!message;}
-  try{records=T.parse(localStorage.getItem(T.KEY));}catch{storageBlocked=true;warning('Saved PR ticks could not be read. Nothing has been overwritten. Reload with browser storage enabled, or import a valid PR backup.');}
+  try{records=T.parse(localStorage.getItem(T.KEY));mergeCareer(localStorage.getItem(window.CareerTracker.KEY));}
+  catch{storageBlocked=true;warning('Saved PR ticks could not be read. Nothing has been overwritten. Reload with browser storage enabled, or import a valid PR backup.');}
   function toast(message,undo=null){clearTimeout(timer);$('toast-message').textContent=message;undoAction=undo;$('undo').hidden=!undo;$('toast').classList.add('show');timer=setTimeout(()=>{$('toast').classList.remove('show');undoAction=null;},10000);}
   function save(next,repair=false){
     if(storageBlocked&&!repair){toast('Ticks were not saved. Resolve the storage notice or import a PR backup.');return false;}
@@ -36,14 +47,14 @@
     if(isJobs){const rows=T.rows(D.jobs,records,state);$('result-count').textContent=`${rows.length} ${rows.length===1?'role':'roles'} shown`;$('results').innerHTML=rows.length?rows.map(row).join(''):`<div class="empty"><h3>${state.view==='applied'?'No matching applications yet':'No matching jobs'}</h3><p>${state.view==='applied'?'Tick a role after applying, or clear your filters.':'Try another route or clear the filters to see the full list.'}</p></div>`;}
     else if(state.view==='screening')$('results').innerHTML=D.review.map(r=>`<article class="audit-row"><div><span class="metadata">${escape(r.employer)}</span><h3>${escape(r.title)}</h3></div><p>${escape(r.reason)}</p><div class="audit-links"><a href="${safeURL(r.url)}" target="_blank" rel="noopener">View source</a></div></article>`).join('');else $('results').innerHTML='';
   }
-  function changeApplied(id,value){if(!known.has(id))return;const previous=records[id],previousStatus=status(id),next=T.change(records,id,value);if(next===records)return;if(!save(next)){render();return;}render();toast(value?'Applied. Date and time saved.':'Returned to To apply.',()=>{const restored={...records};if(previous)restored[id]={...previous,status:previousStatus,updated_at:new Date().toISOString()};else delete restored[id];if(save(restored)){render();toast('Change undone.');}});$('view-title').focus();}
+  function changeApplied(id,value){if(!known.has(id))return;const previous=records[id],next=T.change(records,id,value);if(next===records)return;if(!save(next)){render();return;}render();toast(value?'Applied. Date and time saved.':'Returned to To apply.',()=>{const restored={...records,[id]:restorePrevious(id,previous)};if(save(restored)){render();toast('Change undone.');}});$('view-title').focus();}
   function download(name,content,type){const a=document.createElement('a'),u=URL.createObjectURL(new Blob([content],{type}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);}
   function exportCSV(){const cols=['id','employer','title','location','mode','route','noc','teer','fit','pay','fit_score','hours','url','gap','checked'];const quote=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const rows=T.rows(D.jobs,records,state).map(j=>[...cols.map(k=>j[k]),status(j.id),status(j.id)==='applied'?records[j.id]?.applied_at||'':'',records[j.id]?.closed_at||'']);download('PR_jobs_'+state.view+'.csv','\uFEFF'+[[...cols,'status','applied_at_utc','closed_at_utc'],...rows].map(r=>r.map(quote).join(',')).join('\r\n'),'text/csv;charset=utf-8');}
   document.querySelectorAll('[data-pr-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.prView)));
   $('guide-link').addEventListener('click',e=>{e.preventDefault();setView('routes');$('view-title').focus();});
   $('results').addEventListener('click',e=>{const doneButton=e.target.closest('[data-done]');
-    if(doneButton){const id=doneButton.dataset.done;if(!known.has(id))return;const previous=records[id],previousStatus=status(id),next=T.done(records,id,status(id)!=='done');if(save(next)){render();toast(next[id].status==='done'?'Moved to Done.':'Reopened in To apply.',()=>{const restored={...records};if(previous)restored[id]={...previous,status:previousStatus,updated_at:new Date().toISOString()};else delete restored[id];if(save(restored)){render();toast('Change undone.');}});}return;}
-    const button=e.target.closest('[data-close]');if(!button)return;const id=button.dataset.close;if(!known.has(id))return;const previous=records[id],previousStatus=status(id),next=T.close(records,id,status(id)!=='closed');if(save(next)){render();toast(next[id].status==='closed'?'Moved to Closed.':'Reopened in To apply.',()=>{const restored={...records};if(previous)restored[id]={...previous,status:previousStatus,updated_at:new Date().toISOString()};else delete restored[id];if(save(restored)){render();toast('Change undone.');}});$('view-title').focus();}});
+    if(doneButton){const id=doneButton.dataset.done;if(!known.has(id))return;const previous=records[id],next=T.done(records,id,status(id)!=='done');if(save(next)){render();toast(next[id].status==='done'?'Moved to Done.':'Reopened in To apply.',()=>{const restored={...records,[id]:restorePrevious(id,previous)};if(save(restored)){render();toast('Change undone.');}});}return;}
+    const button=e.target.closest('[data-close]');if(!button)return;const id=button.dataset.close;if(!known.has(id))return;const previous=records[id],next=T.close(records,id,status(id)!=='closed');if(save(next)){render();toast(next[id].status==='closed'?'Moved to Closed.':'Reopened in To apply.',()=>{const restored={...records,[id]:restorePrevious(id,previous)};if(save(restored)){render();toast('Change undone.');}});$('view-title').focus();}});
   $('results').addEventListener('change',e=>{if(e.target.dataset.check)changeApplied(e.target.dataset.check,e.target.checked);});
   $('search').addEventListener('input',e=>{state.query=e.target.value;render();});
   for(const key of ['route','location','fit','teer','salary','sort'])$(key).addEventListener('change',e=>{state[key]=e.target.value;render();});
@@ -52,7 +63,11 @@
   $('backup').addEventListener('click',()=>{if(storageBlocked){toast('Existing saved ticks could not be read. Export is paused to protect them.');return;}download('Daniel_PR_routes_backup.json',JSON.stringify({format:T.FORMAT,version:1,exported_at:new Date().toISOString(),records},null,2),'application/json');toast('PR backup downloaded.');});
   $('restore').addEventListener('click',()=>$('import-file').click());
   $('import-file').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>2000000)throw Error('This file is too large for a PR backup.');const merged=T.merge(records,JSON.parse(await file.text()),known);if(save(merged.records,true)){render();toast(`Imported ${merged.count} newer PR records.`);}}catch(err){toast(err.message||'Unable to read that backup.');}finally{e.target.value='';}});
-  window.addEventListener('storage',e=>{if(e.key!==T.KEY)return;try{records=T.parse(e.newValue);storageBlocked=false;warning('');undoAction=null;render();}catch{storageBlocked=true;warning('PR records changed in another tab but could not be read. Reload or import a valid backup.');}});
+  window.addEventListener('storage',e=>{if(e.key!==T.KEY&&e.key!==window.CareerTracker.KEY)return;try{
+    if(e.key===T.KEY){records=T.parse(e.newValue);storageBlocked=false;warning('');mergeCareer(localStorage.getItem(window.CareerTracker.KEY));}
+    else mergeCareer(e.newValue);
+    undoAction=null;render();
+  }catch{storageBlocked=true;warning('Application records changed in another tab but could not be read. Reload or import a valid backup.');}});
   $('route').innerHTML+=[...new Set(D.jobs.map(j=>j.route))].sort().map(r=>`<option>${escape(r)}</option>`).join('');
   if(window.location.hash==='#routes')state.view='routes';render();
 })();
