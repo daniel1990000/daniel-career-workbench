@@ -3,12 +3,15 @@
 const D=window.CAREER_DATA,T=window.CareerTracker,R=window.CareerRanking,$=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL=u=>{try{const url=new URL(u);return url.protocol==='https:'?url.href:'';}catch{return '';}};
-const all=[...new Map([...D.jobs,...D.history,...D.held,...D.completed,...(D.imports||[]),...(D.additions||[]),...(D.weekend||[]),...(D.blue||[]),...(D.expansion||[])].map(j=>[j.uid,j])).values()];
+const all=[...new Map([...D.jobs,...D.history,...D.held,...D.completed,...(D.imports||[]),...(D.additions||[]),...(D.weekend||[]),...(D.blue||[]),...(D.expansion||[]),...(D.september26||[])].map(j=>[j.uid,j])).values()];
+const reviewed=[...(D.expansion||[]),...(D.september26||[])];
+const expansionUIDs=new Set((D.expansion||[]).map(j=>j.uid));
+const screening=[...(D.audit||[]),...(D.september26_audit||[])];
 const byUID=new Map(all.map(j=>[j.uid,j]));
 const numbered=all.filter(j=>j.batch_number&&j.packet);
 const latestUIDs=new Set(D.meta.latest_batch_uids||[]);
 const requestedView=new URLSearchParams(window.location.search).get('view');
-const state={view:['fifo','resources','fresh','expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'expanded',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
+const state={view:['newsearch','fifo','resources','fresh','expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'newsearch',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
 const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3,'Deprioritize':4,'Archive':9};
 let records={},storageReady=true,activeUID=null,toastTimer,undoAction=null;
 function mergePR(raw){
@@ -26,7 +29,7 @@ const applied=j=>T.isApplied(j,records);
 const closed=j=>T.isClosed(j,records);
 const finished=j=>T.isDone(j,records);
 const available=j=>!j.access_blocked&&!applied(j)&&!closed(j)&&!finished(j)&&!j.excluded_sales;
-const blueRows=()=>[...new Map([...(D.blue||[]),...(D.expansion||[]).filter(j=>j.blue_collar)].map(j=>[j.uid,j])).values()].filter(available);
+const blueRows=()=>[...new Map([...(D.blue||[]),...reviewed.filter(j=>j.blue_collar)].map(j=>[j.uid,j])).values()].filter(available);
 const pending=()=>all.filter(j=>(j.packet||j.kind==='weekend'||j.kind==='expansion'||j.done_marked_at)&&available(j));
 const auditView=()=>['audit','review'].includes(state.view);
 const cohort=j=>j.kind==='history'&&j.reopened?'reopened':j.kind;
@@ -45,12 +48,13 @@ function save(next){
 function resetFilters(){for(const key of ['query','lane','location','priority','cohort','salary','teer','eligibility'])state[key]='';state.sort=state.view==='applied'?'recent':'priority';$('search').value='';for(const key of ['lane','location','priority','cohort','salary','teer','eligibility','sort'])$(key).value=state[key];}
 function setView(view){state.view=view;resetFilters();const url=new URL(window.location.href);url.searchParams.set('view',view);window.history.replaceState(null,'',url);render();}
 function baseRows(){
+ if(state.view==='newsearch')return (D.september26||[]).filter(available);
  if(state.view==='fifo')return (D.expansion||[]).filter(j=>j.transport?.category==='ontario'&&available(j));
  if(state.view==='resources')return (D.expansion||[]).filter(j=>(['resources','fifo'].includes(j.raw_research?._sector)||/natural resources/i.test(j.title))&&available(j));
  if(state.view==='fresh')return (D.expansion||[]).filter(j=>['wave2','wave3','resources','fifo'].includes(j.raw_research?._sector)&&available(j));
  if(state.view==='expanded')return (D.expansion||[]).filter(available);
- if(state.view==='career')return (D.expansion||[]).filter(j=>j.career_score>=85&&available(j));
- if(state.view==='checked')return D.expansion||[];
+ if(state.view==='career')return reviewed.filter(j=>j.career_score>=85&&available(j));
+ if(state.view==='checked')return reviewed;
  if(state.view==='blue')return blueRows();
  if(state.view==='weekend')return (D.weekend||[]).filter(available);
  if(state.view==='closed')return all.filter(closed);
@@ -62,7 +66,7 @@ function baseRows(){
  if(state.view==='applied')return all.filter(applied);
  if(state.view==='history')return D.history;
  if(state.view==='review')return D.claude_audit||[];
- return D.audit;
+ return screening;
 }
 function filteredRows(){
  const review=auditView();
@@ -73,7 +77,7 @@ function filteredRows(){
   if(!review&&state.lane&&j.lane!==state.lane)return false;
   if(!review&&state.location&&locationGroup(j)!==state.location)return false;
   if(!review&&state.priority&&j.priority!==state.priority)return false;
-  if(!review&&state.cohort&&(state.cohort==='expansion'?j.checked<'2026-09-22':state.cohort==='extra'?!j.extra_search:state.cohort==='wide'?!j.wide_search:state.cohort==='latest8'?!j.latest_search:cohort(j)!==state.cohort))return false;
+  if(!review&&state.cohort&&(state.cohort==='expansion'?!expansionUIDs.has(j.uid):state.cohort==='extra'?!j.extra_search:state.cohort==='wide'?!j.wide_search:state.cohort==='latest8'?!j.latest_search:cohort(j)!==state.cohort))return false;
   const hay=[j.employer,j.title,j.location,j.lane,j.requirements,j.duties,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.ref,j.claude_ref,j.decision,j.existing_record,j.packet_number,j.cohort].filter(Boolean).join(' ').toLowerCase();
   return !state.query||hay.includes(state.query.toLowerCase());
  }).sort((a,b)=>{
@@ -98,7 +102,7 @@ function docLinks(j){return j.packet?`<div class="doc-links"><a href="${esc(j.re
 function renderJobs(rows){
  if(!rows.length){
   const noFilters=!['query','lane','location','priority','cohort','salary','teer','eligibility'].some(k=>state[k]);
-  const done=noFilters&&['fifo','resources','fresh','expanded','career','blue','weekend','pending','imports','sept17'].includes(state.view);
+  const done=noFilters&&['newsearch','fifo','resources','fresh','expanded','career','blue','weekend','pending','imports','sept17'].includes(state.view);
   $('results').innerHTML=`<div class="empty"><h3>${done?'All done in this list.':state.view==='applied'&&noFilters?'Your applications will appear here.':'No matching roles.'}</h3><p>${done?'Handled roles are in Applied, Closed or Done.':state.view==='applied'&&noFilters?'Tick a job after you submit it.':'Try another keyword or clear the filters.'}</p>${done?'<button class="button" data-view="applied">Go to Applied</button>':''}</div>`;return;
  }
  $('results').innerHTML=`<div class="job-list">${rows.map(j=>{
@@ -119,12 +123,13 @@ function renderAudit(rows){
  }).join('')}</div>`;
 }
 function refreshStats(){
- const counts={fifo:(D.expansion||[]).filter(j=>j.transport?.category==='ontario'&&available(j)).length,resources:(D.expansion||[]).filter(j=>(['resources','fifo'].includes(j.raw_research?._sector)||/natural resources/i.test(j.title))&&available(j)).length,fresh:(D.expansion||[]).filter(j=>['wave2','wave3','resources','fifo'].includes(j.raw_research?._sector)&&available(j)).length,expanded:(D.expansion||[]).filter(available).length,career:(D.expansion||[]).filter(j=>j.career_score>=85&&available(j)).length,checked:(D.expansion||[]).length,blue:blueRows().length,done:all.filter(finished).length,weekend:(D.weekend||[]).filter(available).length,closed:all.filter(closed).length,skipped:all.filter(j=>j.excluded_sales&&!applied(j)&&!closed(j)&&!finished(j)).length,pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&available(j)).length,imports:(D.imports||[]).filter(available).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:D.audit.length};
+ const counts={newsearch:(D.september26||[]).filter(available).length,fifo:(D.expansion||[]).filter(j=>j.transport?.category==='ontario'&&available(j)).length,resources:(D.expansion||[]).filter(j=>(['resources','fifo'].includes(j.raw_research?._sector)||/natural resources/i.test(j.title))&&available(j)).length,fresh:(D.expansion||[]).filter(j=>['wave2','wave3','resources','fifo'].includes(j.raw_research?._sector)&&available(j)).length,expanded:(D.expansion||[]).filter(available).length,career:reviewed.filter(j=>j.career_score>=85&&available(j)).length,checked:reviewed.length,blue:blueRows().length,done:all.filter(finished).length,weekend:(D.weekend||[]).filter(available).length,closed:all.filter(closed).length,skipped:all.filter(j=>j.excluded_sales&&!applied(j)&&!closed(j)&&!finished(j)).length,pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&available(j)).length,imports:(D.imports||[]).filter(available).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:screening.length};
  for(const [id,n] of Object.entries(counts))$('nav-'+id).textContent=n;
- $('stats').innerHTML=[['22–23 September',counts.expanded,'Ranked vacancies to review','expanded'],['ESG & environment',counts.career,'Your first priority','career'],['Applied',counts.applied,'Your saved and reported applications','applied'],['Closed',counts.closed,'Unavailable adverts you have marked','closed']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
+ $('stats').innerHTML=[['26 September',counts.newsearch,'New leads with tailored documents','newsearch'],['ESG & environment',counts.career,'Your first priority','career'],['Applied',counts.applied,'Your saved and reported applications','applied'],['Closed',counts.closed,'Unavailable adverts you have marked','closed']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
 }
 function render(){
  const titles={
+  newsearch:['26 September · 103 new leads','103 additions, each with a tailored resume and short cover letter. 7 closer matches, 44 to verify and 52 selective stretches. Pay below your preference and first-management gaps are labelled. These are leads to assess, not confirmed eligibility or submitted applications.'],
   fifo:['Camp routes from Markham','Ontario pickup comes first. These two adverts provide the last leg to the lodge, not confirmed door-to-door travel from Markham. Your KFC experience is relevant. Both remain conditional on travel arrangements and cook-versus-helper duties; TEER 0–3 is not yet confirmed.'],
   resources:['Mining, resources & camp support','Includes Ontario camp routes, explicitly labelled western connections, and local resource-sector work. Six earlier SGS leads are excluded from actionable lists because a no-driving route from Markham was not established. They remain in All reviewed and Screening decisions.'],
   fresh:['New on 23 September','Additional adverts across mining, camp support, marketing, climate, office, property, pharmacy, retail and food service. Access-blocked records are excluded here. Verify first identifies a real gap or an unchecked condition; no application has been submitted.'],
@@ -163,7 +168,7 @@ function openDetail(uid){
  $('detail-content').innerHTML=`<header class="detail-top"><button class="close" id="close-detail" aria-label="Close role details">×</button><h2 id="detail-title">${esc(j.title)}</h2><p>${esc(j.id||j.prior_id)} · ${esc(j.employer)}</p><p>${esc(j.location||'Location not recorded')} · ${esc(j.mode||'')}</p><p>${esc(j.pay||'Pay not stated')}${j.employment?' · '+esc(j.employment):''}</p>${j.deadline?`<p><strong>Deadline: ${esc(T.dateLabel(j.deadline))}</strong></p>`:''}</header>
   <div class="detail-check">${checkControl(j,true)}${closedControl(j)}${doneControl(j)}<span>${applied(j)?esc(T.appliedLabel(j,records)):'Tick after submitting. Date and time save automatically.'}</span></div>
   <div class="detail-actions">${j.packet?`<a class="button" href="${esc(j.resume_path)}" target="_blank" rel="noopener">Open resume</a><a class="button" href="${esc(j.letter_path)}" target="_blank" rel="noopener">Open cover letter</a>`:''}${j.writing_sample_path?`<a class="button" href="${esc(j.writing_sample_path)}" target="_blank" rel="noopener">Open writing sample</a>`:''}${j.packet_zip_path?`<a class="button" href="${esc(j.packet_zip_path)}" download>Download pair</a>`:''}${j.application_combined_path?`<a class="button" href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined application PDF</a>`:''}${j.academic_cv_path?`<a class="button" href="${esc(j.academic_cv_path)}" target="_blank" rel="noopener">Academic CV</a>`:''}${url?`<a class="button primary" href="${url}" target="_blank" rel="noopener noreferrer">Open application ↗</a>`:''}</div>
-  <div class="detail-body">${transportDetail(j)}${j.priority_score!==undefined?fact('Application priority',`${j.priority_score}/100 = 60% hiring fit (${j.fit_score}) + 25% career fit (${j.career_score}) + 15% practical fit (${j.practical_score}). Unknown essential requirements keep a role in Verify first regardless of score.`):''}${fact('Fit score',`${R.score(j)}/100. ${j.score_reason||'Based on the earlier screening judgement; not a fresh vacancy check.'} Priority score, not a hiring probability.`)}${fact('Salary comparison',R.salaryNote(j))}${fact('Fit and main gap',j.gap,'detail-note')}${fact('Central work',j.duties)}${fact('Required experience',j.requirements)}${fact('Preferred experience',j.assets)}${fact('Evidence in your documents',j.evidence)}${fact('TEER assessment',j.teer_note)}${j.noc_confidence?fact('Classification confidence',j.noc_confidence+'. A duty-based assessment; employer classification and immigration eligibility remain separate.'):''}${safeURL(j.teer_source)?`<p><a href="${safeURL(j.teer_source)}" target="_blank" rel="noopener noreferrer">Official occupation / eligibility source ↗</a></p>`:''}${safeURL(j.alternate_url)?`<p><a href="${safeURL(j.alternate_url)}" target="_blank" rel="noopener noreferrer">Alternative night-shift advert ↗</a></p>`:''}${fact('Application instructions',[j.form_note,j.application_note,j.missing_attachment].filter(Boolean).join(' '))}${fact('Availability',[j.source_status,j.status_reason].filter(Boolean).join('. '))}${fact('Earlier record',[j.prior_id,j.completion_note].filter(Boolean).join(' · '))}${j.event?fact('Timing',j.event.text):''}<section class="detail-section"><h3>Source and check</h3><p>${esc(j.source_type||'Earlier record')} · ${esc(T.dateLabel(j.checked||j.checked_date))}${j.requisition?' · Requisition '+esc(j.requisition):''}</p>${source?`<a href="${source}" target="_blank" rel="noopener noreferrer">Open source advert ↗</a>`:''}${j.notes_path?`<p><a href="${esc(j.notes_path)}" target="_blank" rel="noopener">Read private preparation notes</a></p>`:''}</section></div>`;
+  <div class="detail-body">${transportDetail(j)}${j.priority_score!==undefined?fact('Application priority',`${j.priority_score}/100 = 60% hiring fit (${j.fit_score}) + 25% career fit (${j.career_score}) + 15% practical fit (${j.practical_score}). Unknown essential requirements keep a role in Verify first regardless of score.`):''}${fact('Fit score',`${R.score(j)}/100. ${j.score_reason||'Based on the earlier screening judgement; not a fresh vacancy check.'} Priority score, not a hiring probability.`)}${fact('Salary comparison',R.salaryNote(j))}${fact('Fit and main gap',j.gap,'detail-note')}${fact('Commute and attendance',j.transport_note)}${fact('Central work',j.duties)}${fact('Required experience',j.requirements)}${fact('Preferred experience',j.assets)}${fact('Evidence in your documents',j.evidence)}${fact('TEER assessment',j.teer_note)}${j.noc_confidence?fact('Classification confidence',j.noc_confidence+'. A duty-based assessment; employer classification and immigration eligibility remain separate.'):''}${safeURL(j.teer_source)?`<p><a href="${safeURL(j.teer_source)}" target="_blank" rel="noopener noreferrer">Official occupation / eligibility source ↗</a></p>`:''}${safeURL(j.alternate_url)?`<p><a href="${safeURL(j.alternate_url)}" target="_blank" rel="noopener noreferrer">Alternative night-shift advert ↗</a></p>`:''}${fact('Application instructions',[j.form_note,j.application_note,j.missing_attachment].filter(Boolean).join(' '))}${fact('Availability',[j.source_status,j.status_reason].filter(Boolean).join('. '))}${fact('Earlier record',[j.prior_id,j.completion_note].filter(Boolean).join(' · '))}${j.event?fact('Timing',j.event.text):''}<section class="detail-section"><h3>Source and check</h3><p>${esc(j.source_type||'Earlier record')} · ${esc(T.dateLabel(j.checked||j.checked_date))}${j.requisition?' · Requisition '+esc(j.requisition):''}</p>${source?`<a href="${source}" target="_blank" rel="noopener noreferrer">Open source advert ↗</a>`:''}${j.notes_path?`<p><a href="${esc(j.notes_path)}" target="_blank" rel="noopener">Read private preparation notes</a></p>`:''}</section></div>`;
  $('close-detail').addEventListener('click',()=>$('detail').close());
  if(!$('detail').open){$('detail').showModal();$('detail').scrollTop=0;}
 }

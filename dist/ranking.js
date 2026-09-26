@@ -21,6 +21,6 @@
  }
  function salaryPass(j,threshold){const n=salary(j);return !threshold||(threshold==='known'?n!==null:n!==null&&n>=Number(threshold));}
  function compareSalary(a,b){const x=salary(a),y=salary(b);return x===null?(y===null?score(b)-score(a):1):y===null?-1:y-x||score(b)-score(a);}
- function salaryNote(j){return salary(j)!==null&&/hour|\/hr/i.test(j.pay||'')?'Salary sort uses a full-time annual equivalent; 37.5 hours/week when hours are unstated. Actual earnings depend on paid hours.':'';}
+ function salaryNote(j){if(j.salary_basis)return j.salary_basis;return salary(j)!==null&&/hour|\/hr/i.test(j.pay||'')?'Salary sort uses a full-time annual equivalent; 37.5 hours/week when hours are unstated. Actual earnings depend on paid hours.':'';}
  return {score,salary,salaryPass,compareSalary,salaryNote};
 });
