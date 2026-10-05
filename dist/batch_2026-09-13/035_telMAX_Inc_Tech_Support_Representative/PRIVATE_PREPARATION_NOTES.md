@@ -1,27 +1,20 @@
-# 035 — telMAX Inc.
+# telMAX Inc. | Tech Support Representative
 
-Tech Support Representative
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: New search. Prior identifier: New vacancy.
+Relevant evidence: Accurate source review and documentation; Managed freelance client deliverables; paid AI evaluation and senior review at Outlier
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: Direct router troubleshooting and telecom systems experience are unconfirmed; present willingness to learn without claiming expertise.
 
-## Application route
+Vacancy: https://ca.linkedin.com/jobs/view/tech-support-representative-at-telmax-inc-4424846543
+Source checked: 2026-09-22
+Advert available / form unverified
 
-Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.
+Review the live advert, duty classification and private notes. Use actual permit dates on the form. Nothing has been submitted.
 
-[Advert](https://ca.linkedin.com/jobs/view/tech-support-representative-at-telmax-inc-4424846543) · [Application route](https://ca.linkedin.com/jobs/view/tech-support-representative-at-telmax-inc-4424846543)
+Resolve first-line internet and Wi-Fi questions, record service issues and escalate complex faults. NOC and TEER are duty-based audit estimates.
 
-## Main check
-
-Direct router troubleshooting and telecom systems experience are unconfirmed; present willingness to learn without claiming expertise.
-
-Use your actual work-permit dates and screening answers. These documents have not been submitted.
-
-## Documents
-
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
-
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

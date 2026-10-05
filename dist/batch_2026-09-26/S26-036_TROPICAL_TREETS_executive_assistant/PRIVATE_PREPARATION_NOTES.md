@@ -1,41 +1,20 @@
-# S26-036 · TROPICAL TREETS · executive assistant
+# TROPICAL TREETS | executive assistant
 
-Prepared 26 September 2026. **Private preparation notes: do not attach to an employer application.**
+Private preparation notes. Do not upload to an employer.
 
-Decision: **Verify first**. Priority 56/100; hiring fit 56/100. These are relative judgements, not offer probabilities.
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-## Source and timing
+Relevant evidence: Outlier source review and written corrections; BA Marketing Management; MSc research; two business website projects. No specialist systems or management tenure invented.
 
-https://www.jobbank.gc.ca/jobsearch/jobposting/50072799
+Eligibility / practical checks: Research and written communication transfer; prior C-suite calendar, travel and executive support are not established. Formal executive support, meeting coordination and office systems need verification.
 
-Requisition: 50072799. Deadline: 2026-10-07.
-
+Vacancy: https://www.jobbank.gc.ca/jobsearch/jobposting/50072799
+Source checked: 2026-09-26
 Advert accessible; advertised end date current on 26 September. Employer identity and later application screens not independently verified.
-
-## Job and practical terms
-
-Coordinating information and producing executive documents.
-
-Education: Bachelor's degree. Experience: 2 years to less than 3 years. English. Read the source for the complete duty and software list.
-
-130 BERMONDSEY ROADNorth York, ONM4A 1X5 · On-site. $37.00 hourly / 35 to 40 hours per week
-
-CAD; hourly annual equivalents use the minimum and maximum hours actually advertised, including biweekly adjustment. Not guaranteed annual earnings.
-
-Accepted search locality; exact door-to-door transit route and shift feasibility remain unverified. No driving requirement found in the inspected advert.
-
-## Why this lead / gaps
-
-Outlier source review and written corrections; BA Marketing Management; MSc research; Tesco customer service; two business website projects. No specialist systems or management tenure invented.
-
-Research and written communication transfer; prior C-suite calendar, travel and executive support are not established. Formal executive support, meeting coordination and office systems need verification.
-
-The Job Bank advert links to NOC 12100 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
-
-## Before submitting
 
 Review the full advert and the specific gaps before sending. Confirm the workplace, shift times and transit journey from Markham. No application submitted.
 
-Use the resume and cover PDF only after checking the advert and its requirements. Answer screening questions using actual experience, current permit conditions and expiry dates. The forms have not been completed and nothing has been submitted.
+The Job Bank advert links to NOC 12100 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
 
-The employer-facing documents use the supplied contact details and omit Cineplex, disputed XOYO dates and unverified publication credit. Project work is labelled as project work. No staff-management, trade certification, driving licence, clinical training or enterprise-system proficiency has been invented.
+Application records and outcomes are unchanged.

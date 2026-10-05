@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "CDI College",
+  "title": "Administrative Assistant",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management and MSc graduate with customer-service experience and freelance client work. Reviews scientific information and records corrections at Outlier. Interested in campus administration and helping staff and students access clear information.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Interested in campus administration and helping staff and students access clear information.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I’m applying for the Administrative Assistant position at your North York campus. I have a Marketing Management BA and an MSc, with customer-service experience at Tesco and freelance projects for business clients.",
-      "At Tesco, I handled enquiries and payments. My current work at Outlier involves checking scientific claims and documenting errors, while my website projects required clear communication with clients about content and revisions. I would use that mix of service and checking experience when responding to campus enquiries and maintaining records.",
-      "Having recently completed postgraduate study, I’m interested in the work that keeps a college running day to day. I’d welcome the chance to discuss how I could support your campus team."
+      "I’m applying for the Administrative Assistant position at your North York campus. My current work at Outlier involves checking scientific claims and documenting errors, while my website projects required clear communication with clients about content and revisions. I would use that mix of service and checking experience when responding to campus enquiries and maintaining records.",
+      "Having recently completed postgraduate study, I’m interested in the work that keeps a college running day to day. I’d welcome the chance to discuss how I could support your campus team.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

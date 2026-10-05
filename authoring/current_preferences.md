@@ -1,3 +1,9 @@
+Latest override: 5 October 2026, 18:04 ET
+
+Exclude ALL prior retail, fast-food, hospitality, bar, cinema and casual service employment from resumes, letters and candidate-fit evidence. KFC is explicitly included. Never anonymously reuse the same employment as stock handling, till work, food service or customer-service background. Use Toronto, ON in headers. Follow Daniel_Spurr_Project_Instructions_v15.md. Graduate operations programmes must lead with business education, paid AI review and relevant project ownership.
+
+Historical instructions below are superseded wherever they conflict.
+
 Latest override: 5 October 2026
 
 No Tesco or Cineplex on resumes or cover letters, including anonymous reuse of their duties. Use Toronto, ON in headers. Prioritize paid AI evaluation/senior review, relevant research methods and applied AI projects. Read Daniel_Spurr_Project_Instructions_v14.md before drafting. Historical scripts and packets contain superseded copy and require review before reuse.

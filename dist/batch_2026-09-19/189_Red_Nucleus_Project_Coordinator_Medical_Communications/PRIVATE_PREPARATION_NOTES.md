@@ -1,37 +1,20 @@
-# 189 | Red Nucleus | Project Coordinator (Medical Communications)
+# Red Nucleus | Project Coordinator (Medical Communications)
 
-Checked 19 September 2026. Prepared, not submitted.
+Private preparation notes. Do not upload to an employer.
 
-https://ca.linkedin.com/jobs/view/project-coordinator-medical-communications-at-red-nucleus-4466534906
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-$52,000-$68,000 CAD
+Relevant evidence: BA Marketing Management; Freelance WordPress and PPC work; SPSS survey analysis; paid AI evaluation and senior review at Outlier
 
-Hybrid Toronto; occasional travel under 10%
+Eligibility / practical checks: Business client projects and scientific-content checking are relevant.; No medical/regulatory/legal submission work, agency resourcing or dedicated project-coordinator tenure established.; Occasional travel required.
 
-Bachelor degree; one to two years of project coordination or related administration. Agency/medical communications experience and project systems preferred.
+Vacancy: https://ca.linkedin.com/jobs/view/project-coordinator-medical-communications-at-red-nucleus-4466534906
+Source checked: 2026-09-22
+Search evidence only
 
-Business client projects and scientific-content checking are relevant. No medical/regulatory/legal submission work, agency resourcing or dedicated project-coordinator tenure established. Occasional travel required.
+Review the live advert, duty classification and private notes. Use actual permit dates on the form. Nothing has been submitted.
 
-Requirements 27/40; evidence 26/30; tools 13/20; practical fit 8/10. Read the specific gap before investing time.
+Support project schedules, status reports, document submission tracking, meeting records and invoicing under senior team guidance. NOC and TEER are audit estimates from duties, not employer or IRCC determinations.
 
-Individual advert read on 19 September and an Apply entry point was displayed. Later application screens are unverified; use Closed if unavailable.
-
-
-
-Not classified in this search. A coordinator or analyst title does not establish TEER or PR eligibility; the actual duties and employment arrangement need checking.
-
-Prepared at Daniel's request. No application has been submitted by this update.
-
-Contact details preserve the supplied resume template: danielspurr60@gmail.com and (437) 432-1860. The connected account uses a different email; confirm that the template address is monitored before sending.
-
-Current location is Markham. No street address, date of birth, nationality, licence claim or immigration-status promise is included in the employer-facing PDFs.
-
-Use actual work-permit dates and answer current and future sponsorship questions separately. The permit expiry has not been verified.
-
-No CRM proficiency, outbound-sales history, insurance experience, staff-management history, certification or performance metric has been invented.
-
-Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
-
-XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
-
-ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+Application records and outcomes are unchanged.

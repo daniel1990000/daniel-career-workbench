@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "WELLSTAR / DoctorCare",
+  "title": "Medical Billing Specialist, DoctorCare",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with an MSc, freelance client projects and customer-service experience. Current review work involves checking information and recording errors. Seeking a medical billing specialist, doctorcare role.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking a medical billing specialist, doctorcare role.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Document findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and service",
-        "Word, Excel and PowerPoint; WordPress; client briefs; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I am applying for the Medical Billing Specialist role at DoctorCare. My background combines customer service, freelance client work and scientific-content review.",
-      "At Outlier, I check information against source material and explain what needs correcting. I also handled customer enquiries and payments at Tesco, and have worked directly with two website clients on their requirements and revisions. I am used to checking details and explaining an issue clearly to someone who needs an answer.",
-      "I would like to apply those skills to resolving billing discrepancies and supporting practices. OHIP and EMR systems would be new to me, so the training described in your advert is particularly relevant. I would welcome the chance to discuss how I could contribute."
+      "I am applying for the Medical Billing Specialist role at DoctorCare. At Outlier, I check information against source material and explain what needs correcting. I am used to checking details and explaining an issue clearly to someone who needs an answer.",
+      "I would like to apply those skills to resolving billing discrepancies and supporting practices. OHIP and EMR systems would be new to me, so the training described in your advert is particularly relevant. I would welcome the chance to discuss how I could contribute.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

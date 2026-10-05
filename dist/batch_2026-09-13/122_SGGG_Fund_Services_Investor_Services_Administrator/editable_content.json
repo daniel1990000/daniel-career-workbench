@@ -1,83 +1,17 @@
 {
-  "job": {
-    "employer": "SGGG Fund Services",
-    "exact_title": "Investor Services Administrator",
-    "location": "Toronto, 121 King Street West",
-    "url": "https://ca.indeed.com/viewjob?jk=b9ed221f12606256",
-    "requisition_id": null,
-    "source_file": "Daniel_job_command_centre_2026-09-03.html",
-    "prior_stage": "Previously found",
-    "urls": [
-      "https://ca.indeed.com/viewjob?jk=b9ed221f12606256"
-    ],
-    "source_files": [
-      "Daniel_job_command_centre_2026-09-03.html"
-    ],
-    "uid": "8529cbff34c58903934e",
-    "kind": "history",
-    "title": "Investor Services Administrator",
-    "initial_stage": "Previously found",
-    "id": "122",
-    "initial_record": {},
-    "mode": "Hybrid; heavily weighted remote",
-    "packet": true,
-    "lane": "Insurance & financial operations",
-    "availability": "advert_available_form_unverified",
-    "scope": "in_scope",
-    "checked_date": "2026-09-13",
-    "source_urls": [
-      "https://ca.indeed.com/viewjob?jk=b9ed221f12606256"
-    ],
-    "application_url": null,
-    "status_reason": "An individual vacancy advert was retrievable. An accessible advert alone does not verify that all application steps accept submissions.",
-    "duplicate_of": null,
-    "prior_id": "PAST-193",
-    "checked": "2026-09-13",
-    "reopened": true,
-    "cohort": "Previous work, advert found again",
-    "source_status": "Advert available / form unverified",
-    "form_note": "Exact vacancy text was reviewed. Later login-only or unavailable screening steps could not be checked.",
-    "route": "finance",
-    "priority": "Verify first",
-    "decision": "Verify first",
-    "focus": "investor-service records, data checks and administrative communication",
-    "duties": "Support investor-service records, data checks and administrative communication.",
-    "requirements": "Post-secondary education or alternative experience; intermediate-to-advanced Excel.",
-    "assets": "Financial services and customer service.",
-    "gap": "Excel formulas/data management beyond regular use need confirmation.",
-    "pay": "$55,000–$60,000 CAD /year",
-    "employment": "See advertised working pattern; confirm contract terms",
-    "key": "past_193",
-    "source_type": "Exact employer or employer-posted vacancy advert",
-    "application_note": "Previous work: check your existing application or portal record before submitting again. Eligibility gap remains; packet prepared as a draft for your review.",
-    "next_action": "Check whether you already applied; review the live form and private notes.",
-    "batch_number": 122,
-    "folder": "122_SGGG_Fund_Services_Investor_Services_Administrator",
-    "resume_path": "batch_2026-09-13/122_SGGG_Fund_Services_Investor_Services_Administrator/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/122_SGGG_Fund_Services_Investor_Services_Administrator/Daniel_Spurr_cover_letter.pdf",
-    "notes_path": "batch_2026-09-13/122_SGGG_Fund_Services_Investor_Services_Administrator/PRIVATE_PREPARATION_NOTES.md",
-    "document_version": "2026-09-13 · 122",
-    "evidence": "Outlier numerical/source checks; academic SPSS; customer-service experience; Office."
-  },
+  "employer": "SGGG Fund Services",
+  "title": "Investor Services Administrator",
   "resume": {
     "label": "Research & Operations Support",
     "summary": "Research and marketing graduate with experience reviewing scientific information, analyzing academic survey data and serving customers. Seeking to contribute to investor-service records, data checks and administrative communication.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Review scientific claims and numerical statements for consistency with supporting source material.",
           "Document discrepancies and follow project-specific criteria when assessing the quality of information."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -100,18 +34,24 @@
         ]
       }
     ],
-    "skills": "Information and numerical consistency checks; Excel, Word and PowerPoint; SPSS survey analysis (academic); source verification; customer communication."
+    "skills": [
+      [
+        "Skills",
+        "Information and numerical consistency checks; Excel, Word and PowerPoint; SPSS survey analysis (academic); source verification; customer communication."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi SGGG Fund Services team,",
     "paragraphs": [
       "I’m applying for the Investor Services Administrator position. The work on investor-service records, data checks and administrative communication calls for habits I use in freelance review and research: following instructions, organizing information and communicating issues clearly.",
       "At Outlier, I check scientific claims, citations and numerical statements against source material and project requirements. I maintain review notes and explain discrepancies to project leads while handling concurrent assignments. My MSc research also required organized interview records, policy-document analysis and careful presentation of findings.",
       "Alongside this work, I have delivered WordPress websites for two established business clients from the initial brief through content and launch. I use Word, Excel and PowerPoint, and bring a Marketing Management BA as well as my MSc. I would welcome the opportunity to support your team’s day-to-day work and learn its specific processes."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi SGGG Fund Services team,\n\nI’m applying for the Investor Services Administrator position. The work on investor-service records, data checks and administrative communication calls for habits I use in freelance review and research: following instructions, organizing information and communicating issues clearly.\n\nAt Outlier, I check scientific claims, citations and numerical statements against source material and project requirements. I maintain review notes and explain discrepancies to project leads while handling concurrent assignments. My MSc research also required organized interview records, policy-document analysis and careful presentation of findings.\n\nAlongside this work, I have delivered WordPress websites for two established business clients from the initial brief through content and launch. I use Word, Excel and PowerPoint, and bring a Marketing Management BA as well as my MSc. I would welcome the opportunity to support your team’s day-to-day work and learn its specific processes.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 144
+    "closing": "Kind regards,"
   }
 }

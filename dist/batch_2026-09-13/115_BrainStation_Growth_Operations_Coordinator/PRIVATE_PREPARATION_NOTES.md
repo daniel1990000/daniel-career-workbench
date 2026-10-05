@@ -1,27 +1,20 @@
-# 115 — BrainStation
+# BrainStation | Growth Operations Coordinator
 
-Growth Operations Coordinator
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previous work, advert found again. Prior identifier: PAST-021.
+Relevant evidence: Accurate source review and documentation; Managed freelance client deliverables; paid AI evaluation and senior review at Outlier
 
-Checked: 2026-09-13. Status: Employer form inspected.
+Eligibility / practical checks: Learning-platform systems and formal growth operations are new.
 
-## Application route
+Vacancy: https://job-boards.greenhouse.io/brainstation/jobs/6308469003
+Source checked: 2026-09-22
+Advert available / form unverified
 
-Role-specific application controls and resume/contact fields were visible. Subsequent screening steps may vary; nothing was submitted.
+Review the live advert, duty classification and private notes. Use actual permit dates on the form. Nothing has been submitted.
 
-[Advert](https://job-boards.greenhouse.io/brainstation/jobs/6308469003) · [Application route](https://job-boards.greenhouse.io/brainstation/jobs/6308469003)
+Support learner enquiries, process coordination and growth operations. NOC and TEER are duty-based audit estimates.
 
-## Main check
-
-Learning-platform systems and formal growth operations are new.
-
-Previous work: check your existing application or portal record before submitting again. Use actual screening answers.
-
-## Documents
-
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
-
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

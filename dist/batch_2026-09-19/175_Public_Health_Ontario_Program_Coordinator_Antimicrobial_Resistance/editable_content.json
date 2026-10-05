@@ -1,25 +1,6 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Public Health Ontario",
+  "title": "Program Coordinator, Antimicrobial Resistance",
   "resume": {
     "label": "Research & Analysis Graduate",
     "summary": "MSc graduate with policy research, stakeholder interviews and NVivo analysis. Experience organising research evidence and producing a substantial written dissertation. Seeking research programme support work.",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Document findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -71,11 +44,11 @@
       ],
       [
         "Tools and service",
-        "Word, Excel and PowerPoint; WordPress; client briefs; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
       "I am applying for the Program Coordinator position supporting antimicrobial-resistance research. My MSc involved policy-document analysis, stakeholder interviews and qualitative coding in NVivo.",

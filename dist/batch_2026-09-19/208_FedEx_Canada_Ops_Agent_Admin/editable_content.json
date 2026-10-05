@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "FedEx Canada",
+  "title": "Ops Agent Admin",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with customer-contact experience at Tesco and freelance work for business clients. Reviews source material and records corrections at Outlier. Seeking office-support work involving clear communication and accurate information.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking office-support work involving clear communication and accurate information.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I’m applying for the Ops Agent Admin position listed for Markham. I have customer-contact experience at Tesco, a Marketing Management BA and freelance work with two business clients.",
-      "At Tesco, I handled customer questions and processed payments. My website projects involved clarifying client requirements and following up on content revisions. At Outlier, I now check scientific information against sources and explain corrections in writing. I am familiar with Word and Excel and would use those checking habits when handling office information.",
-      "I’m interested in supporting the team’s administrative procedures and communication with customers and colleagues. I am based in Markham and would welcome the opportunity to discuss the position and its remote working arrangements."
+      "I’m applying for the Ops Agent Admin position listed for Markham. My website projects involved clarifying client requirements and following up on content revisions. At Outlier, I now check scientific information against sources and explain corrections in writing. I am familiar with Word and Excel and would use those checking habits when handling office information.",
+      "I’m interested in supporting the team’s administrative procedures and communication with customers and colleagues. I am based in Toronto and would welcome the opportunity to discuss the position and its remote working arrangements.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

@@ -1,71 +1,17 @@
 {
-  "job": {
-    "key": "sales_33",
-    "employer": "Windcave",
-    "title": "Sales Development Representative",
-    "lane": "Business development",
-    "priority": "Verify first",
-    "pay": "$50,000–$65,000 CAD base plus commission",
-    "location": "Toronto",
-    "mode": "Hybrid, Monday, Tuesday and Friday in office",
-    "duties": "Find prospective merchants, discuss payment needs and qualify opportunities for the sales team.",
-    "requirements": "Recent graduates OR 1–2 years of sales experience; communication and organization.",
-    "assets": "Fintech or payment knowledge is helpful.",
-    "gap": "Recent-graduate window is unspecified. January 2025 MSc award needs checking against it because the alternate sales-tenure route is not established.",
-    "hook": "I’m applying for your sales development opening. My Marketing Management degree and work building business websites provide a basis for researching a merchant’s customer journey and explaining a product in terms that match the business need.",
-    "focus": "merchant research, website customer journeys and clear client communication",
-    "url": "https://ca.linkedin.com/jobs/view/sales-development-representative-at-windcave-4460222415",
-    "linkedin_id": "4460222415",
-    "requisition": null,
-    "checked": "2026-09-13",
-    "employment": "Full-time; permanence not stated",
-    "deadline": null,
-    "source_status": "Advert available / form unverified",
-    "form_note": "Individual vacancy rechecked on 13 September. Resume and letter prepared at your request; eligibility gaps remain in the private notes.",
-    "decision": "Verify first",
-    "packet": true,
-    "source_type": "Employer advert on LinkedIn",
-    "source_label": "Windcave vacancy",
-    "event": null,
-    "application_note": "Previously held role, now with both documents. Read the current form and answer eligibility questions against your actual circumstances. Documents are prepared, not submitted.",
-    "id": "140",
-    "folder": "140_Windcave_Sales_Development_Representative",
-    "resume_path": "batch_2026-09-13/140_Windcave_Sales_Development_Representative/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/140_Windcave_Sales_Development_Representative/Daniel_Spurr_cover_letter.pdf",
-    "document_version": "2026-09-13 · 140",
-    "initial_stage": "Prepared",
-    "next_action": "Review the assumptions and form-specific material, then use your actual eligibility answers.",
-    "uid": "cdd852a48643dffca21f",
-    "kind": "held",
-    "evidence": "Marketing BA; two business clients and PPC/CPA work; Tesco customer service; Outlier research.",
-    "prior_id": "DS26-071",
-    "original_folder": "DS26-071-windcave-sales-development-representative",
-    "cohort": "Previously held, pair completed",
-    "held": true,
-    "availability": "advert_available_form_unverified",
-    "route": "sales",
-    "batch_number": 140,
-    "notes_path": "batch_2026-09-13/140_Windcave_Sales_Development_Representative/PRIVATE_PREPARATION_NOTES.md"
-  },
+  "employer": "Windcave",
+  "title": "Sales Development Representative",
   "resume": {
     "label": "Business Development Support",
-    "summary": "Marketing graduate with customer-service experience, two business website projects and PPC/CPA campaign work. Research background supports careful prospect preparation. Seeking to contribute to merchant research, website customer journeys and clear client communication.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to merchant research, website customer journeys and clear client communication.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Research supporting sources, assess claims and communicate concise review findings to project leads.",
           "Manage concurrent freelance assignments with different requirements and keep clear records of issues and feedback."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -80,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+    "skills": [
+      [
+        "Skills",
+        "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Windcave team,",
     "paragraphs": [
-      "I’m applying for the Sales Development Representative role. My Marketing Management BA, customer-service background and business website projects give me a foundation for merchant research, website customer journeys and clear client communication.",
-      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.",
+      "I’m applying for the Sales Development Representative role. My Marketing Management BA, client-project background and business website projects give me a foundation for merchant research, website customer journeys and clear client communication.",
+      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly.",
       "At Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi Windcave team,\n\nI’m applying for the Sales Development Representative role. My Marketing Management BA, customer-service background and business website projects give me a foundation for merchant research, website customer journeys and clear client communication.\n\nI have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.\n\nAt Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 141
+    "closing": "Kind regards,"
   }
 }

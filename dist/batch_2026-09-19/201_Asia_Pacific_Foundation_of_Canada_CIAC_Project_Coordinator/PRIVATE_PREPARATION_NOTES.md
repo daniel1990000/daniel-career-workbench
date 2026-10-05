@@ -1,37 +1,20 @@
-# 201 | Asia Pacific Foundation of Canada | CIAC Project Coordinator
+# Asia Pacific Foundation of Canada | CIAC Project Coordinator
 
-Checked 19 September 2026. Prepared, not submitted.
+Private preparation notes. Do not upload to an employer.
 
-https://www.asiapacific.ca/about-us/employment-opportunities
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-$27.77/hour; six-month part-time service contract
+Relevant evidence: Stakeholder interviews; NVivo; policy-document analysis; scientific review; marketing education.; paid AI evaluation and senior review at Outlier
 
-Hybrid Toronto; 22.5 hours/week; start by 21 September
+Eligibility / practical checks: Policy research and interviews fit. Senior conference-speaker coordination and advanced administrative workflows are not established. Start date must be feasible. Service-contract status is not assumed to be qualifying PR work.
 
-Research and communication skills, senior-stakeholder confidence, advanced Office and scheduling. Must be legally entitled to work in Canada and available by 21 September.
-
-Policy research and interviews fit. Senior conference-speaker coordination and advanced administrative workflows are not established. Start date must be feasible. Service-contract status is not assumed to be qualifying PR work.
-
-Requirements 27/40; evidence 27/30; tools 12/20; practical fit 6/10. Read the specific gap before investing time.
-
-Employer advert checked on 19 September: closes 21 September at 11:59 p.m. Pacific, may fill earlier. BambooHR entry point resolves but later form fields were not readable.
+Vacancy: https://www.asiapacific.ca/about-us/employment-opportunities
+Source checked: 2026-09-19
+Advert readable / later application screens unverified
 
 Required: ONE merged PDF containing cover, resume, portfolio/link and two professional references with name, title, email and phone. Your portfolio URL is already on the resume. Add your two actual references before merging and submitting; they were not supplied. Available combined PDF is an incomplete preparation copy without references.
 
 Not classified in this search. A coordinator or analyst title does not establish TEER or PR eligibility; the actual duties and employment arrangement need checking.
 
-Prepared at Daniel's request. No application has been submitted by this update.
-
-Contact details preserve the supplied resume template: danielspurr60@gmail.com and (437) 432-1860. The connected account uses a different email; confirm that the template address is monitored before sending.
-
-Current location is Markham. No street address, date of birth, nationality, licence claim or immigration-status promise is included in the employer-facing PDFs.
-
-Use actual work-permit dates and answer current and future sponsorship questions separately. The permit expiry has not been verified.
-
-No CRM proficiency, outbound-sales history, insurance experience, staff-management history, certification or performance metric has been invented.
-
-Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
-
-XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
-
-ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+Application records and outcomes are unchanged.

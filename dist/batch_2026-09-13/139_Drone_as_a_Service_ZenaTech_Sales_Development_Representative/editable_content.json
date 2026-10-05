@@ -1,71 +1,17 @@
 {
-  "job": {
-    "key": "sales_07",
-    "employer": "Drone as a Service (ZenaTech)",
-    "title": "Sales Development Representative",
-    "lane": "Business development",
-    "priority": "Verify first",
-    "pay": "$50,000–$55,000 CAD",
-    "location": "Toronto",
-    "mode": "Confirm schedule",
-    "duties": "Identify commercial prospects for drone services, conduct outreach and record qualified leads.",
-    "requirements": "1–2 years of lead generation or sales support, with entry-level candidates also considered; strong working knowledge of LinkedIn Sales Navigator and CRM platforms.",
-    "assets": "B2B, drone or geospatial interest is helpful.",
-    "gap": "Sales Navigator and CRM proficiency are required but unconfirmed. Confirm actual use before preparing a packet; academic GIS is not drone-service sales experience.",
-    "hook": "Your sales development role combines commercial research with a technical service. My MSc included satellite-imagery analysis in Google Earth Engine and QGIS, so I have a basis for asking useful questions about geospatial work without presenting myself as a drone operator.",
-    "focus": "technical subject research, geospatial coursework and clear commercial writing",
-    "url": "https://ca.linkedin.com/jobs/view/sales-development-representative-at-drone-as-a-service-4446773279",
-    "linkedin_id": "4446773279",
-    "requisition": null,
-    "checked": "2026-09-13",
-    "employment": "Full-time; permanence not stated",
-    "deadline": null,
-    "source_status": "Advert available / form unverified",
-    "form_note": "Individual vacancy rechecked on 13 September. Resume and letter prepared at your request; eligibility gaps remain in the private notes.",
-    "decision": "Verify first",
-    "packet": true,
-    "source_type": "Employer advert on LinkedIn",
-    "source_label": "Drone as a Service (ZenaTech) vacancy",
-    "event": null,
-    "application_note": "Previously held role, now with both documents. Read the current form and answer eligibility questions against your actual circumstances. Documents are prepared, not submitted.",
-    "id": "139",
-    "folder": "139_Drone_as_a_Service_ZenaTech_Sales_Development_Representative",
-    "resume_path": "batch_2026-09-13/139_Drone_as_a_Service_ZenaTech_Sales_Development_Representative/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/139_Drone_as_a_Service_ZenaTech_Sales_Development_Representative/Daniel_Spurr_cover_letter.pdf",
-    "document_version": "2026-09-13 · 139",
-    "initial_stage": "Prepared",
-    "next_action": "Review the assumptions and form-specific material, then use your actual eligibility answers.",
-    "uid": "0f90ae1fe8e7b4fbeedc",
-    "kind": "held",
-    "evidence": "Marketing BA; two business clients and PPC/CPA work; Tesco customer service; Outlier research.",
-    "prior_id": "DS26-070",
-    "original_folder": "DS26-070-drone-as-a-service-zenatech-sales-development-representative",
-    "cohort": "Previously held, pair completed",
-    "held": true,
-    "availability": "advert_available_form_unverified",
-    "route": "sales",
-    "batch_number": 139,
-    "notes_path": "batch_2026-09-13/139_Drone_as_a_Service_ZenaTech_Sales_Development_Representative/PRIVATE_PREPARATION_NOTES.md"
-  },
+  "employer": "Drone as a Service (ZenaTech)",
+  "title": "Sales Development Representative",
   "resume": {
     "label": "Business Development Support",
-    "summary": "Marketing graduate with customer-service experience, two business website projects and PPC/CPA campaign work. Research background supports careful prospect preparation. Seeking to contribute to technical subject research, geospatial coursework and clear commercial writing.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to technical subject research, geospatial coursework and clear commercial writing.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Research supporting sources, assess claims and communicate concise review findings to project leads.",
           "Manage concurrent freelance assignments with different requirements and keep clear records of issues and feedback."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -80,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+    "skills": [
+      [
+        "Skills",
+        "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Drone as a Service (ZenaTech) team,",
     "paragraphs": [
-      "I’m applying for the Sales Development Representative role. My Marketing Management BA, customer-service background and business website projects give me a foundation for technical subject research, geospatial coursework and clear commercial writing.",
-      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.",
+      "I’m applying for the Sales Development Representative role. My Marketing Management BA, client-project background and business website projects give me a foundation for technical subject research, geospatial coursework and clear commercial writing.",
+      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly.",
       "At Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi Drone as a Service (ZenaTech) team,\n\nI’m applying for the Sales Development Representative role. My Marketing Management BA, customer-service background and business website projects give me a foundation for technical subject research, geospatial coursework and clear commercial writing.\n\nI have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.\n\nAt Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 145
+    "closing": "Kind regards,"
   }
 }

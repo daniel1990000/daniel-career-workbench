@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Second Harvest",
+  "title": "Partner Relations Coordinator (Toronto)",
   "resume": {
     "label": "Environmental Policy & Research Graduate",
-    "summary": "MSc Climate Change and Marketing Management graduate with customer-service experience and business-client website projects. Reviews scientific information and documents corrections at Outlier. Interested in supporting food rescue partners and maintaining clear, accurate information.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Interested in supporting food rescue partners and maintaining clear, accurate information.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I’m applying for the Partner Relations Coordinator role in Toronto. My background combines an MSc in Climate Change, a Marketing Management BA and customer-service experience. The connection between reducing food waste and supporting local organisations makes this role particularly appealing.",
-      "At Tesco, I handled customer enquiries and payments. My freelance website projects involved clarifying requirements with business clients and working through revisions. I now review scientific claims at Outlier, checking sources and explaining corrections to project leads.",
-      "I would bring that mix of communication and careful information checking to partner enquiries and compliance records. I’m based in Markham and would welcome the chance to discuss how I could support your Toronto team."
+      "I’m applying for the Partner Relations Coordinator role in Toronto. The connection between reducing food waste and supporting local organisations makes this role particularly appealing. My freelance website projects involved clarifying requirements with business clients and working through revisions. I now review scientific claims at Outlier, checking sources and explaining corrections to project leads.",
+      "I would bring that mix of communication and careful information checking to partner enquiries and compliance records. I’m based in Toronto and would welcome the chance to discuss how I could support your Toronto team.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

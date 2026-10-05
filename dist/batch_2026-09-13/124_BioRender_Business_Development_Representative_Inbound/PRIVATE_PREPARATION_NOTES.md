@@ -1,27 +1,20 @@
-# 124 — BioRender
+# BioRender | Business Development Representative, Inbound
 
-Business Development Representative, Inbound
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previous work, advert found again. Prior identifier: PAST-019.
+Relevant evidence: Marketing BA; two business clients and PPC/CPA work; Outlier research.
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: No sales quota, scientific illustration software or CRM expertise is claimed.
 
-## Application route
-
-Exact vacancy text was reviewed. Later login-only or unavailable screening steps could not be checked.
-
-[Advert](https://ca.linkedin.com/jobs/view/business-development-representative-inbound-at-biorender-4446966629) · [Application route](https://ca.linkedin.com/jobs/view/business-development-representative-inbound-at-biorender-4446966629)
-
-## Main check
-
-No sales quota, scientific illustration software or CRM expertise is claimed.
+Vacancy: https://ca.linkedin.com/jobs/view/business-development-representative-inbound-at-biorender-4446966629
+Source checked: 2026-09-13
+Advert available / form unverified
 
 Previous work: check your existing application or portal record before submitting again. Use actual screening answers.
 
-## Documents
 
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
 
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

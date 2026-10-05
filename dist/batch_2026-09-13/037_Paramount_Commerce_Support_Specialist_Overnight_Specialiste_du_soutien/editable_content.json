@@ -1,64 +1,17 @@
 {
-  "job": {
-    "key": "paramount_support",
-    "employer": "Paramount Commerce",
-    "title": "Support Specialist (Overnight) / Spécialiste du soutien",
-    "route": "support",
-    "lane": "Client services & implementation",
-    "priority": "Selective",
-    "decision": "Selective",
-    "location": "Remote, Canada / Toronto",
-    "mode": "Remote; 00:00–08:30 Eastern, rotating days",
-    "pay": "$47,000–$55,000 CAD/year",
-    "duties": "Resolve payment-related customer questions and follow escalation procedures overnight.",
-    "requirements": "About two years of support/contact-centre experience and clear communication.",
-    "assets": "Payment support experience.",
-    "gap": "Contact-centre KPI experience is unconfirmed. Confirm overnight availability; the reviewed requirements do not mandate French.",
-    "url": "https://ca.linkedin.com/jobs/view/support-specialist-overnight-sp%C3%A9cialiste-du-soutien-at-paramount-commerce-4463466300",
-    "uid": "1c953419bea4bf600e54",
-    "kind": "new",
-    "cohort": "New search",
-    "checked": "2026-09-13",
-    "employment": "Remote; 00:00–08:30 Eastern, rotating days",
-    "deadline": null,
-    "packet": true,
-    "source_status": "Advert available / form unverified",
-    "source_type": "Employer-posted vacancy advert",
-    "form_note": "Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.",
-    "application_note": "Use your actual work-permit dates and screening answers. These documents have not been submitted.",
-    "initial_stage": "Prepared",
-    "next_action": "Review private preparation notes and the live application form, then apply if the requirements and terms work for you.",
-    "linkedin_id": "4463466300",
-    "application_url": "https://ca.linkedin.com/jobs/view/support-specialist-overnight-sp%C3%A9cialiste-du-soutien-at-paramount-commerce-4463466300",
-    "id": "037",
-    "batch_number": 37,
-    "folder": "037_Paramount_Commerce_Support_Specialist_Overnight_Specialiste_du_soutien",
-    "resume_path": "batch_2026-09-13/037_Paramount_Commerce_Support_Specialist_Overnight_Specialiste_du_soutien/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/037_Paramount_Commerce_Support_Specialist_Overnight_Specialiste_du_soutien/Daniel_Spurr_cover_letter.pdf",
-    "notes_path": "batch_2026-09-13/037_Paramount_Commerce_Support_Specialist_Overnight_Specialiste_du_soutien/PRIVATE_PREPARATION_NOTES.md",
-    "document_version": "2026-09-13 · 037",
-    "focus": "overnight payment support and clear issue records",
-    "evidence": "Tesco customer service, 2017–2019; two business website projects; Outlier review and documentation."
-  },
+  "employer": "Paramount Commerce",
+  "title": "Support Specialist (Overnight) / Spécialiste du soutien",
   "resume": {
     "label": "Client Services & Support",
-    "summary": "Customer-service background supported by business website projects and freelance scientific review. Marketing BA and climate-policy MSc graduate. Seeking to contribute to overnight payment support and clear issue records.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to overnight payment support and clear issue records.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Check information carefully, record issues clearly and communicate feedback to project leads.",
           "Work to project-specific instructions across concurrent assignments requiring independent attention and judgement."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -73,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Customer enquiries and clear explanations; record keeping; Word, Excel and PowerPoint; WordPress; issue documentation and source checks."
+    "skills": [
+      [
+        "Skills",
+        "record keeping; Word, Excel and PowerPoint; WordPress; issue documentation and source checks."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Paramount Commerce team,",
     "paragraphs": [
-      "I’m applying for the Support Specialist (Overnight) / Spécialiste du soutien role. I would like to bring customer-service experience, clear communication and careful information handling to overnight payment support and clear issue records.",
-      "At Tesco from 2017 to 2019, I handled checkout service, customer questions and stock-related tasks. I have also built WordPress websites for two established business clients, working from their briefs through content and launch. These experiences gave me practice understanding a request and explaining information in a useful way.",
+      "I’m applying for the Support Specialist (Overnight) / Spécialiste du soutien role.",
+      "I have also built WordPress websites for two established business clients, working from their briefs through content and launch. These experiences gave me practice understanding a request and explaining information in a useful way.",
       "In my freelance work at Outlier, I check scientific content against sources and project instructions, document issues and communicate feedback to project leads. I use Word, Excel and PowerPoint and am comfortable learning through detailed instructions. I would bring patience and attention to detail to your team while learning the product and support systems."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi Paramount Commerce team,\n\nI’m applying for the Support Specialist (Overnight) / Spécialiste du soutien role. I would like to bring customer-service experience, clear communication and careful information handling to overnight payment support and clear issue records.\n\nAt Tesco from 2017 to 2019, I handled checkout service, customer questions and stock-related tasks. I have also built WordPress websites for two established business clients, working from their briefs through content and launch. These experiences gave me practice understanding a request and explaining information in a useful way.\n\nIn my freelance work at Outlier, I check scientific content against sources and project instructions, document issues and communicate feedback to project leads. I use Word, Excel and PowerPoint and am comfortable learning through detailed instructions. I would bring patience and attention to detail to your team while learning the product and support systems.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 143
+    "closing": "Kind regards,"
   }
 }

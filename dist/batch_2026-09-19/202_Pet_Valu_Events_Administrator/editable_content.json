@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Pet Valu",
+  "title": "Events Administrator",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Markham-based Marketing Management graduate with client website projects and customer-service experience. Reviews information and records corrections in current freelance work. Seeking to support event administration, enquiries and programme records.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to support event administration, enquiries and programme records.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I’m applying for the Events Administrator contract in Markham. I have a Marketing Management BA, experience handling customer enquiries at Tesco and freelance website work for two business clients.",
+      "I’m applying for the Events Administrator contract in Markham.",
       "For those projects, I discussed the brief with each client and worked through content and revisions to launch. At Outlier, I check scientific claims and supporting sources and document corrections. I would use the same checking habits when maintaining event information and following up on incomplete records.",
-      "The administrative side of events appeals to me, particularly keeping information clear for the people taking part. I’m based in Markham and would welcome the chance to discuss the work your team needs through December."
+      "The administrative side of events appeals to me, particularly keeping information clear for the people taking part. I’m based in Toronto and would welcome the chance to discuss the work your team needs through December."
     ],
     "closing": "Thanks for your time,"
   }

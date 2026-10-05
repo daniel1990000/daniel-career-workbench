@@ -1,35 +1,20 @@
-# 165 | Notified | Proofreader
+# Notified | Proofreader
 
-Checked 19 September 2026. Prepared, not submitted.
+Private preparation notes. Do not upload to an employer.
 
-https://ca.linkedin.com/jobs/view/proofreader-at-notified-4449647822
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
+
+Relevant evidence: Outlier scientific-content review; Sahel Futures independent research project; Marketing BA
+
+Eligibility / practical checks: Outlier review and independent editorial work fit. Newswire distribution and SEDAR/EDGAR are new. Confirm late shifts and weekend availability.
+
+Vacancy: https://ca.linkedin.com/jobs/view/proofreader-at-notified-4449647822
+Source checked: 2026-09-19
+Advert available / form unverified
 
 
-
-$25 CAD/hour
-
-Remote flexibility; 3 pm-11:30 pm ET; occasional weekend/on-call work
-
-Outlier review and independent editorial work fit. Newswire distribution and SEDAR/EDGAR are new. Confirm late shifts and weekend availability.
-
-Requirements 35/40; relevant evidence 27/30; tools 12/20; practical fit 7/10. Outlier review and independent editorial work fit. Newswire distribution and SEDAR/EDGAR are new. Confirm late shifts and weekend availability.
-
-The full individual advert was read on 19 September and displays Apply. Later application screens have not been verified. Use Closed if the vacancy has since disappeared.
 
 Not classified in this search. Do not assume PR eligibility from this title; check actual duties and current programme requirements.
 
-Prepared at Daniel's request. No application has been submitted by this update.
-
-Contact details preserve the supplied resume template: danielspurr60@gmail.com and (437) 432-1860. The connected account uses a different email; confirm that the template address is monitored before sending.
-
-Current location is Markham. No street address, date of birth, nationality, licence claim or immigration-status promise is included in the employer-facing PDFs.
-
-Use actual work-permit dates and answer current and future sponsorship questions separately. The permit expiry has not been verified.
-
-No CRM proficiency, outbound-sales history, insurance experience, staff-management history, certification or performance metric has been invented.
-
-Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
-
-XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
-
-ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+Application records and outcomes are unchanged.

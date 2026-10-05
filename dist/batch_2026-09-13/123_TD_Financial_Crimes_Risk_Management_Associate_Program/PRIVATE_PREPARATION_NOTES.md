@@ -1,27 +1,20 @@
-# 123 — TD
+# TD | Financial Crimes Risk Management Associate Program
 
-Financial Crimes Risk Management Associate Program
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previous work, advert found again. Prior identifier: PAST-214.
+Relevant evidence: Outlier numerical/source checks; academic SPSS; Office.
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: Daniel's bachelor's degree was completed in 2023, outside the stated window.
 
-## Application route
-
-Exact vacancy text was reviewed. Later login-only or unavailable screening steps could not be checked.
-
-[Advert](https://ca.indeed.com/viewjob?jk=2958569b38dbfc6d) · [Application route](https://ca.indeed.com/viewjob?jk=2958569b38dbfc6d)
-
-## Main check
-
-Daniel's bachelor's degree was completed in 2023, outside the stated window.
+Vacancy: https://ca.indeed.com/viewjob?jk=2958569b38dbfc6d
+Source checked: 2026-09-13
+Advert available / form unverified
 
 Previous work: check your existing application or portal record before submitting again. Eligibility gap remains; packet prepared as a draft for your review.
 
-## Documents
 
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
 
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

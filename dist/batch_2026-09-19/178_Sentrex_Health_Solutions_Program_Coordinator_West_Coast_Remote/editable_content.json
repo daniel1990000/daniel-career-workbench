@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Sentrex Health Solutions",
+  "title": "Program Coordinator - West Coast (Remote)",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with an MSc, customer-service experience and freelance client work. Reviews scientific information and documents errors at Outlier. Seeking to support accurate programme records, correspondence and administrative follow-up.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to support accurate programme records, correspondence and administrative follow-up.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,14 +45,14 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I am applying for the remote Program Coordinator position. My background includes customer service at Tesco, website projects for two business clients and current scientific-content review at Outlier.",
+      "I am applying for the remote Program Coordinator position.",
       "At Outlier, I check information against source material and explain corrections in writing. My client website work involved clarifying requirements, preparing content and working through revisions. I also completed an MSc dissertation that required careful organisation of interviews and policy documents.",
       "I would bring those habits to checking programme records, preparing correspondence and following up on missing information. Patient Support Program systems and safety-data procedures would be new to me, and I would follow the team’s guidance closely. I would welcome the chance to discuss the role and its working hours."
     ],

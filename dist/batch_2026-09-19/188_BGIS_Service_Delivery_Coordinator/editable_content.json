@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "BGIS",
+  "title": "Service Delivery Coordinator",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with customer-service experience, business website projects and current scientific-content review work. Checks supporting information and explains corrections in writing. Seeking to develop facilities service administration experience.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to develop facilities service administration experience.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,14 +45,14 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I am applying for the Service Delivery Coordinator position in Toronto. My background includes customer service at Tesco, website projects for two businesses and a Marketing Management BA.",
+      "I am applying for the Service Delivery Coordinator position in Toronto.",
       "For the website projects, I worked directly with clients on their briefs, content and revisions. At Outlier, I now check scientific claims against supporting sources and document errors. I would use those checking and communication habits to follow up on service requests and missing paperwork.",
       "The mix of customer enquiries, work-order tracking and reporting interests me. Facilities systems and purchase-order processes would be new to me, so I would take care to learn the procedures and refer unfamiliar issues to the appropriate colleague. I would welcome the chance to discuss the role."
     ],

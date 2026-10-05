@@ -1,41 +1,20 @@
-# S26-076 · Petro v plus · retail store supervisor
+# Petro v plus | retail store supervisor
 
-Prepared 26 September 2026. **Private preparation notes: do not attach to an employer application.**
+Private preparation notes. Do not upload to an employer.
 
-Decision: **Stretch**. Priority 48/100; hiring fit 52/100. These are relative judgements, not offer probabilities.
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-## Source and timing
+Relevant evidence: BA Marketing Management; paid AI evaluation and senior review at Outlier
 
-https://www.jobbank.gc.ca/jobsearch/jobposting/50121812
+Eligibility / practical checks: no prior staff supervision is claimed.; Confirm that the role has no individual sales quota.
 
-Requisition: 50121812. Deadline: 2026-10-06.
-
+Vacancy: https://www.jobbank.gc.ca/jobsearch/jobposting/50121812
+Source checked: 2026-09-26
 Advert accessible; advertised end date current on 26 September. Employer identity and later application screens not independently verified.
-
-## Job and practical terms
-
-Cash handling and reliable convenience-store service.
-
-Education: Secondary (high) school graduation certificate. Experience: 7 months to less than 1 year. English. Read the source for the complete duty and software list.
-
-Etobicoke, ONM9W 4J9 · On-site. $37.50 hourly / 30 hours per week · below $60k preference
-
-CAD; hourly annual equivalents use the minimum and maximum hours actually advertised, including biweekly adjustment. Not guaranteed annual earnings.
-
-Accepted search locality; exact door-to-door transit route and shift feasibility remain unverified. No driving requirement found in the inspected advert.
-
-## Why this lead / gaps
-
-Tesco Customer Assistant, 2017–2019; KFC service; BA Marketing Management; Outlier written review. No prior retail-management claim.
-
-Tesco customer assistance and stock replenishment are relevant; no prior staff supervision is claimed. Confirm that the role has no individual sales quota.
-
-The Job Bank advert links to NOC 62010 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
-
-## Before submitting
 
 Review the full advert and the specific gaps before sending. Confirm the workplace, shift times and transit journey from Markham. No application submitted.
 
-Use the resume and cover PDF only after checking the advert and its requirements. Answer screening questions using actual experience, current permit conditions and expiry dates. The forms have not been completed and nothing has been submitted.
+The Job Bank advert links to NOC 62010 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
 
-The employer-facing documents use the supplied contact details and omit Cineplex, disputed XOYO dates and unverified publication credit. Project work is labelled as project work. No staff-management, trade certification, driving licence, clinical training or enterprise-system proficiency has been invented.
+Application records and outcomes are unchanged.

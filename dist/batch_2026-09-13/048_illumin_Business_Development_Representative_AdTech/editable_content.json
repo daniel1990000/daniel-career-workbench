@@ -1,64 +1,17 @@
 {
-  "job": {
-    "key": "illumin_bdr",
-    "employer": "illumin",
-    "title": "Business Development Representative – AdTech",
-    "route": "sales",
-    "lane": "Business development & recruiting",
-    "priority": "Selective",
-    "decision": "Selective",
-    "location": "Toronto",
-    "mode": "Confirm office pattern",
-    "pay": "$55,000–$75,000 CAD base plus variable compensation",
-    "duties": "Research advertising prospects, qualify opportunities and support sales pipeline development.",
-    "requirements": "Customer-facing or business-development experience and comfort using CRM tools.",
-    "assets": "Advertising and digital marketing knowledge.",
-    "gap": "PPC/CPA work is relevant; CRM proficiency and professional prospecting results are unconfirmed.",
-    "url": "https://ca.linkedin.com/jobs/view/business-development-representative-adtech-at-illumin-4463869938",
-    "uid": "024e911ef99f00949630",
-    "kind": "new",
-    "cohort": "New search",
-    "checked": "2026-09-13",
-    "employment": "Confirm office pattern",
-    "deadline": null,
-    "packet": true,
-    "source_status": "Advert available / form unverified",
-    "source_type": "Employer-posted vacancy advert",
-    "form_note": "Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.",
-    "application_note": "Use your actual work-permit dates and screening answers. These documents have not been submitted.",
-    "initial_stage": "Prepared",
-    "next_action": "Review private preparation notes and the live application form, then apply if the requirements and terms work for you.",
-    "linkedin_id": "4463869938",
-    "application_url": "https://ca.linkedin.com/jobs/view/business-development-representative-adtech-at-illumin-4463869938",
-    "id": "048",
-    "batch_number": 48,
-    "folder": "048_illumin_Business_Development_Representative_AdTech",
-    "resume_path": "batch_2026-09-13/048_illumin_Business_Development_Representative_AdTech/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/048_illumin_Business_Development_Representative_AdTech/Daniel_Spurr_cover_letter.pdf",
-    "notes_path": "batch_2026-09-13/048_illumin_Business_Development_Representative_AdTech/PRIVATE_PREPARATION_NOTES.md",
-    "document_version": "2026-09-13 · 048",
-    "focus": "advertising prospect research and lead development",
-    "evidence": "Marketing BA; two business clients and PPC/CPA work; Tesco customer service; Outlier research."
-  },
+  "employer": "illumin",
+  "title": "Business Development Representative, AdTech",
   "resume": {
     "label": "Business Development Support",
-    "summary": "Marketing graduate with customer-service experience, two business website projects and PPC/CPA campaign work. Research background supports careful prospect preparation. Seeking to contribute to advertising prospect research and lead development.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to advertising prospect research and lead development.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Research supporting sources, assess claims and communicate concise review findings to project leads.",
           "Manage concurrent freelance assignments with different requirements and keep clear records of issues and feedback."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -73,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+    "skills": [
+      [
+        "Skills",
+        "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi illumin team,",
     "paragraphs": [
-      "I’m applying for the Business Development Representative – AdTech role. My Marketing Management BA, customer-service background and business website projects give me a foundation for advertising prospect research and lead development.",
-      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.",
+      "I’m applying for the Business Development Representative - AdTech role. My Marketing Management BA, client-project background and business website projects give me a foundation for advertising prospect research and lead development.",
+      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly.",
       "At Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi illumin team,\n\nI’m applying for the Business Development Representative – AdTech role. My Marketing Management BA, customer-service background and business website projects give me a foundation for advertising prospect research and lead development.\n\nI have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.\n\nAt Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 139
+    "closing": "Kind regards,"
   }
 }

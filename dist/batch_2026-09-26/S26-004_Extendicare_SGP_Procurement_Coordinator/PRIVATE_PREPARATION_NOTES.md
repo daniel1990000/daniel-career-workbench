@@ -1,41 +1,20 @@
-# S26-004 · Extendicare / SGP · Procurement Coordinator
+# Extendicare / SGP | Procurement Coordinator
 
-Prepared 26 September 2026. **Private preparation notes: do not attach to an employer application.**
+Private preparation notes. Do not upload to an employer.
 
-Decision: **Consider**. Priority 78/100; hiring fit 82/100. These are relative judgements, not offer probabilities.
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-## Source and timing
+Relevant evidence: BA Marketing Management; personal/commercial Alibaba/Taobao sourcing and WeChat supplier negotiation; WordPress business projects; Outlier review.
 
-https://career.extendicare.com/job-posts/r34592/
+Eligibility / practical checks: Customer-service tenure, business education, WordPress and personal/commercial Chinese sourcing are relevant. Professional procurement, Workday and SharePoint depth are unconfirmed; pay and hybrid days need checking.
 
-Requisition: R34592. Deadline: Not stated; recheck live advert.
-
+Vacancy: https://career.extendicare.com/job-posts/r34592/
+Source checked: 2026-09-26
 Direct employer advert and apply link available on 26 September; later form screens unverified.
-
-## Job and practical terms
-
-Maintain purchasing records, support suppliers and members, and update procurement websites and catalogues.
-
-Related business degree and 1–3 years in procurement, administration, customer service or related business work; Microsoft 365. ERP and CMS experience are assets.
-
-3000 Steeles Avenue East, Suite 400, Markham, ON; hybrid · Hybrid, Markham. Pay not stated; verify base salary
-
-Base pay and currency as stated. Annual equivalents are comparisons, not guaranteed earnings.
-
-Confirm hybrid days and the Markham transit route.
-
-## Why this lead / gaps
-
-BA Marketing Management; personal/commercial Alibaba/Taobao sourcing and WeChat supplier negotiation; WordPress business projects; Tesco customer service; Outlier review.
-
-Customer-service tenure, business education, WordPress and personal/commercial Chinese sourcing are relevant. Professional procurement, Workday and SharePoint depth are unconfirmed; pay and hybrid days need checking.
-
-Purchasing/supplier coordination is provisionally NOC 12102, TEER 2. Confirm actual duties.
-
-## Before submitting
 
 Review the identified gaps and employer requirements before submitting. No application submitted.
 
-Use the resume and cover PDF only after checking the advert and its requirements. Answer screening questions using actual experience, current permit conditions and expiry dates. The forms have not been completed and nothing has been submitted.
+Purchasing/supplier coordination is provisionally NOC 12102, TEER 2. Confirm actual duties.
 
-The employer-facing documents use the supplied contact details and omit Cineplex, disputed XOYO dates and unverified publication credit. Project work is labelled as project work. No staff-management, trade certification, driving licence, clinical training or enterprise-system proficiency has been invented.
+Application records and outcomes are unchanged.

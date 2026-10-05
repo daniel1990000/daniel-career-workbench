@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "CI Financial",
+  "title": "Policy Service Coordinator",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with customer-service experience and current information-review work. Checks source material, documents corrections and communicates with business clients on website projects. Seeking to develop policy-service administration experience.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to develop policy-service administration experience.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,14 +45,14 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I am applying for the Policy Service Coordinator position. I have a Marketing Management BA, customer-service experience at Tesco and current work reviewing scientific information at Outlier.",
+      "I am applying for the Policy Service Coordinator position.",
       "At Outlier, I check claims against their sources and explain errors in written feedback. I have also built websites for two business clients, discussing their requirements and revisions. Those experiences have taught me to check details and keep follow-up clear when information needs correcting.",
       "I would use that approach when reviewing policy requests, identifying missing documents and responding to enquiries. Insurance administration would be a new field for me, and I would follow the relevant procedures carefully while learning your systems. I would welcome a conversation about the role and your team."
     ],

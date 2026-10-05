@@ -1,27 +1,20 @@
-# 037 — Paramount Commerce
+# Paramount Commerce | Support Specialist (Overnight) / Spécialiste du soutien
 
-Support Specialist (Overnight) / Spécialiste du soutien
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: New search. Prior identifier: New vacancy.
+Relevant evidence: two business website projects; Outlier review and documentation.
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: Contact-centre KPI experience is unconfirmed. Confirm overnight availability; the reviewed requirements do not mandate French.
 
-## Application route
-
-Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.
-
-[Advert](https://ca.linkedin.com/jobs/view/support-specialist-overnight-sp%C3%A9cialiste-du-soutien-at-paramount-commerce-4463466300) · [Application route](https://ca.linkedin.com/jobs/view/support-specialist-overnight-sp%C3%A9cialiste-du-soutien-at-paramount-commerce-4463466300)
-
-## Main check
-
-Contact-centre KPI experience is unconfirmed. Confirm overnight availability; the reviewed requirements do not mandate French.
+Vacancy: https://ca.linkedin.com/jobs/view/support-specialist-overnight-sp%C3%A9cialiste-du-soutien-at-paramount-commerce-4463466300
+Source checked: 2026-09-13
+Advert available / form unverified
 
 Use your actual work-permit dates and screening answers. These documents have not been submitted.
 
-## Documents
 
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
 
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

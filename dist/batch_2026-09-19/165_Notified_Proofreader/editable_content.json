@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Notified",
+  "title": "Proofreader",
   "resume": {
     "label": "Research, Editorial & Document Support",
-    "summary": "Research and editorial graduate with paid scientific-content review and an independent research project. Checks sources, wording and the limits of written claims. Customer-service experience supports a move into client-facing proofreading.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Document findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -71,15 +44,15 @@
       ],
       [
         "Tools and service",
-        "Word, Excel and PowerPoint; WordPress; client briefs; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
       "I am applying for the Proofreader position. At Outlier, I review scientific content, check claims against source material and explain errors in written feedback.",
-      "My MSc also involved preparing a 9,850-word dissertation from interviews and policy documents. That gave me practice checking references and keeping a long document consistent. Earlier customer-service work at Tesco taught me to answer questions clearly and handle corrections calmly.",
+      "My MSc also involved preparing a 9,850-word dissertation from interviews and policy documents. That gave me practice checking references and keeping a long document consistent.",
       "I would like to use that experience in a role focused on accurate client copy. I understand that the work includes checking release wording and formatting, and I would be ready to complete a proofreading assessment. Your newswire and filing systems would be new to me, so I would need training in those workflows."
     ],
     "closing": "Thanks for your time,"

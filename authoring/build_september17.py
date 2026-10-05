@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 import re
 import zipfile
+from application_guard import validate_application
 
 import fitz
 from reportlab.pdfbase import pdfmetrics
@@ -121,6 +122,7 @@ def new_canvas(path, job, kind):
     return c
 
 def resume(path, job):
+    validate_application(job, 'resume')
     r = job['resume']
     c = new_canvas(path, job, 'Resume')
     header(c, r['label'])
@@ -156,6 +158,7 @@ def resume(path, job):
     return y
 
 def cover_letter(path, job):
+    validate_application(job, 'cover_letter')
     c = new_canvas(path, job, 'Cover letter')
     header(c, job['resume']['label'])
     text(c, RIGHT, 669, '17 September 2026', 'Libre', 9, MUTED, right=True)

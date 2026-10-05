@@ -1,27 +1,20 @@
-# 112 — BIS Safety Software
+# BIS Safety Software | Software Support Representative
 
-Software Support Representative
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previous work, advert found again. Prior identifier: PAST-016.
+Relevant evidence: Accurate source review and documentation; Managed freelance client deliverables; paid AI evaluation and senior review at Outlier
 
-Checked: 2026-09-13. Status: Employer form inspected.
+Eligibility / practical checks: Direct software-support systems are new
 
-## Application route
+Vacancy: https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779
+Source checked: 2026-09-22
+Advert available / form unverified
 
-Role-specific application controls and resume/contact fields were visible. Subsequent screening steps may vary; nothing was submitted.
+Review the live advert, duty classification and private notes. Use actual permit dates on the form. Nothing has been submitted.
 
-[Advert](https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779) · [Application route](https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779)
+Support customer software questions, issue documentation and support follow-up. NOC and TEER are duty-based audit estimates.
 
-## Main check
-
-Direct software-support systems are new; Tesco customer service supplies the tenure evidence.
-
-Previous work: check your existing application or portal record before submitting again. Use actual screening answers.
-
-## Documents
-
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
-
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

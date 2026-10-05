@@ -1,41 +1,20 @@
-# S26-037 · ViaChem Inc · purchasing officer
+# ViaChem Inc | purchasing officer
 
-Prepared 26 September 2026. **Private preparation notes: do not attach to an employer application.**
+Private preparation notes. Do not upload to an employer.
 
-Decision: **Verify first**. Priority 56/100; hiring fit 55/100. These are relative judgements, not offer probabilities.
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-## Source and timing
+Relevant evidence: BA Marketing Management; personal/commercial Alibaba/Taobao sourcing and WeChat supplier negotiation; WordPress business projects; Outlier review.
 
-https://www.jobbank.gc.ca/jobsearch/jobposting/50068992
+Eligibility / practical checks: Supplier sourcing and negotiation are established as a personal/commercial project, not salaried procurement employment. Industrial purchasing, logistics responsibility and supervision of 5–10 staff are substantial gaps.
 
-Requisition: 50068992. Deadline: 2026-10-01.
-
+Vacancy: https://www.jobbank.gc.ca/jobsearch/jobposting/50068992
+Source checked: 2026-09-26
 Advert accessible; advertised end date current on 26 September. Employer identity and later application screens not independently verified.
-
-## Job and practical terms
-
-Sourcing industrial supplies and assessing supplier offers.
-
-Education: Bachelor's degree. Experience: 1 year to less than 2 years. English. Read the source for the complete duty and software list.
-
-North York, ONM9M 1M4 · On-site. $36.20 hourly / 40 hours per week
-
-CAD; hourly annual equivalents use the minimum and maximum hours actually advertised, including biweekly adjustment. Not guaranteed annual earnings.
-
-Accepted search locality; exact door-to-door transit route and shift feasibility remain unverified. No driving requirement found in the inspected advert.
-
-## Why this lead / gaps
-
-BA Marketing Management; personal/commercial Alibaba/Taobao sourcing and WeChat supplier negotiation; WordPress business projects; Tesco customer service; Outlier review.
-
-Supplier sourcing and negotiation are established as a personal/commercial project, not salaried procurement employment. Industrial purchasing, logistics responsibility and supervision of 5–10 staff are substantial gaps.
-
-The Job Bank advert links to NOC 12102 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
-
-## Before submitting
 
 Review the full advert and the specific gaps before sending. Confirm the workplace, shift times and transit journey from Markham. No application submitted.
 
-Use the resume and cover PDF only after checking the advert and its requirements. Answer screening questions using actual experience, current permit conditions and expiry dates. The forms have not been completed and nothing has been submitted.
+The Job Bank advert links to NOC 12102 (TEER 2). The listed work is consistent at a broad level; confirm the actual job duties and classification. The label is not a guarantee of immigration eligibility.
 
-The employer-facing documents use the supplied contact details and omit Cineplex, disputed XOYO dates and unverified publication credit. Project work is labelled as project work. No staff-management, trade certification, driving licence, clinical training or enterprise-system proficiency has been invented.
+Application records and outcomes are unchanged.

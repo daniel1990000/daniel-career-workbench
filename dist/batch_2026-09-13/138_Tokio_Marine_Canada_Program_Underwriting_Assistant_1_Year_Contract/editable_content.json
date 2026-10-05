@@ -1,71 +1,17 @@
 {
-  "job": {
-    "key": "insurance_tokio",
-    "employer": "Tokio Marine Canada",
-    "title": "Program Underwriting Assistant (1 Year Contract)",
-    "lane": "Insurance & financial operations",
-    "priority": "Verify first",
-    "pay": "$55,000–$63,000 CAD",
-    "location": "Toronto",
-    "mode": "Hybrid",
-    "duties": "Organize underwriting-program data; reconcile information and support operational reporting.",
-    "requirements": "Post-secondary education; numeracy; large-dataset work and advanced confidence in Excel.",
-    "assets": "French is an asset.",
-    "gap": "Advanced Excel must be demonstrated before applying. The resume names actual Excel use, not advanced proficiency.",
-    "hook": "I’m applying for the Program Underwriting Assistant contract. Reviewing information for consistency is a central part of my work at Outlier, and my academic survey analysis required me to organize results and explain the limits of the data.",
-    "focus": "data consistency, structured analysis and review documentation",
-    "url": "https://ca.linkedin.com/jobs/view/program-underwriting-assistant-1-year-contract-at-tokio-marine-canada-ltd-4462062793",
-    "linkedin_id": "4462062793",
-    "requisition": null,
-    "checked": "2026-09-13",
-    "employment": "Full-time, one-year contract",
-    "deadline": null,
-    "source_status": "Advert available / form unverified",
-    "form_note": "Individual vacancy rechecked on 13 September. Resume and letter prepared at your request; eligibility gaps remain in the private notes.",
-    "decision": "Verify first",
-    "packet": true,
-    "source_type": "Employer advert on LinkedIn",
-    "source_label": "Tokio Marine Canada vacancy",
-    "event": null,
-    "application_note": "Previously held role, now with both documents. Read the current form and answer eligibility questions against your actual circumstances. Documents are prepared, not submitted.",
-    "id": "138",
-    "folder": "138_Tokio_Marine_Canada_Program_Underwriting_Assistant_1_Year_Contract",
-    "resume_path": "batch_2026-09-13/138_Tokio_Marine_Canada_Program_Underwriting_Assistant_1_Year_Contract/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/138_Tokio_Marine_Canada_Program_Underwriting_Assistant_1_Year_Contract/Daniel_Spurr_cover_letter.pdf",
-    "document_version": "2026-09-13 · 138",
-    "initial_stage": "Prepared",
-    "next_action": "Review the assumptions and form-specific material, then use your actual eligibility answers.",
-    "uid": "b05d8a0ebde53d21b911",
-    "kind": "held",
-    "evidence": "Outlier numerical/source checks; academic SPSS; customer-service experience; Office.",
-    "prior_id": "DS26-067",
-    "original_folder": "DS26-067-tokio-marine-canada-program-underwriting-assistant-1-year-contract",
-    "cohort": "Previously held, pair completed",
-    "held": true,
-    "availability": "advert_available_form_unverified",
-    "route": "finance",
-    "batch_number": 138,
-    "notes_path": "batch_2026-09-13/138_Tokio_Marine_Canada_Program_Underwriting_Assistant_1_Year_Contract/PRIVATE_PREPARATION_NOTES.md"
-  },
+  "employer": "Tokio Marine Canada",
+  "title": "Program Underwriting Assistant (1 Year Contract)",
   "resume": {
     "label": "Research & Operations Support",
     "summary": "Research and marketing graduate with experience reviewing scientific information, analyzing academic survey data and serving customers. Seeking to contribute to data consistency, structured analysis and review documentation.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Review scientific claims and numerical statements for consistency with supporting source material.",
           "Document discrepancies and follow project-specific criteria when assessing the quality of information."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -88,18 +34,24 @@
         ]
       }
     ],
-    "skills": "Information and numerical consistency checks; Excel, Word and PowerPoint; SPSS survey analysis (academic); source verification; customer communication."
+    "skills": [
+      [
+        "Skills",
+        "Information and numerical consistency checks; Excel, Word and PowerPoint; SPSS survey analysis (academic); source verification; customer communication."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Tokio Marine Canada team,",
     "paragraphs": [
       "I’m applying for the Program Underwriting Assistant (1 Year Contract) position. The work on data consistency, structured analysis and review documentation calls for habits I use in freelance review and research: following instructions, organizing information and communicating issues clearly.",
       "At Outlier, I check scientific claims, citations and numerical statements against source material and project requirements. I maintain review notes and explain discrepancies to project leads while handling concurrent assignments. My MSc research also required organized interview records, policy-document analysis and careful presentation of findings.",
       "Alongside this work, I have delivered WordPress websites for two established business clients from the initial brief through content and launch. I use Word, Excel and PowerPoint, and bring a Marketing Management BA as well as my MSc. I would welcome the opportunity to support your team’s day-to-day work and learn its specific processes."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi Tokio Marine Canada team,\n\nI’m applying for the Program Underwriting Assistant (1 Year Contract) position. The work on data consistency, structured analysis and review documentation calls for habits I use in freelance review and research: following instructions, organizing information and communicating issues clearly.\n\nAt Outlier, I check scientific claims, citations and numerical statements against source material and project requirements. I maintain review notes and explain discrepancies to project leads while handling concurrent assignments. My MSc research also required organized interview records, policy-document analysis and careful presentation of findings.\n\nAlongside this work, I have delivered WordPress websites for two established business clients from the initial brief through content and launch. I use Word, Excel and PowerPoint, and bring a Marketing Management BA as well as my MSc. I would welcome the opportunity to support your team’s day-to-day work and learn its specific processes.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 147
+    "closing": "Kind regards,"
   }
 }

@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Toppan Merrill",
+  "title": "Document Specialist",
   "resume": {
     "label": "Research, Editorial & Document Support",
-    "summary": "MSc and Marketing Management graduate with written-content review, document preparation and customer-service experience. Uses Word and checks sources and written claims in freelance review work. Seeking a document-production support role.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking a document-production support role.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Document findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -71,15 +44,15 @@
       ],
       [
         "Tools and service",
-        "Word, Excel and PowerPoint; WordPress; client briefs; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
       "I am applying for the Document Specialist position. My current Outlier work involves reviewing scientific content, checking supporting sources and explaining errors in written feedback.",
-      "I use Word and prepared a 9,850-word MSc dissertation, bringing interview findings and policy analysis into one document. I also have customer-service experience from Tesco, where I handled enquiries and payments. That combination is relevant to checking documents and responding clearly when a client requests a change.",
+      "I use Word and prepared a 9,850-word MSc dissertation, bringing interview findings and policy analysis into one document. That combination is relevant to checking documents and responding clearly when a client requests a change.",
       "I would be ready to demonstrate my formatting skills and learn your production platform. Specialist document production would be a new setting for me, and I would approach unfamiliar work through the team’s instructions and quality checks. I would welcome a conversation about the position."
     ],
     "closing": "Thanks for your time,"

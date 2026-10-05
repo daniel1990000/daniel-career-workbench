@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Ascend Fundraising Solutions",
+  "title": "Program Specialist",
   "resume": {
     "label": "Business Operations & Client Support",
-    "summary": "Marketing Management graduate with business-client projects, customer-service experience and paid scientific-content review. Clarifies requirements and records corrections. Interested in supporting charity partners and the administration of fundraising programmes.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Interested in supporting charity partners and the administration of fundraising programmes.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I’m interested in the Program Specialist contract. I have a Marketing Management BA and experience working directly with business clients, along with customer-service work at Tesco. Supporting charity partners and keeping programme information accurate would be a useful next step for me.",
-      "For two website projects, I worked with clients on their briefs, content and revisions. At Outlier, I check scientific sources and explain corrections across concurrent assignments. Tesco also gave me experience handling payments and responding to customer enquiries.",
-      "I would bring that combination to partner questions, programme resources and follow-up tasks. Lottery licensing and reconciliation procedures would be new areas to learn. I’d welcome a conversation about the contract."
+      "I'm applying for the Program Specialist role at Ascend Fundraising Solutions. I’m interested in the Program Specialist contract. Supporting charity partners and keeping programme information accurate would be a useful next step for me.",
+      "For two website projects, I worked with clients on their briefs, content and revisions. At Outlier, I check scientific sources and explain corrections across concurrent assignments. I would bring that combination to partner questions, programme resources and follow-up tasks. Lottery licensing and reconciliation procedures would be new areas to learn. I’d welcome a conversation about the contract.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

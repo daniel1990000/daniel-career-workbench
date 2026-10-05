@@ -1,37 +1,20 @@
-# 197 | E&C Group | Energy Cost Analyst - North American Market
+# E&C Group | Energy Cost Analyst - North American Market
 
-Checked 19 September 2026. Prepared, not submitted.
+Private preparation notes. Do not upload to an employer.
 
-https://ecconsultants.recruitee.com/o/energy-cost-analyst
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Not published
+Relevant evidence: MSc climate science and policy; academic SPSS; source verification and issue documentation.; paid AI evaluation and senior review at Outlier
 
-Remote or hybrid, Toronto; flexible working hours
+Eligibility / practical checks: Climate training and academic analysis are relevant. Advanced Excel, tariff optimisation and commercial energy budgeting are not established.
 
-Finance or energy background welcomed, with other fields explicitly considered. Data analysis, communication and strong Excel skills.
-
-Climate training and academic analysis are relevant. Advanced Excel, tariff optimisation and commercial energy budgeting are not established.
-
-Requirements 30/40; evidence 27/30; tools 13/20; practical fit 10/10. Read the specific gap before investing time.
-
-Initial employer form read on 19 September. Resume and cover PDF uploads supported. You must supply your actual Canadian work eligibility, availability and desired annual salary.
+Vacancy: https://ecconsultants.recruitee.com/o/energy-cost-analyst
+Source checked: 2026-09-19
+Employer advert and initial form readable
 
 
 
 Not classified in this search. A coordinator or analyst title does not establish TEER or PR eligibility; the actual duties and employment arrangement need checking.
 
-Prepared at Daniel's request. No application has been submitted by this update.
-
-Contact details preserve the supplied resume template: danielspurr60@gmail.com and (437) 432-1860. The connected account uses a different email; confirm that the template address is monitored before sending.
-
-Current location is Markham. No street address, date of birth, nationality, licence claim or immigration-status promise is included in the employer-facing PDFs.
-
-Use actual work-permit dates and answer current and future sponsorship questions separately. The permit expiry has not been verified.
-
-No CRM proficiency, outbound-sales history, insurance experience, staff-management history, certification or performance metric has been invented.
-
-Freelance website work has no established start date in the source bank; it appears as project work without an invented employment period.
-
-XOYO is omitted because its employment dates conflict. Cineplex is omitted at Daniel's request. Unverified Nature publication credit is omitted.
-
-ATS preparation means relevant, supported terminology, standard section headings and selectable text. It is not a guarantee of screening success.
+Application records and outcomes are unchanged.

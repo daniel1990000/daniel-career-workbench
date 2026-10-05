@@ -1,64 +1,17 @@
 {
-  "job": {
-    "key": "teksystems_recruiter",
-    "employer": "TEKsystems",
-    "title": "Technical Staffing Recruiter – Toronto",
-    "route": "sales",
-    "lane": "Business development & recruiting",
-    "priority": "Next",
-    "decision": "Next",
-    "location": "Toronto",
-    "mode": "On-site, Monday–Friday",
-    "pay": "$45,000 CAD base plus $5,000 location allowance and commission",
-    "duties": "Find technical candidates, build relationships and coordinate the recruitment process.",
-    "requirements": "Bachelor's degree or the alternative experience route; communication and persistence.",
-    "assets": "Customer-facing experience.",
-    "gap": "The degree satisfies the education route; technical recruiting platforms and sales targets are new.",
-    "url": "https://ca.linkedin.com/jobs/view/technical-staffing-recruiter-toronto-at-teksystems-4458651595",
-    "uid": "6c94c9bb9890372ac512",
-    "kind": "new",
-    "cohort": "New search",
-    "checked": "2026-09-13",
-    "employment": "On-site, Monday–Friday",
-    "deadline": null,
-    "packet": true,
-    "source_status": "Advert available / form unverified",
-    "source_type": "Employer-posted vacancy advert",
-    "form_note": "Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.",
-    "application_note": "Use your actual work-permit dates and screening answers. These documents have not been submitted.",
-    "initial_stage": "Prepared",
-    "next_action": "Review private preparation notes and the live application form, then apply if the requirements and terms work for you.",
-    "linkedin_id": "4458651595",
-    "application_url": "https://ca.linkedin.com/jobs/view/technical-staffing-recruiter-toronto-at-teksystems-4458651595",
-    "id": "045",
-    "batch_number": 45,
-    "folder": "045_TEKsystems_Technical_Staffing_Recruiter_Toronto",
-    "resume_path": "batch_2026-09-13/045_TEKsystems_Technical_Staffing_Recruiter_Toronto/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/045_TEKsystems_Technical_Staffing_Recruiter_Toronto/Daniel_Spurr_cover_letter.pdf",
-    "notes_path": "batch_2026-09-13/045_TEKsystems_Technical_Staffing_Recruiter_Toronto/PRIVATE_PREPARATION_NOTES.md",
-    "document_version": "2026-09-13 · 045",
-    "focus": "candidate research and recruitment coordination",
-    "evidence": "Marketing BA; two business clients and PPC/CPA work; Tesco customer service; Outlier research."
-  },
+  "employer": "TEKsystems",
+  "title": "Technical Staffing Recruiter - Toronto",
   "resume": {
     "label": "Business Development Support",
-    "summary": "Marketing graduate with customer-service experience, two business website projects and PPC/CPA campaign work. Research background supports careful prospect preparation. Seeking to contribute to candidate research and recruitment coordination.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to candidate research and recruitment coordination.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Research supporting sources, assess claims and communicate concise review findings to project leads.",
           "Manage concurrent freelance assignments with different requirements and keep clear records of issues and feedback."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -73,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+    "skills": [
+      [
+        "Skills",
+        "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi TEKsystems team,",
     "paragraphs": [
-      "I’m applying for the Technical Staffing Recruiter – Toronto role. My Marketing Management BA, customer-service background and business website projects give me a foundation for candidate research and recruitment coordination.",
-      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.",
+      "I’m applying for the Technical Staffing Recruiter - Toronto role. My Marketing Management BA, client-project background and business website projects give me a foundation for candidate research and recruitment coordination.",
+      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly.",
       "At Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi TEKsystems team,\n\nI’m applying for the Technical Staffing Recruiter – Toronto role. My Marketing Management BA, customer-service background and business website projects give me a foundation for candidate research and recruitment coordination.\n\nI have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.\n\nAt Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 138
+    "closing": "Kind regards,"
   }
 }

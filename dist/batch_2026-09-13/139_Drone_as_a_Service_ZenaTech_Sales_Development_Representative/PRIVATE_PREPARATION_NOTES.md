@@ -1,27 +1,20 @@
-# 139 — Drone as a Service (ZenaTech)
+# Drone as a Service (ZenaTech) | Sales Development Representative
 
-Sales Development Representative
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previously held, pair completed. Prior identifier: DS26-070.
+Relevant evidence: Marketing BA; two business clients and PPC/CPA work; Outlier research.
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: Sales Navigator and CRM proficiency are required but unconfirmed. Confirm actual use before preparing a packet; academic GIS is not drone-service sales experience.
 
-## Application route
-
-Individual vacancy rechecked on 13 September. Resume and letter prepared at your request; eligibility gaps remain in the private notes.
-
-[Advert](https://ca.linkedin.com/jobs/view/sales-development-representative-at-drone-as-a-service-4446773279) · [Application route](https://ca.linkedin.com/jobs/view/sales-development-representative-at-drone-as-a-service-4446773279)
-
-## Main check
-
-Sales Navigator and CRM proficiency are required but unconfirmed. Confirm actual use before preparing a packet; academic GIS is not drone-service sales experience.
+Vacancy: https://ca.linkedin.com/jobs/view/sales-development-representative-at-drone-as-a-service-4446773279
+Source checked: 2026-09-13
+Advert available / form unverified
 
 Previously held role, now with both documents. Read the current form and answer eligibility questions against your actual circumstances. Documents are prepared, not submitted.
 
-## Documents
 
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
 
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

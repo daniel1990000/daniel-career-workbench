@@ -1,64 +1,17 @@
 {
-  "job": {
-    "key": "waste_bdr",
-    "employer": "Waste Solutions",
-    "title": "Business Development Representative (Remote)",
-    "route": "sales",
-    "lane": "Business development & recruiting",
-    "priority": "Next",
-    "decision": "Next",
-    "location": "Remote, Ontario eligible",
-    "mode": "Fully remote; Ontario expressly included",
-    "pay": "$50,000–$60,000 CAD base; advertised OTE $50,000–$80,000",
-    "duties": "Research business prospects for waste and recycling services, make outreach and arrange sales conversations.",
-    "requirements": "One to three years in business development, inside sales or comparable customer-facing work.",
-    "assets": "CRM familiarity.",
-    "gap": "The board's Mississauga tag is overridden by the advert's explicit Ontario-remote arrangement. Quota-carrying sales experience is not established.",
-    "url": "https://ca.linkedin.com/jobs/view/business-development-representative-remote-at-waste-solutions-4464599828",
-    "uid": "cc2cfd75f938d7a291a6",
-    "kind": "new",
-    "cohort": "New search",
-    "checked": "2026-09-13",
-    "employment": "Fully remote; Ontario expressly included",
-    "deadline": null,
-    "packet": true,
-    "source_status": "Advert available / form unverified",
-    "source_type": "Employer-posted vacancy advert",
-    "form_note": "Exact advert reviewed. Login-only, redirected or inaccessible screening stages were not treated as a checked application form.",
-    "application_note": "Use your actual work-permit dates and screening answers. These documents have not been submitted.",
-    "initial_stage": "Prepared",
-    "next_action": "Review private preparation notes and the live application form, then apply if the requirements and terms work for you.",
-    "linkedin_id": "4464599828",
-    "application_url": "https://ca.linkedin.com/jobs/view/business-development-representative-remote-at-waste-solutions-4464599828",
-    "id": "046",
-    "batch_number": 46,
-    "folder": "046_Waste_Solutions_Business_Development_Representative_Remote",
-    "resume_path": "batch_2026-09-13/046_Waste_Solutions_Business_Development_Representative_Remote/Daniel_Spurr_resume.pdf",
-    "letter_path": "batch_2026-09-13/046_Waste_Solutions_Business_Development_Representative_Remote/Daniel_Spurr_cover_letter.pdf",
-    "notes_path": "batch_2026-09-13/046_Waste_Solutions_Business_Development_Representative_Remote/PRIVATE_PREPARATION_NOTES.md",
-    "document_version": "2026-09-13 · 046",
-    "focus": "business prospecting for waste and recycling services",
-    "evidence": "Marketing BA; two business clients and PPC/CPA work; Tesco customer service; Outlier research."
-  },
+  "employer": "Waste Solutions",
+  "title": "Business Development Representative (Remote)",
   "resume": {
     "label": "Business Development Support",
-    "summary": "Marketing graduate with customer-service experience, two business website projects and PPC/CPA campaign work. Research background supports careful prospect preparation. Seeking to contribute to business prospecting for waste and recycling services.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to contribute to business prospecting for waste and recycling services.",
     "experience": [
       {
         "org": "Outlier",
-        "date": "Nov 2024–present",
+        "date": "Nov 2024-present",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer · Freelance",
         "bullets": [
           "Research supporting sources, assess claims and communicate concise review findings to project leads.",
           "Manage concurrent freelance assignments with different requirements and keep clear records of issues and feedback."
-        ]
-      },
-      {
-        "org": "Tesco",
-        "date": "2017–2019",
-        "role": "Customer service / checkout work",
-        "bullets": [
-          "Handled checkout service, customer queries and stock-related tasks in a busy retail environment."
         ]
       }
     ],
@@ -73,18 +26,24 @@
         ]
       }
     ],
-    "skills": "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+    "skills": [
+      [
+        "Skills",
+        "Business and audience research; WordPress; PPC/CPA campaign work; client-brief interpretation; written communication; Word, Excel and PowerPoint."
+      ]
+    ],
+    "education": [
+      "msc",
+      "ba"
+    ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Waste Solutions team,",
     "paragraphs": [
-      "I’m applying for the Business Development Representative (Remote) role. My Marketing Management BA, customer-service background and business website projects give me a foundation for business prospecting for waste and recycling services.",
-      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.",
+      "I’m applying for the Business Development Representative (Remote) role. My Marketing Management BA, client-project background and business website projects give me a foundation for business prospecting for waste and recycling services.",
+      "I have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly.",
       "At Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach."
     ],
-    "closing": "Kind regards,",
-    "name": "Daniel Spurr",
-    "text": "Hi Waste Solutions team,\n\nI’m applying for the Business Development Representative (Remote) role. My Marketing Management BA, customer-service background and business website projects give me a foundation for business prospecting for waste and recycling services.\n\nI have built WordPress websites for two established business clients, working from their briefs through design, content and launch, and have worked on PPC/CPA campaigns. This experience helps me think about a business’s audience, the questions its customers ask and how to explain an offer clearly. My earlier Tesco work added direct customer-service experience.\n\nAt Outlier, I research supporting sources, evaluate scientific claims and communicate concise review findings to project leads. I would bring that preparation and attention to detail to prospect research and follow-up. I’m interested in developing practical sales skills through feedback, consistent work and learning your team’s approach.\n\nKind regards,\nDaniel Spurr",
-    "word_count": 141
+    "closing": "Kind regards,"
   }
 }

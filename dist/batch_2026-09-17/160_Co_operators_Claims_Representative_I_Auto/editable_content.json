@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Co-operators",
+  "title": "Claims Representative I, Auto",
   "resume": {
     "label": "Evidence Review & Client Service",
-    "summary": "Freelance research reviewer with customer-service experience and an MSc in climate science and policy. Checks information against sources, documents discrepancies and communicates findings. Seeking to develop insurance claims-handling skills as a Claims Representative I.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to develop insurance claims-handling skills as a Claims Representative I.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -32,23 +13,6 @@
           "Check AI outputs for factual accuracy and data consistency against source material and project criteria.",
           "Record discrepancies, explain the supporting evidence and escalate issues to project leads.",
           "Work across concurrent assignments with separate specifications and deadlines."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Responded to customer queries and processed cash and card payments.",
-          "Supported stock replenishment and store presentation."
-        ]
-      },
-      {
-        "org": "KFC | Dartford, UK",
-        "role": "Team Member",
-        "date": "2020 - 2022",
-        "bullets": [
-          "Worked in food service and served customers as part of the restaurant team."
         ]
       }
     ],
@@ -70,7 +34,7 @@
     "skills": [
       [
         "Review and service",
-        "Evidence checking; discrepancy documentation; customer enquiries; policy-document analysis (academic)."
+        "Evidence checking; discrepancy documentation; policy-document analysis (academic)."
       ],
       [
         "Tools",
@@ -78,12 +42,12 @@
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Co-operators team,",
     "paragraphs": [
-      "I'm applying for the Claims Representative I, Auto role in North York. Your opening accepts experience from a related client-service field; I have customer-service experience at Tesco and KFC alongside current work checking evidence at Outlier.",
+      "I'm applying for the Claims Representative I, Auto role in North York.",
       "At Outlier, I compare scientific claims and numerical statements with source material, document discrepancies and explain issues to project leads. I work to different project specifications and deadlines. During my MSc, I analysed policy documents and stakeholder interviews for a study of the Blue Belt Programme in St Helena. These are examples of how I organise evidence and explain a conclusion.",
-      "I would bring that checking process and my customer-facing experience to learning policy coverage, investigating claims and keeping customers informed. I am prepared to work towards the relevant insurance qualifications and learn your claims systems. I live in Markham and am interested in the North York hybrid position."
+      "I am prepared to work towards the relevant insurance qualifications and learn your claims systems. I live in Toronto and am interested in the North York hybrid position."
     ],
     "closing": "Thanks for your time,"
   }

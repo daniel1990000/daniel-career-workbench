@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Trane Technologies",
+  "title": "Service Coordinator II",
   "resume": {
     "label": "Environmental Policy & Research Graduate",
-    "summary": "Marketing Management and MSc Climate Change graduate with customer-service experience and freelance client projects. Reviews scientific information and documents corrections at Outlier. Seeking to support service scheduling and administration for building climate systems.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to support service scheduling and administration for building climate systems.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -31,14 +12,6 @@
         "bullets": [
           "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
           "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
         ]
       }
     ],
@@ -72,16 +45,16 @@
       ],
       [
         "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Word, Excel and PowerPoint; WordPress; client briefs and revisions"
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Dear hiring team,",
     "paragraphs": [
-      "I am applying for the Service Coordinator II role in Markham. I have an MSc in Climate Change, a Marketing Management BA and customer-service experience at Tesco.",
-      "I have also built WordPress websites for two businesses, working with each client on the brief, content and revisions. At Outlier, I review scientific information against sources and explain corrections in writing. That work has developed habits I would use when checking work orders and keeping project information clear.",
-      "Your role appeals to me because it combines service coordination with building climate systems. I would bring customer-service experience and careful follow-up, while learning your dispatch procedures and HVAC terminology. I am based in Markham and would welcome a conversation about the position."
+      "I am applying for the Service Coordinator II role in Markham. I have also built WordPress websites for two businesses, working with each client on the brief, content and revisions. At Outlier, I review scientific information against sources and explain corrections in writing. That work has developed habits I would use when checking work orders and keeping project information clear.",
+      "Your role appeals to me because it combines service coordination with building climate systems. I am based in Toronto and would welcome a conversation about the position.",
+      "I have also built WordPress websites for two businesses, from client briefs through revisions and launch. I hold a Marketing Management BA and an MSc, and can discuss the project decisions and research methods I used."
     ],
     "closing": "Thanks for your time,"
   }

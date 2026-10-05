@@ -1,52 +1,60 @@
 {
   "employer": "Combined Metal Industries",
-  "title": "NEW GRAD — Operations Leadership Trainee",
+  "title": "NEW GRAD - Operations Leadership Trainee",
   "resume": {
-    "label": "Retail & Operations Support",
-    "summary": "Customer-service background with retail payments and stock replenishment at Tesco. Current work involves following project specifications and recording errors. Seeking a role with practical operations responsibilities and training.",
+    "label": "Business Operations & AI Evaluation",
+    "summary": "Marketing Management BA and climate-change MSc graduate with paid AI evaluation and senior review experience since 2024. Delivered business website projects and use AI workflows to develop applications. Seeking to apply analytical judgement and project ownership in metal-recycling operations.",
     "experience": [
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
-        ]
-      },
-      {
-        "org": "KFC | Dartford, UK",
-        "role": "Team Member",
-        "date": "2020 - 2022",
-        "bullets": [
-          "Worked in food service and served customers as part of the restaurant team."
-        ]
-      },
       {
         "org": "Outlier.AI",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
         "date": "Nov 2024 - present",
         "bullets": [
-          "Follow project specifications, review written material and document errors for project leads."
+          "Evaluate scientific and policy AI outputs against source evidence and project criteria; identify factual errors, inconsistent data and unsupported citations.",
+          "Explain corrections to project leads and document findings across concurrent assignments with different specifications and deadlines.",
+          "Contributed question creation and peer review to Humanity’s Last Exam, an expert-level AI evaluation benchmark."
         ]
       }
     ],
-    "projects": [],
+    "projects": [
+      {
+        "org": "Business websites & applied AI",
+        "role": "Freelance client work and independent projects",
+        "date": "",
+        "bullets": [
+          "Built WordPress websites for two businesses, working through client requirements and revisions to launch; managed PPC/CPA campaign work.",
+          "Develop and iterate applications with AI tools, including a playable browser game at sciencedaniel.ca/play. Direct feature changes and review the resulting behaviour."
+        ]
+      },
+      {
+        "org": "Product sourcing",
+        "role": "Personal / commercial project",
+        "date": "",
+        "bullets": [
+          "Sourced products through Alibaba and Taobao and negotiated pricing and terms with suppliers through WeChat."
+        ]
+      }
+    ],
     "education": [
       "ba",
       "msc"
     ],
     "skills": [
       [
-        "Operations",
-        "Stock replenishment; customer queries; cash and card payments; written handovers and review notes."
+        "Analysis",
+        "Evidence validation; issue documentation; SPSS survey analysis; NVivo stakeholder research."
+      ],
+      [
+        "Business & tools",
+        "Client briefs and revisions; supplier communication; Excel; PowerPoint; WordPress; applied AI workflows."
       ]
     ]
   },
   "letter": {
-    "greeting": "Hi,",
+    "greeting": "Hi CMI team,",
     "paragraphs": [
-      "I'm applying for the NEW GRAD - Operations Leadership Trainee role at Combined Metal Industries. I worked at Tesco on customer enquiries, cash and card payments, and stock replenishment. I also worked in food service at KFC, where I served customers as part of the restaurant team.",
-      "My current freelance work at Outlier involves following project specifications and recording errors in written material. I would bring my retail experience and that habit of checking instructions to day-to-day operations and customer enquiries. I am based in Markham and can discuss the location, shift pattern and training with you. I can also give examples of handling customer questions and keeping shop-floor stock replenished."
+      "I'm applying for your Operations Leadership Trainee programme. I have a Marketing Management BA, an MSc in Climate Change and paid experience evaluating AI outputs at Outlier. Your programme combines hands-on recycling operations with projects to improve productivity and reduce waste. I want to learn that work on the plant floor and build towards operational leadership.",
+      "As a Tier 3 specialist and senior reviewer at Outlier, I investigate errors against source evidence, document findings and explain corrections across projects with different requirements. I've also delivered WordPress websites for two businesses, negotiated terms with suppliers for a product-sourcing project, and used AI workflows to develop a playable browser game. I bring experience taking ownership of project work and testing whether the result meets the brief. My business education and environmental MSc give me a useful starting point for learning how CMI coordinates production, logistics and improvement projects."
     ],
     "closing": "Thanks for your time,"
   }

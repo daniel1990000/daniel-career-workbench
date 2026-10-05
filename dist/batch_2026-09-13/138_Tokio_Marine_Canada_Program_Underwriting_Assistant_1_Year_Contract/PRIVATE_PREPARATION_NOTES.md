@@ -1,27 +1,20 @@
-# 138 — Tokio Marine Canada
+# Tokio Marine Canada | Program Underwriting Assistant (1 Year Contract)
 
-Program Underwriting Assistant (1 Year Contract)
+Private preparation notes. Do not upload to an employer.
 
-**Private preparation notes. Do not upload this file as your cover letter.**
+Documents revised: 5 October 2026.
+Revised 5 October 2026: excluded service employment removed; relevant AI review and project evidence retained. Vacancy availability and original scores have not been reassessed in this cleanup.
 
-Cohort: Previously held, pair completed. Prior identifier: DS26-067.
+Relevant evidence: Outlier numerical/source checks; academic SPSS; Office.
 
-Checked: 2026-09-13. Status: Advert available / form unverified.
+Eligibility / practical checks: Advanced Excel must be demonstrated before applying. The resume names actual Excel use, not advanced proficiency.
 
-## Application route
-
-Individual vacancy rechecked on 13 September. Resume and letter prepared at your request; eligibility gaps remain in the private notes.
-
-[Advert](https://ca.linkedin.com/jobs/view/program-underwriting-assistant-1-year-contract-at-tokio-marine-canada-ltd-4462062793) · [Application route](https://ca.linkedin.com/jobs/view/program-underwriting-assistant-1-year-contract-at-tokio-marine-canada-ltd-4462062793)
-
-## Main check
-
-Advanced Excel must be demonstrated before applying. The resume names actual Excel use, not advanced proficiency.
+Vacancy: https://ca.linkedin.com/jobs/view/program-underwriting-assistant-1-year-contract-at-tokio-marine-canada-ltd-4462062793
+Source checked: 2026-09-13
+Advert available / form unverified
 
 Previously held role, now with both documents. Read the current form and answer eligibility questions against your actual circumstances. Documents are prepared, not submitted.
 
-## Documents
 
-The resume and cover letter are complete drafts using the confirmed fact bank. Academic work remains labelled academic. No credential, advanced software skill, employer outcome, reference, work-permit date or sales result has been invented.
 
-Review actual screening questions against your own circumstances. Resume email: danielspurr60@gmail.com. Use the email you actually apply with in your tracker.
+Application records and outcomes are unchanged.

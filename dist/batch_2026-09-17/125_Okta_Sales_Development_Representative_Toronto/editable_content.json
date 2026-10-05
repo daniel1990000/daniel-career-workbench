@@ -1,28 +1,9 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "employer": "Okta",
+  "title": "Sales Development Representative, Toronto",
   "resume": {
     "label": "Business Research & Technology Communication",
-    "summary": "Marketing Management graduate with business website and PPC/CPA project experience, plus customer service at Tesco and KFC. Researches sources and explains technical content issues in freelance review work. Seeking to develop prospecting and qualification skills in software sales.",
+    "summary": "Marketing Management and MSc graduate with paid AI evaluation and senior review experience at Outlier since 2024. Delivered websites for two business clients and documented research findings. Seeking to develop prospecting and qualification skills in software sales.",
     "experience": [
       {
         "org": "Outlier.AI",
@@ -32,22 +13,6 @@
           "Research sources to verify scientific and policy-related statements in AI-generated content.",
           "Explain accuracy and documentation issues in written feedback for project leads.",
           "Follow different project specifications while handling concurrent deadlines."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
-        ]
-      },
-      {
-        "org": "KFC | Dartford, UK",
-        "role": "Team Member",
-        "date": "2020 - 2022",
-        "bullets": [
-          "Worked in food service and served customers as part of the restaurant team."
         ]
       }
     ],
@@ -69,7 +34,7 @@
     "skills": [
       [
         "Business and research",
-        "Client communication; source verification; PPC/CPA campaigns; customer enquiries; written feedback."
+        "Client communication; source verification; PPC/CPA campaigns; written feedback."
       ],
       [
         "Tools",
@@ -77,12 +42,12 @@
       ]
     ]
   },
-  "cover_letter": {
+  "letter": {
     "greeting": "Hi Okta team,",
     "paragraphs": [
       "I'm applying for the Toronto Sales Development Representative role. I want to develop a software-sales career using my Marketing Management BA, business website work and experience researching unfamiliar subjects.",
-      "I have built WordPress websites for two businesses and managed PPC/CPA campaign work. I worked from client briefs through content and launch, which required me to understand what each business wanted to communicate. At Outlier, I investigate source material and explain inaccuracies to project leads. I also have direct customer-service experience at Tesco and KFC.",
-      "For Okta, I would use that preparation in account research and early conversations about identity software, then develop my qualification and outbound-outreach skills through coaching. I am used to keeping track of assignments with different instructions and deadlines. I live in Markham and am applying for the Toronto team."
+      "I have built WordPress websites for two businesses and managed PPC/CPA campaign work. I worked from client briefs through content and launch, which required me to understand what each business wanted to communicate. At Outlier, I investigate source material and explain inaccuracies to project leads.",
+      "For Okta, I would use that preparation in account research and early conversations about identity software, then develop my qualification and outbound-outreach skills through coaching. I am used to keeping track of assignments with different instructions and deadlines. I live in Toronto and am applying for the Toronto team."
     ],
     "closing": "Thanks for your time,"
   }
