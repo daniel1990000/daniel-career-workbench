@@ -1,36 +1,39 @@
 {
+  "id": "195",
   "employer": "Drug Intelligence",
   "title": "Business Analyst",
   "resume": {
-    "label": "Business & Administrative Support",
-    "summary": "Marketing Management graduate with an MSc, freelance client projects and retail customer service. Reviews written information and records corrections in current work. Seeking administrative and team support responsibilities.",
+    "label": "Research, Data Analysis & AI Evaluation",
+    "summary": "AI evaluator and senior reviewer at Outlier since 2024, with a Marketing Management BA and a research MSc. Experience in survey analysis, stakeholder interviews and source validation, alongside hands-on AI-assisted product development.",
     "experience": [
       {
         "org": "Outlier.AI",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
         "date": "Nov 2024 - present",
         "bullets": [
-          "Review scientific and policy-related AI content against supporting sources; flag unsupported claims and citation errors.",
-          "Record findings and explain corrections to project leads across assignments with different specifications."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
+          "Evaluate scientific and policy AI outputs against source evidence and project criteria; identify factual errors, inconsistent data and unsupported citations.",
+          "Document review findings and explain corrections to project leads across concurrent assignments with different specifications and deadlines.",
+          "Contributed question creation and peer review to Humanity’s Last Exam, an expert-level AI evaluation benchmark."
         ]
       }
     ],
     "projects": [
       {
-        "org": "Business website projects",
-        "role": "Freelance client work",
+        "org": "Survey analysis & stakeholder research",
+        "role": "MSc research | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Analysed survey data in SPSS using demographic tables, charts, cross-tabulations and chi-square tests; assessed sampling and data-quality limitations.",
+          "Conducted stakeholder interviews and coded evidence in NVivo for a 9,850-word dissertation on Blue Belt governance in St Helena."
+        ]
+      },
+      {
+        "org": "Applied AI & web development",
+        "role": "Independent projects and freelance client work",
         "date": "",
         "bullets": [
-          "Built WordPress websites for two established businesses, from client brief through content and launch.",
-          "Managed PPC/CPA campaign work and discussed website changes with clients."
+          "Use AI workflows to develop and iterate web applications, including a playable browser game at sciencedaniel.ca/play; preparing its mobile-store release.",
+          "Built WordPress websites for two businesses, working from client briefs through revisions and launch; managed PPC/CPA campaign work."
         ]
       }
     ],
@@ -40,20 +43,20 @@
     ],
     "skills": [
       [
-        "Tools",
-        "Word, Excel and PowerPoint; WordPress."
+        "Analysis",
+        "SPSS; NVivo; source verification; survey methods; research reporting."
       ],
       [
-        "Methods",
-        "Source verification; written feedback; client briefs and customer enquiries."
+        "Tools",
+        "Excel; PowerPoint; WordPress; AI-assisted research and development."
       ]
     ]
   },
   "letter": {
-    "greeting": "Hi,",
+    "greeting": "Hi Drug Intelligence team,",
     "paragraphs": [
-      "I'm applying for the Business Analyst role at Drug Intelligence. I have a Marketing Management BA and an MSc, and my current Outlier work involves checking written information and recording corrections. I handle assignments with different specifications and explain issues to project leads.",
-      "I have also built WordPress websites for two business clients, working through their briefs and revisions. Earlier work at Tesco involved customer enquiries and payments. I would use that experience to support document preparation, record checks and team coordination. I use Word, Excel and PowerPoint, and can discuss the tasks I have completed with them. I am based in Markham and can discuss your working arrangements at interview."
+      "I'm applying for your Business Analyst role. I bring paid AI evaluation work at Outlier, a Marketing Management BA and an MSc with survey analysis and stakeholder interviews. At Outlier, I review scientific outputs against source evidence, check data consistency and explain corrections to project leads across concurrent assignments. I also contributed question creation and peer review to Humanity’s Last Exam.",
+      "During my MSc, I analysed survey data in SPSS with cross-tabulations and chi-square tests, and conducted stakeholder interviews for my dissertation. That experience is relevant to your work gathering interview evidence, validating datasets and presenting research findings. I use Excel and PowerPoint, and use AI workflows in my own research and development projects, including a playable browser game. I'd bring that combination of research judgement and practical technology experience to your healthcare market-research team."
     ],
     "closing": "Thanks for your time,"
   }

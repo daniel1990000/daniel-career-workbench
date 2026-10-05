@@ -23,6 +23,7 @@ def route(j):
  if re.search('gis|geospatial|remote sensing',t):return 'gis'
  if j['career_score']>=85:return 'environment'
  if re.search('market research|insights|research analyst|research assistant|research coordinator',t):return 'research'
+ if 'business analyst' in t and re.search('market research|interview|data validation|healthcare market', j.get('duties','')+' '+j.get('requirements','')):return 'research'
  if re.search('editor|proofread|publishing|writer|document specialist',t):return 'editorial'
  if j.get('blue_collar') or n in ['62010','62020','62024','72011','92024']:return 'operations'
  if re.search('recruit|talent|human resources|people.*culture',t):return 'recruitment'

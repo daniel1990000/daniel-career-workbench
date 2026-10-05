@@ -1,86 +1,62 @@
 {
-  "contact": {
-    "name": "Daniel Spurr",
-    "location": "Markham, ON",
-    "email": "danielspurr60@gmail.com",
-    "phone": "(437) 432-1860",
-    "website": "sciencedaniel.ca"
-  },
-  "education": {
-    "ba": {
-      "org": "University of Greenwich",
-      "date": "2023",
-      "role": "BA (Hons) Marketing Management | 2:1",
-      "detail": "Exchange study at Hochschule München, Germany."
-    },
-    "msc": {
-      "org": "King's College London",
-      "date": "Award Jan 2025",
-      "role": "MSc Climate Change: Environment, Science & Policy | Merit",
-      "detail": "Coursework and dissertation completed in 2024."
-    }
-  },
+  "id": "195",
+  "employer": "Drug Intelligence",
+  "title": "Business Analyst",
   "resume": {
-    "label": "Environmental Policy & Research Graduate",
-    "summary": "Marketing Management and MSc graduate with stakeholder interviews, qualitative research and academic survey analysis in SPSS. Reviews scientific claims and citations at Outlier. Interested in healthcare market research and turning checked evidence into clear findings.",
+    "label": "Research, Data Analysis & AI Evaluation",
+    "summary": "AI evaluator and senior reviewer at Outlier since 2024, with a Marketing Management BA and a research MSc. Experience in survey analysis, stakeholder interviews and source validation, alongside hands-on AI-assisted product development.",
     "experience": [
       {
         "org": "Outlier.AI",
         "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
         "date": "Nov 2024 - present",
         "bullets": [
-          "Review scientific and policy-related AI content against supporting sources; identify unsupported claims and citation errors.",
-          "Record findings and explain corrections to project leads across concurrent assignments."
-        ]
-      },
-      {
-        "org": "Tesco | Rochester, UK",
-        "role": "Customer Assistant",
-        "date": "2017 - 2019",
-        "bullets": [
-          "Handled customer queries, processed cash and card payments, and replenished stock."
+          "Evaluate scientific and policy AI outputs against source evidence and project criteria; identify factual errors, inconsistent data and unsupported citations.",
+          "Document review findings and explain corrections to project leads across concurrent assignments with different specifications and deadlines.",
+          "Contributed question creation and peer review to Humanity’s Last Exam, an expert-level AI evaluation benchmark."
         ]
       }
     ],
     "projects": [
       {
-        "org": "Blue Belt governance in St Helena",
-        "role": "MSc dissertation | King's College London",
+        "org": "Survey analysis & stakeholder research",
+        "role": "MSc research | King's College London",
         "date": "2024",
         "bullets": [
-          "Completed a 9,850-word study using stakeholder interviews, policy-document analysis and qualitative coding in NVivo."
+          "Analysed survey data in SPSS using demographic tables, charts, cross-tabulations and chi-square tests; assessed sampling and data-quality limitations.",
+          "Conducted stakeholder interviews and coded evidence in NVivo for a 9,850-word dissertation on Blue Belt governance in St Helena."
         ]
       },
       {
-        "org": "Survey data analysis",
-        "role": "Academic coursework",
+        "org": "Applied AI & web development",
+        "role": "Independent projects and freelance client work",
         "date": "",
         "bullets": [
-          "Used SPSS for crosstabulations, Chi-Square tests and hypothesis testing; presented quantitative findings."
+          "Use AI workflows to develop and iterate web applications, including a playable browser game at sciencedaniel.ca/play; preparing its mobile-store release.",
+          "Built WordPress websites for two businesses, working from client briefs through revisions and launch; managed PPC/CPA campaign work."
         ]
       }
     ],
     "education": [
-      "msc",
-      "ba"
+      "ba",
+      "msc"
     ],
     "skills": [
       [
-        "Research and review",
-        "Source verification; issue documentation; stakeholder interviews; NVivo; academic SPSS analysis."
+        "Analysis",
+        "SPSS; NVivo; source verification; survey methods; research reporting."
       ],
       [
-        "Tools and communication",
-        "Word, Excel and PowerPoint; WordPress; client briefs and revisions; customer enquiries."
+        "Tools",
+        "Excel; PowerPoint; WordPress; AI-assisted research and development."
       ]
     ]
   },
-  "cover_letter": {
-    "greeting": "Dear hiring team,",
+  "letter": {
+    "greeting": "Hi Drug Intelligence team,",
     "paragraphs": [
-      "I’m applying for the Business Analyst role. I have a Marketing Management BA and an MSc in Climate Change, with experience conducting interviews and analysing survey responses. Your invitation to recent graduates caught my attention.",
-      "For my dissertation, I interviewed stakeholders, analysed policy documents and used NVivo to develop a 9,850-word study. My coursework also included crosstabulations and Chi-Square tests in SPSS. At Outlier, I check scientific claims and citations and explain corrections in writing.",
-      "I would like to apply those research skills to healthcare market questions. Interviewing specialists and checking the evidence behind client presentations are particularly appealing parts of the position. I’d welcome the chance to discuss the role."
+      "I'm applying for your Business Analyst role. I bring paid AI evaluation work at Outlier, a Marketing Management BA and an MSc with survey analysis and stakeholder interviews. At Outlier, I review scientific outputs against source evidence, check data consistency and explain corrections to project leads across concurrent assignments. I also contributed question creation and peer review to Humanity’s Last Exam.",
+      "During my MSc, I analysed survey data in SPSS with cross-tabulations and chi-square tests, and conducted stakeholder interviews for my dissertation. That experience is relevant to your work gathering interview evidence, validating datasets and presenting research findings. I use Excel and PowerPoint, and use AI workflows in my own research and development projects, including a playable browser game. I'd bring that combination of research judgement and practical technology experience to your healthcare market-research team."
     ],
     "closing": "Thanks for your time,"
   }

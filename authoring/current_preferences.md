@@ -1,3 +1,9 @@
+Latest override: 5 October 2026
+
+No Tesco or Cineplex on resumes or cover letters, including anonymous reuse of their duties. Use Toronto, ON in headers. Prioritize paid AI evaluation/senior review, relevant research methods and applied AI projects. Read Daniel_Spurr_Project_Instructions_v14.md before drafting. Historical scripts and packets contain superseded copy and require review before reuse.
+
+Drug Intelligence Business Analyst (195) now has role-specific research/AI documents. Preserve both matching record identities and application outcomes. Do not overwrite the corrected documents with a historical bulk run.
+
 Latest user preferences, 19 September 2026
 
 Keep cover letters brief and natural, approximately 100-150 words. No inflated anecdotes or filler.
