@@ -5,10 +5,10 @@ import { buildTitleFilter } from './vendor/title-keywords.mjs';
 
 export function readDashboard(dist) {
   const window = {};
-  for (const name of ['data.js', 'pr-data.js', 'availability-data.js']) {
+  for (const name of ['data.js', 'pr-data.js', 'availability-data.js', 'search-october06-data.js', 'search-october06-overlay.js']) {
     vm.runInNewContext(fs.readFileSync(`${dist}/${name}`, 'utf8'), { window }, { timeout: 3000 });
   }
-  const names = ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05'];
+  const names = ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06'];
   const records = new Map();
   for (const name of names) for (const row of window.CAREER_DATA[name] || []) records.set(row.uid, { ...row, page: 'career' });
   for (const row of window.PR_DATA.jobs) {

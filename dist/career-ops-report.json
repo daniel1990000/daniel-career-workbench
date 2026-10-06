@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked_at": "2026-10-06T09:51:46.598Z",
+    "checked_at": "2026-10-06T10:55:15.569Z",
     "code_version": "1.35.0",
     "upstream_commit": "24745c5f8a6b2ee56d7c25176d05c4dfe97c5b3b",
     "records": 835,
@@ -9,13 +9,13 @@
     "postings": 800,
     "leads": 13,
     "checked": 74,
-    "conclusive": 62,
-    "uncertain": 12,
+    "conclusive": 64,
+    "uncertain": 10,
     "duplicate_groups": 1,
     "ai_calls": 0,
     "mode": "Manual refresh; no background schedule",
-    "scan_source": "Initial trial capture",
-    "discovery_requests": 0
+    "scan_source": "Fresh provider fetch",
+    "discovery_requests": 23
   },
   "boards": [
     {
@@ -352,7 +352,7 @@
       "title": "Sales Development Representative",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7",
-      "checked_at": "2026-10-06T09:49:57.654Z",
+      "checked_at": "2026-10-06T10:53:36.691Z",
       "provider": "ashby",
       "previous_state": "advert_live",
       "result": "active",
@@ -366,7 +366,7 @@
       "title": "Data Analyst, Consumer Insights",
       "page": "career",
       "url": "https://jobs.lever.co/aipconnect/873d2268-9207-44dc-8692-f4d1139ece15",
-      "checked_at": "2026-10-06T09:49:59.919Z",
+      "checked_at": "2026-10-06T10:53:39.242Z",
       "provider": "lever",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -380,7 +380,7 @@
       "title": "Sales Development Representative",
       "page": "career",
       "url": "https://abnormal.ai/careers/jobs/7849854003?gh_jid=7849854003",
-      "checked_at": "2026-10-06T09:49:58.808Z",
+      "checked_at": "2026-10-06T10:53:39.037Z",
       "provider": "greenhouse-embedded",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -394,7 +394,7 @@
       "title": "Analyst, Sustainability",
       "page": "career",
       "url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
-      "checked_at": "2026-10-06T09:49:57.732Z",
+      "checked_at": "2026-10-06T10:53:38.678Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -408,7 +408,7 @@
       "title": "Software Support Representative",
       "page": "career",
       "url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779",
-      "checked_at": "2026-10-06T09:50:06.135Z",
+      "checked_at": "2026-10-06T10:53:42.494Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "active",
@@ -422,7 +422,7 @@
       "title": "Event Coordinator",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003",
-      "checked_at": "2026-10-06T09:50:04.855Z",
+      "checked_at": "2026-10-06T10:53:44.427Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -436,7 +436,7 @@
       "title": "Growth Operations Coordinator",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/brainstation/jobs/6308469003",
-      "checked_at": "2026-10-06T09:50:05.025Z",
+      "checked_at": "2026-10-06T10:53:44.276Z",
       "provider": "greenhouse",
       "previous_state": "expired",
       "result": "expired",
@@ -450,7 +450,7 @@
       "title": "Sales Development Representative",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/brainstation/jobs/7981737003",
-      "checked_at": "2026-10-06T09:50:05.087Z",
+      "checked_at": "2026-10-06T10:53:44.190Z",
       "provider": "greenhouse",
       "previous_state": "expired",
       "result": "expired",
@@ -464,11 +464,11 @@
       "title": "Associate Client Analyst, Custom Policy",
       "page": "career",
       "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
-      "checked_at": "2026-10-06T09:50:10.894Z",
+      "checked_at": "2026-10-06T10:53:52.436Z",
       "provider": "workday",
       "previous_state": "advert_live",
-      "result": "active",
-      "reason": "ATS API returns the posting (live)",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
       "effective_state": "advert_live"
     },
     {
@@ -478,7 +478,7 @@
       "title": "Client Project Administrator",
       "page": "career",
       "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Client-Project-Administrator--12-month-Contract---Hybrid-_JR1083523",
-      "checked_at": "2026-10-06T09:50:10.817Z",
+      "checked_at": "2026-10-06T10:53:48.211Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -492,11 +492,11 @@
       "title": "Business Development Representative, REQ-1496",
       "page": "career",
       "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
-      "checked_at": "2026-10-06T09:50:14.140Z",
+      "checked_at": "2026-10-06T10:53:49.750Z",
       "provider": "workday",
       "previous_state": "advert_live",
-      "result": "uncertain",
-      "reason": "API check was inconclusive; earlier audit retained.",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
       "effective_state": "advert_live"
     },
     {
@@ -506,11 +506,11 @@
       "title": "Sales Development Representative, BF-REQ-2068",
       "page": "career",
       "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
-      "checked_at": "2026-10-06T09:50:14.142Z",
+      "checked_at": "2026-10-06T10:53:49.735Z",
       "provider": "workday",
       "previous_state": "advert_live",
-      "result": "uncertain",
-      "reason": "API check was inconclusive; earlier audit retained.",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
       "effective_state": "advert_live"
     },
     {
@@ -520,7 +520,7 @@
       "title": "Cafeteria Attendant, September start",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000144600219-cafeteria-attendant",
-      "checked_at": "2026-10-06T09:50:18.737Z",
+      "checked_at": "2026-10-06T10:53:55.234Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -534,7 +534,7 @@
       "title": "CX Coordinator, Weekday",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/Felix/d5afd6b3-1d83-48c7-bff5-85c1461b42f7",
-      "checked_at": "2026-10-06T09:50:18.938Z",
+      "checked_at": "2026-10-06T10:53:57.834Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -548,7 +548,7 @@
       "title": "CX Coordinator, Weekend",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/Felix/3ccfc0c3-7254-429e-abea-710c6aac128a",
-      "checked_at": "2026-10-06T09:50:18.935Z",
+      "checked_at": "2026-10-06T10:53:57.825Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -562,7 +562,7 @@
       "title": "Customer Support",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/jane/5afa9ff4-20b6-4a3c-91d3-54e2785d815e/application",
-      "checked_at": "2026-10-06T09:50:18.889Z",
+      "checked_at": "2026-10-06T10:53:57.732Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -576,7 +576,7 @@
       "title": "Customer Support Specialist",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7",
-      "checked_at": "2026-10-06T09:50:19.110Z",
+      "checked_at": "2026-10-06T10:53:58.017Z",
       "provider": "ashby",
       "previous_state": "advert_live",
       "result": "active",
@@ -590,7 +590,7 @@
       "title": "Media Operations Coordinator",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator",
-      "checked_at": "2026-10-06T09:50:19.429Z",
+      "checked_at": "2026-10-06T10:53:58.321Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -604,7 +604,7 @@
       "title": "Analyst",
       "page": "career",
       "url": "https://jobs.lever.co/leadershipconnect/3fdf6370-56d5-46be-8a71-7adfc841b21a",
-      "checked_at": "2026-10-06T09:50:23.233Z",
+      "checked_at": "2026-10-06T10:54:01.709Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "uncertain",
@@ -618,7 +618,7 @@
       "title": "Business Development Representative",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/loopio/06e2b01b-984a-4380-9510-e956f05d825b",
-      "checked_at": "2026-10-06T09:50:19.115Z",
+      "checked_at": "2026-10-06T10:53:58.004Z",
       "provider": "ashby",
       "previous_state": "advert_live",
       "result": "active",
@@ -632,7 +632,7 @@
       "title": "Social Support Associate, Customer Care Operations",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/lyft/jobs/8750763002",
-      "checked_at": "2026-10-06T09:50:28.194Z",
+      "checked_at": "2026-10-06T10:54:04.582Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -646,7 +646,7 @@
       "title": "Customer Care Representative",
       "page": "career",
       "url": "https://jobs.lever.co/metergysolutions/9d1f2faa-42ff-4bf3-8995-640bad17ef84",
-      "checked_at": "2026-10-06T09:50:28.670Z",
+      "checked_at": "2026-10-06T10:54:06.648Z",
       "provider": "lever",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -660,7 +660,7 @@
       "title": "Customer Relations Specialist, Contact Centre",
       "page": "career",
       "url": "https://jobs.lever.co/metergysolutions/c8db3bb3-4c2f-45e1-ba60-ac74972d97fc",
-      "checked_at": "2026-10-06T09:50:28.900Z",
+      "checked_at": "2026-10-06T10:54:06.923Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "active",
@@ -674,7 +674,7 @@
       "title": "Associate Client Support Specialist",
       "page": "career",
       "url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744",
-      "checked_at": "2026-10-06T09:50:28.409Z",
+      "checked_at": "2026-10-06T10:54:06.288Z",
       "provider": "workday",
       "previous_state": "unverified",
       "result": "expired",
@@ -688,7 +688,7 @@
       "title": "Customer Support Specialist I",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/escribe/jobs/6173381004",
-      "checked_at": "2026-10-06T09:50:29.103Z",
+      "checked_at": "2026-10-06T10:54:07.119Z",
       "provider": "greenhouse",
       "previous_state": "expired",
       "result": "expired",
@@ -702,7 +702,7 @@
       "title": "Technology Support Specialist I (Onsite – Toronto)",
       "page": "career",
       "url": "https://jobs.lever.co/pointclickcare/0039111b-f717-4480-8b29-6c157ebd6c3a",
-      "checked_at": "2026-10-06T09:50:34.376Z",
+      "checked_at": "2026-10-06T10:54:10.075Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "uncertain",
@@ -716,7 +716,7 @@
       "title": "Customer Success Specialist",
       "page": "career",
       "url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee",
-      "checked_at": "2026-10-06T09:50:35.898Z",
+      "checked_at": "2026-10-06T10:54:10.103Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "active",
@@ -730,7 +730,7 @@
       "title": "Account Executive (Entry Level) – Markham, Canada",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
-      "checked_at": "2026-10-06T09:50:35.661Z",
+      "checked_at": "2026-10-06T10:54:12.628Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -744,7 +744,7 @@
       "title": "Sales Development Representative",
       "page": "career",
       "url": "https://jobs.lever.co/quantcast/fb00fd3d-a9e9-4cdf-8cc6-d8d365e9a645",
-      "checked_at": "2026-10-06T09:50:41.664Z",
+      "checked_at": "2026-10-06T10:54:16.124Z",
       "provider": "lever",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -758,7 +758,7 @@
       "title": "Data Analyst, Survey Tabulations",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/reach3insights/jobs/5404368008",
-      "checked_at": "2026-10-06T09:50:41.481Z",
+      "checked_at": "2026-10-06T10:54:17.159Z",
       "provider": "greenhouse",
       "previous_state": "expired",
       "result": "expired",
@@ -772,7 +772,7 @@
       "title": "Research Analyst I",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i",
-      "checked_at": "2026-10-06T09:50:36.481Z",
+      "checked_at": "2026-10-06T10:54:13.172Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -786,7 +786,7 @@
       "title": "Houseperson",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
-      "checked_at": "2026-10-06T09:50:40.752Z",
+      "checked_at": "2026-10-06T10:54:18.603Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -800,7 +800,7 @@
       "title": "Digital Content Editor, Ratings Editorial",
       "page": "career",
       "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
-      "checked_at": "2026-10-06T09:50:47.285Z",
+      "checked_at": "2026-10-06T10:54:23.929Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -814,7 +814,7 @@
       "title": "Embedded Junior GSOC Intelligence Analyst",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst",
-      "checked_at": "2026-10-06T09:50:46.430Z",
+      "checked_at": "2026-10-06T10:54:23.995Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -828,12 +828,12 @@
       "title": "Associate, Research & Delivery (English Speaking)",
       "page": "career",
       "url": "https://www.exiger.com/careers/?gh_jid=5837028004",
-      "checked_at": "2026-10-06T09:50:49.670Z",
+      "checked_at": "2026-10-06T10:54:24.290Z",
       "provider": "greenhouse-embedded",
       "previous_state": "unverified",
-      "result": "uncertain",
-      "reason": "API check was inconclusive; earlier audit retained.",
-      "effective_state": "unverified"
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
     },
     {
       "uid": "41fe116235c114332a6d",
@@ -842,7 +842,7 @@
       "title": "Technical Editor",
       "page": "career",
       "url": "https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Toronto-Canada/Technical-Editor_JR102344/apply/autofillWithResume",
-      "checked_at": "2026-10-06T09:50:47.050Z",
+      "checked_at": "2026-10-06T10:54:23.022Z",
       "provider": "workday",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -856,7 +856,7 @@
       "title": "SDR",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
-      "checked_at": "2026-10-06T09:50:57.352Z",
+      "checked_at": "2026-10-06T10:54:27.345Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -870,7 +870,7 @@
       "title": "Care Concierge",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/sailorhealth/35f15cf4-e111-4317-b7da-59650ba7fe75",
-      "checked_at": "2026-10-06T09:50:54.346Z",
+      "checked_at": "2026-10-06T10:54:29.271Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -884,7 +884,7 @@
       "title": "Patient Care Associate / Care Navigator",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/sailorhealth/3fe0c1a4-9ef9-48a6-99e9-d59b8f14ef7d",
-      "checked_at": "2026-10-06T09:50:54.369Z",
+      "checked_at": "2026-10-06T10:54:29.323Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -898,7 +898,7 @@
       "title": "Provider Support Coordinator",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/sailorhealth/0c0a82f0-598f-4d4b-a9e3-cc8bb7fcf75c",
-      "checked_at": "2026-10-06T09:50:54.356Z",
+      "checked_at": "2026-10-06T10:54:29.299Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -912,7 +912,7 @@
       "title": "Sustainability & Energy Data Engagement Specialist",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-",
-      "checked_at": "2026-10-06T09:51:01.872Z",
+      "checked_at": "2026-10-06T10:54:32.572Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -926,7 +926,7 @@
       "title": "Business Development Representative",
       "page": "career",
       "url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868",
-      "checked_at": "2026-10-06T09:51:04.218Z",
+      "checked_at": "2026-10-06T10:54:35.524Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "active",
@@ -940,7 +940,7 @@
       "title": "Marketing Communications Associate",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145586588-marketing-communications-associate",
-      "checked_at": "2026-10-06T09:51:01.803Z",
+      "checked_at": "2026-10-06T10:54:32.513Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -954,7 +954,7 @@
       "title": "UHN External Relations & Program Associate",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
-      "checked_at": "2026-10-06T09:51:01.777Z",
+      "checked_at": "2026-10-06T10:54:32.534Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -968,7 +968,7 @@
       "title": "Project Coordinator, Patient, Family, Caregiver Experience",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145573250-project-coordinator-patient-family-caregiver-experience",
-      "checked_at": "2026-10-06T09:51:04.723Z",
+      "checked_at": "2026-10-06T10:54:35.974Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -982,7 +982,7 @@
       "title": "Research Analyst I",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
-      "checked_at": "2026-10-06T09:51:04.719Z",
+      "checked_at": "2026-10-06T10:54:35.992Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -996,7 +996,7 @@
       "title": "SDR",
       "page": "career",
       "url": "https://jobs.lever.co/versapay/4c21873c-4974-497a-a634-61d6f6902e32",
-      "checked_at": "2026-10-06T09:51:11.728Z",
+      "checked_at": "2026-10-06T10:54:39.034Z",
       "provider": "lever",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -1010,7 +1010,7 @@
       "title": "Media Operations Co-ordinator",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator",
-      "checked_at": "2026-10-06T09:51:04.425Z",
+      "checked_at": "2026-10-06T10:54:35.707Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1024,7 +1024,7 @@
       "title": "Coordinator, Performance",
       "page": "career",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Coordinator--Performance_R1126590",
-      "checked_at": "2026-10-06T09:51:17.083Z",
+      "checked_at": "2026-10-06T10:54:45.061Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -1038,7 +1038,7 @@
       "title": "Environmental Project Manager, Scientist or Engineer",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
-      "checked_at": "2026-10-06T09:51:16.904Z",
+      "checked_at": "2026-10-06T10:54:39.566Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1052,7 +1052,7 @@
       "title": "Associate Client Analyst — Custom Policy",
       "page": "career",
       "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
-      "checked_at": "2026-10-06T09:51:16.744Z",
+      "checked_at": "2026-10-06T10:54:45.148Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -1066,7 +1066,7 @@
       "title": "Laboratory Technician Environmental",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000150396309-laboratory-technician-environmental",
-      "checked_at": "2026-10-06T09:51:16.955Z",
+      "checked_at": "2026-10-06T10:54:39.557Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1080,7 +1080,7 @@
       "title": "Recruitment Coordinator",
       "page": "career",
       "url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
-      "checked_at": "2026-10-06T09:51:21.558Z",
+      "checked_at": "2026-10-06T10:54:48.853Z",
       "provider": "lever",
       "previous_state": "advert_live",
       "result": "active",
@@ -1094,7 +1094,7 @@
       "title": "Onsite Laboratory Technician",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician",
-      "checked_at": "2026-10-06T09:51:17.534Z",
+      "checked_at": "2026-10-06T10:54:49.791Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1108,7 +1108,7 @@
       "title": "Laboratory Technician - DIDO - Winnipeg, MB to Red Lake, ON",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-",
-      "checked_at": "2026-10-06T09:51:17.569Z",
+      "checked_at": "2026-10-06T10:54:49.848Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1122,7 +1122,7 @@
       "title": "Sales Agent Trainee — GTA / Canadian Head Office",
       "page": "career",
       "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896",
-      "checked_at": "2026-10-06T09:51:20.951Z",
+      "checked_at": "2026-10-06T10:54:52.830Z",
       "provider": "workday",
       "previous_state": "advert_live",
       "result": "active",
@@ -1136,7 +1136,7 @@
       "title": "Laboratory Technician - Geochemistry",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000147330538-laboratory-technician-geochemistry",
-      "checked_at": "2026-10-06T09:51:27.160Z",
+      "checked_at": "2026-10-06T10:54:53.319Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1150,7 +1150,7 @@
       "title": "Laboratory Technician (Remote Mine Site) Assayer",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000146745319-laboratory-technician-remote-mine-site-assayer",
-      "checked_at": "2026-10-06T09:51:22.067Z",
+      "checked_at": "2026-10-06T10:54:53.298Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1164,7 +1164,7 @@
       "title": "Wet Laboratory Technician",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician",
-      "checked_at": "2026-10-06T09:51:27.202Z",
+      "checked_at": "2026-10-06T10:54:58.776Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1178,7 +1178,7 @@
       "title": "Laboratory Technician - Contract",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract",
-      "checked_at": "2026-10-06T09:51:27.262Z",
+      "checked_at": "2026-10-06T10:54:58.671Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1192,7 +1192,7 @@
       "title": "Food & Beverage Supervisor — Northern Manitoba Camp Operations",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/Dexterra/744000146191972-food-beverage-supervisor-northern-manitoba-camp-operations",
-      "checked_at": "2026-10-06T09:51:31.504Z",
+      "checked_at": "2026-10-06T10:55:03.653Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1206,7 +1206,7 @@
       "title": "Data Annotation Specialist, Generalist",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
-      "checked_at": "2026-10-06T09:51:32.498Z",
+      "checked_at": "2026-10-06T10:55:04.054Z",
       "provider": "ashby",
       "previous_state": "advert_live",
       "result": "active",
@@ -1220,7 +1220,7 @@
       "title": "Digital Campaign/Performance Marketing Specialist",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/flipp/jobs/7513742",
-      "checked_at": "2026-10-06T09:51:32.796Z",
+      "checked_at": "2026-10-06T10:55:01.859Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -1234,7 +1234,7 @@
       "title": "Social Impact Coordinator",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/range/jobs/5184178007",
-      "checked_at": "2026-10-06T09:51:32.750Z",
+      "checked_at": "2026-10-06T10:55:01.727Z",
       "provider": "greenhouse",
       "previous_state": "expired",
       "result": "expired",
@@ -1248,7 +1248,7 @@
       "title": "Procurement Coordinator",
       "page": "career",
       "url": "https://extendicare.wd10.myworkdayjobs.com/Extendicare2023/job/3000-Steeles-Avenue-East-Suite-400-Markham-Ontario/Procurement-Coordinator_R34592/apply",
-      "checked_at": "2026-10-06T09:51:37.455Z",
+      "checked_at": "2026-10-06T10:55:07.440Z",
       "provider": "workday",
       "previous_state": "unverified",
       "result": "uncertain",
@@ -1262,7 +1262,7 @@
       "title": "Operations Strategy Associate",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/clipboard/e460c498-cd2f-43bd-9930-954367036d90",
-      "checked_at": "2026-10-06T09:51:32.920Z",
+      "checked_at": "2026-10-06T10:55:04.184Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -1276,7 +1276,7 @@
       "title": "Public Relations Coordinator",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator",
-      "checked_at": "2026-10-06T09:51:33.302Z",
+      "checked_at": "2026-10-06T10:55:04.597Z",
       "provider": "smartrecruiters",
       "previous_state": "advert_live",
       "result": "active",
@@ -1290,7 +1290,7 @@
       "title": "People Operations Coordinator",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/openfarminc/jobs/5414303008",
-      "checked_at": "2026-10-06T09:51:32.988Z",
+      "checked_at": "2026-10-06T10:55:04.264Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -1304,7 +1304,7 @@
       "title": "Technical Operations Specialist",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4354768009",
-      "checked_at": "2026-10-06T09:51:41.917Z",
+      "checked_at": "2026-10-06T10:55:07.626Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -1318,7 +1318,7 @@
       "title": "Administrative Assistant I",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150452244-administrative-assistant-i",
-      "checked_at": "2026-10-06T09:51:42.414Z",
+      "checked_at": "2026-10-06T10:55:07.915Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1332,7 +1332,7 @@
       "title": "Copywriter II",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003",
-      "checked_at": "2026-10-06T09:51:42.110Z",
+      "checked_at": "2026-10-06T10:55:11.472Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -1346,7 +1346,7 @@
       "title": "Technical Support Specialist - T1",
       "page": "career",
       "url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002",
-      "checked_at": "2026-10-06T09:51:42.023Z",
+      "checked_at": "2026-10-06T10:55:11.610Z",
       "provider": "greenhouse",
       "previous_state": "advert_live",
       "result": "active",
@@ -1360,7 +1360,7 @@
       "title": "Assistant Manager, Colleague Restaurant",
       "page": "career",
       "url": "https://jobs.smartrecruiters.com/AccorHotel/744000145311814-assistant-manager-colleague-restaurant",
-      "checked_at": "2026-10-06T09:51:42.902Z",
+      "checked_at": "2026-10-06T10:55:12.146Z",
       "provider": "smartrecruiters",
       "previous_state": "expired",
       "result": "expired",
@@ -1374,7 +1374,7 @@
       "title": "Talent Acquisition Coordinator — Canada",
       "page": "career",
       "url": "https://jobs.ashbyhq.com/optro/48f7a066-ef76-4e50-864f-1246fce1442b",
-      "checked_at": "2026-10-06T09:51:46.400Z",
+      "checked_at": "2026-10-06T10:55:15.400Z",
       "provider": "ashby",
       "previous_state": "expired",
       "result": "expired",
@@ -1406,7 +1406,7 @@
     "c7df221a44ea6a5be71e": {
       "state": "advert_live",
       "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:49:57.654Z",
+      "checked_at": "2026-10-06T10:53:36.691Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7",
       "method": "career_ops_api",
@@ -1422,7 +1422,7 @@
     "cdb476948ddf24e7dd60": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:49:57.732Z",
+      "checked_at": "2026-10-06T10:53:38.678Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
       "method": "career_ops_api",
@@ -1435,58 +1435,10 @@
         "method": "employer_api"
       }
     },
-    "174e9dff868aaabb036e": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:04.855Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250085+00:00",
-        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7697136003",
-        "method": "employer_api"
-      }
-    },
-    "f5a41c14fecb8bf5f3d8": {
-      "state": "expired",
-      "reason": "ATS API 404 — posting removed.",
-      "checked_at": "2026-10-06T09:50:05.025Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/6308469003",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250088+00:00",
-        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/6308469003",
-        "method": "employer_api_removed"
-      }
-    },
-    "706fc380d7d22151716c": {
-      "state": "expired",
-      "reason": "ATS API 404 — posting removed.",
-      "checked_at": "2026-10-06T09:50:05.087Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7981737003",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250091+00:00",
-        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7981737003",
-        "method": "employer_api_removed"
-      }
-    },
     "52310f2de57f0d6b42fe": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:06.135Z",
+      "checked_at": "2026-10-06T10:53:42.494Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779",
       "method": "career_ops_api",
@@ -1499,10 +1451,58 @@
         "method": "advert_and_route"
       }
     },
+    "706fc380d7d22151716c": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:53:44.190Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7981737003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250091+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7981737003",
+        "method": "employer_api_removed"
+      }
+    },
+    "f5a41c14fecb8bf5f3d8": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:53:44.276Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/6308469003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250088+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/6308469003",
+        "method": "employer_api_removed"
+      }
+    },
+    "174e9dff868aaabb036e": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:44.427Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250085+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7697136003",
+        "method": "employer_api"
+      }
+    },
     "c54e09ae9b2fe5cfad21": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:10.817Z",
+      "checked_at": "2026-10-06T10:53:48.211Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Client-Project-Administrator--12-month-Contract---Hybrid-_JR1083523",
       "method": "career_ops_api",
@@ -1515,26 +1515,42 @@
         "method": "employer_api"
       }
     },
-    "5458022acdf9fc9374b9": {
+    "ccc4acc7ad99b7d96157": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:10.894Z",
+      "checked_at": "2026-10-06T10:53:49.735Z",
       "checked_date": "2026-10-06",
-      "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+      "evidence_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
       "method": "career_ops_api",
       "previous": {
         "state": "advert_live",
         "reason": "The employer system lists the role and enables applications; no submission was made.",
         "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250381+00:00",
-        "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/job/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+        "checked_at": "2026-10-06T03:11:51.250492+00:00",
+        "evidence_url": "https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
+        "method": "employer_api"
+      }
+    },
+    "1b3a9210a31327bdcaea": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:49.750Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250490+00:00",
+        "evidence_url": "https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
         "method": "employer_api"
       }
     },
     "2e6f45a17a818b4ea731": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:50:18.737Z",
+      "checked_at": "2026-10-06T10:53:55.234Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000144600219-cafeteria-attendant",
       "method": "career_ops_api",
@@ -1550,7 +1566,7 @@
     "94ac9140674700066034": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:18.889Z",
+      "checked_at": "2026-10-06T10:53:57.732Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/jane/5afa9ff4-20b6-4a3c-91d3-54e2785d815e/application",
       "method": "career_ops_api",
@@ -1566,7 +1582,7 @@
     "3c4a62fb152541d3faf6": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:18.935Z",
+      "checked_at": "2026-10-06T10:53:57.825Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/Felix/3ccfc0c3-7254-429e-abea-710c6aac128a",
       "method": "career_ops_api",
@@ -1582,7 +1598,7 @@
     "d482744ba62f24d1a20e": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:18.938Z",
+      "checked_at": "2026-10-06T10:53:57.834Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/Felix/d5afd6b3-1d83-48c7-bff5-85c1461b42f7",
       "method": "career_ops_api",
@@ -1595,26 +1611,10 @@
         "method": "employer_api_removed"
       }
     },
-    "03dfbc9e32efb332e571": {
-      "state": "advert_live",
-      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:19.110Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250653+00:00",
-        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
-        "method": "employer_api"
-      }
-    },
     "7067653f1eddaae671a8": {
       "state": "advert_live",
       "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:19.115Z",
+      "checked_at": "2026-10-06T10:53:58.004Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/loopio/06e2b01b-984a-4380-9510-e956f05d825b",
       "method": "career_ops_api",
@@ -1627,10 +1627,26 @@
         "method": "employer_api"
       }
     },
+    "03dfbc9e32efb332e571": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:58.017Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250653+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
+        "method": "employer_api"
+      }
+    },
     "50806515f951be3c6be9": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:50:19.429Z",
+      "checked_at": "2026-10-06T10:53:58.321Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator",
       "method": "career_ops_api",
@@ -1646,7 +1662,7 @@
     "45d80582aa96636e1991": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:28.194Z",
+      "checked_at": "2026-10-06T10:54:04.582Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/lyft/jobs/8750763002",
       "method": "career_ops_api",
@@ -1662,7 +1678,7 @@
     "518093fbfb5bfd38e725": {
       "state": "expired",
       "reason": "Workday CXS answers 403 S22 — posting withdrawn.",
-      "checked_at": "2026-10-06T09:50:28.409Z",
+      "checked_at": "2026-10-06T10:54:06.288Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744",
       "method": "career_ops_api",
@@ -1678,7 +1694,7 @@
     "8bfbce45f7df11ee9dba": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:28.900Z",
+      "checked_at": "2026-10-06T10:54:06.923Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.lever.co/metergysolutions/c8db3bb3-4c2f-45e1-ba60-ac74972d97fc",
       "method": "career_ops_api",
@@ -1694,7 +1710,7 @@
     "7d035aa5722967e5fa86": {
       "state": "expired",
       "reason": "ATS API 404 — posting removed.",
-      "checked_at": "2026-10-06T09:50:29.103Z",
+      "checked_at": "2026-10-06T10:54:07.119Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/escribe/jobs/6173381004",
       "method": "career_ops_api",
@@ -1707,26 +1723,10 @@
         "method": "employer_api_removed"
       }
     },
-    "78a69b086295854ca540": {
-      "state": "expired",
-      "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:50:35.661Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250845+00:00",
-        "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
-        "method": "closure_notice"
-      }
-    },
     "1340b7a16ff2e70affb0": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:35.898Z",
+      "checked_at": "2026-10-06T10:54:10.103Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee",
       "method": "career_ops_api",
@@ -1739,10 +1739,26 @@
         "method": "advert_and_route"
       }
     },
+    "78a69b086295854ca540": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:12.628Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250845+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
+        "method": "closure_notice"
+      }
+    },
     "ade68f1e544cda23281d": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:50:36.481Z",
+      "checked_at": "2026-10-06T10:54:13.172Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i",
       "method": "career_ops_api",
@@ -1755,26 +1771,10 @@
         "method": "closure_notice"
       }
     },
-    "474baca95e43b084327d": {
-      "state": "expired",
-      "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:50:40.752Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250873+00:00",
-        "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
-        "method": "closure_notice"
-      }
-    },
     "75060331db32f21d2679": {
       "state": "expired",
       "reason": "ATS API 404 — posting removed.",
-      "checked_at": "2026-10-06T09:50:41.481Z",
+      "checked_at": "2026-10-06T10:54:17.159Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/reach3insights/jobs/5404368008",
       "method": "career_ops_api",
@@ -1787,26 +1787,26 @@
         "method": "employer_api_removed"
       }
     },
-    "95b3222550fd33d7712d": {
-      "state": "advert_live",
-      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:46.430Z",
+    "474baca95e43b084327d": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:18.603Z",
       "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst",
+      "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
       "method": "career_ops_api",
       "previous": {
-        "state": "advert_live",
-        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
         "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250885+00:00",
-        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SibyllineLtd/postings/744000146975019",
-        "method": "employer_api"
+        "checked_at": "2026-10-06T03:11:51.250873+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
+        "method": "closure_notice"
       }
     },
     "f395ae5f01c78d91903b": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:47.285Z",
+      "checked_at": "2026-10-06T10:54:23.929Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
       "method": "career_ops_api",
@@ -1819,10 +1819,58 @@
         "method": "employer_api"
       }
     },
+    "95b3222550fd33d7712d": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:23.995Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250885+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SibyllineLtd/postings/744000146975019",
+        "method": "employer_api"
+      }
+    },
+    "1d9499ced71c5e0f29e9": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:24.290Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://www.exiger.com/careers/?gh_jid=5837028004",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "unverified",
+        "reason": "The page does not establish both the exact vacancy and a current application route.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250911+00:00",
+        "evidence_url": "https://www.exiger.com/careers/?gh_jid=5837028004",
+        "method": "incomplete_page"
+      }
+    },
+    "b4207bf8c24fb4706037": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:27.345Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250918+00:00",
+        "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
+        "method": "advert_and_route"
+      }
+    },
     "b986b26b823c359af447": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:54.346Z",
+      "checked_at": "2026-10-06T10:54:29.271Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/35f15cf4-e111-4317-b7da-59650ba7fe75",
       "method": "career_ops_api",
@@ -1838,7 +1886,7 @@
     "32cdf6ea1166e96ded1e": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:54.356Z",
+      "checked_at": "2026-10-06T10:54:29.299Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/0c0a82f0-598f-4d4b-a9e3-cc8bb7fcf75c",
       "method": "career_ops_api",
@@ -1854,7 +1902,7 @@
     "0e2f1ffe9281f7965a7c": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:50:54.369Z",
+      "checked_at": "2026-10-06T10:54:29.323Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/3fe0c1a4-9ef9-48a6-99e9-d59b8f14ef7d",
       "method": "career_ops_api",
@@ -1867,42 +1915,10 @@
         "method": "employer_api_removed"
       }
     },
-    "b4207bf8c24fb4706037": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:50:57.352Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250918+00:00",
-        "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
-        "method": "advert_and_route"
-      }
-    },
-    "1c5a0ebab361805ec149": {
-      "state": "expired",
-      "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:01.777Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.250992+00:00",
-        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
-        "method": "closure_notice"
-      }
-    },
     "8ca1858c502233791db1": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:01.803Z",
+      "checked_at": "2026-10-06T10:54:32.513Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145586588-marketing-communications-associate",
       "method": "career_ops_api",
@@ -1915,10 +1931,26 @@
         "method": "employer_api"
       }
     },
+    "1c5a0ebab361805ec149": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:32.534Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250992+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
+        "method": "closure_notice"
+      }
+    },
     "6a407b1fcd3ac1ca4bda": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:01.872Z",
+      "checked_at": "2026-10-06T10:54:32.572Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-",
       "method": "career_ops_api",
@@ -1934,7 +1966,7 @@
     "c9b452b4735f1bcb540f": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:04.218Z",
+      "checked_at": "2026-10-06T10:54:35.524Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868",
       "method": "career_ops_api",
@@ -1950,7 +1982,7 @@
     "7f93698bdc187c1d5aa8": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:04.425Z",
+      "checked_at": "2026-10-06T10:54:35.707Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator",
       "method": "career_ops_api",
@@ -1963,26 +1995,10 @@
         "method": "closure_notice"
       }
     },
-    "66b4146b30994adf255a": {
-      "state": "expired",
-      "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:04.719Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "expired",
-        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.251005+00:00",
-        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
-        "method": "closure_notice"
-      }
-    },
     "5f9a3d4eef69bc0d874a": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:04.723Z",
+      "checked_at": "2026-10-06T10:54:35.974Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145573250-project-coordinator-patient-family-caregiver-experience",
       "method": "career_ops_api",
@@ -1995,42 +2011,26 @@
         "method": "closure_notice"
       }
     },
-    "84327682565df3ee0607": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:16.744Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer system lists the role and enables applications; no submission was made.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.252230+00:00",
-        "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
-        "method": "employer_api"
-      }
-    },
-    "dd0bf59d2e29bdc0aded": {
+    "66b4146b30994adf255a": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:16.904Z",
+      "checked_at": "2026-10-06T10:54:35.992Z",
       "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
       "method": "career_ops_api",
       "previous": {
         "state": "expired",
         "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
         "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.251799+00:00",
-        "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+        "checked_at": "2026-10-06T03:11:51.251005+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
         "method": "closure_notice"
       }
     },
     "53ff82de8a3f27e7743b": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:16.955Z",
+      "checked_at": "2026-10-06T10:54:39.557Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000150396309-laboratory-technician-environmental",
       "method": "career_ops_api",
@@ -2043,10 +2043,26 @@
         "method": "employer_api"
       }
     },
+    "dd0bf59d2e29bdc0aded": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:39.566Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251799+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+        "method": "closure_notice"
+      }
+    },
     "56834c158ffff7491c2a": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:17.083Z",
+      "checked_at": "2026-10-06T10:54:45.061Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Coordinator--Performance_R1126590",
       "method": "career_ops_api",
@@ -2059,10 +2075,42 @@
         "method": "linkedin_page"
       }
     },
+    "84327682565df3ee0607": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:45.148Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252230+00:00",
+        "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+        "method": "employer_api"
+      }
+    },
+    "0e7d8cad5ca746d63fa3": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:48.853Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252440+00:00",
+        "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
+        "method": "advert_and_route"
+      }
+    },
     "ce519aa4ca673b4ae7df": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:17.534Z",
+      "checked_at": "2026-10-06T10:54:49.791Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician",
       "method": "career_ops_api",
@@ -2078,7 +2126,7 @@
     "0cba46f0981f8748055c": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:17.569Z",
+      "checked_at": "2026-10-06T10:54:49.848Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-",
       "method": "career_ops_api",
@@ -2094,7 +2142,7 @@
     "f0363a0ecc82805ee7c6": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:20.951Z",
+      "checked_at": "2026-10-06T10:54:52.830Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896",
       "method": "career_ops_api",
@@ -2107,26 +2155,10 @@
         "method": "employer_api"
       }
     },
-    "0e7d8cad5ca746d63fa3": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:21.558Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.252440+00:00",
-        "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
-        "method": "advert_and_route"
-      }
-    },
     "6b96ecadf02c577295b9": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:22.067Z",
+      "checked_at": "2026-10-06T10:54:53.298Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000146745319-laboratory-technician-remote-mine-site-assayer",
       "method": "career_ops_api",
@@ -2142,7 +2174,7 @@
     "4e1bc66582a50074a748": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:27.160Z",
+      "checked_at": "2026-10-06T10:54:53.319Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000147330538-laboratory-technician-geochemistry",
       "method": "career_ops_api",
@@ -2155,26 +2187,10 @@
         "method": "employer_api"
       }
     },
-    "1418c798b44818a28e24": {
-      "state": "advert_live",
-      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:27.202Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.252961+00:00",
-        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000145972694",
-        "method": "employer_api"
-      }
-    },
     "8972db75f132e2f83025": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:27.262Z",
+      "checked_at": "2026-10-06T10:54:58.671Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract",
       "method": "career_ops_api",
@@ -2187,42 +2203,26 @@
         "method": "closure_notice"
       }
     },
-    "8556eab522b5930c9f62": {
+    "1418c798b44818a28e24": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:31.504Z",
+      "checked_at": "2026-10-06T10:54:58.776Z",
       "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.smartrecruiters.com/Dexterra/744000146191972-food-beverage-supervisor-northern-manitoba-camp-operations",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician",
       "method": "career_ops_api",
       "previous": {
         "state": "advert_live",
         "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
         "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.253028+00:00",
-        "evidence_url": "https://api.smartrecruiters.com/v1/companies/Dexterra/postings/744000146191972",
-        "method": "employer_api"
-      }
-    },
-    "0b2d7dad32b488c6f731": {
-      "state": "advert_live",
-      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:32.498Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.253080+00:00",
-        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
+        "checked_at": "2026-10-06T03:11:51.252961+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000145972694",
         "method": "employer_api"
       }
     },
     "d38f0b9fa0ae21c1c6e2": {
       "state": "expired",
       "reason": "ATS API 404 — posting removed.",
-      "checked_at": "2026-10-06T09:51:32.750Z",
+      "checked_at": "2026-10-06T10:55:01.727Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/range/jobs/5184178007",
       "method": "career_ops_api",
@@ -2238,7 +2238,7 @@
     "fcc23bb15b305d21fe74": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:32.796Z",
+      "checked_at": "2026-10-06T10:55:01.859Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/flipp/jobs/7513742",
       "method": "career_ops_api",
@@ -2251,10 +2251,42 @@
         "method": "employer_api"
       }
     },
+    "8556eab522b5930c9f62": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:03.653Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Dexterra/744000146191972-food-beverage-supervisor-northern-manitoba-camp-operations",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253028+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/Dexterra/postings/744000146191972",
+        "method": "employer_api"
+      }
+    },
+    "0b2d7dad32b488c6f731": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:04.054Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253080+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
+        "method": "employer_api"
+      }
+    },
     "fcab2cd5e972ed12194b": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:51:32.920Z",
+      "checked_at": "2026-10-06T10:55:04.184Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/clipboard/e460c498-cd2f-43bd-9930-954367036d90",
       "method": "career_ops_api",
@@ -2270,7 +2302,7 @@
     "a5a2ae6d350f084c51aa": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:32.988Z",
+      "checked_at": "2026-10-06T10:55:04.264Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/openfarminc/jobs/5414303008",
       "method": "career_ops_api",
@@ -2286,7 +2318,7 @@
     "b3d93b638549734778fb": {
       "state": "advert_live",
       "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:33.302Z",
+      "checked_at": "2026-10-06T10:55:04.597Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator",
       "method": "career_ops_api",
@@ -2302,7 +2334,7 @@
     "858a81c5c94d7caeee4a": {
       "state": "advert_live",
       "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:41.917Z",
+      "checked_at": "2026-10-06T10:55:07.626Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://job-boards.greenhouse.io/stackadapt/jobs/4354768009",
       "method": "career_ops_api",
@@ -2315,42 +2347,10 @@
         "method": "employer_api"
       }
     },
-    "db8ca8db50c8b69dd6e2": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:42.023Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.253196+00:00",
-        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/appdirect/jobs/8783819002",
-        "method": "employer_api"
-      }
-    },
-    "5ac06869c0acfb0fe1b8": {
-      "state": "advert_live",
-      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
-      "checked_at": "2026-10-06T09:51:42.110Z",
-      "checked_date": "2026-10-06",
-      "evidence_url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003",
-      "method": "career_ops_api",
-      "previous": {
-        "state": "advert_live",
-        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
-        "checked_date": "2026-10-05",
-        "checked_at": "2026-10-06T03:11:51.253132+00:00",
-        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs/7984425003",
-        "method": "employer_api"
-      }
-    },
     "c0113b73c5b380fcb217": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:42.414Z",
+      "checked_at": "2026-10-06T10:55:07.915Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150452244-administrative-assistant-i",
       "method": "career_ops_api",
@@ -2363,10 +2363,42 @@
         "method": "closure_notice"
       }
     },
+    "5ac06869c0acfb0fe1b8": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:11.472Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253132+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs/7984425003",
+        "method": "employer_api"
+      }
+    },
+    "db8ca8db50c8b69dd6e2": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:11.610Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253196+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/appdirect/jobs/8783819002",
+        "method": "employer_api"
+      }
+    },
     "07eadace077c8e2813aa": {
       "state": "expired",
       "reason": "SmartRecruiters marks the posting inactive.",
-      "checked_at": "2026-10-06T09:51:42.902Z",
+      "checked_at": "2026-10-06T10:55:12.146Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000145311814-assistant-manager-colleague-restaurant",
       "method": "career_ops_api",
@@ -2382,7 +2414,7 @@
     "20d74c9cf9e0d1f54dbc": {
       "state": "expired",
       "reason": "Ashby posting not listed on the board — removed/unlisted.",
-      "checked_at": "2026-10-06T09:51:46.400Z",
+      "checked_at": "2026-10-06T10:55:15.400Z",
       "checked_date": "2026-10-06",
       "evidence_url": "https://jobs.ashbyhq.com/optro/48f7a066-ef76-4e50-864f-1246fce1442b",
       "method": "career_ops_api",

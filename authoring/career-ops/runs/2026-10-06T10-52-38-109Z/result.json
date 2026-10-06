@@ -1,0 +1,2431 @@
+{
+  "meta": {
+    "checked_at": "2026-10-06T10:55:15.569Z",
+    "code_version": "1.35.0",
+    "upstream_commit": "24745c5f8a6b2ee56d7c25176d05c4dfe97c5b3b",
+    "records": 835,
+    "boards": 22,
+    "board_errors": 0,
+    "postings": 800,
+    "leads": 13,
+    "checked": 74,
+    "conclusive": 64,
+    "uncertain": 10,
+    "duplicate_groups": 1,
+    "ai_calls": 0,
+    "mode": "Manual refresh; no background schedule",
+    "scan_source": "Fresh provider fetch",
+    "discovery_requests": 23
+  },
+  "boards": [
+    {
+      "name": "AIP Connect",
+      "url": "https://jobs.lever.co/aipconnect",
+      "provider": "lever",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "BIS Safety Software",
+      "url": "https://jobs.lever.co/bis",
+      "provider": "lever",
+      "count": 9,
+      "error": null
+    },
+    {
+      "name": "BrainStation",
+      "url": "https://job-boards.greenhouse.io/brainstation",
+      "provider": "greenhouse",
+      "count": 13,
+      "error": null
+    },
+    {
+      "name": "Emburse",
+      "url": "https://jobs.lever.co/emburse",
+      "provider": "lever",
+      "count": 27,
+      "error": null
+    },
+    {
+      "name": "Leadership Connect",
+      "url": "https://jobs.lever.co/leadershipconnect",
+      "provider": "lever",
+      "count": 6,
+      "error": null
+    },
+    {
+      "name": "Lyft",
+      "url": "https://job-boards.greenhouse.io/lyft",
+      "provider": "greenhouse",
+      "count": 189,
+      "error": null
+    },
+    {
+      "name": "Metergy",
+      "url": "https://jobs.lever.co/metergysolutions",
+      "provider": "lever",
+      "count": 14,
+      "error": null
+    },
+    {
+      "name": "OnBoard / eSCRIBE",
+      "url": "https://job-boards.greenhouse.io/escribe",
+      "provider": "greenhouse",
+      "count": 0,
+      "error": null
+    },
+    {
+      "name": "PointClickCare",
+      "url": "https://jobs.lever.co/pointclickcare",
+      "provider": "lever",
+      "count": 73,
+      "error": null
+    },
+    {
+      "name": "PolicyMe",
+      "url": "https://jobs.lever.co/policyme",
+      "provider": "lever",
+      "count": 11,
+      "error": null
+    },
+    {
+      "name": "Quantcast",
+      "url": "https://jobs.lever.co/quantcast",
+      "provider": "lever",
+      "count": 0,
+      "error": null
+    },
+    {
+      "name": "Reach3 Insights",
+      "url": "https://job-boards.greenhouse.io/reach3insights",
+      "provider": "greenhouse",
+      "count": 5,
+      "error": null
+    },
+    {
+      "name": "SOCi",
+      "url": "https://job-boards.greenhouse.io/soci",
+      "provider": "greenhouse",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "The Sales Factory",
+      "url": "https://jobs.lever.co/thesalesfactory",
+      "provider": "lever",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "Versapay",
+      "url": "https://jobs.lever.co/versapay",
+      "provider": "lever",
+      "count": 26,
+      "error": null
+    },
+    {
+      "name": "BlueCat Networks",
+      "url": "https://jobs.lever.co/bluecatnetworks",
+      "provider": "lever",
+      "count": 26,
+      "error": null
+    },
+    {
+      "name": "Flipp",
+      "url": "https://job-boards.greenhouse.io/flipp",
+      "provider": "greenhouse",
+      "count": 11,
+      "error": null
+    },
+    {
+      "name": "Range",
+      "url": "https://job-boards.greenhouse.io/range",
+      "provider": "greenhouse",
+      "count": 12,
+      "error": null
+    },
+    {
+      "name": "Open Farm",
+      "url": "https://job-boards.greenhouse.io/openfarminc",
+      "provider": "greenhouse",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "StackAdapt",
+      "url": "https://job-boards.greenhouse.io/stackadapt",
+      "provider": "greenhouse",
+      "count": 73,
+      "error": null
+    },
+    {
+      "name": "Affirm",
+      "url": "https://job-boards.greenhouse.io/affirm",
+      "provider": "greenhouse",
+      "count": 184,
+      "error": null
+    },
+    {
+      "name": "AppDirect",
+      "url": "https://job-boards.greenhouse.io/appdirect",
+      "provider": "greenhouse",
+      "count": 71,
+      "error": null
+    }
+  ],
+  "leads": [
+    {
+      "title": "Data Operations Analyst",
+      "url": "https://jobs.lever.co/leadershipconnect/c2339b0d-646a-47aa-9df0-178f0cf55199",
+      "company": "Leadership Connect",
+      "location": "Toronto (Remote)",
+      "description": "Who are we?\nAt Leadership Connect, we believe that relationships are everything in business and in life. Founded by two former CEOs of S&P 500 companies and a former presidential press secretary, our premier information service is built for developing relationships that impact decisions in government, business, and media. Utilizing deep research expertise and cutting-edge technology, we help our clients win business and influence policy across various specialties and verticals. We are a close-knit team dedicated to helping each of our users make a difference.\nLeadership Connect Canada (LCC), a subsidiary of Leadership Connect Inc., is our Canadian entity operating in the Quebec and Ontario Provinces. \n\n\nAbout the Role\nWe are seeking an Analyst to join our Data Team and conduct research and analysis to develop and maintain our data on U.S. government leadership and organizational charts at the federal, state and local levels. You will actively participate in the development of our data operations while ensuring the accuracy and quality of our data. This role is ideal for data enthusiasts and problem solvers. Our data is relied upon by our clients to drive sales enablement, influence policy, and collaborate with people who are mission-critical to their organization. We embrace a mindset of continuous learning, and if you’re passionate about innovation, we want to hear from you!\n",
+      "postedAt": 1789154153394,
+      "key": "https://jobs.lever.co/leadershipconnect/c2339b0d-646a-47aa-9df0-178f0cf55199",
+      "provider": "lever",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Analyst, Global Support Workforce Planning",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8734166002?gh_jid=8734166002",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is seeking an Analyst to join our Business Forecast & Planning team within Customer Care Operations. This role owns the forecasting, capacity, and scheduling models that keep our global support workforce sized and staffed correctly. You'll work hands-on with our BPO partners to translate demand signals into staffing plans, and bring deep contact centre planning expertise to a team managing support at scale across multiple sites and geographies. Responsibilities: Support the development and upkeep of the models and frameworks that connect business drivers to staffing and resourcing decisions Translate large, complex, and sometimes ambiguous data into clear, actionable insights that support leadership recommendations Own day-to-day planning execution, from dashboards maintenance and reporting to business reviews, with a sharp focus on accuracy and the details that matter Leverage AI tools to build and maintain dashboards, reports, and analyses that support the team's recommendations and insights Identify and help drive opportunities to improve how the team plans and operates Move quickly on ambiguous, time-sensitive requests, using modern tools to work smarter and faster Experience: 2+ years in planning, forecasting, capacity/resource management, or a related analytical role; consulting, investment banking, FP&A, or ops strategy backgrounds also fit well Sharp analytical mindset with hands-on SQL and Python skills AI fluency, comfortable using AI tools to accelerate analysis and problem-solving Strong business acumen paired with genuine curiosity about how large, complex business systems work; fast learner with a bias towards action, comfortable building context quickly across new systems and stakeholders Self-directed, with a track record of turning data into real decisions; strong communicator, able to build trust with stakeholders across functions and levels Exposure to workforce management/resource planning is a plus Bachelor's degree in Business, Engineering, Data Science, or a related quantitative field; advanced degree a plus Benefits: Extended health and dental coverage options, along with life insurance and disability benefits Mental health benefits Family building benefits Child care and pet benefits Access to a Lyft funded Health Care Savings Account RRSP plan with company match to help save for your future In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible. Subsidized commuter benefits and Lyft ride credits Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind. Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request. Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role w",
+      "postedAt": 1787254768000,
+      "key": "https://app.careerpuck.com/job-board/lyft/job/8734166002?gh_jid=8734166002",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Data Analyst, Go-To-Market Sales Insights",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8860284002?gh_jid=8860284002",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Data is at the heart of Lyft Business's products and decision-making. We're looking to hire a Data Analyst to build the tools and analytics that drive revenue for the sales organization behind Lyft's B2B portfolio — a multi-billion-dollar book of business spanning healthcare, business travel, corporate commute, automotive, and transit. This team has real say in what gets built. You will be the analytical partner to our Sales and account teams — someone who can translate findings into a clear narrative for both technical and non-technical audiences. Responsibilities: Build the tools and analytics sales leaders use to grow their accounts — pacing views, account-health signals, territory and segment views that change what a rep or manager does next Field requests from Sales, Product, Finance, Legal, leadership, and external stakeholders, and decide what's worth building, what's worth a sharp piece of analysis, and what's out of scope Build and maintain production data pipelines, and automate recurring workflows, with documentation and validation clear enough that a teammate — or an AI agent — can use them without asking you first Define what the team's core metrics mean and where they live, so every dashboard, report, and tool returns the same answer to the same question Contribute to the internal tools and semantic layer — prompts, context, and guardrails — that let stakeholders query B2B data in natural language and trust what comes back Translate insights into a cohesive narrative and present technical findings to senior leadership and non-technical audiences Experience: Degree (or related work experience) with a focus in analytics, statistics, economics, computer science, or other quantitative fields 3+ years of experience in a data analytics or business intelligence role, ideally supporting a sales, go-to-market, or B2B organization Proficiency in SQL — able to read, write, and review structured, efficient queries on large data sets, whether you wrote them yourself or an AI coding assistant did; you own the correctness of every query and result before it reaches stakeholders Experience building production data assets — pipelines, data models, or orchestrated tables (Airflow, dbt, or similar) — not only ad-hoc analysis Proficiency in a data visualization tool like Tableau, Hex, Mode, or similar Experience with sales or account analytics — pipeline, bookings, pacing to target, account segmentation — is a strong plus Experience with Python for data analysis and automation is a strong plus Commercial instinct paired with a builder's instinct — a track record of turning a recurring request into a durable tool or dataset instead of answering it one more time A track record of influencing business decisions through analysis, and an ownership mindset toward the metrics and datasets you build Strong analytical skills with the ability to tackle ambiguous problems, break them down, and deliver clear, actionable insights Excellent communication skills, with the ability to present complex data to a variety of stakeholders clearly and compellingly A strong attention to detail and a commitment to data accuracy and integrity Ability to collaborate across functions, manage competing priorities, and drive projects to completion Benefits: Extended health and dental coverage options, along with life insurance and disability benefits Mental health benefits Family building benefits Child care and pet benefits Access to a Lyft funded Health Care Savings Account RRSP plan with company match to help save for your future In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with",
+      "postedAt": 1790884804000,
+      "key": "https://app.careerpuck.com/job-board/lyft/job/8860284002?gh_jid=8860284002",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Data Analyst, People Analytics",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8555335002?gh_jid=8555335002",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. The People Analytics team at Lyft exists to build data trust — turning people data into clear, reliable insights that help our HR Business Partners, talent leaders, and executives make better decisions. We're a small, high-impact team in the middle of a meaningful BI transformation: we recently moved to ThoughtSpot as our primary analytics platform, and we're not just replicating old dashboards — we're rethinking what self-service analytics looks like for a People team. That includes exploring ThoughtSpot's AI capabilities to surface proactive insights, enable natural language querying, and reduce the friction between a business question and a data answer. There's real greenfield work here, and we're looking for someone who wants to help define what AI-powered people analytics looks like at Lyft. We're looking for a Data Analyst to join our People Analytics team, based in Toronto. You'll report to the Senior Manager, People Analytics and serve as the first point of contact for incoming data requests across the People organization — triaging, scoping, and delivering on analytical needs ranging from quick ad-hoc pulls to fully built ThoughtSpot dashboards. This role is well-timed: you'll be joining as we complete our migration from Tableau to ThoughtSpot, which means you'll have genuine influence over how we build our reporting layer and push into ThoughtSpot's AI features — think natural language search, AI-generated insights, and proactive anomaly detection applied to people data. This isn't a \"maintain the dashboard\" role. It's a chance to help build something new. You'll be a self-starter who is equally comfortable writing SQL and presenting findings to a VP. Responsibilities: Serve as the first point of contact for incoming data requests from across the People organization — scoping needs, setting expectations, and delivering high-quality analytical outputs Build and maintain ThoughtSpot dashboards and liveboards for a broad stakeholder audience including recruiters, People Team members, HRBPs, managers, and executives Explore and operationalize ThoughtSpot's AI capabilities — including Spotter and AI Highlights — to surface proactive insights for People stakeholders who may not know what question to ask yet Build and administer survey programs in Qualtrics — including survey design, distribution logic, and close-out — and translate results into dashboards and ad-hoc analyses that inform People team decisions Partner with Talent and People team leads to define key metrics and help them tell meaningful stories with their data Translate analytical findings into clear, actionable insights for both People leadership and senior executives Communicate fluently across technical and non-technical audiences — from SQL-level data discussions to exec-facing summaries Collaborate with systems and operations partners to improve upstream data quality and enable better downstream analytics Pull together ad-hoc datasets from disparate sources to answer discrete analytical questions quickly and accurately Experience: 4+ years of experience in data or business analytics 3+ years of SQL experience, with comfort pulling from complex, multi-source data environments Experience with ThoughtSpot or a comparable modern BI platform; enthusiasm for AI-assisted analytics and a curiosity about what those tools unlock for people data specifically Familiarity with Workday or a comparable HCM (understanding the business processes and data model, not just surface-level reporting) Familiarity with Greenhouse or a comparable ATS preferred Experience with Qualtrics or a comparable survey platform, including hands-on program administration and the ability to move from raw survey data to a clean, stakeholder-ready analysis Experience building and maintaining analytical models that others rely on",
+      "postedAt": 1779380375000,
+      "key": "https://app.careerpuck.com/job-board/lyft/job/8555335002?gh_jid=8555335002",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Fraud & Risk Analyst",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8697534002?gh_jid=8697534002",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Trust and confidence is fundamental to the Lyft marketplace, and the Pay, Integrity & Identity (PII) Analytics team is charged with providing and ensuring that trust and safety to all customers. The PII Analytics team is one of the most critical teams that helps protect Lyft and enables the company to grow in a sustainable way. The team is fast-paced, high-energy, and meticulous in diagnosing emerging fraud patterns and preventing fraud loss before it can happen. We drill holes in all the products we launch and obsess over how to make our business impervious to fraud vectors. The team conducts a rigorous analysis of complex data sets and sets up multiple layers of business rules, models, and other processes to prevent potential fraud. We are a highly cross-functional team and regularly engage in discussion and reviews with stakeholders to prioritize plans for reducing fraud impact and introducing safety features. We’re looking for a rock-star to join a fast-paced environment to contribute to Fraud-related analysis and operations. This individual is responsible for investigating and developing solutions to prevent and mitigate third party fraud. This person will proactively identify fraud patterns and sources to minimize the company’s exposure to financial and reputational risk. The Senior Analyst will take ownership over multiple discrete fraud segments to develop and execute a strategy which addresses fraud in the earliest stages of detection. The Senior Analyst will define fraud prevention measures that are mindful of the impact on good user experience while inhibiting fraud actors’ ability to reach our platform. This person is quantitatively driven, detail-focused, and operations-savvy while ensuring the best possible customer experience. This individual possesses a high level of subject matter expertise and is experienced in utilizing information generated from fraud patterns, data analytics and business knowledge to identify insights and formulate a response plan. This person will work closely with Product Managers, Data Scientists and Engineers to mitigate and eliminate all forms of fraud. The individual will also work closely with operations teams to define efficient processes and systems for the fraud and customer support agents to resolve fraud issues quickly and meet organizational service-level objectives. Responsibilities: Develop, implement, and improve comprehensive fraud detection strategies, real-time fraud rules and models directly and in collaboration with relevant teams. Support cross functional teams to build-out critical dashboards and tools to measure effectiveness of payment process, operations and new programs Collaborate with Product Management, Data Science, Engineering and Operations to resolve identity or integrity issues and other escalations Able to communicate complex information both verbally and in writing, effectively with audiences at every level, including executive leadership team, partners, and individual contributors. Report overall status, primary business metrics, key issues and solution recommendations and plans to senior management and executives Establish business cases and projected ROI on investments to prioritize opportunities related to fraud programs Deliver enhancements to Lyft fraud detection and mitigation, communicate and prioritize development in collaboration with product management and engineering teams Create robust and customer-friendly policies to reduce user friction along with balancing fraud loss Experience: 5+ years of experience across payment, marketplaces, e-commerce, retail, digital media or financial services industries. Fraud, payments or Identity experience is preferable, especially in the merchant risk domain. (8+ years experience for Senior) Bachelor’s degree in a quantitative field or rele",
+      "postedAt": 1786558222000,
+      "key": "https://app.careerpuck.com/job-board/lyft/job/8697534002?gh_jid=8697534002",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Treasury Analyst",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8814971002?gh_jid=8814971002",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "description": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. We're hiring a Treasury Analyst to join our Treasury team at a pivotal moment — we're actively integrating recent acquisitions, implementing a new Treasury Management System, and scaling our banking infrastructure across a rapidly growing international footprint supporting Lyft’s core, autonomous, and luxury offerings. This is a hands-on role with real ownership from day one. Reporting to the Head of Treasury, you'll support critical functional areas and workstreams including cash management, liquidity optimization, and SOX compliance, while getting exposure to strategic projects that shape how Treasury operates across the company. If you're intellectually curious, detail-oriented, and energized by a fast-moving environment, you'll thrive here. Responsibilities: Treasury Operations Position cash daily for Lyft's parent and subsidiary entities across North America, optimizing liquidity at the bank account and legal entity level. Support Lyft's global banking infrastructure: the master account repository, authorized signatory records, registration/regulatory documentation, and banking product subscriptions. Execute and monitor electronic payment requests, trade settlements, and other cash movements critical to the business. Support letters of credit — issuance, renewal, and cancellation - and maintain accurate records and track related expenses. Contribute to the Treasury Management System (TMS) implementation and the subsequent process migration, including process design, parallel testing, and SOP documentation. Act as a liaison to internal and external partners, responding to inquiries and resolving ad hoc issues. Additional Responsibilities Help identify and build AI-assisted automation for repetitive Treasury tasks, driving operational efficiency across the team. Ensure adherence to Treasury policies, protocols, and internal controls to maintain compliance and mitigate risk. Support internal SOX and external audit requests related to Treasury processes and controls. Support M&A due diligence and post M&A integration workstreams. Participate in other ad hoc projects as Treasury's priorities evolve. Experience: BS/BA in Finance, Economics, Business, or a related field. Minimum of 2 years of professional experience in Corporate Treasury or a related financial function. Familiarity with online banking platforms, payment methods, and common corporate banking products and services. Proficiency in Google Suite (Gmail, Sheets, Docs, Slides). Fluent in English with strong verbal and written communication skills. A strong work ethic, high accountability, and a collaborative mindset. Comfort operating in a fast-paced environment with frequently shifting priorities. Exceptional attention to detail, organization, and time management. Preferred: Experience working for a multinational, publicly traded company. Experience using a Treasury Management System (e.g. Kyriba, FIS, GTreasury). Experience designing and building financial models from scratch. Experience using AI assistants (e.g., Claude, ChatGPT, Gemini) to improve results and process efficiency. Familiarity with payment service providers, merchant processors, or gateways. Project management experience and skills. Flexibility to occasionally work early mornings or evenings to support European time zones and critical deadlines. Benefits: Extended health and dental coverage options, along with life insurance and disability benefits Mental health benefits Family building benefits Child care and pet benefits Access to a Lyft funded Health Care Savings Account RRSP plan with company match to help save for your future In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager ap",
+      "postedAt": 1790188681000,
+      "key": "https://app.careerpuck.com/job-board/lyft/job/8814971002?gh_jid=8814971002",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Process Analyst",
+      "url": "https://jobs.lever.co/pointclickcare/ed0fcb78-1fbf-422b-b953-8803482b731a",
+      "company": "PointClickCare",
+      "location": "Remote, Canada",
+      "description": "The Role\n \nThe Process Analyst at PointClickCare plays a pivotal role in driving operational excellence by partnering with Senior leaders across Sales, Success, Professional Services and Support to analyze, design, and implement process improvements across the organization. This position is responsible for identifying gaps, recommending solutions, and coordinating cross-functional teams to deliver impactful business initiatives. By leveraging expertise in process analysis and project management, the Process Analyst ensures that new workflows and solutions enhance business performance and stakeholder satisfaction. Ultimately, this role contributes to PointClickCare’s mission of building innovative healthcare technology that improves the quality of life for seniors and their caregivers.  \n \nWhat You’ll Do \nPartner with senior leaders and cross-functional stakeholders to analyze existing systems and operational procedures, identifying opportunities to improve business performance through process redesign, AI, and automation. \n\n\n",
+      "postedAt": 1790006774558,
+      "key": "https://jobs.lever.co/pointclickcare/ed0fcb78-1fbf-422b-b953-8803482b731a",
+      "provider": "lever",
+      "location_note": "Remote Canada listed; Ontario eligibility needs review",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Videographer/Editor",
+      "url": "https://job-boards.greenhouse.io/range/jobs/5225135007",
+      "company": "Range",
+      "location": "Toronto, ON, Canada",
+      "description": "At Range Group we believe in the power of the professional travel advisor. We represent over $4.5 billion in annual travel sales. All our investments stem from a common thesis, that travel advisors add real value to a trip. Travel advisors when equipped with technology and 24/7 support are irreplaceable. Equally important is our philanthropy. Range Foundation channels 10% of group profits to social impact. From exploration grants, improved access to education, new discoveries on sea and land, cultural infrastructure, and helping our global neighbors in times of need — we are investing to build a better future. About the Role Kensington is looking for a talented Videographer/Editor to help bring our brand and the world of luxury travel to life through compelling visual storytelling. Reporting to the Senior Content Manager, you will shoot and edit high-impact, on-brand video content across a variety of channels and formats. This is a hands-on creative role for someone who can take an idea from initial concept and script through production and post-production, combining strong visual instincts with the technical expertise required to deliver polished, engaging work. You’ll collaborate closely with members of the Marketing team and stakeholders across the business to develop content that captures what makes Kensington unique. You’ll also have the opportunity to explore new formats, creative approaches and platform-native ideas that strengthen our storytelling and grow audience engagement. If you’re passionate about visual storytelling, inspired by travel and thrive in a collaborative, fast-paced creative environment, we’d love to hear from you. Key Responsibilities Create high-impact video and visual content for Kensington and its various lines of business, with a primary focus on video alongside photography, social content, webinars and other creative assets. Plan and execute video and photography shoots from pre-production through final delivery, including storyboarding, shot lists, production planning and post-production. Edit and finish video content across sound design, audio mixing, colour correction and grading, captioning, basic motion graphics and animation. Capture and shape authentic, people-led stories through interviews, testimonials, behind-the-scenes content and other narrative-driven formats. Develop storyboards and shot lists for internal and external brand approvals. Apply a strong design sensibility, including an understanding of typography, composition and visual hierarchy, across video and still content. Collaborate with the Marketing team on creative concepts, campaigns and new storytelling opportunities. Create content optimized for social and digital platforms, including Instagram, Facebook and YouTube, while proactively bringing forward new formats and platform-native creative ideas. Support photography editing, digital imaging and retouching as required. Help coordinate production requirements, including budgets, materials, props and other resources needed for shoots. Stay current on video, social media and creative trends, as well as competitor marketing within the travel industry. Ensure all creative work adheres to Kensington’s brand standards, including approved fonts, logos and visual guidelines. Incorporate creative feedback efficiently and thoughtfully while maintaining a high standard of execution. Manage multiple time-sensitive projects independently while balancing creative quality, deadlines and changing priorities. Travel internationally as required to capture content and support productions. What You Bring 4+ years of professional video experience, ideally within a marketing, brand or agency environment. A strong portfolio demonstrating outstanding video work and visual storytelling capabilities. Demonstrated experience developing video content from concept through production and final edit. Strong shooting, editing and post-production capabilities. Proficiency with Adobe Premiere Pro, After ",
+      "postedAt": 1787931920000,
+      "key": "https://job-boards.greenhouse.io/range/jobs/5225135007",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Financial Analyst – New Graduate ",
+      "url": "https://job-boards.greenhouse.io/openfarminc/jobs/5433068008",
+      "company": "Open Farm",
+      "location": "Toronto, ON",
+      "description": "About Us At Open Farm we are transforming the way people feed their pets, with a focus on producing premium, healthy food and treats, all ethically sourced from farm-to-bowl. Headquartered in Toronto and with team members across the US, Open Farm is one of the fastest growing CPG companies in North America. We believe that the best foods are made with consciously sourced, top-quality ingredients from farmers and fisheries who believe in doing good for all animals and the environment. Where You'll Come in: The Financial Analyst plays a vital role in supporting our financial operations and day-to-day accounting processes. This position is responsible for performing core accounting tasks, managing accounts payable and receivable, supporting reconciliations, and assisting with month-end close activities. Reporting to the Finance Manager, you'll work collaboratively with our Finance team and cross-functional partners to maintain accurate financial records and ensure smooth operational efficiency. How You'll Make An Impact: Perform daily accounting tasks including accounts payable/receivable, general ledger entries, and bank reconciliations Process vendor invoices, matching them to purchase orders and coding expenses to appropriate accounts Monitor accounts receivable and accounts payable balances, apply cash receipts, and send customer statements Assist with month-end close activities, reconciliations, and year-end audit preparation Manage customer credit applications and monitor key partner credit Support banking and payment processes, including payment template setup Perform ad-hoc financial analysis and investigations as needed to help the team identify trends, resolve discrepancies, and strengthen processes Gain exposure to increasingly analytical and strategic accounting projects over time, positioning you to grow into more complex financial reporting and analysis responsibilities as you develop your skills and CPA designation We're Genuinely Excited About You Because: You have a recent Bachelor's degree in Accounting Strong grasp of accounting fundamentals and financial statement basics Detail-oriented and highly organized, with the ability to manage multiple tasks effectively Planning to pursue your CPA designation (enrollment timeline flexible) Advanced Excel skills and proficiency with accounting software or ERP systems (a plus) Excellent communication and collaboration skills, with a genuine interest in learning and growing You bring enthusiasm, curiosity, and a willingness to ask questions and develop your craft What We Offer You – It's The Perfect Package: An opportunity to grow, develop, and thrive within a mission-driven, dynamic, and fast-growing company, alongside thoughtful and passionate individuals dedicated to their work and community Comprehensive healthcare coverage and RRSP plans with company match Great office culture (with lots of adorable pets!) where your pet interrupting video calls or in-person meetings is the norm Discounted food, apparel, and insurance for your furry family members In addition to your PTO, we offer company-wide wellness days and personal days to support your wellbeing Volunteer days to give back to our community Mentorship and professional development support as you build your accounting career Compensation: The hiring range for this role is $55,000–$60,000 CAD annually, with final compensation thoughtfully aligned to your qualifications, background, and the value you bring. At Open Farm, we know great people don't always fit a mold, so role scope and compensation may evolve to reflect your unique strengths. This position may also include additional rewards such as performance-based bonuses and other incentives. AI Statement: Open Farm may use AI tools to help organize and review applications efficiently. While technology supports our process, every hiring decision is made by our team, with care and intention. We also prioritize meaningful human connection, which is why our interview ",
+      "postedAt": 1790184425000,
+      "key": "https://job-boards.greenhouse.io/openfarminc/jobs/5433068008",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Video Creator, User Generated Content and Social",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4393354009",
+      "company": "StackAdapt",
+      "location": "Canada; Toronto",
+      "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across programmatic advertising and marketing channels. StackAdapt is looking for a Video Creator, User Generated Content (UGC) and Social to build a scrappy, always-on video engine that turns internet culture and AdTech news into content people actually stop scrolling for. This isn't a brand-video or sizzle-reel role — it's short-form, native, fast, and built for the feed. You'll script, shoot, edit, and often star in 3-4 videos a week across TikTok, Reels, Shorts, and LinkedIn, using data and a tight feedback loop with the digital performance team to decide what to make next. You'll report to the Group Manager of Video Production and work in lockstep with StackAdapt's Principal Organic Brand & Social Marketing Manager, who sets editorial direction, channel priorities, and the weekly content slate. This role is built for someone who can move from idea to published video in 24-48 hours, working within a clear editorial direction rather than a committee. This is an individual contributor role, ideally based within the Greater Toronto Area, but all candidates within Canada are welcome to apply and will be considered for the opportunity. What You'll Be Doing: Channel Expansion Channel Expansion: Lead the launch of StackAdapt's TikTok channel and support expansion into Instagram, X, and Reddit in partnership with the organic brand and social manager. Trend-Jacking & Ideation: Monitor daily viral formats, audio, and AdTech news to turn emerging internet culture into relevant brand and edutainment content within 24-48 hours. Rapid Scripting & Production: Script, film, and edit 3-4 short-form videos per week for 9:16 vertical feeds (TikTok, IG Reels, YouTube Shorts, LinkedIn), translating StackAdapt's brand voice into feed-native formats. Build a weekly content slate with the organic brand and social manager, balancing reactive trend content with planned campaign and product moments. Hook Optimization: Front-load the first 2-3 seconds of every video with high-energy visual or audio hooks to prevent viewers from scrolling past. On-Camera Talent & Direction: Host the majority of videos yourself, building a recognizable on-camera presence for StackAdapt, and direct internal employees as supporting talent. Algorithm-Driven Iteration: Analyze and share retention curves, drop-off rates, and audience interactions to constantly test new editing styles, formats, and messaging. What You'll Bring to the Table Social-Native Portfolio: A public portfolio or personal platform handle showing strong performance on short-form videos (look for strong pacing and captions, not cinematic sizzle reels). Speed Over Perfection Mindset: You’ve got a bias for shipping: you'd rather post a good video today than a perfect video next week. B2B Translation: Ability to take technical programmatic advertising concepts (CTV, DSPs, contextual targeting) and make them entertaining and accessible. Platform Fluency: Deep understanding of how algorithms rank content differently across LinkedIn vs. TikTok or Instagram. Technical Versatility: Fluency in native editing tools (CapCut or similar); Premiere or After Effects. Comfort working solo end-to-end: You can be the writer, camera operator, host, and editor on the same video. What Success Looks Like in Year One A consistent publishing cadence of 3-4 short-form videos a week, with a repeatable process from trend-spot to published post in 24-48 hours. Clear, improving performance trends across hook retention, watch-through rate, and engagement, driven by a visible test-and-iterate process. One or more",
+      "postedAt": 1788455989000,
+      "key": "https://job-boards.greenhouse.io/stackadapt/jobs/4393354009",
+      "provider": "greenhouse",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Quantitative Analyst II (Capital Structuring & Analytics)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7815954003",
+      "company": "Affirm",
+      "location": "Remote Canada",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Capital Team The Capital team manages the financial foundation that supports Affirm’s lending and innovation. We lead the funding, liquidity, and risk management strategy across capital markets, treasury, deal structuring, analytics, and bank partnerships. The team secures efficient funding while supporting sustainable business growth. We balance cost, flexibility, and risk to ensure Affirm’s financial resilience through all economic cycles. By optimizing capital structure and managing liquidity, we help build a scalable and resilient financial platform. We’re looking for a smart, driven individual to join our Quantitative Markets team. The team is responsible for structuring and pricing Affirm’s debt funding deals, developing platforms and tools for optimizing funding strategies, and building models to analyze and predict the performance of Affirm’s consumer loans. The ideal candidate will have experience in structuring asset-backed transactions, working with rating agencies, and building quantitative models. Given the cross-functional nature of the role, the ideal candidate should have strong interpersonal and communication skills. What You’ll Do Work closely with the Capital Markets team to evaluate, structure and price consumer asset-backed transactions Develop and enhance capital structuring and pricing models tailored to Affirm’s consumer loan portfolio to enable efficient deal execution Build quantitative models to analyze and predict the performance of Affirm’s consumer loans Provide insights on capital markets deals to cross-functional teams for more optimal and efficient funding strategy and merchant pricing Partner cross-functionally with our Capital Markets, Treasury, Merchant Pricing, Credit, Commercial, Product and Engineering teams to evaluate funding, product, and business decisions What We Look For 2+ years of relevant experience structuring asset-backed transactions, forecasting consumer loan performance, and/or building quantitative models Experience with industry-standard tools such as Intex/Bloomberg and working with accountants, rating agencies, and internal/external partners Experience with SQL, Python, or other scripting languages Strong interpersonal and communication skills, and ability to collaborate and influence across different teams in the organization A proactive leader that can seek out new opportunities, drive projects, navigate ambiguity and develop creative solutions with minimal guidance Desire to understand the broader context of business decisions Pay Grade - K Equity Grade - 4 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $117,000 - $167,000 This posting is for an existing vacancy. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees a",
+      "postedAt": 1787941477000,
+      "key": "https://job-boards.greenhouse.io/affirm/jobs/7815954003",
+      "provider": "greenhouse",
+      "location_note": "Remote Canada listed; Ontario eligibility needs review",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Revenue Operations Analyst",
+      "url": "https://job-boards.greenhouse.io/appdirect/jobs/8795467002",
+      "company": "AppDirect",
+      "location": "Canada",
+      "description": "About AppDirect Become a digital, global citizen and enable the new generation of digital entrepreneurs around the world. AppDirect offers a subscription commerce platform to sell any product, through any channel, on any device - as a service. We power millions of subscriptions worldwide for organizations. We do this by our values-driven culture—one that enables you to Be Seen, Be Yourself, and Do Your Best Work. About PartnerStack, an AppDirect Subsidiary PartnerStack is the leading partner ecosystem platform for B2B SaaS — purpose-built to help software companies find, activate, and scale partnerships as a primary growth channel. Through a two-sided marketplace, PartnerStack connects vendors with high-quality affiliate, referral, and reseller partners, while giving partners a single destination to discover and grow inside the programs worth their time. As part of the AppDirect family, PartnerStack sits at the center of how modern B2B companies go to market through partners — complementing AppDirect's subscription commerce infrastructure and Tackle's cloud marketplace capabilities to give customers a complete partner-led growth platform. About You You are the person leaders turn to when a decision needs numbers behind it. You enjoy turning complex questions into clear, defensible answers, and you bring rigor, curiosity, and attention to detail to every analysis. You are comfortable working across Sales, Customer Success, Marketing, and Finance, and you communicate your thinking clearly with stakeholders at all levels. You thrive in a fast-paced B2B SaaS environment where strong judgment, accuracy, and adaptability matter. You are resourceful, analytical, and confident building models from scratch, validating assumptions, and translating data into insights that help teams do their best work. What you’ll do and how you’ll have an impact Support the analysis behind our GTM reporting. Build and maintain dashboards, models, and reports that leadership relies on for pipeline/bookings reviews, forecast calls, QBRs, and board updates — so decisions are grounded in clean, trusted numbers. Turn data requests into clear answers. Field ad-hoc data asks from Sales, CS, Marketing, and Finance, scope what’s really being asked, and deliver analysis that is accurate, well-documented, and easy to act on. Support the forecasting and planning rhythm. Support the development of operational models behind forecasting, pipeline coverage, capacity and quota planning, territory analysis, and scenario planning — in Google Sheets and our BI tools. Work fluently across our GTM systems. Use Salesforce, PlanHat, and adjacent GTM tools as a power user — building reports, pulling and validating data, and flagging integrity issues — while partnering with the systems team who build and maintain the workflows themselves. Track the metrics that matter. Monitor and report on the core GTM metrics — pipeline generation and conversion, win rates, bookings, churn and retention, attainment — and proactively call out what’s changing and why. Safeguard data quality. Investigate and flag data-quality issues during our Deal Desk process that undermine reporting and forecasting accuracy. Partner with the systems and GTM teams to get them fixed at the source Communicate with leadership. Translate analysis into clear, concise narratives and visuals for a senior audience — and be ready to explain your methodology and defend a recommendation. What we’re looking for 3+ years of experience in revenue operations, sales/GTM operations, financial analysis, business analytics, or a closely related analytical role in B2B SaaS. A bachelor’s degree in mathematics, statistics, economics, finance, or a similar field. You are a genuine power user of Google Sheets (or Excel): complex formulas, pivots, lookups, and the ability to build and maintain models from scratch, not just fill in someone else’s template. You revel in the collection and analysis of quantitative and qualitative data to ",
+      "postedAt": 1789672866000,
+      "key": "https://job-boards.greenhouse.io/appdirect/jobs/8795467002",
+      "provider": "greenhouse",
+      "location_note": "Work location needs confirmation",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "title": "Revenue Ops Systems Analyst",
+      "url": "https://job-boards.greenhouse.io/appdirect/jobs/8795450002",
+      "company": "AppDirect",
+      "location": "Canada",
+      "description": "About AppDirect Become a digital, global citizen and enable the new generation of digital entrepreneurs around the world. AppDirect offers a subscription commerce platform to sell any product, through any channel, on any device - as a service. We power millions of subscriptions worldwide for organizations. We do this by our values-driven culture—one that enables you to Be Seen, Be Yourself, and Do Your Best Work. About PartnerStack, an AppDirect Subsidiary PartnerStack is the leading partner ecosystem platform for B2B SaaS — purpose-built to help software companies find, activate, and scale partnerships as a primary growth channel. Through a two-sided marketplace, PartnerStack connects vendors with high-quality affiliate, referral, and reseller partners, while giving partners a single destination to discover and grow inside the programs worth their time. As part of the AppDirect family, PartnerStack sits at the center of how modern B2B companies go to market through partners — complementing AppDirect's subscription commerce infrastructure and Tackle's cloud marketplace capabilities to give customers a complete partner-led growth platform. About You As an Revenue Ops Systems Analyst, you are the person who treats our GTM tech stack like a product, not a maintenance job. You own the infrastructure behind Salesforce and every system that touches it — Planhat, Zendesk, Gong, HubSpot — and you make sure they work as one connected engine, not a pile of disconnected tools duct-taped together. You don't wait for a broken workflow to blow up in someone's pipeline before you fix it; you're already in the data, hunting for what's slow, what's messy, and what's about to break. You see AI and automation as first-class tools, not side projects — evaluating and shipping the ones that actually move the needle, not the ones that just look good in a demo. You partner across Sales, Marketing, Customer Success, and Finance, translating what they need into systems that are scalable and actually intuitive to use. You are comfortable working independently and helping others see what can be accomplished when we invest in the right processes and bring data into our decision making. You are resourceful, independent, and good-natured with strong communication skills and a deep attention to detail. What you’ll do and how you’ll have an impact Own the GTM technology stack, ensuring Salesforce and adjacent systems (Planhat, Zendesk, Gong, Hubspot) operate as one connected system, data flows cleanly, integrations stay healthy, and the tech stack scales with the business. Proactively identify & resolve gaps by leveraging internal data to perform detailed investigations to reveal insights into root causes, areas of most impact, priorities of focus, and recommend paths forward to optimize all GTM processes. Do not wait for GTM teams to flag a problem. Build and manage automation workflows that reduce manual work and improve team efficiencies. Design and ship AI-powered workflows that go beyond simple triggers — multi-step agents, structured data extraction, and automations that make judgment calls, not just move data from A to B. Partner with Marketing, Sales, Customer Success, and Finance to identify and translate business needs into scalable & intuitive processes. Evaluate, pilot, and implement AI tools (ex. Claude, Devs.ai, Clay, Workato) that improve GTM efficiency and rep productivity, with a clear eye toward ROI and adoption. Drive data integrity across systems, workflows, and reporting (deduplication, standardization, and enforcement of data entry standards) Support and automate processes for commissions, territory management and data enrichment. Manage incident response with change management, monitoring/alerting automation, and documented processes so information is not siloed. Lead cross-functional GTM systems projects end to end — scope the problem, decide the technical approach, get buy-in from Sales/CS/Marketing/Finance leads, and drive implementa",
+      "postedAt": 1789673315000,
+      "key": "https://job-boards.greenhouse.io/appdirect/jobs/8795450002",
+      "provider": "greenhouse",
+      "location_note": "Work location needs confirmation",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    }
+  ],
+  "checks": [
+    {
+      "uid": "c7df221a44ea6a5be71e",
+      "id": "041",
+      "employer": "Owner.com",
+      "title": "Sales Development Representative",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7",
+      "checked_at": "2026-10-06T10:53:36.691Z",
+      "provider": "ashby",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "Ashby posting is listed on the board (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "661330bac7adbc923386",
+      "id": "065",
+      "employer": "AIP Connect",
+      "title": "Data Analyst, Consumer Insights",
+      "page": "career",
+      "url": "https://jobs.lever.co/aipconnect/873d2268-9207-44dc-8692-f4d1139ece15",
+      "checked_at": "2026-10-06T10:53:39.242Z",
+      "provider": "lever",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "baece2564dac8e80973d",
+      "id": "PAST-002",
+      "employer": "Abnormal AI",
+      "title": "Sales Development Representative",
+      "page": "career",
+      "url": "https://abnormal.ai/careers/jobs/7849854003?gh_jid=7849854003",
+      "checked_at": "2026-10-06T10:53:39.037Z",
+      "provider": "greenhouse-embedded",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "cdb476948ddf24e7dd60",
+      "id": "PAST-010",
+      "employer": "QuadReal",
+      "title": "Analyst, Sustainability",
+      "page": "career",
+      "url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+      "checked_at": "2026-10-06T10:53:38.678Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "52310f2de57f0d6b42fe",
+      "id": "112",
+      "employer": "BIS Safety Software",
+      "title": "Software Support Representative",
+      "page": "career",
+      "url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779",
+      "checked_at": "2026-10-06T10:53:42.494Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "174e9dff868aaabb036e",
+      "id": "098",
+      "employer": "BrainStation",
+      "title": "Event Coordinator",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003",
+      "checked_at": "2026-10-06T10:53:44.427Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "f5a41c14fecb8bf5f3d8",
+      "id": "115",
+      "employer": "BrainStation",
+      "title": "Growth Operations Coordinator",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/brainstation/jobs/6308469003",
+      "checked_at": "2026-10-06T10:53:44.276Z",
+      "provider": "greenhouse",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "ATS API 404 — posting removed",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "706fc380d7d22151716c",
+      "id": "PAST-022",
+      "employer": "BrainStation",
+      "title": "Sales Development Representative",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/brainstation/jobs/7981737003",
+      "checked_at": "2026-10-06T10:53:44.190Z",
+      "provider": "greenhouse",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "ATS API 404 — posting removed",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "5458022acdf9fc9374b9",
+      "id": "PAST-023",
+      "employer": "Broadridge",
+      "title": "Associate Client Analyst, Custom Policy",
+      "page": "career",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+      "checked_at": "2026-10-06T10:53:52.436Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "c54e09ae9b2fe5cfad21",
+      "id": "PAST-024",
+      "employer": "Broadridge",
+      "title": "Client Project Administrator",
+      "page": "career",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Client-Project-Administrator--12-month-Contract---Hybrid-_JR1083523",
+      "checked_at": "2026-10-06T10:53:48.211Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "1b3a9210a31327bdcaea",
+      "id": "PAST-051",
+      "employer": "Clio",
+      "title": "Business Development Representative, REQ-1496",
+      "page": "career",
+      "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
+      "checked_at": "2026-10-06T10:53:49.750Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "ccc4acc7ad99b7d96157",
+      "id": "PAST-052",
+      "employer": "Clio",
+      "title": "Sales Development Representative, BF-REQ-2068",
+      "page": "career",
+      "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
+      "checked_at": "2026-10-06T10:53:49.735Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "2e6f45a17a818b4ea731",
+      "id": "PAST-077",
+      "employer": "Fairmont Chateau Lake Louise",
+      "title": "Cafeteria Attendant, September start",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000144600219-cafeteria-attendant",
+      "checked_at": "2026-10-06T10:53:55.234Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "d482744ba62f24d1a20e",
+      "id": "PAST-079",
+      "employer": "Felix Health",
+      "title": "CX Coordinator, Weekday",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/Felix/d5afd6b3-1d83-48c7-bff5-85c1461b42f7",
+      "checked_at": "2026-10-06T10:53:57.834Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "3c4a62fb152541d3faf6",
+      "id": "PAST-080",
+      "employer": "Felix Health",
+      "title": "CX Coordinator, Weekend",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/Felix/3ccfc0c3-7254-429e-abea-710c6aac128a",
+      "checked_at": "2026-10-06T10:53:57.825Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "94ac9140674700066034",
+      "id": "PAST-104",
+      "employer": "Jane App",
+      "title": "Customer Support",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/jane/5afa9ff4-20b6-4a3c-91d3-54e2785d815e/application",
+      "checked_at": "2026-10-06T10:53:57.732Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "03dfbc9e32efb332e571",
+      "id": "PAST-107",
+      "employer": "Juniper Square",
+      "title": "Customer Support Specialist",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7",
+      "checked_at": "2026-10-06T10:53:58.017Z",
+      "provider": "ashby",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "Ashby posting is listed on the board (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "50806515f951be3c6be9",
+      "id": "PAST-112",
+      "employer": "Klick Health",
+      "title": "Media Operations Coordinator",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator",
+      "checked_at": "2026-10-06T10:53:58.321Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "941d7fd5ffc95f74d44d",
+      "id": "067",
+      "employer": "Leadership Connect",
+      "title": "Analyst",
+      "page": "career",
+      "url": "https://jobs.lever.co/leadershipconnect/3fdf6370-56d5-46be-8a71-7adfc841b21a",
+      "checked_at": "2026-10-06T10:54:01.709Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "7067653f1eddaae671a8",
+      "id": "PAST-116",
+      "employer": "Loopio",
+      "title": "Business Development Representative",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/loopio/06e2b01b-984a-4380-9510-e956f05d825b",
+      "checked_at": "2026-10-06T10:53:58.004Z",
+      "provider": "ashby",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "Ashby posting is listed on the board (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "45d80582aa96636e1991",
+      "id": "PAST-117",
+      "employer": "Lyft",
+      "title": "Social Support Associate, Customer Care Operations",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/lyft/jobs/8750763002",
+      "checked_at": "2026-10-06T10:54:04.582Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "59c409357fd54418e30c",
+      "id": "PAST-125",
+      "employer": "Metergy",
+      "title": "Customer Care Representative",
+      "page": "career",
+      "url": "https://jobs.lever.co/metergysolutions/9d1f2faa-42ff-4bf3-8995-640bad17ef84",
+      "checked_at": "2026-10-06T10:54:06.648Z",
+      "provider": "lever",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "8bfbce45f7df11ee9dba",
+      "id": "114",
+      "employer": "Metergy",
+      "title": "Customer Relations Specialist, Contact Centre",
+      "page": "career",
+      "url": "https://jobs.lever.co/metergysolutions/c8db3bb3-4c2f-45e1-ba60-ac74972d97fc",
+      "checked_at": "2026-10-06T10:54:06.923Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "518093fbfb5bfd38e725",
+      "id": "PAST-134",
+      "employer": "Notified / Equiniti",
+      "title": "Associate Client Support Specialist",
+      "page": "career",
+      "url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744",
+      "checked_at": "2026-10-06T10:54:06.288Z",
+      "provider": "workday",
+      "previous_state": "unverified",
+      "result": "expired",
+      "reason": "Workday CXS answers 403 S22 — posting withdrawn",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "7d035aa5722967e5fa86",
+      "id": "120",
+      "employer": "OnBoard / eSCRIBE",
+      "title": "Customer Support Specialist I",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/escribe/jobs/6173381004",
+      "checked_at": "2026-10-06T10:54:07.119Z",
+      "provider": "greenhouse",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "ATS API 404 — posting removed",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "78234c6c89d856e2953b",
+      "id": "119",
+      "employer": "PointClickCare",
+      "title": "Technology Support Specialist I (Onsite – Toronto)",
+      "page": "career",
+      "url": "https://jobs.lever.co/pointclickcare/0039111b-f717-4480-8b29-6c157ebd6c3a",
+      "checked_at": "2026-10-06T10:54:10.075Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "1340b7a16ff2e70affb0",
+      "id": "117",
+      "employer": "PolicyMe",
+      "title": "Customer Success Specialist",
+      "page": "career",
+      "url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee",
+      "checked_at": "2026-10-06T10:54:10.103Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "78a69b086295854ca540",
+      "id": "130",
+      "employer": "Quadient",
+      "title": "Account Executive (Entry Level) – Markham, Canada",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
+      "checked_at": "2026-10-06T10:54:12.628Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "8ce15551750e73d1918a",
+      "id": "PAST-169",
+      "employer": "Quantcast",
+      "title": "Sales Development Representative",
+      "page": "career",
+      "url": "https://jobs.lever.co/quantcast/fb00fd3d-a9e9-4cdf-8cc6-d8d365e9a645",
+      "checked_at": "2026-10-06T10:54:16.124Z",
+      "provider": "lever",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "75060331db32f21d2679",
+      "id": "PAST-174",
+      "employer": "Reach3 Insights",
+      "title": "Data Analyst, Survey Tabulations",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/reach3insights/jobs/5404368008",
+      "checked_at": "2026-10-06T10:54:17.159Z",
+      "provider": "greenhouse",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "ATS API 404 — posting removed",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "ade68f1e544cda23281d",
+      "id": "PAST-176",
+      "employer": "UHN",
+      "title": "Research Analyst I",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i",
+      "checked_at": "2026-10-06T10:54:13.172Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "474baca95e43b084327d",
+      "id": "PAST-179",
+      "employer": "Rimrock Resort Hotel",
+      "title": "Houseperson",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
+      "checked_at": "2026-10-06T10:54:18.603Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "f395ae5f01c78d91903b",
+      "id": "PAST-180",
+      "employer": "S&P Global",
+      "title": "Digital Content Editor, Ratings Editorial",
+      "page": "career",
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
+      "checked_at": "2026-10-06T10:54:23.929Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "95b3222550fd33d7712d",
+      "id": "071",
+      "employer": "Sibylline",
+      "title": "Embedded Junior GSOC Intelligence Analyst",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst",
+      "checked_at": "2026-10-06T10:54:23.995Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "1d9499ced71c5e0f29e9",
+      "id": "PAST-192",
+      "employer": "Exiger",
+      "title": "Associate, Research & Delivery (English Speaking)",
+      "page": "career",
+      "url": "https://www.exiger.com/careers/?gh_jid=5837028004",
+      "checked_at": "2026-10-06T10:54:24.290Z",
+      "provider": "greenhouse-embedded",
+      "previous_state": "unverified",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "41fe116235c114332a6d",
+      "id": "PAST-194",
+      "employer": "SLR Consulting",
+      "title": "Technical Editor",
+      "page": "career",
+      "url": "https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Toronto-Canada/Technical-Editor_JR102344/apply/autofillWithResume",
+      "checked_at": "2026-10-06T10:54:23.022Z",
+      "provider": "workday",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "b4207bf8c24fb4706037",
+      "id": "128",
+      "employer": "SOCi",
+      "title": "SDR",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
+      "checked_at": "2026-10-06T10:54:27.345Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "b986b26b823c359af447",
+      "id": "PAST-198",
+      "employer": "Sailor Health",
+      "title": "Care Concierge",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/sailorhealth/35f15cf4-e111-4317-b7da-59650ba7fe75",
+      "checked_at": "2026-10-06T10:54:29.271Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "0e2f1ffe9281f7965a7c",
+      "id": "PAST-199",
+      "employer": "Sailor Health",
+      "title": "Patient Care Associate / Care Navigator",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/sailorhealth/3fe0c1a4-9ef9-48a6-99e9-d59b8f14ef7d",
+      "checked_at": "2026-10-06T10:54:29.323Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "32cdf6ea1166e96ded1e",
+      "id": "PAST-200",
+      "employer": "Sailor Health",
+      "title": "Provider Support Coordinator",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/sailorhealth/0c0a82f0-598f-4d4b-a9e3-cc8bb7fcf75c",
+      "checked_at": "2026-10-06T10:54:29.299Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "6a407b1fcd3ac1ca4bda",
+      "id": "PAST-211",
+      "employer": "O-I",
+      "title": "Sustainability & Energy Data Engagement Specialist",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-",
+      "checked_at": "2026-10-06T10:54:32.572Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "c9b452b4735f1bcb540f",
+      "id": "126",
+      "employer": "The Sales Factory",
+      "title": "Business Development Representative",
+      "page": "career",
+      "url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868",
+      "checked_at": "2026-10-06T10:54:35.524Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "8ca1858c502233791db1",
+      "id": "PAST-220",
+      "employer": "Traferox Technologies",
+      "title": "Marketing Communications Associate",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145586588-marketing-communications-associate",
+      "checked_at": "2026-10-06T10:54:32.513Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "1c5a0ebab361805ec149",
+      "id": "PAST-221",
+      "employer": "UHN",
+      "title": "UHN External Relations & Program Associate",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
+      "checked_at": "2026-10-06T10:54:32.534Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "5f9a3d4eef69bc0d874a",
+      "id": "082",
+      "employer": "University Health Network",
+      "title": "Project Coordinator, Patient, Family, Caregiver Experience",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145573250-project-coordinator-patient-family-caregiver-experience",
+      "checked_at": "2026-10-06T10:54:35.974Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "66b4146b30994adf255a",
+      "id": "PAST-226",
+      "employer": "University Health Network",
+      "title": "Research Analyst I",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
+      "checked_at": "2026-10-06T10:54:35.992Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "a91fb749ea232474295c",
+      "id": "PAST-230",
+      "employer": "Versapay",
+      "title": "SDR",
+      "page": "career",
+      "url": "https://jobs.lever.co/versapay/4c21873c-4974-497a-a634-61d6f6902e32",
+      "checked_at": "2026-10-06T10:54:39.034Z",
+      "provider": "lever",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "7f93698bdc187c1d5aa8",
+      "id": "095",
+      "employer": "WildBrain",
+      "title": "Media Operations Co-ordinator",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator",
+      "checked_at": "2026-10-06T10:54:35.707Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "56834c158ffff7491c2a",
+      "id": "PAST-238",
+      "employer": "dentsu / iProspect",
+      "title": "Coordinator, Performance",
+      "page": "career",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Coordinator--Performance_R1126590",
+      "checked_at": "2026-10-06T10:54:45.061Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "dd0bf59d2e29bdc0aded",
+      "id": "143",
+      "employer": "AECOM",
+      "title": "Environmental Project Manager, Scientist or Engineer",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+      "checked_at": "2026-10-06T10:54:39.566Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "84327682565df3ee0607",
+      "id": "S22-069",
+      "employer": "Broadridge",
+      "title": "Associate Client Analyst — Custom Policy",
+      "page": "career",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+      "checked_at": "2026-10-06T10:54:45.148Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "53ff82de8a3f27e7743b",
+      "id": "S22-321",
+      "employer": "SGS",
+      "title": "Laboratory Technician Environmental",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000150396309-laboratory-technician-environmental",
+      "checked_at": "2026-10-06T10:54:39.557Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "0e7d8cad5ca746d63fa3",
+      "id": "S22-008",
+      "employer": "BlueCat Networks",
+      "title": "Recruitment Coordinator",
+      "page": "career",
+      "url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
+      "checked_at": "2026-10-06T10:54:48.853Z",
+      "provider": "lever",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "ce519aa4ca673b4ae7df",
+      "id": "S22-319",
+      "employer": "SGS",
+      "title": "Onsite Laboratory Technician",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician",
+      "checked_at": "2026-10-06T10:54:49.791Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "0cba46f0981f8748055c",
+      "id": "S22-320",
+      "employer": "SGS",
+      "title": "Laboratory Technician - DIDO - Winnipeg, MB to Red Lake, ON",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-",
+      "checked_at": "2026-10-06T10:54:49.848Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "f0363a0ecc82805ee7c6",
+      "id": "S22-284",
+      "employer": "Allstate Canada",
+      "title": "Sales Agent Trainee — GTA / Canadian Head Office",
+      "page": "career",
+      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896",
+      "checked_at": "2026-10-06T10:54:52.830Z",
+      "provider": "workday",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "4e1bc66582a50074a748",
+      "id": "S22-322",
+      "employer": "SGS",
+      "title": "Laboratory Technician - Geochemistry",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000147330538-laboratory-technician-geochemistry",
+      "checked_at": "2026-10-06T10:54:53.319Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "6b96ecadf02c577295b9",
+      "id": "S22-325",
+      "employer": "SGS",
+      "title": "Laboratory Technician (Remote Mine Site) Assayer",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000146745319-laboratory-technician-remote-mine-site-assayer",
+      "checked_at": "2026-10-06T10:54:53.298Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "1418c798b44818a28e24",
+      "id": "S22-323",
+      "employer": "SGS",
+      "title": "Wet Laboratory Technician",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician",
+      "checked_at": "2026-10-06T10:54:58.776Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "8972db75f132e2f83025",
+      "id": "S22-324",
+      "employer": "SGS",
+      "title": "Laboratory Technician - Contract",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract",
+      "checked_at": "2026-10-06T10:54:58.671Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "8556eab522b5930c9f62",
+      "id": "S22-329",
+      "employer": "Dexterra",
+      "title": "Food & Beverage Supervisor — Northern Manitoba Camp Operations",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/Dexterra/744000146191972-food-beverage-supervisor-northern-manitoba-camp-operations",
+      "checked_at": "2026-10-06T10:55:03.653Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "0b2d7dad32b488c6f731",
+      "id": "S26-001",
+      "employer": "Cohere",
+      "title": "Data Annotation Specialist, Generalist",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
+      "checked_at": "2026-10-06T10:55:04.054Z",
+      "provider": "ashby",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "Ashby posting is listed on the board (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "fcc23bb15b305d21fe74",
+      "id": "S26-002",
+      "employer": "Flipp",
+      "title": "Digital Campaign/Performance Marketing Specialist",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/flipp/jobs/7513742",
+      "checked_at": "2026-10-06T10:55:01.859Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "d38f0b9fa0ae21c1c6e2",
+      "id": "S26-003",
+      "employer": "Range",
+      "title": "Social Impact Coordinator",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/range/jobs/5184178007",
+      "checked_at": "2026-10-06T10:55:01.727Z",
+      "provider": "greenhouse",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "ATS API 404 — posting removed",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "54ea8e5f98ad35bae0f3",
+      "id": "S26-004",
+      "employer": "Extendicare / SGP",
+      "title": "Procurement Coordinator",
+      "page": "career",
+      "url": "https://extendicare.wd10.myworkdayjobs.com/Extendicare2023/job/3000-Steeles-Avenue-East-Suite-400-Markham-Ontario/Procurement-Coordinator_R34592/apply",
+      "checked_at": "2026-10-06T10:55:07.440Z",
+      "provider": "workday",
+      "previous_state": "unverified",
+      "result": "uncertain",
+      "reason": "API check was inconclusive; earlier audit retained.",
+      "effective_state": "unverified"
+    },
+    {
+      "uid": "fcab2cd5e972ed12194b",
+      "id": "S26-005",
+      "employer": "Clipboard",
+      "title": "Operations Strategy Associate",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/clipboard/e460c498-cd2f-43bd-9930-954367036d90",
+      "checked_at": "2026-10-06T10:55:04.184Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "b3d93b638549734778fb",
+      "id": "S26-006",
+      "employer": "Torstar",
+      "title": "Public Relations Coordinator",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator",
+      "checked_at": "2026-10-06T10:55:04.597Z",
+      "provider": "smartrecruiters",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "SmartRecruiters marks the posting active",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "a5a2ae6d350f084c51aa",
+      "id": "S26-007",
+      "employer": "Open Farm",
+      "title": "People Operations Coordinator",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/openfarminc/jobs/5414303008",
+      "checked_at": "2026-10-06T10:55:04.264Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "858a81c5c94d7caeee4a",
+      "id": "S26-011",
+      "employer": "StackAdapt",
+      "title": "Technical Operations Specialist",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4354768009",
+      "checked_at": "2026-10-06T10:55:07.626Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "c0113b73c5b380fcb217",
+      "id": "S26-017",
+      "employer": "University Health Network",
+      "title": "Administrative Assistant I",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150452244-administrative-assistant-i",
+      "checked_at": "2026-10-06T10:55:07.915Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "5ac06869c0acfb0fe1b8",
+      "id": "S26-020",
+      "employer": "Affirm",
+      "title": "Copywriter II",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003",
+      "checked_at": "2026-10-06T10:55:11.472Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "db8ca8db50c8b69dd6e2",
+      "id": "S26-021",
+      "employer": "AppDirect",
+      "title": "Technical Support Specialist - T1",
+      "page": "career",
+      "url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002",
+      "checked_at": "2026-10-06T10:55:11.610Z",
+      "provider": "greenhouse",
+      "previous_state": "advert_live",
+      "result": "active",
+      "reason": "ATS API returns the posting (live)",
+      "effective_state": "advert_live"
+    },
+    {
+      "uid": "07eadace077c8e2813aa",
+      "id": "S26-027",
+      "employer": "Fairmont Royal York",
+      "title": "Assistant Manager, Colleague Restaurant",
+      "page": "career",
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000145311814-assistant-manager-colleague-restaurant",
+      "checked_at": "2026-10-06T10:55:12.146Z",
+      "provider": "smartrecruiters",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "SmartRecruiters marks the posting inactive",
+      "effective_state": "expired"
+    },
+    {
+      "uid": "20d74c9cf9e0d1f54dbc",
+      "id": "O05-005",
+      "employer": "Optro",
+      "title": "Talent Acquisition Coordinator — Canada",
+      "page": "career",
+      "url": "https://jobs.ashbyhq.com/optro/48f7a066-ef76-4e50-864f-1246fce1442b",
+      "checked_at": "2026-10-06T10:55:15.400Z",
+      "provider": "ashby",
+      "previous_state": "expired",
+      "result": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted",
+      "effective_state": "expired"
+    }
+  ],
+  "duplicates": [
+    [
+      {
+        "uid": "269bf1920c4763c356f1",
+        "id": "062",
+        "employer": "CC&L",
+        "title": "Analyst, Stewardship & Engagement",
+        "url": "https://ca.linkedin.com/jobs/view/analyst-stewardship-engagement-at-connor-clark-lunn-financial-group-cc-l-4457571042",
+        "page": "career"
+      },
+      {
+        "uid": "078ae68a30c2394436cb",
+        "id": "PAST-029",
+        "employer": "CC&L Financial Group",
+        "title": "Analyst, Stewardship & Engagement",
+        "url": "https://ca.linkedin.com/jobs/view/analyst-stewardship-engagement-at-connor-clark-lunn-financial-group-cc-l-4457571042",
+        "page": "career"
+      }
+    ]
+  ],
+  "overrides": {
+    "c7df221a44ea6a5be71e": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:36.691Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.249974+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/owner",
+        "method": "employer_api"
+      }
+    },
+    "cdb476948ddf24e7dd60": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:38.678Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250041+00:00",
+        "evidence_url": "https://quadreal.wd10.myworkdayjobs.com/wday/cxs/quadreal/QuadReal/job/Analyst--Sustainability_R0006873",
+        "method": "employer_api"
+      }
+    },
+    "52310f2de57f0d6b42fe": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:42.494Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250065+00:00",
+        "evidence_url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779",
+        "method": "advert_and_route"
+      }
+    },
+    "706fc380d7d22151716c": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:53:44.190Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7981737003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250091+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7981737003",
+        "method": "employer_api_removed"
+      }
+    },
+    "f5a41c14fecb8bf5f3d8": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:53:44.276Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/6308469003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250088+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/6308469003",
+        "method": "employer_api_removed"
+      }
+    },
+    "174e9dff868aaabb036e": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:44.427Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250085+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/brainstation/jobs/7697136003",
+        "method": "employer_api"
+      }
+    },
+    "c54e09ae9b2fe5cfad21": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:48.211Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/en-US/Careers/job/Client-Project-Administrator--12-month-Contract---Hybrid-_JR1083523",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250389+00:00",
+        "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/job/Client-Project-Administrator--12-month-Contract---Hybrid-_JR1083523",
+        "method": "employer_api"
+      }
+    },
+    "ccc4acc7ad99b7d96157": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:49.735Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250492+00:00",
+        "evidence_url": "https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/job/Vancouver/Sales-Development-Representative_BF-REQ-2068",
+        "method": "employer_api"
+      }
+    },
+    "1b3a9210a31327bdcaea": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:49.750Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250490+00:00",
+        "evidence_url": "https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/job/Business-Development-Representative_REQ-1496",
+        "method": "employer_api"
+      }
+    },
+    "2e6f45a17a818b4ea731": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:53:55.234Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000144600219-cafeteria-attendant",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250571+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000144600219-cafeteria-attendant",
+        "method": "closure_notice"
+      }
+    },
+    "94ac9140674700066034": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:53:57.732Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/jane/5afa9ff4-20b6-4a3c-91d3-54e2785d815e/application",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250645+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/jane",
+        "method": "employer_api_removed"
+      }
+    },
+    "3c4a62fb152541d3faf6": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:53:57.825Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/Felix/3ccfc0c3-7254-429e-abea-710c6aac128a",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250580+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/Felix",
+        "method": "employer_api_removed"
+      }
+    },
+    "d482744ba62f24d1a20e": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:53:57.834Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/Felix/d5afd6b3-1d83-48c7-bff5-85c1461b42f7",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250576+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/Felix",
+        "method": "employer_api_removed"
+      }
+    },
+    "7067653f1eddaae671a8": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:58.004Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/loopio/06e2b01b-984a-4380-9510-e956f05d825b",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250678+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/loopio",
+        "method": "employer_api"
+      }
+    },
+    "03dfbc9e32efb332e571": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:53:58.017Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250653+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
+        "method": "employer_api"
+      }
+    },
+    "50806515f951be3c6be9": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:53:58.321Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250667+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator",
+        "method": "closure_notice"
+      }
+    },
+    "45d80582aa96636e1991": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:04.582Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/lyft/jobs/8750763002",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250681+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs/8750763002",
+        "method": "employer_api"
+      }
+    },
+    "518093fbfb5bfd38e725": {
+      "state": "expired",
+      "reason": "Workday CXS answers 403 S22 — posting withdrawn.",
+      "checked_at": "2026-10-06T10:54:06.288Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "unverified",
+        "reason": "The page does not establish both the exact vacancy and a current application route.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250752+00:00",
+        "evidence_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744",
+        "method": "incomplete_page"
+      }
+    },
+    "8bfbce45f7df11ee9dba": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:06.923Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/metergysolutions/c8db3bb3-4c2f-45e1-ba60-ac74972d97fc",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250730+00:00",
+        "evidence_url": "https://jobs.lever.co/metergysolutions/c8db3bb3-4c2f-45e1-ba60-ac74972d97fc",
+        "method": "advert_and_route"
+      }
+    },
+    "7d035aa5722967e5fa86": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:54:07.119Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/escribe/jobs/6173381004",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250771+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/escribe/jobs/6173381004",
+        "method": "employer_api_removed"
+      }
+    },
+    "1340b7a16ff2e70affb0": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:10.103Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250832+00:00",
+        "evidence_url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee",
+        "method": "advert_and_route"
+      }
+    },
+    "78a69b086295854ca540": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:12.628Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250845+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada",
+        "method": "closure_notice"
+      }
+    },
+    "ade68f1e544cda23281d": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:13.172Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250867+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i",
+        "method": "closure_notice"
+      }
+    },
+    "75060331db32f21d2679": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:54:17.159Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/reach3insights/jobs/5404368008",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250859+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/reach3insights/jobs/5404368008",
+        "method": "employer_api_removed"
+      }
+    },
+    "474baca95e43b084327d": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:18.603Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250873+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000143399181-houseperson-500-sign-on-bonus",
+        "method": "closure_notice"
+      }
+    },
+    "f395ae5f01c78d91903b": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:23.929Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250876+00:00",
+        "evidence_url": "https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
+        "method": "employer_api"
+      }
+    },
+    "95b3222550fd33d7712d": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:23.995Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250885+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SibyllineLtd/postings/744000146975019",
+        "method": "employer_api"
+      }
+    },
+    "1d9499ced71c5e0f29e9": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:24.290Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://www.exiger.com/careers/?gh_jid=5837028004",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "unverified",
+        "reason": "The page does not establish both the exact vacancy and a current application route.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250911+00:00",
+        "evidence_url": "https://www.exiger.com/careers/?gh_jid=5837028004",
+        "method": "incomplete_page"
+      }
+    },
+    "b4207bf8c24fb4706037": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:27.345Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250918+00:00",
+        "evidence_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004",
+        "method": "advert_and_route"
+      }
+    },
+    "b986b26b823c359af447": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:54:29.271Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/35f15cf4-e111-4317-b7da-59650ba7fe75",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250928+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/sailorhealth",
+        "method": "employer_api_removed"
+      }
+    },
+    "32cdf6ea1166e96ded1e": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:54:29.299Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/0c0a82f0-598f-4d4b-a9e3-cc8bb7fcf75c",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250932+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/sailorhealth",
+        "method": "employer_api_removed"
+      }
+    },
+    "0e2f1ffe9281f7965a7c": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:54:29.323Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/sailorhealth/3fe0c1a4-9ef9-48a6-99e9-d59b8f14ef7d",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250930+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/sailorhealth",
+        "method": "employer_api_removed"
+      }
+    },
+    "8ca1858c502233791db1": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:32.513Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145586588-marketing-communications-associate",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250989+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000145586588",
+        "method": "employer_api"
+      }
+    },
+    "1c5a0ebab361805ec149": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:32.534Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250992+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146020780-external-relations-and-program-associate",
+        "method": "closure_notice"
+      }
+    },
+    "6a407b1fcd3ac1ca4bda": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:32.572Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250964+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-",
+        "method": "closure_notice"
+      }
+    },
+    "c9b452b4735f1bcb540f": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:35.524Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.250987+00:00",
+        "evidence_url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868",
+        "method": "advert_and_route"
+      }
+    },
+    "7f93698bdc187c1d5aa8": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:35.707Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251023+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator",
+        "method": "closure_notice"
+      }
+    },
+    "5f9a3d4eef69bc0d874a": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:35.974Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145573250-project-coordinator-patient-family-caregiver-experience",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251002+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145573250-project-coordinator-patient-family-caregiver-experience",
+        "method": "closure_notice"
+      }
+    },
+    "66b4146b30994adf255a": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:35.992Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251005+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000146260329-research-analyst-i",
+        "method": "closure_notice"
+      }
+    },
+    "53ff82de8a3f27e7743b": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:39.557Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000150396309-laboratory-technician-environmental",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252433+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000150396309",
+        "method": "employer_api"
+      }
+    },
+    "dd0bf59d2e29bdc0aded": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:39.566Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251799+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer",
+        "method": "closure_notice"
+      }
+    },
+    "56834c158ffff7491c2a": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:45.061Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Coordinator--Performance_R1126590",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The matching LinkedIn advert displays an Apply route. The employer final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.251043+00:00",
+        "evidence_url": "https://ca.linkedin.com/jobs/view/coordinator-performance-at-dentsu-4445415048",
+        "method": "linkedin_page"
+      }
+    },
+    "84327682565df3ee0607": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:45.148Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252230+00:00",
+        "evidence_url": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174",
+        "method": "employer_api"
+      }
+    },
+    "0e7d8cad5ca746d63fa3": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:48.853Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "Matching advert and application instructions are visible; the final submission form remains unverified.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252440+00:00",
+        "evidence_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6",
+        "method": "advert_and_route"
+      }
+    },
+    "ce519aa4ca673b4ae7df": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:49.791Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252488+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000146514619-onsite-laboratory-technician",
+        "method": "closure_notice"
+      }
+    },
+    "0cba46f0981f8748055c": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:49.848Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252506+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000147083988-laboratory-technician-dido-winnipeg-mb-to-red-lake-on-",
+        "method": "closure_notice"
+      }
+    },
+    "f0363a0ecc82805ee7c6": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:52.830Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer system lists the role and enables applications; no submission was made.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252645+00:00",
+        "evidence_url": "https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896",
+        "method": "employer_api"
+      }
+    },
+    "6b96ecadf02c577295b9": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:53.298Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000146745319-laboratory-technician-remote-mine-site-assayer",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252827+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000146745319",
+        "method": "employer_api"
+      }
+    },
+    "4e1bc66582a50074a748": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:53.319Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000147330538-laboratory-technician-geochemistry",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252667+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000147330538",
+        "method": "employer_api"
+      }
+    },
+    "8972db75f132e2f83025": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:54:58.671Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252982+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000148823519-laboratory-technician-contract",
+        "method": "closure_notice"
+      }
+    },
+    "1418c798b44818a28e24": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:54:58.776Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/SGS/744000145972694-wet-laboratory-technician",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.252961+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/SGS/postings/744000145972694",
+        "method": "employer_api"
+      }
+    },
+    "d38f0b9fa0ae21c1c6e2": {
+      "state": "expired",
+      "reason": "ATS API 404 — posting removed.",
+      "checked_at": "2026-10-06T10:55:01.727Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/range/jobs/5184178007",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original advert is absent from the employer application system and its old link no longer opens the vacancy.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253085+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/range/jobs/5184178007",
+        "method": "employer_api_removed"
+      }
+    },
+    "fcc23bb15b305d21fe74": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:01.859Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/flipp/jobs/7513742",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253082+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/flipp/jobs/7513742",
+        "method": "employer_api"
+      }
+    },
+    "8556eab522b5930c9f62": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:03.653Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Dexterra/744000146191972-food-beverage-supervisor-northern-manitoba-camp-operations",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253028+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/Dexterra/postings/744000146191972",
+        "method": "employer_api"
+      }
+    },
+    "0b2d7dad32b488c6f731": {
+      "state": "advert_live",
+      "reason": "Ashby posting is listed on the board (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:04.054Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer current jobs feed lists the exact vacancy and application link; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253080+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
+        "method": "employer_api"
+      }
+    },
+    "fcab2cd5e972ed12194b": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:55:04.184Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/clipboard/e460c498-cd2f-43bd-9930-954367036d90",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253091+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/clipboard",
+        "method": "employer_api_removed"
+      }
+    },
+    "a5a2ae6d350f084c51aa": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:04.264Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/openfarminc/jobs/5414303008",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253096+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/openfarminc/jobs/5414303008",
+        "method": "employer_api"
+      }
+    },
+    "b3d93b638549734778fb": {
+      "state": "advert_live",
+      "reason": "SmartRecruiters marks the posting active. The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:04.597Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer recruitment system lists this exact advert and its application route; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253093+00:00",
+        "evidence_url": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000151470989",
+        "method": "employer_api"
+      }
+    },
+    "858a81c5c94d7caeee4a": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:07.626Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/stackadapt/jobs/4354768009",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253108+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/stackadapt/jobs/4354768009",
+        "method": "employer_api"
+      }
+    },
+    "c0113b73c5b380fcb217": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:55:07.915Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150452244-administrative-assistant-i",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253123+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150452244-administrative-assistant-i",
+        "method": "closure_notice"
+      }
+    },
+    "5ac06869c0acfb0fe1b8": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:11.472Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253132+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs/7984425003",
+        "method": "employer_api"
+      }
+    },
+    "db8ca8db50c8b69dd6e2": {
+      "state": "advert_live",
+      "reason": "ATS API returns the posting (live). The final submission form has not been tested.",
+      "checked_at": "2026-10-06T10:55:11.610Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "advert_live",
+        "reason": "The employer lists this exact vacancy in its application system; final form not submitted.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253196+00:00",
+        "evidence_url": "https://boards-api.greenhouse.io/v1/boards/appdirect/jobs/8783819002",
+        "method": "employer_api"
+      }
+    },
+    "07eadace077c8e2813aa": {
+      "state": "expired",
+      "reason": "SmartRecruiters marks the posting inactive.",
+      "checked_at": "2026-10-06T10:55:12.146Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000145311814-assistant-manager-colleague-restaurant",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The linked posting says applications have closed or the vacancy is unavailable.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253212+00:00",
+        "evidence_url": "https://jobs.smartrecruiters.com/AccorHotel/744000145311814-assistant-manager-colleague-restaurant",
+        "method": "closure_notice"
+      }
+    },
+    "20d74c9cf9e0d1f54dbc": {
+      "state": "expired",
+      "reason": "Ashby posting not listed on the board — removed/unlisted.",
+      "checked_at": "2026-10-06T10:55:15.400Z",
+      "checked_date": "2026-10-06",
+      "evidence_url": "https://jobs.ashbyhq.com/optro/48f7a066-ef76-4e50-864f-1246fce1442b",
+      "method": "career_ops_api",
+      "previous": {
+        "state": "expired",
+        "reason": "The original vacancy no longer loads and is absent from the employer current jobs feed.",
+        "checked_date": "2026-10-05",
+        "checked_at": "2026-10-06T03:11:51.253478+00:00",
+        "evidence_url": "https://api.ashbyhq.com/posting-api/job-board/optro",
+        "method": "employer_api_removed"
+      }
+    }
+  }
+}

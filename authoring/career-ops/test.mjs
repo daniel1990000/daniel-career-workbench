@@ -22,13 +22,14 @@ assert(locationDecision('Remote, Canada'));
 assert.notEqual(identity('https://example.com/jobs?gh_jid=123'),identity('https://example.com/jobs?gh_jid=456'));
 assert.equal(identity('https://example.com/jobs/123?utm_source=test'),identity('https://example.com/jobs/123'));
 assert.equal(duplicateGroups([{uid:'a',url:'https://x.com/job1',source_urls:['https://canada.ca/policy']},{uid:'b',url:'https://x.com/job2',source_urls:['https://canada.ca/policy']}]).length,0);
-const {rows}=readDashboard('dist');assert.equal(rows.length,d.meta.records);
+const {rows}=readDashboard('dist');assert(rows.length>=d.meta.records,'Current records must include the saved scan cohort');
+for(const check of d.checks)assert(rows.some(r=>r.uid===check.uid),'Checked identity missing from current dashboard');
 assert.equal(duplicateGroups(rows).length,d.duplicates.length);
 const provenance=JSON.parse(fs.readFileSync('authoring/career-ops/upstream.json'));
 for(const [name,sha] of Object.entries(provenance.files))assert.equal(createHash('sha256').update(fs.readFileSync('authoring/career-ops/vendor/'+name)).digest('hex'),sha,name+' differs from pinned upstream');
 for(const l of d.leads){assert(locationDecision(l.location));assert(l.status==='Needs full advert review');assert(!l.fit_score&&!l.teer&&!l.resume_path);}
 const c={window:{},URL,console};vm.createContext(c);
-for(const f of ['data.js','pr-data.js','availability-data.js','career-ops-data.js'])vm.runInContext(fs.readFileSync('dist/'+f,'utf8'),c);
+for(const f of ['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','career-ops-data.js'])vm.runInContext(fs.readFileSync('dist/'+f,'utf8'),c);
 const initial=JSON.stringify(c.window.CAREER_DATA);
 vm.runInContext(fs.readFileSync('dist/career-ops-overlay.js','utf8'),c);
 
