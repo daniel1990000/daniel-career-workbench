@@ -38,7 +38,7 @@
     return {records:next,count};
   }
   function rows(jobs,records,state){
-    let out=jobs.filter(j=>status(records,j.id,j)===(['closed','applied','done'].includes(state.view)?state.view:'pending')&&(state.view!=='pending'||!j.excluded_sales));
+    let out=jobs.filter(j=>state.view==='availability'||(state.view==='closed'?(status(records,j.id,j)==='closed'||j.vacancy_audit?.state==='expired'):status(records,j.id,j)===(['applied','done'].includes(state.view)?state.view:'pending'))&&(state.view!=='pending'||(!j.excluded_sales&&j.vacancy_audit?.state!=='expired')));
     const R=typeof module==='object'&&module.exports?require('./ranking.js'):window.CareerRanking;
     out=out.filter(j=>R.salaryPass(j,state.salary));
     const q=(state.query||'').trim().toLowerCase();
