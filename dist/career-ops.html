@@ -22,21 +22,21 @@
   <main id="main">
     <header class="topbar"><span class="breadcrumbs">Career search / Discovery & checks</span><a class="quiet" href="career-ops-report.json" download>Download check results</a></header>
     <section class="intro"><div><h1>Discovery & checks</h1><p class="lede" id="scan-date">Loading scan results…</p></div></section>
-    <div class="stats" id="ops-stats" aria-label="Scan summary"></div>
+    <p><a href="full-search-october06.html">Full 6 October report: shortlist, screening decisions and coverage limits</a></p><div class="stats" id="ops-stats" aria-label="Scan summary"></div>
     <section class="workspace" aria-labelledby="ops-title">
       <div class="ops-tabs" role="group" aria-label="Choose results">
-        <button class="quiet" data-tab="leads" aria-pressed="true">New leads</button>
+        <button class="quiet" data-tab="leads" aria-pressed="true">Discovery candidates</button>
         <button class="quiet" data-tab="checks" aria-pressed="false">Vacancy checks</button>
         <button class="quiet" data-tab="duplicates" aria-pressed="false">Duplicate records</button>
         <button class="quiet" data-tab="boards" aria-pressed="false">Source coverage</button>
       </div>
-      <div class="workspace-heading"><h2 id="ops-title">New leads</h2></div>
+      <div class="workspace-heading"><h2 id="ops-title">Discovery candidates</h2></div>
       <p class="view-help" id="ops-help"></p>
       <div class="toolbar"><label class="search"><input id="ops-search" type="search" placeholder="Search employer, title or location" aria-label="Search results"></label><label><span class="sr-only">Check result</span><select id="ops-status" hidden><option value="">Every result</option><option value="active">API returns posting</option><option value="expired">Removed / inactive</option><option value="uncertain">Inconclusive</option></select></label></div>
       <div class="results-line"><span id="ops-count" role="status"></span></div>
       <div id="ops-results" class="results"></div>
     </section>
-    <section class="notes-grid"><article><h3>Review the full advert.</h3><p>Title and location filters find leads. They do not establish that you meet the experience, licence or work-location requirements. No resumes or applications have been created for these leads.</p></article><article><h3>History stays separate.</h3><p>API results can update a vacancy’s availability. They do not change Applied, Done, Closed, dates or documents. Duplicate warnings keep both records.</p></article><article><h3>Refresh status</h3><p>This is the latest saved scan. No background schedule is running. Ask for a dashboard refresh to run the checks again.</p></article></section>
+    <section class="notes-grid"><article><h3>Review the full advert.</h3><p>Title and location filters find leads. They do not establish that you meet the experience, licence or work-location requirements. Read the screening decision before spending time on a candidate.</p></article><article><h3>History stays separate.</h3><p>API results can update a vacancy’s availability. They do not change Applied, Done, Closed, dates or documents. Duplicate warnings keep both records.</p></article><article><h3>Refresh status</h3><p>This is the latest saved scan. No background schedule is running. Ask for a dashboard refresh to run the checks again.</p></article></section>
     <footer><span>Uses selected <a href="https://github.com/career-ops-hq/career-ops" target="_blank" rel="noopener noreferrer">Career Ops</a> components · <a href="career-ops-license.txt">MIT licence</a></span><span>Toronto / Markham / remote Canada leads</span></footer>
   </main>
 </body>

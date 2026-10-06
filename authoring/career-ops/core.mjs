@@ -19,6 +19,17 @@ export function readDashboard(dist) {
 }
 
 export function identity(url) {
+  try {
+    const u = new URL(url);
+    if (/\.myworkdayjobs\.com$/.test(u.hostname)) {
+      const req = u.pathname.match(/_((?:[A-Z]+[-]?)[A-Z0-9-]+)(?:\/apply)?$/i);
+      if (req) return `workday:${u.hostname}:${req[1].toLowerCase()}`;
+    }
+    if (u.hostname === 'jobs.smartrecruiters.com') {
+      const p = u.pathname.match(/^\/([^/]+)\/(\d+)/);
+      if (p) return `smartrecruiters:${p[1].toLowerCase()}:${p[2]}`;
+    }
+  } catch {}
   const id = aggregatorPostingId(url);
   return id ? `aggregator:${JSON.stringify(id)}` : normalizeUrl(url);
 }
@@ -47,10 +58,21 @@ export function duplicateGroups(rows) {
 
 export function locationDecision(location) {
   const s = String(location || '');
+  if (/United States|\bUSA\b|\bME\b/i.test(s) && !/Canada|Ontario|\bON\b|Toronto|Markham/i.test(s)) return null;
   if (/Toronto|Markham|North York|Scarborough|Etobicoke/i.test(s)) return 'Toronto area listed';
+  if (/Mississauga/i.test(s)) return null;
   if (/remote/i.test(s) && /Canada|Ontario/i.test(s) && !/Vancouver|Quebec|Montr[eé]al|Calgary|Alberta|British Columbia/i.test(s)) return 'Remote Canada listed; Ontario eligibility needs review';
   if (/^(Canada|Ontario)$/i.test(s.trim())) return 'Work location needs confirmation';
   return null;
+}
+
+export function annotateScreening(leads, reviews) {
+  const byUrl = new Map(reviews.filter(r=>r.url).map(r=>[identity(r.url),r]));
+  for (const lead of leads) {
+    const review = byUrl.get(identity(lead.url));
+    if (review) Object.assign(lead, {review_status:review.decision,review_reason:review.reason,review_checked:review.checked});
+  }
+  return leads;
 }
 
 export function discover(boards, rows, config) {

@@ -1,0 +1,113 @@
+{
+  "boards": [
+    {
+      "name": "Aviva",
+      "careers_url": "https://aviva.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Wealthsimple",
+      "careers_url": "https://jobs.lever.co/wealthsimple"
+    },
+    {
+      "name": "Informa",
+      "careers_url": "https://jobs.smartrecruiters.com/InformaGroupPlc"
+    },
+    {
+      "name": "CanadaVisa",
+      "careers_url": "https://jobs.ashbyhq.com/canadavisa"
+    },
+    {
+      "name": "Alan",
+      "careers_url": "https://jobs.ashbyhq.com/Alan"
+    },
+    {
+      "name": "Ada",
+      "careers_url": "https://job-boards.greenhouse.io/ada"
+    },
+    {
+      "name": "Hootsuite",
+      "careers_url": "https://job-boards.greenhouse.io/hootsuite"
+    },
+    {
+      "name": "Klue",
+      "careers_url": "https://jobs.ashbyhq.com/klue"
+    },
+    {
+      "name": "Job Bank Canada \u00b7 broad role search",
+      "careers_url": "https://www.jobbank.gc.ca/jobsearch/",
+      "provider": "jobbankca",
+      "jobbankca": {
+        "keywords": [
+          "research",
+          "environmental",
+          "marketing coordinator",
+          "administrative assistant",
+          "project coordinator",
+          "technician",
+          "trainee",
+          "communications",
+          "policy",
+          "GIS"
+        ]
+      },
+      "max_pages": 5
+    }
+  ],
+  "title_filter": {
+    "positive": [
+      "word:analyst",
+      "word:research",
+      "stem:editor",
+      "word:content",
+      "stem:environment",
+      "stem:sustainab",
+      "word:climate",
+      "word:GIS",
+      "stem:geospatial",
+      "word:policy",
+      "stem:communications",
+      "word:scientific",
+      "word:evaluator",
+      "word:reviewer",
+      "word:coordinator",
+      "word:assistant",
+      "word:associate",
+      "word:administrator",
+      "word:operations",
+      "word:trainee",
+      "word:graduate",
+      "word:technician",
+      "word:technologist",
+      "word:operator",
+      "word:support",
+      "word:marketing",
+      "word:underwriting",
+      "word:claims",
+      "word:document",
+      "word:quality",
+      "word:program",
+      "word:programme",
+      "word:officer",
+      "word:specialist",
+      "word:apprentice",
+      "word:pharmacy",
+      "word:procurement",
+      "word:logistics",
+      "word:planner",
+      "word:writer",
+      "word:copywriter",
+      "word:consultant"
+    ],
+    "negative": [
+      "word:senior",
+      "word:sr",
+      "word:director",
+      "word:manager",
+      "word:principal",
+      "word:staff",
+      "word:engineer",
+      "word:developer",
+      "word:co-op"
+    ]
+  }
+}

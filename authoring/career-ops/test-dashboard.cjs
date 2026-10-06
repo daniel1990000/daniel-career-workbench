@@ -31,7 +31,7 @@ q.getUndo()();assert(!T.isApplied(fresh,q.getRecords()));
 q.changeClosed(fresh.uid);assert(T.isClosed(fresh,q.getRecords()));q.getUndo()();
 q.changeDone(fresh.uid);assert(T.isDone(fresh,q.getRecords()));q.getUndo()();
 for(const v of ['october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,q.filteredRows().length,v);}
-q.setView('october06');assert.equal(q.filteredRows().length,5);assert.equal(q.filteredRows()[0].requisition,'17178');
+q.setView('october06');assert.equal(q.filteredRows().length,D.october06.length);assert.equal(q.filteredRows()[0].id,'O06-006');
 assert(get('results').innerHTML.includes('employer form')||get('results').innerHTML.includes('Unable to verify'));
 assert(get('results').innerHTML.includes('Check first:'));
 for(const j of D.october06){assert(!T.isApplied(j,{}));assert(!T.isDone(j,{}));assert(j.vacancy_audit);}

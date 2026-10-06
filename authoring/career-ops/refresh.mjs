@@ -2,13 +2,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { readDashboard, urls, duplicateGroups, discover, reconcile } from './core.mjs';
+import { readDashboard, urls, duplicateGroups, discover, reconcile, annotateScreening } from './core.mjs';
 import { resolveAtsApi, checkLivenessViaApi } from './vendor/liveness-api.mjs';
 import greenhouse from './vendor/providers/greenhouse.mjs';
 import lever from './vendor/providers/lever.mjs';
+import jobbankca from './vendor/providers/jobbankca.mjs';
+import workday from './vendor/providers/workday.mjs';
+import smartrecruiters from './vendor/providers/smartrecruiters.mjs';
+import bamboohr from './vendor/providers/bamboohr.mjs';
+import ashby from './vendor/providers/ashby.mjs';
+import icims from './vendor/providers/icims.mjs';
+import successfactors from './vendor/providers/successfactors.mjs';
+import teamtailor from './vendor/providers/teamtailor.mjs';
+import {fetchJson as upstreamJson, fetchText as upstreamText} from './vendor/providers/_http.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.resolve(here, '../..'), dist = path.join(root, 'dist');
-const config = JSON.parse(fs.readFileSync(path.join(here, 'config.json')));
+const cfgIndex=process.argv.indexOf('--board-config');
+const config = JSON.parse(fs.readFileSync(cfgIndex>=0?process.argv[cfgIndex+1]:path.join(here, 'config.json')));
 const { rows, audit } = readDashboard(dist);
 const stamp = new Date().toISOString();
 const runDir = path.join(here, 'runs', stamp.replace(/[:.]/g, '-'));
@@ -18,15 +28,17 @@ const cacheFile = cacheIndex >= 0 ? process.argv[cacheIndex + 1] : null;
 const boards = [];
 let requests = 0;
 const ctx = { fetchJson: async (url, opts = {}) => {
-  const parsed = new URL(url);
-  if (parsed.protocol !== 'https:' || !['boards-api.greenhouse.io','boards.greenhouse.io','job-boards.greenhouse.io','job-boards.eu.greenhouse.io','api.lever.co','api.eu.lever.co'].includes(parsed.hostname)) throw Error('Unexpected provider host');
   requests++;
-  const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(opts.timeoutMs || 15000) });
-  if (!response.ok) throw Error(`HTTP ${response.status}`);
-  const raw = await response.text();
-  const name = createHash('sha256').update(url).digest('hex').slice(0,16);
-  fs.writeFileSync(path.join(runDir, `${name}.json`), raw);
-  return JSON.parse(raw);
+  const result = await upstreamJson(url, {...opts, timeoutMs: opts.timeoutMs || 20000});
+  const name = createHash('sha256').update(url + (opts.body || '')).digest('hex').slice(0,16);
+  fs.writeFileSync(path.join(runDir, `${name}.json`), JSON.stringify(result));
+  return result;
+}, fetchText: async (url, opts = {}) => {
+  requests++;
+  const raw = await upstreamText(url, {...opts, timeoutMs: opts.timeoutMs || 20000});
+  const name = createHash('sha256').update(url + (opts.body || '')).digest('hex').slice(0,16);
+  fs.writeFileSync(path.join(runDir, `${name}.html`), raw);
+  return raw;
 }};
 if (cacheFile) {
   const cached = JSON.parse(fs.readFileSync(cacheFile));
@@ -35,17 +47,21 @@ if (cacheFile) {
     boards.push(board);
   }
 } else {
-  for (const entry of config.boards) {
-    const provider = [greenhouse, lever].find(p => p.detect(entry));
-    if (!provider) { boards.push({ board: entry, error: 'Unsupported board', jobs: [] }); continue; }
+  for (let n = 0; n < config.boards.length; n += 4) {
+  await Promise.all(config.boards.slice(n,n+4).map(async entry => {
+    const provider = [greenhouse, lever, jobbankca, workday, smartrecruiters, bamboohr, ashby, icims, successfactors, teamtailor].find(p => entry.provider ? p.id === entry.provider : p.detect(entry));
+    if (!provider) { boards.push({ board: entry, error: 'Unsupported board', jobs: [] }); return; }
     try {
       const jobs = await provider.fetch(entry, ctx);
-      boards.push({ board: entry, provider: provider.id, checked_at: new Date().toISOString(), jobs });
+      const capped = provider.id === 'smartrecruiters' && jobs.length >= 5000;
+      boards.push({ board: entry, provider: provider.id, checked_at: new Date().toISOString(), truncated: Boolean(jobs.workdayTruncated) || capped, truncation_reason: jobs.workdayTruncatedReason || (capped ? 'Provider reached its 50-page / 5,000-posting safety limit; coverage is partial.' : null), jobs });
       console.log(`${entry.name}: ${jobs.length} postings`);
     } catch (error) { boards.push({ board: entry, provider: provider.id, error: error.message, jobs: [] }); console.log(`${entry.name}: unresolved (${error.message})`); }
+  }));
   }
 }
 fs.writeFileSync(path.join(runDir, 'boards.json'), JSON.stringify(boards, null, 2));
+if(process.argv.includes('--discovery-only')) {console.log(JSON.stringify({runDir,boards:boards.length,postings:boards.reduce((a,b)=>a+b.jobs.length,0)}));process.exit(0);}
 const tasks = new Map();
 for (const row of rows) {
   const url = urls(row).find(u => { const p = resolveAtsApi(u); return p && p.ats !== 'linkedin'; });
@@ -71,10 +87,12 @@ for (let i = 0; i < queue.length; i += 4) {
   console.log(`API checks: ${Math.min(i+4,queue.length)}/${queue.length}`);
 }
 const { leads, decisions } = discover(boards, rows, config);
+const reviewFile = path.join(root, 'authoring/search_october06_full/reviewed-decisions.json');
+if (fs.existsSync(reviewFile)) annotateScreening(leads, JSON.parse(fs.readFileSync(reviewFile)));
 const duplicates = duplicateGroups(rows);
 const output = {
-  meta: { checked_at: new Date().toISOString(), code_version: '1.35.0', upstream_commit: JSON.parse(fs.readFileSync(path.join(here,'upstream.json'))).commit, records: rows.length, boards: boards.length, board_errors: boards.filter(b=>b.error).length, postings: boards.reduce((n,b)=>n+b.jobs.length,0), leads: leads.length, checked: checks.length, conclusive: checks.filter(c=>c.result!=='uncertain').length, uncertain: checks.filter(c=>c.result==='uncertain').length, duplicate_groups: duplicates.length, ai_calls: 0, mode: 'Manual refresh; no background schedule', scan_source: cacheFile ? 'Initial trial capture' : 'Fresh provider fetch', discovery_requests: requests },
-  boards: boards.map(b=>({name:b.board.name,url:b.board.careers_url,provider:b.provider,count:b.jobs.length,error:b.error||null})), leads, checks, duplicates, overrides
+  meta: { checked_at: new Date().toISOString(), code_version: '1.35.0', upstream_commit: JSON.parse(fs.readFileSync(path.join(here,'upstream.json'))).commit, records: rows.length, boards: boards.length, board_errors: boards.filter(b=>b.error).length, postings: boards.reduce((n,b)=>n+b.jobs.length,0), leads: leads.length, checked: checks.length, conclusive: checks.filter(c=>c.result!=='uncertain').length, uncertain: checks.filter(c=>c.result==='uncertain').length, duplicate_groups: duplicates.length, ai_calls: 0, mode: 'Manual refresh; no background schedule', scan_source: cacheFile ? 'Saved provider captures from 6 October 2026' : 'Fresh provider fetch', discovery_requests: requests },
+  boards: boards.map(b=>({name:b.board.name,url:b.board.careers_url,provider:b.provider,count:b.jobs.length,error:b.error||null,truncated:b.truncated||false,truncation_reason:b.truncation_reason||null})), leads, checks, duplicates, overrides
 };
 fs.writeFileSync(path.join(runDir,'result.json'), JSON.stringify(output,null,2));
 fs.writeFileSync(path.join(runDir,'screening-decisions.json'), JSON.stringify(decisions,null,2));

@@ -1,33 +1,51 @@
 # Career Ops integration
 
-Selected upstream code is pinned in `vendor/`; `upstream.json` records its Git commit and SHA-256 hashes. MIT attribution is retained. The complete upstream application is not installed. There are no new npm dependencies, AI provider calls, subscriptions, background tasks or credentials.
+Selected MIT-licensed upstream modules are pinned at v1.35.0, commit `24745c5f8a6b2ee56d7c25176d05c4dfe97c5b3b`. `upstream.json` records file SHA-256 hashes, checked by the tests. The complete upstream application and candidate defaults are not installed. `js-yaml` is an authoring dependency required by the expanded provider code. No paid API, AI call, background schedule or credential was added.
 
 ## Refresh
 
-From the Site checkout:
+From this Site checkout:
 
 ```sh
+npm ci --ignore-scripts
 node authoring/career-ops/refresh.mjs
 node authoring/career-ops/test.mjs
 ```
 
-Then use the normal Sites source/version publication workflow. Opening the web page reads the saved results; it does not launch the scanner.
+Review outputs and publish through Sites. The web page reads saved results; opening it never launches a scan. Run only one authoring refresh at a time.
 
-The refresh reads existing records and availability evidence, scans the Greenhouse/Lever boards in `config.json`, checks supported non-LinkedIn employer posting APIs and emits `dist/career-ops-data.js` plus `dist/career-ops-report.json`. It saves source captures and per-posting filter decisions under `runs/`. It never modifies `dist/data.js`, `dist/pr-data.js`, baseline audit files, PDFs, ZIPs or browser storage. Run from one authoring session at a time.
+The scanner reads the dashboard, collects configured public sources, applies title/location filters, normalizes posting identities, detects duplicates and checks supported employer APIs. It emits `dist/career-ops-data.js`, `dist/career-ops-report.json` and dated evidence under `runs/`. It does not edit candidate documents, base application data or browser storage. Existing human screening annotations are joined by normalized URL; annotations do not promote a discovery to a qualified application.
 
-The first run reused the successful 22-board trial capture rather than sending the same discovery requests again. Its original capture contains 800 provider-normalized postings. Later runs save raw board API responses as well. Capture timestamps belong to the observation, not the time a future agent reads the file.
+The current configuration has 77 sources across nine used providers: Greenhouse, Lever, Ashby, BambooHR, iCIMS, SmartRecruiters, Workday, SuccessFactors and Job Bank Canada. Teamtailor support is vendored but unused. Upstream HTTP/SSRF guards are retained; collection uses bounded concurrency, timeouts and provider page caps. A Workday capture key includes the request body so paginated POST responses cannot overwrite one another.
+
+For a partial acquisition or replay:
+
+```sh
+node authoring/career-ops/refresh.mjs --board-config path/to/config.json --discovery-only
+node authoring/career-ops/refresh.mjs --scan-cache authoring/search_october06_full/boards.json
+```
+
+A cached replay reuses the dated provider capture but performs fresh vacancy API checks. Zero `discovery_requests` on a replay does not mean the earlier capture required no requests. The replay validates the configured source URLs against the capture.
+
+## 6 October expanded search
+
+The two acquisitions returned 20,809 normalized postings from 77 configured sources. These are coverage counts, not eligible jobs. The original pass surfaced 392 title/location candidates. Full-ad retrieval was attempted for 288; 287 complete source captures were obtained and one Broadridge advert remained blocked. CharityVillage supplied 200 listing links and 52 advert captures. Separate manual searches covered environmental, policy, research, editorial, public-sector and operational routes.
+
+The finished batch contains 32 new dashboard records and 20 tailored document pairs, including the original five records/two pairs. The other records remain explicit holds. The screening ledger contains 452 decisions, distinguishing retrieved-requirement review from title/job-family triage. All 370 remaining machine candidates have an annotation. This does not mean every source posting was individually read or that a prepared document clears an unresolved requirement.
+
+The final API run checked 87 existing/new supported records: 64 conclusive and 23 uncertain, with two duplicate groups. The dashboard now contains 867 records across the main and PR pages. The full report and downloadable index expose source dates, gaps, deadlines and coverage limits.
+
+Important limits: AECOM hit its 5,000-posting safety cap. Ada returned a 404. Zero-return boards are unresolved, including University of Toronto, where separate manual research found adverts. Job Bank used ten keyword searches with a five-page cap per keyword; it is not an exhaustive national search. A current accessible advert may be older or no longer accepting submissions.
 
 ## Boundaries
 
-- Candidate facts and all document preparation remain governed by the dashboard's v15 instructions and selected resume template. No Career Ops default candidate profile, scoring, sponsorship gate, template or job-family assumptions are imported.
-- The discovery inbox contains title/location candidates, not qualified applications. Review the complete posting, including licence, language, degree, experience, employment and location requirements. Never infer TEER or CEC eligibility from title/location.
-- The configured employer list is recovered from existing posting links and leans toward technology firms. Continue separate environmental, research, editorial and government searches. An empty board can mean a migration; it does not close its historical postings.
-- `active` means the API returned/listed the posting; final submission remains untested. An inconclusive check leaves earlier evidence intact and adds an explanatory note. A newly returned posting previously marked expired becomes unverified pending a reopening check. Only conclusive upstream API closure signals change availability to expired.
-- Duplicate detection uses primary advert/application URLs and known job-board IDs. Supporting NOC/policy/source links must not be identity keys. Warnings preserve both records. Similar titles with different URLs are not automatically merged.
-- Records and application outcomes stay in the existing dashboard and browser keys. This is not a migration of user state into the upstream Markdown tracker. Neither scanner findings nor vacancy closures represent submissions or rejections.
-- Upstream Greenhouse descriptions are capped at 4,000 characters; UI excerpts are labelled accordingly. Do not use the excerpt alone to clear essential requirements or draft an application.
-- Review upstream updates before replacing pinned modules. Run the focused tests and re-check matching behaviour; do not copy upstream AGENTS.md or alter this project's rules.
+- Current v15 candidate facts, evidence exclusions and the established document template remain authoritative. Never import upstream scoring, sponsorship gates, candidate defaults or application templates.
+- Discovery is not eligibility. Read the complete advert before preparing an application. Upstream excerpts can be truncated. Do not infer TEER/CEC from titles or remote-Canada labels.
+- `active` means the API returns the posting, not that a final submission succeeded. Inconclusive checks retain prior evidence. A returned advert previously closed is flagged for reopening verification.
+- Normalized identity handles Workday requisitions and SmartRecruiters IDs across alternate slugs/locales. Supporting NOC/policy URLs cannot form duplicate groups. Different requisitions with similar titles are possible reposts, not automatically new hiring seats or automatically merged records.
+- Application outcomes and browser keys remain unchanged. Vacancy closure never means an application was rejected. No application or email is sent by this integration.
+- Review upstream updates before replacing pinned modules, run focused tests, and never replace this project's AGENTS.md with upstream instructions.
 
-## Initial evidence
+## Rebuilding this search's deliverables
 
-The initial 20-record trial produced 17 conclusive API results and three inconclusive results. Upstream URL/liveness regression tests passed. The integrated run checked 74 records: 62 conclusive, 12 unresolved. It found one previously unverified Workday posting withdrawn and one exact posting shared by two CC&L records. Discovery yielded 13 unreviewed leads from 800 postings; the other postings' title/location/duplicate decisions are retained in the run directory. These figures describe this run, not future coverage or ChatGPT quota savings.
+`authoring/search_october06_full/` retains normalized source captures, full-ad evidence, curated records and preparation scripts. `build.py` generates the PDF pairs and record overlay from `curated.json`; `screen.py` writes the requirements-review ledger; `finish_screening.py` adds the final explicitly labelled title-triage pass; `finalize.py` builds the report and downloadable ZIP. After rebuilding records/screening, refresh the scanner with the saved capture so discovery and annotations reflect the current cohort. Review generated documents before publication.

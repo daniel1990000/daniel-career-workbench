@@ -2,91 +2,460 @@
   "boards": [
     {
       "name": "AIP Connect",
-      "careers_url": "https://jobs.lever.co/aipconnect"
+      "careers_url": "https://jobs.lever.co/aipconnect",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/aipconnect/873d2268-9207-44dc-8692-f4d1139ece15"
     },
     {
       "name": "BIS Safety Software",
-      "careers_url": "https://jobs.lever.co/bis"
+      "careers_url": "https://jobs.lever.co/bis",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/bis/c67cbc4c-45c0-4e93-9c48-f9e5bd6e6779"
     },
     {
       "name": "BrainStation",
-      "careers_url": "https://job-boards.greenhouse.io/brainstation"
+      "careers_url": "https://job-boards.greenhouse.io/brainstation",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/brainstation/jobs/7697136003"
     },
     {
       "name": "Emburse",
-      "careers_url": "https://jobs.lever.co/emburse"
+      "careers_url": "https://jobs.lever.co/emburse",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/emburse/30337433-8582-4342-8ed4-947da4183ac7/apply"
     },
     {
       "name": "Leadership Connect",
-      "careers_url": "https://jobs.lever.co/leadershipconnect"
+      "careers_url": "https://jobs.lever.co/leadershipconnect",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/leadershipconnect/3fdf6370-56d5-46be-8a71-7adfc841b21a"
     },
     {
       "name": "Lyft",
-      "careers_url": "https://job-boards.greenhouse.io/lyft"
+      "careers_url": "https://job-boards.greenhouse.io/lyft",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/lyft/jobs/8750763002"
     },
     {
       "name": "Metergy",
-      "careers_url": "https://jobs.lever.co/metergysolutions"
+      "careers_url": "https://jobs.lever.co/metergysolutions",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/metergysolutions/9d1f2faa-42ff-4bf3-8995-640bad17ef84"
     },
     {
       "name": "OnBoard / eSCRIBE",
-      "careers_url": "https://job-boards.greenhouse.io/escribe"
+      "careers_url": "https://job-boards.greenhouse.io/escribe",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/escribe/jobs/6173381004"
     },
     {
       "name": "PointClickCare",
-      "careers_url": "https://jobs.lever.co/pointclickcare"
+      "careers_url": "https://jobs.lever.co/pointclickcare",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/pointclickcare/0039111b-f717-4480-8b29-6c157ebd6c3a"
     },
     {
       "name": "PolicyMe",
-      "careers_url": "https://jobs.lever.co/policyme"
+      "careers_url": "https://jobs.lever.co/policyme",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/policyme/d5f14a0e-b004-41f4-9a48-eca276b40cee"
     },
     {
       "name": "Quantcast",
-      "careers_url": "https://jobs.lever.co/quantcast"
+      "careers_url": "https://jobs.lever.co/quantcast",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/quantcast/fb00fd3d-a9e9-4cdf-8cc6-d8d365e9a645"
     },
     {
       "name": "Reach3 Insights",
-      "careers_url": "https://job-boards.greenhouse.io/reach3insights"
+      "careers_url": "https://job-boards.greenhouse.io/reach3insights",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reach3insights/jobs/5404368008"
     },
     {
       "name": "SOCi",
-      "careers_url": "https://job-boards.greenhouse.io/soci"
+      "careers_url": "https://job-boards.greenhouse.io/soci",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/soci/jobs/5978057004"
     },
     {
       "name": "The Sales Factory",
-      "careers_url": "https://jobs.lever.co/thesalesfactory"
+      "careers_url": "https://jobs.lever.co/thesalesfactory",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/thesalesfactory/a6355742-dd2a-483c-8782-af7bc2b99868"
     },
     {
       "name": "Versapay",
-      "careers_url": "https://jobs.lever.co/versapay"
+      "careers_url": "https://jobs.lever.co/versapay",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/versapay/4c21873c-4974-497a-a634-61d6f6902e32"
     },
     {
       "name": "BlueCat Networks",
-      "careers_url": "https://jobs.lever.co/bluecatnetworks"
+      "careers_url": "https://jobs.lever.co/bluecatnetworks",
+      "provider": "lever",
+      "source_url": "https://jobs.lever.co/bluecatnetworks/3435e960-74c6-4115-b289-81f3fd0face6"
     },
     {
       "name": "Flipp",
-      "careers_url": "https://job-boards.greenhouse.io/flipp"
+      "careers_url": "https://job-boards.greenhouse.io/flipp",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/flipp/jobs/7513742"
     },
     {
       "name": "Range",
-      "careers_url": "https://job-boards.greenhouse.io/range"
+      "careers_url": "https://job-boards.greenhouse.io/range",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/range/jobs/5184178007"
     },
     {
       "name": "Open Farm",
-      "careers_url": "https://job-boards.greenhouse.io/openfarminc"
+      "careers_url": "https://job-boards.greenhouse.io/openfarminc",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/openfarminc/jobs/5414303008"
     },
     {
       "name": "StackAdapt",
-      "careers_url": "https://job-boards.greenhouse.io/stackadapt"
+      "careers_url": "https://job-boards.greenhouse.io/stackadapt",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/stackadapt/jobs/4354768009"
     },
     {
       "name": "Affirm",
-      "careers_url": "https://job-boards.greenhouse.io/affirm"
+      "careers_url": "https://job-boards.greenhouse.io/affirm",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/affirm/jobs/7984425003"
     },
     {
       "name": "AppDirect",
-      "careers_url": "https://job-boards.greenhouse.io/appdirect"
+      "careers_url": "https://job-boards.greenhouse.io/appdirect",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/appdirect/jobs/8783819002"
+    },
+    {
+      "name": "Clipboard",
+      "careers_url": "https://jobs.ashbyhq.com/clipboard",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/clipboard/e460c498-cd2f-43bd-9930-954367036d90/application"
+    },
+    {
+      "name": "Cohere",
+      "careers_url": "https://jobs.ashbyhq.com/cohere",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa/application"
+    },
+    {
+      "name": "Felix Health",
+      "careers_url": "https://jobs.ashbyhq.com/Felix",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/Felix/d5afd6b3-1d83-48c7-bff5-85c1461b42f7"
+    },
+    {
+      "name": "Isaac Operations",
+      "careers_url": "https://jobs.ashbyhq.com/IsaacOperations",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/IsaacOperations/7fc01643-342c-40fc-8cdc-a39389b35356"
+    },
+    {
+      "name": "Jane App",
+      "careers_url": "https://jobs.ashbyhq.com/jane",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/jane/5afa9ff4-20b6-4a3c-91d3-54e2785d815e/application"
+    },
+    {
+      "name": "Juniper Square",
+      "careers_url": "https://jobs.ashbyhq.com/junipersquare",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7"
+    },
+    {
+      "name": "Loopio",
+      "careers_url": "https://jobs.ashbyhq.com/loopio",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/loopio/06e2b01b-984a-4380-9510-e956f05d825b"
+    },
+    {
+      "name": "Optro",
+      "careers_url": "https://jobs.ashbyhq.com/optro",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/optro/48f7a066-ef76-4e50-864f-1246fce1442b"
+    },
+    {
+      "name": "Owner.com",
+      "careers_url": "https://jobs.ashbyhq.com/owner",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7"
+    },
+    {
+      "name": "Sailor Health",
+      "careers_url": "https://jobs.ashbyhq.com/sailorhealth",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/sailorhealth/35f15cf4-e111-4317-b7da-59650ba7fe75"
+    },
+    {
+      "name": "Thinkific",
+      "careers_url": "https://jobs.ashbyhq.com/thinkific",
+      "provider": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/thinkific/2aa9c3d5-8526-4b4b-9c39-70b35810bd6c/"
+    },
+    {
+      "name": "Asia Pacific Foundation of Canada",
+      "careers_url": "https://asiapacific.bamboohr.com/careers",
+      "provider": "bamboohr",
+      "source_url": "https://asiapacific.bamboohr.com/careers/128"
+    },
+    {
+      "name": "CreateTO",
+      "careers_url": "https://createto.bamboohr.com/careers",
+      "provider": "bamboohr",
+      "source_url": "https://createto.bamboohr.com/careers/68"
+    },
+    {
+      "name": "MD Analytics",
+      "careers_url": "https://mdanalytics.bamboohr.com/careers",
+      "provider": "bamboohr",
+      "source_url": "https://mdanalytics.bamboohr.com/careers/87?source=aWQ9Ng%3D%3D"
+    },
+    {
+      "name": "YLabs",
+      "careers_url": "https://ylabs.bamboohr.com/careers",
+      "provider": "bamboohr",
+      "source_url": "https://ylabs.bamboohr.com/careers/52"
+    },
+    {
+      "name": "Later",
+      "careers_url": "https://job-boards.greenhouse.io/later",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/later/jobs/8792587002"
+    },
+    {
+      "name": "Motive",
+      "careers_url": "https://job-boards.greenhouse.io/gomotive",
+      "provider": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gomotive/jobs/8642735002?gh_src=31lunnqp2us"
+    },
+    {
+      "name": "Canon Canada",
+      "careers_url": "https://canada-canoncareers.icims.com",
+      "provider": "icims",
+      "source_url": "https://canada-canoncareers.icims.com/jobs/34704/environmental-affairs-associate-specialist---hybrid/job"
+    },
+    {
+      "name": "Harlequin Enterprises ULC",
+      "careers_url": "https://careers-hcc-hqn.icims.com",
+      "provider": "icims",
+      "source_url": "https://careers-hcc-hqn.icims.com/jobs/5397/intern%2C-marketing-%28trade%29-%28toronto-hybrid%29-%2812-month-contract%29/job"
+    },
+    {
+      "name": "Humber River Health",
+      "careers_url": "https://careersen-hrrh.icims.com",
+      "provider": "icims",
+      "source_url": "https://careersen-hrrh.icims.com/jobs/24300/research-associate/job"
+    },
+    {
+      "name": "Tacten",
+      "careers_url": "https://careers-tacten.icims.com",
+      "provider": "icims",
+      "source_url": "https://careers-tacten.icims.com/jobs/19923/site-administrator-%28fly-in-fly-out-opportunity-from-edmonton-or-calgary%29/job"
+    },
+    {
+      "name": "AECOM",
+      "careers_url": "https://jobs.smartrecruiters.com/AECOM2",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/AECOM2/744000124954242--environmental-project-manager-scientist-or-engineer"
+    },
+    {
+      "name": "Dexterra",
+      "careers_url": "https://jobs.smartrecruiters.com/Dexterra",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/Dexterra/744000120799932-administrative-assistant-remote-camp-operations-nunavut"
+    },
+    {
+      "name": "Klick Health",
+      "careers_url": "https://jobs.smartrecruiters.com/Klick1",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/Klick1/744000144398179-media-operations-coordinator"
+    },
+    {
+      "name": "O-I",
+      "careers_url": "https://jobs.smartrecruiters.com/O-I",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/O-I/744000145494113-sustainability-energy-data-engagement-specialist-"
+    },
+    {
+      "name": "Quadient",
+      "careers_url": "https://jobs.smartrecruiters.com/Quadient1",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/Quadient1/744000143880330-account-executive-entry-level-markham-canada"
+    },
+    {
+      "name": "SGS",
+      "careers_url": "https://jobs.smartrecruiters.com/SGS",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/SGS/744000141916600-laboratory-technician-mineral-processing-"
+    },
+    {
+      "name": "Sibylline",
+      "careers_url": "https://jobs.smartrecruiters.com/SibyllineLtd",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000146975019-embedded-junior-gsoc-intelligence-analyst"
+    },
+    {
+      "name": "Torstar",
+      "careers_url": "https://jobs.smartrecruiters.com/Torstar",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator?oga=true"
+    },
+    {
+      "name": "Turner & Townsend",
+      "careers_url": "https://jobs.smartrecruiters.com/TurnerTownsend",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000124185412-document-control-clerk"
+    },
+    {
+      "name": "UHN",
+      "careers_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145764695-research-analyst-i"
+    },
+    {
+      "name": "WildBrain",
+      "careers_url": "https://jobs.smartrecruiters.com/WildBrain",
+      "provider": "smartrecruiters",
+      "source_url": "https://jobs.smartrecruiters.com/WildBrain/3743990014195217-media-operations-co-ordinator"
+    },
+    {
+      "name": "Allstate Canada",
+      "careers_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers",
+      "provider": "workday",
+      "source_url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Allstate-Sales-Agent-Trainee_R34896"
+    },
+    {
+      "name": "BMO",
+      "careers_url": "https://bmo.wd3.myworkdayjobs.com/External",
+      "provider": "workday",
+      "source_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Research-Coordinator---Global-Markets_R260026600"
+    },
+    {
+      "name": "Broadridge",
+      "careers_url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+      "provider": "workday",
+      "source_url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Toronto-ON/Associate-Client-Analyst---Custom-Policy--Hybrid-_JR1083174"
+    },
+    {
+      "name": "Clio",
+      "careers_url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite",
+      "provider": "workday",
+      "source_url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Business-Development-Representative_REQ-1496"
+    },
+    {
+      "name": "dentsu / iProspect",
+      "careers_url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL",
+      "provider": "workday",
+      "source_url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Coordinator--Performance_R1126590"
+    },
+    {
+      "name": "Extendicare / SGP",
+      "careers_url": "https://extendicare.wd10.myworkdayjobs.com/Extendicare2023",
+      "provider": "workday",
+      "source_url": "https://extendicare.wd10.myworkdayjobs.com/Extendicare2023/job/3000-Steeles-Avenue-East-Suite-400-Markham-Ontario/Procurement-Coordinator_R34592/apply"
+    },
+    {
+      "name": "Galderma",
+      "careers_url": "https://galderma.wd3.myworkdayjobs.com/broadbean_external",
+      "provider": "workday",
+      "source_url": "https://galderma.wd3.myworkdayjobs.com/en-US/broadbean_external/job/GAIN-Customer-Education-Intern--Sep-26---Mar-27-_JR020078"
+    },
+    {
+      "name": "Notified / Equiniti",
+      "careers_url": "https://equiniti.wd3.myworkdayjobs.com/Opportunities",
+      "provider": "workday",
+      "source_url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Associate-Support-Specialist_R17744"
+    },
+    {
+      "name": "QuadReal",
+      "careers_url": "https://quadreal.wd10.myworkdayjobs.com/QuadReal",
+      "provider": "workday",
+      "source_url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873"
+    },
+    {
+      "name": "S&P Global",
+      "careers_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
+      "provider": "workday",
+      "source_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1"
+    },
+    {
+      "name": "SLR Consulting",
+      "careers_url": "https://slrconsulting.wd103.myworkdayjobs.com/slrcareers",
+      "provider": "workday",
+      "source_url": "https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Toronto-Canada/Technical-Editor_JR102344/apply/autofillWithResume"
+    },
+    {
+      "name": "City of Toronto",
+      "careers_url": "https://jobs.toronto.ca/jobsatcity",
+      "provider": "successfactors"
+    },
+    {
+      "name": "University of Toronto",
+      "careers_url": "https://jobs.utoronto.ca",
+      "provider": "successfactors"
+    },
+    {
+      "name": "Murata Power Solutions",
+      "careers_url": "https://careers.murata-ps.com",
+      "provider": "successfactors"
+    },
+    {
+      "name": "Aviva",
+      "careers_url": "https://aviva.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Wealthsimple",
+      "careers_url": "https://jobs.lever.co/wealthsimple"
+    },
+    {
+      "name": "Informa",
+      "careers_url": "https://jobs.smartrecruiters.com/InformaGroupPlc"
+    },
+    {
+      "name": "CanadaVisa",
+      "careers_url": "https://jobs.ashbyhq.com/canadavisa"
+    },
+    {
+      "name": "Alan",
+      "careers_url": "https://jobs.ashbyhq.com/Alan"
+    },
+    {
+      "name": "Ada",
+      "careers_url": "https://job-boards.greenhouse.io/ada"
+    },
+    {
+      "name": "Hootsuite",
+      "careers_url": "https://job-boards.greenhouse.io/hootsuite"
+    },
+    {
+      "name": "Klue",
+      "careers_url": "https://jobs.ashbyhq.com/klue"
+    },
+    {
+      "name": "Job Bank Canada \u00b7 broad role search",
+      "careers_url": "https://www.jobbank.gc.ca/jobsearch/",
+      "provider": "jobbankca",
+      "jobbankca": {
+        "keywords": [
+          "research",
+          "environmental",
+          "marketing coordinator",
+          "administrative assistant",
+          "project coordinator",
+          "technician",
+          "trainee",
+          "communications",
+          "policy",
+          "GIS"
+        ]
+      },
+      "max_pages": 5
     }
   ],
   "title_filter": {
@@ -104,7 +473,35 @@
       "stem:communications",
       "word:scientific",
       "word:evaluator",
-      "word:reviewer"
+      "word:reviewer",
+      "word:coordinator",
+      "word:assistant",
+      "word:associate",
+      "word:administrator",
+      "word:operations",
+      "word:trainee",
+      "word:graduate",
+      "word:technician",
+      "word:technologist",
+      "word:operator",
+      "word:support",
+      "word:marketing",
+      "word:underwriting",
+      "word:claims",
+      "word:document",
+      "word:quality",
+      "word:program",
+      "word:programme",
+      "word:officer",
+      "word:specialist",
+      "word:apprentice",
+      "word:pharmacy",
+      "word:procurement",
+      "word:logistics",
+      "word:planner",
+      "word:writer",
+      "word:copywriter",
+      "word:consultant"
     ],
     "negative": [
       "word:senior",
@@ -115,10 +512,7 @@
       "word:staff",
       "word:engineer",
       "word:developer",
-      "word:intern",
-      "word:internship",
-      "word:co-op",
-      "word:lead"
+      "word:co-op"
     ]
   }
 }
