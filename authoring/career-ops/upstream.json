@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/career-ops-hq/career-ops",
+  "commit": "24745c5f8a6b2ee56d7c25176d05c4dfe97c5b3b",
+  "version": "1.35.0",
+  "license": "MIT",
+  "files": {
+    "ats-vendor.mjs": "feb77fc28825643177f60f28613c6e328dda86489c6491eabb2663d7147a02ee",
+    "fingerprint-core.mjs": "37a8cfcc93a15be102f550afe3dbf52d4ee8bbce9f2e87a5f0a0aa13fef56c1a",
+    "liveness-api.mjs": "319498879c4c5e66f408cc01c81d2943bde75dd0109a0d0446e7f81b119a049c",
+    "providers/_html-entities.mjs": "acf4f43bf31118d4166444d0f3e5dd067d6a8999ce96906b30f679e376905726",
+    "providers/_html-to-text.mjs": "a5be02aafd890d306a4cc29cc942e499e9d18c1a4187cef335d68e5e69df5770",
+    "providers/greenhouse.mjs": "f29a8dbbe44cfa014adae43f07cd322866018fed00c609df011591e85ced1c2c",
+    "providers/lever.mjs": "91696f9a332619db041aa84513ff2afea199669d14a5b77ed8c492654736b783",
+    "providers/weworkremotely.mjs": "a7e92c939ca109e7134bd90beb3e0f69fc2ba530240e978eded9392c6d1377f7",
+    "title-keywords.mjs": "978c144c134a758b720589bf34e4a04505d99496024bd1a93b905f8aaf6a546e",
+    "tracker-parse.mjs": "4115dca7b1010efe3bf7f59de9cd5ae9bcffc065e27ebafc3c7a297ab83f7e12",
+    "url-key.mjs": "ee6680fd1408a1cf8b7f9821632a8714873483477fb70181dcee56855791b525",
+    "user-agent.mjs": "5cfe6248115d0db0cb11ba5e658642e49482700d687c19dec36c0616428a5649"
+  }
+}

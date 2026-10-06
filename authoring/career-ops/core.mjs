@@ -1,0 +1,82 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import { normalizeUrl, aggregatorPostingId } from './vendor/url-key.mjs';
+import { buildTitleFilter } from './vendor/title-keywords.mjs';
+
+export function readDashboard(dist) {
+  const window = {};
+  for (const name of ['data.js', 'pr-data.js', 'availability-data.js']) {
+    vm.runInNewContext(fs.readFileSync(`${dist}/${name}`, 'utf8'), { window }, { timeout: 3000 });
+  }
+  const names = ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05'];
+  const records = new Map();
+  for (const name of names) for (const row of window.CAREER_DATA[name] || []) records.set(row.uid, { ...row, page: 'career' });
+  for (const row of window.PR_DATA.jobs) {
+    const uid = row.career_uid || row.uid || row.id;
+    if (!records.has(uid)) records.set(uid, { ...row, uid, page: 'pr' });
+  }
+  return { rows: [...records.values()], audit: window.VACANCY_AUDIT };
+}
+
+export function identity(url) {
+  const id = aggregatorPostingId(url);
+  return id ? `aggregator:${JSON.stringify(id)}` : normalizeUrl(url);
+}
+
+export function urls(row) {
+  return [...new Set([row.url, row.application_url, ...(row.urls || []), ...(row.source_urls || [])].filter(x => typeof x === 'string' && /^https:\/\//.test(x)))];
+}
+
+export function duplicateGroups(rows) {
+  const groups = new Map();
+  // Supporting sources include shared NOC and policy pages. They are not
+  // vacancy identities and must never create duplicate warnings.
+  for (const row of rows) for (const url of [row.url, row.application_url].filter(Boolean)) {
+    const key = identity(url);
+    if (!key) continue;
+    if (!groups.has(key)) groups.set(key, new Map());
+    groups.get(key).set(row.uid, { uid: row.uid, id: row.id, employer: row.employer, title: row.title, url, page: row.page });
+  }
+  const seen = new Set();
+  return [...groups.values()].filter(g => g.size > 1).map(g => [...g.values()]).filter(g => {
+    const key = g.map(r => r.uid).sort().join('|');
+    if (seen.has(key)) return false;
+    seen.add(key); return true;
+  });
+}
+
+export function locationDecision(location) {
+  const s = String(location || '');
+  if (/Toronto|Markham|North York|Scarborough|Etobicoke/i.test(s)) return 'Toronto area listed';
+  if (/remote/i.test(s) && /Canada|Ontario/i.test(s) && !/Vancouver|Quebec|Montr[eé]al|Calgary|Alberta|British Columbia/i.test(s)) return 'Remote Canada listed; Ontario eligibility needs review';
+  if (/^(Canada|Ontario)$/i.test(s.trim())) return 'Work location needs confirmation';
+  return null;
+}
+
+export function discover(boards, rows, config) {
+  const existing = new Map();
+  for (const row of rows) for (const url of urls(row)) {
+    const key = identity(url); if (key) existing.set(key, row.uid);
+  }
+  const titleMatch = buildTitleFilter(config.title_filter);
+  const seen = new Set(), leads = [], decisions = [];
+  for (const board of boards) for (const job of board.jobs) {
+    const key = identity(job.url);
+    const location = locationDecision(job.location);
+    const reason = !key ? 'Invalid posting URL' : seen.has(key) ? 'Duplicate in scan' : existing.has(key) ? 'Already in dashboard' : !titleMatch(job.title) ? 'Outside title filters' : !location ? 'Outside location filter or location missing' : null;
+    if (key) seen.add(key);
+    decisions.push({ company: job.company, title: job.title, location: job.location, url: job.url, decision: reason || 'Needs full advert review', existing_uid: existing.get(key) || null });
+    if (reason) continue;
+    leads.push({ ...job, key, provider: board.provider, location_note: location, status: 'Needs full advert review', description_note: 'Scanner excerpt only; review the complete employer advert, including essential requirements.', description: String(job.description || '').slice(0, 4000) });
+  }
+  return { leads, decisions };
+}
+
+export function reconcile(previous, result, stamp, url) {
+  if (!result || result.result === 'uncertain') return null;
+  const state = result.result === 'active' ? 'advert_live' : 'expired';
+  if (state === 'advert_live' && previous?.state === 'expired') return {
+    state: 'unverified', reason: 'The API now returns this posting, but the earlier audit recorded it closed. Confirm whether it reopened before applying.', checked_at: stamp, checked_date: stamp.slice(0,10), evidence_url: url, method: 'career_ops_conflict', previous
+  };
+  return { state, reason: result.reason + (state === 'advert_live' ? '. The final submission form has not been tested.' : '.'), checked_at: stamp, checked_date: stamp.slice(0,10), evidence_url: url, method: 'career_ops_api', previous };
+}

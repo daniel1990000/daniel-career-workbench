@@ -27,7 +27,7 @@ try{records=T.parseRecords(localStorage.getItem(T.KEY));mergePR(localStorage.get
 catch{storageReady=false;setTimeout(()=>toast('Saved ticks could not be read. Import a backup to restore them.'),300);}
 const applied=j=>T.isApplied(j,records);
 const V=window.VacancyAudit,expired=j=>V.expired(j);
-function availabilityNote(j){const a=j.vacancy_audit;if(!a)return '';return `<div class="vacancy-note ${a.state}"><strong>${esc(V.label(j))}</strong><span>Checked ${esc(T.dateLabel(a.checked_date))}</span><p>${esc(a.reason)}</p>${safeURL(a.evidence_url)?`<a href="${safeURL(j.url||a.evidence_url)}" target="_blank" rel="noopener noreferrer">Check source</a>`:''}</div>`;}
+function availabilityNote(j){const extra=(j.duplicate_records?.length?`<p class="metadata"><a href="career-ops.html">Duplicate record detected: check your existing application.</a></p>`:'')+(j.api_check?.result==='uncertain'?`<p class="metadata">Latest API check was inconclusive; earlier evidence retained. <a href="career-ops.html">Check details</a></p>`:'');const a=j.vacancy_audit;if(!a)return '';return extra+`<div class="vacancy-note ${a.state}"><strong>${esc(V.label(j))}</strong><span>Checked ${esc(T.dateLabel(a.checked_date))}</span><p>${esc(a.reason)}</p>${safeURL(a.evidence_url)?`<a href="${safeURL(j.url||a.evidence_url)}" target="_blank" rel="noopener noreferrer">Check source</a>`:''}</div>`;}
 const closed=j=>T.isClosed(j,records);
 const finished=j=>T.isDone(j,records);
 const available=j=>!expired(j)&&!j.access_blocked&&!applied(j)&&!closed(j)&&!finished(j)&&!j.excluded_sales;
@@ -136,9 +136,9 @@ function refreshStats(){
 }
 function render(){
  const titles={
-  live:['Live adverts','Matching adverts or employer application routes found on 5 October. Final submission forms were not tested. Your Applied, Done and manual Closed records stay out of this list.'],
+  live:['Live adverts','Matching adverts or employer application routes found in the audit, with newer API checks where available. Read the check date on each role. Final submission forms were not tested. Your Applied, Done and manual Closed records stay out of this list.'],
   uncertain:['Unable to verify','Each source was checked, but access errors, missing links or conflicting evidence prevent a reliable availability decision. These are not confirmed open vacancies.'],
-  availability:['Full availability audit',`${all.length} career records checked on 5 October, including older and handled jobs. The separate PR page adds 49 records, for 835 across both pages. Use the audit download for the complete list. Vacancy status does not change your application history.`],
+  availability:['Full availability audit',`${all.length} career records checked on 5 October, including older and handled jobs. The separate PR page adds 49 records, for 835 across both pages. The audit download is the original 5 October snapshot; Discovery & checks contains newer API results. Vacancy status does not change your application history.`],
   remotecec:['Remote roles · 5 October','Three Canadian remote leads with provisional TEER 1 or 3 assessments. All are stretches against your documented experience. Employer adverts were checked; YouSet has conflicting availability signals. These are potential routes, not confirmed CEC eligibility. No application documents prepared in this batch.'],
   remoteverify:['Remote · verify before applying','Two additional leads held out of To apply. Confirm the Canadian employing entity, employee terms and skilled duties; Optro also needs Ontario and vacancy confirmation. Neither is counted as a TEER 0–3 match.'],
   newsearch:['26 September · 103 new leads','103 additions, each with a tailored resume and short cover letter. 7 closer matches, 44 to verify and 52 selective stretches. Pay below your preference and first-management gaps are labelled. These are leads to assess, not confirmed eligibility or submitted applications.'],
@@ -272,4 +272,6 @@ $('export-csv').addEventListener('click',()=>{
 });
 for(const lane of [...new Set(all.filter(j=>j.packet||j.kind==='weekend'||j.kind==='expansion').map(j=>j.lane).filter(Boolean))].sort()){const option=document.createElement('option');option.value=lane;option.textContent=lane;$('lane').appendChild(option);}
 render();
+const requestedJob=new URLSearchParams(window.location.search).get('job');
+if(requestedJob&&byUID.has(requestedJob))openDetail(requestedJob);
 })();

@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="expansion.css">
   <script defer src="data.js"></script>
   <script defer src="availability-data.js"></script>
+  <script defer src="career-ops-data.js"></script>
+  <script defer src="career-ops-overlay.js"></script>
   <script defer src="availability.js"></script>
   <script defer src="ranking.js"></script>
   <script defer src="tracking.js"></script>
@@ -27,6 +29,7 @@
     <nav class="main-nav" aria-label="Dashboard views">
       <button class="nav-item" data-view="live"><span>Live adverts</span><b id="nav-live">0</b></button>
       <button class="nav-item" data-view="uncertain"><span>Unable to verify</span><b id="nav-uncertain">0</b></button>
+      <a class="nav-item" href="career-ops.html" style="text-decoration:none"><span>Discovery &amp; checks</span></a>
       <button class="nav-item" data-view="availability"><span>Full availability audit</span><b id="nav-availability">0</b></button>
       <button class="nav-item" data-view="remotecec"><span>5 October · remote / CEC</span><b id="nav-remotecec">3</b></button>
       <button class="nav-item" data-view="remoteverify"><span>Remote · verify first</span><b id="nav-remoteverify">2</b></button>
@@ -85,7 +88,7 @@
       <details class="score-guide"><summary>How ranking and TEER checks work</summary><p>Application priority combines hiring fit (60%), career fit (25%) and practical fit (15%). ESG and sustainability get the highest career scores. Hiring fit is a judgement of your documented experience against the advert, not a percentage chance of an offer. Open the role for the evidence and biggest gap. Earlier, unchecked records retain their dated scores.</p><p>“Consider” means a closer evidence match. “Verify first” means an essential requirement, vacancy status or duty classification remains unclear. Salary filters use stated minimum base pay; full-time hourly equivalents assume 37.5 hours a week if hours are unstated and are not guaranteed annual earnings. Unknown pay sorts last.</p><p>NOC assessments follow the work duties. TEER 0–3 alone does not establish Canadian Experience Class eligibility. Freelance work, employer location and your permit conditions need separate checks. <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html" target="_blank" rel="noopener">Read IRCC’s requirements</a>.</p></details><div id="results" class="results"></div>
     </section>
     <section class="notes-grid" aria-label="Application notes"><article><h3>Short letters. Specific evidence.</h3><p>New application packs use your Newsreader and Libre Franklin template. Letters focus on relevant experience in two or three brief paragraphs. Read the private preparation notes before submitting.</p></article><article><h3>Your application history stays intact.</h3><p>Mark Applied after submitting, Closed for an unavailable advert, or Done to set a job aside. Your ticks save in this browser. Export a backup to move them to another device.</p></article><article><h3>Check the conditions.</h3><p>Some adverts remain visible after hiring closes. A readable advert is not proof that its application form accepts submissions. Open the source and check the listed gaps before applying.</p><p><a href="batch_2026-09-26/README.md">Search coverage and application index</a></p></article></section>
-    <footer><span>Availability audit: 5 October 2026 · <a href="availability-audit.csv" download>Download all audit results</a></span><span>Toronto / Markham / eligible remote</span></footer>
+    <footer><span>Base audit: 5 October 2026 · <a href="career-ops.html">Latest API checks</a> · <a href="availability-audit.csv" download>Download all audit results</a></span><span>Toronto / Markham / eligible remote</span></footer>
   </main>
   <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"><span id="toast-message"></span><button id="undo" hidden>Undo</button></div>

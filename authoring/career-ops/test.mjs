@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {readDashboard,duplicateGroups,locationDecision,reconcile,discover,identity} from './core.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+process.chdir(root);
+const d=JSON.parse(fs.readFileSync('dist/career-ops-report.json'));
+assert.equal(d.checks.length,d.meta.checked);
+assert.equal(d.meta.conclusive+d.meta.uncertain,d.meta.checked);
+assert.equal(d.leads.length,d.meta.leads);
+assert.equal(d.duplicates.length,d.meta.duplicate_groups);
+assert.equal(reconcile({state:'advert_live'},null,'2026-10-06T12:00:00Z','https://example.com/job'),null);
+assert.equal(reconcile({state:'expired'},{result:'active',reason:'API returns posting'},'2026-10-06T12:00:00Z','https://example.com/job').state,'unverified');
+assert.equal(locationDecision('Vancouver, Canada (Remote)'),null);
+assert.equal(locationDecision('Remote, United States'),null);
+assert.equal(locationDecision(''),null);
+assert(locationDecision('Toronto, Canada'));
+assert(locationDecision('Remote, Canada'));
+assert.notEqual(identity('https://example.com/jobs?gh_jid=123'),identity('https://example.com/jobs?gh_jid=456'));
+assert.equal(identity('https://example.com/jobs/123?utm_source=test'),identity('https://example.com/jobs/123'));
+assert.equal(duplicateGroups([{uid:'a',url:'https://x.com/job1',source_urls:['https://canada.ca/policy']},{uid:'b',url:'https://x.com/job2',source_urls:['https://canada.ca/policy']}]).length,0);
+const {rows}=readDashboard('dist');assert.equal(rows.length,d.meta.records);
+assert.equal(duplicateGroups(rows).length,d.duplicates.length);
+const provenance=JSON.parse(fs.readFileSync('authoring/career-ops/upstream.json'));
+for(const [name,sha] of Object.entries(provenance.files))assert.equal(createHash('sha256').update(fs.readFileSync('authoring/career-ops/vendor/'+name)).digest('hex'),sha,name+' differs from pinned upstream');
+for(const l of d.leads){assert(locationDecision(l.location));assert(l.status==='Needs full advert review');assert(!l.fit_score&&!l.teer&&!l.resume_path);}
+const c={window:{},URL,console};vm.createContext(c);
+for(const f of ['data.js','pr-data.js','availability-data.js','career-ops-data.js'])vm.runInContext(fs.readFileSync('dist/'+f,'utf8'),c);
+const initial=JSON.stringify(c.window.CAREER_DATA);
+vm.runInContext(fs.readFileSync('dist/career-ops-overlay.js','utf8'),c);
+
+for(const [uid,o] of Object.entries(d.overrides))assert.equal(c.window.VACANCY_AUDIT.records[uid].state,o.state);
+// Removing read-only annotations must recover the exact original candidate/application dataset.
+for(const arr of Object.values(c.window.CAREER_DATA))if(Array.isArray(arr))for(const r of arr){delete r.duplicate_records;delete r.api_check;delete r.vacancy_audit;}
+assert.equal(createHash('sha256').update(JSON.stringify(c.window.CAREER_DATA)).digest('hex'),createHash('sha256').update(initial).digest('hex'),'Overlay changed underlying application data');
+vm.runInContext(fs.readFileSync('dist/availability.js','utf8'),c);
+console.log('PASS: pinned upstream checksums, record counts, vacancy reconciliation, location filters, duplicate isolation and candidate/history preservation.');
+
+const {execFileSync}=await import('node:child_process');
+for(const script of ['test-dashboard.cjs','test-discovery.cjs'])execFileSync(process.execPath,['authoring/career-ops/'+script],{stdio:'inherit'});

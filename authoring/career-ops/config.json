@@ -1,0 +1,124 @@
+{
+  "boards": [
+    {
+      "name": "AIP Connect",
+      "careers_url": "https://jobs.lever.co/aipconnect"
+    },
+    {
+      "name": "BIS Safety Software",
+      "careers_url": "https://jobs.lever.co/bis"
+    },
+    {
+      "name": "BrainStation",
+      "careers_url": "https://job-boards.greenhouse.io/brainstation"
+    },
+    {
+      "name": "Emburse",
+      "careers_url": "https://jobs.lever.co/emburse"
+    },
+    {
+      "name": "Leadership Connect",
+      "careers_url": "https://jobs.lever.co/leadershipconnect"
+    },
+    {
+      "name": "Lyft",
+      "careers_url": "https://job-boards.greenhouse.io/lyft"
+    },
+    {
+      "name": "Metergy",
+      "careers_url": "https://jobs.lever.co/metergysolutions"
+    },
+    {
+      "name": "OnBoard / eSCRIBE",
+      "careers_url": "https://job-boards.greenhouse.io/escribe"
+    },
+    {
+      "name": "PointClickCare",
+      "careers_url": "https://jobs.lever.co/pointclickcare"
+    },
+    {
+      "name": "PolicyMe",
+      "careers_url": "https://jobs.lever.co/policyme"
+    },
+    {
+      "name": "Quantcast",
+      "careers_url": "https://jobs.lever.co/quantcast"
+    },
+    {
+      "name": "Reach3 Insights",
+      "careers_url": "https://job-boards.greenhouse.io/reach3insights"
+    },
+    {
+      "name": "SOCi",
+      "careers_url": "https://job-boards.greenhouse.io/soci"
+    },
+    {
+      "name": "The Sales Factory",
+      "careers_url": "https://jobs.lever.co/thesalesfactory"
+    },
+    {
+      "name": "Versapay",
+      "careers_url": "https://jobs.lever.co/versapay"
+    },
+    {
+      "name": "BlueCat Networks",
+      "careers_url": "https://jobs.lever.co/bluecatnetworks"
+    },
+    {
+      "name": "Flipp",
+      "careers_url": "https://job-boards.greenhouse.io/flipp"
+    },
+    {
+      "name": "Range",
+      "careers_url": "https://job-boards.greenhouse.io/range"
+    },
+    {
+      "name": "Open Farm",
+      "careers_url": "https://job-boards.greenhouse.io/openfarminc"
+    },
+    {
+      "name": "StackAdapt",
+      "careers_url": "https://job-boards.greenhouse.io/stackadapt"
+    },
+    {
+      "name": "Affirm",
+      "careers_url": "https://job-boards.greenhouse.io/affirm"
+    },
+    {
+      "name": "AppDirect",
+      "careers_url": "https://job-boards.greenhouse.io/appdirect"
+    }
+  ],
+  "title_filter": {
+    "positive": [
+      "word:analyst",
+      "word:research",
+      "stem:editor",
+      "word:content",
+      "stem:environment",
+      "stem:sustainab",
+      "word:climate",
+      "word:GIS",
+      "stem:geospatial",
+      "word:policy",
+      "stem:communications",
+      "word:scientific",
+      "word:evaluator",
+      "word:reviewer"
+    ],
+    "negative": [
+      "word:senior",
+      "word:sr",
+      "word:director",
+      "word:manager",
+      "word:principal",
+      "word:staff",
+      "word:engineer",
+      "word:developer",
+      "word:intern",
+      "word:internship",
+      "word:co-op",
+      "word:lead"
+    ]
+  }
+}
