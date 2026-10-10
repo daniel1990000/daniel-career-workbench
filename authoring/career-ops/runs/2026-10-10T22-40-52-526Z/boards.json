@@ -1,0 +1,1069 @@
+[
+  {
+    "board": {
+      "name": "Movable Ink",
+      "careers_url": "https://job-boards.greenhouse.io/movableink"
+    },
+    "provider": "greenhouse",
+    "checked_at": "2026-10-10T22:40:57.980Z",
+    "truncated": false,
+    "truncation_reason": null,
+    "jobs": [
+      {
+        "title": "Analytics Engineer ",
+        "url": "https://movableink.com/job-listing?gh_jid=8211505",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. We're looking for a mid-level Analytics Engineer to sit within our Business Intelligence team and accelerate the speed at which we turn available data into insights. You'll serve as a key bridge between business stakeholders and our data models translating reporting needs into well-defined metrics and ensuring those definitions are reflected correctly across all systems. On the modeling side, you'll work in dbt to build from our established silver layer to consumption-ready gold layer in Redshift, operating within the standards and best practice. On the insights side, you'll build Tableau dashboards and reports, bring analytical rigor to conversations about what metrics matter and how they should be defined, and help stakeholders ask better questions of the data we already have. This is not a full-stack data engineering role; you won't be ingesting new systems or building raw pipelines. You'll be a force multiplier on a rich, well-modeled data foundation, helping the team move faster and ensuring the right data gets in front of the right people. Responsibilities: Build and maintain dbt models from our business vault layer through to the data mart Add fields, refine calculations, and extend existing mart models in collaboration with the BI team and our Enterprise Data team Build net-new Kimball-style datasets from business vault sources when the data is available and no new ingestion is required Build and maintain AI-ready datasets designed for consumption by internal AI systems, ensuring data is structured, documented, and reliable enough to serve as a trusted source for machine learning and AI applications Maintain and enrich our data dictionary in OpenMetadata, keeping definitions, lineage, and field-level documentation current as models evolve Partner with business stakeholders to define the right metrics for reporting; translating ambiguous business questions into clear, agreed-upon definitions before they become model changes Partner with BI Analysts to translate insight needs into modeling requirements, removing blockers so analysts can focus on analysis rather than data prep Build Tableau dashboards and reports that bring data mart outputs to life for stakeholders, keeping logic in the data layer and Tableau data sources free from complex calculations Qualifications: 4+ years of experience in analytics engineering, data analytics, or a similar role Hands-on dbt experience, you've written models, tests, and documentation in a production environment Strong SQL skills, particularly in a cloud data warehouse context (Redshift experience a plus) Familiarity with dimensional modeling concepts (facts, dimensions, slowly changing dimensions) Experience delivering analysis or dashboards to business stakeholders, not just building pipelines Proficiency in a business intelligence tool (Tableau preferred), and conducting analyses involving multiple data sources and systems Comfort working in Git-based workflows (branching, PRs, code review) The base pay range for this position is $110,000 - $135,000/year CAD, which can include additional bonus depending on the position ultimately of",
+        "postedAt": 1789759739000
+      },
+      {
+        "title": "Backend Engineer ",
+        "url": "https://movableink.com/job-listing?gh_jid=8237020",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. We’re looking for a Mid-Level Software Engineer to join the Behavioral team, responsible for turning raw customer signals into meaningful marketing triggers. This team builds the behavioral intelligence layer of our platform—systems that detect patterns in customer activity and inactivity (such as cart abandonment, price drops, or loyalty milestones) and translate them into automated messaging opportunities. This is a hands-on role where you will contribute to the architecture and implementation of critical platform capabilities. You’ll design robust systems, write high-quality code, and ensure our services are scalable, reliable, and maintainable. You’ll work on challenging distributed systems problems involving high-volume event data, event correlation, temporal windows, stateful evaluation, trigger eligibility, account-specific readiness, idempotency, reliability, observability, and downstream activation. The systems you help build will power use cases like cart abandonment, browser abandonment, checkout abandonment, price drops, back-in-stock alerts, loyalty milestones, replenishment reminders, and audience membership changes. You will report to the Behavioral Team Engineering Manager in this role. What You’ll Do Contribute to Behavioral Platform Design and Implementation : Design and implement services that detect behavioral patterns across events, correlate signals across time windows, and determine trigger eligibility. Build Systems with Stateful Context : Build systems that maintain the behavioral state and lookback windows needed to evaluate patterns such as “action without completion”, multi-event intent signals and state-change-driven triggers. Own Feature Delivery : Act as a responsible hands-on contributor who delivers complex backend features from technical design through implementation, testing, deployment, and production support. Establish a Reusable Pattern Framework : Develop declarative or rule-based capabilities that allow new behavioral triggers to be defined, configured, evaluated, and extended efficiently. Partner Across the Platform : Collaborate with Product and engineering teams to ensure behavioral signals integrate cleanly into campaign orchestration and message delivery systems. Drive Operational Excellence : Ensure Behavioral services operate reliably at scale. Use observability, metrics, traces, logs, and alerts to maintain system quality and shared on-call responsibilities. What You Bring 3+ years of professional software engineering experience, with a solid track record of building and operating backend or platform systems in production. Solid experience designing and operating distributed, event-driven, or high-scale backend systems. Hands-on experience building stateful services, real-time decisioning, asynchronous processing, system reliability, and production operations. Proficiency with Kafka and gRPC for event streaming and microservices communication. Experience with high-performance analytics databases like ClickHouse. Understanding of distributed systems concerns such as partitioning, retries, duplicate events, ordering, idempotency, backfills, and data consistency tradeoffs. Hands-on experience building scalable backend services in cloud environments like GCP and AWS. A strong focus on operational excellence—building reliable systems with monitoring, alerting, logging, and incident response. Collaborative, product-minded approach: balancing technical quality with customer value. Nice to have: Experience with Rust or Elixir. Experience with Customer Behavioral ",
+        "postedAt": 1790779485000
+      },
+      {
+        "title": "Business Development Representative",
+        "url": "https://movableink.com/job-listing?gh_jid=7978119",
+        "company": "Movable Ink",
+        "location": "Movable Ink - NYC ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Business Development Representative’s (BDR) goal is to fill the Sales team’s pipeline with qualified opportunities. The BDR role is instrumental in the success and growth of the business and gives individuals ample opportunity to use your personality & creative/strategic thinking abilities to directly influence conversations with our prospects. The BDR role is designed to provide individuals with hands-on experience in a fast-paced start-up environment where things are constantly changing and evolving. Success in this role will lead to internal opportunities in Sales, Client Experience, Marketing, Partnerships, Strategic Accounts, etc. within 12-24 months. Responsibilities: Develop new relationships through phone, email, and social media communications in order to establish meetings with senior level decision makers in companies that could benefit from Movable Ink’s offerings Assess the prospect's needs, identify and build upon pain points, explain Movable Ink solutions, and qualify/disqualify prospects on introduction/discovery calls and meetings to then hand off for your Account Executive to begin their sales process Work with your Commercial Account Executive to build and maintain a healthy sales pipeline Take & log organized notes, build out presentation decks, gather contact information & nurture contacts post-opportunity Research accounts and prospects thoroughly, identifying pain points, company-wide initiatives, and director-level objectives in order to formulate an outreach and execution strategy with your Commercial Account Executive Build mock-ups for prospects that illustrate how Movable Ink can provide additional value beyond what they’re currently doing Utilize our sales database and prospecting tools to manage your pipeline and maintain accurate information about suspects, prospects, and their companies Qualifications Self-motivation and the desire to work successfully in a fast-paced, highly strategic sales environment Experience with prioritization and organization in a professional environment; both in person and remotely Proven ability to collaborate effectively with colleagues, management, and other departments 1+ years of experience in a marketing or sales development role preferred, but not required The base pay range for this position is $55,000/year. This role is also eligible for performance-based incentive compensation which is contingent upon hitting your targets and is not guaranteed. The on-target-earnings range for this position is $75,000/year, in addition to a full range of medical, financial, and/or other benefits. The base pay and incentive compensation package offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteris",
+        "postedAt": 1780692841000
+      },
+      {
+        "title": "Client Experience Associate ",
+        "url": "https://movableink.com/job-listing?gh_jid=8167703",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Munich (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Client Experience Associate (CXA) will be an integral part of supporting our clients and their needs by working closely with the Director led Client Experience teams. The CXA will be proactive, technical, and should have a strong desire to manage their own book of business in the future. Responsibilities of the Client Experience Associate: Learn the Movable Ink platform and email industry eco-system Support Client Experience Manager (CXM) on named accounts as backup contact Communicate directly with contacts on named accounts to gather requirements and prep for campaign execution Pull campaign results from the Movable Ink platform and synthesize into standardized campaign reports for clients on a regular basis Support in the creation and execution of powerpoint presentations for client Business Reviews and Status meetings Execute email mock-ups in Photoshop for client Business Reviews and Status meetings. Proactively manage schedule of client meetings and Business Reviews etc - including preparing swag and administrative and logistical elements Manage contact roles in Salesforce for all clients organizations Take minutes in client meetings Troubleshooting queries and QA campaign setups for clients Produce written documentation for custom projects Qualifications: Must be Fluent in English & German Ability to manage multiple deadlines and deliverables simultaneously Excellent oral and written communication skills Strong ability to work well with others Adaptability in a fast-changing environment Positive attitude Focuses on outcomes Self-Motivated Creative & entrepreneurial-minded Willing to try new things Coachability Desire to learn HTML/CSS/Javascript and Photoshop The base pay range for this position is €60,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1788293789000
+      },
+      {
+        "title": "Client Experience Associate ",
+        "url": "https://movableink.com/job-listing?gh_jid=8167746",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Atlanta",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Client Experience Associate (CXA) will be an integral part of supporting our clients and their needs by working closely with the Director led Client Experience teams. The CXA will be proactive, technical, and should have a strong desire to manage their own book of business in the future. Responsibilities of the Client Experience Associate: Learn the Movable Ink platform and email industry eco-system Support Client Experience Manager (CXM) on named accounts as backup contact Communicate directly with contacts on named accounts to gather requirements and prep for campaign execution Pull campaign results from the Movable Ink platform and synthesize into standardized campaign reports for clients on a regular basis Support in the creation and execution of powerpoint presentations for client Business Reviews and Status meetings Execute email mock-ups in Photoshop for client Business Reviews and Status meetings. Proactively manage schedule of client meetings and Business Reviews etc - including preparing swag and administrative and logistical elements Manage contact roles in Salesforce for all clients organizations Take minutes in client meetings Troubleshooting queries and QA campaign setups for clients Produce written documentation for custom projects Qualifications: Ability to manage multiple deadlines and deliverables simultaneously Excellent oral and written communication skills Strong ability to work well with others Adaptability in a fast-changing environment Positive attitude Focuses on outcomes Self-Motivated Creative & entrepreneurial-minded Willing to try new things Coachability Desire to learn HTML/CSS/Javascript and Photoshop The base pay range for this position is $60,000-$65,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1788470428000
+      },
+      {
+        "title": "Content Marketing Coordinator",
+        "url": "https://movableink.com/job-listing?gh_jid=8221933",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Content Marketing Coordinator will help bring Movable Ink’s brand and story to life across channels. This is an entry-level role for someone who is a strong writer, highly organized, curious about marketing, and excited to learn. You’ll work closely with the Senior Content Marketing Manager and teams across Marketing, Product, Sales, and the broader business to help create content, coordinate projects, support our social channels, and understand how our content is performing. Responsibilities: Content Creation: Draft and edit marketing content including blog posts, lookbooks, guides, webinar materials, social content, and other lead-generation assets. Help turn research, product updates, and input from subject-matter experts into clear, engaging content for our audiences. Content Planning: Help maintain the content calendar and keep upcoming content and campaigns organized. Research trends and topics, contribute new ideas, and help identify opportunities for future content. Campaign & Project Coordination: Help coordinate content projects from idea through launch, keeping timelines and deliverables on track. Work with teams across the business to gather information and feedback and support the review and approval process. Performance & Optimization: Track and report on content and campaign performance across channels. Help identify what’s working, what could be improved, and how those learnings can inform future content. Social Media & Employee Advocacy: Work with the Senior Content Marketing Manager to support the company’s LinkedIn and Instagram channels, including drafting content, scheduling posts, and tracking performance. Share new content, blog posts, press coverage, and company news internally to help employees engage with and amplify our work. Qualifications: BA degree or equivalent experience 0+ years’ experience of professional marketing experience Strong writing and communication skills with an interest in developing content for different audiences and channels. Highly organized with strong attention to detail and an ability to manage multiple assignments and deadlines. Ability to work collaboratively with colleagues in a results-driven, team-oriented environment Understanding of marketing automation, CRM, CMS and/or webinar platforms (i.e., Webflow, Goldcast, Knak, Salesforce) Experience using Canva to build digital creative Working knowledge of HTML and CSS Experience with Google Analytics The base pay range for this position is $45.8K - $60K CAD/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran s",
+        "postedAt": 1790603927000
+      },
+      {
+        "title": "Data Engineer",
+        "url": "https://movableink.com/job-listing?gh_jid=8188477",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote) ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As a Data Engineer, you will help drive the direction of our Enterprise Data Warehouse, work hands-on with teammates across the organization to get access to relevant data, and empower teams to make data driven decisions about the direction of our business. Movable Ink collects campaign data resulting from Billions of requests served each day. Come and help us manage and make sense of the massive amount of data we’re ingesting! Responsibilities: Design, build, test, deploy, and maintain end-to-end multi-source ELT pipelines while optimizing for costs and meeting data service level agreements (SLAs) Maintain and extend our Data Warehouse infrastructure to minimize manual work, increase performance, and decrease the frequency and severity of incidents Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable data products Work with the rest of the (Site Reliability Engineering) SRE team to ensure smooth, continued delivery of our service our business partners Aggregate, combine, and curate event data with our internal business systems to enable key business decisions Qualifications: 3+ years experience as a Data Engineer Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at petabyte scale Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems Strong experience building tooling and automation for database management and maintenance Expertise with modern ELT Tools (e.g. dbt, Airbyte, Flink) and orchestration platforms (e.g. Airflow, Dagster) Deep, technical understanding of Kimball and medallion architectures Experience with one or more high level programming languages (e.g. Python, Java, and SQL) Experience with Agile software development Experience working with version control tools (e.g. git) Experience working within the Continuous Integration / Continuous Delivery (CI/CD) paradigm Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar How to Stand Out: Experience with implementing APIs, Reverse ETL, and data contracts Significant experience with AWS & AWS Managed Services (e.g Redshift, Aurora, Airflow, Flink) Familiarity with data visualization tools (e.g. Tableau) Experience with managing data lakes with open-source file formats (e.g. Iceberg) The base pay range for this position is $125,000-$170,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteri",
+        "postedAt": 1789414787000
+      },
+      {
+        "title": "Data Engineer, Event Data",
+        "url": "https://movableink.com/job-listing?gh_jid=8127737",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Data Engineer, Event Data will join a newly formed team responsible for building the systems that ingest, process, and serve the massive volume of client and internal event data that powers Movable Ink's platform. This is a ground-floor opportunity to shape the architecture of a critical data domain, working with modern streaming technologies, analytical databases, and Elixir and Python to solve problems at billions-event scale. You will help define how event data flows through the platform, making it faster, more reliable, and highly available for teams and clients across the organization. Responsibilities: Design, build, and maintain event streaming pipelines that ingest data from client systems, internal services, and third-party sources into the data platform Develop and operate analytical databases and data models optimized for high-volume event data queries and low-latency access Write production Elixir and Python services for event processing, transformation, and routing Integrate legacy event pipelines with modern streaming infrastructure, designing migration paths that minimize risk and disruption to downstream consumers Build and maintain monitoring, alerting, and observability tooling for event data systems, ensuring pipeline health, data freshness, and SLA compliance Define and enforce event schemas, data contracts, and quality standards in partnership with producing and consuming teams Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable event data products Participate in system design reviews and help establish best practices for the Events Data team Qualifications: Strong proficiency in Elixir and/or Python as a primary programming language for building application connectors, data services and pipeline components Advanced SQL skills for data modeling, query optimization, and analytical workloads Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at production scale Experience with stream processing frameworks and message brokers such as Apache Flink, Kafka, Pulsar, or Kinesis; Flink experience is a strong plus Demonstrated ability to integrate and migrate systems, bridging legacy and modern architectures Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems Experience designing and operating data systems on AWS; GCP experience is a plus Strong collaboration and communication skills, comfortable leading design discussions, writing technical specs, and working across team boundaries Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar Experience with retail events data such as clickstream, purchase events, or product interaction data is a plus Experience with Databricks, Flink and message brokers such as Kafka, Pulsar, or Kinesis is a plus The base pay range for this position is $130k CAD - $165k CAD, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all o",
+        "postedAt": 1786621636000
+      },
+      {
+        "title": "Deal Desk Analyst",
+        "url": "https://movableink.com/job-listing?gh_jid=7383476",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Canada",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Deal Desk team’s primary objective is to ensure that complex, high-value deals make their way through internal processes with cross-functional alignment with a focus on achieving the company’s objectives. As a key member, you will help shape negotiation strategies for complex deals and become a trusted advisor to the sales team. If you are a highly motivated individual who thrives in a fast-paced environment and is not afraid to take initiative, this is the right role for you. Responsibilities: Manage non-standard deals through the review process to assess risk, ensure quality assurance, business, and operational compliance Collaborate with various teams such as sales, legal, and finance to facilitate deal execution and resolve any issues or conflicts that may arise during the process Maintain commercial details in Salesforce and help standardize custom terms across regions, products and channels to enable predictable outcomes Serve as a trusted advisor by providing guidance and insights to the sales team on optimal deal structure and pricing Assist in streamlining key operational workflows to support efficient and sustainable growth Drive improvements in reporting and dashboards to measure outcomes and track key metrics Provide ongoing support in documenting our processes as well as best practices and lessons learned in deal strategy Foster a high-performing team environment by proactively seeking out opportunities for personal and team development Qualifications: 3+ years of experience in a relevant field (e.g. sales operations, revenue operations, order management, or deal strategy, tech/SaaS background a plus) Proficiency in Salesforce (CPQ a plus), Excel, and Google Sheets Ability to build relationships and trust with internal stakeholders at all levels across all functions Project management and risk assessment abilities Operates with minimal supervision and high discretion Organizational and analytical skills Out of the box thinker and ability to think creatively to solve problems The base pay range for this position is CAD $79,200- $100,000 which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1762549356000
+      },
+      {
+        "title": "Implementation Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8194456",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Remote - United States",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As an Implementation Manager you will work with some of the world’s best known brands, enabling them to deliver a highly personalized email and mobile program, using both our AI and personalization products. You will act as a product expert and the owner of projects to launch new clients on both the Studio and Da Vinci platforms. Using your Client and Project Management expertise, you will partner with our clients and internal teams to understand their goals, then develop project plans using industry standards and manage them through to completion. Naturally curious with an attention to detail, you’ll navigate issues as they arise and ensure they meet a resolution. Responsibilities: Day to day point person and Project Manager for launching new clients, communicating and collaborating throughout the implementation, and holding regularly scheduled calls with clients and internal teams to meet deadlines Possess an understanding of client's business, program goals and objectives; implement varied use cases to ensure Movable Ink’s software drives measurable and scalable value Build a strong rapport with new clients immediately; show expertise and earn trust to create a strong relationship Perform platform training and evangelizing for our best practices and suggested product implementation. Overcome common objections and questions to quickly move launches forward. Lead and collaborate on custom, technical solutions for your clients, partnering closely with solutions developers, engineers, architects and product owners Build excitement about their success with the service and do everything necessary to hit their goals/KPIs Configure and thoroughly QA campaigns ahead of launches Partner closely with sales and architects throughout the Implementation period to retain clients and upsell their accounts Qualifications: 2+ years of account, project, or implementation management experience required Direct experience working with enterprise mobile or email service providers (Attentive, Airship, Bird, Sinch, Vibes, Salesforce Marketing Cloud, Oracle Responsys, Adobe Campaign, Adobe Journey Optimizer, Braze, Epsilon, Cordial, Cheetah Digital, Bloomreach, Zeta, Iterable) Strong understanding of the mobile & email marketing space and strategies Ability to multitask, prioritize, and manage time efficiently Good communication skills and the ability to synthesize complex topics for multiple audiences Understanding of the technologies that underpin the modern web (HTML, JavaScript, API’s etc.) Strong troubleshooting and problem-solving skills Attention to detail and a strong commitment to quality Strong technical affinity, ability to quickly learn and use new technologies This role is remote and open to candidates located in the Western United States. The base pay range for this position is $66K - $87K/year and $80K - $104K OTE , which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collect",
+        "postedAt": 1789519286000
+      },
+      {
+        "title": "Incentive Compensation Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8221477",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As an Incentive Compensation Manager, you will own the day-to-day administration, governance, analysis, and continuous improvement of Movable Ink's incentive compensation programs. This is an individual contributor role with significant functional ownership and cross-functional visibility. You will be responsible for ensuring our incentive compensation programs are executed accurately and on time while also helping evolve the processes, systems, controls, and analyses that support them. You will serve as a subject matter expert on incentive compensation and a key partner to Revenue Operations, Sales, Finance, Accounting, People, and Business Systems. This role requires someone who can operate at both the strategic and detailed levels: independently managing complex compensation cycles, identifying and resolving issues, modeling potential plan changes, translating compensation strategy into executable processes, and continuously improving how the function operates. The ideal candidate combines deep hands-on incentive compensation experience with strong analytical judgment, operational rigor, and the ability to lead cross-functional work without direct authority. Responsibilities Own the end-to-end administration of monthly and quarterly variable compensation, including accurate and timely calculations, payroll inputs, plan documentation, and reconciliation controls that ensure payouts are complete, traceable, and audit-ready. Partner on the design and implementation of new and revised incentive compensation programs by modeling proposed changes, translating approved designs into executable business rules, and ensuring plans are ready to launch on time. Build and maintain scalable reporting that gives plan participants and leadership clear visibility into attainment, payouts, compensation expense, and plan performance. Serve as the primary owner of compensation questions and issues, investigating discrepancies, identifying root causes, coordinating resolution across stakeholders, and communicating outcomes clearly to employees and business leaders. Drive continuous improvement of the incentive compensation operating model, identifying opportunities to enhance scalability, automation, data quality, and controls across processes and systems. Qualifications 5+ years of experience in incentive compensation, Revenue Operations, Finance, or a related function, including at least 3 years of hands-on experience administering variable compensation programs. Demonstrated experience owning recurring incentive compensation processes end-to-end, including commission calculations, plan administration, reconciliations, payroll inputs, participant support, and issue resolution. Experience supporting the design, modeling, implementation, and administration of incentive compensation plans, with the ability to translate plan concepts into clear business rules and executable processes. Experience with incentive compensation management software (CaptivateIQ strongly preferred) and CRM platforms (ideally Salesforce), with a strong understanding of how bookings, quotas, crediting, and organizational changes affect compensation outcomes. Advanced Excel and/or Google Sheets skills, including complex calculations, large datasets, scenario modeling, and financial analysis. Strong analytical skills and compensation controls expertise, including the ability to identify discrepancies, investigate root causes, implement durable solutions, and evaluate proposed plan changes for financial, operational, and behavioral implications. Prove",
+        "postedAt": 1790860426000
+      },
+      {
+        "title": "Lead Backend Developer  (Remote) ",
+        "url": "https://movableink.com/job-listing?gh_jid=8075189",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. We’re looking for a Lead Software Engineer to join our team in a backend developer role.This is a hands-on technical leadership role for someone who thrives at the intersection of big-picture architecture and heads-down implementation. You’ll help shape the technical direction for a critical platform capability while also staying close to the details: designing systems, writing code, reviewing implementation, mentoring engineers, and unblocking the team on complex technical problems. You’ll work on challenging problems involving high impact coordination with 3rd party vendors, data integration, creating reliable, observable and stable services, and laying scaffolding for new services and features. The systems you help build will be used to underlie almost every message sent out of our systems. What You’ll Do Shape the Architecture : Help define the technical vision, system boundaries, and architecture for services owned by the team you join. Lead by Example : Be a hands-on technical leader who contributes directly to high-impact work through design, implementation, code review, debugging, and production support. Help build new features : Design and implement patterns that make it easy to add new features. Mentor & Guide Engineers : Provide day-to-day technical guidance, unblock engineers, review designs and code, and help raise the technical bar for the team. Plan & Deliver : Partner with the Engineering Manager and Product to turn ambiguous goals into clear technical plans, milestones, and incremental delivery paths. Partner Across the Platform : Collaborate closely with partner engineering teams to ensure that we integrate cleanly with the work other teams are doing. Drive Operational Excellence : Ensure that integration services operate reliably at scale as they set up, schedule and monitor messages in the 3rd party partner systems. Use observability, metrics, traces, logs, alerts, and postmortems to continuously improve system quality. Influence Technical Direction Broadly : Represent the integrations team in architecture discussions and help create alignment around technical patterns, dependencies, and platform interfaces. What You Bring 7+ years of professional software engineering experience, with a strong track record of building and operating backend or platform systems in production (we use Python and other programming languages). Significant experience designing and operating distributed services. Strong architectural judgment around stateful services, asynchronous processing, system reliability, and production operations. Hands-on technical leadership experience: you are comfortable being the go-to person for unblocking, reviewing, mentoring, and leading complex technical initiatives end-to-end. Experience translating ambiguous product goals into pragmatic technical designs and incremental execution plans. Familiarity with building 3rd party integrations and the complexities and challenges associated with them. Strong understanding of how to use things like retries, idempotency, backoffs, rate limiting, handling partial failures, and external monitoring to keep a service running smoothly even if dependent services are experiencing issues. Experience building scalable backend services in cloud environments, preferably Google Cloud Platform. A strong focus on operational excellence — building reliable systems with monitoring, alerting, logging, tracing, incident response, and shared ownership of on-call responsibilities for business-critical services. Clear communication skills and the abilit",
+        "postedAt": 1784732400000
+      },
+      {
+        "title": "Operations Analyst",
+        "url": "https://movableink.com/job-listing?gh_jid=8129560",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Costa Rica",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Movable Ink is looking for an Operations Analyst to support the maintenance, analysis, and improvement of internal processes and workflows that keep Movable Ink running efficiently. This role sits within the Business Transformation team and works cross-functionally to maintain operational infrastructure, surface process gaps, and ensure accurate data across key systems. The ideal candidate is detail-oriented, organized, and eager to grow their operational skill set in a fast-moving environment. What You'll Do Support the operational excellence of Movable Ink by maintaining and improving core internal processes and workflows that underpin how the business runs day to day (e.g. procurement/vendor management, cloud cost management, AI development, knowledge management governance) Ensure data accuracy and integrity across key business systems and processes, identifying and resolving gaps before they create downstream issues (e.g. contract data and attributes, knowledge base accuracy, cost/usage reporting, KPI tracking) Own end-to-end operational workflows, ensuring consistency, accuracy, and continuous improvement across each stage (e.g. procurement/vendor management workflows) Identify opportunities to streamline and standardize repeatable processes, driving clarity and efficiency across initiatives and teams Assist in optimizing internal platforms and tooling to reduce manual lift and improve team efficiency Support project management for operational initiatives: tracking key milestones, flagging risks, and maintaining status visibility across workstreams What You Bring 1–3 years of experience in business operations, consulting, data or a related analytical role Ability to communicate clearly to all levels of the organization Strong attention to detail A structured, analytical mindset with strong project management instincts Ability to manage multiple priorities without losing accuracy or follow-through Nice to Have Experience with procurement or vendor management, including familiarity with contract lifecycle and sourcing tools Experience working within a SaaS or tech company Familiarity with AI tools and their practical business applications Familiarity with tooling (Asana, Slack, Guru, OpenAI/Claude) Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1787256574000
+      },
+      {
+        "title": "Principal Technical Product Marketing Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8157293",
+        "company": "Movable Ink",
+        "location": "Movable Ink - New York (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. We’re looking for a Technical Product Marketing Manager to own the technical positioning of our platform, including integrations, architecture, data flows, APIs, and feature-level differentiation. You’ll work closely with Marketing, Product, Engineering, Sales, and Solutions to translate technical capabilities into clear, compelling stories for CIOs, IT leaders, data teams, engineers, and other technical buyers. You’ll also create the technical content and enablement our revenue teams need to compete in complex enterprise deals. Responsibilities Own technical product positioning and feature-level differentiation across the platform. Translate product architecture, APIs, integrations, and data flows into clear messaging for technical and executive audiences. Partner with Product and Engineering throughout the product lifecycle to develop accurate, differentiated positioning and launch narratives. Build integration narratives and “better together” stories across ESPs, CDPs, data warehouses, DAMs, and other enterprise technologies. Create technical sales assets, including architecture diagrams, data flows, integration guides, one-pagers, battlecards, and objection-handling materials. Partner with Sales and Solutions teams on complex enterprise opportunities where technical differentiation can influence the deal. Develop technical enablement, discovery frameworks, demo narratives, and talk tracks for CIO, IT, data, and engineering audiences. Build and maintain scalable technical content, RFP responses, and enablement resources as the product and competitive landscape evolve. Develop technical thought leadership across blogs, webinars, campaigns, analyst conversations, and industry events. Qualifications 5+ years of experience in product marketing, technical marketing, solutions engineering, or a related B2B SaaS role. Experience in Martech, customer data, marketing automation, CRM, or a related technology ecosystem. Strong understanding of APIs, integrations, data flows, cloud architecture, and SaaS technologies. Experience creating technical content such as architecture diagrams, integration guides, technical one-pagers, and sales materials. Experience partnering with Product, Engineering, Sales, Solutions Engineers, or Solutions Consultants. Ability to communicate effectively with CIOs, CTOs, IT leaders, data architects, engineers, and executive stakeholders. Strong written, verbal, presentation, and storytelling skills, with the ability to simplify complex technical concepts. Nice to Have Experience supporting enterprise RFPs and technical evaluations. Familiarity with CDPs, ESPs, marketing clouds, data warehouses, and data activation workflows. Experience building technical sales or enablement programs at scale. Experience working with technology partners and developing integration or “better together” narratives. The base pay range for this position is USD$185,000 - $240,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our diff",
+        "postedAt": 1787759580000
+      },
+      {
+        "title": "Senior Account Executive",
+        "url": "https://movableink.com/job-listing?gh_jid=7733865",
+        "company": "Movable Ink",
+        "location": "Movable Ink - NYC ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Senior Account Executives at Movable Ink take a consultative approach to selling digital transformation personalization solutions to innovative senior executives across retail, financial services, travel, hospitality, telecom, media, and entertainment. You will have an opportunity to develop custom and creative enterprise solutions that leverage the power of Movable Ink's visual experience platform to combat the challenges faced by Fortune 1000 marketing leaders now and in the next decade. Senior Account Executives will receive extensive training on the MEDDIC (Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, and Champion) framework for enterprise solution selling, develop and manage senior executive relationships, and be a part of the fastest-growing personalization software company in the world. Responsibilities: Penetrate assigned accounts which includes new business, renewal, cross-sell and upsell; build and close a strong pipeline of opportunities Consult on personalized marketing best practices across various marketing channels, leveraging Movable Ink's strategies and playbooks for each channel and each vertical Work collaboratively with Movable Ink’s Client Experience, Partner Sales, and Solutions Consulting teams to ensure successful sales outcomes leading to happy clients Build long-term, strategic plans in collaboration with internal business partners to maximize clients' success with the Movable Ink platform while maximizing revenue for Movable Ink; understand C-level initiatives at strategic clients and how Movable Ink's solutions map to those objectives Forecast pipeline accurately, including expected close date, projected deal size, and projected deal probability Drive value through meetings and quarterly business reviews; safe future travel conditions permitting, ~25% travel Qualifications: 3+ years of successful experience selling enterprise solutions to CEOs, CMOs, VPs and Directors of Marketing Technical aptitude and/or background in technology High performance in selling in a specific geographic territory Proven track record of closing large and high quality deals A consultative sales style, strong experience selling solutions and the ability to thrive in a fast-paced environment Experience with strategic deal design Experience introducing new products to market Proven ability to sell collaboratively with multiple internal stakeholders and teams The base pay range for this position is $110,000-$115,000/year, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1774010421000
+      },
+      {
+        "title": "Senior Account Executive",
+        "url": "https://movableink.com/job-listing?gh_jid=7738702",
+        "company": "Movable Ink",
+        "location": "Movable Ink - London ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Senior Account Executives at Movable Ink take a consultative approach to selling digital transformation personalisation solutions to senior executives across many verticals. You will have the opportunity to develop custom and creative enterprise solutions that leverage the power of Movable Ink’s visual experience platform to tackle the challenges faced by Fortune 500 marketing leaders. As a Senior Account Executive you will be responsible for bringing on new business as well as working with existing clients to drive strategy and sophistication in an effort to fully embed Movable Ink technology into the client’s workflow. Senior Account Executives will receive extensive training on the MEDDICC framework for enterprise solution selling, develop and manage senior executive relationships, and be a part of the fastest-growing personalisation software company in the world. Responsibilities: Penetrate assigned accounts which includes new business, renewal, cross-sell and upsell; build and close a strong pipeline of opportunities Consult on personalised marketing best practices across various marketing channels, leveraging Movable Ink's strategies and playbooks for each channel and each vertical Be proficient in talking about AI to C-suite executives and be able to bring in and manage multiple stakeholders, both internal and external Work collaboratively with Movable Ink’s Client Experience, Partner Sales, and Solutions Consulting teams to ensure successful sales outcomes leading to happy clients Build long-term, strategic plans in collaboration with internal business partners to maximise clients' success with the Movable Ink platform while maximising revenue for Movable Ink; understand C-level initiatives at strategic clients and how Movable Ink's solutions map to those objectives Forecast pipeline accurately, including expected close date, projected deal size, and projected deal probability Drive value through meetings and quarterly business reviews; safe future travel conditions permitting, ~25% travel Minimum 2 days in the office Qualifications: 3+ years of successful experience selling enterprise marketing solutions to CEOs, CMOs, VPs and Directors of Marketing Solid understanding of the digital marketing landscape Experience introducing new products to market Proven track record of closing large and high quality deals Technical aptitude and/or background in technology High performance selling in a specific geographic territory A consultative sales style, strong experience selling solutions and the ability to thrive in a fast-paced environment Experience with strategic deal design Proven ability to sell collaboratively with multiple internal stakeholders and teams Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are ",
+        "postedAt": 1774010389000
+      },
+      {
+        "title": "Senior Backend Developer, Behavioural Team",
+        "url": "https://movableink.com/job-listing?gh_jid=7776353",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. We’re looking for a Senior Software Engineer to join the Behavioural team, responsible for turning raw customer signals into meaningful marketing triggers. This team builds the behavioural intelligence layer of our platform—systems that detect patterns in customer activity and inactivity (such as cart abandonment, price drops, or loyalty milestones) and translate them into automated messaging opportunities. This is a hands-on role where you will contribute to the architecture and implementation of critical platform capabilities. You’ll design robust systems, write high-quality code, and ensure our services are scalable, reliable, and maintainable. You’ll work on challenging distributed systems problems involving high-volume event data, event correlation, temporal windows, stateful evaluation, trigger eligibility, account-specific readiness, idempotency, reliability, observability, and downstream activation. The systems you help build will power use cases like cart abandonment, browser abandonment, checkout abandonment, price drops, back-in-stock alerts, loyalty milestones, replenishment reminders, and audience membership changes. You will report to the Behavioural Team Engineering Manager in this role. What You’ll Do Contribute to Behavioural Platform Design and Implementation : Design and implement services that detect behavioral patterns across events, correlate signals across time windows, and determine trigger eligibility. Build Systems with Stateful Context : Build systems that maintain the behavioral state and lookback windows needed to evaluate patterns such as “action without completion”, multi-event intent signals and state-change-driven triggers. Own Feature Delivery : Act as a responsible hands-on contributor who delivers complex backend features from technical design through implementation, testing, deployment, and production support. Establish a Reusable Pattern Framework : Develop declarative or rule-based capabilities that allow new behavioral triggers to be defined, configured, evaluated, and extended efficiently. Partner Across the Platform : Collaborate with Product and engineering teams to ensure behavioral signals integrate cleanly into campaign orchestration and message delivery systems. Drive Operational Excellence : Ensure Behavioural services operate reliably at scale. Use observability, metrics, traces, logs, and alerts to maintain system quality and shared on-call responsibilities. What You Bring 5+ years of professional software engineering experience, with a strong track record of building and operating backend or platform systems in production. Solid experience designing and operating distributed, event-driven, or high-scale backend systems. Hands-on experience building stateful services, real-time decisioning, asynchronous processing, system reliability, and production operations. Proficiency with Kafka and gRPC for event streaming and microservices communication. Experience with high-performance analytics databases like ClickHouse. Understanding of distributed systems concerns such as partitioning, retries, duplicate events, ordering, idempotency, backfills, and data consistency tradeoffs. Hands-on experience building scalable backend services in cloud environments like GCP and AWS. A strong focus on operational excellence—building reliable systems with monitoring, alerting, logging, and incident response. Collaborative, product-minded approach: balancing technical quality with customer value. Nice to have: Experience with Rust or Elixir. Experience with Customer Behaviou",
+        "postedAt": 1775680878000
+      },
+      {
+        "title": "Senior Business Development Representative",
+        "url": "https://movableink.com/job-listing?gh_jid=8064119",
+        "company": "Movable Ink",
+        "location": "Movable Ink - NYC ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Strategic Account Representative’s (StrAR) goal is to fill the Sales team’s pipeline with qualified opportunities with our most Strategic prospects. The StrAR role is instrumental in the success and growth of the business and gives individuals ample opportunity to use their personality & creative/strategic thinking abilities to directly influence conversations with our prospects. The StrAR role is designed to provide individuals with hands-on experience in a fast-paced start-up environment where things are constantly changing and evolving. Success in this role will lead to internal opportunities in Sales, Client Experience, Marketing, Partnerships, Strategic Accounts, etc. within 18-24 months. Responsibilities: Develop new relationships through phone, email, and social media communications in order to establish meetings with senior level decision makers in companies across your assigned North America territory Assess the prospect's needs, identify and build upon pain points, and explain Movable Ink solutions then hand off for your Account Director to begin their sales process Work with your Account Director(s) to build and maintain a healthy sales pipeline Take & log organized notes, build out presentation decks, gather contact information & nurture contacts post-opportunity Research accounts and prospects thoroughly, identifying pain points, company-wide initiatives, and director-level objectives in order to formulate an outreach and execution strategy with your Account Director Build mock-ups for prospects that illustrate how Movable Ink can provide additional value beyond what they’re currently doing Utilize our sales database and prospecting tools to manage your pipeline and maintain accurate information about suspects, prospects, and their companies Qualifications: Self-motivation and the desire to work successfully in a fast-paced, highly strategic sales environment Experience with prioritization and organization in a professional environment; both in person and remotely Proven ability to collaborate effectively with colleagues, management, and other departments 2+ years of experience in a marketing or sales development role The base pay range for this position is $60,000/year. This role is also eligible for performance-based incentive compensation which is contingent upon hitting your targets and is not guaranteed. The on-target-earnings range for this position is $90,000/year, in addition to a full range of medical, financial, and/or other benefits. The base pay and incentive compensation package offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1784289483000
+      },
+      {
+        "title": "Senior Data Engineer, AI Systems ",
+        "url": "https://movableink.com/job-listing?gh_jid=7963874",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The AI Systems team owns the core recommendations engine and ML platform that powers billions of AI-driven marketing decisions daily across some of the world's largest consumer brands. As a Senior Data Engineer, you will own the Spark-based data pipelines and data infrastructure at the heart of this system - building, scaling, and optimizing the data layer that feeds our production ML models. You will work alongside ML engineers and scientists in a collaborative environment, contributing data pipelines and products to power our core recommender systems and our DaVinci Personalization product. This is an opportunity to work end-to-end on large-scale data systems that touch millions of customers, on a team working at the intersection of data engineering and machine learning. This role will be reporting to the Director of Engineering (AI/ML). Responsibilities: Build, maintain, and optimize production data pipelines that power AI-driven personalization at scale across content selection, send-time optimization, subject line personalization, and frequency capping Own and scale Spark-based batch pipelines, including cluster configuration, tuning, and performance optimization across GCP Dataproc Build and maintain our ML Data Lake, ensuring data quality, accessibility, and efficient storage Support the data needs of ML Engineers and Scientists for model development, training, and evaluation Identify and resolve performance bottlenecks and scaling limitations in data pipelines and infrastructure Collaborate with distributed systems engineers on the platform's architectural evolution, ensuring data layer continuity throughout Continuously improve data infrastructure for greater scalability and reliability Release features and data products that deliver measurable and tangible business value Qualifications: 5+ years of data engineering experience Deep expertise with Apache Spark, including the PySpark DataFrame API and experience solving challenging scaling problems Experience with large-scale data processing, cluster configuration, optimization, and tuning (we use GCP Dataproc) Strong software development skills in Python (unit testing, git, code review, CI/CD) Experience with data storage formats (we use Parquet, Delta Lake) Experience with event streaming data (we use Kafka) Experience with cloud computing platforms (we use Google Cloud Platform) Experience with advanced query optimization Familiar with Software Development Lifecycle practices, such as continuous integration/continuous delivery and automated deployment (we use Docker, Kubernetes, and GitHub Actions) Ability to collaborate with technical partners - you'll be working closely with ML engineers, scientists, and other teams to determine requirements and make design decisions Enjoys working in a fast-paced, goal-driven environment The base pay range for this position is $144K CAD - 188K CAD/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowle",
+        "postedAt": 1780668943000
+      },
+      {
+        "title": "Senior Data Engineer, AI Systems ",
+        "url": "https://movableink.com/job-listing?gh_jid=8093344",
+        "company": "Movable Ink",
+        "location": "Movable Ink - US ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The AI Systems team owns the core recommendations engine and ML platform that powers billions of AI-driven marketing decisions daily across some of the world's largest consumer brands. As a Senior Data Engineer, you will own the Spark-based data pipelines and data infrastructure at the heart of this system - building, scaling, and optimizing the data layer that feeds our production ML models. You will work alongside ML engineers and scientists in a collaborative environment, contributing data pipelines and products to power our core recommender systems and our DaVinci Personalization product. This is an opportunity to work end-to-end on large-scale data systems that touch millions of customers, on a team working at the intersection of data engineering and machine learning. This role will be reporting to the Director of Engineering (AI/ML). Responsibilities: Build, maintain, and optimize production data pipelines that power AI-driven personalization at scale across content selection, send-time optimization, subject line personalization, and frequency capping Own and scale Spark-based batch pipelines, including cluster configuration, tuning, and performance optimization across GCP Dataproc Build and maintain our ML Data Lake, ensuring data quality, accessibility, and efficient storage Support the data needs of ML Engineers and Scientists for model development, training, and evaluation Identify and resolve performance bottlenecks and scaling limitations in data pipelines and infrastructure Collaborate with distributed systems engineers on the platform's architectural evolution, ensuring data layer continuity throughout Continuously improve data infrastructure for greater scalability and reliability Release features and data products that deliver measurable and tangible business value Qualifications: 5+ years of data engineering experience Deep expertise with Apache Spark, including the PySpark DataFrame API and experience solving challenging scaling problems Experience with large-scale data processing, cluster configuration, optimization, and tuning (we use GCP Dataproc) Strong software development skills in Python (unit testing, git, code review, CI/CD) Experience with data storage formats (we use Parquet, Delta Lake) Experience with event streaming data (we use Kafka) Experience with cloud computing platforms (we use Google Cloud Platform) Experience with advanced query optimization Familiar with Software Development Lifecycle practices, such as continuous integration/continuous delivery and automated deployment (we use Docker, Kubernetes, and GitHub Actions) Ability to collaborate with technical partners - you'll be working closely with ML engineers, scientists, and other teams to determine requirements and make design decisions Enjoys working in a fast-paced, goal-driven environment The base pay range for this position is $165K - $215K USD/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge",
+        "postedAt": 1785865425000
+      },
+      {
+        "title": "Senior Data Engineer, Event Data",
+        "url": "https://movableink.com/job-listing?gh_jid=7776323",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Senior Data Engineer, Event Data will join a newly formed team responsible for building the systems that ingest, process, and serve the massive volume of client and internal event data that powers Movable Ink's platform. This is a ground-floor opportunity to shape the architecture of a critical data domain, working with modern streaming technologies, analytical databases, and Elixir and Python to solve problems at billions-event scale. You will help define how event data flows through the platform, making it faster, more reliable, and highly available for teams and clients across the organization. Responsibilities: Design, build, and maintain event streaming pipelines that ingest data from client systems, internal services, and third-party sources into the data platform Develop and operate analytical databases and data models optimized for high-volume event data queries and low-latency access Write production Elixir and Python services for event processing, transformation, and routing Integrate legacy event pipelines with modern streaming infrastructure, designing migration paths that minimize risk and disruption to downstream consumers Build and maintain monitoring, alerting, and observability tooling for event data systems, ensuring pipeline health, data freshness, and SLA compliance Define and enforce event schemas, data contracts, and quality standards in partnership with producing and consuming teams Collaborate with the data platform, product engineering, and analytics teams to understand data needs and deliver reliable event data products Participate in system design reviews and help establish best practices for the Events Data team Qualifications: 6+ years of professional experience in data engineering or backend/systems engineering, with significant focus on event-driven and streaming data systems Strong proficiency in Elixir and/or Python as a primary programming language for building application connectors, data services and pipeline components Advanced SQL skills for data modeling, query optimization, and analytical workloads Hands-on experience with columnar/OLAP (Online Analytical Processing) databases at production scale Experience with stream processing frameworks and message brokers such as Apache Flink, Kafka, Pulsar, or Kinesis; Flink experience is a strong plus Demonstrated ability to integrate and migrate systems, bridging legacy and modern architectures Proven track record of operationalizing data pipelines, including building monitoring, alerting, SLA dashboards, and runbooks for production systems Experience designing and operating data systems on AWS; GCP experience is a plus Strong collaboration and communication skills, comfortable leading design discussions, writing technical specs, and working across team boundaries Experience with Infrastructure-as-Code (IaC) tools such as Terraform, CloudFormation, or similar Experience with retail events data such as clickstream, purchase events, or product interaction data is a plus Experience with Databricks, Flink and message brokers such as Kafka, Pulsar, or Kinesis is a plus The base pay range for this position is $145k CAD - $185k CAD, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every sing",
+        "postedAt": 1776267716000
+      },
+      {
+        "title": "Senior Engineer, Data Platform",
+        "url": "https://movableink.com/job-listing?gh_jid=7776175",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As a Senior Engineer on the Data Platform team at Movable Ink, you will help design and build the systems that power how data flows through the organization. You will play a key role in developing and operating the unified data platform responsible for ingesting, processing, and exposing large volumes of data that drive Movable Ink’s products. Working closely with teammates across engineering, analytics, and infrastructure, you will build scalable ingestion pipelines and backend services that integrate data from a variety of sources while ensuring reliability, governance, and high availability across the platform. You will help evolve legacy pipelines toward modern data architectures, and help drive the unification of our products and services in how they access data. Your work will directly impact the growth and maturity of Movable Ink’s products and services. Responsibilities: Support the design and delivery of data ingestion pipeline and infrastructure Assist in the successful migration of legacy data lifecycle management to new platform without disrupting existing data consumers Establish and maintain SLIs and SLOs for new ingestion and data platform with dashboards and alerting to track performance Build flexible data storage layer supporting a variety of use cases, e.g., transactional, analytic, and machine learning workloads Implement comprehensive monitoring, observability, and incident response practices for all event data pipelines and services Collaborate with product engineering, analytics, and machine learning teams to define contracts, functional requirements, and standards Design and implement a semantic metadata layer that classifies and labels data assets across both products, enabling consistent data discovery, exposure policies, and identification of cross-product data reuse opportunities Architect and deliver a multi-tenant data model that supports secure data sharing and isolation across clients, with controls designed to meet regulatory and government compliance requirements Qualifications: Deep understanding of data governance principles and data lifecycle management, including data quality, lineage, retention, and access control Strong familiarity with database backend technologies (OLAP vs. OLTP) and when to apply each, with hands-on experience using data warehouse technologies (Databricks, Clickhouse, Redshift, etc) at production scale Strong familiarity with SQL with the ability to write and optimize queries Skill at building complex systems and identifying core primitives and how to apply them to meet changing business needs and future roadmap requirements. Experience designing and operating data systems on a major cloud provider (AWS or GCP) and working in a multi-cloud deployment environment Proficiency with containerization and orchestration technologies, including Docker and Kubernetes Proven ability to integrate systems, connecting legacy platforms with modern architectures through well-designed interfaces and migration strategies Effective communicator who can facilitate system design discussions, document architectural decisions, and work across team boundaries (Nice to have) Familiarity with Elixir for building concurrent, fault-tolerant data services (Nice to have) Experience with data pipeline and streaming technologies such as Airflow, Kafka, Apache Flink, or similar (Nice to have) Hands-on experience with columnar/OLAP databases such as Databricks or ClickHouse Experience designing and operating data systems on AWS; GCP experience is a plus Strong collaboration a",
+        "postedAt": 1775681204000
+      },
+      {
+        "title": "Senior Full Stack Engineer, Designer Team",
+        "url": "https://movableink.com/job-listing?gh_jid=8104549",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Senior Full Stack Engineer role on the Designer Team collaborates closely and effectively with devs on the team, as well as product, design, and cross-team stakeholders to ship and maintain scalable, reliable, and performant full stack solutions amongst complex and critical systems in an exciting and highly dynamic environment. The Designer Team develops and maintains self-service, enterprise-grade, dynamic WYSIWYG content creation at Movable Ink, as well as the high-throughput, real-time rendering pipeline that resolves and displays it. We own a broad, mission-critical, full stack domain spanning the front-end designer experience and the back-end systems across TypeScript, Ruby, Python, Rust, Go, and C++. This is a great opportunity for the right individual who is always eager to step up to a challenge and excited to dive into an impressive system, grow with a fantastic team, and feel the direct impact of their ideas, collaborations, and solutions Responsibilities: Independently deliver the right solutions across the system and stack, from design through rollout Consistently write reusable, adaptable, well-tested code with a command of each framework and language's patterns and idioms, without unnecessary complexity Refactor and simplify existing code appropriately, and proactively reduce toil and technical debt through personal investment and advocacy Build and improve tools and processes that make the team more efficient and drive alignment and consistency Ensure high-quality code and team growth through thorough, empathetic code reviews, resolving differences of opinion, fostering a collaborative culture, and having the courage to ask thoughtful questions and state your point of view Share and document your areas and efforts, pair, and support teammates by looking for opportunities to engage their strengths in your projects Proactively drive communication with stakeholders and teammates, collaborate seamlessly across teams, and contribute to interviewing and assessing candidates Qualifications: 5+ years building and shipping production software as a full stack engineer Proven track record of independently shipping full stack features in a large codebase. Comfortable creating, reading, extending, and refactoring cod, and stewarding it from design through rollout High proficiency in at least two of our core languages (TypeScript, Ruby, Python, Rust, Go, C++) and the ability to ramp on the others, with a passion for detail toward idiomatic usage and best practices and patterns Experience writing reusable, adaptable, thoroughly tested code, with strong awareness of the available libraries and tools The judgment to separate what's needed from what can be scoped out, and to make and clearly communicate decisions, even when navigating ambiguous, imperfect, or open-ended information Ownership and proactive stewardship of what you build. A sharp eye for edge cases and externalities, and the instinct to raise them vocally and reduce toil and technical debt A consistently high bar for implementation, communication, process, and attitude, from modern patterns to both sides of a PR review, or working with stakeholders A collaborative, growth-minded approach: you guide teammates, apply feedback from all levels, and help grow others The base pay range for this position is $$130,000 -182,000/year, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowle",
+        "postedAt": 1786148399000
+      },
+      {
+        "title": "Senior Implementation Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8194455",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto, Ontario, Canada ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As an Implementation Manager you will work with some of the world’s best known brands, enabling them to deliver a highly personalized email and mobile program, using both our AI and personalization products. You will act as a product expert and the owner of projects to launch new clients on both the Studio and Da Vinci platforms. Using your Client and Project Management expertise and technical prowess you will partner with our clients and internal teams to understand their goals, then develop project plans using industry standards and manage them through to completion. Naturally curious with an attention to detail, you’ll navigate issues as they arise and ensure they meet a resolution. Responsibilities: Day to day point person and Project Manager for launching new clients, communicating and collaborating throughout the implementation, and holding regularly scheduled calls with clients and internal teams to meet deadlines Possess an understanding of client's business, data, program goals; implement quick and sophisticated use cases to ensure Movable Ink’s software drives measurable and scalable value Build a strong rapport with new clients immediately; show expertise and earn trust to create a strong relationship. Design custom, technical solutions for your clients, partnering closely with developers, engineers, architects and product owners Perform platform training and evangelizing for our best practices and suggested product implementation. Overcome common objections and questions to quickly move launches forward. Build excitement about their success with the service and do everything necessary to hit their goals/KPIs Configure and thoroughly QA campaigns ahead of launches Qualifications: 4+ years of account, project, or implementation management experience required Hands-on experience with mobile messaging platforms is required, with strong SMS and MMS knowledge being essential; Push experience is also highly valued. Experience with email service providers, cloud-based large data warehousing solutions, data lakes, and ETL processes is strongly preferred. Ability to multitask, prioritize, and manage time efficiently Good communication skills and the ability to synthesize complex topics for multiple audiences Proficiency with the technologies that underpin the modern web (HTML, JavaScript, APIs, etc.) Strong troubleshooting and problem-solving skills Comprehensive knowledge of digital marketing strategies Attention to detail and a strong commitment to quality Strong technical affinity and the ability to quickly learn and use new technologies The base pay range for this position is CAD$80K - $104K and the OTE range is CAD$96K - $125K which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origi",
+        "postedAt": 1789094003000
+      },
+      {
+        "title": "Senior Implementation Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8187287",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Remote - United States",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As an Implementation Manager you will work with some of the world’s best known brands, enabling them to deliver a highly personalized email and mobile program, using both our AI and personalization products. You will act as a product expert and the owner of projects to launch new clients on both the Studio and Da Vinci platforms. Using your Client and Project Management expertise and technical prowess you will partner with our clients and internal teams to understand their goals, then develop project plans using industry standards and manage them through to completion. Naturally curious with an attention to detail, you’ll navigate issues as they arise and ensure they meet a resolution. Responsibilities: Day to day point person and Project Manager for launching new clients, communicating and collaborating throughout the implementation, and holding regularly scheduled calls with clients and internal teams to meet deadlines Possess an understanding of client's business, data, program goals; implement quick and sophisticated use cases to ensure Movable Ink’s software drives measurable and scalable value Build a strong rapport with new clients immediately; show expertise and earn trust to create a strong relationship. Design custom, technical solutions for your clients, partnering closely with developers, engineers, architects and product owners Perform platform training and evangelizing for our best practices and suggested product implementation. Overcome common objections and questions to quickly move launches forward. Build excitement about their success with the service and do everything necessary to hit their goals/KPIs Configure and thoroughly QA campaigns ahead of launches Qualifications: 4+ years of account, project, or implementation management experience required Hands-on experience with mobile messaging platforms is required, with strong SMS and MMS knowledge being essential; Push experience is also highly valued. Experience with email service providers, cloud-based large data warehousing solutions, data lakes, and ETL processes is strongly preferred. Ability to multitask, prioritize, and manage time efficiently Good communication skills and the ability to synthesize complex topics for multiple audiences Proficiency with the technologies that underpin the modern web (HTML, JavaScript, APIs, etc.) Strong troubleshooting and problem-solving skills Comprehensive knowledge of digital marketing strategies Attention to detail and a strong commitment to quality Strong technical affinity and the ability to quickly learn and use new technologies The base pay range for this position is $75K - $115K and the OTE range is $90K - $138K which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sex",
+        "postedAt": 1789093601000
+      },
+      {
+        "title": "Senior Machine Learning Engineer ",
+        "url": "https://movableink.com/job-listing?gh_jid=8103481",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Join a team where AI isn’t a buzzword—it’s the engine of our success. We’re looking for a technical leader to bridge the gap between research and reality, productizing sophisticated models that scale. At Movable Ink, you’ll advance a world-class ML Platform in a fast-paced environment where every release makes a global impact. If you’re ready to shape the intersection of digital marketing and artificial intelligence, this is your next challenge. Responsibilities: Deploy robust, commercial-grade AI products that redefine client expectations. Seamlessly integrate breakthrough innovations into our core AI models suite. Engineer high-performance, scalable ML systems that maintain impeccable reliability under pressure. Elevate our ML Platform with industry-leading standards for monitoring, orchestration, and automated testing. Drive product adoption and client satisfaction by delivering sophisticated AI-driven insights. Ship high-impact AI models that translate directly into tangible business growth. Qualifications: 5+ years of experience in AI/ML development, with a focus on architecting deep learning systems and sophisticated model pipelines Master’s degree or higher in Computer Science, Mathematics, Engineering, or related technical field Proven track record of productizing breakthrough AI research into commercial-grade deep learning models Deep expertise in neural network architectures, including transformer architecture, computer vision, natural language processing, and multimodal learning Experience in model optimization and fine-tuning for high-performance inference at scale Advanced proficiency in PyTorch or TensorFlow, with the ability to implement and adapt state-of-the-art research papers Proficiency in Python along with experience with machine learning libraries and frameworks (e.g. scikit-learn, XGBoost,...) Experience with large-scale data processing frameworks (we use Spark) and cloud computing platforms (we use Google Cloud Platform) is desirable Experience designing and maintaining production ML systems at scale requiring complex workflow orchestration, artifact versioning, online/offline evaluation, performance monitoring, and A/B testing Strong background in statistical modeling and predictive analytics for recommender systems and propensity scoring Strategic understanding of the AI model lifecycle, from discovery and experimentation to production deployment and evaluation Strong technical leadership skills and be able to guide and mentor junior engineers on the team Able to communicate complex technical concepts to non-technical stakeholders and cross-functional teams Work effectively in a fast-paced, deadline-driven environment and handle multiple priorities simultaneously Be detail-oriented and have a strong commitment to delivering high-quality solutions Be eager to continuously learn and stay up-to-date with the latest advancements in AI and related technologies The base pay range for this position is CAD$ 140,000 - 180,000/yearly , which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of",
+        "postedAt": 1786024019000
+      },
+      {
+        "title": "Senior Salesforce Administrator   ",
+        "url": "https://movableink.com/job-listing?gh_jid=8129548",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto, Ontario, Canada ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Senior Salesforce Administrator serves as a primary strategic administrator and functional lead for Movable Ink’s Salesforce environment. This role bridges business needs and technical solutions by leading requirement gathering, business analysis, and backlog grooming for both administrative builds and custom developer projects. Working across internal GTM teams, operational partners, and technical delivery teams, you will facilitate discovery, write granular user stories, coordinate UAT, and drive declarative platform improvements. Responsibilities: Conduct daily support and administration of Salesforce objects, fields, record types, validation rules, process builders, flows, and related enablement tools. Manage user access, roles, profiles, permission sets, sharing rules, and security controls across Salesforce and integrated sales tools. Troubleshoot bugs, field errors, and integration defects within Salesforce, serving as a point of escalation for complex support requests. Perform data maintenance activities including data cleansing, deduplication, field validation, and data imports/exports. Lead requirements gathering workshops to translate complex business demands into technical specifications and detailed user stories for both admin and development team backlogs. Support intake prioritization and drive sprint grooming sessions to align GTM business requirements with technical delivery execution. Design, build, and maintain scalable declarative solutions using core Salesforce capabilities, including advanced Flows and custom objects. Develop test cases, organize User Acceptance Testing (UAT) with business owners, and ensure release readiness across administrative and custom code deployments. Create process documentation, system workflows, and end-user training materials to drive system adoption. Stay up to date with Salesforce seasonal releases, features, and best practices. Qualifications: 5+ years as a Salesforce Administrator in a SaaS or high-growth environment. Active Salesforce Administrator Certification required; Salesforce Advanced Administrator or Salesforce Business Analyst Certification preferred. Proven track record handling daily platform support, user security, and data management while grooming backlogs for technical teams. Deep proficiency with declarative automation (Salesforce Flow), validation logic, security controls, custom reports/dashboards, and GTM tool integrations. Strong understanding of Enterprise, Mid-Market, and SMB SaaS sales cycles, recurring revenue structures, and sales operations workflows. Ability to prioritize competing business demands and manage cross-functional projects in a fast-paced environment. The base pay range for this position is CAD$ 87,000 - CAD$ 113,000 , which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or exp",
+        "postedAt": 1786745405000
+      },
+      {
+        "title": "Software Engineer, Data Platform ",
+        "url": "https://movableink.com/job-listing?gh_jid=8127742",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto (Remote)",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As an Engineer on the Data Platform team at Movable Ink, you will help design and build the systems that power how data flows through the organization. You will play a key role in developing and operating the unified data platform responsible for ingesting, processing, and exposing large volumes of data that drive Movable Ink’s products. Working closely with teammates across engineering, analytics, and infrastructure, you will build scalable ingestion pipelines and backend services that integrate data from a variety of sources while ensuring reliability, governance, and high availability across the platform. You will help evolve legacy pipelines toward modern data architectures, and help drive the unification of our products and services in how they access data. Your work will directly impact the growth and maturity of Movable Ink’s products and services. The role will be reporting to Engineering Manager, Data Platform Responsibilities: Support the design and delivery of data ingestion pipeline and infrastructure Assist in the successful migration of legacy data lifecycle management to new platform without disrupting existing data consumers Establish and maintain SLIs and SLOs for new ingestion and data platform with dashboards and alerting to track performance Build flexible data storage layer supporting a variety of use cases, e.g., transactional, analytic, and machine learning workloads Implement comprehensive monitoring, observability, and incident response practices for all event data pipelines and services Collaborate with product engineering, analytics, and machine learning teams to define contracts, functional requirements, and standards Design and implement a semantic metadata layer that classifies and labels data assets across both products, enabling consistent data discovery, exposure policies, and identification of cross-product data reuse opportunities Architect and deliver a multi-tenant data model that supports secure data sharing and isolation across clients, with controls designed to meet regulatory and government compliance requirements Qualifications: A proven ability to learn new technologies, frameworks, and problem domains A focus on solving big picture problems with a focus on product and the end user Deep understanding of data governance principles and data lifecycle management, including data quality, lineage, retention, and access control Strong familiarity with database backend technologies (OLAP vs. OLTP) and when to apply each, with hands-on experience using data warehouse technologies (Databricks, Clickhouse, Redshift, etc) at production scale Strong familiarity with SQL with the ability to write and optimize queries Skill at building complex systems and identifying core primitives and how to apply them to meet changing business needs and future roadmap requirements. Experience designing and operating data systems on a major cloud provider (AWS or GCP) and working in a multi-cloud deployment environment Proficiency with containerization and orchestration technologies, including Docker and Kubernetes Proven ability to integrate systems, connecting legacy platforms with modern architectures through well-designed interfaces and migration strategies Effective communicator who can facilitate system design discussions, document architectural decisions, and work across team boundaries (Nice to have) Familiarity with Elixir for building concurrent, fault-tolerant data services (Nice to have) Experience with data pipeline and streaming technologies such as Airflow, Kafka, Apache Fl",
+        "postedAt": 1786621820000
+      },
+      {
+        "title": "Solutions Architect",
+        "url": "https://movableink.com/job-listing?gh_jid=8194496",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Remote - United States",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. As a Solutions Architect, you will work with some of the world’s best-known brands, enabling them to deliver AI-powered, highly personalized email and mobile programs. You will act as a universal translator, investigator, and product evangelist focused on establishing clients for long-term success. Using your technical expertise, you will partner with our clients and internal teams to scope, design, and implement custom technical solutions, develop project plans, and manage them through to completion. Naturally curious and determined, you’ll hunt down and resolve technical issues within the client environment, considering the impact on future integrations and the overall technical landscape. Responsibilities: Client Onboarding & Migration: Lead the technical setup and onboarding process for new clients, guiding them to migrate existing email and marketing strategies to our AI/ML-based platform quickly and smoothly. Solution Design & Customization: Collaborate with clients and cross-functional internal teams to scope, design, and implement custom technical solutions, integrations (e.g., Custom Apps, Webhook transforms, CDP/API integrations), and workflows to achieve client objectives. Data Orchestration: Working directly with client and internal teams to parse, manipulate and format data feeds to support near and long-term initiatives. Issue Resolution & Troubleshooting: Identify, troubleshoot, and resolve complex integration issues, evaluating potential impacts across key stakeholders including clients, GTM teams, EPD, and leadership. Training & Workshops: Conduct virtual and in-person engaging training sessions and workshops to empower clients and internal teams with knowledge about our platform. Collaboration : Work closely with Sales, Solution Consultants, Implementation Managers, and other teams to ensure a cohesive and successful client experience Product Expertise & Thought Leadership: Serve as a subject matter expert and go-to resource on Studio, Da Vinci, and applied AI use cases; advise on product roadmap and feature improvements based on client feedback. Qualifications: 3+ years in a technical implementation, solution architect, or technical account management role, preferably in the marketing technology sector 3+ years of consulting experience, influencing marketing strategy with advanced technical solutions across interconnected systems Extensive experience with multiple enterprise email or mobile service providers (e.g., Attentive, Airship, Bird, Sinch, Vibes, Salesforce Marketing Cloud, Oracle Responsys, Adobe Campaign, Adobe Journey Optimizer, Braze, Epsilon, Cordial, Cheetah Digital, Bloomreach, Zeta, Iterable) Ability to identify opportunities to further integrate with clients' existing APIs, web services, and tech stacks Proven track record of managing complex client onboarding projects Technical proficiency in HTML, CSS, JavaScript, and data architectures; familiarity with Python or API/webhook integrations is a plus 2+ years experience with cloud-based large data warehousing solutions, data lakes, and ETL processes Excellent problem-solving and troubleshooting skills High-level understanding of digital marketing strategies/objectives for Movable Ink supported channels (currently Email, Mobile) and the expected outcomes of personalization strategies Ability to explain technical concepts in simple terms to various stakeholders Strong communication and project management skills Strong understanding of AI/ML applications in email and digital marketing, including experience managing AI s",
+        "postedAt": 1789521158000
+      },
+      {
+        "title": "Strategic Account Director",
+        "url": "https://movableink.com/job-listing?gh_jid=7738694",
+        "company": "Movable Ink",
+        "location": "Movable Ink - London ",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. Strategic Account Directors at Movable Ink take a consultative approach to selling digital transformation personalisation solutions to senior executives across many verticals. You will have the opportunity to develop custom and creative enterprise solutions that leverage the power of Movable Ink’s visual experience platform to tackle the challenges faced by Fortune 500 marketing leaders. As a Strategic Account Director you will be responsible for bringing on new business as well as working with existing clients to drive strategy and sophistication in an effort to fully embed Movable Ink technology into the client’s workflow. Strategic Account Directors will receive extensive training on the MEDDICC framework for enterprise solution selling, develop and manage senior executive relationships, and be a part of the fastest-growing personalisation software company in the world. Responsibilities: Penetrate assigned accounts which includes new business, renewal, cross-sell and upsell; build and close a strong pipeline of opportunities Consult on personalised marketing best practices across various marketing channels, leveraging Movable Ink's strategies and playbooks for each channel and each vertical Be proficient in talking about AI to C-suite executives and be able to bring in and manage multiple stakeholders, both internal and external Work collaboratively with Movable Ink’s Client Experience, Partner Sales, and Solutions Consulting teams to ensure successful sales outcomes leading to happy clients Build long-term, strategic plans in collaboration with internal business partners to maximise clients' success with the Movable Ink platform while maximising revenue for Movable Ink; understand C-level initiatives at strategic clients and how Movable Ink's solutions map to those objectives Forecast pipeline accurately, including expected close date, projected deal size, and projected deal probability Drive value through meetings and quarterly business reviews; ~25% travel Minimum 2 days in the office Qualifications: 5+ years of successful experience selling enterprise marketing solutions to CEOs, CMOs, VPs and Directors of Marketing Solid understanding of the digital marketing landscape Experience introducing new products to market Proven track record of closing large and high quality deals Technical aptitude and/or background in technology High performance selling in a specific geographic territory A consultative sales style, strong experience selling solutions and the ability to thrive in a fast-paced environment Experience with strategic deal design Proven ability to sell collaboratively with multiple internal stakeholders and teams Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity emp",
+        "postedAt": 1774010482000
+      },
+      {
+        "title": "Web Manager",
+        "url": "https://movableink.com/job-listing?gh_jid=8141003",
+        "company": "Movable Ink",
+        "location": "Movable Ink - Toronto, Ontario, Canada",
+        "description": "Movable Ink scales content personalization for marketers through data-activated content generation and AI decisioning. The world’s most innovative brands rely on Movable Ink to maximize revenue, simplify workflow and boost marketing agility. Headquartered in New York City with close to 600 employees, Movable Ink serves its global client base with operations throughout North America, Central America, Europe, Australia, and Japan. The Web Manager is a versatile, full-stack web generalist who owns the day-to-day execution and strategic health of Movable Ink’s web properties. You’ll work at the intersection of marketing, design, and development — with real ownership over a global website that millions of people visit. This is an opportunity to build deep expertise across modern web tools, marketing technology, and AI-driven web practices — all while collaborating with world-class marketers at a high-growth SaaS company. Responsibilities: Own and maintain Movable Ink’s web properties, ensuring performance, accuracy, and a best-in-class user experience Build, update, and optimize pages in Webflow, including animations, CMS management, and custom interactions Apply WordPress knowledge to inform cross-platform problem-solving and maintain web flexibility as tooling evolves Implement and manage marketing scripts, tracking tags, and integrations using Marketo Translate design mockups from Figma or Adobe Creative Cloud into pixel-perfect, responsive web experiences Write clean, maintainable HTML, CSS, and JavaScript to extend platform capabilities and solve frontend challenges Support campaign launches with landing page builds, form integrations, and UTM/tag management Collaborate with SEO and content teams on technical SEO tasks, site structure, and emerging AI visibility best practices Qualifications: 3+ years od experience as a generalist web developer with a portfolio spanning multiple platforms or CMS environments Proficiency in HTML, CSS, and JavaScript, with the ability to write and debug code independently Hands-on experience with Webflow, including CMS, animations, and custom development Working knowledge of WordPress, including themes, plugins, and custom layout troubleshooting Strong command of Marketo, including marketing scripts, form embeds, and tag/tracking functionality Design proficiency in Figma and/or Adobe Creative Cloud (Photoshop, Illustrator, or equivalent) Familiarity with Google Analytics 4 (GA4), event tracking, and basic reporting Bonus: experience with OneTrust, Bizzabo, or technical SEO and AI search optimization tools The pay range for this position is CAD $77K–$101K, which can include additional bonus depending on the position ultimately offered, in addition to a full range of medical, financial, and/or other benefits. The base pay offered may vary depending on job-related knowledge, skills, and experience. Studies have shown that women, communities of color, and historically underrepresented people are less likely to apply to jobs unless they meet every single qualification. We are committed to building a diverse and inclusive culture where all Inkers can thrive. If you’re excited about the role but don’t meet all of the abovementioned qualifications, we encourage you to apply. Our differences bring a breadth of knowledge and perspectives that makes us collectively stronger. We welcome and employ people regardless of race, color, gender identity or expression, religion, genetic information, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, ethnicity, family or marital status, physical and mental ability, political affiliation, disability, Veteran status, or other protected characteristics. We are proud to be an equal opportunity employer.",
+        "postedAt": 1791334997000
+      }
+    ]
+  },
+  {
+    "board": {
+      "name": "Canada Life",
+      "careers_url": "https://jobs.canadalife.com",
+      "provider": "successfactors"
+    },
+    "provider": "successfactors",
+    "checked_at": "2026-10-10T22:41:15.949Z",
+    "truncated": false,
+    "truncation_reason": null,
+    "jobs": [
+      {
+        "title": "Financial Services Representative (Bilingual, Fr/Eng)",
+        "url": "https://jobs.canadalife.com/job/Canada-Financial-Services-Representative-%28Bilingual%2C-FrEng%29-ON/1436381633/",
+        "company": "Canada Life",
+        "location": "Canada"
+      },
+      {
+        "title": "Client Service Associate, Insurance and Investments",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Client-Service-Associate%2C-Insurance-and-Investments-MB/1426299933/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Disability Medical Coordinator",
+        "url": "https://jobs.canadalife.com/job/Vancouver-Disability-Medical-Coordinator-Brit/1402603333/",
+        "company": "Canada Life",
+        "location": "Vancouver"
+      },
+      {
+        "title": "Senior Operations Coordinator",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Manitoba-Senior-Operations-Coordinator-MB-R3C-3R8/1428424733/",
+        "company": "Canada Life",
+        "location": "Winnipeg Manitoba"
+      },
+      {
+        "title": "Service Coordinator, GRS Commission Team",
+        "url": "https://jobs.canadalife.com/job/London-Service-Coordinator%2C-GRS-Commission-Team-ON/1446104733/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Quality Program Specialist",
+        "url": "https://jobs.canadalife.com/job/Canada-Quality-Program-Specialist-ON/1446238633/",
+        "company": "Canada Life",
+        "location": "Canada"
+      },
+      {
+        "title": "Client Relationship Manager",
+        "url": "https://jobs.canadalife.com/job/Vancouver-Client-Relationship-Manager-Brit/1446096833/",
+        "company": "Canada Life",
+        "location": "Vancouver"
+      },
+      {
+        "title": "Dev Ops Engineer (Student Position)",
+        "url": "https://jobs.canadalife.com/job/Toronto-Dev-Ops-Engineer-%28Student-Position%29-ON/1446219533/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Bilingual (Fr/En) AML Specialist",
+        "url": "https://jobs.canadalife.com/job/London-Bilingual-%28FrEn%29-AML-Specialist-ON/1446237933/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Director Strategic Initiatives & Innovation (18 month contract) | Great West",
+        "url": "https://jobs.canadalife.com/job/Toronto-Director-Strategic-Initiatives-&-Innovation-%2818-month-contract%29-Great-West-ON/1446244333/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Advisor Support Associate",
+        "url": "https://jobs.canadalife.com/job/Calgary-Advisor-Support-Associate-AB/1445809733/",
+        "company": "Canada Life",
+        "location": "Calgary"
+      },
+      {
+        "title": "Corporate Accountant | Great West",
+        "url": "https://jobs.canadalife.com/job/London-Corporate-Accountant-Great-West-ON/1445814233/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Bilingual Advisor Support Associate",
+        "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Advisor-Support-Associate-Queb/1445809433/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "Rehabilitation Consultant",
+        "url": "https://jobs.canadalife.com/job/Hamilton-Rehabilitation-Consultant-ON/1445795633/",
+        "company": "Canada Life",
+        "location": "Hamilton"
+      },
+      {
+        "title": "Senior Compensation Consultant | Great West",
+        "url": "https://jobs.canadalife.com/job/London-Senior-Compensation-Consultant-Great-West-ON/1433463633/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Account Executive, National Accounts",
+        "url": "https://jobs.canadalife.com/job/Ottawa-Account-Executive%2C-National-Accounts-ON/1403974233/",
+        "company": "Canada Life",
+        "location": "Ottawa"
+      },
+      {
+        "title": "Bilingual Client Service Processor",
+        "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Client-Service-Processor-Queb/1445231533/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "Client Service Processor, temporary 12-month contract",
+        "url": "https://jobs.canadalife.com/job/London-Client-Service-Processor%2C-temporary-12-month-contract-ON/1445230733/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Customer Processing Representative",
+        "url": "https://jobs.canadalife.com/job/London-Customer-Processing-Representative-ON/1445270033/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Sales Support Associate",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Sales-Support-Associate-MB/1445409333/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Software Developer (Student Position)",
+        "url": "https://jobs.canadalife.com/job/London-Software-Developer-%28Student-Position%29-ON/1445366633/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Distribution Digital Support Specialist",
+        "url": "https://jobs.canadalife.com/job/London-Distribution-Digital-Support-Specialist-ON/1445391333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Dev Ops Engineer (Student Position)",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Dev-Ops-Engineer-%28Student-Position%29-MB/1445322133/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Sr Service Specialist",
+        "url": "https://jobs.canadalife.com/job/Toronto-Ontario-Sr-Service-Specialist-ON-M5G-1R8/1445204833/",
+        "company": "Canada Life",
+        "location": "Toronto Ontario"
+      },
+      {
+        "title": "Sourcing Manager",
+        "url": "https://jobs.canadalife.com/job/Toronto-Sourcing-Manager-ON/1423146533/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "DAM Engineering Specialist",
+        "url": "https://jobs.canadalife.com/job/London-DAM-Engineering-Specialist-ON/1423524233/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Assistant Vice-President, Corporate Properties & Workplace Services",
+        "url": "https://jobs.canadalife.com/job/London-Assistant-Vice-President%2C-Corporate-Properties-&-Workplace-Services-ON/1444967633/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Marketing Coordinator - 6 Month Contract",
+        "url": "https://jobs.canadalife.com/job/Toronto-Marketing-Coordinator-6-Month-Contract-ON/1444937233/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Service Support Associate",
+        "url": "https://jobs.canadalife.com/job/Vancouver-Service-Support-Associate-Brit/1444951933/",
+        "company": "Canada Life",
+        "location": "Vancouver"
+      },
+      {
+        "title": "Client Relationship Executive",
+        "url": "https://jobs.canadalife.com/job/London-Client-Relationship-Executive-ON/1444939133/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Senior Operations Associate, temporary 6-month contract",
+        "url": "https://jobs.canadalife.com/job/London-Senior-Operations-Associate%2C-temporary-6-month-contract-ON/1444860333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "IT Business Systems Analyst",
+        "url": "https://jobs.canadalife.com/job/London-IT-Business-Systems-Analyst-ON/1444857133/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Advisor Services Associate",
+        "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Advisor-Services-Associate-ON-L4W-0E4/1444844933/",
+        "company": "Canada Life",
+        "location": "Mississauga Ontario"
+      },
+      {
+        "title": "Customer Data Technician, temporary 4-month contract",
+        "url": "https://jobs.canadalife.com/job/Kitchener-Ontario-Customer-Data-Technician%2C-temporary-4-month-contract-ON-N2P-2G5/1444837233/",
+        "company": "Canada Life",
+        "location": "Kitchener Ontario"
+      },
+      {
+        "title": "Software Developer (Student Position)",
+        "url": "https://jobs.canadalife.com/job/London-Software-Developer-%28Student-Position%29-ON/1444472533/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Director, Fraud Management",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Fraud-Management-ON/1444490333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Disability Case Manager",
+        "url": "https://jobs.canadalife.com/job/London-Disability-Case-Manager-ON/1444508333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Senior Disaster Recovery Analyst",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Senior-Disaster-Recovery-Analyst-MB/1444521133/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Education & Engagement Consultant",
+        "url": "https://jobs.canadalife.com/job/London-Education-&-Engagement-Consultant-ON/1444440533/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Bilingual Data Integrity Specialist, temporary 6-month contract",
+        "url": "https://jobs.canadalife.com/job/London-Bilingual-Data-Integrity-Specialist%2C-temporary-6-month-contract-ON/1444504633/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Business Systems Specialist (Automation & AI Enablement)",
+        "url": "https://jobs.canadalife.com/job/London-Business-Systems-Specialist-%28Automation-&-AI-Enablement%29-ON/1444486333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Solutions Architect (Individual Wealth - Application Delivery)",
+        "url": "https://jobs.canadalife.com/job/Toronto-Ontario-Solutions-Architect-%28Individual-Wealth-Application-Delivery%29-ON-M5T-3M3/1444505433/",
+        "company": "Canada Life",
+        "location": "Toronto Ontario"
+      },
+      {
+        "title": "Collaboration & AI DevOps Engineering Specialist (Microsoft 365 & CoPilot)",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Collaboration-&-AI-DevOps-Engineering-Specialist-%28Microsoft-365-&-CoPilot%29-MB/1430590633/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Associate Strategic Implementation Manager (24 Months Fixed Term)",
+        "url": "https://jobs.canadalife.com/job/London-Associate-Strategic-Implementation-Manager-%2824-Months-Fixed-Term%29-ON/1424423933/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Team Manager, Disability Intervention Services",
+        "url": "https://jobs.canadalife.com/job/Langley-Team-Manager%2C-Disability-Intervention-Services-Brit/1432077533/",
+        "company": "Canada Life",
+        "location": "Langley"
+      },
+      {
+        "title": "Disability Case Manager",
+        "url": "https://jobs.canadalife.com/job/Halifax-Disability-Case-Manager-Nova/1433592433/",
+        "company": "Canada Life",
+        "location": "Halifax"
+      },
+      {
+        "title": "Disability Claims Administrator",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Claims-Administrator-MB/1410008033/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Director, Communications",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Communications-ON/1443958833/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Director, Communications",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Communications-ON/1443956433/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Bilingual (Fr/En) Human Resources Manager",
+        "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Human-Resources-Manager-Queb/1443990633/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "AVP & Senior Counsel, Litigation",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-AVP-&-Senior-Counsel%2C-Litigation-MB/1433173133/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Litigation Assistant",
+        "url": "https://jobs.canadalife.com/job/London-Litigation-Assistant-ON/1443437833/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Senior Analyst, Technology Risk and Controls",
+        "url": "https://jobs.canadalife.com/job/Toronto-Senior-Analyst%2C-Technology-Risk-and-Controls-ON/1443495333/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Assistant Vice President & CIO, IPC Wealth Dealer Managed Solutions",
+        "url": "https://jobs.canadalife.com/job/London-Assistant-Vice-President-&-CIO%2C-IPC-Wealth-Dealer-Managed-Solutions-ON/1443308233/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Senior Analyst, Data Governance",
+        "url": "https://jobs.canadalife.com/job/London-Senior-Analyst%2C-Data-Governance-ON/1392538733/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Director, Enterprise Data Enablement",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Enterprise-Data-Enablement-ON/1392539833/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Senior Compensation Consultant",
+        "url": "https://jobs.canadalife.com/job/London-Senior-Compensation-Consultant-ON/1432072533/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Microsoft Teams Administrator",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Microsoft-Teams-Administrator-MB/1407143333/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Executive Assistant",
+        "url": "https://jobs.canadalife.com/job/Toronto-Executive-Assistant-ON/1442495833/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Solutions Architect - Wealth Management",
+        "url": "https://jobs.canadalife.com/job/Toronto-Solutions-Architect-Wealth-Management-ON/1442550433/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Technical Delivery Lead",
+        "url": "https://jobs.canadalife.com/job/Toronto-Technical-Delivery-Lead-ON/1442556633/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Senior Technical Lead",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Senior-Technical-Lead-MB/1442557033/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Client Relationship Executive",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Client-Relationship-Executive-MB/1442553833/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Wealth Advisor",
+        "url": "https://jobs.canadalife.com/job/Calgary-Wealth-Advisor-AB/1442522633/",
+        "company": "Canada Life",
+        "location": "Calgary"
+      },
+      {
+        "title": "Director, Banking Operations",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Banking-Operations-ON/1442540833/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Principal Engineer (Director) Cloud",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Principal-Engineer-%28Director%29-Cloud-MB/1442553533/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Scrum Master",
+        "url": "https://jobs.canadalife.com/job/Toronto-Scrum-Master-ON/1442558633/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Senior IT Business Systems Analyst",
+        "url": "https://jobs.canadalife.com/job/Toronto-Senior-IT-Business-Systems-Analyst-ON/1442567033/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Associate Audit Manager",
+        "url": "https://jobs.canadalife.com/job/Toronto-Associate-Audit-Manager-ON/1442554733/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Infrastructure Specialist, Database Analyst",
+        "url": "https://jobs.canadalife.com/job/London-Infrastructure-Specialist%2C-Database-Analyst-ON/1442506633/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Advisor Support Associate",
+        "url": "https://jobs.canadalife.com/job/Mississauga-Ontario-Advisor-Support-Associate-ON-L4W-0E4/1442522233/",
+        "company": "Canada Life",
+        "location": "Mississauga Ontario"
+      },
+      {
+        "title": "Senior Business Analyst (12-month contract)",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Senior-Business-Analyst-%2812-month-contract%29-MB/1442080433/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Rehabilitation Consultant (Bilingual)",
+        "url": "https://jobs.canadalife.com/job/Montreal-Rehabilitation-Consultant-%28Bilingual%29-Queb/1442030933/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "Disability Case Manager",
+        "url": "https://jobs.canadalife.com/job/Toronto-Disability-Case-Manager-ON/1410025833/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Senior Counsel, Litigation",
+        "url": "https://jobs.canadalife.com/job/Toronto-Senior-Counsel%2C-Litigation-ON/1441563533/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Executive Assistant | Great West",
+        "url": "https://jobs.canadalife.com/job/Toronto-Executive-Assistant-Great-West-ON/1441044333/",
+        "company": "Canada Life",
+        "location": "Toronto"
+      },
+      {
+        "title": "Client Service Associate, Wealth Management - St. Catharines",
+        "url": "https://jobs.canadalife.com/job/St_-Catharines-Ontario-Client-Service-Associate%2C-Wealth-Management-St_-Catharines-ON-L2N-1J7/1383815633/",
+        "company": "Canada Life",
+        "location": "St Catharines Ontario"
+      },
+      {
+        "title": "Account Executive, Group Benefits",
+        "url": "https://jobs.canadalife.com/job/Calgary-Account-Executive%2C-Group-Benefits-AB/1440664033/",
+        "company": "Canada Life",
+        "location": "Calgary"
+      },
+      {
+        "title": "Director, Corporate Financial Reporting - ICOFR | Great West",
+        "url": "https://jobs.canadalife.com/job/London-Director%2C-Corporate-Financial-Reporting-ICOFR-Great-West-ON/1440695533/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Sales Representatives - Future Opportunity",
+        "url": "https://jobs.canadalife.com/job/Canada-Sales-Representatives-Future-Opportunity-ON/1417940633/",
+        "company": "Canada Life",
+        "location": "Canada"
+      },
+      {
+        "title": "Client Experience Specialist - Future Opportunity",
+        "url": "https://jobs.canadalife.com/job/Canada-Client-Experience-Specialist-Future-Opportunity-ON/1417940133/",
+        "company": "Canada Life",
+        "location": "Canada"
+      },
+      {
+        "title": "Disability Case Manager",
+        "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1397431133/",
+        "company": "Canada Life",
+        "location": "Winnipeg"
+      },
+      {
+        "title": "Administrative Assistant",
+        "url": "https://jobs.canadalife.com/job/Montreal-Administrative-Assistant-Queb/1424841733/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "Manager, Corporate Financial Reporting | Great West",
+        "url": "https://jobs.canadalife.com/job/London-Manager%2C-Corporate-Financial-Reporting-Great-West-ON/1438174333/",
+        "company": "Canada Life",
+        "location": "London"
+      },
+      {
+        "title": "Bilingual (Fr/En) Legal Counsel, Litigation",
+        "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Legal-Counsel%2C-Litigation-Queb/1437743633/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      },
+      {
+        "title": "Bilingual (Fr/En) Counsel, Workplace Benefits and Retirement",
+        "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Counsel%2C-Workplace-Benefits-and-Retirement-Queb/1437748033/",
+        "company": "Canada Life",
+        "location": "Montreal"
+      }
+    ]
+  },
+  {
+    "board": {
+      "name": "Job Bank Canada additional office roles",
+      "careers_url": "https://www.jobbank.gc.ca/jobsearch/",
+      "provider": "jobbankca",
+      "jobbankca": {
+        "keywords": [
+          "office assistant",
+          "data entry",
+          "purchasing assistant",
+          "underwriting assistant",
+          "project assistant",
+          "editorial assistant",
+          "document control",
+          "claims assistant"
+        ]
+      },
+      "max_pages": 2
+    },
+    "provider": "jobbankca",
+    "checked_at": "2026-10-10T22:42:04.406Z",
+    "truncated": false,
+    "truncation_reason": null,
+    "jobs": [
+      {
+        "title": "administrative assistant - office",
+        "company": "LCA Chartered Accountant",
+        "location": "Markham (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50469834",
+        "postedAt": 1791639840000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "Saskatchewan Health Authority",
+        "location": "Saskatoon (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468379",
+        "postedAt": 1791622800000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Saskatchewan Health Authority",
+        "location": "Saskatoon (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468442",
+        "postedAt": 1791622800000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "Saskatchewan Health Authority",
+        "location": "Swift Current (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468235",
+        "postedAt": 1791622800000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Hopewell Clinic",
+        "location": "York (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468044",
+        "postedAt": 1791622800000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Saskatchewan Health Authority",
+        "location": "Watrous (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468392",
+        "postedAt": 1791622800000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Adaku Ifebuzor Professional Corporation",
+        "location": "Fort Macleod (AB)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50466617",
+        "postedAt": 1791588540000
+      },
+      {
+        "title": "office assistant",
+        "company": "Rangeland Meats Ltd.",
+        "location": "Heffley Creek (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50463923",
+        "postedAt": 1791558000000
+      },
+      {
+        "title": "office administrative assistant",
+        "company": "Canada Starlight Education Group Corporation",
+        "location": "Burnaby (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50463843",
+        "postedAt": 1791554880000
+      },
+      {
+        "title": "office assistant",
+        "company": "Shelter Canadian Properties Limited",
+        "location": "Calgary (AB)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50463341",
+        "postedAt": 1791550800000
+      },
+      {
+        "title": "office assistant",
+        "company": "Infinite Road Marking (II)",
+        "location": "Abbotsford (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462933",
+        "postedAt": 1791547200000
+      },
+      {
+        "title": "office assistant",
+        "company": "The Vitamin Shop",
+        "location": "Victoria (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462442",
+        "postedAt": 1791543600000
+      },
+      {
+        "title": "office administrative assistant",
+        "company": "Northshore Sports and Auto Inc.",
+        "location": "Sault Ste. Marie (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462344",
+        "postedAt": 1791542400000
+      },
+      {
+        "title": "office assistant",
+        "company": "CORNER EDGE PRODUCTS LTD",
+        "location": "Scarborough (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462324",
+        "postedAt": 1791541800000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "RCMP Saskatchewan Headquarters (F Division)",
+        "location": "Battleford (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462012",
+        "postedAt": 1791540000000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "MARCHE VIGNEAULT LTEE",
+        "location": "Havre-Saint-Pierre (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461407",
+        "postedAt": 1791536400000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Saskatchewan Health Authority",
+        "location": "Regina (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461824",
+        "postedAt": 1791536400000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "Saskatchewan Health Authority",
+        "location": "Gull Lake (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461826",
+        "postedAt": 1791536400000
+      },
+      {
+        "title": "office assistant",
+        "company": "Oliver Jewellery",
+        "location": "Markham (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461454",
+        "postedAt": 1791536400000
+      },
+      {
+        "title": "office administrative assistant",
+        "company": "Garthside Ltd",
+        "location": "Penetanguishene (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461338",
+        "postedAt": 1791535200000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "CENTRE DE SERVICES SCOLAIRE DES PHARES",
+        "location": "Rimouski (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460866",
+        "postedAt": 1791532800000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "Northway Health",
+        "location": "Winnipeg (MB)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460868",
+        "postedAt": 1791532800000
+      },
+      {
+        "title": "office administrative assistant",
+        "company": "Riverview Automobile Ltd",
+        "location": "Chatham-Kent (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460379",
+        "postedAt": 1791529200000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "Centre d?emploi agricole de l?Estrie",
+        "location": "Saint-Camille (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50459842",
+        "postedAt": 1791525600000
+      },
+      {
+        "title": "office assistant",
+        "company": "Chin Tai Ginseng Co. Ltd.",
+        "location": "Scotland (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50459754",
+        "postedAt": 1791525600000
+      },
+      {
+        "title": "administrative assistant - office",
+        "company": "Moonfleet Group of Companies",
+        "location": "Harriston (ON)  Mapleton (ON)  Moorefield (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50465479",
+        "postedAt": 1791489600000
+      },
+      {
+        "title": "medical office assistant",
+        "company": "The Linden Medical Centre",
+        "location": "Saskatoon (SK)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50458269",
+        "postedAt": 1791489600000
+      },
+      {
+        "title": "assistant project manager",
+        "company": "EBC Inc.",
+        "location": "Fernie (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50465278",
+        "postedAt": 1791576000000
+      },
+      {
+        "title": "executive assistant",
+        "company": "GROUPE CONSEIL UDA INC.",
+        "location": "Québec (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50461013",
+        "postedAt": 1791532800000
+      },
+      {
+        "title": "executive assistant",
+        "company": "GROUPE CONSEIL UDA INC.",
+        "location": "Saint-Charles-sur-Richelieu (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460935",
+        "postedAt": 1791532800000
+      },
+      {
+        "title": "assistant project manager",
+        "company": "EBC Inc.",
+        "location": "Fernie (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50465341",
+        "postedAt": 1791489600000
+      },
+      {
+        "title": "bookkeeping supervisor",
+        "company": "Western Pacific Transport Ltd.",
+        "location": "Delta (BC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50468548",
+        "postedAt": 1791624420000
+      },
+      {
+        "title": "accounts payable analyst",
+        "company": "D. Crupi & Sons Ltd.",
+        "location": "Scarborough (ON)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462595",
+        "postedAt": 1791543600000
+      },
+      {
+        "title": "billing coordinator",
+        "company": "NB Benny's Contracting Ltd.",
+        "location": "Edmonton (AB)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462494",
+        "postedAt": 1791543600000
+      },
+      {
+        "title": "accounts payable analyst",
+        "company": "Fed Finance",
+        "location": "Montréal (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460560",
+        "postedAt": 1791529200000
+      },
+      {
+        "title": "assistant accountant",
+        "company": "FROMAGERIE L'ANCETRE INC.",
+        "location": "Bécancour (QC)",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50459839",
+        "postedAt": 1791525600000
+      }
+    ]
+  }
+]

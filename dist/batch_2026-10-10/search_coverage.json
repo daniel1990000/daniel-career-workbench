@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-10",
+  "configured_feed_endpoints": 115,
+  "captured_catalog_items": 24511,
+  "distinct_captured_urls": 24270,
+  "title_location_candidates": 350,
+  "candidates_after_ats_alias_dedup": 333,
+  "possible_prior_repost": 1,
+  "new_candidates_excluding_possible_repost": 332,
+  "retrieval_attempts": 322,
+  "retrieved_responses": 314,
+  "manual_log_rows": 197,
+  "new_cohort_records": 42,
+  "tailored_pairs": 29,
+  "pdf_files": 58,
+  "applications_submitted": 0,
+  "limits": [
+    "Catalog items are not all new vacancies or eligible matches.",
+    "CIBC, TD and Manulife expansion feeds were capped at 500 items; AECOM main feed capped at 5,000.",
+    "One main source returned 404; UofT feed returned no items and was supplemented by manual search.",
+    "Eight advert requests failed; some Job Bank partner excerpts were incomplete. Failed/incomplete reads remain held.",
+    "Final application forms and work authorization were not tested.",
+    "Prepared documents include conditional transfers; read each gap before sending.",
+    "TEER/NOC and CEC eligibility unconfirmed; titles alone do not settle them.",
+    "Hundreds of suitable document pairs were not achieved."
+  ]
+}

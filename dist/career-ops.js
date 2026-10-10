@@ -7,13 +7,13 @@
   let tab = 'leads';
   if (!data) { $('scan-date').textContent='Scan results could not load. Return to the career dashboard and try again.'; return; }
   $('scan-date').textContent = 'Last checked '+date(data.meta.checked_at)+' Toronto time. Manual refresh.';
-  $('ops-stats').innerHTML = [[data.meta.postings,'Postings scanned',data.meta.boards+' employer boards'],[data.leads.filter(r=>r.review_status).length,'Triaged candidates','Decisions appear on each card'],[data.meta.conclusive,'Clear API results',data.meta.uncertain+' inconclusive checks'],[data.duplicates.length,'Duplicate groups','Records and history preserved']].map(([n,title,note])=>`<div class="stat ops-stats-card"><span>${esc(title)}</span><strong>${n}</strong><small>${esc(note)}</small></div>`).join('');
+  $('ops-stats').innerHTML = [[data.meta.postings,'Postings scanned',data.meta.boards+' source feeds'],[data.leads.filter(r=>r.review_status).length,'Triaged candidates','Decisions appear on each card'],[data.meta.conclusive,'Clear API results',data.meta.uncertain+' inconclusive checks'],[data.duplicates.length,'Duplicate groups','Records and history preserved']].map(([n,title,note])=>`<div class="stat ops-stats-card"><span>${esc(title)}</span><strong>${n}</strong><small>${esc(note)}</small></div>`).join('');
   const labels = {active:'API returns posting',expired:'Removed / inactive',uncertain:'Inconclusive'};
   const descriptions = {
     leads:['Discovery candidates','These postings passed title/location filters. Completed screening decisions are shown on their cards. Untriaged candidates still need full review; this is not the application shortlist. No automatic fit score or TEER classification is assigned.'],
     checks:['Vacancy checks','Read-only employer API checks. Inconclusive results retain the earlier audit. An API response does not prove that the final application form accepts submissions.'],
     duplicates:['Duplicate records','Career Ops identified a shared posting URL or job-board ID. Check the existing application before applying again. Both records and their documents remain available.'],
-    boards:['Source coverage','77 configured sources across Greenhouse, Lever, Ashby, BambooHR, iCIMS, SmartRecruiters, Workday, SuccessFactors and Job Bank. Supplemented by CharityVillage and manual employer searches. Zero results and capped sources are coverage gaps, not proof of no vacancies.']
+    boards:['Source coverage',`${data.meta.boards} captured source feeds across Greenhouse, Lever, Ashby, BambooHR, iCIMS, SmartRecruiters, Workday, SuccessFactors and Job Bank. Supplemented by manual employer searches. Zero results and capped sources are coverage gaps, not proof of no vacancies. Different feeds may belong to the same employer.`]
   };
   const link = (url,text) => safe(url) ? `<a href="${esc(safe(url))}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>` : '';
   const recordLink = r => r.page === 'pr' ? '<a href="pr.html">Find on PR routes</a>' : `<a href="index.html?view=availability&amp;job=${encodeURIComponent(r.uid)}">Open existing record ${esc(r.id || '')}</a>`;
