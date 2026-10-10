@@ -39,7 +39,7 @@ coverage=dict(date='2026-10-10',configured_feed_endpoints=len(boards),captured_c
 (BATCH/'search_coverage.json').write_text(json.dumps(coverage,indent=2))
 # Refresh the discovery UI with the larger capture, preserving original API check
 # identities, overrides and application outcomes. Raw discovery records stay raw.
-report=json.load(open(DIST/'career-ops-report.json'));report['leads']=leads;report['boards']=boards
+report=json.load(open(DIST/'career-ops-report.json'));report['leads']=leads;report['boards']=[{k:v for k,v in b.items()if k!='jobs'}for b in boards]
 report['meta'].update(boards=len(boards),postings=coverage['captured_catalog_items'],leads=len(leads),board_errors=sum(bool(b.get('error'))for b in boards),scan_source='Fresh provider captures plus full-ad review; 10 October expanded sweep')
 (DIST/'career-ops-report.json').write_text(json.dumps(report,ensure_ascii=False));writejs(DIST/'career-ops-data.js','CAREER_OPS_DATA',report)
 theme='<style>body{font:16px/1.6 system-ui;max-width:1280px;margin:2rem auto;padding:0 1rem;color:#213c34;background:#f6f8f4}h1{font:38px Georgia;line-height:1.15}h2{font-size:23px}a{color:#24505c}table{border-collapse:collapse;width:100%;background:white}th,td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #d9dfd8}th{background:#e8eeea}small{display:block;color:#58625e}input{padding:10px;width:min(95%,650px);font:inherit}.wrap{overflow:auto}.card{background:white;padding:1rem;border:1px solid #d9dfd8;margin:1rem 0}.tag{font-weight:700}.source{overflow-wrap:anywhere}details{margin:1rem 0}</style>'
