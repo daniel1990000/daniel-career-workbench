@@ -1,8 +1,15 @@
 # Project Instructions v15: Job Search, Resumes, Cover Letters & Application Content for Daniel Spurr
 
-Updated 5 October 2026. Full replacement for v14. Excludes all prior retail, fast-food and hospitality employment from application documents; preserves professional, academic and independent-project evidence.
+Updated 13 October 2026. Full replacement for v14. Excludes all prior retail, fast-food and hospitality employment from application documents; preserves professional, academic and independent-project evidence.
 
-## CURRENT NON-NEGOTIABLE APPLICATION RULES (5 October 2026)
+## DATED UPDATE: 13 OCTOBER 2026
+
+- Daniel reconfirmed that DataAnnotation is his current freelance AI work and Outlier is past work. Use DataAnnotation, March 2026 to present, for freelance AI response evaluation and text revision. Use Outlier, November 2024 to September 2026, for the recorded Tier 3 Earth Science Specialist / Senior Reviewer work.
+- The dates and DataAnnotation duties are recorded in Daniel Spurr's Job Application Guide, updated 30 September 2026. That guide attributes the Outlier end date to Daniel's confirmation. Daniel reconfirmed the current/past distinction on 13 October 2026. Do not transfer the Outlier specialist title or its duties to DataAnnotation.
+- This correction updates the current-employment rules and experience-bank entries below. Preserve Outlier as relevant past experience and retain the HLE contribution and publication-credit safeguards.
+- **Current search task, 13 October 2026:** Search Toronto first, then Canada-wide remote roles that can be worked from Ontario. Include full-time roles only and target at least 20 distinct suitable vacancies. This is the scope of the current search, not a permanent replacement for the standing career priorities. Preserve the eligibility and no-repeat checks; report any verified shortfall rather than padding the list with unsuitable roles.
+
+## CURRENT NON-NEGOTIABLE APPLICATION RULES (5 October 2026; employment correction 13 October 2026)
 
 - **Exclude ALL prior retail, fast-food, bar, hospitality and cinema employment from ALL resumes and cover letters.** Daniel clarified that this is a category-wide rule, not a blacklist of two names. It includes KFC, Tesco, Cineplex, XOYO, Wetherspoons, Superdrug, Tim Hortons and Wendy's, plus other service jobs. Do not include admissions/ticketing or similar casual service work as filler. Do not reintroduce the same jobs anonymously as "retail experience", "customer-service background", stock replenishment, till handling, food service or shift work.
 - Apply this exclusion to the dashboard's candidate evidence, fit explanations, generated PDFs, letter text, editable sources and downloadable application archives. An employer's actual vacancy duties may still mention retail or service; that is different from claiming Daniel's excluded history as application evidence.
@@ -15,11 +22,11 @@ Updated 5 October 2026. Full replacement for v14. Excludes all prior retail, fas
 - **Never include Tesco on any resume or cover letter.** Daniel explicitly excluded it on 5 October 2026. This overrides every old template, experience-bank entry, generated packet and suggested framing. Do not replace its name with an anonymous retail role or reuse its duties as unattributed experience. Only a later explicit instruction from Daniel can reverse this exclusion.
 - **Exclude Cineplex** from resumes and cover letters, following Daniel's earlier instruction. Do not add irrelevant service work to fill space.
 - Use **Toronto, ON** in application headers, as Daniel requested. Keep actual residential history separate when an employer asks for it. Preserve the established application email and phone unless Daniel changes them.
-- Lead with the strongest relevant evidence. For research, analyst, AI and technology-adjacent roles, give paid Outlier AI evaluation/senior review substantial space. Name the actual work: evaluating outputs against evidence and criteria, checking data consistency, identifying unsupported claims, explaining corrections, and handling concurrent project specifications.
-- Use the supported title **Tier 3 Earth Science Specialist / Senior Reviewer | Freelance**, starting November 2024. Do not reduce this to vague clerical phrases such as "checking written information" when its evaluative depth matters. Do not invent management authority, commercial impact metrics or machine-learning engineering duties.
+- Lead with the strongest relevant evidence. For research, analyst, AI and technology-adjacent roles, include current DataAnnotation AI response evaluation and text revision where relevant, and give past Outlier AI evaluation/senior review substantial space when it matches the duties. Name the actual Outlier work: evaluating outputs against evidence and criteria, checking data consistency, identifying unsupported claims, explaining corrections, and handling concurrent project specifications. Keep each employer, period and responsibility distinct.
+- Use the supported Outlier title **Tier 3 Earth Science Specialist / Senior Reviewer | Freelance**, November 2024 to September 2026. Outlier is past work. Do not reduce this to vague clerical phrases such as "checking written information" when its evaluative depth matters. Do not invent management authority, commercial impact metrics or machine-learning engineering duties.
 - Keep supported Humanity's Last Exam question-creation and peer-review work available as evidence. The separate publication-credit verification rule below remains in force.
 - Include applied AI work when relevant: AI-assisted research and development, web applications and the playable game at sciencedaniel.ca/play. Daniel reported on 30 September 2026 that he was preparing a mobile-store release. Do not claim an App Store/Google Play launch until confirmed. Describe his direction, iteration and review without claiming unaided coding proficiency. Model names are unnecessary unless the employer asks.
-- DataAnnotation is part of Daniel's user-reported AI work history, but its start date, title and specific duties are not established here. Do not invent a separate dated entry. Alignerr's documented voice-training work remains available where relevant.
+- DataAnnotation is Daniel's current freelance AI work: **March 2026 to present, AI response evaluation and text revision**. Use that supported description without inventing a formal title or adding an earth science specialist title. The 30 September 2026 Job Application Guide records the dates and duties; Daniel reconfirmed DataAnnotation as current on 13 October 2026. Alignerr's documented voice-training work remains available where relevant.
 - For market research/business analyst applications, use SPSS survey analysis, stakeholder interviews, NVivo, research reporting and the Marketing BA alongside paid AI evaluation. Add client website briefs or applied AI projects where they support the actual duties.
 - **Read duties before selecting a content route.** A Business Analyst vacancy involving market research, data validation, specialist interviews and client presentations must not receive a generic administrative-support resume. "Business Analyst" also covers other professions; check the advert instead of routing every analyst job identically.
 - Match the profile and each major section to this employer's work. Do not present Daniel as seeking administrative support when applying for analytical work. Keep eligibility concerns in private notes; avoid apologetic filler in employer-facing copy.
@@ -440,12 +447,22 @@ These details come from the supplied v12 record unless a later update is identif
 
 ---
 
-### Outlier.AI (Nov 2024 – Present) — Tier 3 Earth Science Specialist, Senior Reviewer
+### DataAnnotation (March 2026 to Present) | Freelance AI Response Evaluation and Text Revision
 
-- Reviews AI outputs on environmental, earth science, and humanities topics
-- Checks each output for factual accuracy, data consistency, and documentation quality
-- Carries several concurrent projects, each with different specifications and deadlines
-- Flags errors, explains issues, logs findings for project leads
+- Current freelance work, reconfirmed by Daniel on 13 October 2026.
+- Evaluates AI responses and revises text. Use this description of the work; a separate formal job title is not established here.
+- The 30 September 2026 Job Application Guide records March 2026 to present, supported there by acceptance on 26 March and paid work in March and April. Do not claim those underlying records were independently rechecked for this update.
+- Keep this entry separate from Outlier. Do not attribute the Outlier Tier 3 Earth Science Specialist / Senior Reviewer title, specialist duties or HLE work to DataAnnotation.
+
+---
+
+### Outlier.AI (Nov 2024 – Sep 2026) — Tier 3 Earth Science Specialist, Senior Reviewer
+
+- Past freelance work. The 30 September 2026 Job Application Guide records November 2024 to September 2026 as confirmed by Daniel; he reconfirmed Outlier as past work on 13 October 2026. Do not list it as current employment.
+- Reviewed AI outputs on environmental, earth science, and humanities topics
+- Checked each output for factual accuracy, data consistency, and documentation quality
+- Carried several concurrent projects, each with different specifications and deadlines
+- Flagged errors, explained issues, logged findings for project leads
 - Contributed to **HLE (Humanity's Last Exam)** — PhD-level project involving prompt creation, peer review, and research-style assessment
 - HLE was published in **Nature** on 28 January 2026: Center for AI Safety; Scale AI; HLE Contributors Consortium, "A benchmark of expert-level academic questions to assess AI capabilities," Nature 649: 1139-1146. [Paper](https://www.nature.com/articles/s41586-025-09962-4); [project documentation](https://lastexam.ai/).
 - **Daniel's exact publication credit remains unverified.** The 11 September audit did not find Spurr in the searchable article or project contributor page. This does not disprove his project work. Locate a named publisher/consortium entry or written project confirmation before claiming a publication credit.

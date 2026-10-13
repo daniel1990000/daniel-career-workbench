@@ -34,7 +34,7 @@ const provenance=JSON.parse(fs.readFileSync('authoring/career-ops/upstream.json'
 for(const [name,sha] of Object.entries(provenance.files))assert.equal(createHash('sha256').update(fs.readFileSync('authoring/career-ops/vendor/'+name)).digest('hex'),sha,name+' differs from pinned upstream');
 for(const l of d.leads){assert(locationDecision(l.location));assert(l.status==='Needs full advert review');assert(!l.fit_score&&!l.teer&&!l.resume_path);}
 const c={window:{},URL,console};vm.createContext(c);
-for(const f of ['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','career-ops-data.js'])vm.runInContext(fs.readFileSync('dist/'+f,'utf8'),c);
+for(const f of ['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','career-ops-data.js'])vm.runInContext(fs.readFileSync('dist/'+f,'utf8'),c);
 const initial=JSON.stringify(c.window.CAREER_DATA);
 vm.runInContext(fs.readFileSync('dist/career-ops-overlay.js','utf8'),c);
 
@@ -47,3 +47,4 @@ console.log('PASS: pinned upstream checksums, record counts, vacancy reconciliat
 
 const {execFileSync}=await import('node:child_process');
 for(const script of ['test-dashboard.cjs','test-discovery.cjs'])execFileSync(process.execPath,['authoring/career-ops/'+script],{stdio:'inherit'});
+execFileSync(process.execPath,['authoring/search_october13/test.mjs'],{stdio:'inherit'});
