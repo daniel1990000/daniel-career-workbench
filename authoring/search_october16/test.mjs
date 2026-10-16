@@ -17,7 +17,7 @@ for(const f of ['search-october16-data.js','search-october16-overlay.js'])vm.run
 for(const[k,v]of Object.entries(before))assert.equal(JSON.stringify(c.window.CAREER_DATA[k]),v,'Historical '+k+' changed');
 assert.equal(JSON.stringify(c.window.PR_DATA),priorPR);
 const b=c.window.OCTOBER16_BATCH,rows=b.rows,ids=new Set(),uids=new Set(),vacancies=new Set();
-assert.equal(rows.length,19);assert.equal(rows.filter(r=>r.packet).length,16);assert.equal(b.meta.requested_minimum,100);assert(b.meta.shortfall_reason);
+assert.equal(rows.length,112);assert.equal(rows.filter(r=>r.packet).length,109);assert.equal(b.meta.requested_minimum,100);assert(b.meta.shortfall_reason);
 for(const[rIndex,r]of rows.entries()){
  assert.equal(r.rank,rIndex+1);assert.equal(r.kind,'october16');assert.equal(r.checked,'2026-10-16');
  assert(!ids.has(r.id));ids.add(r.id);assert(!uids.has(r.uid)&&!oldUIDs.has(r.uid));uids.add(r.uid);
@@ -28,15 +28,21 @@ for(const[rIndex,r]of rows.entries()){
  if(!r.packet){assert(r.access_blocked);assert.equal(r.state,'unverified');assert(!r.resume_path&&!r.letter_path);}
  for(const[k,v]of Object.entries(r))if(k.endsWith('_path'))assert(fs.existsSync(path.join('dist',v)),r.id+' '+k);
 }
-assert.equal(readDashboard('dist').rows.length,947);
+assert.equal(readDashboard('dist').rows.length,1040);
+assert.equal(b.meta.income_early_night,0);assert.equal(b.meta.income_fulltime,8);
+const excluded=JSON.parse(fs.readFileSync('authoring/search_october16/excluded_unpublished_income_ids.json'));for(const id of excluded)assert(!fs.existsSync('dist/batch_2026-10-16/'+id),'Removed unpublished night packet remains in downloads');
 const evidence=JSON.parse(fs.readFileSync('dist/batch_2026-10-16/source_evidence.json'));
 for(const e of evidence)assert.equal(createHash('sha256').update(e.full_text).digest('hex'),e.sha256);
 const bank=JSON.parse(fs.readFileSync('authoring/search_october16/parent_content.json'));
-assert.equal(bank.roles.length,16);assert.equal(bank.employment[0].date,'March 2026 - present');assert.equal(bank.employment[1].date,'November 2024 - September 2026');
+assert.equal(bank.roles.length,109);assert.equal(bank.employment[0].date,'March 2026 - present');assert.equal(bank.employment[1].date,'November 2024 - September 2026');
 const prohibited=/\b(Tesco|KFC|Cineplex|XOYO|Wetherspoons|Superdrug|Tim Hortons|Wendy.s|Brands Hatch|customer.service background|Nature publication)\b/i;
 assert(!prohibited.test(JSON.stringify(bank)));
 for(const r of bank.roles){const words=r.cover_paragraphs.join(' ').split(/\s+/).length;assert(words>=100&&words<=150);assert(JSON.stringify(r.skills).includes('PivotTables'));}
 const planning=rows.find(r=>r.requisition==='R1131685');assert.equal(planning.priority,'Consider');assert(/confirmed/i.test(planning.gap));
 assert(fs.readFileSync('dist/tracking.js','utf8').includes('daniel-career-search-records-v1'));
 assert(fs.readFileSync('dist/pr-tracking.js','utf8').includes('daniel-pr-routes-records-v1'));
-console.log('PASS: 19 unique new identities, 16 specific document pairs, 100-target shortfall disclosure, source hashes, confirmed Excel, qualitative ranks and all 928 prior identities/history preserved.');
+const income=rows.filter(r=>r.route==='income');assert.equal(income.length,93);assert.equal(new Set(income.map(r=>r.income_worksite_group)).size,93,'Same family/site counted more than once');
+const phase1=JSON.parse(fs.readFileSync('authoring/search_october16/phase1-records.json'));for(const r of phase1){const current=rows.find(x=>x.uid===r.uid);assert(current);for(const field of ['id','url','requisition','resume_path','letter_path'])assert.equal(current[field],r[field],'First published cohort identity/path changed');}
+assert(income.every(r=>!r.night_or_early),'Explicit overnight or early-start role survived availability gate');
+for(const r of income){assert.equal(r.priority,'Optional income');assert.equal(r.eligibility,'Verify first');assert(r.gap.includes('weekly hours'));assert(r.teer_note.includes('No skilled'));if(r.wage_conflict)assert.equal(r.salary_floor,null);assert(r.source_type.includes('employer'));}
+console.log('PASS: 112 unique new identities, 109 specific pairs, 93 trainable income routes counted once per family/site, conditional wage/shift/physical checks, source hashes and all prior identities/history preserved.');

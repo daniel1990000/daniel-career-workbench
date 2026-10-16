@@ -23,7 +23,7 @@ export function identity(url) {
     const u = new URL(url);
     if (/\.myworkdayjobs\.com$/.test(u.hostname)) {
       const req = u.pathname.match(/_((?:[A-Z]+[-]?)[A-Z0-9-]+)(?:\/apply)?$/i);
-      if (req) return `workday:${u.hostname}:${req[1].toLowerCase()}`;
+      if (req) return `workday:${u.hostname.split('.')[0]}:${req[1].toLowerCase()}`;
     }
     if (u.hostname === 'jobs.smartrecruiters.com') {
       const p = u.pathname.match(/^\/([^/]+)\/(\d+)/);
@@ -60,7 +60,7 @@ export function locationDecision(location) {
   const s = String(location || '');
   if (/United States|\bUSA\b|\bME\b/i.test(s) && !/Canada|Ontario|\bON\b|Toronto|Markham/i.test(s)) return null;
   if (/Toronto|Markham|North York|Scarborough|Etobicoke/i.test(s)) return 'Toronto area listed';
-  if (/Mississauga/i.test(s)) return null;
+  if (/Mississauga|Vaughan|Thornhill|Richmond Hill|Pickering|Ajax/i.test(s)) return 'GTA worksite listed; verify travel from Markham';
   if (/remote/i.test(s) && /Canada|Ontario/i.test(s) && !/Vancouver|Quebec|Montr[eé]al|Calgary|Alberta|British Columbia/i.test(s)) return 'Remote Canada listed; Ontario eligibility needs review';
   if (/^(Canada|Ontario)$/i.test(s.trim())) return 'Work location needs confirmation';
   return null;

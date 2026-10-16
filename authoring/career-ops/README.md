@@ -75,3 +75,11 @@ for p in Path('authoring').rglob('*.json.gz'):
     p.with_suffix('').write_bytes(gzip.decompress(p.read_bytes()))
 PY_RESTORE
 ```
+
+### Expanded immediate-income pass
+
+After publishing the initial 19 career-route records, the same authorized search continued through official frontline employer boards. Eight Workday endpoints were tried; four returned adverts and four were unavailable (HTTP 422). The Walmart endpoint migrated from wd5 to wd504; canonical identity now follows tenant and requisition across shard changes. GTA filtering now explicitly includes Richmond Hill, Thornhill, Vaughan, Pickering, Ajax and Mississauga, consistent with Daniel’s confirmed scope.
+
+257 complete additional adverts were retrieved. Country/worksite gates remove US Scarborough and other out-of-country hits; experience/licence gates remove optometrists, loss prevention, experienced coordinator and corporate roles. Only explicit entry routes are selected, with old pre-September ads held out. Repeated employer/duty-family/worksite postings are counted once rather than treating each requisition as an extra opportunity. The final expanded cohort contains 112 new records and 109 pairs: the original 19 career records (16 pairs) and 93 conditional income routes (93 pairs). Eight income adverts list full-time hours and most are part-time. After Daniel confirmed day/evening/weekend availability, standing and lifting up to 23 kg, 17 explicit overnight/early-start roles and their unpublished packets were removed. Thirty-six selected income adverts have stale pay figures below Ontario’s current $17.95 general minimum. These conditions are not cleared by document preparation.
+
+`python authoring/search_october16/curate_income.py` then `python authoring/search_october16/build.py` rebuild the expanded packets and the 1,192-source-URL research ledger. `phase1-records.json` protects the first published cohort’s IDs, requisitions and download paths. Every new PDF is checked by extraction and bounds, with current sample renders inspected; browser QA remains unavailable. No application or message to an employer has been sent.

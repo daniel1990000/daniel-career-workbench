@@ -30,7 +30,7 @@ q.setView('applied');assert(q.filteredRows().some(j=>j.uid===fresh.uid));
 q.getUndo()();assert(!T.isApplied(fresh,q.getRecords()));
 q.changeClosed(fresh.uid);assert(T.isClosed(fresh,q.getRecords()));q.getUndo()();
 q.changeDone(fresh.uid);assert(T.isDone(fresh,q.getRecords()));q.getUndo()();
-for(const v of ['october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,q.filteredRows().length,v);}
+for(const v of ['career16','income16','october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,q.filteredRows().length,v);}
 q.setView('october06');assert.equal(q.filteredRows().length,D.october06.filter(j=>j.vacancy_audit?.state!=='expired').length);assert.equal(q.filteredRows()[0].action_rank,Math.min(...D.october06.filter(j=>j.vacancy_audit?.state!=='expired').map(j=>j.action_rank)));
 assert(get('results').innerHTML.includes('employer form')||get('results').innerHTML.includes('Unable to verify'));
 assert(get('results').innerHTML.includes('Check first:'));
@@ -39,3 +39,5 @@ q.setView('october10');assert.equal(q.filteredRows().length,D.october10.filter(j
 const duplicate=all.find(j=>j.duplicate_records?.length);assert(duplicate);q.openDetail(duplicate.uid);assert(get('detail-content').innerHTML.includes('Duplicate record detected'));
 const api=all.find(j=>j.api_check?.result==='uncertain');assert(api);q.openDetail(api.uid);assert(get('detail-content').innerHTML.includes('inconclusive'));
 console.log('PASS: existing dashboard renders; Applied/Closed/Done and Undo work; vacancy views and duplicate/inconclusive notes work.');
+
+q.setView('income16');assert.equal(q.filteredRows().length,D.october16.filter(j=>j.route==='income').length);assert(get('results').innerHTML.includes('Optional income'));const incomeRole=q.filteredRows().find(j=>j.wage_conflict);q.openDetail(incomeRole.uid);assert(get('detail-content').innerHTML.includes('current general minimum'));q.setView('career16');assert.equal(q.filteredRows().length,19);

@@ -47,3 +47,13 @@ authoring/career-ops/runs/2026-10-16T00-37-18-373Z/boards.json
 authoring/career-ops/runs/2026-10-16T00-37-18-373Z/screening-decisions.json
 authoring/search_october16/expanded-boards.json
 authoring/search_october16/main-details.json
+
+# Local raw employer-board mirror; normalized source JSON is tracked.
+authoring/search_october16/income/*.html
+
+authoring/career-ops/runs/2026-10-16T00-58-47-229Z/boards.json
+
+authoring/career-ops/runs/2026-10-16T00-58-47-229Z/screening-decisions.json
+
+# Intermediate pre-availability API replay; final replay is retained.
+authoring/career-ops/runs/2026-10-16T00-56-37-546Z/
