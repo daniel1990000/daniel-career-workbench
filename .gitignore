@@ -57,3 +57,10 @@ authoring/career-ops/runs/2026-10-16T00-58-47-229Z/screening-decisions.json
 
 # Intermediate pre-availability API replay; final replay is retained.
 authoring/career-ops/runs/2026-10-16T00-56-37-546Z/
+
+# WSP normalized adverts and hashes are retained; raw mirrors and QA are local.
+authoring/search_wsp_october16/*.html
+authoring/search_wsp_october16/qa/
+authoring/search_wsp_october16/api-test.json
+authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json
+authoring/career-ops/runs/2026-10-16T01-31-53-184Z/screening-decisions.json

@@ -1,0 +1,13 @@
+# WSP referral follow-up, 16 October 2026
+
+Daniel confirmed he has a WSP referral contact. Their team/office is still unknown. No contact, application or internal referral has been sent.
+
+The official Oracle API returned 615 unique Canada requisitions across seven pages. `canada-catalog.json` records the acquisition and title/location metadata. `full-adverts.json` contains 82 complete employer adverts selected across junior, administrative, environmental, information and project-support families. Retrieval is not individual qualification approval. `reviewed-roles.json` contains ten parent-reviewed examples, with their largest gaps and effort order. These are research findings; none is cleared as ready to apply or added to the ready-to-apply count.
+
+Junior Document Control Coordinator 97031 was found through search/Remotive/Simplify and then retrieved from WSP's primary detail API. The advert is absent from the 615-role live catalogue and has no external posting-start date in the detail response. Its accepting status remains unconfirmed, rather than being inferred active or closed. It asks for related experience and document-system familiarity; the referral contact can clarify those gates and a GTA worksite. The separate experienced document-control role 96200 is not a substitute.
+
+The Junior Ecologist mirror in `ecologist-mirror.json` requires an Ontario driving licence and field skills and was not found in the live employer catalogue. The mirrored terms are not employer-verified availability. Quebec-only early-professional project roles 93457/93465 suggest a team to ask about, not an Ontario vacancy.
+
+`python authoring/search_wsp_october16/build.py` generates one general networking resume and one general introduction letter in the retained Newsreader/Libre Franklin layout, a draft message for Daniel to send, a ranked review CSV and source evidence. These are explicitly general referral documents, not tailored packets for ten verified roles. The PDFs use the current v15 facts and confirmed Excel skills. Both one-page PDFs passed extraction, bounds and font-subsetting text-equality checks, and their renders were inspected. Links, source hashes and ZIP byte equality passed. Browser QA was unavailable.
+
+The existing dashboard links to `wsp-referral-october16.html`; all 1,040 existing identities and application outcomes are retained. Career Ops was refreshed from the dated 77-board capture with fresh supported-vacancy checks: 235 checks, 224 conclusive and 11 uncertain. WSP was researched separately because the current integrated providers do not include Oracle Candidate Experience. Source acquisition scripts are retained; raw HTML mirrors and QA PNGs are local-only.

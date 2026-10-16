@@ -1,5 +1,7 @@
 Current search, 16 October 2026
 
+Daniel asked to include WSP and confirmed he knows someone who can refer him. Prioritize a suitable WSP referral route after qualification gates. The contact's team and office are unknown. This does not authorize contacting them or submitting an application.
+
 Daniel requested all kinds of paid roles and said he needs a job urgently. For this search, include clearly labelled trainable income opportunities alongside career routes; do not reuse excluded employment history. Daniel confirmed days, evenings and weekends, standing and lifting up to 23 kg. Exclude explicit overnight and early-start adverts unless later authorized with a practical transport plan. Do not infer unrestricted availability or capacity for repeated heavy lifting in long cold-room shifts.
 
 Confirmed by Daniel, 16 October 2026
