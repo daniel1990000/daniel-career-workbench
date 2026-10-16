@@ -1,8 +1,12 @@
 Current search, 16 October 2026
 
+Superseding scope correction from Daniel, 16 October 2026: CAREER ONLY. Daniel already has DataAnnotation for part-time income. Remove stopgap retail/frontline/general-service work from the active search. Prioritize full-time employee career roles with duties supporting TEER 0–3 and a plausible CEC route. Put uncertain NOC or employee arrangements in a separate hold list. An alternative PR route must be individually checked against a named current stream; do not treat generic TEER 4/5 work as a PR route. No vacancy guarantees CEC eligibility, an invitation or PR. Preserve all historical applications and files. Permit timing and language-test facts are recorded below.
+
+Daniel confirmed his current work permit expires in February 2028. The exact day and other printed permit conditions are not supplied. Treat this as month-only confirmation; do not assume February 29 or indefinite future authorization. Prioritize starting qualifying employee work well before February 2027 to leave room for 12 months before expiry, with a buffer for hiring delays and gaps. Approved immigration language-test status/results remain unknown; Daniel answered only the expiry part of the question.
+
 Daniel asked to include WSP and confirmed he knows someone who can refer him. Prioritize a suitable WSP referral route after qualification gates. The contact's team and office are unknown. This does not authorize contacting them or submitting an application.
 
-Daniel requested all kinds of paid roles and said he needs a job urgently. For this search, include clearly labelled trainable income opportunities alongside career routes; do not reuse excluded employment history. Daniel confirmed days, evenings and weekends, standing and lifting up to 23 kg. Exclude explicit overnight and early-start adverts unless later authorized with a practical transport plan. Do not infer unrestricted availability or capacity for repeated heavy lifting in long cold-room shifts.
+Earlier broad-search instruction, now superseded by career-only scope: Daniel requested all kinds of paid roles and said he needs a job urgently. The trainable-income search is historical and outside the active scope. Daniel confirmed days, evenings and weekends, standing and lifting up to 23 kg. Exclude explicit overnight and early-start adverts unless later authorized with a practical transport plan. Do not infer unrestricted availability or capacity for repeated heavy lifting in long cold-room shifts.
 
 Confirmed by Daniel, 16 October 2026
 
