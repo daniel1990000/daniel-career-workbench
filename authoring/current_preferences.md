@@ -1,3 +1,7 @@
+Confirmed by Daniel, 16 October 2026
+
+Location scope: Toronto/GTA and Canada-remote roles eligible from Ontario. Daniel can use Excel PivotTables and VLOOKUP confidently. He has not worked with GHG Protocol/SBTi/CDP carbon accounting; do not claim that experience.
+
 Latest override: 5 October 2026, 18:04 ET
 
 Exclude ALL prior retail, fast-food, hospitality, bar, cinema and casual service employment from resumes, letters and candidate-fit evidence. KFC is explicitly included. Never anonymously reuse the same employment as stock handling, till work, food service or customer-service background. Use Toronto, ON in headers. Follow Daniel_Spurr_Project_Instructions_v15.md. Graduate operations programmes must lead with business education, paid AI review and relevant project ownership.

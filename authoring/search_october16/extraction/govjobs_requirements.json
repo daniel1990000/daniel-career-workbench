@@ -1,0 +1,425 @@
+{
+  "checked_date": "2026-10-16",
+  "source_file": "/workspace/sites/career/authoring/search_october16/govjobs/full-adverts.json",
+  "existing_alias_file": "/workspace/sites/career/authoring/search_october16/existing-records.json",
+  "source_capture_count": 207,
+  "captures_under_800_chars": 11,
+  "plausible_candidate_count": 6,
+  "screen_note": "Parent-review shortlist only. Candidate match relies on evidence in the supplied profile and requires parent review; no application is authorized. Do not treat aggregator/schema expiry as employer deadline where body date differs. Adjacent admin and part-time roles are included per current instruction.",
+  "candidate_records": [
+    {
+      "source_index": 6,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/4789/special-projects-assistant",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "requisition_or_posting_id": "606956317",
+      "original_employer_url": "https://jobs.richmondhill.ca/job/Richmond-Hill-Special-Projects-Assistant-ON-L4B-3P4/606956317/",
+      "location": {
+        "city_or_region": "Richmond Hill",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "City of Richmond Hill, Community Services / Recreation and Culture; exact office address not in captured advert.",
+        "work_model_as_stated": "No remote/hybrid statement; local Richmond Hill office-based project duties."
+      },
+      "employment": {
+        "idx": 6,
+        "employment_type": "PART_TIME",
+        "schedule_or_duration": "Permanent part-time; Monday-Friday shifts, weekly hours not stated."
+      },
+      "salary": {
+        "amount_min": 28.99,
+        "amount_max": 28.99,
+        "currency": "CAD",
+        "unit": "HOUR",
+        "body_exact": "$28.99/hour"
+      },
+      "posted_date": "2026-10-12",
+      "employer_deadline": "2026-10-27 (employer posting body)",
+      "schema_valid_through": "2026-10-29T03:59:59Z",
+      "deadline_discrepancy": "Employer body deadline Oct 27; schema expiry 2026-10-29T03:59:59Z (2026-10-28 11:59 p.m. EDT), two calendar dates apart; use body Oct 27.",
+      "central_duties": "Provide administrative/research/logistics support to Recreation and Culture special projects; research and compile information; draft briefings/reports/presentations; maintain files, project trackers, timelines and action items; coordinate meetings, workshops and events.",
+      "essential_requirements": "Post-secondary education (completed or in progress) in public administration, business administration, recreation, cultural services, or related field; 2 years related experience in administrative/project support (co-op, internship or volunteer experience counts); project-management or municipal-administration coursework/training; organization, basic research/data gathering and documentation, summarizing, project tracking, MS Office, communication.",
+      "candidate_review_note": "Two years of related admin/project support is required (co-op, internship, volunteer experience accepted); candidate has academic/project client work and paid AI evaluation but no clearly documented admin/project-support employment. Business/related post-secondary education and project-management/municipal coursework or training required; verify candidate degree/coursework relevance.",
+      "application_route_and_constraints": "City of Richmond Hill Careers site (apply from employer posting). No separate applicant-form restrictions or AI-screen disclosure located.",
+      "ai_or_applicant_ai_policy": "No hiring AI or applicant AI-use statement located in captured full advert.",
+      "source_capture_status": "Full useful advert content captured.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false
+    },
+    {
+      "source_index": 48,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/4694/junior-coordinator-mass-marketing",
+      "employer": "University Health Network",
+      "title": "Junior Coordinator, Mass Marketing",
+      "requisition_or_posting_id": "744000154688959",
+      "original_employer_url": "https://forms.uhn.ca/UHNCareers/Home/Posting/744000154688959",
+      "location": {
+        "city_or_region": "Toronto",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "700 University Avenue, Toronto (Princess Margaret Cancer Foundation).",
+        "work_model_as_stated": "Hybrid: three in-office days weekly—Tuesday, Thursday, plus one other day (explicit in advert Additional Information)."
+      },
+      "employment": {
+        "idx": 48,
+        "employment_type": "TEMPORARY",
+        "schedule_or_duration": "Temporary full-time, 8-month backfill; 35 hours/week."
+      },
+      "salary": {
+        "amount_min": 22.5,
+        "amount_max": 22.5,
+        "currency": "CAD",
+        "unit": "HOUR",
+        "body_exact": "$22.50/hour"
+      },
+      "posted_date": "2026-10-10",
+      "employer_deadline": "2026-10-25 (Sunday; employer posting body)",
+      "schema_valid_through": "2026-10-26T03:59:59Z",
+      "deadline_discrepancy": "Employer body close Oct 25; schema validThrough 2026-10-26T03:59:59Z is Oct 25 11:59 p.m. EDT, consistent by time-zone conversion.",
+      "central_duties": "Support mass marketing campaigns for Princess Margaret brand and fundraising events; draft briefs/work orders/meeting materials; coordinate creative feedback/assets, campaign launch specifications and deadlines; coordinate agency/vendor deliverables; conduct audience/market/competitive research; track budgets/invoices and campaign reporting, maintain campaign files and brand consistency.",
+      "essential_requirements": "Marketing/communications diploma or degree (or transferable freelance/community skills) plus at least 1 year hands-on marketing, communications or related experience; organization, communication, time management, accuracy; working knowledge of Word/Excel/PowerPoint; collaboration. Canva, CRM, PM/CMS, creative development, paid media, campaign reporting/analytics or digital asset management are assets.",
+      "candidate_review_note": "Explicitly accepts transferable skills from freelance work/community initiatives and needs at least one year hands-on marketing/communications/related work. Candidate marketing degree and client web projects are directly relevant; verify duration/hands-on marketing. UHN may use AI in screening, assessment and selection.",
+      "application_route_and_constraints": "Apply online in UHN candidate portal; no requested cover letter/file naming format visible in capture. AI may be used for screening, assessment and selection.",
+      "ai_or_applicant_ai_policy": "Employer says AI technologies may be used to assist candidate screening, assessment and selection; no candidate-authored-AI restriction identified.",
+      "source_capture_status": "Full useful advert content captured.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false
+    },
+    {
+      "source_index": 77,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/4378/pantherai-research-assistant",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "requisition_or_posting_id": "9200992824431_1",
+      "original_employer_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bc020f1-8e3a-4ed0-afc7-34ff5157fca2&ccId=19000101_000001&lang=en_CA&jobId=575157",
+      "location": {
+        "city_or_region": "Toronto",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "Toronto Zoo, Toronto; exact address not stated in ad capture.",
+        "work_model_as_stated": "Research work primarily computer-based; worksite/work model not explicitly stated, project at Toronto Zoo."
+      },
+      "employment": {
+        "idx": 77,
+        "employment_type": "PART_TIME",
+        "schedule_or_duration": "Grant-funded non-permanent contract up to 24 weeks; up to 24 hours/week; weekend/shift/holiday work may be scheduled."
+      },
+      "salary": {
+        "amount_min": 18.96,
+        "amount_max": 18.96,
+        "currency": "CAD",
+        "unit": "HOUR",
+        "body_exact": "$18.96/hour"
+      },
+      "posted_date": "2026-10-07",
+      "employer_deadline": "2026-10-21 (employer posting body)",
+      "schema_valid_through": null,
+      "deadline_discrepancy": "Body says apply online by Oct 21; schema has no validThrough.",
+      "central_duties": "Computer-based behavioural research: annotate video data using computer-vision tools; validate AI-based animal-behaviour detection predictions against manual ground truth/concordance tests; collect, process and analyse data; support projects and science education/program materials.",
+      "essential_requirements": "Must be enrolled in university science program OR have bachelor’s degree emphasizing zoology, biology, animal behaviour, psychology, animal-welfare science or other relevant field (or equivalent training/experience); knowledge of conservation issues/current tech for animal-welfare monitoring; understanding of interobserver reliability or interest in learning concordance testing; independent work; MS Word/Excel/email/PowerPoint. Weekends, shifts and holidays may be scheduled. Police check and/or driver abstract may be required at candidate’s own expense.",
+      "candidate_review_note": "Strong task overlap with candidate paid AI response evaluation and past AI quality review: large-scale annotation, validating AI behavioural predictions against ground-truth observations, data collection/analysis. Hard eligibility depends on whether climate/environment MSc qualifies as a “relevant field” to animal welfare/conservation and whether candidate has/ can learn interobserver reliability methods; ad requires relevant science bachelor emphasis/enrolment or equivalent training. Onsite/worksite arrangements should be confirmed. Zoo uses AI to screen, assess or select applicants. The advert says any police check and/or driver abstract may be required at the candidate’s own expense; it does not establish that a full driving licence is required.",
+      "application_route_and_constraints": "Apply online by 21 Oct 2026 through Toronto Zoo/ADP portal. AI is used to screen, assess or select applicants.",
+      "ai_or_applicant_ai_policy": "Employer says it uses AI to screen, assess or select applicants; no candidate-authored-AI restriction identified.",
+      "source_capture_status": "Full useful advert content captured.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false
+    },
+    {
+      "source_index": 154,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/4462/client-support-coordinator-toronto-18-month-contract",
+      "employer": "BDC (Business Development Bank of Canada)",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "requisition_or_posting_id": "/job/Toronto/CLIENT-SUPPORT-COORDINATOR---Toronto--18-month-contract-_R-8332",
+      "original_employer_url": "https://bdc.wd10.myworkdayjobs.com/BDC_Careers/job/Toronto/CLIENT-SUPPORT-COORDINATOR---Toronto--18-month-contract-_R-8332",
+      "location": {
+        "city_or_region": "Toronto",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "Toronto; exact worksite address not stated in ad capture. Hybrid work model.",
+        "work_model_as_stated": "Hybrid."
+      },
+      "employment": {
+        "idx": 154,
+        "employment_type": "FULL_TIME",
+        "schedule_or_duration": "Temporary 18-month contract; hybrid work model; hours not captured."
+      },
+      "salary": {
+        "amount_min": null,
+        "amount_max": null,
+        "currency": null,
+        "unit": null,
+        "body_exact": "Not stated in captured ad/schema."
+      },
+      "posted_date": "2026-10-08",
+      "employer_deadline": "No deadline in body; schema validThrough 2026-10-17T03:59:59Z (equivalent to 2026-10-16 23:59:59 EDT). Confirm on employer portal.",
+      "schema_valid_through": "2026-10-17T03:59:59Z",
+      "deadline_discrepancy": "Body does not state a deadline; schema only has validThrough 2026-10-17T03:59:59Z (Oct 16 11:59 p.m. EDT), a metadata expiry, not an explicit body deadline.",
+      "central_duties": "Provide client service via phone/email/in person; coordinate client relationship and business operations; maintain client records and documentation; process and review client documents; follow up service requests; schedule meetings/correspondence; reporting, filing and workflow support; continuous improvement.",
+      "essential_requirements": "College diploma/bachelor’s in Business Administration, Finance, Commerce, Customer Service or related, or equivalent education/experience; at least 2 years in customer service, client support, admin coordination, banking/financial services or related environment; managing inquiries/client relationships; accurate records/admin processes; Office (Outlook, Word, Excel, PowerPoint); CRM/business applications; English writing/speaking; prioritization, accuracy, collaboration. Banking/lending/business development and Workday/Dynamics are desirable experience, not required.",
+      "candidate_review_note": "Business/marketing degree and client website work may transfer. The 2-year minimum is broad: customer service, client support, administrative coordination, banking/financial services or related environment. Need evidence of duration and direct client inquiry/records coordination; do not count AI evaluation alone as client service. Deadline is very near.",
+      "application_route_and_constraints": "Employer Workday application. Employer advert text states temporary employees are not eligible for benefits. No AI disclosure or special use-of-AI restriction found.",
+      "ai_or_applicant_ai_policy": "No hiring-AI or candidate-authored-AI statement located.",
+      "source_capture_status": "Full useful advert content captured.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false
+    },
+    {
+      "source_index": 189,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/4499/law-library-clerk",
+      "employer": "York University",
+      "title": "Law Library Clerk",
+      "requisition_or_posting_id": "14923",
+      "original_employer_url": "http://www.yorku.ca/jobsum/955037_Law_Library_Clerk_.pdf",
+      "location": {
+        "city_or_region": "Toronto",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "Osgoode Law Library, York University, Toronto; campus/worksite exact address not stated.",
+        "work_model_as_stated": "Not stated."
+      },
+      "employment": {
+        "idx": 189,
+        "employment_type": null,
+        "schedule_or_duration": "Not captured."
+      },
+      "salary": {
+        "amount_min": null,
+        "amount_max": null,
+        "currency": null,
+        "unit": null,
+        "body_exact": "Not stated."
+      },
+      "posted_date": "2026-10-07",
+      "employer_deadline": "Not stated in captured ad; employer portal needs verification.",
+      "schema_valid_through": null,
+      "deadline_discrepancy": "No body close date and no schema expiry; York’s generic page directs applicants to live portal.",
+      "central_duties": "Assist Circulation staff and facilitate access to library study space for Osgoode students; other related duties.",
+      "essential_requirements": "High school diploma. Library experience, post-secondary environment, library/room-reservation/online systems, and law-library resources are preferred only. Strong customer service, professional communication and tact, independent/team work, multitasking.",
+      "candidate_review_note": "High-school education only; library experience, campus experience, systems and law-library familiarity are preferences, not mandatory. Duties are circulation support and facilitating study-space access. Candidate’s research/data accuracy and digital-system adaptability are transferable, though the role is public/patron service and pay, schedule, worksite details beyond York University, and application close are missing in this capture. Current vacancy is stated; parent should verify terms and employer portal before considering.",
+      "application_route_and_constraints": "York University hiring portal is referenced; this GovJobsGTA page says applications due 11:55 p.m. ET on posted deadline date if applicable, but no deadline is included. Verify live employer portal.",
+      "ai_or_applicant_ai_policy": "No hiring-AI or candidate-authored-AI statement located.",
+      "source_capture_status": "GovJobs page summary captured; raw HTML anchor yielded official York PDF URL. PDF advert not yet fetched or reviewed; details held to captured summary only.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false,
+      "govjobs_source_listing_url": "https://govjobsgta.com/jobs/4499/law-library-clerk"
+    },
+    {
+      "source_index": 138,
+      "source": "GovJobsGTA full-advert capture; employer original URL where available",
+      "source_listing_url": "https://govjobsgta.com/jobs/745/graduate-admissions-assistant",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "requisition_or_posting_id": "14839",
+      "original_employer_url": "http://www.yorku.ca/jobsum/956962_Graduate_Admissions_Assistant.pdf",
+      "location": {
+        "city_or_region": "Toronto",
+        "region": "ON",
+        "country": "CA",
+        "worksite_exact": "York University, Toronto; campus/worksite not stated in captured advert.",
+        "work_model_as_stated": "Not stated."
+      },
+      "employment": {
+        "idx": 138,
+        "employment_type": null,
+        "schedule_or_duration": "Not captured."
+      },
+      "salary": {
+        "amount_min": null,
+        "amount_max": null,
+        "currency": null,
+        "unit": null,
+        "body_exact": "Not stated."
+      },
+      "posted_date": "2026-09-02",
+      "employer_deadline": "Not stated in captured ad; generic notice says to confirm current posting deadline on York portal.",
+      "schema_valid_through": null,
+      "deadline_discrepancy": "No body close date and no schema expiry; York’s generic page directs applicants to live portal.",
+      "central_duties": "Process graduate admissions applications and incoming documents accurately; maintain application records; process transcripts/test results; provide administrative/documentation support and respond to status enquiries; adapt to systems/process changes.",
+      "essential_requirements": "Related college diploma (e.g., Business Administration) OR specific two-year recent York University same/similar-task equivalency (this education alternative is in addition to experience criteria); two years recent work checking/verifying/matching/sorting documents, data entry, file management, accurate/sensitive records; communication, judgment, confidentiality, high-volume deadlines, proofreading, keyboarding, computerized records/CRM, basic Excel; admissions/application-cycle and academic-credential geography knowledge.",
+      "candidate_review_note": "Requires related college diploma (e.g., Business Administration), or a stated alternative of two years recent York University experience doing same/similar work, plus separate two years recent work verifying/matching documents, data entry, filing and sensitive record management. Candidate’s BA marketing and AI evaluation/reviewer roles may transfer to data verification but do not establish York University-specific educational equivalence or admissions records experience; retain only if employer confirms BA/evaluation work qualifies.",
+      "application_route_and_constraints": "York University portal referenced; current employer deadline not captured (generic page says deadline can be updated and should be checked on York portal). No AI disclosure seen.",
+      "ai_or_applicant_ai_policy": "No hiring-AI or candidate-authored-AI statement located.",
+      "source_capture_status": "GovJobs page summary captured; raw HTML anchor yielded official York PDF URL. PDF advert not yet fetched or reviewed; details held to captured summary only.",
+      "existing_records_alias_matches": [],
+      "probable_repost_alias": false,
+      "govjobs_source_listing_url": "https://govjobsgta.com/jobs/745/graduate-admissions-assistant"
+    }
+  ],
+  "relevant_hard_or_conditional_exclusions": [
+    {
+      "index": 3,
+      "employer": "University of Toronto",
+      "title": "Administrative & Project Coordinator",
+      "reason": "Minimum five years relevant, progressive project coordination/admin experience supporting large projects; outside candidate’s demonstrated experience.",
+      "evidence": "Ad Qualifications: “Minimum five (5) years of relevant and progressive project coordination and administrative experience supporting large-scale projects.”",
+      "url": "https://jobs.utoronto.ca/job/Toronto-Administrative-&-Project-Coordinator-ON/607013717/"
+    },
+    {
+      "index": 40,
+      "employer": "IESO",
+      "title": "Advisor Government Affairs",
+      "reason": "8–10 years required; senior policy work.",
+      "evidence": "Ad requirements state minimum experience “8-10 years”.",
+      "url": "https://careers.ieso.ca/job/Advisor-Government-Affairs/1440008700/"
+    },
+    {
+      "index": 43,
+      "employer": "Region of Halton",
+      "title": "Public Engagement & Communications Ambassador",
+      "reason": "Three years required in customer service or PR in engineering/construction environment; not clearly evidenced.",
+      "evidence": "Ad Qualifications: “Minimum (3) three years of relevant experience in a customer service or public relations role (Engineering / Construction environment preferred).”",
+      "url": "https://careers.halton.ca/job/10-Halton-Regional-Centre-Public-Engagement-&-Communications-Ambassador-10/607009217/"
+    },
+    {
+      "index": 45,
+      "employer": "University of Toronto",
+      "title": "Events & Communications Coordinator",
+      "reason": "Three years event coordination/management and volunteer/committee oversight required; not evidenced.",
+      "evidence": "Ad Qualifications: “Minimum three (3) years relevant experience; events coordination and planning; proven successful experience with special events, managing volunteers and committees.”",
+      "url": "https://jobs.utoronto.ca/job/Toronto-Events-&-Communications-Coordinator-ON/607018317/"
+    },
+    {
+      "index": 75,
+      "employer": "Hydro One",
+      "title": "New Grad Program - Business/Finance - Customer Experience Enablement - Markham - June 2027",
+      "reason": "Mandatory Ontario Class G permanent driver’s licence; candidate lacks full driving licence. Also new-grad graduation criteria to verify.",
+      "evidence": "Program Eligibility: graduated with bachelor’s in 2025/2026 or by May 2027 (or specified master’s path); “Valid, permanent driver’s license (Ontario Class G).”",
+      "url": "https://jobs.hydroone.com/job/Markham-New-Grad-Program-BusinessFinance-Customer-Experience-Enablement-Markham-June-2027-ON/1291638347/"
+    },
+    {
+      "index": 88,
+      "employer": "City of Toronto",
+      "title": "Energy Management Analyst",
+      "reason": "Posting closed Oct 15, and requires considerable energy/emissions dataset analysis plus building energy systems experience.",
+      "evidence": "Posting Period 1-Oct-2026 to 15-Oct-2026; Key Qualifications require “Considerable experience” analysing energy/emissions data and “Experience in energy conservation and demand management, associated with building energy systems.”",
+      "url": "https://jobs.toronto.ca/jobsatcity/job/TORONTO-ENERGY-MANAGEMENT-ANALYST-ON-M/606611117/"
+    },
+    {
+      "index": 138,
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "reason": "Conditional only due two years recent records verification/data/admin plus related college diploma or specific York University equivalency; do not count as fully eligible absent employer confirmation.",
+      "evidence": "Education: related college diploma or two years recent experience at York doing same/similar work; separate Experience: two years recent document/data/file/records handling.",
+      "url": "https://govjobsgta.com/jobs/745/graduate-admissions-assistant"
+    },
+    {
+      "index": 188,
+      "employer": "Markham Public Library",
+      "title": "Page",
+      "reason": "Strong location and paid part-time option, but captured PDF/body has no duties or qualifications; cannot screen actual requirements; hold pending full employer advert.",
+      "evidence": "Captured text gives title, schedule/pay, location, VSS, deadline and application route only; no duties/qualifications. Body close Oct 21 versus schema validThrough Oct 29 (UTC expiry maps Oct 28 EDT), material date contradiction.",
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/74/2026/10/JOB-POST-2026-50-INT-REG-Page-AL.pdf"
+    },
+    {
+      "index": 189,
+      "employer": "York University",
+      "title": "Law Library Clerk",
+      "reason": "Adjacent-entry, but verify terms and live employer vacancy: the GovJobsGTA capture provides basic purpose/requirements but no salary, schedule, exact worksite or closing date. It remains a tentative lead only.",
+      "evidence": "Capture says high-school diploma; library/college/library-system/law-resource experience “preferred”; employer deadline is generic portal instruction only.",
+      "url": "https://govjobsgta.com/jobs/4499/law-library-clerk"
+    },
+    {
+      "index": 204,
+      "employer": "Royal Ontario Museum",
+      "title": "Research Assistant, Japan Gallery (24-month contract)",
+      "reason": "Mandatory Japanese literacy and curatorial experience in Japanese art/culture, not met.",
+      "evidence": "Ad WHAT YOU BRING includes “Proficiency in reading and writing Japanese” and experience in a museum curatorial environment.",
+      "url": "https://royalontariomuseum.applytojob.com/apply/nQuSca4Ij7/Research-Assistant-Japan-Gallery-24month-Contract"
+    }
+  ],
+  "short_capture_incompletes": [
+    {
+      "index": 4,
+      "title": "Coordinator, Administrative Services",
+      "employer": "Region of Durham",
+      "char_count": 36,
+      "url": "https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 26,
+      "title": "Coordinator Reception Guest Experience",
+      "employer": "OMERS",
+      "char_count": 38,
+      "url": "https://careers.omers.com/ca/en/job/JR-8506/Coordinator-Reception-Guest-Experience",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 39,
+      "title": "CH&E Coordinator - Patient & Family Education",
+      "employer": "CAMH",
+      "char_count": 374,
+      "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1758",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 78,
+      "title": "ANALYST, TRANSIT",
+      "employer": "City of Brampton",
+      "char_count": 645,
+      "url": "https://careers.brampton.ca/job/BRAMPTON-ANALYST%2C-TRANSIT-ON-L6Y4R2/606762617/",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 90,
+      "title": "Executive Director, Lake Simcoe Conservation Foundation",
+      "employer": "Lake Simcoe Region Conservation Authority",
+      "char_count": 55,
+      "url": "https://lsrca.on.ca/index.php/about-us/careers/",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 94,
+      "title": "Research Coordinator - Institute for Mental Health Policy Research",
+      "employer": "CAMH",
+      "char_count": 630,
+      "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1914",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 150,
+      "title": "Guest Experience Representative",
+      "employer": "OMERS",
+      "char_count": 31,
+      "url": "https://careers.omers.com/ca/en/job/JR-8489/Guest-Experience-Representative",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 183,
+      "title": "Procurement Officer",
+      "employer": "Region of Durham",
+      "char_count": 19,
+      "url": "https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 196,
+      "title": "ROMKids Studio Instructor (8-month contract)",
+      "employer": "Royal Ontario Museum",
+      "char_count": 44,
+      "url": "https://royalontariomuseum.applytojob.com/apply/B8ICUqnxTJ/ROMKids-Studio-Instructor-8month-Contract",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 199,
+      "title": "BARTENDER - CULTURAL SERVICES",
+      "employer": "City of Brampton",
+      "char_count": 588,
+      "url": "https://careers.brampton.ca/job/BRAMPTON-BARTENDER-CULTURAL-SERVICES-ON-L6Y4R2/606695517/",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    },
+    {
+      "index": 201,
+      "title": "Senior Advisor, Museums & Collections Integration",
+      "employer": "City of Brampton",
+      "char_count": 692,
+      "url": "https://careers.brampton.ca/job/BRAMPTON-Senior-Advisor%2C-Museums-&-Collections-Integration-ON-L6Y4R2/606633517/",
+      "completeness_note": "Short source capture (<800 chars); wrapper/brief excerpt only, excluded from candidate count."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "checked_date": "2026-10-16",
+  "source_file": "/workspace/sites/career/authoring/search_october16/workday-details.json",
+  "existing_alias_file": "/workspace/sites/career/authoring/search_october16/existing-records.json",
+  "advert_count": 190,
+  "full_ad_count": 190,
+  "deduplicated_requisition_or_url_occurrences": 10,
+  "screening_note": "Conservative mechanical screen and concise manual review of plausible entry-route adverts; shortlist is for parent review, not an eligibility or application decision. Excluded gates list illustrative relevant hard-gate cases. Full captures remain in parent source file.",
+  "plausible_shortlist": [
+    {
+      "source_index": 28,
+      "status": "plausible_for_parent_review",
+      "source": "Workday employer ATS",
+      "employer": "Dentsu",
+      "title": "Coordinator, Client Operations",
+      "requisition": "R1132113",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
+      "location_exact": "Toronto",
+      "location_eligibility": "Toronto, Ontario; local onsite/hybrid expectation not specified in source Workday remoteType field",
+      "workday_remote_type": null,
+      "employment_type": "Full time",
+      "contract_type": "Permanent",
+      "salary_exact": "$50k-55k",
+      "posted_date_exact": "2026-10-05",
+      "posting_age_text": "Posted 10 Days Ago",
+      "deadline_exact": null,
+      "deadline_text": null,
+      "deadline_note": "No employer deadline included in captured posting metadata/body.",
+      "core_duties": "Maintain/reconcile media campaigns and budgets in dentsu’s buying system; update investment templates; enter vendor executions; reconcile vendor invoices against campaigns/orders; flag compliance issues and improve operations.",
+      "essential_requirements": "Qualifications\nRelevant work experience (internship or other) in digital media buying and delivery operations\nComfortable with data entry\nWorking knowledge of Excel required.\nUnderstanding of budgeting and cost control principles\nAsset: relevant work experience (internship or other) in digital media buying and delivery operations",
+      "candidate_screening_note": "Conditional: candidate’s marketing qualification/project work and general analytics may transfer, but the posting specifically requires relevant internship or other work in digital media buying/delivery operations, Excel, and budget/cost-control understanding; establish those before ranking.",
+      "application_route": {
+        "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
+        "form": "Employer Workday application on linked posting; no special application format/form question constraints captured in detail record."
+      },
+      "ai_recruitment_disclosure": "AI Disclosure: [ dentsu ] utilizes artificial intelligence tools as part of its recruitment process, as during the sourcing and screening stages. All other parts of the dentsu application and hiring processes do not utilize artificial intelligence tools.",
+      "full_description_preserved_in_parent_capture": true,
+      "existing_record_alias_matches": [],
+      "possible_repost_or_duplicate": false,
+      "dedupe_note": "No exact URL, requisition or employer/title alias match found in existing-records.json."
+    },
+    {
+      "source_index": 29,
+      "status": "plausible_for_parent_review",
+      "source": "Workday employer ATS",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "requisition": "R1131685",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685",
+      "location_exact": "Toronto",
+      "location_eligibility": "Toronto, Ontario; local onsite/hybrid expectation not specified in source Workday remoteType field",
+      "workday_remote_type": null,
+      "employment_type": "Full time",
+      "contract_type": "Permanent",
+      "salary_exact": "$46k-$48k",
+      "posted_date_exact": "2026-10-14",
+      "posting_age_text": "Posted Yesterday",
+      "deadline_exact": null,
+      "deadline_text": null,
+      "deadline_note": "No employer deadline included in captured posting metadata/body.",
+      "core_duties": "Support media planners in strategy/tactical POVs and communications plans; coordinate information through campaign lifecycle; prepare client/team reports; liaise with creative, buying, traffic and delivery teams; help optimize campaign performance.",
+      "essential_requirements": "Qualifications:\n• Post-secondary Degree or Diploma in Media, Advertising, Business Administration, Marketing, or related field.\n• Strong to advanced level MS Office skills: Excel (Pivot Tables, VLOOKUP’s), Outlook, PowerPoint, etc.\n• Excellent written and verbal communication skills.\n• Ability to work with cross functional teams and multiple stakeholders.\n• Aptitude for priority management where it concerns managing multiple deliverables/work streams.\n• Ability to organize ideas and present back information logically and sequentially.\n• Knowledge of media planning and research tools is considered a strong asset.",
+      "candidate_screening_note": "Conditional: degree in marketing/business/related field aligns; no years-of-experience minimum appears. Strong to advanced Office (Excel PivotTables/VLOOKUP, Outlook, PowerPoint) and prioritization/multi-stakeholder coordination are requirements to verify. Media planning/research tools are an asset.",
+      "application_route": {
+        "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685",
+        "form": "Employer Workday application on linked posting; no special application format/form question constraints captured in detail record."
+      },
+      "ai_recruitment_disclosure": "AI Disclosure: [ dentsu ] utilizes artificial intelligence tools as part of its recruitment process, as during the sourcing and screening stages. All other parts of the dentsu application and hiring processes do not utilize artificial intelligence tools.",
+      "full_description_preserved_in_parent_capture": true,
+      "existing_record_alias_matches": [],
+      "possible_repost_or_duplicate": false,
+      "dedupe_note": "No exact URL, requisition or employer/title alias match found in existing-records.json."
+    },
+    {
+      "source_index": 30,
+      "status": "adjacent_route_for_parent_review",
+      "source": "Workday employer ATS",
+      "employer": "Dentsu",
+      "title": "Workplace Experience Coordinator",
+      "requisition": "R1110236",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Workplace-Experience-Coordinator_R1110236",
+      "location_exact": "Toronto",
+      "location_eligibility": "Toronto, Ontario; local onsite/hybrid expectation not specified in source Workday remoteType field",
+      "workday_remote_type": null,
+      "employment_type": "Full time",
+      "contract_type": "Permanent",
+      "salary_exact": "$45K–$50K",
+      "posted_date_exact": "2026-10-07",
+      "posting_age_text": "Posted 8 Days Ago",
+      "deadline_exact": null,
+      "deadline_text": null,
+      "deadline_note": "No employer deadline included in captured posting metadata/body.",
+      "core_duties": "Maintain welcoming and safe Toronto office; manage supplies, mail, internal maintenance requests and office systems; arrange catering and event/meeting setups; coordinate vendors and upkeep.",
+      "essential_requirements": "Skills\nStrong hospitality skills, professional friendly and outgoing personality with positive attitude\nProfessionalism in all situations, ability to interact with all types of personalities\nAttention to detail, ability to accurately sort and distribute mail and packages.\nOrganizational skills, efficiently manage mailroom operations and maintain inventory.\nCommunication skills, strong verbal and written communication to assist employees and coordinate with external vendors.\nCustomer service, provide friendly and helpful service to employees and clients.\nTime management, ability to prioritize tasks and manage time effectively in a fast-paced environment.\nKnowledge of Microsoft Office programs\nAbility to work in multi-tasking fast-paced environment\nBasic maintenance and repair skills\nActs as liaison between employees and any outside contractors needed to resolve specialized problems\nProlonged periods standing and walking throughout facilities\nMust be able to lift up to 15 pounds at times\nMust be able to bend, lift, stretch, climb, and crawl to maintain equipment",
+      "candidate_screening_note": "Adjacent route: broad service and coordination requirements without stated years threshold; duties include office logistics, event setup, mail/inventory, upkeep, vendor and employee requests. Physical requirement: prolonged standing/walking and ability to lift up to 15 lb and bend/lift/stretch/climb/crawl. Candidate fit depends on interest/physical capacity.",
+      "application_route": {
+        "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Workplace-Experience-Coordinator_R1110236",
+        "form": "Employer Workday application on linked posting; no special application format/form question constraints captured in detail record."
+      },
+      "ai_recruitment_disclosure": "AI Disclosure: [ dentsu ] utilizes artificial intelligence tools as part of its recruitment process, as during the sourcing and screening stages. All other parts of the dentsu application and hiring processes do not utilize artificial intelligence tools.",
+      "full_description_preserved_in_parent_capture": true,
+      "existing_record_alias_matches": [],
+      "possible_repost_or_duplicate": false,
+      "dedupe_note": "No exact URL, requisition or employer/title alias match found in existing-records.json."
+    }
+  ],
+  "hard_gate_exclusions": [
+    {
+      "employer": "Cushman & Wakefield",
+      "title": "Research Analyst - Valuation & Advisory",
+      "requisition": "R337889",
+      "url": "https://cw.wd1.myworkdayjobs.com/External/job/Toronto-Ontario-Canada/Research-Analyst_R337889",
+      "reason": "Required valid driver’s licence; candidate has no full driving licence.",
+      "evidence": "Full ad Qualifications: “Valid driver’s license.”",
+      "location": "Toronto, Ontario",
+      "salary": "$63,750–$75,000",
+      "deadline": "No exact close date in captured advert."
+    },
+    {
+      "employer": "Dentsu",
+      "title": "Social Media Insight Analyst - International Remote",
+      "requisition": "R1113378",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Canada---International--Remote/Social-Media-Insight-Analyst_R1113378",
+      "reason": "Required at least 2 years social-media analytics and advanced Brandwatch/Talkwalker/Sprinklr/Khoros; not demonstrated in candidate record.",
+      "evidence": "Full ad: “Minimum 2 years of experience in social media analytics” and “Advanced proficiency” in listed listening tools.",
+      "location": "Canada - International – Remote",
+      "salary": "CAD $63,000–$78,000 (as stated; source includes “78,000k” typo)",
+      "deadline": "No exact close date in captured advert."
+    },
+    {
+      "employer": "Dentsu",
+      "title": "Social Media Insights Analyst - Health & Pharma - Remote Ontario",
+      "requisition": "R1119475",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Ontario--Remote/Social-Media-Insights-Analyst--Health---Pharma--Remote-Ontario_R1119475",
+      "reason": "Required at least 4 years social-media analytics and advanced social listening tools; not demonstrated.",
+      "evidence": "Full ad: “Minimum 4 years of experience in social media analytics” and “Advanced proficiency” in Brandwatch/Talkwalker/Sprinklr/Khoros.",
+      "location": "Ontario – Remote",
+      "salary": "CAD $63,000–$78,000 (as stated; source includes “78,000k” typo)",
+      "deadline": "No exact close date in captured advert."
+    },
+    {
+      "employer": "Canadian Tire Corporation",
+      "title": "Account Coordinator, Triangle Retail Media",
+      "requisition": "JR161494",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/Toronto-ON/Account-Coordinator--Triangle-Retail-Media_JR161494",
+      "reason": "Requires 3+ years digital marketing account management; career history does not evidence this specialized duration.",
+      "evidence": "What You Bring: “3+ years of experience in account management for digital marketing programs.”",
+      "location": "Toronto, ON",
+      "deadline": "2026-10-17 (one day after check date; urgent, but not expired on 2026-10-16)"
+    },
+    {
+      "employer": "Canadian Tire Corporation",
+      "title": "Retail Operations Specialist",
+      "requisition": "JR165143",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/Toronto-ON/Retail-Operations-Specialist_JR165143",
+      "reason": "Mandatory bilingual English/French and specialized POS/back-office/service desk systems; candidate is beginner French.",
+      "evidence": "What you bring: “Bilingual (English and French)” plus Bulloch POS/BT900/ServiceNow/MS-365/Power BI knowledge.",
+      "location": "Toronto, ON",
+      "deadline": "2026-10-19"
+    },
+    {
+      "employer": "Manulife",
+      "title": "Loyalty Lead Coordinator",
+      "requisition": "JR26100013",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/CAN-Quebec-Montreal-900-Boulevard-de-Maisonneuve-Ouest/Loyalty-Lead-Coordinator_JR26100013-1",
+      "reason": "Mandatory full bilingual English/French; posting location is Montreal/Quebec, not Ontario.",
+      "evidence": "Full ad: “Fully bilingual (French/English)” and location Montreal, Quebec.",
+      "location": "Montreal, QC",
+      "salary": "$39,225–$65,375 CAD (Montreal reference range)",
+      "deadline": "2026-10-27"
+    }
+  ],
+  "intra_source_duplicate_occurrences": [
+    {
+      "current_index": 108,
+      "previous_index": 75,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Wealth-Sales-Representative_JR00128275",
+      "requisition": "JR00128275",
+      "employer": "sunlife",
+      "title": "Wealth Sales Representative"
+    },
+    {
+      "current_index": 109,
+      "previous_index": 76,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Access-Governance-Specialist_JR00128686-1",
+      "requisition": "JR00128686",
+      "employer": "sunlife",
+      "title": "Access Governance Specialist"
+    },
+    {
+      "current_index": 110,
+      "previous_index": 77,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Physical-Security-Intelligence-and-Investigations-Specialist_JR00128673-1",
+      "requisition": "JR00128673",
+      "employer": "sunlife",
+      "title": "Physical Security Intelligence and Investigations Specialist"
+    },
+    {
+      "current_index": 111,
+      "previous_index": 78,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Bilingual-Account-Resolution-Representative_JR00128006-2",
+      "requisition": "JR00128006",
+      "employer": "sunlife",
+      "title": "Bilingual Account Resolution Representative"
+    },
+    {
+      "current_index": 112,
+      "previous_index": 79,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Bilingual-Account-Resolution-Representative_JR00128654-1",
+      "requisition": "JR00128654",
+      "employer": "sunlife",
+      "title": "Bilingual Account Resolution Representative"
+    },
+    {
+      "current_index": 113,
+      "previous_index": 80,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Talent-Acquisition-Program-Specialist_JR00128598-1",
+      "requisition": "JR00128598",
+      "employer": "sunlife",
+      "title": "Talent Acquisition Program Specialist"
+    },
+    {
+      "current_index": 114,
+      "previous_index": 81,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Toronto-Ontario/Strategy-Consultant---Market-Research_JR00128671-1",
+      "requisition": "JR00128671",
+      "employer": "sunlife",
+      "title": "Strategy Consultant - Market Research"
+    },
+    {
+      "current_index": 115,
+      "previous_index": 82,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/US-Employees-Remote/Stop-Loss---Health-Claim-Analyst_JR00128026-2",
+      "requisition": "JR00128026",
+      "employer": "sunlife",
+      "title": "Stop Loss & Health Claim Analyst"
+    },
+    {
+      "current_index": 116,
+      "previous_index": 83,
+      "basis": "requisition",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Dallas-TX-Group-Sales-Office-007/Small-Business-Sales-Specialist---Dallas-Fort-Worth_JR00128334-2",
+      "requisition": "JR00128334",
+      "employer": "sunlife",
+      "title": "Small Business Sales Specialist - Dallas/Fort Worth"
+    },
+    {
+      "current_index": 184,
+      "previous_index": 100,
+      "basis": "requisition",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Burlington-ON/Associate--Commercial-Banking_2620577",
+      "requisition": "2620577",
+      "employer": "cibc",
+      "title": "Associate, Commercial Banking"
+    }
+  ]
+}

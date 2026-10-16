@@ -1,0 +1,338 @@
+{
+  "checked_date": "2026-10-16",
+  "source_file": "/workspace/sites/career/authoring/search_october16/priority-main-details.json",
+  "source_capture_count": 89,
+  "existing_alias_file": "/workspace/sites/career/authoring/search_october16/existing-records.json",
+  "candidate_review_count": 6,
+  "candidate_review_note": "Plausible or conditional shortlist for parent review only; not application authorization or final eligibility. Adverts were read in full. Parent should verify current live status and worksite/commute where source is silent.",
+  "candidate_records": [
+    {
+      "source_index": 3,
+      "employer": "Range",
+      "title": "Social Impact Specialist",
+      "requisition_or_posting_id": "931",
+      "employer_advert_url": "https://job-boards.greenhouse.io/range/jobs/5255032007",
+      "location": {
+        "as_listed": "Toronto, ON, Canada",
+        "worksite_model": "Toronto area listed",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "Full-time status not explicit in captured body; Toronto role, #LI-Onsite; up to 10% travel.",
+      "salary": "CAD $60,000–$75,000; performance rewards/incentive programs also mentioned.",
+      "deadline": "No deadline in advert; Greenhouse metadata application_deadline is null.",
+      "central_duties": "Own a portfolio of local/international charitable partners through application review, due diligence, agreements, relationships and impact reporting; track milestones; contribute to the annual impact report and email/social/newsletter/blog/intranet content; organize volunteer and partner events and research benchmarks.",
+      "essential_requirements": "Bachelor’s in international development, nonprofit management, business, communications or related field, or equivalent experience; project management; strong writing, research/critical thinking, attention to detail; MS Office; travel ability. The stated 1–3 years in grants/charitable partnerships/CSR/philanthropy is explicitly a bonus, not a minimum.",
+      "candidate_review_note": "Climate MSc, marketing degree, research methods, communications and project/client work may transfer; verify examples of writing, project ownership and quantifiable outcomes. Environment/social-impact work is a close topic fit.",
+      "application_route_and_constraints": "Apply through Greenhouse advert. Disability accommodation can be requested during application.",
+      "ai_policy": "Employer may use AI throughout recruitment to screen, assess or select; tools assist but final decisions are human.",
+      "candidate_gate_or_uncertainty": "Ontario onsite attendance/commute is likely required; no remote model stated.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    },
+    {
+      "source_index": 7,
+      "employer": "Clipboard",
+      "title": "Client Support Specialist (Workplaces - B2B)",
+      "requisition_or_posting_id": null,
+      "employer_advert_url": "https://jobs.ashbyhq.com/clipboard/76a2e3cc-4426-4492-890d-370f1bf8bc69",
+      "location": {
+        "as_listed": "Remote (Canada, UK, EU) · London · United Kingdom",
+        "worksite_model": "Remote Canada listed; Ontario eligibility needs review",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "100% remote; advert explicitly lists Remote Canada, UK and EU. No schedule or term stated.",
+      "salary": "Not stated.",
+      "deadline": "No closing date or application pause date stated; company says it may periodically pause applications due to volume.",
+      "central_duties": "Support B2B workplace customers by voice and email; resolve real-time shift, payment and platform issues; investigate cases in Zendesk/portal, document accurately, troubleshoot or escalate, identify recurring issues and work across Billing, Account Management and Worker Operations.",
+      "essential_requirements": "Open to all experience levels; no degree required. Professional spoken/written English, customer orientation, problem solving, accountability and accurate documentation.",
+      "candidate_review_note": "Candidate’s customer-facing client project work and AI response evaluation may offer transferable communication/problem-solving examples, but conventional customer service history is not established.",
+      "application_route_and_constraints": "Application via Ashby; process: application, case study, hiring manager interview, executive interview.",
+      "ai_policy": "No applicant-facing AI rule or employer recruitment AI use stated in captured advert.",
+      "candidate_gate_or_uncertainty": "Remote Canada implies Ontario eligibility, though exact provincial hiring/payroll eligibility not stated. This is B2B support for healthcare facilities, not clinical work; expect voice/email service workload.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    },
+    {
+      "source_index": 20,
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "requisition_or_posting_id": "REF2352O",
+      "employer_advert_url": "https://jobs.smartrecruiters.com/Klick1/744000155833978-project-specialist-communications",
+      "location": {
+        "as_listed": "Toronto, Ontario, Canada",
+        "worksite_model": "Toronto area listed",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "Toronto role; exact onsite/remote pattern and hours not stated. Existing role.",
+      "salary": "CAD $60,000–$70,000 base.",
+      "deadline": "No deadline stated.",
+      "central_duties": "Coordinate global awards submissions: manage timelines, entry requirements, assets and approvals; gather campaign credits/case details from teams; prepare and submit accurate entries; track deadlines, fees, status and reporting records.",
+      "essential_requirements": "Project coordination track record across multiple projects/deadlines using spreadsheets/Office/Google Workspace; written communication evidence may come from school, internship, portfolio, editorial, marketing or comms work; organize details among stakeholders; interest in healthcare, advertising, creative, awards or communications evidenced by coursework, internships, volunteer work or projects. No numeric minimum years stated.",
+      "candidate_review_note": "Excellent fit to candidate communication/marketing education, research and project examples if application can demonstrate schedule, evidence gathering and precise writing. Specifically allows coursework/projects and content portfolio.",
+      "application_route_and_constraints": "Apply through SmartRecruiters; after applying, candidate might receive two short Predictive Index assessments. Accommodation can be requested through careers@klick.com.",
+      "ai_policy": "No applicant-authored AI policy or employer AI recruitment use specified. AI comfort is a desired qualification.",
+      "candidate_gate_or_uncertainty": "Possible agency/health communications context; no regulated clinical qualification appears required.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    },
+    {
+      "source_index": 54,
+      "employer": "BMO",
+      "title": "Resource & Project Specialist",
+      "requisition_or_posting_id": null,
+      "employer_advert_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Resource---Project-Specialist_R260028413",
+      "location": {
+        "as_listed": "Toronto, ON, CAN",
+        "worksite_model": "Toronto area listed",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "250 Yonge Street, Toronto; no remote/hybrid statement in captured body. Full-time status not explicit in text.",
+      "salary": "CAD $45,000–$100,000 salaried range (very broad).",
+      "deadline": "Advert states 10/29/2026.",
+      "central_duties": "Own daily creative-team resourcing, intake, capacity planning, scheduling, freelance onboarding, workflow and project-status communication; use ClickUp and Ziflow processes; check brief completeness/approval, balance scopes and timelines, identify delivery risks and remove blockers.",
+      "essential_requirements": "Strong ClickUp or similar PM tool proficiency; experience managing creative teams or agency/in-house creative workflows; ability to balance multiple stakeholder priorities and negotiate workable compromises; organization, detail and communication. No years specified.",
+      "candidate_review_note": "Possible adjacent route via client web projects and AI-assisted production only if candidate can substantiate actual workflow/resource management and PM tool usage; advert seeks direct creative-team/agency workflow experience.",
+      "application_route_and_constraints": "Apply through BMO Careers. Application-specific questions/materials not stated in capture.",
+      "ai_policy": "No recruitment AI policy found in captured advert.",
+      "candidate_gate_or_uncertainty": "Conditional only: direct creative resourcing/ClickUp experience is a meaningful unverified gate; Toronto office commute.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    },
+    {
+      "source_index": 70,
+      "employer": "dentsu / iProspect",
+      "title": "Account Coordinator",
+      "requisition_or_posting_id": null,
+      "employer_advert_url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Account-Coordinator_R1130852-1",
+      "location": {
+        "as_listed": "Toronto",
+        "worksite_model": "Toronto area listed",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "Toronto; permanent status is not explicitly stated, though benefits are described for permanent employees. Location page does not state hybrid/remote schedule.",
+      "salary": "CAD $45,000–$55,000.",
+      "deadline": "No deadline stated.",
+      "central_duties": "Support account leads with client-project setup, IDs/estimates/billing coordination, timelines, briefs and deliverable lists; document decisions and next steps; coordinate meetings, weekly status, client feedback and project records; monitor competitor activity.",
+      "essential_requirements": "Up to 1 year relevant experience including internship/co-op; strong communication, organization, deadline management, detail, initiative, adaptability and Office; interest in advertising/marketing/creative.",
+      "candidate_review_note": "Entry level and degree not required. Marketing qualification and project/client web work potentially relevant; candidate’s AI evaluation could support careful content review. Check that stakeholder/client coordination examples are concrete.",
+      "application_route_and_constraints": "Apply through dentsu Workday. No special materials beyond application listed in capture.",
+      "ai_policy": "dentsu uses AI in sourcing and screening only; other parts of the application and hiring process do not use AI.",
+      "candidate_gate_or_uncertainty": "Role is account/project coordination, not SDR; the captured duties do not require cold calling. Toronto attendance expectation unclear.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    },
+    {
+      "source_index": 84,
+      "employer": "Informa",
+      "title": "Sales Support & Communications Coordinator",
+      "requisition_or_posting_id": "REF23621W",
+      "employer_advert_url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000154524307-sales-support-communications-coordinator",
+      "location": {
+        "as_listed": "Toronto, ON, Canada",
+        "worksite_model": "Toronto area listed",
+        "ontario_eligibility": "Ontario site/remote status as stated; commute/remote hiring limits are only flagged where not clear."
+      },
+      "employment": "Toronto office; expected in-person work at least three days weekly and onsite event duties. Employment type/term not stated in captured text.",
+      "salary": "CAD $60,000–$70,000. Existing vacancy.",
+      "deadline": "No application deadline stated.",
+      "central_duties": "Coordinate exhibitor account updates and applications, billing reconciliation, vendor onboarding/rebooking and communications, vendor portal/website updates, sponsor fulfillment, signage and activations, event logistics, stakeholder updates and onsite execution.",
+      "essential_requirements": "Business/marketing/related bachelor’s preferred; 1–3 years relevant experience; communication, service, organization, CRM/Office/website content management, event logistics/vendor onboarding/sponsor activations and collaboration.",
+      "candidate_review_note": "Candidate’s marketing degree and client website/communications projects may transfer, but event execution, CRM and vendor/sponsor account experience are not established.",
+      "application_route_and_constraints": "Apply via SmartRecruiters. Informa applicant privacy notice linked; no extra materials or filename instructions captured.",
+      "ai_policy": "No recruitment AI policy found in captured advert.",
+      "candidate_gate_or_uncertainty": "Sales support is vendor/sponsor account servicing, not an SDR role; no cold calls are stated. Still, confirm comfort with client contact, rebooking, onsite order taking/cash collection and event duties.",
+      "source_capture": "Full advert text in priority-main-details.json; extracted from source advert, not listing summary."
+    }
+  ],
+  "duplicate_or_existing_alias_records": [
+    {
+      "source_index": 0,
+      "employer": "Lyft",
+      "title": "Social Support Associate, Customer Care Operations",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8750763002?gh_jid=8750763002",
+      "existing_alias": "PAST-117; same requisition 8750763002, different source URL",
+      "handling": "Probable repost/alias; exclude from new-role count."
+    },
+    {
+      "source_index": 8,
+      "employer": "Clipboard",
+      "title": "Operations Strategy Associate",
+      "url": "https://jobs.ashbyhq.com/clipboard/0b5b7922-f6fc-4e75-a0e8-6065036b816c",
+      "existing_alias": "S26-005; same employer/title, different URL",
+      "handling": "Probable alias; keep separate record only if parent confirms current posting differs materially."
+    },
+    {
+      "source_index": 11,
+      "employer": "Isaac",
+      "title": "Operations Sales & Marketing Coordinator",
+      "url": "https://jobs.ashbyhq.com/IsaacOperations/7fc01643-342c-40fc-8cdc-a39389b35356",
+      "existing_alias": "Existing record 014 / isaac_marketing; older LinkedIn URL",
+      "handling": "Probable repost/alias; sales workflow must be checked for outbound duties."
+    },
+    {
+      "source_index": 14,
+      "employer": "Sailor Health",
+      "title": "Provider Support Coordinator",
+      "url": "https://jobs.ashbyhq.com/sailorhealth/a2116ea3-8952-4765-9c71-8eba945e5e2b",
+      "existing_alias": "PAST-200; different Ashby URL",
+      "handling": "Probable alias; likely healthcare-provider support, keep separate pending parent review."
+    },
+    {
+      "source_index": 28,
+      "employer": "Quadient",
+      "title": "Content Specialist",
+      "url": "https://jobs.smartrecruiters.com/Quadient1/744000153562463-content-specialist",
+      "existing_alias": "DS26-053 / content_quadient",
+      "handling": "Probable repost/alias; 2–3+ years content/SEO/AEO and Markham hybrid; not counted as new."
+    },
+    {
+      "source_index": 30,
+      "employer": "WildBrain",
+      "title": "Sales & Content Coordinator",
+      "url": "https://jobs.smartrecruiters.com/WildBrain/3743990015135807-sales-content-coordinator",
+      "existing_alias": "S22-057; existing Indeed-sourced record",
+      "handling": "Probable alias/repost. Current advert includes Toronto hybrid and $55k–$65k; parent can compare old capture."
+    },
+    {
+      "source_index": 31,
+      "employer": "WildBrain",
+      "title": "Digital Asset Coordinator",
+      "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator",
+      "existing_alias": "DS26-038 / content_wildbrain",
+      "handling": "Probable alias/repost; $45k–$52k, Toronto, metadata/CMS accuracy role; parent can compare."
+    },
+    {
+      "source_index": 38,
+      "employer": "UHN",
+      "title": "Research Analyst I",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154462139-research-analyst-i",
+      "existing_alias": "PAST-176; separate current posting URL",
+      "handling": "Alias title; clinical/research criteria not included in shortlist."
+    },
+    {
+      "source_index": 47,
+      "employer": "UHN",
+      "title": "Research Analyst I",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000151706509-research-analyst-i",
+      "existing_alias": "PAST-176; separate current posting URL",
+      "handling": "Alias title; clinical/research criteria not included in shortlist."
+    },
+    {
+      "source_index": 48,
+      "employer": "UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000150205896-incident-coordinator",
+      "existing_alias": "GovJobsGTA full advert index 48, requisition 744000154688959",
+      "handling": "Duplicate; use corrected GovJobs capture including 3 in-office days."
+    },
+    {
+      "source_index": 66,
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685",
+      "existing_alias": "workday_requirements.json",
+      "handling": "Duplicate of parent Workday detail extraction."
+    },
+    {
+      "source_index": 67,
+      "employer": "Dentsu",
+      "title": "Workplace Experience Coordinator",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Workplace-Experience-Coordinator_R1110236",
+      "existing_alias": "workday_requirements.json",
+      "handling": "Duplicate of parent Workday detail extraction."
+    },
+    {
+      "source_index": 68,
+      "employer": "Dentsu",
+      "title": "Coordinator, Client Operations",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
+      "existing_alias": "workday_requirements.json",
+      "handling": "Duplicate of parent Workday detail extraction."
+    },
+    {
+      "source_index": 76,
+      "employer": "City of Toronto",
+      "title": "PROGRAM COORDINATOR TECHNOLOGY SERVICES",
+      "url": "https://jobs.toronto.ca/jobsatcity/job/Toronto-PROGRAM-COORDINATOR-TECHNOLOGY-SERVICES-ON-M5V-3C6/606826317/",
+      "existing_alias": "university_city_web_text_captures/program_coordinator_technology_city_toronto.txt",
+      "handling": "Duplicate of direct City capture."
+    },
+    {
+      "source_index": 81,
+      "employer": "City of Toronto",
+      "title": "Energy Management Analyst",
+      "url": "https://jobs.toronto.ca/jobsatcity/job/TORONTO-ENERGY-MANAGEMENT-ANALYST-ON-M/606611117/",
+      "existing_alias": "GovJobsGTA capture; closed Oct 15",
+      "handling": "Duplicate and closed; exclude."
+    }
+  ],
+  "screened_out_examples": [
+    {
+      "source_index": 9,
+      "employer": "Cohere",
+      "title": "Data Annotation Specialist, Data Science",
+      "gate_evidence": "Full advert asks for Python, data-science packages, SQL and code debugging/rewriting; advanced coding requirement outside candidate profile."
+    },
+    {
+      "source_index": 5,
+      "employer": "Open Farm",
+      "title": "Financial Analyst – New Graduate ",
+      "gate_evidence": "New-graduate financial analyst route; finance/accounting specialization and qualifications not evidenced."
+    },
+    {
+      "source_index": 21,
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "gate_evidence": "Winter 2027 student/seasonal internship route; not a regular career vacancy."
+    },
+    {
+      "source_index": 26,
+      "employer": "Klick Health",
+      "title": "Medical Editor",
+      "gate_evidence": "Medical Editor requires regulated/clinical subject matter expertise."
+    },
+    {
+      "source_index": 27,
+      "employer": "Quadient",
+      "title": "Parts Coordinator - Onsite Markham",
+      "gate_evidence": "Parts coordinator is technical/inventory operation outside environmental, research, communications, or general operations profile."
+    },
+    {
+      "source_index": 50,
+      "employer": "BMO",
+      "title": "Blue Rewards - Marketing Specialist, Partner Marketing",
+      "gate_evidence": "BMO Blue Rewards Marketing Specialist requires minimum 2 years related work, solid digital marketing and campaign/client management; paid campaign execution not established."
+    },
+    {
+      "source_index": 52,
+      "employer": "BMO",
+      "title": "Client Service Assistant",
+      "gate_evidence": "BMO investment-administration role requires typically 3–5 years and advanced investment process/proprietary product knowledge."
+    },
+    {
+      "source_index": 63,
+      "employer": "Clio",
+      "title": "Content Specialist, Enterprise",
+      "gate_evidence": "Clio Enterprise Content Specialist requires 3–5 years content marketing, ideally B2B SaaS/legal, plus content examples/portfolio; candidate writing/SEO evidence uncertain."
+    },
+    {
+      "source_index": 64,
+      "employer": "Clio",
+      "title": "Workflow Consultant",
+      "gate_evidence": "Clio Workflow Consultant explicitly requires hands-on legal work experience; also product sales/closing duties."
+    },
+    {
+      "source_index": 85,
+      "employer": "Informa",
+      "title": "Marketing Coordinator",
+      "gate_evidence": "Informa Marketing Coordinator requires 2+ years paid ads, campaign metrics, email automation and collateral production; specialized direct execution not evidenced."
+    },
+    {
+      "source_index": 87,
+      "employer": "Aviva",
+      "title": "Account Specialist – Warranty and Service Contracts",
+      "gate_evidence": "Aviva Account Specialist requires 2–4 years in warranty/service contract/F&I/underwriting/pricing/contract analysis."
+    },
+    {
+      "source_index": 88,
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "gate_evidence": "Alan Strategy & Operations requires 1–4 years consulting/banking/M&A/high-growth startup/founder and Toronto office 5 days weekly; domain/experience fit too uncertain for shortlist."
+    }
+  ]
+}

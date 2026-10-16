@@ -18,3 +18,32 @@ authoring/qa_september19_wide/
 authoring/qa_september19_extra/
 
 authoring/search_october06_full/qa/
+
+# Reproducible October 16 QA renders and redundant acquisition mirrors.
+authoring/search_october16/qa/
+authoring/search_october16/full-ads/
+authoring/search_october16/provider-captures/
+authoring/search_october16/extraction/charityvillage_html/
+authoring/search_october16/extraction/goodwork_html/
+authoring/search_october16/extraction/workinnonprofits_html/
+authoring/search_october16/extraction/university_city_web_text_captures/
+authoring/search_october16/govjobs/*.html
+authoring/search_october16/jobbank/*.html
+authoring/search_october16/workday/
+authoring/search_october16/expanded-discoveries-partial.json
+
+# Keep normalized scan snapshots, not redundant per-request response mirrors.
+authoring/career-ops/runs/2026-10-16T*/*
+!authoring/career-ops/runs/2026-10-16T*/boards.json
+!authoring/career-ops/runs/2026-10-16T*/result.json
+!authoring/career-ops/runs/2026-10-16T*/screening-decisions.json
+
+# Large public source captures are tracked as lossless gzip archives.
+authoring/career-ops/runs/2026-10-16T00-06-59-159Z/boards.json
+authoring/career-ops/runs/2026-10-16T00-06-59-159Z/screening-decisions.json
+authoring/career-ops/runs/2026-10-16T00-20-00-072Z/boards.json
+authoring/career-ops/runs/2026-10-16T00-20-00-072Z/screening-decisions.json
+authoring/career-ops/runs/2026-10-16T00-37-18-373Z/boards.json
+authoring/career-ops/runs/2026-10-16T00-37-18-373Z/screening-decisions.json
+authoring/search_october16/expanded-boards.json
+authoring/search_october16/main-details.json

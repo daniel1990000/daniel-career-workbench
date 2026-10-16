@@ -1,0 +1,31 @@
+{
+  "checked_date": "2026-10-16",
+  "coverage": {
+    "CharityVillage": {
+      "listing_pages": 28,
+      "unique_ads": 202,
+      "full_ad_captures": 202,
+      "nonduplicate_broad_leads": 147,
+      "family_title_candidates": 13
+    },
+    "GoodWork": {
+      "direct_postings": 48,
+      "full_ad_captures": 48,
+      "new_candidate_records": 2,
+      "seniority_holds": 4,
+      "duplicates": 4
+    },
+    "WorkInNonProfits": {
+      "direct_postings": 16,
+      "full_ad_captures": 16,
+      "new_candidate_records": 7,
+      "seniority_holds": 1,
+      "duplicates": 2
+    }
+  },
+  "machine_candidate_total_before_eligibility": 22,
+  "quality_candidate_count_before_requirement_review": 22,
+  "seniority_or_other_holds": 139,
+  "duplicate_count": 31,
+  "scope_notes": "Source acquisition output; parent retains final eligibility and quality calls."
+}

@@ -49,3 +49,29 @@ Important limits: AECOM hit its 5,000-posting safety cap. Ada returned a 404. Ze
 ## Rebuilding this search's deliverables
 
 `authoring/search_october06_full/` retains normalized source captures, full-ad evidence, curated records and preparation scripts. `build.py` generates the PDF pairs and record overlay from `curated.json`; `screen.py` writes the requirements-review ledger; `finish_screening.py` adds the final explicitly labelled title-triage pass; `finalize.py` builds the report and downloadable ZIP. After rebuilding records/screening, refresh the scanner with the saved capture so discovery and annotations reflect the current cohort. Review generated documents before publication.
+
+
+## 16 October proxy runtime and new cohort
+
+When this managed environment provides an HTTP proxy, run:
+
+```sh
+CAREER_OPS_TRUST_PROXY_EGRESS=1 node --import ./authoring/career-ops/proxy-runtime.mjs authoring/career-ops/refresh.mjs
+```
+
+The opt-in loader uses Undici 7's `EnvHttpProxyAgent` for Node 24 global fetch. This fixes vacancy API checks that otherwise bypassed the session proxy. Pinned vendor modules and their URL/SSRF guards are unchanged. The loader does nothing without the explicit flag and configured proxy. Undici 8 is incompatible with this Node runtime's global-fetch handler.
+
+The 16 October acquisition returned 21,265 posting occurrences from the configured 77 sources; 281 additional ATS endpoints returned 6,822 occurrences. These overlap and are not unique eligible jobs. A saved-capture replay performs fresh API checks while retaining the acquisition date. The latest cohort adds 19 records and 16 tailored pairs, with three holds. Five closer options, ten conditional fits and one high stretch do not meet the requested 100 high-quality-new-role target; the shortfall is explicit in the website and downloadable summary.
+
+`python authoring/search_october16/curate.py` and `python authoring/search_october16/build.py` rebuild the parent-reviewed cohort. Source JSON retains the retrieved full text, URLs and provenance. Redundant raw HTML, per-request mirrors and QA PNGs remain local and are ignored; selected-source evidence is also in the downloadable batch. Review depth is explicit in the 935-URL ledger. User-confirmed Excel PivotTables/VLOOKUP is included; carbon accounting is not claimed. Existing vacancy identities, application outcomes, storage keys and downloads are preserved.
+
+Large JSON captures from this search are stored as lossless `.json.gz` files to satisfy the source repository's object-size limit. Before a saved-capture replay or rebuilding on a fresh checkout, restore them locally (the uncompressed counterparts are ignored):
+
+```sh
+python - <<'PY_RESTORE'
+from pathlib import Path
+import gzip
+for p in Path('authoring').rglob('*.json.gz'):
+    p.with_suffix('').write_bytes(gzip.decompress(p.read_bytes()))
+PY_RESTORE
+```

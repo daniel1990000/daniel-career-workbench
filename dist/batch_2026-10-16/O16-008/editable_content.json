@@ -1,0 +1,83 @@
+{
+  "id": "O16-008",
+  "employer": "Toronto Zoo",
+  "title": "PantherAI Research Assistant",
+  "instruction_version": "v15 | 13 October employment correction | 16 October 2026 batch",
+  "resume": {
+    "subtitle": "Environmental Research & Data Quality",
+    "summary": "Environmental MSc graduate with current AI response evaluation and past scientific senior review. Academic GIS and survey analysis complement experience checking model outputs against evidence, relevant to PantherAI annotation and validation work.",
+    "experience": [
+      {
+        "org": "DataAnnotation",
+        "role": "Freelance AI response evaluation and text revision",
+        "date": "March 2026 - present",
+        "bullets": [
+          "Evaluate AI responses and revise text for freelance assignments."
+        ]
+      },
+      {
+        "org": "Outlier.AI",
+        "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+        "date": "November 2024 - September 2026",
+        "bullets": [
+          "Evaluated scientific and policy AI outputs against source evidence and project criteria; identified factual errors, inconsistent data and unsupported citations.",
+          "Explained corrections and documented review findings for project leads across concurrent assignments with different specifications."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "org": "Blue Belt governance in St Helena",
+        "role": "MSc dissertation | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Conducted stakeholder interviews and analysed policy documents for a 9,850-word dissertation on governance and stakeholder dynamics.",
+          "Coded qualitative evidence in NVivo and compared interview perspectives with documentary sources."
+        ]
+      },
+      {
+        "org": "GIS and remote sensing",
+        "role": "Academic projects | King's College London",
+        "date": "2024",
+        "bullets": [
+          "Used Sentinel-2 imagery in Google Earth Engine for NDVI/NBR change analysis and QGIS for mapping.",
+          "Completed a QGIS multicriteria suitability analysis for Virunga; kept methods and spatial-data decisions explicit."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "org": "King's College London",
+        "date": "Awarded January 2025",
+        "degree": "MSc Climate Change: Environment, Science & Policy",
+        "grade": "Merit"
+      },
+      {
+        "org": "University of Greenwich",
+        "date": "2023",
+        "degree": "BA (Hons) Marketing Management",
+        "grade": "2:1",
+        "detail": "Study abroad at Hochschule München."
+      }
+    ],
+    "skills": [
+      [
+        "Environment",
+        "Policy document analysis; stakeholder interviews; NVivo; academic QGIS and Google Earth Engine."
+      ],
+      [
+        "Analysis",
+        "SPSS survey analysis; data consistency checks; Excel (PivotTables, VLOOKUP); Word; PowerPoint."
+      ]
+    ]
+  },
+  "letter": {
+    "greeting": "Hi team,",
+    "paragraphs": [
+      "I'm applying for PantherAI Research Assistant at Toronto Zoo. Comparing model predictions with manual observations is a research task where my scientific AI review background and environmental MSc offer relevant starting evidence.",
+      "My environmental MSc included stakeholder interviews, policy analysis and academic GIS. I currently evaluate AI responses and revise text at DataAnnotation. Previously, I reviewed scientific and policy outputs at Outlier, checking sources, data consistency and the reasoning behind claims.",
+      "I would bring a habit of checking a model’s output against evidence to the video annotation and validation work, and I am interested in learning the project’s concordance-testing methods. My MSc also involved quantitative survey work and academic GIS, which required me to explain both a result and its limits."
+    ],
+    "closing": "Thanks for your time."
+  }
+}
