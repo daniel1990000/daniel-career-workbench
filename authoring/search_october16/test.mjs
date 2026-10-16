@@ -44,5 +44,7 @@ assert(fs.readFileSync('dist/pr-tracking.js','utf8').includes('daniel-pr-routes-
 const income=rows.filter(r=>r.route==='income');assert.equal(income.length,93);assert.equal(new Set(income.map(r=>r.income_worksite_group)).size,93,'Same family/site counted more than once');
 const phase1=JSON.parse(fs.readFileSync('authoring/search_october16/phase1-records.json'));for(const r of phase1){const current=rows.find(x=>x.uid===r.uid);assert(current);for(const field of ['id','url','requisition','resume_path','letter_path'])assert.equal(current[field],r[field],'First published cohort identity/path changed');}
 assert(income.every(r=>!r.night_or_early),'Explicit overnight or early-start role survived availability gate');
-for(const r of income){assert.equal(r.priority,'Optional income');assert.equal(r.eligibility,'Verify first');assert(r.gap.includes('weekly hours'));assert(r.teer_note.includes('No skilled'));if(r.wage_conflict)assert.equal(r.salary_floor,null);assert(r.source_type.includes('employer'));}
+for(const r of income){assert.equal(r.priority,'Optional income');assert.equal(r.eligibility,'Verify first');assert(r.gap.includes('weekly hours'));assert(r.client_pair_folder);assert(!r.packet_zip_path);assert(r.teer_note.includes('No skilled'));if(r.wage_conflict)assert.equal(r.salary_floor,null);assert(r.source_type.includes('employer'));}
 console.log('PASS: 112 unique new identities, 109 specific pairs, 93 trainable income routes counted once per family/site, conditional wage/shift/physical checks, source hashes and all prior identities/history preserved.');
+
+const {execFileSync}=await import('node:child_process');execFileSync(process.execPath,['authoring/search_october16/test-zip.cjs'],{stdio:'inherit'});

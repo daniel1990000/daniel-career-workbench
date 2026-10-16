@@ -25,3 +25,6 @@ dialog{width:min(900px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding
 .access-review{padding:14px 18px;margin:16px 0;background:#f4efe5;border:1px solid #d9cebb;border-radius:10px;line-height:1.6}
 .access-review[hidden]{display:none}.access-review p{margin:5px 0 10px}.access-review summary{cursor:pointer;font-weight:600}
 .travel-summary{padding:16px;border:1px solid #d9cebb;background:#faf7f0;border-radius:10px;margin-bottom:20px}.travel-summary .detail-section{margin-top:16px}
+
+.doc-links .pair-download{font:inherit;color:var(--teal);padding:0;text-align:left}.pair-download:disabled{opacity:.6;cursor:wait}
+@media(max-width:620px){.doc-links .pair-download{min-height:40px;padding:8px 0}}
