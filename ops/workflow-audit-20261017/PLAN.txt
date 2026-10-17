@@ -1,0 +1,366 @@
+CAREER WORKBENCH: WORKFLOW AUDIT AND IMPROVEMENT PLAN
+17 October 2026 | Planning deliverable; proposed product changes are not implemented
+
+Assessment
+
+The workbench is usable for a supervised job search. Its identity, preservation,
+recovery and preparation controls provide a sound foundation. It is not yet a
+fully validated application-delivery workflow. The next improvements should
+connect the existing stages, bring unresolved facts into the daily queue, and
+reduce the work needed to move a suitable lead into a reviewed application.
+
+This audit covers source discovery, triage, qualification, daily prioritization,
+candidate evidence, preparation, documents, forms, tracking, recovery, interviews,
+learning, progress and release controls. No fresh vacancy scan or employer-form
+submission ran. Vacancy recommendations below refer to retained evidence, not a
+new availability check. No application PDF was authored or recertified.
+
+Scope and source
+
+- Repository HEAD: dc8c87f0c499a70e66a071be4ec6abd6c4c34337, full history.
+- Runtime files match recorded deployed commit
+  407f99fb168143f8d378aaae2d3b7b4d598f99ea (no dist diff).
+- Sites metadata readback confirms active v39, owner-only access, no external
+  visitors and no automations. Browser tests used localhost, not the live origin.
+- The available source checkout cannot read Daniel's actual browser history.
+  Fresh-profile initial records are source defaults, not his current records.
+- Current scope: full-time employee career work in Toronto/GTA, then Canada
+  remote work eligible from Ontario. Keep qualifications, terms, authorization
+  and NOC/CEC separate. Preserve selected stretches and the v15 evidence rules.
+- This /plan request authorizes the audit and plan. Product fixes below remain
+  proposed; the live site, source runtime and application records are unchanged.
+
+1. VERIFIED BASELINE
+
+Passed in this environment:
+
+- npm run startup; npm ci --ignore-scripts; complete npm test, exit 0.
+  The Node test runner reports 38/38, alongside the scanner, cohort, document,
+  preservation and Python checks. These tests do not establish factual hiring fit.
+- Handoff quality: 615/615 retained-field checks across 41 roles.
+- Recovery integrity: current scanner rejects tampered checkpoint results and
+  retains original observation dates. This is an offline fixture check.
+- Both upstream metadata checks: no newer unreviewed head/release at check time.
+- Historical preservation: 4,877 original files unchanged; five existing allowed
+  navigation/scan/discovery exceptions pass their guards.
+- Static inventory: 2,263 referenced application assets exist; 1,415 local HTML
+  links/resources across 109 HTML files resolve. Existence is not content review.
+- Real Chromium 154: five main pages at 1440, 390 and 320 CSS pixels, 15 page
+  visits; no page-script errors or HTTP 4xx/5xx on those page loads.
+- Real browser request -> local prepare:result -> browser result import; app
+  record bytes remain unchanged. Stale replay is rejected.
+- Complete backup restore into empty storage; corrupt preparation blocks export;
+  explicit recovery keeps the unreadable original in its recovery key.
+- An isolated test application tick removes that role from Today. Discovery
+  tabs/filter/search and employer-coverage search work. The Today skip link has
+  visible keyboard focus and reaches the next action control.
+
+Limits: this is one Chromium engine, emulated viewport widths and selected
+keyboard checks. It does not certify Safari/iOS, screen-reader behavior, full
+WCAG conformance, real device touch behavior or every modal state. No actual
+employer parser/form upload, independent PDF review or complete accepted-package
+pilot occurred. Do not treat the old release's browser-QA limitation as a claim
+that this new local audit verified the entire live service.
+
+Local evidence: work/workflow-audit-20261017/ contains raw browser observations,
+interaction receipts, screenshots, harnesses and command logs. VALIDATION.json
+beside this plan retains the bounded results and source bindings.
+
+2. PRIORITIZED IMPLEMENTATION
+
+P0 means address before claiming the connected workflow is fully ready. P1
+improves daily throughput after those controls work. Effort labels are relative
+engineering scope, not measured delivery dates or promised time savings.
+
+P0-A | IMP-014 | One consistent readiness assessment | Scope: medium
+
+Observed: Today shows 17 "Review application" and 21 "Resolve first" items in a
+fresh browser. Dentsu R1131685 and R1130852 lead the review list, although the
+retained preparation cohort marks both held. Their gap text still warns about
+Outlook/coordination and other facts; Today does not falsely claim they are ready
+to submit. The problem is inconsistent prioritization and repeated assessment.
+Today reads neither the newer review ledger nor local preparation state.
+
+Implement a derived assessment shared by Today, role details, Prepare and
+handoffs. Join exact vacancy identities to dated review observations and, in the
+browser, current preparation state. Show separate checks for live availability,
+deadline, essential requirements, employee terms/location, authorization, NOC,
+prior-submission history, final form and artifact review. Keep source conflicts
+visible. A passed PDF review must not imply that the live form is checked.
+
+Pass when: a known Dentsu hold appears with the same reason on all relevant
+surfaces; resolved facts require their original evidence; stale or conflicting
+annotations never clear a hold. Existing submission outcomes and selected WSP
+stretches retain their identities and state. CLI exports still label browser
+history unknown. Readiness is an operational assessment, not a CEC determination.
+
+P0-B | IMP-015 | Connect a reviewed lead to a tracked vacancy | Scope: medium
+
+Observed: retained WCH requisition 823 / Dayforce posting 3826 is the strongest
+apparently new research lead in the latest review. None of the 1,001 rows loaded
+by Prepare matches that requisition/title. Prepare accepts existing UIDs only.
+There is no complete handoff from that discovery to the preparation workspace.
+
+Add an explicit reviewed-lead promotion command. Supply the full retained advert,
+canonical employer/requisition identity, capture date/hash and review gates. Reuse
+an existing UID for an established alias; flag possible reposts for reconciliation.
+For a distinct vacancy, allocate one stable UID using the project's identity
+convention. Carry unresolved degree/form/history checks into the new record.
+Promotion means tracked lead, not qualified job, prepared package or submission.
+
+Pass when: this retained WCH case can enter Today/Prepare with one identity and
+its original limitations; repeating promotion creates no second vacancy. An MD
+Analytics alias reuses/links existing records without deleting either UID or
+changing outcomes. A changed requisition remains distinguishable. Recheck WCH's
+current advert before treating the retained lead as available.
+
+P0-C | IMP-016 | Make daily task export match the work to do | Scope: small
+
+Observed in real browser: an explicit due task appears in Today, but "Download
+next 5" omits it because the handler exports review + verify only. Searching
+"Dentsu" displays two actions while that button exports five global items.
+The current button also disables when only follow-up tasks remain.
+
+Use one explicit action list for display and export. Put dated interview/test/
+response obligations and imminent deadlines before ordinary preparation. Keep
+each task's purpose and due date. Add a visible export choice for the displayed
+results versus the overall queue, or label the global export unambiguously.
+Retain the existing single-role export and personal-note exclusion.
+
+Pass when: a due-only queue remains exportable, the exact due task appears once,
+terminal outcomes stay excluded, and filtered export matches its label. Export
+creates a preparation task and does not record a message as sent.
+
+P0-D | IMP-019 | Complete one real preparation pilot | Scope: evidence-dependent
+
+Observed: earlier three-case cohort remains held with no accepted new PDF. This
+audit's browser pilot validates software plumbing with a synthetic revision;
+it does not validate application quality or overall preparation effort.
+
+At the next requested application, choose a current role with a plausible entry
+route and resolve its material unknowns. Use the exact browser request if supplied;
+otherwise keep submission history unknown until the actual apply decision. Reuse
+allowed candidate originals, map the full advert, produce v15 documents and the
+employer's requested formats. Inspect the final questions and parse results where
+accessible. Complete independent factual and every-page visual PDF review bound
+to exact hashes. Update editable source, linked downloads, aliases and ZIPs together.
+
+Track collection, reading, drafting, review, waiting, retries and corrections from
+the session start. Do not rerun the completed scanner timing benchmark to answer
+this different question. Missing full timing or usage means unknown, not savings.
+
+Pass when: one application package is accepted for delivery with truthful claims,
+working downloads, actual-file review receipts, form limits/answers and an honest
+remaining-check list. Submission itself requires Daniel's instruction. If a
+material eligibility/source gate cannot resolve, retain the hold and select a
+different role for the pilot rather than inventing a passed example.
+
+P1-A | IMP-017 | Fix the two observed display defects | Scope: small
+
+- Employer coverage grows to 476 CSS pixels at both 390- and 320-pixel viewports.
+  Ordinary prose in company cards extends off-screen. Correct grid minimums,
+  child min-width and wrapping in the generator as well as its generated page.
+  Preserve data-table exceptions where they are needed.
+- Today/Prepare inherit white .brand text on a white header: computed foreground
+  and background both rgb(255,255,255). The name disappears; its small subtitle
+  also has weak contrast. Scope the header colors without changing dark sidebars.
+
+Pass when: company prose reflows at 320 and 390 pixels, the document has no
+unnecessary horizontal overflow, and brand text meets relevant text-contrast
+criteria. Inspect keyboard focus and desktop/mobile screenshots after the fix.
+Keep intentional horizontal navigation scrolling usable and discoverable.
+
+P1-B | IMP-018 | Reduce initial payload and scrolling | Scope: medium
+
+Observed on a fresh local context: Today loads 8,155,365 decoded resource bytes;
+Prepare loads 8,190,838. These are decoded resource totals, not compressed network
+transfer, user bandwidth or overall task time. Default Discovery is 52,958 CSS
+pixels tall at 1440 width and 72,919 at 320. Today is 12,608/30,832 pixels tall.
+
+Keep the static architecture. First add bounded result pages or Show more with
+total counts, accessible focus and preserved filters. Default Today to a small
+action batch with an explicit full-list control. Load archive/detail datasets
+when needed, retaining stable UID lookup, tracking keys and all historical URLs.
+Verify whether payload reduction also improves measured parse/render work before
+adding bundlers, a backend, external providers or new infrastructure.
+
+Pass when: initial views render a bounded number of cards, all results remain
+findable, deep links resolve, and complete handoffs retain required evidence.
+Measure cold/warm decoded and transfer sizes, scripting and interaction under the
+same device/throttle conditions before and after. Set numeric budgets from that
+baseline; no hiring, token, cost or total-session speed claim follows by default.
+
+P1-C | IMP-020 | Improve sourcing and referral decisions | Scope: process first
+
+Observed: the latest 77-source scan retained 20,804 posting occurrences and 389
+title/location candidates; 139 are career-review triage, not qualified roles.
+UofT/Ada errors, AECOM's cap and other limitations remain explicit. Daniel has a
+possible WSP referral, with team/office/status unknown. Current UI emphasizes
+boards and applications rather than a small target-employer/contact work list.
+
+Keep environmental/policy/GIS, research/editorial and market-research routes tied
+to evidenced duties. Track for each source its last successful check, coverage
+limits, distinct relevant leads, full reviews, unresolved reasons and review
+effort. Count canonical vacancies once. Inspect failures through permitted sources;
+a zero/error is not proof of no vacancies. Use manual advert ingestion for leads
+outside active providers. Expand feeds only when they add useful coverage.
+
+Add a compact manual referral/contact record using existing contact_route and
+next_action/next_due fields first. Prepare a factual introduction, relevant work
+sample and exact suitable requisition. Check WSP's entry requirements before a
+referral request; a referral does not remove the four-year experience hold.
+Use contacts for information and introductions as appropriate. Only Daniel's
+explicit instruction authorizes sending a message or initiating a contact.
+
+Pass when: a source review shows yield with denominators and coverage limits;
+an example referral has an owner, next action and confirmed relationship status.
+Do not buy services or install a new provider from this audit alone.
+
+P1-D | IMP-021 | Reuse a small, checked candidate evidence register | Scope: medium
+
+Observed: repeated Outlook and project-duration questions affect several roles.
+Candidate facts live in v15, current preferences and per-role records. A fresh
+Prepare record starts empty even where a retained assessment exists. Repo tools
+or courses cannot establish Daniel's professional proficiency.
+
+Index permitted facts by claim ID, original source/date/hash, work category,
+proficiency limit and confirmation status. Reuse exact supported claims across
+roles and invalidate dependent drafts when a material fact changes. Provide an
+explicit validated import for retained preparation, preserving browser revision
+and history conflicts. Do not seed fresh browser status from authoring guesses.
+
+Keep one focused queue of material unanswered facts. Confirm Outlook, project
+dates or a specific coordination example only when a live role needs them.
+Before an actual submission, settle the monitored application email/contact
+details once. Preserve month-only February 2028 permit expiry, unknown printed
+conditions/language-test facts and the prohibition on excluded service history.
+
+Pass when: one confirmed fact resolves its dependent evidence questions with
+traceable references, while unrelated gates remain held. No old candidate default,
+unverified metric or anonymous excluded employment enters new copy.
+
+P1-E | IMP-022 | Close the interview, learning and offer loop | Scope: process first
+
+Use existing progress, feedback, submittedDocumentIds, examples and learning
+structures. Record actual submission date/receipt and exact files when Daniel
+submits. Generate interview practice from those versions, the advert and real
+examples. Keep proposed anecdotes unconfirmed and practice answers in his voice.
+Debrief actual questions and feedback; silence remains an unknown outcome.
+
+Choose short exercises only for repeated learnable gaps. Keep missing professional
+tenure, credentials, authorization and unclear evidence outside that learning
+bucket. A finished course is not professional experience. Before accepting an
+offer, compare actual written terms: duties, employer/payroll, hours, location,
+pay/benefits, term, start date and permit constraints. Recheck applicable official
+immigration criteria; a title or TEER tag cannot guarantee CEC eligibility.
+
+Pass when: an interview packet references the actual selected submitted files
+or states that they are missing; a weekly manual review states submission cohorts,
+unknown dates and small denominators. Keep raw counts beside rates. Choose the
+next experiment from the observed stage bottleneck without assigning unsupported
+causes to rejection. No background schedule is part of this plan.
+
+Existing IMP-012 | Release capacity | Continue, do not duplicate
+
+The recorded normalized v39 archive has only 1,110,016 bytes of headroom under
+256 MiB. Keep the exact-commit package guard on each runtime release. Estimate
+new files before implementation. If headroom becomes inadequate, design a
+compatible historical-file delivery strategy with preserved private URLs before
+migrating anything. Do not remove historical downloads to fit a release.
+
+3. RECOMMENDED DAILY WORKFLOW
+
+1) Open Today in the browser holding current records. Export a complete backup
+   before a session involving imports or material edits. Use a browser handoff
+   when available; keep history unknown when it is not. Discovery can continue.
+2) Handle recorded interview/test/response dates, then check deadlines and the
+   strongest current leads. Select a small workable batch; no arbitrary job quota.
+3) Verify the full advert, identity, mandatory requirements, practical employee
+   terms and current apply route before drafting. Separate NOC/CEC review.
+4) Reuse the checked evidence bank; ask only the missing fact that changes a
+   truthful claim or decision. Move blocked cases aside and continue other work.
+5) Tailor the v15 package to the employer's actual duties. Keep letters brief,
+   usually 100-150 words, unless the employer requests otherwise. Use the requested
+   PDF/DOCX format, inspect extraction and actual parser fields when accessible.
+6) Validate exact bytes, complete factual/visual review, then deliver the package.
+   After an instructed real submission, record receipt, dates, versions and an
+   appropriate next action. Respect employer contact instructions.
+7) Use a separate short block for target-employer research, a relevant referral
+   or interview practice. End by recording actual results and updating this log.
+
+Once a week, manually review source yield, qualified-lead yield, reviewed packages,
+actual submissions, screens/interviews/offers and unknowns. Review full effort per
+accepted package. Use one small change at a time so comparisons mean something.
+This is a proposed routine, not a scheduled automation or an evidence-based claim
+that a particular time allocation is optimal for Daniel.
+
+4. RESEARCH BASIS AND ADOPTION DECISIONS
+
+Sources checked 17 October 2026. These recommendations do not establish causality
+for Daniel's past results or guarantee a job. Source guidance informs the plan;
+the implementation priorities above also use direct local observations.
+
+Job Bank: employer research, relevant accomplishments, tailored applications,
+networking and interview preparation. Adopt these activities using Daniel's
+allowed evidence. No keyword stuffing, fictitious metrics or generic fit percent.
+https://www.pe.jobbank.gc.ca/career-planning/resources/stand-out
+
+Job Bank: employer careers pages, recruiting agencies, fairs, job boards and
+networking provide different ways to discover opportunities. Keep permitted
+direct sources and manual referrals alongside the existing collector.
+https://www.on.jobbank.gc.ca/findajob/resources/search-for-jobs
+
+Greenhouse: its parser can struggle with columns, graphics, tables and contact
+information placed in headers/text boxes; it has a 2.5 MB parsing limit. Inspect
+reading order and employer autofill using the existing v15 design. Do not claim
+universal ATS compatibility or impose Greenhouse's limit on every employer.
+https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse
+
+Harvard MCS: a target-employer list, tailored introduction/questions and contact
+tracking support networking. Use a small manual record, not a mass-outreach tool.
+https://careerservices.fas.harvard.edu/resources/harvard-extension-school-guide-to-building-your-network/
+
+Harvard MCS: practice relevant interview questions and evidence-based STAR answers;
+verify research and keep answers in the candidate's voice. Use supported real
+examples rather than memorized generated scripts.
+https://careerservices.fas.harvard.edu/ai-interviews-and-offers/
+
+IRCC: CEC work must meet multiple conditions, including duties matching the NOC,
+eligible paid authorized Canadian work and the required duration. Most self-
+employment does not count; remote-work conditions and language tests matter.
+Keep the career preference and preliminary NOC review separate from a final
+eligibility assessment. Do not infer one from a job title, permanent API enum or
+the presence of a degree. The official page currently shows 16 October 2026.
+https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html
+
+W3C: ordinary content should reflow at 320 CSS pixels; keyboard users need visible
+focus; small pointer targets need adequate size/spacing, subject to the criteria's
+exceptions. Use these as checks for the observed UI defects, not a claim that
+this limited browser audit certifies WCAG conformance.
+https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+https://www.w3.org/WAI/WCAG22/Understanding/focus-visible
+https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum
+
+Two initial Job Bank article opens timed out; the cited regional official pages
+above opened successfully. No paywalled career advice, paid ATS score or provider
+marketing claim is necessary to implement this plan.
+
+5. EXECUTION ORDER AND HANDOVER
+
+First product slice: P0-A/B/C together with the small P1-A display fixes. Verify
+source reconciliation before any runtime edits, then test the shared identity/
+readiness/export contracts, actual browser paths and preservation. Keep the
+current saved scan separate; this work does not need another broad acquisition.
+
+Next operational slice: P0-D with one current suitable role and a complete effort
+ledger. Apply P1-D evidence reuse to that role. Do not wait for a software redesign
+to continue useful, supervised discovery or prepare a role whose gates resolve.
+
+Then use observations from the pilot to size P1-B/C/E. Preserve tested working
+features and avoid recreating backup, progress, interview or learning systems
+that the workbench already has. Run exact packaging checks before publication;
+record the tested commit, both source remotes and the private deployment receipt.
+
+This session delivers the audit, evidence and plan only. The proposed fixes remain
+open in the continuing improvement log. No live deployment, employer contact,
+submission, unattended monitoring or new model provider resulted.

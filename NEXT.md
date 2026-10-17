@@ -1,3 +1,11 @@
+17 October whole-workflow audit and /plan: read
+ops/workflow-audit-20261017/PLAN.txt and VALIDATION.json, plus IMP-014..022 in
+ops/improvements/WORKFLOW-IMPROVEMENTS.txt. Proposed fixes are not implemented.
+Local Chromium checks now cover selected desktop/mobile and browser round trips;
+they found due-task export omission, display defects and preparation integration
+gaps. Product runtime, scan and actual browser records are unchanged. The audit
+made no new job search, PDF, submission, message, automation or deployment.
+
 17 October workflow refinement release: owner-private v39 is published.
 Runtime source: 407f99fb168143f8d378aaae2d3b7b4d598f99ea. Current publication
 receipt: ops/workflow-refinements-20261017/RELEASE.json; ops/releases/latest.json
