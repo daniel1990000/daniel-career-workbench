@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preparedAt": "2026-10-17T10:02:32.808814+00:00",
-  "state": "tested_ready_for_private_publication",
+  "state": "published_owner_private_github_creation_pending",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
   "baselineSiteVersion": 34,
   "baselineSource": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
@@ -21,7 +21,9 @@
     "allowedNavigationChanges": 2,
     "simulatedDOM": "passed",
     "browserRendering": "unverified: no supported browser tool is available",
-    "liveScannerResume": "not exercised; actual offline discovery resume passed"
+    "liveScannerResume": "not exercised; actual offline discovery resume passed",
+    "authenticatedOwnerReadback": "passed: 13 deployed files matched exact bytes; request without owner token returned 403",
+    "privateAudienceReadback": "passed: owner is the only allowed user; no automations"
   },
   "pilot": {
     "asOf": "2026-10-17",
@@ -31,5 +33,27 @@
     "newJobsFound": 0,
     "applicationsSubmitted": 0,
     "providerCostSavings": null
+  },
+  "releasedAt": "2026-10-17T10:07:21.229926+00:00",
+  "publishedVersion": 35,
+  "deployedSourceCommit": "f00a70148472fc07c38dcb5c63732ddc0cddbbed",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench",
+  "deploymentReceipt": "ops/releases/deployment.json",
+  "ownerReadback": "ops/releases/live-readback.json",
+  "ownerOnly": true,
+  "automations": [],
+  "archive": {
+    "sha256": "343ed0e957bad8b5a196cdce33330e8e61b76c9ae40ca3536dbdac50f6b515f7",
+    "compressedBytes": 238620117,
+    "expandedTarBytes": 267520000,
+    "exactCommittedFilesVerified": 4887,
+    "archiveRetainedLocally": "/workspace/shared/career-workbench-release.tar.gz",
+    "includedInGit": false
+  },
+  "sourceSynchronization": {
+    "nativeSiteSource": "pushed and read back",
+    "github": "waiting for empty private repository; owner request pending",
+    "documentationFollowup": "The deployment receipt is committed after publication; dist tree is unchanged from deployedSourceCommit."
   }
 }
