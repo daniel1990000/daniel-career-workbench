@@ -54,18 +54,20 @@ console.log('PASS: career-only default, provisional TEER 0–3 gate, separate ho
 // New employer-direct cohort remains visible without claiming a NOC classification.
 q.setView('october17');
 assert.equal(q.filteredRows().length,D.october17.length);
-assert.equal(D.october17.length,9);
+assert.equal(D.october17.length,10);
+assert(get('results').innerHTML.includes('Lower-priority adjacent stretch'));
+q.state.query='IntuitionLabs';assert.equal(q.filteredRows().length,1);q.state.query='';
 assert(q.filteredRows().every(j=>!Number.isInteger(j.teer)&&scope.hold_uids.includes(j.uid)));
 q.state.query='WSP';assert.equal(q.filteredRows().length,2);q.state.query='';
-q.state.teer='unknown';assert.equal(q.filteredRows().length,9);q.state.teer='1';assert.equal(q.filteredRows().length,0);q.state.teer='';
+q.state.teer='unknown';assert.equal(q.filteredRows().length,10);q.state.teer='1';assert.equal(q.filteredRows().length,0);q.state.teer='';
 for(const j of D.october17){q.openDetail(j.uid);const detail=get('detail-content').innerHTML;assert(detail.includes(j.resume_path)&&detail.includes(j.letter_path)&&detail.includes(j.resume_docx_path)&&detail.includes(j.letter_docx_path));assert(detail.includes('Evidence review'));assert(!detail.includes('0/100'));}
-const newJob=D.october17[0],oldRecords=JSON.stringify(q.getRecords());
-q.changeApplied(newJob.uid,true);assert.equal(q.filteredRows().length,8);assert(T.isApplied(newJob,q.getRecords()));
+const newJob=D.october17.find(j=>j.uid==='54699580952398837fec'),oldRecords=JSON.stringify(q.getRecords());
+q.changeApplied(newJob.uid,true);assert.equal(q.filteredRows().length,9);assert(T.isApplied(newJob,q.getRecords()));
 const saved=T.parseRecords(stored);assert(T.isApplied(newJob,saved));
 for(const[uid,record]of Object.entries(JSON.parse(oldRecords)))assert.deepEqual(saved[uid],record,'Existing status changed when applying new role');
-q.getUndo()();assert.equal(q.filteredRows().length,9);
-q.changeClosed(newJob.uid);assert.equal(q.filteredRows().length,8);q.getUndo()();
-q.changeDone(newJob.uid);assert.equal(q.filteredRows().length,8);q.getUndo()();
+q.getUndo()();assert.equal(q.filteredRows().length,10);
+q.changeClosed(newJob.uid);assert.equal(q.filteredRows().length,9);q.getUndo()();
+q.changeDone(newJob.uid);assert.equal(q.filteredRows().length,9);q.getUndo()();
 q.setView('skilled');assert(!q.filteredRows().some(j=>j.kind==='october17'),'Unclassified roles must not inflate TEER 0–3 shortlist');
 q.setView('scopehold');assert(D.october17.every(j=>q.filteredRows().some(x=>x.uid===j.uid)));
-console.log('PASS: all nine direct-employer pairs render, both selected WSP stretches remain visible, DOCX links and details work, unclassified filters and saved application outcomes are preserved.');
+console.log('PASS: all ten direct-employer pairs render, both selected WSP stretches remain visible, DOCX links and details work, unclassified filters and saved application outcomes are preserved.');

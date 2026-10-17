@@ -16,6 +16,18 @@ for(const r of old){const found=current.find(j=>j.uid===(r.uid||r.career_uid));a
 const oldUIDs=new Set(old.map(r=>r.uid||r.career_uid)),oldKeys=new Set(old.flatMap(r=>[r.url,r.application_url].filter(Boolean).map(identity)));
 for(const r of b.rows){assert(!oldUIDs.has(r.uid));assert(!oldKeys.has(identity(r.url)),r.id+' duplicates old vacancy');assert.equal(r.initial_stage,'Prepared - review conditions');assert(!r.applied&&!r.submitted_date&&!r.done_marked_at&&!r.closed_at);assert.equal(r.teer,null);assert.equal(r.noc,null);assert(r.gap&&r.reason&&r.requirements&&r.teer_note);assert.equal(r.pair_files.length,5);for(const file of r.pair_files)assert(fs.existsSync('dist/'+file));const bytes=await Z.pair(r,async f=>({ok:true,arrayBuffer:async()=>fs.readFileSync('dist/'+f)}));const zip='/tmp/career-'+r.uid+'.zip';fs.writeFileSync(zip,bytes);execFileSync('python',['-c','import zipfile,sys,pathlib\nz=zipfile.ZipFile(sys.argv[1]);assert z.testzip() is None;assert len(z.namelist())==5\nfor n in z.namelist():assert z.read(n)==(pathlib.Path(sys.argv[2])/n).read_bytes()',zip,'dist/'+r.client_pair_folder]);fs.unlinkSync(zip);}
 await assert.rejects(()=>Z.pair({kind:'october17',pair_files:Array(5).fill('https://bad.example/doc.pdf')},async()=>{}));
-assert.equal(b.rows.length,9);assert.equal(b.rows.filter(r=>r.user_requested).length,2);
+assert.equal(b.rows.length,10);assert.equal(b.rows.filter(r=>r.user_requested).length,2);
 for(const f of ['tracking.js','pr-tracking.js','data.js','career-scope-data.js'])assert.equal(fs.readFileSync('dist/'+f,'utf8'),execFileSync('git',['show','6c924749409835120f673c5277e4cfb9eca12a03:dist/'+f],{encoding:'utf8',maxBuffer:12e6}));
-console.log('PASS: all old identities, statuses and base data are unchanged; nine new identities are deduplicated; 45 files exist; all nine ZIPs round-trip byte-for-byte; NOC/TEER is unclassified.');
+console.log('PASS: all old identities, statuses and base data are unchanged; ten new identities are deduplicated; 50 files exist; all ten ZIPs round-trip byte-for-byte; NOC/TEER is unclassified.');
+
+// v33 is the exact published parent. All nine existing new-batch records survive unchanged.
+const v33=JSON.parse(execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:authoring/search_october17/records.json'],{encoding:'utf8'}));
+assert.deepEqual(b.rows.slice(0,9),v33.rows);
+const add=b.rows.at(-1);assert.equal(add.uid,'54699580952398837fec');assert.equal(add.employer,'IntuitionLabs');assert.equal(add.fit_classification,'Lower-priority adjacent stretch');assert.equal(add.rank,10);
+assert(add.requirements.includes('0-3 years')&&add.requirements.includes('flawless'));assert(add.gap.includes('Zero years is permitted'));
+for(const file of ['employer-coverage-october17.csv','role-assessments-october17.csv','career-ops-data.js','career-ops-report.json'])assert.equal(fs.readFileSync('dist/'+file,'utf8'),execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:dist/'+file],{encoding:'utf8',maxBuffer:20e6}));
+const coverage=JSON.parse(fs.readFileSync('dist/direct-employer-search-october17.json'));
+const oldCoverage=JSON.parse(execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:dist/direct-employer-search-october17.json'],{encoding:'utf8',maxBuffer:2e6}));
+for(const k of Object.keys(oldCoverage))assert.deepEqual(coverage[k],oldCoverage[k]);
+assert.equal(coverage.followup_addenda.length,1);assert.equal(coverage.coverage.length,81);assert.equal(coverage.roles.length,139);
+console.log('PASS: v33 nine records and original 81-employer/139-assessment scan preserved; one separately labelled IntuitionLabs addendum.');

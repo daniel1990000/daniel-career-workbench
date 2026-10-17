@@ -1,0 +1,283 @@
+{
+  "scope": "Style corrections to nine existing covers only. Resumes, applicant facts, application statuses and job records are unchanged.",
+  "rows": [
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "requisition": "96713",
+      "body_words": 123,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "12751771b2031a4ffb7c8202d5f5cf0a8bd71a98651f55b4698c1e33c6045024",
+      "resume_pdf_sha256": "52bab1b15ee7db3ce7d29ae7765739ff510887e9de318468bbe6ea458e936c17",
+      "files": [
+        {
+          "target": "applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.docx",
+          "bytes": 37428,
+          "sha256": "9a1c312a57e769ae372a85badd90eb5e3339bf60cfe2d39fc745d489fb5b8e2e"
+        },
+        {
+          "target": "applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.txt",
+          "bytes": 1127,
+          "sha256": "04c0d850f5e4303c687c3f91fa1a8c993cc67c8f09757a80aafa77eee4930799"
+        },
+        {
+          "target": "applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.pdf",
+          "bytes": 52765,
+          "sha256": "2f3be709d1ed54d848d6dbb0f4ded44b58a998627366557699125e7058dc52c3"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "800ab216e7e7ac44ca6b180a7a00aa7a9b760a732ed3bc1ce08c445e447ac66b"
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "requisition": "89839",
+      "body_words": 116,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "84769d0acc29c832e6d1afd7f06e150f1a37a9d1e7df819134f60826848023ab",
+      "resume_pdf_sha256": "03591b619a0a6f4e98e65beefbda4009f933dc5468d591ed2d3b657ee0b4aa37",
+      "files": [
+        {
+          "target": "applications_2026-10-17/WSP_89839/Daniel_Spurr_WSP_89839_cover_letter.docx",
+          "bytes": 37418,
+          "sha256": "20f48ceeb481dea603c3418690a239ec4a49bdd5c8447ade698a7af50db3dc9b"
+        },
+        {
+          "target": "applications_2026-10-17/WSP_89839/Daniel_Spurr_WSP_89839_cover_letter.txt",
+          "bytes": 1105,
+          "sha256": "f719f55d458bd4a41b252b42af51b2b83b727e7de33a8daf6034f66bc45a3d88"
+        },
+        {
+          "target": "applications_2026-10-17/WSP_89839/Daniel_Spurr_WSP_89839_cover_letter.pdf",
+          "bytes": 52252,
+          "sha256": "b685abaaef36a51b2e18eefb07acd0e5156b0843a4ee55e9f8c12b6b7e0f2cb2"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "570dfbd87e1c4f4066631e335c4bb362f4755f95df10b2e05f5ebf16ef8c4e99"
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "requisition": "196743",
+      "body_words": 124,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "a485afeb22487128b5c39104a6b1f4510f42229f92e6c4203503c9beb22a257a",
+      "resume_pdf_sha256": "0b191cd3bc6ebd4fa0e11b52fc8ade7599c721533b84e03f68ac402ac05ebd6b",
+      "files": [
+        {
+          "target": "applications_2026-10-17/HDR_196743/Daniel_Spurr_HDR_196743_cover_letter.docx",
+          "bytes": 37428,
+          "sha256": "f8a32a276b9af826394c5733b503dea66088b21126e0bf36095c48b10d2b585f"
+        },
+        {
+          "target": "applications_2026-10-17/HDR_196743/Daniel_Spurr_HDR_196743_cover_letter.txt",
+          "bytes": 1101,
+          "sha256": "2279022f76b234718937d655583356e6cc6af69e11b74741e430716706a9f38c"
+        },
+        {
+          "target": "applications_2026-10-17/HDR_196743/Daniel_Spurr_HDR_196743_cover_letter.pdf",
+          "bytes": 52998,
+          "sha256": "4862325d218a80d6ca53b83c2557651cdd1ef4f095b40074d0994e1491002689"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "cf4a3f6093105a2384d84e887053ac0a5dc3138320fed0a55cd38f17bd8745b7"
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "requisition": "196788",
+      "body_words": 114,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "3c142df67699d45236fcf9e6191cca1f49c5955b59a9d38ea58b6f00fdf08d00",
+      "resume_pdf_sha256": "f97b6d423a1f09ec8302fa90c66e3df1169935ee11d00148c917a5b71f69cf9e",
+      "files": [
+        {
+          "target": "applications_2026-10-17/HDR_196788/Daniel_Spurr_HDR_196788_cover_letter.docx",
+          "bytes": 37403,
+          "sha256": "f69f993e0c90eda57290b21f6048cd607daf2788b7fb2fd5053180867b00fac9"
+        },
+        {
+          "target": "applications_2026-10-17/HDR_196788/Daniel_Spurr_HDR_196788_cover_letter.txt",
+          "bytes": 1056,
+          "sha256": "adde4a986f3db3159e950440e7a389cf7148d3d7c6f2a3c0374dbed3e7b08c56"
+        },
+        {
+          "target": "applications_2026-10-17/HDR_196788/Daniel_Spurr_HDR_196788_cover_letter.pdf",
+          "bytes": 52391,
+          "sha256": "8a2876de16a8ecac0f932abb8d52a3e1fb4cf50893798480fd304e4c5a6c58ac"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "c3dfc5991b1d1d464db382250bef36aa999dcf5c38cdc40a0e4a60561de810f6"
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "requisition": "1008329",
+      "body_words": 111,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "bc27c04487d74d980cf47857cb5f5d06e42710f1da82d08b59ec4af88b49b7df",
+      "resume_pdf_sha256": "7db2dad07568de5801345c7d56ddb6f9eb88f28d02b97c0474c61888bb875735",
+      "files": [
+        {
+          "target": "applications_2026-10-17/Stantec_1008329/Daniel_Spurr_Stantec_1008329_cover_letter.docx",
+          "bytes": 37379,
+          "sha256": "7db66a7a7a26f78371b6f2a3a37a2878ed4770ab906824fbc9e6d17d99371c33"
+        },
+        {
+          "target": "applications_2026-10-17/Stantec_1008329/Daniel_Spurr_Stantec_1008329_cover_letter.txt",
+          "bytes": 1042,
+          "sha256": "b7d077d2f54d22a1af7d0a30a1d053b669c6a0169d0f9d4910fd59bed2c93247"
+        },
+        {
+          "target": "applications_2026-10-17/Stantec_1008329/Daniel_Spurr_Stantec_1008329_cover_letter.pdf",
+          "bytes": 51902,
+          "sha256": "436015b8821df0c78765f1ac2b8a90988a65e83377256f43778eb72dd3a24564"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "5dcdb70c5ea3f08528d13cb71cd6f8ec00836a2d47b20c136a903a1c6cc9c519"
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "requisition": "1007705",
+      "body_words": 111,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "48759cbd1ec27ed8d5336495e5496fe9f1bcbdeea0608df1e9e54e159965acb4",
+      "resume_pdf_sha256": "597006755e80de3f27bfd0b66c778eb8baa6579ff8a05df53205b59255340a44",
+      "files": [
+        {
+          "target": "applications_2026-10-17/Stantec_1007705/Daniel_Spurr_Stantec_1007705_cover_letter.docx",
+          "bytes": 37389,
+          "sha256": "b812e3163be25a9a2d85ffb80c008de6c2258078e8246d87b8219cac70c59bd8"
+        },
+        {
+          "target": "applications_2026-10-17/Stantec_1007705/Daniel_Spurr_Stantec_1007705_cover_letter.txt",
+          "bytes": 1054,
+          "sha256": "7100067a9403f1a3238924dbf3820a7d3c22dbd73bc5ff7ae5510252342ce7df"
+        },
+        {
+          "target": "applications_2026-10-17/Stantec_1007705/Daniel_Spurr_Stantec_1007705_cover_letter.pdf",
+          "bytes": 51370,
+          "sha256": "77cca8ec24569b1d585ab6625c5c91dfa277329edab9146d79e0280e5deb0f46"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "9d13907be89fbfdb5b0080bc1eab7b796894612991a4833741ebed55d02ec922"
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "requisition": "606654317",
+      "body_words": 127,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "7e73077f6233c7071267c4a1cd730f1aff20a1514a1c280394f15822ae78d6ea",
+      "resume_pdf_sha256": "9295a723978d94770b3cae79bbd7703e504736810b225ed108c85369e956e15f",
+      "files": [
+        {
+          "target": "applications_2026-10-17/Toronto_Hydro_606654317/Daniel_Spurr_Toronto_Hydro_606654317_cover_letter.docx",
+          "bytes": 37493,
+          "sha256": "70fbe8bed049466bbd43e17bc2f70ea5296c82370ef25a032174260c1ec8fd13"
+        },
+        {
+          "target": "applications_2026-10-17/Toronto_Hydro_606654317/Daniel_Spurr_Toronto_Hydro_606654317_cover_letter.txt",
+          "bytes": 1151,
+          "sha256": "f7490ed2a7d01ce7533fa916061eb69b1a25a2ed076f1412fb51c62d61580d32"
+        },
+        {
+          "target": "applications_2026-10-17/Toronto_Hydro_606654317/Daniel_Spurr_Toronto_Hydro_606654317_cover_letter.pdf",
+          "bytes": 52293,
+          "sha256": "0b380376458219d9893ad21e6f9a6c5a241b618357a688a6aaf580571fc51b4d"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "5fd2e17c5ef6e036eb6a9ba04fc13db3b0047617ab8cefd719fb096bc9ede216"
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "requisition": "R156044",
+      "body_words": 119,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "ad2afc84c7a9fbf35f325235cd52988075c3207312aaa08f4e5102d1bcfef147",
+      "resume_pdf_sha256": "f3c55bda3a1742cd1b93a5a33351e9915a5a76aea4b42a9d058e2bcc9948611d",
+      "files": [
+        {
+          "target": "applications_2026-10-17/Intact_R156044/Daniel_Spurr_Intact_R156044_cover_letter.docx",
+          "bytes": 37389,
+          "sha256": "abe8b3c7b7712acbdc82fe00b927f920194997b7c5c1bf2d777c17f151521f54"
+        },
+        {
+          "target": "applications_2026-10-17/Intact_R156044/Daniel_Spurr_Intact_R156044_cover_letter.txt",
+          "bytes": 1068,
+          "sha256": "0551aba19b8cb199894f28624d7eea28f8ed6b97a09b8dc7cc2ea3beb7f95344"
+        },
+        {
+          "target": "applications_2026-10-17/Intact_R156044/Daniel_Spurr_Intact_R156044_cover_letter.pdf",
+          "bytes": 50287,
+          "sha256": "f207048dc6dda8daff06f315d962994fd005d18c643cd4086098e67f5f4b37bf"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "fdbd613c0c8a64e07d9c8d7fe9b0aeee865ee087d8699a69a2d9f65ad7119dac"
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "requisition": "677",
+      "body_words": 124,
+      "body_paragraphs": 3,
+      "resume_docx_sha256": "b43ef151601082712ded21d401a085a308c43f381582c41e0d88b60e6fe1b6be",
+      "resume_pdf_sha256": "482dbd87fb1319c73bf5689c3bb0bf24992212517dcca5cb1e6dcf0bef459ae2",
+      "files": [
+        {
+          "target": "applications_2026-10-17/Esri_Canada_677/Daniel_Spurr_Esri_Canada_677_cover_letter.docx",
+          "bytes": 37434,
+          "sha256": "caaab5a3b7d4fc428d6e033fc790e6d9834f57d95dff0c6c655960bb67bbcb29"
+        },
+        {
+          "target": "applications_2026-10-17/Esri_Canada_677/Daniel_Spurr_Esri_Canada_677_cover_letter.txt",
+          "bytes": 1070,
+          "sha256": "1ccc120b0aebc7347e168071bf2965ba0af782e4dd84c2cf7a7158ed2d9472c5"
+        },
+        {
+          "target": "applications_2026-10-17/Esri_Canada_677/Daniel_Spurr_Esri_Canada_677_cover_letter.pdf",
+          "bytes": 51009,
+          "sha256": "ccc75c298154137f65a74fca228692f31b43aaa84869acca4b65140f535a2682"
+        }
+      ],
+      "visual_qa": "Passed: one-page render inspected; no clipping, overflow or missing glyphs.",
+      "factual_qa": "Edited only from the prior role-specific cover and resume; no new experience or qualifications added.",
+      "source_letter_docx_sha256": "0fe7b9a768a40a8dc8ab5953eba8ca8eadc2b87ad335632fff16004be5ed9478"
+    }
+  ],
+  "qa_summary": {
+    "cover_count": 9,
+    "pdf_count": 9,
+    "docx_count": 9,
+    "txt_count": 9,
+    "all_one_page": true,
+    "all_visually_inspected": true,
+    "body_word_range": [
+      111,
+      127
+    ],
+    "paragraphs_each": 3,
+    "resume_files_unchanged": 18,
+    "application_statuses_changed": false,
+    "source_checkout_edited": false,
+    "font": "Existing Times New Roman DOCX styles retained; Liberation Serif PDF rendering."
+  }
+}
