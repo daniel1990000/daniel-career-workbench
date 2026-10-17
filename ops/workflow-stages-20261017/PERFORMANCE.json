@@ -1,0 +1,1170 @@
+{
+  "validationIsolation": "Final run after full regression completion; exploratory overlap retained under work/stages, excluded from this result.",
+  "schema": 1,
+  "at": "2026-10-17T22:24:35.205Z",
+  "browser": "154.0.8037.57",
+  "protocol": {
+    "baseline": "92001eb009ce0f13541dfebaa653929d883c22ab (v40 runtime)",
+    "repetitionsPerArmPage": 3,
+    "alternatingOrder": true,
+    "cold": "Fresh browser context, empty HTTP cache",
+    "warm": "Second navigation in the same context with HTTP cache enabled; local server revalidation applies",
+    "cpuThrottle": 4,
+    "latencyMs": 80,
+    "bytesPerSecond": 1250000,
+    "viewport": [
+      1440,
+      1000
+    ],
+    "network": "Local uncompressed HTTP; no route interception, third-party requests or actual user storage"
+  },
+  "limits": [
+    "Three repetitions bound only this emulated local experiment. No total-session, live host compression, phone, hiring, provider token or cost claim.",
+    "CPU fields are CDP counter deltas around navigation, with raw metrics kept per trial; they do not measure human/model effort.",
+    "Budgets allow 15% decoded growth. Cold page-ready allowance is the larger of 250 ms or 25% above measured v40; warm allowance is 250 ms. Initial cards stay bounded."
+  ],
+  "runtimeHashes": {
+    "ai-search-october13.html": "d5fd9c6740c6562f6534bd05f410eae7ea2ec5aa16e80bb45507c87f81ff471a",
+    "app.js": "b3bbaa3408b4d3a97d7599091eca784cc5c05284e20ca5d9a4fa0e079c646349",
+    "availability-data.js": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6",
+    "availability.js": "9c367f7e7893e101011a73ecbb59a05504de4125d14bf57d8af5cab77eab0313",
+    "career-cec-october16.html": "1cc6dd5593474335ac50121ac5ca0eb947e3a2879fbdabdadc3e6e6566ab429f",
+    "career-loop-core.js": "79256bd46d17b141fffe3be3cd8397e279b347ffae70f4c4db29a8d4a0f53cf1",
+    "career-ops-data.js": "e40348e7721071b1aa3be7642e10780d238f90780613901cd0e5a8af4067157e",
+    "career-ops-overlay.js": "e35f36ff4beb68ec3b0761bc2a6c3eaa88290daedc1ce1ed4c2e6027610e53a6",
+    "career-ops.css": "e0cfdda36cb6b172d9db6defe7c6655032aa1d5d083927edf8a7a6935abb50c9",
+    "career-ops.html": "19b2abd4c3e56f00724389a8a2a377028b96a10a274f6babe4a5f802218de6a4",
+    "career-ops.js": "7e70eef920310327da8016bb728c93e61f5f23799830b68d0d0eae92cabb1a56",
+    "career-review-data.js": "5f1e20d8fdaece2640f537abde73594f94489c1fca801e1d8b0da060cc6dce1b",
+    "career-scope-data.js": "867481108cd8828b468723f9e246cf375a187e7f1dbc9ceec442eebab803d8cb",
+    "data.js": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0",
+    "direct-employer-search-october17.html": "cae89122c40ec37611b2795436718e1e73830dc736f3f82dc59cbb37b121d516",
+    "expansion.css": "a8f53e0f825c54234317154c04ded5ec7bcb448738b5253403a4245f1a976ac4",
+    "full-search-october06.html": "48438f152d0739a4ec94ff1290022c8e469cdd1be316828739a0dcacb8e112cf",
+    "full-search-october10.html": "a9cf3a82a011369b062706cdedb78c90a461e29af074c41bb250d7fa43100020",
+    "full-search-october16.html": "a229661377e6c1f87234d076fb574b6c3dd696406e770fa5ec549851807e5d16",
+    "index.html": "fb73943c65fc6002ccf3728e0cf2c8563ab0f1775ee5130425934406c3315adb",
+    "job-review-october17.html": "a494ea20a8586150c11e65f59d2b16632a718f53c2c96bcec3b6b8052a33072b",
+    "pair-zip.js": "4d00e0fcb2959b15330a82352e40fb46c0b7a4fbc3fe0beeb1e44af173b7845c",
+    "pr-app.js": "43eac735e29bd899ae14aeb473d74e68edddbb75e948bd590016fb2653e8a326",
+    "pr-data.js": "76729b5e8a5be12c427db15605029bb8d82556b0003d3270ac4239b761fe41e5",
+    "pr-tracking.js": "d547e5843dc053e1d6cf82e7bea80461f839c24c1e3329e517b5448629cdc257",
+    "pr.css": "e48e1e752d6e7aea09fcb15e2e4317ff23718c7570586144c8464d0275865084",
+    "pr.html": "832ff65980cfd0d4223d814cc4d3769c4720610483cafc2e0a46c0b8e26b7bb0",
+    "preparation-core.js": "823ca0fda202d7dc51df25f8581d90bf8838d6a4c6398d2b5cdaab6f437b8cd1",
+    "preparation-loop-ui.js": "c9c4c197466f0eb3fbbd6f1b42fed26caf2b191b687bc0c29999bb9e8ed32f99",
+    "preparation-ui.js": "cca9ca74824973f68789572520de18bb4435ed5b09b32eab867ea7aa60520214",
+    "preparation.css": "f41d01ee5f8850037861d01577b360ab785ac52c926576d45c0f43f902730e5d",
+    "prepare.html": "beef534d558928f05fb988ade7865d805bf6e42a16863c855a1e2ce8ff6c0738",
+    "ranking.js": "c6e873341a0a24c3fd8e6948d397d7f3adefd270b8e810b9a0a754aaf794d9e5",
+    "readiness-core.js": "4246860b73a4003488c178857f34e9005068c28c803e8a0d1d194361a586397b",
+    "reviewed-leads-data.js": "45ca471d354ff0602797d839a122246783e5db55a3619fe9c1174972fa7357f5",
+    "runtime-loader.js": "d027984ba27b4531661f4c179298fd91a82b6dd6398c9f4be3feba5b8d5e6dd3",
+    "search-october06-data.js": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa",
+    "search-october06-overlay.js": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3",
+    "search-october10-data.js": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede",
+    "search-october10-overlay.js": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960",
+    "search-october13-data.js": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792",
+    "search-october13-overlay.js": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9",
+    "search-october16-data.js": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263",
+    "search-october16-overlay.js": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9",
+    "search-october17-data.js": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23",
+    "search-october17-overlay.js": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa",
+    "styles.css": "397dd40bb2325d76e9063dc0de8bb35cb72d035fbb3f54d4398f96cbb02f02c9",
+    "tracking.js": "7bab08f41459a194c6afffa575ba21f6d5577739bf642588cdc7c1c6d985dce6",
+    "workbench-core.js": "2bbcc1ffe3b922944e0e4026e94f0fceabeb3264317f1aaac4603320a9145bca",
+    "workbench-data.js": "af31bfe1a997a09cbcdf76b0933d93ba13a72571f45b407a9453e41fd9bf3f6a",
+    "workbench.css": "d95c44bf21a5280575419451907eddc1cc5e31129a3c97e50b9bb184cafdefea",
+    "workbench.html": "0eb6c48da7283ecf95e44e1789b411e5ad98327d7e529148ce5b0debe28b16e1",
+    "workbench.js": "13b7a9f0bb93b0826cde879c586fa8cf32cd487a7c31fee34ceeac7d14cbaa1f",
+    "workflow-data.js": "4287cf5b32239f8803c76e7d2c1198f3589a4248499be3cbcd560a84544c9bb9",
+    "wsp-referral-october16.html": "c2fb978eaedc896d331138836d7bada54bb2d8c37e31857d678c43a6a21b221d"
+  },
+  "inputsUnchanged": true,
+  "summary": [
+    {
+      "file": "workbench.html",
+      "cache": "cold",
+      "before": {
+        "medianReadyMs": 1371.789205,
+        "rangeReadyMs": [
+          1347.7133059999996,
+          1378.3992750000002
+        ],
+        "medianDecodedBytes": 1079945,
+        "medianTransferBytes": 1084145,
+        "medianScriptMs": 135.94500000000002,
+        "cards": 8
+      },
+      "after": {
+        "medianReadyMs": 1425.3002590000015,
+        "rangeReadyMs": [
+          1411.3676019999994,
+          1447.5636839999997
+        ],
+        "medianDecodedBytes": 1113865,
+        "medianTransferBytes": 1118365,
+        "medianScriptMs": 175.32600000000002,
+        "cards": 8
+      }
+    },
+    {
+      "file": "workbench.html",
+      "cache": "warm",
+      "before": {
+        "medianReadyMs": 204.10945699999866,
+        "rangeReadyMs": [
+          177.9412140000004,
+          233.79192300000022
+        ],
+        "medianDecodedBytes": 1079945,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 51.289,
+        "cards": 8
+      },
+      "after": {
+        "medianReadyMs": 236.06645199999912,
+        "rangeReadyMs": [
+          210.67394400000012,
+          255.4624819999999
+        ],
+        "medianDecodedBytes": 1113865,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 70.83699999999999,
+        "cards": 8
+      }
+    },
+    {
+      "file": "prepare.html",
+      "cache": "cold",
+      "before": {
+        "medianReadyMs": 1489.3401109999995,
+        "rangeReadyMs": [
+          1462.7730370000027,
+          1542.899470999997
+        ],
+        "medianDecodedBytes": 1100860,
+        "medianTransferBytes": 1105360,
+        "medianScriptMs": 196.815,
+        "cards": 0
+      },
+      "after": {
+        "medianReadyMs": 1607.2065509999993,
+        "rangeReadyMs": [
+          1587.3520970000009,
+          1612.5924529999993
+        ],
+        "medianDecodedBytes": 1159164,
+        "medianTransferBytes": 1164264,
+        "medianScriptMs": 227.183,
+        "cards": 0
+      }
+    },
+    {
+      "file": "prepare.html",
+      "cache": "warm",
+      "before": {
+        "medianReadyMs": 312.29195099999924,
+        "rangeReadyMs": [
+          282.28307700000005,
+          320.33883400000195
+        ],
+        "medianDecodedBytes": 1100860,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 87.38899999999997,
+        "cards": 0
+      },
+      "after": {
+        "medianReadyMs": 441.05305800000133,
+        "rangeReadyMs": [
+          400.8312250000017,
+          448.70865200000117
+        ],
+        "medianDecodedBytes": 1159164,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 136.55900000000003,
+        "cards": 0
+      }
+    },
+    {
+      "file": "career-ops.html",
+      "cache": "cold",
+      "before": {
+        "medianReadyMs": 1646.6791400000002,
+        "rangeReadyMs": [
+          1635.2130610000022,
+          1664.656171999999
+        ],
+        "medianDecodedBytes": 1492348,
+        "medianTransferBytes": 1495348,
+        "medianScriptMs": 95.439,
+        "cards": 20
+      },
+      "after": {
+        "medianReadyMs": 1602.3935380000003,
+        "rangeReadyMs": [
+          1601.1866320000008,
+          1646.0605540000033
+        ],
+        "medianDecodedBytes": 1492348,
+        "medianTransferBytes": 1495348,
+        "medianScriptMs": 92.144,
+        "cards": 20
+      }
+    },
+    {
+      "file": "career-ops.html",
+      "cache": "warm",
+      "before": {
+        "medianReadyMs": 192.34094999999797,
+        "rangeReadyMs": [
+          178.66153499999928,
+          193.34502099999736
+        ],
+        "medianDecodedBytes": 1492348,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 32.931000000000004,
+        "cards": 20
+      },
+      "after": {
+        "medianReadyMs": 167.21995600000082,
+        "rangeReadyMs": [
+          157.18198800000027,
+          203.7643790000002
+        ],
+        "medianDecodedBytes": 1492348,
+        "medianTransferBytes": 0,
+        "medianScriptMs": 27.825000000000003,
+        "cards": 20
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "file": "workbench.html",
+      "cache": "cold",
+      "decodedBudgetBytes": 1241937,
+      "pageReadyBudgetMs": 1714.73650625,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 8,
+      "cardsPassed": true
+    },
+    {
+      "file": "workbench.html",
+      "cache": "warm",
+      "decodedBudgetBytes": 1241937,
+      "pageReadyBudgetMs": 454.10945699999866,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 8,
+      "cardsPassed": true
+    },
+    {
+      "file": "prepare.html",
+      "cache": "cold",
+      "decodedBudgetBytes": 1265989,
+      "pageReadyBudgetMs": 1861.6751387499994,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 8,
+      "cardsPassed": true
+    },
+    {
+      "file": "prepare.html",
+      "cache": "warm",
+      "decodedBudgetBytes": 1265989,
+      "pageReadyBudgetMs": 562.2919509999992,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 8,
+      "cardsPassed": true
+    },
+    {
+      "file": "career-ops.html",
+      "cache": "cold",
+      "decodedBudgetBytes": 1716201,
+      "pageReadyBudgetMs": 2058.3489250000002,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 20,
+      "cardsPassed": true
+    },
+    {
+      "file": "career-ops.html",
+      "cache": "warm",
+      "decodedBudgetBytes": 1716201,
+      "pageReadyBudgetMs": 442.340949999998,
+      "decodedPassed": true,
+      "pageReadyPassed": true,
+      "cardsBudget": 20,
+      "cardsPassed": true
+    }
+  ],
+  "rows": [
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1378.3992750000002,
+      "resourceDecodedBytes": 1074663,
+      "resourceTransferBytes": 1078563,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 5582,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 135.94500000000002,
+        "TaskDuration": 481.13800000000003,
+        "LayoutDuration": 98.782,
+        "RecalcStyleDuration": 44.329
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 233.79192300000022,
+      "resourceDecodedBytes": 1074891,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 0,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 55.740999999999985,
+        "TaskDuration": 219.57999999999996,
+        "LayoutDuration": 20.588000000000008,
+        "RecalcStyleDuration": 13.378
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1447.5636839999997,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 1112734,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 5631,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 190.14600000000002,
+        "TaskDuration": 519.2560000000001,
+        "LayoutDuration": 87.52799999999999,
+        "RecalcStyleDuration": 35.288
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 255.4624819999999,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 0,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 69.08200000000001,
+        "TaskDuration": 230.22500000000002,
+        "LayoutDuration": 15.941000000000011,
+        "RecalcStyleDuration": 22.191000000000003
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1411.3676019999994,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 1112734,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 5631,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 175.32600000000002,
+        "TaskDuration": 520.815,
+        "LayoutDuration": 105.135,
+        "RecalcStyleDuration": 35.297000000000004
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 210.67394400000012,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 0,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 70.83699999999999,
+        "TaskDuration": 184.25199999999998,
+        "LayoutDuration": 16.477999999999994,
+        "RecalcStyleDuration": 11.430999999999997
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1371.789205,
+      "resourceDecodedBytes": 1074663,
+      "resourceTransferBytes": 1078563,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 5582,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 142.45499999999998,
+        "TaskDuration": 483.13800000000003,
+        "LayoutDuration": 98.703,
+        "RecalcStyleDuration": 37.822
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 177.9412140000004,
+      "resourceDecodedBytes": 1074663,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 0,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 45.66100000000001,
+        "TaskDuration": 159.26600000000002,
+        "LayoutDuration": 11.825000000000003,
+        "RecalcStyleDuration": 5.961999999999995
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1347.7133059999996,
+      "resourceDecodedBytes": 1074663,
+      "resourceTransferBytes": 1078563,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 5582,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 132.973,
+        "TaskDuration": 446.78499999999997,
+        "LayoutDuration": 83.29400000000001,
+        "RecalcStyleDuration": 30.875
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 204.10945699999866,
+      "resourceDecodedBytes": 1074663,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5282,
+      "navigationTransferBytes": 0,
+      "nodes": 267,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 51.289,
+        "TaskDuration": 186.45599999999996,
+        "LayoutDuration": 17.494999999999997,
+        "RecalcStyleDuration": 13.353000000000003
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1425.3002590000015,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 1112734,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 5631,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 173.11599999999999,
+        "TaskDuration": 492.951,
+        "LayoutDuration": 89.362,
+        "RecalcStyleDuration": 33.029999999999994
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "workbench.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 236.06645199999912,
+      "resourceDecodedBytes": 1108534,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 5331,
+      "navigationTransferBytes": 0,
+      "nodes": 285,
+      "cards": 8,
+      "height": 3917,
+      "cpuMilliseconds": {
+        "ScriptDuration": 75.384,
+        "TaskDuration": 215.23,
+        "LayoutDuration": 18.06300000000001,
+        "RecalcStyleDuration": 12.433000000000007
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1489.3401109999995,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 1096900,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 8460,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 222.535,
+        "TaskDuration": 638.337,
+        "LayoutDuration": 83.853,
+        "RecalcStyleDuration": 75.684
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 312.29195099999924,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 0,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 87.38899999999997,
+        "TaskDuration": 294.97799999999995,
+        "LayoutDuration": 16.284000000000006,
+        "RecalcStyleDuration": 44.513
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1587.3520970000009,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 1147001,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 17263,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 227.183,
+        "TaskDuration": 691.024,
+        "LayoutDuration": 111.457,
+        "RecalcStyleDuration": 87.79599999999999
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 448.70865200000117,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 0,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 136.97600000000003,
+        "TaskDuration": 435.0949999999999,
+        "LayoutDuration": 41.728999999999985,
+        "RecalcStyleDuration": 72.18400000000001
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1612.5924529999993,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 1147001,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 17263,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 222.83800000000002,
+        "TaskDuration": 752.377,
+        "LayoutDuration": 125.586,
+        "RecalcStyleDuration": 111.404
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 441.05305800000133,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 0,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 136.55900000000003,
+        "TaskDuration": 424.4150000000001,
+        "LayoutDuration": 25.302999999999994,
+        "RecalcStyleDuration": 70.907
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1542.899470999997,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 1096900,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 8460,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 193.341,
+        "TaskDuration": 639.2669999999999,
+        "LayoutDuration": 92.731,
+        "RecalcStyleDuration": 89.35300000000001
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 320.33883400000195,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 0,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 92.587,
+        "TaskDuration": 304.288,
+        "LayoutDuration": 15.360000000000012,
+        "RecalcStyleDuration": 47.552
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1462.7730370000027,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 1096900,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 8460,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 196.815,
+        "TaskDuration": 612.0139999999999,
+        "LayoutDuration": 84.241,
+        "RecalcStyleDuration": 79.178
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 282.28307700000005,
+      "resourceDecodedBytes": 1092700,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 8160,
+      "navigationTransferBytes": 0,
+      "nodes": 1232,
+      "cards": 0,
+      "height": 3578,
+      "cpuMilliseconds": {
+        "ScriptDuration": 78.381,
+        "TaskDuration": 272.30600000000004,
+        "LayoutDuration": 15.149999999999997,
+        "RecalcStyleDuration": 43.807
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1607.2065509999993,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 1147001,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 17263,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 231.176,
+        "TaskDuration": 703.087,
+        "LayoutDuration": 110.433,
+        "RecalcStyleDuration": 97.917
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 400.8312250000017,
+      "resourceDecodedBytes": 1142201,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 16963,
+      "navigationTransferBytes": 0,
+      "nodes": 1464,
+      "cards": 0,
+      "height": 4393,
+      "cpuMilliseconds": {
+        "ScriptDuration": 126.55100000000003,
+        "TaskDuration": 387.25399999999996,
+        "LayoutDuration": 34.15099999999999,
+        "RecalcStyleDuration": 56.005
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1664.656171999999,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 106.325,
+        "TaskDuration": 427.92400000000004,
+        "LayoutDuration": 77.487,
+        "RecalcStyleDuration": 47.446000000000005
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 193.34502099999736,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 32.98899999999999,
+        "TaskDuration": 178.537,
+        "LayoutDuration": 28.718999999999994,
+        "RecalcStyleDuration": 14.234999999999998
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "cold",
+      "readyMs": 1602.3935380000003,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 92.144,
+        "TaskDuration": 359.393,
+        "LayoutDuration": 70.111,
+        "RecalcStyleDuration": 39.128
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 0,
+      "cache": "warm",
+      "readyMs": 203.7643790000002,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 49.271999999999984,
+        "TaskDuration": 197.051,
+        "LayoutDuration": 26.488999999999997,
+        "RecalcStyleDuration": 16.000999999999994
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1601.1866320000008,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 87.482,
+        "TaskDuration": 360.719,
+        "LayoutDuration": 66.572,
+        "RecalcStyleDuration": 42.196999999999996
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 157.18198800000027,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 27.825000000000003,
+        "TaskDuration": 143.779,
+        "LayoutDuration": 22.193999999999992,
+        "RecalcStyleDuration": 11.527000000000003
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "cold",
+      "readyMs": 1646.6791400000002,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 95.439,
+        "TaskDuration": 389.538,
+        "LayoutDuration": 81.455,
+        "RecalcStyleDuration": 43.778
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 1,
+      "cache": "warm",
+      "readyMs": 178.66153499999928,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 30.560000000000002,
+        "TaskDuration": 168.18699999999998,
+        "LayoutDuration": 27.278999999999996,
+        "RecalcStyleDuration": 12.153000000000004
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1635.2130610000022,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 88.764,
+        "TaskDuration": 378.816,
+        "LayoutDuration": 71.333,
+        "RecalcStyleDuration": 40.321000000000005
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "before",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 192.34094999999797,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 32.931000000000004,
+        "TaskDuration": 178.637,
+        "LayoutDuration": 30.57,
+        "RecalcStyleDuration": 13.433
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "cold",
+      "readyMs": 1646.0605540000033,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 1490270,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 5078,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 92.282,
+        "TaskDuration": 398.524,
+        "LayoutDuration": 85.26100000000001,
+        "RecalcStyleDuration": 40.474000000000004
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "file": "career-ops.html",
+      "arm": "after",
+      "trial": 2,
+      "cache": "warm",
+      "readyMs": 167.21995600000082,
+      "resourceDecodedBytes": 1487570,
+      "resourceTransferBytes": 0,
+      "navigationDecodedBytes": 4778,
+      "navigationTransferBytes": 0,
+      "nodes": 382,
+      "cards": 20,
+      "height": 8862,
+      "cpuMilliseconds": {
+        "ScriptDuration": 25.896,
+        "TaskDuration": 146.94800000000004,
+        "LayoutDuration": 17.79499999999999,
+        "RecalcStyleDuration": 11.865999999999994
+      },
+      "errors": [],
+      "hosts": [
+        "127.0.0.1"
+      ]
+    }
+  ]
+}

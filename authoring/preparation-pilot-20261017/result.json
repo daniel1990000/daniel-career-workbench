@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "kind": "daniel-career-preparation-result",
+  "requestId": "0b289b06-8b3c-417b-a7fc-92d0c402f708",
+  "requestHash": "3a61eb7c51dd24dd665c3dd2577ca04ffdf02a4a592ddae2b0579b680585d05a",
+  "uid": "f6a232c2ec20cfdc8eda",
+  "baseRevision": 0,
+  "preparation": {
+    "schema": 1,
+    "uid": "f6a232c2ec20cfdc8eda",
+    "identity": {
+      "uid": "f6a232c2ec20cfdc8eda",
+      "requisition": "823",
+      "url": "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826"
+    },
+    "revision": 1,
+    "updatedAt": "2026-10-17T22:11:15.495827+00:00",
+    "state": "held",
+    "holds": [
+      "Confirm how the employer treats this related-field degree; no health-research employment or clinical-consent/REB experience is claimed.",
+      "The public candidate-info form was inspected without entering personal details. The later questionnaire, upload constraints and actual parser output remain unverified.",
+      "Browser application history and monitored application contact details are unknown."
+    ],
+    "sources": [
+      {
+        "id": "wch-current",
+        "kind": "advert",
+        "reference": "authoring/preparation-pilot-20261017/wch-current-advert.json",
+        "capturedAt": "2026-10-17T22:11:15.495827+00:00",
+        "sha256": "02d1199362fb6a325a3feb098b681d85b09959457966fcb1399945224edbbe9a",
+        "original": true,
+        "summary": "Current public employer advert for posting 3826 / requisition 823, returned HTTP 200. No current final-form acceptance is implied."
+      },
+      {
+        "id": "wch-route",
+        "kind": "route",
+        "reference": "authoring/preparation-pilot-20261017/wch-public-form-observation.json",
+        "capturedAt": "2026-10-17T22:13:13.528Z",
+        "sha256": "0d18c5e47c5a6b8a8968089f450f8322d65607b9d7e9a448eb8e8ce6fda43c87",
+        "original": true,
+        "summary": "Public guest candidate-info step inspected without personal inputs, uploads, Next or Submit. Later Questionnaire remains unverified."
+      },
+      {
+        "id": "v15",
+        "kind": "candidate",
+        "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+        "capturedAt": "2026-10-17T13:12:31.666Z",
+        "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+        "original": true,
+        "summary": "Authoritative project record; retain its stated original-source limitations."
+      },
+      {
+        "id": "preferences",
+        "kind": "candidate",
+        "reference": "authoring/current_preferences.md",
+        "capturedAt": "2026-10-17T13:12:31.666Z",
+        "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+        "original": true,
+        "summary": "Authoritative project record; retain its stated original-source limitations."
+      },
+      {
+        "id": "outlook-user-20261017",
+        "kind": "candidate",
+        "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+        "capturedAt": "2026-10-17T22:10:13.417101+00:00",
+        "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+        "original": true,
+        "summary": "Daniel answered yeah to the recorded Outlook email/calendar and meeting invitation question. Basic self-reported use only; no advanced proficiency claim."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "excel",
+        "claim": "Daniel confirmed confident PivotTables and VLOOKUP use on 16 October 2026.",
+        "kind": "confirmed",
+        "sourceIds": [
+          "preferences"
+        ],
+        "level": "user-confirmed use; no professional-duration claim",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "powerpoint",
+        "claim": "Daniel confirmed extensive PowerPoint use across both degrees.",
+        "kind": "academic",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "academic",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "paid",
+        "claim": "Outlier freelance senior review included factual/data checks and concurrent projects with different specifications and deadlines; November 2024 to September 2026.",
+        "kind": "paid",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "paid freelance review; no staff-management claim",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "clients",
+        "claim": "Built and manages WordPress sites for two businesses, including client briefs, content and client communication.",
+        "kind": "project",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "client projects; no agency-employment or unaided-coding claim",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "msc",
+        "claim": "MSc Climate Change: Environment, Science & Policy, Merit; coursework completed in 2024, award recorded January 2025.",
+        "kind": "academic",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "degree",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "social-research",
+        "claim": "Academic dissertation on Blue Belt governance in St Helena used stakeholder interviews and NVivo; academic SPSS coursework included survey crosstabulations and chi-square analysis.",
+        "kind": "academic",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "Recorded academic methods only; exact participant counts and detailed behavioural examples require the dissertation/coursework originals. No clinical research employment claim.",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "outlook-basic-20261017",
+        "claim": "Has used Outlook for email/calendar work, including scheduling meetings or invitations.",
+        "kind": "confirmed",
+        "sourceIds": [
+          "outlook-user-20261017"
+        ],
+        "level": "User-reported use; frequency, complexity and advanced proficiency are not established.",
+        "verification": "supported",
+        "confirmedAt": "2026-10-17T22:10:13.417101+00:00"
+      }
+    ],
+    "requirements": [
+      {
+        "id": "wch-1",
+        "wording": "Undergraduate or graduate degree in a related field or one to three years of equivalent experience",
+        "importance": "essential",
+        "category": "qualification",
+        "status": "unresolved",
+        "evidenceIds": [
+          "msc"
+        ],
+        "sourceId": "wch-current",
+        "gap": "eligibility",
+        "skill": null
+      },
+      {
+        "id": "wch-2",
+        "wording": "Experience in a health research setting preferred",
+        "importance": "preferred",
+        "category": "experience",
+        "status": "missing",
+        "evidenceIds": [],
+        "sourceId": "wch-current",
+        "gap": "experience",
+        "skill": null
+      },
+      {
+        "id": "wch-3",
+        "wording": "Ability to work independently with excellent problem-solving skills",
+        "importance": "essential",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "paid",
+          "social-research"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-4",
+        "wording": "Excellent verbal and written communications skills",
+        "importance": "essential",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "paid",
+          "clients",
+          "social-research"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-5",
+        "wording": "Work efficiently under pressure with strong judgement and decision-making skills",
+        "importance": "essential",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "paid"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-6",
+        "wording": "Excellent organizational and time management skills",
+        "importance": "essential",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "paid"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-7",
+        "wording": "Well-developed interpersonal and customer service skills",
+        "importance": "essential",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "clients"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-8",
+        "wording": "Ability to maintain confidentiality",
+        "importance": "essential",
+        "category": "skill",
+        "status": "unresolved",
+        "evidenceIds": [],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-9",
+        "wording": "Proficiency of MS Office applications including Excel, Outlook, Access and Word an asset",
+        "importance": "preferred",
+        "category": "skill",
+        "status": "partially supported",
+        "evidenceIds": [
+          "excel",
+          "outlook-basic-20261017"
+        ],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-10",
+        "wording": "Demonstrated record of good performance and acceptable attendance will be considered as part of the selection criteria",
+        "importance": "essential",
+        "category": "evidence",
+        "status": "unresolved",
+        "evidenceIds": [],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      },
+      {
+        "id": "wch-11",
+        "wording": "Professional behaviour and communication that meets the standards of the professional regulatory college or association, as applicable, and the standards of Women’s College Hospital",
+        "importance": "essential",
+        "category": "credential",
+        "status": "unresolved",
+        "evidenceIds": [],
+        "sourceId": "wch-current",
+        "gap": "eligibility",
+        "skill": null
+      },
+      {
+        "id": "wch-12",
+        "wording": "This position plays a critical role in acting as an advocate for safety and will demonstrate principles, practices and processes that will optimize a safe environment for all",
+        "importance": "essential",
+        "category": "evidence",
+        "status": "unresolved",
+        "evidenceIds": [],
+        "sourceId": "wch-current",
+        "gap": "evidence",
+        "skill": null
+      }
+    ],
+    "gates": [
+      {
+        "category": "qualifications",
+        "status": "unresolved",
+        "reason": "MSc research methods are relevant; related-field interpretation and role-specific examples remain unconfirmed.",
+        "sourceIds": [
+          "wch-current",
+          "v15"
+        ]
+      },
+      {
+        "category": "location",
+        "status": "supported",
+        "reason": "Advert lists 76 Grenville Street, Toronto; candidate scope is Toronto/GTA.",
+        "sourceIds": [
+          "wch-current",
+          "preferences"
+        ]
+      },
+      {
+        "category": "employee terms",
+        "status": "supported",
+        "reason": "Advert states temporary full-time employee position up to one year. Exact weekly hours/end date remain unstated; this is not a CEC finding.",
+        "sourceIds": [
+          "wch-current"
+        ]
+      },
+      {
+        "category": "authorization",
+        "status": "unresolved",
+        "reason": "Month-only permit expiry February 2028 is recorded; printed conditions are not supplied.",
+        "sourceIds": [
+          "preferences"
+        ]
+      },
+      {
+        "category": "NOC/CEC",
+        "status": "unresolved",
+        "reason": "Research duties need a separate current official NOC/CEC review; no title-based eligibility inference.",
+        "sourceIds": [
+          "wch-current"
+        ]
+      },
+      {
+        "category": "history",
+        "status": "unresolved",
+        "reason": "Source checkout cannot read actual browser submissions. Repeat check remains before applying.",
+        "sourceIds": []
+      }
+    ],
+    "research": [],
+    "documents": [],
+    "formAnswers": [],
+    "reviews": [],
+    "findings": [],
+    "examples": [],
+    "submittedDocumentIds": [],
+    "learningPlans": [],
+    "nextAction": "Review related-field interpretation and final questionnaire before drafting. Reuse the checked research and basic Outlook facts without claiming clinical research experience.",
+    "effort": []
+  }
+}

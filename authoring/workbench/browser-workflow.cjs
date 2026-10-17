@@ -27,15 +27,15 @@ const assert=(condition,msg)=>{if(!condition)throw Error(msg)};let activeBrowser
  await page.locator('#prep-result-file').setInputFiles(path.join(out,'browser-result.json'));
  await page.waitForFunction(()=>document.querySelector('#prep-message').textContent.includes('Validated preparation imported'));
  assert(await page.evaluate(()=>localStorage.getItem(CareerTracker.KEY))===appBefore,'Preparation changed applications');
- checks.push({name:'Real browser request -> local result validator -> browser import',passed:true,revision:2,applicationBytesPreserved:true});
+ checks.push({name:'Real browser request -> local result validator -> browser import',passed:true,revision:proposed.revision,applicationBytesPreserved:true});
  await page.locator('#prep-result-file').setInputFiles(path.join(out,'browser-result.json'));
  await page.waitForFunction(()=>document.querySelector('#prep-error').textContent.includes('Stale'));
  checks.push({name:'Replayed result rejected',passed:true});
- const backup=await download('#prep-backup','complete-backup.json');assert(backup.preparation.records[uid].revision===2,'Backup lost preparation');
+ const backup=await download('#prep-backup','complete-backup.json');assert(backup.preparation.records[uid].revision===proposed.revision,'Backup lost preparation');
  await page.evaluate(()=>localStorage.clear());await page.reload({waitUntil:'networkidle'});
  await page.locator('#prep-backup-file').setInputFiles(path.join(out,'complete-backup.json'));
  await page.waitForFunction(()=>document.querySelector('#prep-message').textContent.includes('Backup restored'));
- assert(await page.evaluate(uid=>JSON.parse(localStorage.getItem(CareerPreparation.KEY)).records[uid].revision,uid)===2,'Restore lost revision');
+ assert(await page.evaluate(uid=>JSON.parse(localStorage.getItem(CareerPreparation.KEY)).records[uid].revision,uid)===proposed.revision,'Restore lost revision');
  checks.push({name:'Complete browser backup -> empty-profile restore',passed:true});
  await page.evaluate(()=>localStorage.setItem(CareerPreparation.KEY,'{bad'));await page.reload({waitUntil:'networkidle'});
  assert(await page.locator('#prep-request').isDisabled(),'Corrupt data allows export');

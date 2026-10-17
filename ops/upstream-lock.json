@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "repository": "daniel1990000/daniel-workbench",
-  "reviewedVersion": 30,
-  "reviewedMergeCommit": "b42aefca5754f24af14c17f571c97edad2565d37",
-  "nativeSourceCommit": "cc3c2763e040d85ee1ef187ddbaac45898c66947",
-  "releaseReceipt": "ops/final-refinement-20261017/RELEASE.json",
+  "reviewedVersion": 31,
+  "reviewedMergeCommit": "9cf4e4e8e661650ad0724565b8a7f954f9a47c4c",
+  "nativeSourceCommit": "9fe0184e4d7d2e42cf0d9303b97ed3549ce21383",
+  "releaseReceipt": "ops/business-readiness-20261017/RELEASE.json",
   "reviewedAt": "2026-10-17",
   "strategy": "Independent career releases; selectively adapt upstream changes. Never merge the sales application tree into this project.",
   "adaptations": [
@@ -61,5 +61,8 @@
     "Sales database and worker runtime",
     "Model-routing callbacks and sales-specific coordinator contracts"
   ],
-  "sharedPackage": "Deferred until identical reusable code exists in both projects and has tested consumers. Current adaptations have different data and runtime contracts."
+  "sharedPackage": "Deferred until identical reusable code exists in both projects and has tested consumers. Current adaptations have different data and runtime contracts.",
+  "reviewNotes": {
+    "version31": "ops/workflow-stages-20261017/UPSTREAM-REVIEW.json"
+  }
 }

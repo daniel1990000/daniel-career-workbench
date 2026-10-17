@@ -1,1 +1,19 @@
 #prep-role{width:100%;max-width:100%;margin-top:10px}select,input{font:inherit;padding:10px;border:1px solid #a2b7b8;border-radius:6px;background:#fff;color:#173c43}label{display:block;margin:12px 0 5px}section{scroll-margin-top:20px}#prep-message{color:#155547}#prep-state{font-weight:700}.prep-table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #d6e1df;vertical-align:top}th{background:#e8efec}td ul{padding-left:20px;margin:0}.prep-entry{padding:14px 0;border-bottom:1px solid #d6e1df}.prep-entry p{overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:16px;background:#f1f4f1;border-radius:8px}.prep-hold{border-left:4px solid #ae7734;padding:8px 16px;background:#faf3e7}.prep-meta{color:#4a6467;font-size:.9rem}.prep-stats{display:flex;flex-wrap:wrap;gap:16px}.prep-stat{padding:16px;background:#e8efec;border-radius:8px;min-width:130px}.prep-stat strong{display:block;font-size:1.6rem}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b56929;outline-offset:3px}@media(max-width:640px){th,td{padding:10px 7px}table{min-width:560px}.wb-actions{align-items:stretch}.wb-actions .button{width:100%}select,input{max-width:100%}}
+#operating details { border-top:1px solid #c7d2d3; padding:1rem 0; }
+#operating summary { font-weight:650; cursor:pointer; padding:.5rem 0; }
+#operating input:not([type=checkbox]), #operating textarea, #operating select { display:block; width:100%; max-width:45rem; min-width:0; box-sizing:border-box; margin:.3rem 0 1rem; }
+#operating label { display:block; margin-top:.7rem; }
+#operating textarea { min-height:6rem; resize:vertical; }
+#operating fieldset { min-width:0; margin:1rem 0; }
+#operating button { margin:.5rem .5rem .5rem 0; }
+#operating td { overflow-wrap:anywhere; }
+#operating .prep-entry { overflow-wrap:anywhere; }
+@media (max-width:600px) {
+ #operating table, #operating tbody, #operating tr, #operating td { display:block; width:auto; min-width:0; }
+ #operating table { table-layout:auto; }
+ #operating thead { display:none; }
+ #operating tr { border-bottom:1px solid #c7d2d3; padding:.5rem 0; }
+ #operating td { border:0; padding:.3rem .5rem; overflow-wrap:anywhere; }
+ #operating td:first-child { font-weight:700; }
+}
+#operating summary:focus-visible, textarea:focus-visible { outline:3px solid #b56929; outline-offset:3px; }

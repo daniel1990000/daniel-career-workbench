@@ -1,3 +1,12 @@
+Three-stage implementation follow-up: read
+ops/workflow-stages-20261017/REPORT.txt and RELEASE.json for publication state.
+The source-bound Outlook confirmation establishes basic use only. WCH has a
+current public-advert/guest-form assessment with twelve criteria and unresolved
+questionnaire, degree/evidence, history/contact/permit/NOC gates. Its retained
+assessment can be imported explicitly; existing browser revisions are preserved.
+New operating records use the existing preparation backup. No application,
+employer message, accepted new PDF, schedule or provider resulted.
+
 Owner-private v40 is published. Tested runtime b359c9ea75c5c03313f5ea01c313d29d530069b0.
 See ops/workflow-optimization-20261017/RELEASE.json and ops/releases/latest.json.
 Today/Prepare cold local loads measured about 5.35x/4.77x baseline-to-candidate

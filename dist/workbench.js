@@ -4,18 +4,20 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeURL=value=>{try{const u=new URL(value);return u.protocol==='https:'?u.href:'';}catch{return '';}};
   const jobs=W.rows(window.CAREER_DATA,window.CAREER_SCOPE),byUID=new Map(jobs.map(j=>[j.uid,j]));
-  let current,records={},limit=4;
+  let current,records={},preparation={},limit=4;
   const matches=(item,query)=>!query||[item.job.employer,item.job.title,item.gap,item.reason,item.task].join(' ').toLowerCase().includes(query);
   function read(){
     records=T.parseRecords(localStorage.getItem(T.KEY));
     const legacy=window.PRTracker.parse(localStorage.getItem(window.PRTracker.KEY));
     for(const job of jobs){const r=legacy[job.legacy_pr_id];if(r&&T.validTime(r.updated_at)&&(!records[job.uid]||Date.parse(r.updated_at)>Date.parse(records[job.uid].updated_at||0)))records[job.uid]={...records[job.uid],...r};}
-    const preparation=window.CareerPreparation?window.CareerPreparation.parse(localStorage.getItem(window.CareerPreparation.KEY),jobs).records:{};
+    preparation=window.CareerPreparation?window.CareerPreparation.parse(localStorage.getItem(window.CareerPreparation.KEY),jobs).records:{};
     current=W.plan(jobs,window.CAREER_SCOPE,records,T,{preparation});
   }
   async function download(items){
+    const requestedUIDs=items.map(item=>item.job.uid),view={query:$('wb-search').value,scope:$('wb-export-scope')?.value};
     if(window.CareerRuntime)for(const item of items){const full=await window.CareerRuntime.role(item.job.uid);if(full)Object.assign(item.job,full);}
-    const payload=W.packet(items,{asOf:current.asOf,scanMeta:window.CAREER_OPS_DATA?.meta||null,applicationRecords:records,historyProvenance:'browser'});
+    read();if(view.query!==$('wb-search').value||view.scope!==$('wb-export-scope')?.value)throw Error('The displayed queue changed while loading evidence. Export again from the current view.');items=requestedUIDs.map(uid=>current.actions.find(item=>item.job.uid===uid)).filter(Boolean);if(!items.length)throw Error('Those actions are no longer actionable. Export again from the current queue.');
+    const payload=W.packet(items,{asOf:current.asOf,scanMeta:window.CAREER_OPS_DATA?.meta||null,applicationRecords:records,historyProvenance:'browser',preparation});
     const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
     const link=document.createElement('a');link.href=url;link.download='Daniel_Career_Codex_'+current.asOf+'.json';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
   }

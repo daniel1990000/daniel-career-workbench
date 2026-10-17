@@ -1,0 +1,45 @@
+{
+  "at": "2026-10-17",
+  "reviewer": "independent_review: GPT-5.6 Sol high",
+  "authority": "v15 bounded independent technical review",
+  "scope": [
+    "source/data preservation",
+    "backup rollback failure handling",
+    "preparation-export privacy",
+    "stale requests and delayed handoff concurrency",
+    "submitted-file receipt amendments",
+    "material evidence dependencies and blocked reintroduction",
+    "source-yield denominators",
+    "career-only due-task scope",
+    "readiness dates",
+    "test versus screen counts",
+    "written-offer source kind"
+  ],
+  "findingsFixed": [
+    "Local readiness omitted in handoff summaries",
+    "Receipt/file-selection drift",
+    "Disputed claim reuse through static register, unloaded retained assessments and held imports",
+    "Missing form-answer and example invalidation IDs",
+    "Missing separate test counts",
+    "Missing-date and date-only deadline labels",
+    "Source denominator excluded known postings without clear label",
+    "Unsubmitted tasks bypassing career scope",
+    "Application route accepted as written-offer source",
+    "Async handoff mixing old actions with newer history",
+    "Backup rollback aborting after a failed recovery write"
+  ],
+  "finalVerdict": "No remaining reproducible defects or material gaps in the bounded reviewed scope.",
+  "reviewerChecks": {
+    "loopTests": 20,
+    "fullNodeTests": 63,
+    "qualityChecks": "630/630",
+    "browserStages": "passed; no page errors",
+    "sourceYield": "exactly regenerated"
+  },
+  "subsequentValidation": "Root added a deterministic delayed-handoff regression (final Node count 64); complete root validation is retained separately.",
+  "limits": [
+    "Local source and isolated Chromium review only",
+    "No real browser profile, employer submission, accepted PDF, questionnaire completion, Safari or assistive-technology certification"
+  ],
+  "filesEditedByReviewer": false
+}

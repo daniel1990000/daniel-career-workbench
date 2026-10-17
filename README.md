@@ -1,3 +1,8 @@
+Current three-stage implementation: see ops/workflow-stages-20261017/REPORT.txt
+and its release/validation receipts. Prepare now includes source-yield review,
+material-fact dependency controls, actual-event records and written-offer checks.
+The current WCH pilot is held; no accepted new PDF or actual submission is claimed.
+
 # Daniel Career Workbench
 
 The daily pages use a generated compact index. Today includes recorded due tasks,

@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-17T22:25:15.953Z",
+  "errors": [],
+  "checks": [
+    "Contact record retains unknown relationship, sends nothing and preserves applications",
+    "Debrief retains actual-question fields, labelled feedback and missing-file state",
+    "Source review is bounded, labels failed coverage and records measured effort",
+    "Manual weekly review retains counts/denominators and excludes private contacts",
+    "Exact fact propagation holds both records, preserves history and rejects stale result",
+    "Complete backup restores operating events with evidence-change history",
+    "Retained seed and reusable register reject disputed supported evidence on a new role",
+    "Explicit historical submission handler records receipt and preserves missing-file state in isolated fixture",
+    "Written-offer comparison preserves missing terms and makes no acceptance/immigration decision",
+    "Five representative pages reflow at 1440 CSS pixels",
+    "Five representative pages reflow at 390 CSS pixels",
+    "Five representative pages reflow at 320 CSS pixels",
+    "Operating readiness view inspected at 320 CSS pixels; keyboard focus remains available"
+  ],
+  "limits": "Local Chromium, isolated synthetic storage, emulated widths. No real employer submission, candidate PDF acceptance, Safari or assistive-technology certification."
+}

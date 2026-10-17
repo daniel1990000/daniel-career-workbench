@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "claims": [
+    {
+      "id": "outlook-basic-20261017",
+      "evidence": {
+        "id": "outlook-basic-20261017",
+        "claim": "Has used Outlook for email/calendar work, including scheduling meetings or invitations.",
+        "kind": "confirmed",
+        "sourceIds": [
+          "outlook-user-20261017"
+        ],
+        "level": "User-reported use; frequency, complexity and advanced proficiency are not established.",
+        "verification": "supported",
+        "confirmedAt": "2026-10-17T22:10:13.417101+00:00"
+      },
+      "sources": [
+        {
+          "id": "outlook-user-20261017",
+          "kind": "candidate",
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "capturedAt": "2026-10-17T22:10:13.417101+00:00",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+          "original": true,
+          "summary": "Daniel answered yeah to the recorded Outlook email/calendar and meeting invitation question. Basic self-reported use only; no advanced proficiency claim."
+        }
+      ],
+      "attachTo": {
+        "1258009d35e4143b03f4": [
+          "requirement-2"
+        ],
+        "5b86c1d33fee0d6d82c2": [
+          "requirement-10"
+        ]
+      }
+    }
+  ]
+}
