@@ -1,0 +1,15 @@
+# Career speed and quality protocol
+
+Written before running the comparison. Baseline is Career Search v34 at 97a7c18; released Workbench is b6a8364; a corrected candidate uses exact working-file hashes recorded with results.
+
+Use the same retained 77-board provider capture and saved availability outcomes for every arm. Run the actual scanner commands in disposable source copies with only the network adapter replaced. Make no source-network requests and leave published data and browser records unchanged. Five runs per arm/scenario, alternating order. Include child startup, input checks, discovery, availability, checkpoint work and result writes in elapsed time. The controlled scenario injects 25 ms per retained API result, explicitly not a live-network measurement. Interrupt after 120 completed checks; measure the failed invocation plus restart/resume. Record all attempts and completions. Fixture construction, test development and analysis are outside that scope and must not be reported as saved effort.
+
+Quality gate: complete semantic parity of board coverage, discovered leads, duplicate groups, availability outcomes and prior evidence, excluding only newly assigned observation timestamps. Preserve uncertain outcomes, source restrictions and application identities. No timing improvement is accepted if parity fails. Faster continuous operation is desirable but not required for recovery support; report any regression openly. Fewer completed checks repeated after interruption must be measured separately from elapsed time.
+
+Audit handoff completeness against retained role records and current candidate rules. Check exact identity, vacancy sources, location, employment terms, duties, requirements, candidate evidence, holds, gaps and document paths. Test changed and missing evidence, stale/future dates, duplicates, existing submissions and explicit stretches. These are software and retained-evidence checks; they do not establish a hiring rate, fresh vacancy eligibility, independent human factual review or new PDF visual review.
+
+New recovery checks must reject a corrupted completed availability result and retain its original observation time on legitimate resume. Record failures before repairs, rerun after fixes, and keep the earlier results. Unknown provider cost and tokens remain unknown.
+
+## Comparator correction after the first run
+
+The initial literal comparison failed because canonical ATS deduplication moved one Broadridge result in the array and used its equivalent Workday locale/path alias as the observed URL. UID sets, source boards, discovery leads, duplicate groups, decisions and all other check/override fields matched. The initial failed results are retained in results-initial.json. The corrected comparator sorts checks by UID and normalizes only vacancy/evidence URLs through the existing canonical identity function. Different requisitions, results, reasons and source evidence still fail. A focused adversarial test checks that those differences cannot disappear. Timing is repeated with this comparator; no failed initial result is overwritten.

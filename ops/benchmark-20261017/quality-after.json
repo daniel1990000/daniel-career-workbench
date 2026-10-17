@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T12:20:08.037Z",
+  "scope": "Exact field preservation against retained career records; not an independent factual audit or a hiring-quality score.",
+  "cases": 41,
+  "checks": 615,
+  "passed": 615,
+  "failed": 0,
+  "allPassed": true,
+  "byCriterion": {
+    "identity": {
+      "passed": 41,
+      "total": 41
+    },
+    "vacancy_url": {
+      "passed": 41,
+      "total": 41
+    },
+    "requirements": {
+      "passed": 41,
+      "total": 41
+    },
+    "duties": {
+      "passed": 41,
+      "total": 41
+    },
+    "candidate_summary": {
+      "passed": 41,
+      "total": 41
+    },
+    "gap": {
+      "passed": 41,
+      "total": 41
+    },
+    "location": {
+      "passed": 41,
+      "total": 41
+    },
+    "employment": {
+      "passed": 41,
+      "total": 41
+    },
+    "mode": {
+      "passed": 41,
+      "total": 41
+    },
+    "cec_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "form_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_status": {
+      "passed": 41,
+      "total": 41
+    },
+    "hold": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_date": {
+      "passed": 41,
+      "total": 41
+    },
+    "documents": {
+      "passed": 41,
+      "total": 41
+    }
+  },
+  "failures": [],
+  "sources": [
+    {
+      "path": "dist/data.js",
+      "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0"
+    },
+    {
+      "path": "dist/availability-data.js",
+      "sha256": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6"
+    },
+    {
+      "path": "dist/search-october06-data.js",
+      "sha256": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa"
+    },
+    {
+      "path": "dist/search-october06-overlay.js",
+      "sha256": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3"
+    },
+    {
+      "path": "dist/search-october10-data.js",
+      "sha256": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede"
+    },
+    {
+      "path": "dist/search-october10-overlay.js",
+      "sha256": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960"
+    },
+    {
+      "path": "dist/search-october13-data.js",
+      "sha256": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792"
+    },
+    {
+      "path": "dist/search-october13-overlay.js",
+      "sha256": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9"
+    },
+    {
+      "path": "dist/search-october16-data.js",
+      "sha256": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263"
+    },
+    {
+      "path": "dist/search-october16-overlay.js",
+      "sha256": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9"
+    },
+    {
+      "path": "dist/career-scope-data.js",
+      "sha256": "867481108cd8828b468723f9e246cf375a187e7f1dbc9ceec442eebab803d8cb"
+    },
+    {
+      "path": "dist/search-october17-data.js",
+      "sha256": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23"
+    },
+    {
+      "path": "dist/search-october17-overlay.js",
+      "sha256": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa"
+    },
+    {
+      "path": "dist/career-ops-data.js",
+      "sha256": "c3bdc9d23bfafcc70d725d969fb1875dffc31f7921d5fbcfefcf2c94a9ae7be5"
+    },
+    {
+      "path": "dist/career-ops-overlay.js",
+      "sha256": "e35f36ff4beb68ec3b0761bc2a6c3eaa88290daedc1ce1ed4c2e6027610e53a6"
+    },
+    {
+      "path": "dist/availability.js",
+      "sha256": "9c367f7e7893e101011a73ecbb59a05504de4125d14bf57d8af5cab77eab0313"
+    }
+  ],
+  "codeSha256": "c15e1ad9b9044ae0dbb9da6b20f715d5a7fbd468888baab36af1b0b627ca657a",
+  "limits": [
+    "Retained records are not fresh employer observations.",
+    "Candidate evidence summaries still require inspection of original v15-approved examples.",
+    "No new application was generated or visually approved."
+  ]
+}

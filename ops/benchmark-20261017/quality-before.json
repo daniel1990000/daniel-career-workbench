@@ -1,0 +1,1802 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T12:19:00.149Z",
+  "scope": "Exact field preservation against retained career records; not an independent factual audit or a hiring-quality score.",
+  "cases": 41,
+  "checks": 615,
+  "passed": 408,
+  "failed": 207,
+  "allPassed": false,
+  "byCriterion": {
+    "identity": {
+      "passed": 41,
+      "total": 41
+    },
+    "vacancy_url": {
+      "passed": 41,
+      "total": 41
+    },
+    "requirements": {
+      "passed": 41,
+      "total": 41
+    },
+    "duties": {
+      "passed": 41,
+      "total": 41
+    },
+    "candidate_summary": {
+      "passed": 41,
+      "total": 41
+    },
+    "gap": {
+      "passed": 41,
+      "total": 41
+    },
+    "location": {
+      "passed": 0,
+      "total": 41
+    },
+    "employment": {
+      "passed": 0,
+      "total": 41
+    },
+    "mode": {
+      "passed": 3,
+      "total": 41
+    },
+    "cec_limit": {
+      "passed": 0,
+      "total": 41
+    },
+    "form_limit": {
+      "passed": 5,
+      "total": 41
+    },
+    "source_status": {
+      "passed": 31,
+      "total": 41
+    },
+    "hold": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_date": {
+      "passed": 41,
+      "total": 41
+    },
+    "documents": {
+      "passed": 41,
+      "total": 41
+    }
+  },
+  "failures": [
+    {
+      "uid": "97afe39557487f702861",
+      "employer": "Chatbase",
+      "title": "AI Product Content Creator",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "97afe39557487f702861",
+      "employer": "Chatbase",
+      "title": "AI Product Content Creator",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "97afe39557487f702861",
+      "employer": "Chatbase",
+      "title": "AI Product Content Creator",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "97afe39557487f702861",
+      "employer": "Chatbase",
+      "title": "AI Product Content Creator",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "97afe39557487f702861",
+      "employer": "Chatbase",
+      "title": "AI Product Content Creator",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "57cfb0b62b9f8a3c13c1",
+      "employer": "Storm Ideas",
+      "title": "AI-First Copy & Community Manager",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "57cfb0b62b9f8a3c13c1",
+      "employer": "Storm Ideas",
+      "title": "AI-First Copy & Community Manager",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "57cfb0b62b9f8a3c13c1",
+      "employer": "Storm Ideas",
+      "title": "AI-First Copy & Community Manager",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "57cfb0b62b9f8a3c13c1",
+      "employer": "Storm Ideas",
+      "title": "AI-First Copy & Community Manager",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "57cfb0b62b9f8a3c13c1",
+      "employer": "Storm Ideas",
+      "title": "AI-First Copy & Community Manager",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "49572ea116e1ff4c4994",
+      "employer": "Medsender",
+      "title": "Customer Support Specialist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "49572ea116e1ff4c4994",
+      "employer": "Medsender",
+      "title": "Customer Support Specialist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "49572ea116e1ff4c4994",
+      "employer": "Medsender",
+      "title": "Customer Support Specialist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "49572ea116e1ff4c4994",
+      "employer": "Medsender",
+      "title": "Customer Support Specialist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "49572ea116e1ff4c4994",
+      "employer": "Medsender",
+      "title": "Customer Support Specialist",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "5c0cbf4ff84e28f4514e",
+      "employer": "Veeva Systems",
+      "title": "Associate Product Manager - Network MDM",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "5c0cbf4ff84e28f4514e",
+      "employer": "Veeva Systems",
+      "title": "Associate Product Manager - Network MDM",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "5c0cbf4ff84e28f4514e",
+      "employer": "Veeva Systems",
+      "title": "Associate Product Manager - Network MDM",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "5c0cbf4ff84e28f4514e",
+      "employer": "Veeva Systems",
+      "title": "Associate Product Manager - Network MDM",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "5c0cbf4ff84e28f4514e",
+      "employer": "Veeva Systems",
+      "title": "Associate Product Manager - Network MDM",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "9e2420f1af5d52011059",
+      "employer": "Pigment",
+      "title": "Product Operations Specialist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "9e2420f1af5d52011059",
+      "employer": "Pigment",
+      "title": "Product Operations Specialist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "9e2420f1af5d52011059",
+      "employer": "Pigment",
+      "title": "Product Operations Specialist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "9e2420f1af5d52011059",
+      "employer": "Pigment",
+      "title": "Product Operations Specialist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "7dfadcf0b2d2584743b9",
+      "employer": "Storm Ideas",
+      "title": "AI-First Account Manager - Creative Operations",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "7dfadcf0b2d2584743b9",
+      "employer": "Storm Ideas",
+      "title": "AI-First Account Manager - Creative Operations",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "7dfadcf0b2d2584743b9",
+      "employer": "Storm Ideas",
+      "title": "AI-First Account Manager - Creative Operations",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "7dfadcf0b2d2584743b9",
+      "employer": "Storm Ideas",
+      "title": "AI-First Account Manager - Creative Operations",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "7dfadcf0b2d2584743b9",
+      "employer": "Storm Ideas",
+      "title": "AI-First Account Manager - Creative Operations",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8160ecdbcbf088667c79",
+      "employer": "Forma.ai",
+      "title": "Implementation Analyst",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "8160ecdbcbf088667c79",
+      "employer": "Forma.ai",
+      "title": "Implementation Analyst",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "8160ecdbcbf088667c79",
+      "employer": "Forma.ai",
+      "title": "Implementation Analyst",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "8160ecdbcbf088667c79",
+      "employer": "Forma.ai",
+      "title": "Implementation Analyst",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8160ecdbcbf088667c79",
+      "employer": "Forma.ai",
+      "title": "Implementation Analyst",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "051b48281f362ab21033",
+      "employer": "Levitate",
+      "title": "Content Marketing Specialist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "051b48281f362ab21033",
+      "employer": "Levitate",
+      "title": "Content Marketing Specialist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "051b48281f362ab21033",
+      "employer": "Levitate",
+      "title": "Content Marketing Specialist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "051b48281f362ab21033",
+      "employer": "Levitate",
+      "title": "Content Marketing Specialist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "051b48281f362ab21033",
+      "employer": "Levitate",
+      "title": "Content Marketing Specialist",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "add0584d0c2ebf0054ea",
+      "employer": "FDM Group",
+      "title": "Marketing Executive (NA)",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "add0584d0c2ebf0054ea",
+      "employer": "FDM Group",
+      "title": "Marketing Executive (NA)",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "add0584d0c2ebf0054ea",
+      "employer": "FDM Group",
+      "title": "Marketing Executive (NA)",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "add0584d0c2ebf0054ea",
+      "employer": "FDM Group",
+      "title": "Marketing Executive (NA)",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "c280b2ce922a3a3dc206",
+      "employer": "Brafton",
+      "title": "Remote Digital Experience Specialist - Canada",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "c280b2ce922a3a3dc206",
+      "employer": "Brafton",
+      "title": "Remote Digital Experience Specialist - Canada",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "c280b2ce922a3a3dc206",
+      "employer": "Brafton",
+      "title": "Remote Digital Experience Specialist - Canada",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "c280b2ce922a3a3dc206",
+      "employer": "Brafton",
+      "title": "Remote Digital Experience Specialist - Canada",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8bccd89e07fdfc7c4053",
+      "employer": "Creative Clicks",
+      "title": "Junior Google & Native Media Buyer",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "8bccd89e07fdfc7c4053",
+      "employer": "Creative Clicks",
+      "title": "Junior Google & Native Media Buyer",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "8bccd89e07fdfc7c4053",
+      "employer": "Creative Clicks",
+      "title": "Junior Google & Native Media Buyer",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "8bccd89e07fdfc7c4053",
+      "employer": "Creative Clicks",
+      "title": "Junior Google & Native Media Buyer",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8bccd89e07fdfc7c4053",
+      "employer": "Creative Clicks",
+      "title": "Junior Google & Native Media Buyer",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "80739a98747ec2f262a1",
+      "employer": "Super.com",
+      "title": "Partner Operations Specialist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "80739a98747ec2f262a1",
+      "employer": "Super.com",
+      "title": "Partner Operations Specialist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "80739a98747ec2f262a1",
+      "employer": "Super.com",
+      "title": "Partner Operations Specialist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "80739a98747ec2f262a1",
+      "employer": "Super.com",
+      "title": "Partner Operations Specialist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "80739a98747ec2f262a1",
+      "employer": "Super.com",
+      "title": "Partner Operations Specialist",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "033d3a81f9ca62234ae5",
+      "employer": "Viggle AI",
+      "title": "Game Community & Content Lead",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "033d3a81f9ca62234ae5",
+      "employer": "Viggle AI",
+      "title": "Game Community & Content Lead",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "033d3a81f9ca62234ae5",
+      "employer": "Viggle AI",
+      "title": "Game Community & Content Lead",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "033d3a81f9ca62234ae5",
+      "employer": "Viggle AI",
+      "title": "Game Community & Content Lead",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "50d245c236e2e814d932",
+      "employer": "RBC",
+      "title": "Operations Administrator",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "50d245c236e2e814d932",
+      "employer": "RBC",
+      "title": "Operations Administrator",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "50d245c236e2e814d932",
+      "employer": "RBC",
+      "title": "Operations Administrator",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "50d245c236e2e814d932",
+      "employer": "RBC",
+      "title": "Operations Administrator",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1258009d35e4143b03f4",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "1258009d35e4143b03f4",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "1258009d35e4143b03f4",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "1258009d35e4143b03f4",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1258009d35e4143b03f4",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "575bebd43b7781b6462e",
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "575bebd43b7781b6462e",
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "575bebd43b7781b6462e",
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "575bebd43b7781b6462e",
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "575bebd43b7781b6462e",
+      "employer": "Klick Health",
+      "title": "Project Specialist, Communications",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "d5936f0275bebd9a6550",
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "d5936f0275bebd9a6550",
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "d5936f0275bebd9a6550",
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "d5936f0275bebd9a6550",
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "d5936f0275bebd9a6550",
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "title": "Junior Coordinator, Mass Marketing",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "7332c7fc410f49ab8a65",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "7332c7fc410f49ab8a65",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "7332c7fc410f49ab8a65",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "7332c7fc410f49ab8a65",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "7332c7fc410f49ab8a65",
+      "employer": "Toronto Zoo",
+      "title": "PantherAI Research Assistant",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "0b67e9881f45c1e094da",
+      "employer": "Parkdale Queen West Community Health Centre",
+      "title": "Program Secretary - Job ID: 2026-124",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "0b67e9881f45c1e094da",
+      "employer": "Parkdale Queen West Community Health Centre",
+      "title": "Program Secretary - Job ID: 2026-124",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "0b67e9881f45c1e094da",
+      "employer": "Parkdale Queen West Community Health Centre",
+      "title": "Program Secretary - Job ID: 2026-124",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "0b67e9881f45c1e094da",
+      "employer": "Parkdale Queen West Community Health Centre",
+      "title": "Program Secretary - Job ID: 2026-124",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "0b67e9881f45c1e094da",
+      "employer": "Parkdale Queen West Community Health Centre",
+      "title": "Program Secretary - Job ID: 2026-124",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "82d93bdced89af970717",
+      "employer": "Knix",
+      "title": "People & Workplace Coordinator (12 Month Contract)",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "82d93bdced89af970717",
+      "employer": "Knix",
+      "title": "People & Workplace Coordinator (12 Month Contract)",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "82d93bdced89af970717",
+      "employer": "Knix",
+      "title": "People & Workplace Coordinator (12 Month Contract)",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "82d93bdced89af970717",
+      "employer": "Knix",
+      "title": "People & Workplace Coordinator (12 Month Contract)",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "82d93bdced89af970717",
+      "employer": "Knix",
+      "title": "People & Workplace Coordinator (12 Month Contract)",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "ec5e2be66be8cf6eb393",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "ec5e2be66be8cf6eb393",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "ec5e2be66be8cf6eb393",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "ec5e2be66be8cf6eb393",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "ec5e2be66be8cf6eb393",
+      "employer": "City of Richmond Hill",
+      "title": "Special Projects Assistant",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8ecad8c91db26b95c095",
+      "employer": "University Health Network",
+      "title": "Clinical Research Assistant I - Emergency Medicine",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "8ecad8c91db26b95c095",
+      "employer": "University Health Network",
+      "title": "Clinical Research Assistant I - Emergency Medicine",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "8ecad8c91db26b95c095",
+      "employer": "University Health Network",
+      "title": "Clinical Research Assistant I - Emergency Medicine",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "8ecad8c91db26b95c095",
+      "employer": "University Health Network",
+      "title": "Clinical Research Assistant I - Emergency Medicine",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "8ecad8c91db26b95c095",
+      "employer": "University Health Network",
+      "title": "Clinical Research Assistant I - Emergency Medicine",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "3c4c6837a53e8ee8a26f",
+      "employer": "Range Group / Range Foundation",
+      "title": "Social Impact Specialist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "3c4c6837a53e8ee8a26f",
+      "employer": "Range Group / Range Foundation",
+      "title": "Social Impact Specialist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "3c4c6837a53e8ee8a26f",
+      "employer": "Range Group / Range Foundation",
+      "title": "Social Impact Specialist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "3c4c6837a53e8ee8a26f",
+      "employer": "Range Group / Range Foundation",
+      "title": "Social Impact Specialist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "3c4c6837a53e8ee8a26f",
+      "employer": "Range Group / Range Foundation",
+      "title": "Social Impact Specialist",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "041fc8a4279f54b1c44a",
+      "employer": "CanadaVisa / Cohen Immigration Law",
+      "title": "Operations Associate (Legal AI)",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "041fc8a4279f54b1c44a",
+      "employer": "CanadaVisa / Cohen Immigration Law",
+      "title": "Operations Associate (Legal AI)",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "041fc8a4279f54b1c44a",
+      "employer": "CanadaVisa / Cohen Immigration Law",
+      "title": "Operations Associate (Legal AI)",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "041fc8a4279f54b1c44a",
+      "employer": "CanadaVisa / Cohen Immigration Law",
+      "title": "Operations Associate (Legal AI)",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "041fc8a4279f54b1c44a",
+      "employer": "CanadaVisa / Cohen Immigration Law",
+      "title": "Operations Associate (Legal AI)",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "a23a88ce28b4160b1c77",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "a23a88ce28b4160b1c77",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "a23a88ce28b4160b1c77",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "a23a88ce28b4160b1c77",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "a23a88ce28b4160b1c77",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "2ee388cc31e12b339eca",
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "2ee388cc31e12b339eca",
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "2ee388cc31e12b339eca",
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "2ee388cc31e12b339eca",
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "2ee388cc31e12b339eca",
+      "employer": "Alan",
+      "title": "Strategy and Operations - Canada 🇨🇦",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "a2c8407f402cbbaac049",
+      "employer": "BDC",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "a2c8407f402cbbaac049",
+      "employer": "BDC",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "a2c8407f402cbbaac049",
+      "employer": "BDC",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "a2c8407f402cbbaac049",
+      "employer": "BDC",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "a2c8407f402cbbaac049",
+      "employer": "BDC",
+      "title": "CLIENT SUPPORT COORDINATOR – Toronto (18 month contract)",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "f2354c68a14a069f5358",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "f2354c68a14a069f5358",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "f2354c68a14a069f5358",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "f2354c68a14a069f5358",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "f2354c68a14a069f5358",
+      "employer": "York University",
+      "title": "Graduate Admissions Assistant",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "6035f470f072f508ee51",
+      "employer": "WSP",
+      "title": "Environmental Planner",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "65579382286521623cb7",
+      "employer": "WSP",
+      "title": "Intermediate Spatial Ecologist",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "6a96559ed54581a064c3",
+      "employer": "HDR",
+      "title": "Transportation Planner",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "be520e7e937b212cd23e",
+      "employer": "HDR",
+      "title": "Commercial Management Coordinator",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "22d4c5324745e7874f18",
+      "employer": "Stantec",
+      "title": "Administrative Assistant",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "1bbfe1abfcff30cd7f66",
+      "employer": "Stantec",
+      "title": "Program Management Information Systems Coordinator",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "title": "Communications and Marketing Advisor I",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "title": "Communications and Marketing Advisor I",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "title": "Communications and Marketing Advisor I",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "title": "Communications and Marketing Advisor I",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "db2350a3723cc07d1152",
+      "employer": "Intact",
+      "title": "Communications and Marketing Advisor I",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "location",
+      "meaning": "Work location retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "employment",
+      "meaning": "Employee/contract terms retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "mode",
+      "meaning": "Onsite/remote arrangement retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "cec_limit",
+      "meaning": "Saved CEC limits retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "form_limit",
+      "meaning": "Final-form limits retained",
+      "passed": false
+    },
+    {
+      "uid": "54699580952398837fec",
+      "employer": "IntuitionLabs",
+      "title": "Associate AI Specialist, Regulatory and Medical Writing",
+      "criterion": "source_status",
+      "meaning": "Source certainty retained",
+      "passed": false
+    }
+  ],
+  "sources": [
+    {
+      "path": "dist/data.js",
+      "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0"
+    },
+    {
+      "path": "dist/availability-data.js",
+      "sha256": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6"
+    },
+    {
+      "path": "dist/search-october06-data.js",
+      "sha256": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa"
+    },
+    {
+      "path": "dist/search-october06-overlay.js",
+      "sha256": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3"
+    },
+    {
+      "path": "dist/search-october10-data.js",
+      "sha256": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede"
+    },
+    {
+      "path": "dist/search-october10-overlay.js",
+      "sha256": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960"
+    },
+    {
+      "path": "dist/search-october13-data.js",
+      "sha256": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792"
+    },
+    {
+      "path": "dist/search-october13-overlay.js",
+      "sha256": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9"
+    },
+    {
+      "path": "dist/search-october16-data.js",
+      "sha256": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263"
+    },
+    {
+      "path": "dist/search-october16-overlay.js",
+      "sha256": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9"
+    },
+    {
+      "path": "dist/career-scope-data.js",
+      "sha256": "867481108cd8828b468723f9e246cf375a187e7f1dbc9ceec442eebab803d8cb"
+    },
+    {
+      "path": "dist/search-october17-data.js",
+      "sha256": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23"
+    },
+    {
+      "path": "dist/search-october17-overlay.js",
+      "sha256": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa"
+    },
+    {
+      "path": "dist/career-ops-data.js",
+      "sha256": "c3bdc9d23bfafcc70d725d969fb1875dffc31f7921d5fbcfefcf2c94a9ae7be5"
+    },
+    {
+      "path": "dist/career-ops-overlay.js",
+      "sha256": "e35f36ff4beb68ec3b0761bc2a6c3eaa88290daedc1ce1ed4c2e6027610e53a6"
+    },
+    {
+      "path": "dist/availability.js",
+      "sha256": "9c367f7e7893e101011a73ecbb59a05504de4125d14bf57d8af5cab77eab0313"
+    }
+  ],
+  "codeSha256": "a8266d55b0ff8ab866ef19c37eb9a5c4edfec0ba7acabf2a060e43b11104e740",
+  "limits": [
+    "Retained records are not fresh employer observations.",
+    "Candidate evidence summaries still require inspection of original v15-approved examples.",
+    "No new application was generated or visually approved."
+  ]
+}

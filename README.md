@@ -40,3 +40,7 @@ Retain the same `--scan-cache`, `--board-config` and `--discovery-only` options 
 Career releases are independent. `ops/upstream-lock.json` records Workbench v30 and each adapted lesson. `npm run upstream:check` detects newer release metadata without modifying code. Follow `ops/UPDATES.md` to review, port and test applicable changes. Shared packages are deferred until identical code justifies one.
 
 `ops/career-baseline.json` records all 4,882 original published files. `npm run check:preservation` checks them against an explicit navigation-change allowlist. Historical documents are unchanged, not recertified. New PDFs require independent factual and every-page visual review. No fresh vacancy search or application submission is claimed for this release.
+
+## Speed and quality checks
+
+`npm run test:quality` checks compact handoffs against retained role records and exercises the real scanner's recovery path with retained availability fixtures, including an altered checkpoint. It makes no external source request. `npm run benchmark -- --out work/benchmark/results.json` compares pinned v34, released v35 and current scanner code in disposable copies, using the same saved board/availability inputs. It runs five paired repetitions with an explicitly injected fixture delay; it is not a live network or job-outcome test. See `ops/benchmark-20261017/REPORT.md` for measured overhead, recovery results, failures found and limits.

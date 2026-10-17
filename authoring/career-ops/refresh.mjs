@@ -93,7 +93,7 @@ for (let i = 0; i < queue.length; i += 4) {
   const batch = await settledBatch(queue.slice(i,i+4),async ([key,task]) => {
     const {url,rows:matching}=task;
     const saved=checkpoint.state.checks[key];
-    if(saved){Object.assign(overrides,saved.overrides);return saved.rows;}
+    if(saved){if(!saved.sha256||hash({rows:saved.rows,overrides:saved.overrides})!==saved.sha256)throw Error('Retained availability hash changed; reconcile this run.');Object.assign(overrides,saved.overrides);return saved.rows;}
     const localOverrides={};
     const result = await checkLivenessViaApi(url);
     const checked_at = new Date().toISOString();
@@ -103,7 +103,7 @@ for (let i = 0; i < queue.length; i += 4) {
       if (override) localOverrides[row.uid] = override;
       return { uid: row.uid, id: row.id, employer: row.employer, title: row.title, page: row.page, url, checked_at, provider: resolveAtsApi(url).ats, previous_state: previous?.state || 'not_checked', result: result?.result || 'uncertain', reason: result?.reason || 'API check was inconclusive; earlier audit retained.', effective_state: override?.state || previous?.state || 'unverified' };
     });
-    checkpoint.state.checks[key]={rows:results,overrides:localOverrides};checkpoint.save();Object.assign(overrides,localOverrides);
+    checkpoint.state.checks[key]={rows:results,overrides:localOverrides,sha256:hash({rows:results,overrides:localOverrides})};checkpoint.save();Object.assign(overrides,localOverrides);
     return results;
   });
   checks.push(...batch.flat());

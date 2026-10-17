@@ -1,0 +1,20 @@
+{
+  "continuousOverheadPercent": 16.9470657442931,
+  "interruptedElapsedReductionPercent": 8.33164617114478,
+  "completedChecksReductionPercent": 33.98876404494382,
+  "completedChecksRepeatedAfterInterruption": {
+    "original": 120,
+    "corrected": 0
+  },
+  "quality": {
+    "cases": 41,
+    "checks": 615,
+    "beforePassed": 408,
+    "afterPassed": 615
+  },
+  "parityComparisonsPassed": 30,
+  "overallLiveSpeedupEstablished": false,
+  "humanReviewSpeedup": null,
+  "providerTokens": null,
+  "providerCostSavings": null
+}

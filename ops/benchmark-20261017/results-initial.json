@@ -1,0 +1,989 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T12:21:38.760Z",
+  "measurementScope": "Complete child scanner commands, including startup, input read, discovery, checks, checkpoint writes and output serialization. Fixture setup and result analysis excluded and timed separately by host.",
+  "limits": [
+    "All API results are retained fixtures, not fresh vacancy observations.",
+    "Each completed fixture API call has an explicitly injected delay; elapsed differences are not measured live network speedups.",
+    "No models, applications, messages or original live records are changed.",
+    "Timing does not measure human review, job outcomes, tokens or provider cost."
+  ],
+  "source": {
+    "baseline": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
+    "released": "b6a8364017a65137e5910474a47836fdda57408e",
+    "candidateBase": "b6a8364017a65137e5910474a47836fdda57408e",
+    "capture": "authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json.gz",
+    "captureSha256": "f2ea48eab907657f68d0bc0edd8c53dc9a289adf9fb1d8acc7fb16b2ba3ab50e",
+    "data": [
+      {
+        "path": "dist/data.js",
+        "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0"
+      },
+      {
+        "path": "dist/pr-data.js",
+        "sha256": "76729b5e8a5be12c427db15605029bb8d82556b0003d3270ac4239b761fe41e5"
+      },
+      {
+        "path": "dist/availability-data.js",
+        "sha256": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6"
+      },
+      {
+        "path": "dist/search-october06-data.js",
+        "sha256": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa"
+      },
+      {
+        "path": "dist/search-october06-overlay.js",
+        "sha256": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3"
+      },
+      {
+        "path": "dist/search-october10-data.js",
+        "sha256": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede"
+      },
+      {
+        "path": "dist/search-october10-overlay.js",
+        "sha256": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960"
+      },
+      {
+        "path": "dist/search-october13-data.js",
+        "sha256": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792"
+      },
+      {
+        "path": "dist/search-october13-overlay.js",
+        "sha256": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9"
+      },
+      {
+        "path": "dist/search-october16-data.js",
+        "sha256": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263"
+      },
+      {
+        "path": "dist/search-october16-overlay.js",
+        "sha256": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9"
+      },
+      {
+        "path": "dist/search-october17-data.js",
+        "sha256": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23"
+      },
+      {
+        "path": "dist/search-october17-overlay.js",
+        "sha256": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa"
+      }
+    ],
+    "candidateFiles": [
+      {
+        "path": "authoring/career-ops/refresh.mjs",
+        "sha256": "dd01a2785c12535e1c2796d58d159d09c76d22a98620dcd7873fb82b1f8aa452"
+      },
+      {
+        "path": "authoring/career-ops/core.mjs",
+        "sha256": "0dcd9c40bc6d7fdecf071a5649653350402d46f0deb6b781d3f70bb82eae4857"
+      },
+      {
+        "path": "authoring/career-ops/checkpoint.mjs",
+        "sha256": "ae7013bf2e8b8dc82195638af6099eaecf420f03ed83ab5eba68779a08c896b6"
+      }
+    ]
+  },
+  "protocol": {
+    "repeats": 5,
+    "delayMs": 25,
+    "interruptAfter": 120,
+    "order": "Alternate v34/v35/candidate ordering each trial; continuous then interrupted.",
+    "nativeNetworkRequests": 0
+  },
+  "summary": [
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "runs": 5,
+      "medianMs": 2224.4997439999997,
+      "minMs": 2203.821670999998,
+      "maxMs": 2250.5064319999983,
+      "attempts": 236,
+      "completed": 236
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "runs": 5,
+      "medianMs": 3385.493500999997,
+      "minMs": 3379.577056999995,
+      "maxMs": 3552.4960890000075,
+      "attempts": 360,
+      "completed": 356
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "runs": 5,
+      "medianMs": 2559.255951000001,
+      "minMs": 2544.1450070000064,
+      "maxMs": 2613.9383319999997,
+      "attempts": 235,
+      "completed": 235
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "runs": 5,
+      "medianMs": 3047.307680999991,
+      "minMs": 2986.6163920000035,
+      "maxMs": 3170.939873999996,
+      "attempts": 239,
+      "completed": 235
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "runs": 5,
+      "medianMs": 2606.7957659999993,
+      "minMs": 2544.666089000002,
+      "maxMs": 2652.8261980000025,
+      "attempts": 235,
+      "completed": 235
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "runs": 5,
+      "medianMs": 3058.7850069999986,
+      "minMs": 3039.0160529999994,
+      "maxMs": 3125.346816999998,
+      "attempts": 239,
+      "completed": 235
+    }
+  ],
+  "recoveryAudit": [
+    {
+      "arm": "v35",
+      "datesRetained": true,
+      "tamperRejected": false,
+      "detail": null
+    },
+    {
+      "arm": "candidate",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "    if(saved){if(!saved.sha256||hash({rows:saved.rows,overrides:saved.overrides})!==saved.sha256)throw Error('Retained availability hash changed; reconcile this run.');Object.assign(overrides,saved.overrides);return saved.rows;}"
+    }
+  ],
+  "parity": {
+    "passed": false,
+    "comparisons": 30,
+    "records": [
+      {
+        "arm": "v34",
+        "scenario": "continuous",
+        "trial": 0,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "continuous",
+        "trial": 0,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "continuous",
+        "trial": 0,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "continuous",
+        "trial": 1,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v35",
+        "scenario": "continuous",
+        "trial": 1,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v34",
+        "scenario": "continuous",
+        "trial": 1,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v34",
+        "scenario": "continuous",
+        "trial": 2,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "continuous",
+        "trial": 2,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "continuous",
+        "trial": 2,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "continuous",
+        "trial": 3,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v35",
+        "scenario": "continuous",
+        "trial": 3,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v34",
+        "scenario": "continuous",
+        "trial": 3,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v34",
+        "scenario": "continuous",
+        "trial": 4,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "continuous",
+        "trial": 4,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "continuous",
+        "trial": 4,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v34",
+        "scenario": "interrupted",
+        "trial": 0,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "interrupted",
+        "trial": 0,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "interrupted",
+        "trial": 0,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "interrupted",
+        "trial": 1,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v35",
+        "scenario": "interrupted",
+        "trial": 1,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v34",
+        "scenario": "interrupted",
+        "trial": 1,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v34",
+        "scenario": "interrupted",
+        "trial": 2,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "interrupted",
+        "trial": 2,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "interrupted",
+        "trial": 2,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "interrupted",
+        "trial": 3,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v35",
+        "scenario": "interrupted",
+        "trial": 3,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "v34",
+        "scenario": "interrupted",
+        "trial": 3,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v34",
+        "scenario": "interrupted",
+        "trial": 4,
+        "passed": true,
+        "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+      },
+      {
+        "arm": "v35",
+        "scenario": "interrupted",
+        "trial": 4,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      },
+      {
+        "arm": "candidate",
+        "scenario": "interrupted",
+        "trial": 4,
+        "passed": false,
+        "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+      }
+    ]
+  },
+  "records": [
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "trial": 0,
+      "elapsedMs": 2224.4997439999997,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 236,
+      "completed": 236,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "trial": 0,
+      "elapsedMs": 2613.9383319999997,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "trial": 0,
+      "elapsedMs": 2590.2943509999986,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "trial": 1,
+      "elapsedMs": 2648.2738069999996,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "trial": 1,
+      "elapsedMs": 2559.255951000001,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "trial": 1,
+      "elapsedMs": 2250.5064319999983,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 236,
+      "completed": 236,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "trial": 2,
+      "elapsedMs": 2210.294636999999,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 236,
+      "completed": 236,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "trial": 2,
+      "elapsedMs": 2552.7660460000006,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "trial": 2,
+      "elapsedMs": 2606.7957659999993,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "trial": 3,
+      "elapsedMs": 2544.666089000002,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "trial": 3,
+      "elapsedMs": 2584.8965849999986,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "trial": 3,
+      "elapsedMs": 2203.821670999998,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 236,
+      "completed": 236,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v34",
+      "scenario": "continuous",
+      "trial": 4,
+      "elapsedMs": 2227.1563470000037,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 236,
+      "completed": 236,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "continuous",
+      "trial": 4,
+      "elapsedMs": 2544.1450070000064,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "continuous",
+      "trial": 4,
+      "elapsedMs": 2652.8261980000025,
+      "resumeMs": null,
+      "interruptedMs": null,
+      "attempts": 235,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "trial": 0,
+      "elapsedMs": 3385.493500999997,
+      "resumeMs": 2253.0291240000006,
+      "interruptedMs": 1132.4643769999966,
+      "attempts": 360,
+      "completed": 356,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "trial": 0,
+      "elapsedMs": 3170.939873999996,
+      "resumeMs": 1882.4557829999976,
+      "interruptedMs": 1288.4840909999984,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "trial": 0,
+      "elapsedMs": 3097.5239199999996,
+      "resumeMs": 1806.7586319999973,
+      "interruptedMs": 1290.7652880000023,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "trial": 1,
+      "elapsedMs": 3039.0160529999994,
+      "resumeMs": 1749.6586519999983,
+      "interruptedMs": 1289.3574010000011,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "trial": 1,
+      "elapsedMs": 2986.6163920000035,
+      "resumeMs": 1712.0529520000055,
+      "interruptedMs": 1274.563439999998,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "trial": 1,
+      "elapsedMs": 3379.577056999995,
+      "resumeMs": 2251.375258,
+      "interruptedMs": 1128.201798999995,
+      "attempts": 360,
+      "completed": 356,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "trial": 2,
+      "elapsedMs": 3384.7280180000016,
+      "resumeMs": 2269.2642790000027,
+      "interruptedMs": 1115.463738999999,
+      "attempts": 360,
+      "completed": 356,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "trial": 2,
+      "elapsedMs": 3026.722269999991,
+      "resumeMs": 1736.7334379999957,
+      "interruptedMs": 1289.9888319999955,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "trial": 2,
+      "elapsedMs": 3054.0144659999787,
+      "resumeMs": 1770.8347719999874,
+      "interruptedMs": 1283.1796939999913,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "trial": 3,
+      "elapsedMs": 3058.7850069999986,
+      "resumeMs": 1807.3259709999984,
+      "interruptedMs": 1251.4590360000002,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "trial": 3,
+      "elapsedMs": 3047.307680999991,
+      "resumeMs": 1763.8372359999921,
+      "interruptedMs": 1283.470444999999,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "trial": 3,
+      "elapsedMs": 3552.4960890000075,
+      "resumeMs": 2298.704442000002,
+      "interruptedMs": 1253.7916470000055,
+      "attempts": 360,
+      "completed": 356,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v34",
+      "scenario": "interrupted",
+      "trial": 4,
+      "elapsedMs": 3450.879522000003,
+      "resumeMs": 2318.2630289999943,
+      "interruptedMs": 1132.6164930000086,
+      "attempts": 360,
+      "completed": 356,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "acc603438217c08965b3f39fc0fd8d438de31e321eaf2368092a3f636f40d06a"
+    },
+    {
+      "arm": "v35",
+      "scenario": "interrupted",
+      "trial": 4,
+      "elapsedMs": 3100.0568249999924,
+      "resumeMs": 1810.5578989999922,
+      "interruptedMs": 1289.4989260000002,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    },
+    {
+      "arm": "candidate",
+      "scenario": "interrupted",
+      "trial": 4,
+      "elapsedMs": 3125.346816999998,
+      "resumeMs": 1830.3469970000006,
+      "interruptedMs": 1294.9998199999973,
+      "attempts": 239,
+      "completed": 235,
+      "output": {
+        "records": 1050,
+        "boards": 77,
+        "postings": 21265,
+        "leads": 450,
+        "checked": 236,
+        "conclusive": 224,
+        "uncertain": 12
+      },
+      "semanticHash": "1cf4429104dde959c3537f0a7caf9a482560e7bb8e2142d56c6abe652b300e97"
+    }
+  ],
+  "providerTokens": null,
+  "providerCost": null
+}

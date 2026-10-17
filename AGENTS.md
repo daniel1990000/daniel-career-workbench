@@ -45,3 +45,12 @@ Lead with relevant paid AI evaluation/senior review, business education, researc
 Historical bulk generators and old copy are superseded. Use corrected editable_content.json as the current source for revised packets. Before delivering, check PDF extraction and source content for exclusions, inspect rendering and check role-specific relevance. Preserve vacancy IDs and application outcomes. Update matching downloads, duplicate records and batch ZIPs together. A cleanup is not a new full vacancy audit.
 
 For requested job discovery or availability refreshes, use the integrated Career Ops command and boundaries in authoring/career-ops/README.md: `node authoring/career-ops/refresh.mjs`, then `node authoring/career-ops/test.mjs`, review outputs, and publish through Sites. The website shows saved scan results, not an unattended service. Read the full advert before promoting a discovery to a qualified role or preparing documents. Preserve all application identities and browser records. Supporting NOC/policy links are not duplicate vacancy identities. Do not install upstream candidate defaults or replace the v15 template and evidence rules.
+
+Before making speed claims, read ops/benchmark-20261017/PROTOCOL.md and REPORT.md.
+Use `npm run benchmark` for paired retained-input scanner measurements and
+`npm run test:quality` for handoff completeness and recovery integrity. Keep the
+injected fixture delay, real child-command overhead, repeated work and unmeasured
+human/model work distinct. Preserve earlier failures and all factual comparisons.
+Canonical ATS aliases may compare by vacancy identity; different requisitions,
+results, reasons, requirements and evidence must remain distinct. A field-preservation
+pass does not establish factual accuracy, visual approval or hiring success.
