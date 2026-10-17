@@ -14,6 +14,7 @@ import ashby from './vendor/providers/ashby.mjs';
 import icims from './vendor/providers/icims.mjs';
 import successfactors from './vendor/providers/successfactors.mjs';
 import teamtailor from './vendor/providers/teamtailor.mjs';
+import {writeReview} from './review.mjs';
 import {hash,atomicJSON,openCheckpoint,acquireLock,settledBatch} from './checkpoint.mjs';
 import {fetchJson as upstreamJson, fetchText as upstreamText} from './vendor/providers/_http.mjs';
 
@@ -34,7 +35,7 @@ const cacheIndex = process.argv.indexOf('--scan-cache');
 const cacheFile = cacheIndex >= 0 ? process.argv[cacheIndex + 1] : null;
 const cacheBytes=cacheFile?fs.readFileSync(cacheFile):null;
 const checkpoint=openCheckpoint(runDir,{config:hash(config),dashboard:hash({rows,audit}),collector:hash([fs.readFileSync(fileURLToPath(import.meta.url),'utf8'),fs.readFileSync(path.join(here,'core.mjs'),'utf8'),fs.readFileSync(path.join(here,'checkpoint.mjs'),'utf8'),fs.readFileSync(path.join(here,'upstream.json'),'utf8')]),capture:cacheBytes?hash(cacheBytes):null,discoveryOnly:process.argv.includes('--discovery-only')},{resume:resuming});
-if(checkpoint.state.complete){console.log(JSON.stringify({runDir,status:'already_complete',completedAt:checkpoint.state.completedAt}));return;}
+if(checkpoint.state.complete){const latestFile=path.join(here,'latest-run.json');if(checkpoint.state.outputHash&&fs.existsSync(latestFile)&&JSON.parse(fs.readFileSync(latestFile)).run_directory===path.relative(root,runDir))writeReview(root);console.log(JSON.stringify({runDir,status:'already_complete',completedAt:checkpoint.state.completedAt}));return;}
 const boards = [];
 let requests = 0;
 const ctx = { fetchJson: async (url, opts = {}) => {
@@ -127,6 +128,7 @@ fs.writeFileSync(out+'.tmp', 'window.CAREER_OPS_DATA='+serialized+';\n'); fs.ren
 atomicJSON(path.join(dist,'career-ops-report.json'),output);
 fs.writeFileSync(path.join(here,'latest-run.json'), JSON.stringify({run_directory:path.relative(root,runDir),...output.meta},null,2));
 checkpoint.state.complete=true;checkpoint.state.completedAt=new Date().toISOString();checkpoint.state.outputHash=hash(output);checkpoint.save();
+writeReview(root);
 console.log(JSON.stringify({...output.meta,runDir}));
 }finally{release();}
 }

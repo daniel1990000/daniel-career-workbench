@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-10-17",
+  "policy": "Manual observations; no qualification or application action. Unknown fields stay unknown. Different requisitions and browser history remain distinct.",
+  "records": [
+    {
+      "id": "review-1",
+      "employer": "Women's College Hospital",
+      "title": "Research Assistant II - WIHV",
+      "requisition": "823",
+      "urls": [
+        "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Consider: strongest apparently new research lead; review degree-field and screening questions before preparation.",
+      "note": "Health-services research, participant consent and REB administration are new. The MSc supplies social-research evidence; the employer has not confirmed its interpretation of related field. Do not claim clinical experience.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "related_degree_interpretation_unconfirmed",
+      "occupation": "preliminary_only",
+      "terms": "Temporary full-time employee position, up to one year. Advert describes benefits, HOOPP and employee pre-placement health review. Exact weekly hours and end date are unstated.",
+      "holds": [
+        "Check prior applications; browser history is unknown."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/wch-823.json"
+      ],
+      "deadline_utc": "2026-10-24T03:59:00Z",
+      "availability": "posting_returned_at_capture"
+    },
+    {
+      "id": "review-2",
+      "employer": "Klick Health",
+      "title": "Media Planning Coordinator",
+      "requisition": "REF2197X",
+      "urls": [
+        "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Consider: explicit academic/client entry route makes this a useful existing option.",
+      "note": "Concrete media-planning and cross-functional coordination examples need selecting from actual client/course work. Agency workflows and media trafficking are new.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "preliminary_only",
+      "terms": "Advertised full-time role; no fixed end date stated. API enum id is permanent with label Full-time; retain label and verify final terms rather than relying on the enum alone.",
+      "holds": [
+        "Check prior applications; browser history is unknown."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/klick-media.json"
+      ],
+      "availability": "api_active_at_capture"
+    },
+    {
+      "id": "review-3",
+      "employer": "Dentsu Media",
+      "title": "Coordinator, Buying",
+      "requisition": "R1132954",
+      "urls": [
+        "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Buying_R1132954"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Consider conditionally / Outlook and coordination evidence",
+      "note": "Apparently absent from retained exact-requisition source history; preserve separate Planning R1131685 identity and check submissions before any parallel application. Full employer CXS advert read: Toronto (1 University), permanent full-time, CAD $45,000-$47,000; deadline and office frequency unstated. Requires related media/marketing/business credential, strong-to-advanced Excel (PivotTables/VLOOKUP), Outlook/PowerPoint, multiple-stakeholder coordination and managing concurrent deliverables. Digital-media tools are an asset; entertainment/movie interest is an advantage. Marketing BA, confirmed Excel/PowerPoint and paid data/criteria review are relevant; actual client PPC/CPA projects can supply further evidence. Outlook evidence and a specific coordination example remain unresolved. No media-buying, invoice-clearing or market-benchmarking employment is claimed. API canApply=true; final questions unavailable. No NOC/CEC assessment. A focused Outlook question is pending; this hold cannot be cleared by elapsed time.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Outlook and specific coordination evidence remain unresolved."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/dentsu-buying.json"
+      ]
+    },
+    {
+      "id": "review-4",
+      "employer": "WildBrain",
+      "title": "Digital Asset Coordinator",
+      "requisition": "REF489Q / 3743990014546296",
+      "urls": [
+        "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Hold for occupational classification and identity",
+      "note": "Toronto hybrid, advertised full-time employee benefits, CAD $45,000-$52,000; deadline unstated. Primary full advert/API reviewed 17 October; final form unverified. Content-operations/digital-publishing experience required; YouTube CMS is a bonus, with no minimum years. Actual WordPress publishing and Outlier quality review are relevant; professional DAM/YouTube work is unestablished. Occupational duties include metadata entry/checking plus access and system administration. The advert does not settle the boundary between specialized records-management work (12112, TEER 2) and data-entry work (14111, TEER 4), so retain a CEC/NOC hold. Already in earlier source captures; possible alias of DS26-038, UID cc33b7db108ec7f7c513, requires reconciliation and repeat-application check. Browser submissions unknown.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "hold_12112_vs_14111",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Occupation unresolved: compare actual duty proportions with NOC 12112 and 14111; no CEC promotion.",
+        "Possible prior alias DS26-038 requires review."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/wildbrain-dam.json"
+      ],
+      "availability": "api_active_at_capture"
+    },
+    {
+      "id": "review-5",
+      "employer": "MD Analytics",
+      "title": "Research Associate / Market Research Associate",
+      "requisition": "BambooHR posting 87",
+      "urls": [
+        "https://mdanalytics.bamboohr.com/careers/87"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Verify first",
+      "note": "Official careers catalog lists Toronto remote role. Current full BambooHR advert/form unavailable (empty parser; detail HTTP 403). Retained earlier evidence is promising but does not establish today's complete requirements or full-time employee terms. Already-known records 066 (6fe26d0ebb7f5b5695ff) and S22-067 (5ad7f215384453239cb6); do not create a third vacancy or assume unsubmitted.",
+      "advert": "catalog_only_detail_403",
+      "form": "unverified",
+      "requirements": "not_verifiable",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Current full advert and final questions unavailable; do not bypass HTTP 403."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json"
+      ],
+      "availability": "catalog_listed_at_capture"
+    },
+    {
+      "id": "review-6",
+      "employer": "Range",
+      "title": "Social Impact Coordinator",
+      "requisition": "5255577007",
+      "urls": [
+        "https://job-boards.greenhouse.io/range/jobs/5255577007"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Verify first / possible repost",
+      "note": "Full advert read; Toronto onsite, $58,000-$65,000, 0-10% domestic/international travel. Business degree qualifies; one to three years in grants/CSR is an asset. Grant-agreement/event ownership and Office breadth need evidence; full-time hours/duration are unstated. Exact requisition already occurs in older source captures. Compare retained coordinator 5184178007 (UID d38f0b9fa0ae21c1c6e2) and specialist 5255032007 (UID 3c4c6837a53e8ee8a26f); preserve the prior application/interview check. Public form asks work eligibility, current location and background/referral questions. Do not infer a new seat.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Different Range requisitions are an unresolved possible repost; no new-seat count."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/range-social.json"
+      ]
+    },
+    {
+      "id": "review-7",
+      "employer": "Canacre",
+      "title": "Junior GIS Analyst",
+      "requisition": "JazzHR H4bXVt5UBR",
+      "urls": [
+        "https://canacre.applytojob.com/apply/H4bXVt5UBR/Junior-GIS-Analyst"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Deprioritize / experience and location hold",
+      "note": "Full advert and public form read; $45,000-$60,000, full-time employee benefits, remote. Ontario hiring eligibility not explicit. Minimum one year professional GIS required; ArcGIS/Pro, Esri online tools and Python/SQL/Arcade skills listed. Academic GEE/QGIS does not establish this. No earlier exact source-key match found, the careers index also links a separate key mA6rlCHFDJ with matching title, remote location and requirements. Distinct hiring seats/repost identity are unresolved; do not count two opportunities.",
+      "advert": "complete_primary",
+      "form": "public_questions_reviewed_submission_untested",
+      "requirements": "hold_professional_gis_year",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "One year professional GIS required; academic GIS does not establish it.",
+        "Two Canacre requisitions remain possible aliases; Ontario remote eligibility unresolved."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/canacre-gis.json"
+      ]
+    },
+    {
+      "id": "review-8",
+      "employer": "Later",
+      "title": "Influencer Marketing Coordinator (Canada)",
+      "requisition": "8792586002",
+      "urls": [
+        "https://job-boards.greenhouse.io/later/jobs/8792586002"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Verify first / geography and experience hold",
+      "note": "Advert says remote, $65,000-$75,000 plus bonus; requires one to two years influencer marketing, digital campaigns or client services. Public form asks whether applicant lives within 40 km of Vancouver, conflicting with a broad Canada-remote reading. Ontario eligibility, full-time terms and depth/dates of relevant client work need resolution. Already in earlier source captures; not a new lead.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Vancouver proximity question conflicts with Canada remote; Ontario eligibility unresolved."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/later-remote.json"
+      ]
+    },
+    {
+      "id": "review-9",
+      "employer": "Klick Health",
+      "title": "Digital Marketing Coordinator, Winter 2027",
+      "requisition": "REF2311P / 744000155330889",
+      "urls": [
+        "https://jobs.smartrecruiters.com/Klick1/744000155330889-digital-marketing-coordinator-winter-2027"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Retain graduate-window hold",
+      "note": "January 5-April 30 2027 internship; related program graduation within past two years. BA 2023 is outside window; whether MSc January 2025 counts as related and meets the exact cutoff remains unresolved. Already O16-015 UID a23a88ce28b4160b1c77; retain existing hold.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Graduation window and related credential eligibility unresolved."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json",
+        "authoring/search_october17_live/sources/klick-intern.json"
+      ]
+    },
+    {
+      "id": "review-10",
+      "employer": "WSP",
+      "title": "Environmental Planner; Intermediate Spatial Ecologist",
+      "requisition": "96713; 89839",
+      "urls": [
+        "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96713",
+        "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/89839"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Preserve user-selected stretches and holds",
+      "note": "No change to UID 6035f470f072f508ee51 or 65579382286521623cb7. Planner four-plus years Ontario assessment/regulatory experience remains unsupported. No new full review or referral/contact performed this session; refer to retained handover and cohort evidence.",
+      "advert": "not_currently_verified",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Preserve selected WSP stretches and four-year Ontario assessment requirement hold."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json"
+      ]
+    },
+    {
+      "id": "review-11",
+      "employer": "Dentsu",
+      "title": "Coordinator, Planning; Creative Account Coordinator",
+      "requisition": "R1131685; R1130852",
+      "urls": [
+        "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685",
+        "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Account-Coordinator_R1130852-1"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Preserve existing conditional cohort",
+      "note": "No change to UID 1258009d35e4143b03f4 or 5b86c1d33fee0d6d82c2. Retain Office/Outlook, role-specific coordination, attendance/form and prior-submission checks. Refer to retained full-ad cohort; not counted as fresh discovery.",
+      "advert": "not_currently_verified",
+      "form": "unverified",
+      "requirements": "unresolved",
+      "occupation": "not_assessed",
+      "terms": "See retained review; exact employee terms require verification.",
+      "holds": [
+        "Check prior applications; browser history is unknown.",
+        "Preserve separate Dentsu Planning and Creative Account identities and existing evidence holds."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json"
+      ]
+    },
+    {
+      "id": "torstar-pr",
+      "employer": "Torstar",
+      "title": "Public Relations Coordinator",
+      "requisition": "REF1485A / 744000151470989",
+      "urls": [
+        "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator"
+      ],
+      "checked_at": "2026-10-17T17:05:08.903472+00:00",
+      "decision": "Hold after full review",
+      "note": "Employer advert deadline 2 October has elapsed despite API active=true.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "availability": "api_active_at_capture",
+      "requirements": "not_assessed",
+      "occupation": "not_assessed",
+      "terms": "API typeOfEmployment.id=permanent, label=Full-time; advert deadline 2 October 2026.",
+      "holds": [
+        "Employer advert deadline 2 October has elapsed despite API active=true.",
+        "Final application form unverified."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/sources/torstar-pr.json"
+      ],
+      "deadline_observation": "2026-10-02; exact time/timezone unstated",
+      "deadline_state": "elapsed_at_capture"
+    },
+    {
+      "id": "uhn-social",
+      "employer": "University Health Network",
+      "title": "Research Analyst",
+      "requisition": "REF13038X / 744000155795589",
+      "urls": [
+        "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000155795589-research-analyst"
+      ],
+      "checked_at": "2026-10-17T17:05:08.641484+00:00",
+      "decision": "Hold after full review",
+      "note": "At least one year community-based research/service delivery required; not established.",
+      "advert": "complete_primary",
+      "form": "unverified",
+      "availability": "api_active_at_capture",
+      "requirements": "hold",
+      "occupation": "not_assessed",
+      "terms": "Advert: temporary, one year. API typeOfEmployment.id=permanent, label=Full-time. Retain contradiction.",
+      "holds": [
+        "At least one year community-based research/service delivery required; not established.",
+        "Final application form unverified."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/sources/uhn-social.json"
+      ],
+      "deadline_observation": "Not stated"
+    },
+    {
+      "id": "bmo-expired",
+      "employer": "BMO",
+      "title": "Research Coordinator - Global Markets",
+      "requisition": "R260026600",
+      "urls": [
+        "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Research-Coordinator---Global-Markets_R260026600"
+      ],
+      "checked_at": "2026-10-17",
+      "decision": "Hold: elapsed deadline",
+      "note": "Stated deadline 11 October 2026; no extension verified.",
+      "deadline_observation": "2026-10-11; exact time/timezone unstated",
+      "deadline_state": "elapsed_at_capture",
+      "holds": [
+        "Elapsed employer deadline; circulating/API listing does not establish acceptance."
+      ],
+      "evidence": [
+        "authoring/search_october17_live/review.json"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": "md-87",
+      "kind": "verified_alias",
+      "label": "MD Analytics: linked historical records; preserve both identities",
+      "urls": [
+        "https://mdanalytics.bamboohr.com/careers/87"
+      ],
+      "uids": [
+        "6fe26d0ebb7f5b5695ff",
+        "5ad7f215384453239cb6"
+      ],
+      "evidence": "authoring/search_october17_live/review.json"
+    },
+    {
+      "id": "range-repost",
+      "kind": "possible_repost",
+      "label": "Range: three different requisitions; hiring-seat relationship unresolved",
+      "urls": [
+        "https://job-boards.greenhouse.io/range/jobs/5255577007",
+        "https://job-boards.greenhouse.io/range/jobs/5184178007",
+        "https://job-boards.greenhouse.io/range/jobs/5255032007"
+      ],
+      "uids": [
+        "d38f0b9fa0ae21c1c6e2",
+        "3c4c6837a53e8ee8a26f"
+      ],
+      "evidence": "authoring/search_october17_live/history-matches.json"
+    },
+    {
+      "id": "wildbrain-alias",
+      "kind": "possible_repost",
+      "label": "WildBrain: possible link to DS26-038; unresolved",
+      "urls": [
+        "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator"
+      ],
+      "uids": [
+        "cc33b7db108ec7f7c513"
+      ],
+      "evidence": "authoring/search_october17_live/review.json"
+    },
+    {
+      "id": "canacre-alias",
+      "kind": "possible_repost",
+      "label": "Canacre: matching advert at two requisitions; distinct seats unresolved",
+      "urls": [
+        "https://canacre.applytojob.com/apply/H4bXVt5UBR/Junior-GIS-Analyst"
+      ],
+      "uids": [],
+      "evidence": "authoring/search_october17_live/review.json",
+      "related_requisitions": [
+        "H4bXVt5UBR",
+        "mA6rlCHFDJ"
+      ]
+    }
+  ],
+  "source_hashes": {
+    "authoring/search_october17_live/history-matches.json": "4c4d26d8f416389713cf76a939c924430c9e04f56eab6e0bc548423eddf38b15",
+    "authoring/search_october17_live/review.json": "807271d58c840284151d4a25fd3f280d7abfeda4bc937cd1fe15105bfc9c8911",
+    "authoring/search_october17_live/sources/torstar-pr.json": "4232bc9ccf3060f1087333079cfa0c734877c8a531da814384137112fffa492f",
+    "authoring/search_october17_live/sources/uhn-social.json": "7afcd8f57f8d7bc87b4c7acf664e2e8b812d6ba1dbef88c3011c2ea4edd62e1e",
+    "authoring/search_october17_live/sources/wch-823.json": "a43ddb9b3ddb02f3fa32d1a8d19bdcef3c3d4dabbaa1734342bd62b3d4268066",
+    "authoring/search_october17_live/sources/klick-media.json": "30dac4bf9f8d6b6b0a7d3e2e91b41c338487792e208c9a42ba16dbcb671bdb54",
+    "authoring/search_october17_live/sources/dentsu-buying.json": "ac96d9a0d81ef487acd208c301c64991f0c0f13c277df9e2001876dfc8d437ec",
+    "authoring/search_october17_live/sources/wildbrain-dam.json": "393b523703aa76438d62e0203498fffeaaf350fa10ef9b866f8cc67d50a3c7b1",
+    "authoring/search_october17_live/sources/range-social.json": "10f1257974a2833f1ca20529baee52daf01e290a5468baecb2312f683b6ca43e",
+    "authoring/search_october17_live/sources/canacre-gis.json": "2d93724d8dab1e75a94a26882f3cbb9c1aa86ac06cc22e98a41f0e2bf4b8f8c8",
+    "authoring/search_october17_live/sources/later-remote.json": "cd913caa13f94db2474c35f2f831c7f12eb56c8340efc124fdd40e21ae71aa16",
+    "authoring/search_october17_live/sources/klick-intern.json": "9aa4c8eadaaad57510c59ac4fe6d3081d933351ecbcdbce4f8d54e58956a6ec3"
+  }
+}

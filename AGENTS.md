@@ -4,13 +4,15 @@ During authorized work, keep `ops/improvements/WORKFLOW-IMPROVEMENTS.txt` curren
 Record observed workflow/process problems, evidence, proposed refinements,
 priority and a concrete completion check. Deduplicate existing entries and retain
 their status/history. Capture ideas as they arise and update the log at handover;
-do not divert a job-discovery session into an engineering project or imply an
-unimplemented proposal is complete. Do not enable unattended monitoring.
+implement safe scoped refinements when Daniel requests improvements, and record
+evidence-dependent work as held. During discovery, keep the search moving and
+do not imply an unimplemented proposal is complete. Do not enable unattended monitoring.
 When publishing a job review, refresh its downloadable improvement-log copy
 from that source file (the current report generator does this).
 
 This is the independent Career Workbench repository, based on Career Search v34.
-Start with README.md, NEXT.md and ops/upstream-lock.json. Check newer Workbench
+Run `npm run startup` to check repository/Site identity and full history. Start
+with README.md, NEXT.md and ops/upstream-lock.json. Check newer Workbench
 releases with `npm run upstream:check`; follow ops/UPDATES.md. Port applicable
 fixes selectively. Never merge the sales app tree or import its candidate defaults.
 The native Site and private GitHub repository should carry the same source commit.
@@ -65,3 +67,5 @@ results, reasons, requirements and evidence must remain distinct. A field-preser
 pass does not establish factual accuracy, visual approval or hiring success.
 
 Connected preparation: read authoring/workbench/README-preparation.md and ops/ai-job-search-integration/REPORT.md. ai-job-search is pinned at 407dc34a2c4951e4ea3b047eaccdf2e4081a139a; its candidate defaults, numeric fit weights and templates are excluded. Browser preparation uses a separate versioned store. Keep application outcomes, source holds, actual submitted versions and personal notes separate. Use local prepare:result for exact artifact checks before browser import. A metadata receipt does not prove inspection. The three-case cohort remains held, with unknown browser history and no new application PDFs.
+
+Discovery improvements released after the 17 October search: use `npm run records -- --query TEXT --limit 20` for bounded structured checks, `npm run review:refresh` after source/evidence changes, and the reviewed-leads/holds and career-scope views on `/career-ops.html`. The review layer retains source dates and hashes; it does not replace the completed scan or infer submission history. `authoring/career-ops/embedded-advert.mjs` reads permitted saved HTTP 200 public HTML only. A restricted or failed source stays unresolved. Use `authoring/workbench/package-site.py --out /tmp/career-site.tar.gz` after committing the exact source to verify all runtime Git blobs and compressed/expanded 256 MiB limits. Retain historical downloads.

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T20:35:32.007Z",
+  "measurementScope": "Complete child scanner commands, including startup, input read, discovery, checks, checkpoint writes and output serialization. Fixture setup and result analysis excluded and timed separately by host.",
+  "limits": [
+    "All API results are retained fixtures, not fresh vacancy observations.",
+    "Each completed fixture API call has an explicitly injected delay; elapsed differences are not measured live network speedups.",
+    "No models, applications, messages or original live records are changed.",
+    "Timing does not measure human review, job outcomes, tokens or provider cost.",
+    "Disposable working fixtures include current review derivation and its source bindings, but not the full historical capture index; prior timing results are not updated by a recovery audit."
+  ],
+  "source": {
+    "baseline": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
+    "released": "b6a8364017a65137e5910474a47836fdda57408e",
+    "v36": "d5170ea3fca64870065ea93e69955360b446c4f1",
+    "candidateBase": "fce0e06f25ca85ad31b00b684ff018ba5574af30",
+    "capture": "authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json.gz",
+    "captureSha256": "f2ea48eab907657f68d0bc0edd8c53dc9a289adf9fb1d8acc7fb16b2ba3ab50e",
+    "data": [
+      {
+        "path": "dist/data.js",
+        "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0"
+      },
+      {
+        "path": "dist/pr-data.js",
+        "sha256": "76729b5e8a5be12c427db15605029bb8d82556b0003d3270ac4239b761fe41e5"
+      },
+      {
+        "path": "dist/availability-data.js",
+        "sha256": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6"
+      },
+      {
+        "path": "dist/search-october06-data.js",
+        "sha256": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa"
+      },
+      {
+        "path": "dist/search-october06-overlay.js",
+        "sha256": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3"
+      },
+      {
+        "path": "dist/search-october10-data.js",
+        "sha256": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede"
+      },
+      {
+        "path": "dist/search-october10-overlay.js",
+        "sha256": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960"
+      },
+      {
+        "path": "dist/search-october13-data.js",
+        "sha256": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792"
+      },
+      {
+        "path": "dist/search-october13-overlay.js",
+        "sha256": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9"
+      },
+      {
+        "path": "dist/search-october16-data.js",
+        "sha256": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263"
+      },
+      {
+        "path": "dist/search-october16-overlay.js",
+        "sha256": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9"
+      },
+      {
+        "path": "dist/search-october17-data.js",
+        "sha256": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23"
+      },
+      {
+        "path": "dist/search-october17-overlay.js",
+        "sha256": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa"
+      }
+    ],
+    "candidateFiles": [
+      {
+        "path": "authoring/career-ops/refresh.mjs",
+        "sha256": "d00281cdac0f53bdd553aaa93b4248e41e39680b94475e52db106b4e2ac3d6f6"
+      },
+      {
+        "path": "authoring/career-ops/core.mjs",
+        "sha256": "0dcd9c40bc6d7fdecf071a5649653350402d46f0deb6b781d3f70bb82eae4857"
+      },
+      {
+        "path": "authoring/career-ops/checkpoint.mjs",
+        "sha256": "6bcb37f90afea330bd4ca08fcd615abe5db5b8dcbfc3a0e241d21ef70191c363"
+      }
+    ]
+  },
+  "protocol": {
+    "repeats": 5,
+    "delayMs": 25,
+    "interruptAfter": 120,
+    "order": "Alternate v34/v35/v36/candidate ordering each trial; continuous then interrupted.",
+    "nativeNetworkRequests": 0
+  },
+  "summary": [],
+  "recoveryAudit": [
+    {
+      "arm": "v35",
+      "datesRetained": true,
+      "tamperRejected": false,
+      "detail": null
+    },
+    {
+      "arm": "v36",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "    if(saved){if(!saved.sha256||hash({rows:saved.rows,overrides:saved.overrides})!==saved.sha256)throw Error('Retained availability hash changed; reconcile this run.');Object.assign(overrides,saved.overrides);return saved.rows;}"
+    },
+    {
+      "arm": "candidate",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "        if(!['boards','checks'].includes(row.kind)||typeof row.key!=='string'||row.binding!==binding||hash(row.value)!==row.sha256||name!==hash(row.kind+':'+row.key)+'.json')throw Error('Retained availability hash changed or incompatible checkpoint result.');"
+    }
+  ],
+  "parity": {
+    "passed": true,
+    "comparisons": 0,
+    "records": []
+  },
+  "records": [],
+  "providerTokens": null,
+  "providerCost": null
+}

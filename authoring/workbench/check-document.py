@@ -41,8 +41,8 @@ def check(pdf, expected_pages, required=(), receipt=None):
     if matches:
         failures.append('Review excluded candidate-history terms: ' + ', '.join(matches))
     # Raw date extraction warnings retain the actual characters; no automatic rewrite.
-    for date in re.findall(r'\b\d{4}[\u2010-\u2015]\d{4}\b', text):
-        warnings.append('Check this date in the employer parser: ' + date)
+    for line, dash in pdf_tool.find_non_ascii_date_ranges(text):
+        warnings.append('Check this date in the employer parser (U+' + f'{ord(dash):04X}' + '): ' + line)
     with fitz.open(pdf) as doc:
         for page_no, page in enumerate(doc, 1):
             for word in page.get_text('words'):

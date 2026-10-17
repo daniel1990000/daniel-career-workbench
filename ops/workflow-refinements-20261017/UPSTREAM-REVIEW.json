@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "reviewedAt": "2026-10-17",
+  "base": "407dc34a2c4951e4ea3b047eaccdf2e4081a139a",
+  "reviewedHead": "5d9e0977f01465166f25abf0826bd61e7c8cac25",
+  "comparison": "upstream-comparison.json",
+  "comparisonSha256": "80656996df8d4133f1cd3045e6c0cf0ed7e10afd23052c719c23faed7001f5f2",
+  "decisions": [
+    {
+      "path": ".claude/commands/notion-sync.md",
+      "decision": "covered by exact canonical vacancy identity; no upstream tracker schema or Notion sync used"
+    },
+    {
+      "path": ".claude/commands/rank.md",
+      "decision": "covered locally: inaccessible/uncertain distinct from closure; keep source holds. Reject automatic unreachable-to-expired aging, restriction retries and numeric rank defaults."
+    },
+    {
+      "path": ".claude/commands/reset.md",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": ".claude/skills/job-application-assistant/05-cv-templates.md",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": ".claude/skills/job-application-assistant/09-web-research.md",
+      "decision": "covered locally: inaccessible/uncertain distinct from closure; keep source holds. Reject automatic unreachable-to-expired aging, restriction retries and numeric rank defaults."
+    },
+    {
+      "path": ".claude/skills/job-scraper/SKILL.md",
+      "decision": "covered locally: inaccessible/uncertain distinct from closure; keep source holds. Reject automatic unreachable-to-expired aging, restriction retries and numeric rank defaults."
+    },
+    {
+      "path": ".claude/skills/upskill/SKILL.md",
+      "decision": "covered by exact canonical vacancy identity; no upstream tracker schema or Notion sync used"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": "SETUP.md",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": "salary_lookup.py",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": "tests/test_convert_salary_excel.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_notion_sync_command.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_rank_command.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_rank_state.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_reset_command.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_salary_lookup.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_scrape_contract.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_scrape_seen_jobs_path.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_tools_utf8_output.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_upskill_skill.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_upstream_triage.py",
+      "decision": "upstream implementation not installed; local relevant regressions cover adopted behavior"
+    },
+    {
+      "path": "tests/test_verify_pdf.py",
+      "decision": "adapt focused quantity/date cases to local test_document_checks.py"
+    },
+    {
+      "path": "tools/convert_salary_excel.py",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": "tools/rank_state.py",
+      "decision": "covered locally: inaccessible/uncertain distinct from closure; keep source holds. Reject automatic unreachable-to-expired aging, restriction retries and numeric rank defaults."
+    },
+    {
+      "path": "tools/upstream_triage.py",
+      "decision": "not applicable to retained local implementation"
+    },
+    {
+      "path": "tools/verify_pdf.py",
+      "decision": "adopt exact upstream quantity/date fix; use advisory parser in local wrapper"
+    }
+  ],
+  "limits": "Selective file review, no bulk merge, candidate defaults, automation, new scoring or restricted-source bypass. Prior provenance and original adoption commit retained."
+}

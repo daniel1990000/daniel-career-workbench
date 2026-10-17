@@ -9,6 +9,12 @@ checks = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(checks)
 
 class DocumentChecks(unittest.TestCase):
+    def test_date_warnings_distinguish_quantities_and_formatted_dates(self):
+        for value in ['Salary EUR 1500–2000 per month', '2000–5000 requests per second', 'Budget 1.5–2.0M']:
+            self.assertEqual(checks.pdf_tool.find_non_ascii_date_ranges(value), [])
+        for value in ['2016–2024', '03/2016–07/2024', '01.2016 – 12.2024', '2016–Present']:
+            self.assertTrue(checks.pdf_tool.find_non_ascii_date_ranges(value), value)
+
     def pdf(self, folder, text, y=70):
         file = Path(folder) / 'fixture.pdf'
         doc = fitz.open(); page = doc.new_page(); page.insert_text((50, y), '\n'.join(textwrap.fill(line, width=65) for line in text.split('\n'))); doc.save(file); doc.close()

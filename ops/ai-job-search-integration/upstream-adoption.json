@@ -116,11 +116,13 @@
     },
     {
       "path": "tools/verify_pdf.py",
-      "sha256": "1763f8f37f672a16faba76380fb3f9703a0d4e99512117dd166ebc68af030db9",
+      "sha256": "957e848d9e5e6f5bf34611650621f310b87f3c3264283070fe84cae9130ea5c2",
       "decision": "trial",
       "localPath": "authoring/workbench/vendor/ai-job-search/verify_pdf.py",
-      "modifications": "Unchanged upstream bytes. Career wrapper retains v15 page expectations, a calibrated 28pt safety margin, and advisory page-break findings. No whitespace fill gate.",
-      "localSha256": "1763f8f37f672a16faba76380fb3f9703a0d4e99512117dd166ebc68af030db9"
+      "modifications": "Unchanged upstream bytes at sourceCommit. Local wrapper uses advisory raw date checks distinguishing numeric quantities from date ranges; v15 geometry and independent review remain authoritative.",
+      "localSha256": "957e848d9e5e6f5bf34611650621f310b87f3c3264283070fe84cae9130ea5c2",
+      "sourceCommit": "5d9e0977f01465166f25abf0826bd61e7c8cac25",
+      "previousSha256": "1763f8f37f672a16faba76380fb3f9703a0d4e99512117dd166ebc68af030db9"
     },
     {
       "path": "tools/verify_layout.py",
@@ -195,5 +197,7 @@
     "paid services",
     "unattended schedules",
     "alternative templates"
-  ]
+  ],
+  "latestReviewedCommit": "5d9e0977f01465166f25abf0826bd61e7c8cac25",
+  "latestReviewReceipt": "ops/workflow-refinements-20261017/UPSTREAM-REVIEW.json"
 }

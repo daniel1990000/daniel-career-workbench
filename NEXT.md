@@ -1,9 +1,14 @@
+17 October improvement pass: Daniel requested immediate implementation. Read
+ops/workflow-refinements-20261017/REPORT.txt and the continuing log for completed
+changes. Start with `npm run startup`; use the career view and separate reviewed
+holds. No new search/application/source-access resolution is implied.
+
 # Next chat: find current jobs
 
 Maintain [the continuing improvement log](ops/improvements/WORKFLOW-IMPROVEMENTS.txt)
 during authorized work. Daniel requested ongoing notes on workflow/process
 updates and refinements. Keep discovery as the main task; record engineering
-ideas for later unless they are needed to complete the current authorized work.
+ideas with evidence; implement safe scoped changes when explicitly requested.
 
 17 October discovery follow-up: read authoring/search_october17_live/SHORTLIST.txt
 and review.json before repeating discovery. WCH Research Assistant II - WIHV,

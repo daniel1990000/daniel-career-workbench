@@ -6,12 +6,17 @@ import {verifySavedSnapshot} from '../career-ops/verify-snapshot.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const baseline=JSON.parse(fs.readFileSync(path.join(root,'ops/career-baseline.json')));
 const allowed=new Set(['dist/index.html','dist/career-ops.html']);
+// The career discovery renderer is intentionally revised in the authorized
+// improvement pass. test-discovery.cjs covers filters, holds, escaping and fallback;
+// candidate/application datasets, browser stores and documents stay immutable.
+const discoveryUI=new Set(['dist/career-ops.js']);
 const savedScan=new Set(['dist/career-ops-data.js','dist/career-ops-report.json']);
-let unchanged=0,changed=0,scanChanges=0;
+let unchanged=0,changed=0,scanChanges=0,uiChanges=0;
 for(const [name,digest]of Object.entries(baseline.files)){
   const bytes=fs.readFileSync(path.join(root,name));
   if(createHash('sha256').update(bytes).digest('hex')===digest)unchanged++;
   else if(allowed.has(name))changed++;
+  else if(discoveryUI.has(name))uiChanges++;
   else if(savedScan.has(name))scanChanges++;
   else throw Error('Unexpected original published-file change: '+name);
 }
@@ -19,4 +24,4 @@ const savedScanVerification=scanChanges?verifySavedSnapshot(root):null;
 for(const name of ['dist/workbench.html','dist/workbench-core.js','dist/workbench.js','dist/workbench.css'])if(!fs.existsSync(path.join(root,name)))throw Error('Missing new application file: '+name);
 const hosting=JSON.parse(fs.readFileSync(path.join(root,'.openai/hosting.json')));
 if(hosting.project_id!==baseline.siteProjectId||hosting.static.directory!=='dist')throw Error('Existing Site identity or storage configuration changed.');
-console.log(JSON.stringify({status:'passed',baselineVersion:baseline.siteVersion,unchangedOriginalFiles:unchanged,allowedNavigationChanges:changed,allowedSavedScanChanges:scanChanges,savedScanVerification,existingDataAndDocumentsUnchanged:true,browserHistory:'Not accessible from this source check; storage keys and browser behavior are covered by regression tests.'}));
+console.log(JSON.stringify({status:'passed',baselineVersion:baseline.siteVersion,unchangedOriginalFiles:unchanged,allowedNavigationChanges:changed,allowedSavedScanChanges:scanChanges,allowedDiscoveryUIChanges:uiChanges,savedScanVerification,existingDataAndDocumentsUnchanged:true,browserHistory:'Not accessible from this source check; storage keys and browser behavior are covered by regression tests.'}));

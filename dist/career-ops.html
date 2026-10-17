@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#102e36">
   <title>Discovery & checks | Daniel’s career search</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="career-ops.css">
-  <script defer src="career-ops-data.js"></script><script defer src="career-ops.js"></script>
+  <script defer src="career-ops-data.js"></script><script defer src="career-review-data.js"></script><script defer src="career-ops.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to results</a>
@@ -27,6 +27,7 @@
     <section class="workspace" aria-labelledby="ops-title">
       <div class="ops-tabs" role="group" aria-label="Choose results">
         <button class="quiet" data-tab="leads" aria-pressed="true">Discovery candidates</button>
+        <button class="quiet" data-tab="reviews" aria-pressed="false">Reviewed leads & holds</button>
         <button class="quiet" data-tab="checks" aria-pressed="false">Vacancy checks</button>
         <button class="quiet" data-tab="duplicates" aria-pressed="false">Duplicate records</button>
         <button class="quiet" data-tab="boards" aria-pressed="false">Source coverage</button>
@@ -34,6 +35,7 @@
       <div class="workspace-heading"><h2 id="ops-title">Discovery candidates</h2></div>
       <p class="view-help" id="ops-help"></p>
       <div class="toolbar"><label class="search"><input id="ops-search" type="search" placeholder="Search employer, title or location" aria-label="Search results"></label><label><span class="sr-only">Check result</span><select id="ops-status" hidden><option value="">Every result</option><option value="active">API returns posting</option><option value="expired">Removed / inactive</option><option value="uncertain">Inconclusive</option></select></label></div>
+      <label id="ops-profile-label">Discovery scope <select id="ops-profile"><option value="career_review">Career review candidates</option><option value="scope_unknown">Scope needs review</option><option value="excluded">Outside current scope</option><option value="all">All broad matches</option></select></label>
       <div class="results-line"><span id="ops-count" role="status"></span></div>
       <div id="ops-results" class="results"></div>
     </section>

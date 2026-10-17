@@ -97,3 +97,61 @@ Keep the same `--board-config`, `--scan-cache` and `--discovery-only` arguments 
 `node --test authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs` checks dependency binding, lock ownership, active-peer settlement and the actual scanner's offline discovery resume. Tests make no source-network requests. Live interrupted availability recovery has not been exercised in this release.
 
 Saved availability rows and overrides now have a SHA-256 binding checked before resume reuse. An altered result stops the run instead of being copied into the final report. This detects changed saved bytes; it is not independent authentication of a provider response. Collector code changes invalidate older in-progress checkpoints, so do not edit a checkpoint to force reuse after upgrading the scanner. Original check timestamps remain unchanged on valid resume.
+
+## Discovery review and maintenance tools (17 October)
+
+Start in the career checkout with `npm run startup`. It verifies the origin,
+existing Site identity, required files and full Git history without network or
+writes. If the checkout is absent, locate it before editing; otherwise clone
+`https://github.com/daniel1990000/daniel-career-workbench.git` with full history.
+The sales workbench is a different repository. Fetch/reconcile origin and sites
+before maintenance and read AGENTS.md/NEXT.md. Run both upstream metadata checks;
+review selectively, preserving per-file provenance.
+
+Use bounded structured reads instead of text-searching monolithic data.js:
+
+```sh
+npm run records -- --query "MD Analytics" --limit 5 --excerpt 300
+npm run records -- --uid 5ad7f215384453239cb6 --history
+npm run records -- --key https://mdanalytics.bamboohr.com/careers/87 --history
+```
+
+`review-evidence.json` retains manual observations, separate gate states,
+source-file hashes and explicit alias/repost relationships. `npm run
+review:refresh` derives `dist/career-review-data.js` from that ledger, the saved
+scan and earlier retained captures. Full refreshes call it after saving the scan.
+It never rewrites the scan checkpoint, old UIDs, application outcomes or documents.
+History indexing covers current dashboard vacancy URLs and older scanner
+results/normalized boards when retained; it is bounded source coverage, not proof
+of no earlier application. Similar employer/title across different requisitions
+is a possible repost. Verified aliases link records without merging identities.
+
+The default discovery view shows career-route titles. Separate views retain broad
+matches outside scope or needing scope review. These are triage filters, not a
+qualification/employee-terms judgement. The reviewed-leads/holds tab keeps advert
+access, final form, explicit deadlines, requirements, employee duration and NOC
+questions independent. Exact timed deadlines use an ISO timestamp with timezone;
+a day-only deadline stays day-only. API active cannot erase an observed hold.
+The page ignores stale review annotations when the saved scan date changes.
+Unknown requirements, form questions and classification remain unresolved.
+
+For a permitted saved public HTTP 200 HTML response, run:
+
+```sh
+node authoring/career-ops/embedded-advert.mjs CAPTURE.html METADATA.json OUTPUT.json
+```
+
+Metadata must contain url, capturedAt and httpStatus. The extractor parses only
+public __NEXT_DATA__.props.pageProps.jobData, keeps an allowlist of vacancy fields
+and the raw response hash, and drops session/apply flags. No script, fetch,
+sign-in or submission is executed. It rejects 403/error captures and missing
+complete advert fields. It does not verify final questions or override any source
+restriction. Keep original permitted captures for audit; test fixtures synthesized
+from retained vacancy fields are labelled as such, never fresh employer checks.
+
+Run `npm test`, review source bindings and generate the committed deployment
+archive with `python authoring/workbench/package-site.py --out /tmp/career-site.tar.gz`.
+The archive guard checks every static Git blob and both 256 MiB limits. The
+expanded archive is close to its limit; do not remove historical downloads to make
+room. Record package/validation/publication receipts and refresh the downloadable
+improvement log with authoring/search_october17_live/write-report.py.

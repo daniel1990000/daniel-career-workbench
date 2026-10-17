@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-10-17T20:36:36.855087+00:00",
+  "status": "passed",
+  "command": "npm test",
+  "nodeTests": 38,
+  "fullRegression": "Passed including cohort/document/history/storage/DOM/preparation and scanner recovery checks.",
+  "previousSource": "fce0e06f25ca85ad31b00b684ff018ba5574af30",
+  "priorRuntimeFilesUnchanged": 4893,
+  "intentionalPriorRuntimeChanges": [
+    "dist/career-ops.html",
+    "dist/career-ops.js",
+    "dist/workflow-improvements.txt"
+  ],
+  "newRuntimeFiles": [
+    "dist/career-review-data.js"
+  ],
+  "logCopyMatchesSource": true,
+  "savedScanBytesUnchanged": true,
+  "sourceHistoryInputTrackedCheck": "All 22 indexed result/board paths tracked; hashes retained in generated review.",
+  "careerView": {
+    "career_review": 139,
+    "scope_unknown": 232,
+    "excluded": 18,
+    "meaning": "Title/location triage, not qualified-job counts"
+  },
+  "manualObservations": 14,
+  "aliasRelationships": 4,
+  "upstreamReview": "UPSTREAM-REVIEW.json",
+  "firstFailureRetained": "npm-test-first.log",
+  "noApplicationsOrEmployerMessages": true,
+  "noAutomations": true,
+  "browserQA": "Unavailable; actual rendered/mobile/keyboard checks unverified.",
+  "remainingEvidence": "Current final forms, MD access, candidate Outlook/coordination facts, remote eligibility, occupation boundaries and browser application history remain held/unknown."
+}
