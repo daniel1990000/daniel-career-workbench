@@ -1,0 +1,29 @@
+{
+  "receiptId": "dentsu-planning-resume-review-20261017-v2",
+  "documentId": "planning-resume-20261017-v2",
+  "uid": "1258009d35e4143b03f4",
+  "author": "/root",
+  "reviewer": "/root/application_review",
+  "independent": true,
+  "sha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/current_preferences.md; authoring/candidate-evidence/outlook-confirmation-20261017.json; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+  "reviewedAt": "2026-10-17T23:46:56Z",
+  "findings": [
+    "Passed after the v2 correction replaced 'coded themes in NVivo' with the source-accurate 'generated initial codes in NVivo'.",
+    "The exact PDF contains no excluded employment, blanket advanced-Office claim, media-planning-tool claim, agency-tenure claim or cross-functional-team claim.",
+    "The extracted role evidence, dates, education, software context and contact values match the retained candidate sources within their stated limits.",
+    "The inspected page is readable, unclipped and internally consistent; text extraction, reading order and website/email links work."
+  ],
+  "limits": [
+    "This receipt accepts the exact document bytes; it does not clear the vacancy's partial Office-breadth or cross-functional-team evidence gates.",
+    "Application history, work-authorization details, post-sign-in questions, upload constraints, monitored contact confirmation and NOC/CEC remain unresolved.",
+    "No application, upload, account creation or employer contact is established by this review."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "at": "2026-10-17T23:53:28.249957+00:00",
+  "npmTest": "passed, exit0",
+  "nodeTests": 65,
+  "nodeFailed": 0,
+  "additionalChecks": "Python artifact/document checks, historical-file preservation and630/630 retained-field quality checks passed; offline scanner recovery fixtures only, no live broad scan.",
+  "logs": "authoring/application-pilot-20261017/VALIDATION-LOG.txt",
+  "logSha256": "50245bf9d6f5a1f09ef253d718a2f669ba872b83511dfbad08d183857b180b6f",
+  "independentPDFReviews": "3/3 exact documents, pages1+1+2 inspected",
+  "sourceOnlyRequestResult": "passed; not an actual browser import",
+  "browserQA": "v41 UI unchanged; no new managed browser QA capability available. Seed metadata fix independently checked by deep-field comparison and invariant test. Employer public forms observed separately.",
+  "upstream": "sales v31 and jobs reviewed pin unchanged; no adoption"
+}

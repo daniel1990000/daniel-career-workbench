@@ -1,0 +1,675 @@
+{
+  "schema": 1,
+  "uid": "1258009d35e4143b03f4",
+  "identity": {
+    "uid": "1258009d35e4143b03f4",
+    "requisition": "R1131685",
+    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685"
+  },
+  "revision": 2,
+  "updatedAt": "2026-10-17T23:48:16.875120+00:00",
+  "state": "held",
+  "holds": [
+    "Check Outlook proficiency, media-planning tools and attendance expectations. Confirm contract/authorization, NOC duties and prior submissions before drafting.",
+    "Strong/advanced Office breadth remains partially supported: exact Excel functions, academic PowerPoint and basic Outlook are established; advanced Outlook and Word proficiency are not.",
+    "Cross-functional agency coordination and knowledge of the Canadian media landscape need specific truthful evidence; no missing experience is invented.",
+    "Current Workday questions, upload formats/limits, applicant instructions and actual parser output remain unverified behind sign-in.",
+    "Browser application history/repeat check and monitored application contact confirmation remain unresolved.",
+    "Printed permit conditions/exact expiry, office attendance/commute, employee terms and actual-duty NOC/CEC review remain checks before an apply decision."
+  ],
+  "sources": [
+    {
+      "id": "advert",
+      "kind": "advert",
+      "reference": "authoring/preparation-cohort/planning.json",
+      "capturedAt": "2026-10-17T13:00:37.336009+00:00",
+      "sha256": "36014a2ee4adb411b8daceec278c82d292337c6567e3dd81226857d842bc1cdc",
+      "original": true,
+      "summary": "Current official employer response; complete text retained in local authoring files."
+    },
+    {
+      "id": "v15",
+      "kind": "candidate",
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "capturedAt": "2026-10-17T13:12:31.666Z",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "original": true,
+      "summary": "Authoritative project record; retain its stated original-source limitations."
+    },
+    {
+      "id": "preferences",
+      "kind": "candidate",
+      "reference": "authoring/current_preferences.md",
+      "capturedAt": "2026-10-17T13:12:31.666Z",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "original": true,
+      "summary": "Authoritative project record; retain its stated original-source limitations."
+    },
+    {
+      "id": "analytics-demo",
+      "kind": "resource",
+      "reference": "authoring/preparation-cohort/analytics-demo.html",
+      "capturedAt": "2026-10-17T13:05:26.418523+00:00",
+      "sha256": "4ba98e5c4995c4f9a76ebff4f669319da374e68424328d472236f7fd34db677f",
+      "original": true,
+      "summary": "Current official employer response; complete text retained in local authoring files."
+    },
+    {
+      "id": "planning-current-20261017",
+      "kind": "advert",
+      "reference": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+      "capturedAt": "2026-10-17T23:40:10.172368+00:00",
+      "sha256": "36014a2ee4adb411b8daceec278c82d292337c6567e3dd81226857d842bc1cdc",
+      "original": true,
+      "summary": "Current public CXS employer advert checked at23:40:10UTC; exact identity R1131685; bytes match earlier original."
+    },
+    {
+      "id": "pilot-route-20261017",
+      "kind": "route",
+      "reference": "authoring/application-pilot-20261017/public-form-observations.json",
+      "capturedAt": "2026-10-17T23:46:52.410735+00:00",
+      "sha256": "80cac2f7d995658bf7f78f09934a58199ee10bdb78774248fbae96931e6c95c4",
+      "original": true,
+      "summary": "Public UI observation. Dentsu stopped at sign-in; no employer questions or upload limits verified."
+    },
+    {
+      "id": "outlook-user-20261017",
+      "kind": "candidate",
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "capturedAt": "2026-10-17T22:10:13.417101+00:00",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+      "original": true,
+      "summary": "Daniel answered yeah to the recorded Outlook email/calendar and meeting invitation question. Basic self-reported use only; no advanced proficiency claim."
+    },
+    {
+      "id": "dissertation-original-20261017",
+      "kind": "candidate",
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "capturedAt": "2026-10-17T23:46:52.410735+00:00",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "original": true,
+      "summary": "Original52page dissertation; methods support interviews, initial NVivo codes and policy comparison. Ethics-letter image itself absent from appendix."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "degree",
+      "claim": "BA (Hons) Marketing Management, 2023, 2:1.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "degree",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "excel",
+      "claim": "Daniel confirmed confident PivotTables and VLOOKUP use on 16 October 2026.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "preferences"
+      ],
+      "level": "user-confirmed use; no professional-duration claim",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "powerpoint",
+      "claim": "Daniel confirmed extensive PowerPoint use across both degrees.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "academic",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "paid",
+      "claim": "Outlier freelance senior review included factual/data checks and concurrent projects with different specifications and deadlines; November 2024 to September 2026.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "paid freelance review; no staff-management claim",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "clients",
+      "claim": "Built and manages WordPress sites for two businesses, including client briefs, content and client communication.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "client projects; no agency-employment or unaided-coding claim",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "outlook-basic-20261017",
+      "claim": "Has used Outlook for email/calendar work, including scheduling meetings or invitations.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "outlook-user-20261017"
+      ],
+      "level": "User-reported use; frequency, complexity and advanced proficiency are not established.",
+      "verification": "supported",
+      "confirmedAt": "2026-10-17T22:10:13.417101+00:00"
+    },
+    {
+      "id": "current-dataannotation",
+      "claim": "DataAnnotation current freelance AI response evaluation and text revision, March2026 to present.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Recorded paid freelance work; no formal specialist title or employee classification.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "client-campaigns",
+      "claim": "Built WordPress sites for two businesses from briefs through content and launch; client communication and PPC/CPA campaign management.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Recorded client projects; no media agency tenure, budget or results invented.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "survey-academic",
+      "claim": "Academic SPSS analysis of climate-attitudes survey data using cross-tabulations, charts and chi-square tests; sampling and interpretation limits.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained confirmed coursework description; original coursework output not recovered this session. No exact statistics or regression added.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "msc-recorded",
+      "claim": "MSc Climate Change: Environment, Science & Policy, Merit; award January2025, coursework2024.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Recorded degree result/date.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "dissertation-methods",
+      "claim": "Conducted stakeholder interviews for the Blue Belt governance study; generated initial codes in NVivo and compared interview accounts with policy documents.",
+      "kind": "academic",
+      "sourceIds": [
+        "dissertation-original-20261017"
+      ],
+      "level": "Original dissertation PDF pp18-21; no clinical employment or REB-administration inference.",
+      "verification": "supported",
+      "confirmedAt": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "wording": "Post-secondary Degree or Diploma in Media, Advertising, Business Administration, Marketing, or related field.",
+      "importance": "essential",
+      "category": "qualification",
+      "status": "supported",
+      "evidenceIds": [
+        "degree"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "requirement-2",
+      "wording": "Strong to advanced level MS Office skills: Excel (Pivot Tables, VLOOKUP’s), Outlook, PowerPoint, etc.",
+      "importance": "essential",
+      "category": "skill",
+      "status": "partially supported",
+      "evidenceIds": [
+        "excel",
+        "powerpoint",
+        "outlook-basic-20261017"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "evidence",
+      "skill": "Office breadth beyond exact supported functions"
+    },
+    {
+      "id": "requirement-3",
+      "wording": "Excellent written and verbal communication skills.",
+      "importance": "essential",
+      "category": "skill",
+      "status": "partially supported",
+      "evidenceIds": [
+        "paid",
+        "clients",
+        "dissertation-methods"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "evidence",
+      "skill": "Written and verbal communication"
+    },
+    {
+      "id": "requirement-4",
+      "wording": "Ability to work with cross functional teams and multiple stakeholders.",
+      "importance": "essential",
+      "category": "experience",
+      "status": "partially supported",
+      "evidenceIds": [
+        "clients"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "experience",
+      "skill": "Cross-functional teamwork"
+    },
+    {
+      "id": "requirement-5",
+      "wording": "Aptitude for priority management where it concerns managing multiple deliverables/work streams.",
+      "importance": "essential",
+      "category": "experience",
+      "status": "supported",
+      "evidenceIds": [
+        "paid"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "requirement-6",
+      "wording": "Ability to organize ideas and present back information logically and sequentially.",
+      "importance": "essential",
+      "category": "skill",
+      "status": "supported",
+      "evidenceIds": [
+        "powerpoint",
+        "paid"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "requirement-7",
+      "wording": "Knowledge of media planning and research tools is considered a strong asset.",
+      "importance": "preferred",
+      "category": "skill",
+      "status": "missing",
+      "evidenceIds": [],
+      "sourceId": "planning-current-20261017",
+      "gap": "learning",
+      "skill": "Media planning and research tools"
+    },
+    {
+      "id": "requirement-8",
+      "wording": "The Planning Coordinator is expected to have knowledge of the media landscape in Canada.",
+      "importance": "essential",
+      "category": "skill",
+      "status": "unresolved",
+      "evidenceIds": [
+        "degree",
+        "client-campaigns"
+      ],
+      "sourceId": "planning-current-20261017",
+      "gap": "learning",
+      "skill": "Canadian media landscape"
+    }
+  ],
+  "gates": [
+    {
+      "category": "qualifications",
+      "status": "unresolved",
+      "reason": "Exact Marketing BA route supported. Essential Office breadth, cross-functional example and Canadian media knowledge remain partial/unresolved; truthful documents may be reviewed separately.",
+      "sourceIds": [
+        "advert",
+        "v15"
+      ]
+    },
+    {
+      "category": "location",
+      "status": "supported",
+      "reason": "Current official advert lists Toronto, within the authorized GTA scope; attendance and commute details still require confirmation.",
+      "sourceIds": [
+        "advert"
+      ]
+    },
+    {
+      "category": "employee terms",
+      "status": "supported",
+      "reason": "Current employer advert states permanent full-time at Dentsu Canada, Inc., Toronto. Actual contract/payroll, start date and weekly hours remain to confirm; no offer or CEC conclusion.",
+      "sourceIds": [
+        "planning-current-20261017"
+      ]
+    },
+    {
+      "category": "authorization",
+      "status": "unresolved",
+      "reason": "User confirmed permit expiry month February 2028; exact printed conditions and future authorization questions remain unknown.",
+      "sourceIds": [
+        "preferences"
+      ]
+    },
+    {
+      "category": "NOC/CEC",
+      "status": "unresolved",
+      "reason": "Current official NOC11202/TEER1 is a plausible comparison for advertised planning/reporting duties only. Actual future duties, qualifying paid authorised employee experience, hours and language-test facts remain unresolved.",
+      "sourceIds": [
+        "advert",
+        "preferences"
+      ]
+    },
+    {
+      "category": "history",
+      "status": "unresolved",
+      "reason": "User does not know current tracker status and supplied no browser export. Repeat-application check remains required.",
+      "sourceIds": []
+    }
+  ],
+  "research": [],
+  "documents": [
+    {
+      "id": "planning-resume-20261017-v2",
+      "kind": "resume",
+      "version": "17October2026 corrected initial-code wording; v2",
+      "reference": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_resume.pdf",
+      "sha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+      "sourceReference": "application-pilot-20261017/Dentsu_R1131685/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "Evaluate AI responses and revise text for freelance assignments.",
+          "evidenceIds": [
+            "current-dataannotation"
+          ]
+        },
+        {
+          "text": "Evaluated scientific and policy AI outputs against source evidence and project criteria; checked factual accuracy, data consistency and citation support.",
+          "evidenceIds": [
+            "paid"
+          ]
+        },
+        {
+          "text": "Documented errors and explained corrections to project leads across concurrent assignments with different specifications and deadlines.",
+          "evidenceIds": [
+            "paid"
+          ]
+        },
+        {
+          "text": "Built WordPress websites for two businesses, working from client briefs through content revisions and launch.",
+          "evidenceIds": [
+            "clients"
+          ]
+        },
+        {
+          "text": "Communicated with clients about requirements and changes; managed PPC/CPA campaigns alongside website work.",
+          "evidenceIds": [
+            "client-campaigns"
+          ]
+        },
+        {
+          "text": "Analysed climate-attitudes survey data in IBM SPSS using cross-tabulations, charts and chi-square tests; assessed sampling and interpretation limits.",
+          "evidenceIds": [
+            "survey-academic"
+          ]
+        },
+        {
+          "text": "Conducted stakeholder interviews for a Blue Belt governance study; generated initial codes in NVivo and compared interview accounts with policy documents.",
+          "evidenceIds": [
+            "dissertation-methods"
+          ]
+        },
+        {
+          "text": "BA (Hons) Marketing Management",
+          "evidenceIds": [
+            "degree"
+          ]
+        },
+        {
+          "text": "MSc Climate Change: Environment, Science & Policy",
+          "evidenceIds": [
+            "msc-recorded"
+          ]
+        },
+        {
+          "text": "Excel PivotTables and VLOOKUP",
+          "evidenceIds": [
+            "excel"
+          ]
+        },
+        {
+          "text": "PowerPoint presentations across both degrees; Outlook email, calendar and meeting invitations.",
+          "evidenceIds": [
+            "powerpoint",
+            "outlook-basic-20261017"
+          ]
+        }
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "planning-letter-20261017-v1",
+      "kind": "letter",
+      "version": "17October2026 v1",
+      "reference": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "cbdeefbd967ba7757c76aefb39b47bac4a82cc7db0771b0b2e5e886c967804b2",
+      "sourceReference": "application-pilot-20261017/Dentsu_R1131685/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "I built WordPress websites for two businesses, working from client briefs through content revisions and launch, alongside PPC/CPA campaign work. I can use Excel PivotTables and VLOOKUP, and used PowerPoint throughout both degrees. During my MSc, I analysed survey responses in SPSS and assessed the limits of the findings.",
+          "evidenceIds": [
+            "degree",
+            "client-campaigns",
+            "excel",
+            "powerpoint",
+            "survey-academic"
+          ]
+        },
+        {
+          "text": "At Outlier, I checked scientific and policy AI outputs against sources and project criteria, then documented corrections for project leads while handling concurrent assignments. I now evaluate AI responses and revise text at DataAnnotation. I'd apply that care with data and written explanations to your planning team's reports.",
+          "evidenceIds": [
+            "paid",
+            "current-dataannotation"
+          ]
+        }
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "planning-combined-20261017-v2",
+      "kind": "sample",
+      "version": "17October2026 combined corrected v2",
+      "reference": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_combined_application.pdf",
+      "sha256": "d50cf531424626d0ec44a73fd8be6162ffc49a583348591dc3a2dd3507379660",
+      "sourceReference": "application-pilot-20261017/Dentsu_R1131685/editable_content.json",
+      "pageCount": 2,
+      "claims": [
+        {
+          "text": "Evaluate AI responses and revise text for freelance assignments.",
+          "evidenceIds": [
+            "current-dataannotation"
+          ]
+        },
+        {
+          "text": "Evaluated scientific and policy AI outputs against source evidence and project criteria; checked factual accuracy, data consistency and citation support.",
+          "evidenceIds": [
+            "paid"
+          ]
+        },
+        {
+          "text": "Documented errors and explained corrections to project leads across concurrent assignments with different specifications and deadlines.",
+          "evidenceIds": [
+            "paid"
+          ]
+        },
+        {
+          "text": "Built WordPress websites for two businesses, working from client briefs through content revisions and launch.",
+          "evidenceIds": [
+            "clients"
+          ]
+        },
+        {
+          "text": "Communicated with clients about requirements and changes; managed PPC/CPA campaigns alongside website work.",
+          "evidenceIds": [
+            "client-campaigns"
+          ]
+        },
+        {
+          "text": "Analysed climate-attitudes survey data in IBM SPSS using cross-tabulations, charts and chi-square tests; assessed sampling and interpretation limits.",
+          "evidenceIds": [
+            "survey-academic"
+          ]
+        },
+        {
+          "text": "Conducted stakeholder interviews for a Blue Belt governance study; generated initial codes in NVivo and compared interview accounts with policy documents.",
+          "evidenceIds": [
+            "dissertation-methods"
+          ]
+        },
+        {
+          "text": "BA (Hons) Marketing Management",
+          "evidenceIds": [
+            "degree"
+          ]
+        },
+        {
+          "text": "MSc Climate Change: Environment, Science & Policy",
+          "evidenceIds": [
+            "msc-recorded"
+          ]
+        },
+        {
+          "text": "Excel PivotTables and VLOOKUP",
+          "evidenceIds": [
+            "excel"
+          ]
+        },
+        {
+          "text": "PowerPoint presentations across both degrees; Outlook email, calendar and meeting invitations.",
+          "evidenceIds": [
+            "powerpoint",
+            "outlook-basic-20261017"
+          ]
+        },
+        {
+          "text": "I built WordPress websites for two businesses, working from client briefs through content revisions and launch, alongside PPC/CPA campaign work. I can use Excel PivotTables and VLOOKUP, and used PowerPoint throughout both degrees. During my MSc, I analysed survey responses in SPSS and assessed the limits of the findings.",
+          "evidenceIds": [
+            "degree",
+            "client-campaigns",
+            "excel",
+            "powerpoint",
+            "survey-academic"
+          ]
+        },
+        {
+          "text": "At Outlier, I checked scientific and policy AI outputs against sources and project criteria, then documented corrections for project leads while handling concurrent assignments. I now evaluate AI responses and revise text at DataAnnotation. I'd apply that care with data and written explanations to your planning team's reports.",
+          "evidenceIds": [
+            "paid",
+            "current-dataannotation"
+          ]
+        }
+      ],
+      "supersedes": null
+    }
+  ],
+  "formAnswers": [],
+  "reviews": [
+    {
+      "receiptId": "dentsu-planning-combined-review-20261017-v2",
+      "documentId": "planning-combined-20261017-v2",
+      "sha256": "d50cf531424626d0ec44a73fd8be6162ffc49a583348591dc3a2dd3507379660",
+      "pageCount": 2,
+      "pdfPagesInspected": [
+        1,
+        2
+      ],
+      "author": "/root",
+      "reviewer": "/root/application_review",
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/current_preferences.md; authoring/candidate-evidence/outlook-confirmation-20261017.json; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "vacancyEvidenceRef": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+      "reviewedAt": "2026-10-17T23:46:56Z"
+    },
+    {
+      "receiptId": "dentsu-planning-cover-letter-review-20261017-v1",
+      "documentId": "planning-letter-20261017-v1",
+      "sha256": "cbdeefbd967ba7757c76aefb39b47bac4a82cc7db0771b0b2e5e886c967804b2",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "author": "/root",
+      "reviewer": "/root/application_review",
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/current_preferences.md; authoring/candidate-evidence/outlook-confirmation-20261017.json; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "vacancyEvidenceRef": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+      "reviewedAt": "2026-10-17T23:46:56Z"
+    },
+    {
+      "receiptId": "dentsu-planning-resume-review-20261017-v2",
+      "documentId": "planning-resume-20261017-v2",
+      "sha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "author": "/root",
+      "reviewer": "/root/application_review",
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/current_preferences.md; authoring/candidate-evidence/outlook-confirmation-20261017.json; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "vacancyEvidenceRef": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+      "reviewedAt": "2026-10-17T23:46:56Z"
+    }
+  ],
+  "findings": [
+    {
+      "targetId": "planning-resume-20261017-first-draft",
+      "expectedSha256": "863a9c949ae894fa85a240f6e09380df339277ba8448a067b3c69873ac14f91b",
+      "before": "coded themes in NVivo",
+      "after": "generated initial codes in NVivo",
+      "reason": "Independent reviewer matched original dissertation p20; initial coding then thematic development, no direct theme-coding claim. First draft preserved.",
+      "status": "applied"
+    }
+  ],
+  "examples": [],
+  "submittedDocumentIds": [],
+  "learningPlans": [
+    {
+      "id": "intro-media-reporting",
+      "requirementIds": [
+        "requirement-7"
+      ],
+      "resourceIds": [
+        "analytics-demo"
+      ],
+      "sequence": 1,
+      "targetLevel": "Introductory tool exposure only; no professional-media-planning claim",
+      "status": "planned",
+      "exercise": "Optional after mandatory checks: use the official Google Analytics demo account to compare acquisition reports, write a one-page explanation of a campaign question and record the limits of sample data. Keep the source URL from analytics-demo-receipt.json; this does not establish experience in the employer’s media-planning tools."
+    }
+  ],
+  "nextAction": "Documents passed independent factual and every-page review. Check the exact current Workday questions, prior R1131685 submission history, monitored contact, Office/coordination evidence, permit/attendance and actual-duty NOC/CEC before applying.",
+  "effort": [
+    {
+      "activity": "collection",
+      "seconds": 1,
+      "recordedAt": "2026-10-17T13:00:37.336009+00:00",
+      "note": "Measured complete curl invocation for the current official advert."
+    }
+  ]
+}

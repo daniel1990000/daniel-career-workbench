@@ -1,0 +1,45 @@
+DENTSU RETAINED-CONFIRMATION MERGE FIX: INDEPENDENT REVIEW
+Reviewed 17 October 2026
+
+Scope
+
+- authoring/workbench/build-runtime.mjs confirmation merge block
+- authoring/workbench/runtime.test.cjs focused invariant test
+- authoring/application-pilot-20261017/seed-confirmation-defect-before.json
+- authoring/application-pilot-20261017/seed-confirmation-defect-after.json
+
+Finding: passed, with no blocking issue.
+
+The before receipt reproduces the defect. The retained Dentsu Planning record
+already contained the Outlook source, evidence and requirement mapping, yet the
+generator advanced revision 2 to 3, moved updatedAt backwards from 23:46 to
+22:10 UTC and replaced the current next action. It added no new candidate fact.
+
+The fix limits a confirmation update to an actual append of a missing source,
+evidence item or requirement evidence mapping. A fully incorporated confirmation
+therefore leaves revision, updatedAt and nextAction untouched. When a partial or
+new mapping is appended, updatedAt uses the latest timestamp from the existing
+record and attached confirmation sources, so an older confirmation cannot move
+the record backwards.
+
+Independent execution of buildRuntime produced a preparation seed deeply equal
+to the retained Dentsu record. The exact UID, requisition, URL, revision,
+updatedAt, next action, requirements, evidence IDs, six readiness gates and all
+other retained fields matched. No evidence, source, requirement mapping, status,
+history value or gate was silently expanded or removed in the no-op case. The
+after receipt reports the same preserved revision, timestamp and next action.
+
+The focused test first establishes that the retained record already contains
+outlook-basic-20261017, then checks that buildRuntime preserves revision,
+updatedAt and nextAction. It passed independently. `git diff --check` also
+passed. The change is confined to the observed confirmation merge and its
+regression test; it does not alter application PDFs or document receipts.
+
+Validation performed
+
+- Deep retained-record versus generated-seed comparison: passed
+- Focused Node test, "an incorporated confirmation preserves the preparation
+  revision date and next action": passed (1 test, 0 failures)
+- Diff whitespace/error check for the two changed files: passed
+
+Full repository testing remains with the final integrated dataset, as planned.

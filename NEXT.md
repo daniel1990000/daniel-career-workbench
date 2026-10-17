@@ -1,3 +1,5 @@
+Current real preparation pilot: Dentsu Planning R1131685 has independently reviewed exact resume/letter/combined PDFs. Application remains held. Read authoring/application-pilot-20261017/REPORT.txt and reviews/REPORT.txt. WCH remains held; no submission or employer action. Earlier next-chat and v41-only status below is historical.
+
 NEXT CHAT: EXTENSIVE REAL APPLICATION PREPARATION PILOT
 
 Daniel asked for a handover and said the next chat will do the real application

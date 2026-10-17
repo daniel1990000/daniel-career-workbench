@@ -16,6 +16,15 @@ test('promotion is idempotent, keeps aliases, rejects inaccessible adverts and p
  assert.throws(()=>promote('not-a-review'),/complete primary/);assert.throws(()=>promote('review-5'),/complete primary/);
  const row=JSON.parse(before).records[0];assert.equal(row.requisition,'823');assert.equal(row.packet,false);assert.equal(row.scope_decision,'hold');assert(!row.submitted_date&&!row.applied);assert.equal(row.uid,first.uids[0]);
 });
+test('an incorporated confirmation preserves the preparation revision date and next action',async()=>{
+ const {buildRuntime}=await import('./build-runtime.mjs');
+ const uid='1258009d35e4143b03f4',registry=JSON.parse(fs.readFileSync('authoring/workbench/retained-assessments.json'));
+ const retained=JSON.parse(fs.readFileSync(registry.records[uid])),window={};
+ assert(retained.evidence.some(e=>e.id==='outlook-basic-20261017'));
+ vm.runInNewContext(buildRuntime().output,{window});
+ const seed=window.CAREER_PREPARATION_SEEDS[uid];
+ for(const field of ['revision','updatedAt','nextAction'])assert.equal(seed[field],retained[field],field+' changed without new evidence');
+});
 test('priority actions include due-only tasks and do not export terminal outcomes',()=>{
  const j={uid:'a'.repeat(20),employer:'Fixture',title:'Interview',initial_stage:'Submitted'},scope={active_uids:[],hold_uids:[]};
  const records={[j.uid]:{stage:'Interviewing',next_due:'2026-10-17',next_action:'Prepare actual interview'}};

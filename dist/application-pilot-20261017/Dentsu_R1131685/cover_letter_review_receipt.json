@@ -1,0 +1,29 @@
+{
+  "receiptId": "dentsu-planning-cover-letter-review-20261017-v1",
+  "documentId": "planning-letter-20261017-v1",
+  "uid": "1258009d35e4143b03f4",
+  "author": "/root",
+  "reviewer": "/root/application_review",
+  "independent": true,
+  "sha256": "cbdeefbd967ba7757c76aefb39b47bac4a82cc7db0771b0b2e5e886c967804b2",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/current_preferences.md; authoring/candidate-evidence/outlook-confirmation-20261017.json; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/application-pilot-20261017/dentsu-planning-current.json",
+  "reviewedAt": "2026-10-17T23:46:56Z",
+  "findings": [
+    "The exact letter names Dentsu Media, Coordinator, Planning and requisition R1131685 correctly.",
+    "The BA, WordPress/client work, PPC/CPA work, Excel functions, PowerPoint context, SPSS coursework and paid AI-review claims match the retained candidate sources.",
+    "The letter does not claim advanced Office breadth, cross-functional campaign experience, media-planning tools or agency employment.",
+    "The inspected page is readable, unclipped and internally consistent; text extraction, reading order and website/email links work."
+  ],
+  "limits": [
+    "This receipt accepts the exact document bytes; it does not clear the vacancy's partial Office-breadth or cross-functional-team evidence gates.",
+    "Application history, work-authorization details, post-sign-in questions, upload constraints, monitored contact confirmation and NOC/CEC remain unresolved.",
+    "No application, upload, account creation or employer contact is established by this review."
+  ]
+}

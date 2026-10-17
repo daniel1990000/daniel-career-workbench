@@ -1,0 +1,52 @@
+{
+  "at": "2026-10-17T23:41:58.308838+00:00",
+  "wch": {
+    "url": "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826/apply/manualApplication?applicationSource=Manual",
+    "identity": "823/3826",
+    "accessibleStep": "Candidate Info",
+    "resumeCoverAcceptDOM": "doc,docx,pdf,rtf",
+    "additionalAcceptDOM": "doc,docx,jpg,pdf,png,rtf,tif,tiff,xls,xlsx",
+    "maxFileSize": "not exposed/unchecked",
+    "personalRequired": [
+      "email and confirmation",
+      "first and last name",
+      "mobile",
+      "preferred contact method",
+      "country/province",
+      "street address/city/postal code",
+      "job source"
+    ],
+    "educationRequiredInEntry": [
+      "degree",
+      "start/end date",
+      "school"
+    ],
+    "employmentRequiredInEntry": [
+      "position title",
+      "employer",
+      "start/end date unless current"
+    ],
+    "questionnaire": "unverified beyond Candidate Info",
+    "inputOrUpload": false,
+    "nextOrSubmit": false,
+    "AI": "employer describes recruiter AI; no applicant-use prohibition observed in public advert. Later form policies unchecked."
+  },
+  "dentsu": {
+    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685/apply/applyManually",
+    "identity": "R1131685",
+    "accessibleStep": "Create Account/Sign In",
+    "laterSteps": [
+      "My Information",
+      "My Experience",
+      "Application Questions",
+      "Voluntary Disclosures",
+      "Review"
+    ],
+    "uploadTypesAndLimits": "unverified behind sign-in",
+    "signInAttempted": false,
+    "accountCreated": false,
+    "inputOrUpload": false,
+    "questionnaire": "unverified behind sign-in",
+    "AI": "public advert discloses recruiter sourcing/screening AI; no applicant-use prohibition observed. Later form policies unchecked."
+  }
+}

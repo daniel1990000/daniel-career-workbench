@@ -1,0 +1,14 @@
+{
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "sourceHeadAtRecovery": "5eed473b2aa2e727e94bf926ceba9ae65fa83e9e",
+  "nativeAndGitHubHeadsMatch": true,
+  "fullHistory": true,
+  "initialSourceHelperFailure": "Empty-directory opening returned generic failure; explicit git init corrected it. Helper then recovered complete current native history.",
+  "githubGitFetch": "No command-line GitHub credential available; authenticated connector verified same main commit. Source mirror uses GitHub Git-data API, preserving parent/tree history.",
+  "salesUpstream": "CLI gh absent. Authenticated current STATUS metadata shows same reviewedv31/merge9cf4e4e8e661650ad0724565b8a7f954f9a47c4c; no adoption.",
+  "jobsUpstream": "npm upstream:jobs passed; latest equals reviewed5d9e0977f01465166f25abf0826bd61e7c8cac25; adoption base407dc34a2c4951e4ea3b047eaccdf2e4081a139a unchanged.",
+  "browserHistory": "unknown; no actual browser backup/request supplied",
+  "sourceOnlyRequest": "authoring/application-pilot-20261017/request.json; must not import result against a different browser request",
+  "tokensAndCost": null,
+  "at": "2026-10-17T23:51:39.919599+00:00"
+}

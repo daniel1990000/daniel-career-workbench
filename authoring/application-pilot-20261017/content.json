@@ -1,0 +1,30 @@
+{
+  "instruction_version": "v15 and dated overrides; real preparation pilot 17 October 2026",
+  "contact": {"name":"Daniel Spurr","location":"Toronto, ON","phone":"(437) 432-1860","email":"danielspurr60@gmail.com","website":"sciencedaniel.ca"},
+  "employment": [
+    {"org":"DataAnnotation","role":"Freelance AI response evaluation and text revision","date":"March 2026 - present","bullets":["Evaluate AI responses and revise text for freelance assignments."]},
+    {"org":"Outlier.AI","role":"Tier 3 Earth Science Specialist / Senior Reviewer | Freelance","date":"November 2024 - September 2026","bullets":["Evaluated scientific and policy AI outputs against source evidence and project criteria; checked factual accuracy, data consistency and citation support.","Documented errors and explained corrections to project leads across concurrent assignments with different specifications and deadlines."]}
+  ],
+  "education": [
+    {"org":"King's College London","date":"Awarded January 2025","degree":"MSc Climate Change: Environment, Science & Policy","grade":"Merit"},
+    {"org":"University of Greenwich","date":"2023","degree":"BA (Hons) Marketing Management","grade":"2:1","detail":"Study abroad at Hochschule München."}
+  ],
+  "projects": {
+    "web":{"org":"Business website and campaign projects","role":"Freelance client work","date":"","bullets":["Built WordPress websites for two businesses, working from client briefs through content revisions and launch.","Communicated with clients about requirements and changes; managed PPC/CPA campaigns alongside website work."]},
+    "survey":{"org":"Survey analysis","role":"Academic MSc coursework | King's College London","date":"2024","bullets":["Analysed climate-attitudes survey data in IBM SPSS using cross-tabulations, charts and chi-square tests; assessed sampling and interpretation limits."]},
+    "dissertation":{"org":"Stakeholder research in St Helena","role":"MSc dissertation | King's College London","date":"2024","bullets":["Conducted stakeholder interviews for a Blue Belt governance study; generated initial codes in NVivo and compared interview accounts with policy documents."]}
+  },
+  "roles":[{
+    "uid":"1258009d35e4143b03f4","requisition":"R1131685","employer":"Dentsu Media","title":"Coordinator, Planning","subtitle":"Marketing Research & Campaign Support",
+    "summary":"Marketing Management graduate with client website and PPC/CPA campaign work. Academic research includes SPSS survey analysis and stakeholder interviews. Paid AI review work includes checking data and explaining corrections across concurrent assignments.",
+    "project_keys":["web","survey","dissertation"],"education_order":["ba","msc"],
+    "skills":[["Analysis","Excel PivotTables and VLOOKUP; SPSS survey analysis (academic)."],["Communication","PowerPoint presentations across both degrees; Outlook email, calendar and meeting invitations."],["Marketing","Client briefs and content revisions; PPC/CPA campaigns; WordPress."]],
+    "greeting":"Hi Dentsu Media team,",
+    "cover_paragraphs":[
+      "I'm applying for Coordinator, Planning (R1131685). I have a BA in Marketing Management and would like to support your media planners with research, campaign reporting and the information they share with buying and operations teams.",
+      "I built WordPress websites for two businesses, working from client briefs through content revisions and launch, alongside PPC/CPA campaign work. I can use Excel PivotTables and VLOOKUP, and used PowerPoint throughout both degrees. During my MSc, I analysed survey responses in SPSS and assessed the limits of the findings.",
+      "At Outlier, I checked scientific and policy AI outputs against sources and project criteria, then documented corrections for project leads while handling concurrent assignments. I now evaluate AI responses and revise text at DataAnnotation. I'd apply that care with data and written explanations to your planning team's reports."
+    ],
+    "closing":"Thanks for your time."
+  }]
+}

@@ -1,3 +1,5 @@
+Current real preparation pilot: Dentsu Planning R1131685 has independently reviewed exact resume/letter/combined PDFs. Application remains held. Read authoring/application-pilot-20261017/REPORT.txt and reviews/REPORT.txt. WCH remains held; no submission or employer action. Earlier next-chat and v41-only status below is historical.
+
 Next chat objective: complete one extensive real application preparation pilot.
 Read ops/handover/HANDOVER.txt; ops/handover/NEXT-CHAT-PROMPT.txt is ready to paste.
 The v41 software work is released. The real accepted-package/full-effort pilot is

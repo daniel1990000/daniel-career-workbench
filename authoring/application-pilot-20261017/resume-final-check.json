@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pdf": "dist/application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_resume.pdf",
+  "sha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+  "pageCount": 1,
+  "expectedPageCount": 1,
+  "extractor": "pypdf",
+  "automatedChecks": "passed",
+  "failures": [],
+  "warnings": [],
+  "independentReview": {
+    "status": "passed",
+    "sha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+    "pageCount": 1,
+    "receiptId": "dentsu-planning-resume-review-20261017-v2",
+    "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+  },
+  "deliveryReady": true,
+  "limits": [
+    "v15 template retained; no moderncv geometry or two-page default.",
+    "Whitespace fill thresholds are not acceptance rules.",
+    "Factual support, dates across documents and exact form answers require independent review.",
+    "The receipt validator checks binding and page coverage, not whether inspection occurred."
+  ]
+}

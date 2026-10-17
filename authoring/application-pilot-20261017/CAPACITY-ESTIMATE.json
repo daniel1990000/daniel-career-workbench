@@ -1,0 +1,9 @@
+{
+  "baselineNativeBytes": 268144640,
+  "conservativePaddedDelta": 279040,
+  "estimatedNativeBytes": 268423680,
+  "limit": 268435456,
+  "estimatedHeadroom": 11776,
+  "newFiles": 15,
+  "limits": "Estimate includes an extra1024byte per new file for native metadata; actual native normalization must still pass."
+}

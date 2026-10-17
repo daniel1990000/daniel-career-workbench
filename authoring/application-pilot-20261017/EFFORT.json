@@ -1,0 +1,57 @@
+{
+  "sessionStart": "2026-10-17T23:33:48.768745+00:00",
+  "initialHandoverReadBeforeLedger": true,
+  "preLedgerElapsedSeconds": null,
+  "providerUsage": null,
+  "providerCost": null,
+  "events": [
+    {
+      "at": "2026-10-17T23:33:48.768745+00:00",
+      "phase": "source-recovery",
+      "event": "start",
+      "detail": "Full session ledger started before startup, installation, repository recovery or advert collection. Initial attached handover read preceded timer; duration unknown."
+    },
+    {
+      "at": "2026-10-17T23:35:53.167249+00:00",
+      "phase": "collection",
+      "event": "milestone",
+      "detail": "Exact current WCH posting 3826/Req823 publicly observed in browser. New source states hourly CAD31.01\u201338.12, temporary full-time up to one year, expires Oct23 23:59 Toronto. Public HTML retained HTTP200. Source recovery includes one helper failure in empty directory, corrected by explicit git init; fetch ongoing."
+    },
+    {
+      "at": "2026-10-17T23:37:41.360037+00:00",
+      "phase": "source-review",
+      "event": "start",
+      "detail": "Current full native Git history recovered at 5eed473b2aa2e727e94bf926ceba9ae65fa83e9e, matching authenticated GitHub main metadata. Origin fetch unavailable (no GitHub CLI credential); native source and full history retained. Startup passed; upstream sales check CLI unavailable, connector metadata shows same v31; jobs pin unchanged."
+    },
+    {
+      "at": "2026-10-17T23:42:25.530443+00:00",
+      "phase": "drafting",
+      "event": "start",
+      "detail": "Selected Dentsu Planning R1131685 / UID1258009d35e4143b03f4 on independent suitability review. WCH remains held. Contact and printed healthcare permit questions returned no answers. Retain established contact, mark confirmation pending. No browser request supplied."
+    },
+    {
+      "at": "2026-10-17T23:43:50.955718+00:00",
+      "phase": "factual and visual review",
+      "event": "start",
+      "detail": "Two final PDFs generated, author inspected all pages, exact extraction/bounds/exclusion checks pass; independent final-file review requested. Combined two-page alias generated to update existing linked-download format; reviewer must inspect both actual combined pages as well."
+    },
+    {
+      "at": "2026-10-17T23:45:56.202074+00:00",
+      "phase": "correction",
+      "event": "start",
+      "detail": "Independent factual review requested one correction: dissertation generated initial codes in NVivo, rather than coded themes. Prior first draft bytes/source retained. Cover unchanged. Resume and combined require regeneration and renewed exact-file review."
+    },
+    {
+      "at": "2026-10-17T23:51:23.536791+00:00",
+      "phase": "checks and integration",
+      "event": "start",
+      "detail": "Final PDFs independently passed after one wording correction. Observed seed revision/date defect fixed and independently checked. First npm test failed because a newly copied Outlook level description differed from retained canonical metadata; exact canonical evidence reused. Corrected run hit an orphaned offline-fixture lock after prior sessions exited; owner bytes retained and absent PID checked before removing. Capacity calculation ran about56seconds due repeated git process calls; later one-tree calculation retained. All retry/correction time stays in session elapsed."
+    },
+    {
+      "at": "2026-10-17T23:51:56.470027+00:00",
+      "phase": "saving and publication",
+      "event": "start",
+      "detail": "Exact PDFs and independent receipts accepted; current record state remains held. Source-only preparation result validated. Final repository suite retry running after retaining and resolving a stale offline-fixture lock. Publication and Library delivery are necessary remaining work."
+    }
+  ]
+}

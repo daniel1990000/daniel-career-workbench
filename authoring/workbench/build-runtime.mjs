@@ -34,8 +34,9 @@ export function buildRuntime(base=root){
    if(changed.length)holds.push('Retained preparation source bindings need reconciliation: '+changed.map(s=>s.id).join(', ')+'.');
    else {
     const additions=confirmations.filter(c=>c.attachTo[job.uid]);
-    for(const item of additions){for(const source of item.sources)if(!record.sources.some(s=>s.id===source.id))record.sources.push(source);if(!record.evidence.some(e=>e.id===item.evidence.id))record.evidence.push(item.evidence);for(const id of item.attachTo[job.uid]){const q=record.requirements.find(q=>q.id===id);if(!q)throw Error('Unknown confirmation requirement: '+id);if(!q.evidenceIds.includes(item.evidence.id))q.evidenceIds.push(item.evidence.id);}}
-    if(additions.length){record.revision++;record.updatedAt=additions.map(c=>c.evidence.confirmedAt).sort().at(-1);record.nextAction='Basic Outlook email/calendar use is user-confirmed. Strong/advanced Office proficiency and the other recorded requirements remain unresolved.';P.validate(record,job);}
+    let confirmationAdded=false;
+    for(const item of additions){for(const source of item.sources)if(!record.sources.some(s=>s.id===source.id)){record.sources.push(source);confirmationAdded=true;}if(!record.evidence.some(e=>e.id===item.evidence.id)){record.evidence.push(item.evidence);confirmationAdded=true;}for(const id of item.attachTo[job.uid]){const q=record.requirements.find(q=>q.id===id);if(!q)throw Error('Unknown confirmation requirement: '+id);if(!q.evidenceIds.includes(item.evidence.id)){q.evidenceIds.push(item.evidence.id);confirmationAdded=true;}}}
+    if(confirmationAdded){record.revision++;record.updatedAt=[record.updatedAt,...additions.map(c=>c.evidence.confirmedAt)].sort((a,b)=>Date.parse(a)-Date.parse(b)).at(-1);record.nextAction='Basic Outlook email/calendar use is user-confirmed. Strong/advanced Office proficiency and the other recorded requirements remain unresolved.';P.validate(record,job);}
     seeds[job.uid]=record;
    }
   }

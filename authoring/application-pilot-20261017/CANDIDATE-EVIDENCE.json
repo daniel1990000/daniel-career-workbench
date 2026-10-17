@@ -1,0 +1,31 @@
+{
+  "uid": "1258009d35e4143b03f4",
+  "sourceBindings": [
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "limits": "Authoritative retained candidate record; stated original-source limits retained. SPSS original not recovered in this run; no exact statistics added."
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "limits": "Contains16October Excel confirmation and career/location/permit limits."
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+      "limits": "Basic self-reported use only."
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "limits": "Original52page dissertation. Methods18-21, guide47-49, excerpt50-51; ethics approval letter itself absent from appendix46."
+    }
+  ],
+  "unknowns": [
+    "monitored application contact confirmation",
+    "printed permit conditions and exact expiry day",
+    "advanced Office/Word and cross-functional example",
+    "current submission history"
+  ]
+}
