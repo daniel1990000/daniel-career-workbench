@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "preparedAt": "2026-10-17T17:24:15.060676+00:00",
+  "preparedAt": "2026-10-17T20:40:18.491254+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 38,
-  "deployedSourceCommit": "34cf7bd6d974214d13dea6d3132896ffecf2f771",
+  "publishedVersion": 39,
+  "deployedSourceCommit": "407f99fb168143f8d378aaae2d3b7b4d598f99ea",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
   "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
@@ -15,13 +15,13 @@
   "github": {
     "repository": "daniel1990000/daniel-career-workbench",
     "privateVerified": true,
-    "runtimeCommit": "34cf7bd6d974214d13dea6d3132896ffecf2f771"
+    "runtimeCommit": "407f99fb168143f8d378aaae2d3b7b4d598f99ea"
   },
-  "releaseReceipt": "ops/job-discovery-20261017/RELEASE.json",
-  "deploymentReceipt": "ops/job-discovery-20261017/DEPLOYMENT.json",
-  "ownerReadback": "ops/job-discovery-20261017/OWNER-READBACK.json",
-  "validationReceipt": "ops/job-discovery-20261017/VALIDATION.json",
-  "sourceSynchronization": "Exact tested runtime pushed to both main branches before deployment. Receipt/handover-only commit follows without dist changes.",
+  "releaseReceipt": "ops/workflow-refinements-20261017/RELEASE.json",
+  "deploymentReceipt": "ops/workflow-refinements-20261017/DEPLOYMENT.json",
+  "ownerReadback": "ops/workflow-refinements-20261017/OWNER-READBACK.json",
+  "validationReceipt": "ops/workflow-refinements-20261017/VALIDATION.json",
+  "sourceSynchronization": "Exact tested runtime pushed to GitHub and native Sites before publication. Receipt/handover-only commit follows; dist bytes stay bound to the deployed source.",
   "scan": {
     "sources": 77,
     "postingOccurrences": 20804,
@@ -33,19 +33,35 @@
   },
   "improvements": {
     "file": "ops/improvements/WORKFLOW-IMPROVEMENTS.txt",
-    "entries": 11,
-    "maintenance": "AGENTS.md and NEXT.md require updates during authorized work; no schedule."
+    "entries": 13,
+    "maintenance": "AGENTS.md and NEXT.md require updates during authorized work; no schedule.",
+    "implementation": "Immediate scoped improvements implemented; evidence-dependent facts remain held."
   },
   "previousRelease": {
-    "publishedVersion": 37,
-    "deployedSourceCommit": "2b21e5225e68d271b4b70ca802aa407370c8ff1d",
-    "releaseReceipt": "ops/ai-job-search-integration/RELEASE.json"
+    "publishedVersion": 38,
+    "deployedSourceCommit": "34cf7bd6d974214d13dea6d3132896ffecf2f771",
+    "releaseReceipt": "ops/job-discovery-20261017/RELEASE.json"
   },
   "limitations": [
     "Browser application history unknown; repeat check retained.",
-    "Final application questions for ranked roles unverified.",
+    "Current final forms and source-access/qualification/remote-eligibility holds remain unresolved; Canacre public questions were reviewed but no submission tested.",
     "Preliminary NOC comparisons are not final classifications or a CEC determination.",
-    "Actual browser rendering/mobile/keyboard QA unverified."
+    "Actual rendered/mobile/keyboard browser QA unavailable; DOM and HTTP checks passed.",
+    "Native normalized archive remains near the 256 MiB size limit; preserve historical downloads."
   ],
-  "noApplicationsOrEmployerMessages": true
+  "noApplicationsOrEmployerMessages": true,
+  "discoveryUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops.html",
+  "discoveryViews": {
+    "career_review": 139,
+    "scope_unknown": 232,
+    "excluded": 18,
+    "manualObservations": 14,
+    "aliasRelationships": 4,
+    "qualification": "Not established by triage counts."
+  },
+  "nativeArchive": {
+    "bytes": 267325440,
+    "files": 4897,
+    "headroomBytes": 1110016
+  }
 }

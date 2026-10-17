@@ -46,3 +46,10 @@ Remaining facts: current final questions, MD primary access, Outlook/coordinatio
 evidence, remote eligibility, actual duty proportions/NOC and browser application
 history. These require evidence rather than additional code. Existing WSP and
 Dentsu holds stay intact. No applications, employer messages or automation.
+
+Published owner-private v39. Eight owner-authenticated HTTP files match the
+local bytes, including all changed runtime files and unchanged application data.
+Exact runtime: 407f99fb168143f8d378aaae2d3b7b4d598f99ea. Native normalized
+archive: 267,325,440 bytes; 1,110,016 bytes below 256 MiB.
+Metadata normalization adds overhead relative to the local tar; retain that
+headroom concern for future releases. No historical download was removed.

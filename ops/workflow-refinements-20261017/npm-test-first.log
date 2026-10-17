@@ -1,0 +1,183 @@
+
+> daniel-career-workbench@1.0.1 test
+> node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs authoring/career-ops/verify-snapshot.test.mjs authoring/career-ops/review.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py
+
+PASS: pinned upstream checksums, record counts, vacancy reconciliation, location filters, duplicate isolation and candidate/history preservation.
+PASS: existing dashboard renders; Applied/Closed/Done and Undo work; vacancy views and duplicate/inconclusive notes work.
+PASS: career-only default, provisional TEER 0–3 gate, separate holds/archive, superseded income view blocked, new career download and all history controls preserved.
+PASS: all ten direct-employer pairs render, both selected WSP stretches remain visible, DOCX links and details work, unclassified filters and saved application outcomes are preserved.
+PASS: career/broad/unknown/excluded views, independent evidence holds, aliases, all result tabs, stale-data fallback, filtering and escaping.
+PASS: October 13 19-role cohort preserves all 909 prior identities, records and storage keys; qualitative screening and downloadable paths are consistent.
+PASS: 112 unique new identities, 109 specific pairs, 93 trainable income routes counted once per family/site, conditional wage/shift/physical checks, source hashes and all prior identities/history preserved.
+PASS: application-pair download builds a valid ZIP with five byte-identical source files; path and download failures are handled.
+PASS: all old identities, statuses and base data are unchanged; ten new identities are deduplicated; 50 files exist; all ten ZIPs round-trip byte-for-byte; NOC/TEER is unclassified.
+PASS: v33 nine records and original 81-employer/139-assessment scan preserved; one separately labelled IntuitionLabs addendum.
+O17-WSP-96713: one-page PDFs, 123 cover body words, 3 paragraphs; original resumes preserved.
+O17-WSP-89839: one-page PDFs, 116 cover body words, 3 paragraphs; original resumes preserved.
+O17-HDR-196743: one-page PDFs, 124 cover body words, 3 paragraphs; original resumes preserved.
+O17-HDR-196788: one-page PDFs, 114 cover body words, 3 paragraphs; original resumes preserved.
+O17-Stantec-1008329: one-page PDFs, 111 cover body words, 3 paragraphs; original resumes preserved.
+O17-Stantec-1007705: one-page PDFs, 111 cover body words, 3 paragraphs; original resumes preserved.
+O17-Toronto_Hydro_606654317: one-page PDFs, 127 cover body words, 3 paragraphs; original resumes preserved.
+O17-Intact_R156044: one-page PDFs, 119 cover body words, 3 paragraphs; original resumes preserved.
+O17-Esri_Canada_677: one-page PDFs, 124 cover body words, 3 paragraphs; original resumes preserved.
+O17-IntuitionLabs_103: one-page PDFs, 113 cover body words, 3 paragraphs; original resumes preserved.
+PASS: all ten pairs meet bounded PDF/DOCX/style checks; nine existing resumes are byte-identical to v33.
+✔ resume reuses exact completed results and rejects changed scope, evidence or collector (3.706573ms)
+✔ only one refresh owns the scanner; locks release explicitly (0.488118ms)
+✔ a failing task settles its active peers before releasing ownership (10.294665ms)
+✔ atomic per-result recovery retains orphaned completed work and rejects missing, corrupted and incompatible entries (1.384166ms)
+✔ actual scanner resumes retained discovery, refuses altered captures and leaves published scan untouched (1049.847787ms)
+✔ career view separates frontline and uncertain scope without a fit/TEER claim (1.416954ms)
+✔ different requisitions remain possible reposts and never imply unsubmitted (1.487869ms)
+✔ API availability cannot clear independent deadline, requirement, term or occupation holds (0.636506ms)
+✔ public structured capture extraction drops application/session fields and rejects inaccessible or incomplete captures (1.622186ms)
+✔ published review is exactly derived from the current saved scan and hash-bound manual evidence (2295.501425ms)
+✔ changed retained evidence prevents publishing a derived review (3.080252ms)
+✔ startup refuses the separate sales checkout and bounded search preserves exact IDs (261.360311ms)
+✔ completed fresh scan passes; stale formats, metadata and incomplete runs fail (280.646539ms)
+✔ proven ATS aliases compare equally without dropping decisions, evidence or requisitions (2.78676ms)
+{"savedScopePilot":{"review":17,"verify":21,"excluded":557,"records":1001}}
+✔ current prepared career option remains a final review, not eligibility or submission (1.553165ms)
+✔ stale, missing, future and unresolved evidence require verification without inventing closure (0.590168ms)
+✔ holds and selected stretches remain held regardless of documents or recent sources (0.195268ms)
+✔ out-of-scope income, archived and handled records never enter application queue (0.329705ms)
+✔ deadline parsing is strict and urgent dates take precedence without guessed dates (13.697312ms)
+✔ duplicates route to verification and missing documents do not become prepared (0.345328ms)
+✔ follow-ups need explicit due dates and preserve terminal outcomes (0.361071ms)
+✔ closing a previously submitted vacancy does not turn it back into a new application (0.273512ms)
+✔ handoffs preserve exact IDs, gaps and source limits without browser personal notes (0.674152ms)
+✔ real saved scope preserves WSP holds, historical data and browser storage keys (199.426611ms)
+✔ manual and FreeHire adapters preserve hostile text as data and reject unsafe sources (15.125603ms)
+✔ local command validates the real held cohort and rejects metadata-only PDF results (360.150614ms)
+✔ feedback checks exact source hash and writes a new unaccepted version (117.514845ms)
+✔ actual preparation page exports, imports exact results, rejects stale updates and restores complete backups without changing outcomes (42.878622ms)
+✔ exact request round trip changes only the selected preparation record (11.895561ms)
+✔ malformed imports, wrong requisition, stale revisions and changed bases fail closed (2.816003ms)
+✔ AI results cannot clear holds, select submitted files or overwrite historical versions (8.15724ms)
+✔ evidence gates, form counts, unsafe source links and excluded claims are enforced (1.333952ms)
+✔ review receipts require exact versions and every actual page, independently reviewed (0.894185ms)
+✔ backup imports retain records and refuse conflicting revisions or outcomes (0.509549ms)
+✔ gaps count distinct requisitions and distinguish learning from experience and evidence (6.194414ms)
+✔ progress uses recorded submissions and preserves unknown outcomes and missing dates (0.63242ms)
+✔ progress groups duplicate requisitions, retains contradictory outcomes and keeps their sources (0.235075ms)
+✔ actual page renders safely, exports its selected queue, refreshes across tabs and fails closed on corrupt storage (22.27472ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2663.00053
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+OK
+{"status":"passed","baselineVersion":34,"unchangedOriginalFiles":4877,"allowedNavigationChanges":2,"allowedSavedScanChanges":2,"allowedDiscoveryUIChanges":1,"savedScanVerification":{"runDirectory":"authoring/career-ops/runs/2026-10-17T17-00-11-919Z","checkedAt":"2026-10-17T17:14:58.717Z","outputHash":"a1114e66fac207b55caeaa57a5b79d9f9822ef360068f2ad0d44f5893a801a10"},"existingDataAndDocumentsUnchanged":true,"browserHistory":"Not accessible from this source check; storage keys and browser behavior are covered by regression tests."}
+
+> daniel-career-workbench@1.0.1 test:quality
+> node authoring/workbench/quality-audit.cjs --out work/qa/quality.json && node authoring/workbench/benchmark.mjs --recovery-audit-only --out work/qa/recovery.json
+
+{
+  "out": "/workspace/daniel-career-workbench/work/qa/quality.json",
+  "cases": 41,
+  "checks": 615,
+  "passed": 615,
+  "failed": 0,
+  "byCriterion": {
+    "identity": {
+      "passed": 41,
+      "total": 41
+    },
+    "vacancy_url": {
+      "passed": 41,
+      "total": 41
+    },
+    "requirements": {
+      "passed": 41,
+      "total": 41
+    },
+    "duties": {
+      "passed": 41,
+      "total": 41
+    },
+    "candidate_summary": {
+      "passed": 41,
+      "total": 41
+    },
+    "gap": {
+      "passed": 41,
+      "total": 41
+    },
+    "location": {
+      "passed": 41,
+      "total": 41
+    },
+    "employment": {
+      "passed": 41,
+      "total": 41
+    },
+    "mode": {
+      "passed": 41,
+      "total": 41
+    },
+    "cec_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "form_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_status": {
+      "passed": 41,
+      "total": 41
+    },
+    "hold": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_date": {
+      "passed": 41,
+      "total": 41
+    },
+    "documents": {
+      "passed": 41,
+      "total": 41
+    }
+  }
+}
+file:///workspace/daniel-career-workbench/authoring/workbench/benchmark.mjs:70
+  else if(run.status!==0)throw Error('Benchmark command failed: '+run.stderr);
+                               ^
+
+Error: Benchmark command failed: node:internal/modules/esm/resolve:271
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/career-paired-benchmark-eh3nd6/candidate-recovery-audit/authoring/career-ops/review.mjs' imported from /tmp/career-paired-benchmark-eh3nd6/candidate-recovery-audit/authoring/career-ops/refresh.mjs
+    at finalizeResolution (node:internal/modules/esm/resolve:271:11)
+    at moduleResolve (node:internal/modules/esm/resolve:865:10)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:701:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:721:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:759:56)
+    at #resolve (node:internal/modules/esm/loader:683:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:163:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:253:17) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///tmp/career-paired-benchmark-eh3nd6/candidate-recovery-audit/authoring/career-ops/review.mjs'
+}
+
+Node.js v24.19.0
+
+    at execute (file:///workspace/daniel-career-workbench/authoring/workbench/benchmark.mjs:70:32)
+    at file:///workspace/daniel-career-workbench/authoring/workbench/benchmark.mjs:78:49
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0

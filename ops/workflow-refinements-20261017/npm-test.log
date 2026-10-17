@@ -1,0 +1,185 @@
+
+> daniel-career-workbench@1.0.1 test
+> node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs authoring/career-ops/verify-snapshot.test.mjs authoring/career-ops/review.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py
+
+PASS: pinned upstream checksums, record counts, vacancy reconciliation, location filters, duplicate isolation and candidate/history preservation.
+PASS: existing dashboard renders; Applied/Closed/Done and Undo work; vacancy views and duplicate/inconclusive notes work.
+PASS: career-only default, provisional TEER 0–3 gate, separate holds/archive, superseded income view blocked, new career download and all history controls preserved.
+PASS: all ten direct-employer pairs render, both selected WSP stretches remain visible, DOCX links and details work, unclassified filters and saved application outcomes are preserved.
+PASS: career/broad/unknown/excluded views, independent evidence holds, aliases, all result tabs, stale-data fallback, filtering and escaping.
+PASS: October 13 19-role cohort preserves all 909 prior identities, records and storage keys; qualitative screening and downloadable paths are consistent.
+PASS: 112 unique new identities, 109 specific pairs, 93 trainable income routes counted once per family/site, conditional wage/shift/physical checks, source hashes and all prior identities/history preserved.
+PASS: application-pair download builds a valid ZIP with five byte-identical source files; path and download failures are handled.
+PASS: all old identities, statuses and base data are unchanged; ten new identities are deduplicated; 50 files exist; all ten ZIPs round-trip byte-for-byte; NOC/TEER is unclassified.
+PASS: v33 nine records and original 81-employer/139-assessment scan preserved; one separately labelled IntuitionLabs addendum.
+O17-WSP-96713: one-page PDFs, 123 cover body words, 3 paragraphs; original resumes preserved.
+O17-WSP-89839: one-page PDFs, 116 cover body words, 3 paragraphs; original resumes preserved.
+O17-HDR-196743: one-page PDFs, 124 cover body words, 3 paragraphs; original resumes preserved.
+O17-HDR-196788: one-page PDFs, 114 cover body words, 3 paragraphs; original resumes preserved.
+O17-Stantec-1008329: one-page PDFs, 111 cover body words, 3 paragraphs; original resumes preserved.
+O17-Stantec-1007705: one-page PDFs, 111 cover body words, 3 paragraphs; original resumes preserved.
+O17-Toronto_Hydro_606654317: one-page PDFs, 127 cover body words, 3 paragraphs; original resumes preserved.
+O17-Intact_R156044: one-page PDFs, 119 cover body words, 3 paragraphs; original resumes preserved.
+O17-Esri_Canada_677: one-page PDFs, 124 cover body words, 3 paragraphs; original resumes preserved.
+O17-IntuitionLabs_103: one-page PDFs, 113 cover body words, 3 paragraphs; original resumes preserved.
+PASS: all ten pairs meet bounded PDF/DOCX/style checks; nine existing resumes are byte-identical to v33.
+✔ resume reuses exact completed results and rejects changed scope, evidence or collector (4.539748ms)
+✔ only one refresh owns the scanner; locks release explicitly (0.66658ms)
+✔ a failing task settles its active peers before releasing ownership (10.975898ms)
+✔ atomic per-result recovery retains orphaned completed work and rejects missing, corrupted and incompatible entries (1.52268ms)
+✔ actual scanner resumes retained discovery, refuses altered captures and leaves published scan untouched (933.007422ms)
+✔ career view separates frontline and uncertain scope without a fit/TEER claim (1.508049ms)
+✔ different requisitions remain possible reposts and never imply unsubmitted (1.444705ms)
+✔ API availability cannot clear independent deadline, requirement, term or occupation holds (0.637178ms)
+✔ public structured capture extraction drops application/session fields and rejects inaccessible or incomplete captures (1.543651ms)
+✔ published review is exactly derived from the current saved scan and hash-bound manual evidence (2304.083175ms)
+✔ changed retained evidence prevents publishing a derived review (3.460501ms)
+✔ startup refuses the separate sales checkout and bounded search preserves exact IDs (249.308956ms)
+✔ completed fresh scan passes; stale formats, metadata and incomplete runs fail (315.596389ms)
+✔ proven ATS aliases compare equally without dropping decisions, evidence or requisitions (1.917171ms)
+{"savedScopePilot":{"review":17,"verify":21,"excluded":557,"records":1001}}
+✔ current prepared career option remains a final review, not eligibility or submission (1.470313ms)
+✔ stale, missing, future and unresolved evidence require verification without inventing closure (0.422501ms)
+✔ holds and selected stretches remain held regardless of documents or recent sources (0.181337ms)
+✔ out-of-scope income, archived and handled records never enter application queue (0.270368ms)
+✔ deadline parsing is strict and urgent dates take precedence without guessed dates (12.460632ms)
+✔ duplicates route to verification and missing documents do not become prepared (0.228406ms)
+✔ follow-ups need explicit due dates and preserve terminal outcomes (0.290397ms)
+✔ closing a previously submitted vacancy does not turn it back into a new application (0.321864ms)
+✔ handoffs preserve exact IDs, gaps and source limits without browser personal notes (0.586744ms)
+✔ real saved scope preserves WSP holds, historical data and browser storage keys (201.331029ms)
+✔ manual and FreeHire adapters preserve hostile text as data and reject unsafe sources (15.281021ms)
+✔ local command validates the real held cohort and rejects metadata-only PDF results (350.464432ms)
+✔ feedback checks exact source hash and writes a new unaccepted version (117.022166ms)
+✔ actual preparation page exports, imports exact results, rejects stale updates and restores complete backups without changing outcomes (31.0433ms)
+✔ exact request round trip changes only the selected preparation record (11.482473ms)
+✔ malformed imports, wrong requisition, stale revisions and changed bases fail closed (2.652011ms)
+✔ AI results cannot clear holds, select submitted files or overwrite historical versions (3.288858ms)
+✔ evidence gates, form counts, unsafe source links and excluded claims are enforced (4.577945ms)
+✔ review receipts require exact versions and every actual page, independently reviewed (0.936648ms)
+✔ backup imports retain records and refuse conflicting revisions or outcomes (0.820127ms)
+✔ gaps count distinct requisitions and distinguish learning from experience and evidence (9.186896ms)
+✔ progress uses recorded submissions and preserves unknown outcomes and missing dates (0.855107ms)
+✔ progress groups duplicate requisitions, retains contradictory outcomes and keeps their sources (0.242797ms)
+✔ actual page renders safely, exports its selected queue, refreshes across tabs and fails closed on corrupt storage (19.226296ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2662.925019
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+OK
+{"status":"passed","baselineVersion":34,"unchangedOriginalFiles":4877,"allowedNavigationChanges":2,"allowedSavedScanChanges":2,"allowedDiscoveryUIChanges":1,"savedScanVerification":{"runDirectory":"authoring/career-ops/runs/2026-10-17T17-00-11-919Z","checkedAt":"2026-10-17T17:14:58.717Z","outputHash":"a1114e66fac207b55caeaa57a5b79d9f9822ef360068f2ad0d44f5893a801a10"},"existingDataAndDocumentsUnchanged":true,"browserHistory":"Not accessible from this source check; storage keys and browser behavior are covered by regression tests."}
+
+> daniel-career-workbench@1.0.1 test:quality
+> node authoring/workbench/quality-audit.cjs --out work/qa/quality.json && node authoring/workbench/benchmark.mjs --recovery-audit-only --out work/qa/recovery.json
+
+{
+  "out": "/workspace/daniel-career-workbench/work/qa/quality.json",
+  "cases": 41,
+  "checks": 615,
+  "passed": 615,
+  "failed": 0,
+  "byCriterion": {
+    "identity": {
+      "passed": 41,
+      "total": 41
+    },
+    "vacancy_url": {
+      "passed": 41,
+      "total": 41
+    },
+    "requirements": {
+      "passed": 41,
+      "total": 41
+    },
+    "duties": {
+      "passed": 41,
+      "total": 41
+    },
+    "candidate_summary": {
+      "passed": 41,
+      "total": 41
+    },
+    "gap": {
+      "passed": 41,
+      "total": 41
+    },
+    "location": {
+      "passed": 41,
+      "total": 41
+    },
+    "employment": {
+      "passed": 41,
+      "total": 41
+    },
+    "mode": {
+      "passed": 41,
+      "total": 41
+    },
+    "cec_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "form_limit": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_status": {
+      "passed": 41,
+      "total": 41
+    },
+    "hold": {
+      "passed": 41,
+      "total": 41
+    },
+    "source_date": {
+      "passed": 41,
+      "total": 41
+    },
+    "documents": {
+      "passed": 41,
+      "total": 41
+    }
+  }
+}
+{
+  "out": "/workspace/daniel-career-workbench/work/qa/recovery.json",
+  "summary": [],
+  "recoveryAudit": [
+    {
+      "arm": "v35",
+      "datesRetained": true,
+      "tamperRejected": false,
+      "detail": null
+    },
+    {
+      "arm": "v36",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "    if(saved){if(!saved.sha256||hash({rows:saved.rows,overrides:saved.overrides})!==saved.sha256)throw Error('Retained availability hash changed; reconcile this run.');Object.assign(overrides,saved.overrides);return saved.rows;}"
+    },
+    {
+      "arm": "candidate",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "        if(!['boards','checks'].includes(row.kind)||typeof row.key!=='string'||row.binding!==binding||hash(row.value)!==row.sha256||name!==hash(row.kind+':'+row.key)+'.json')throw Error('Retained availability hash changed or incompatible checkpoint result.');"
+    }
+  ],
+  "semanticParity": {
+    "passed": true,
+    "comparisons": 0,
+    "records": []
+  }
+}
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.167s
+
+OK

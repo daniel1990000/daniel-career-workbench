@@ -1,3 +1,15 @@
+17 October workflow refinement release: owner-private v39 is published.
+Runtime source: 407f99fb168143f8d378aaae2d3b7b4d598f99ea. Current publication
+receipt: ops/workflow-refinements-20261017/RELEASE.json; ops/releases/latest.json
+supersedes prior publication pointers below. Both source remotes carry the same
+runtime plus receipt-only notes. No additional deployment is needed for these
+notes. The completed 17 October scan and all application records/downloads stay
+unchanged. /career-ops.html now defaults to career-review triage and shows separate
+reviewed evidence holds and identity relationships. Use npm run startup, bounded
+npm run records and npm run review:refresh; maintain the continuing improvement
+log. Existing factual/application/NOC holds stay unresolved. The immediate
+improvement pass is complete; resume current job discovery when requested.
+
 17 October improvement pass: Daniel requested immediate implementation. Read
 ops/workflow-refinements-20261017/REPORT.txt and the continuing log for completed
 changes. Start with `npm run startup`; use the career view and separate reviewed

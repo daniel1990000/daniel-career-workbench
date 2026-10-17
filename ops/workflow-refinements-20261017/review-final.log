@@ -1,0 +1,20 @@
+
+> daniel-career-workbench@1.0.1 test:review
+> node --test authoring/career-ops/review.test.mjs
+
+✔ career view separates frontline and uncertain scope without a fit/TEER claim (1.700882ms)
+✔ different requisitions remain possible reposts and never imply unsubmitted (1.496641ms)
+✔ API availability cannot clear independent deadline, requirement, term or occupation holds (0.696645ms)
+✔ public structured capture extraction drops application/session fields and rejects inaccessible or incomplete captures (1.67887ms)
+✔ published review is exactly derived from the current saved scan and hash-bound manual evidence (2373.817753ms)
+✔ changed retained evidence prevents publishing a derived review (3.573047ms)
+✔ startup refuses the separate sales checkout and bounded search preserves exact IDs (279.160709ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2772.50306
+PASS: career/broad/unknown/excluded views, independent evidence holds, aliases, all result tabs, stale-data fallback, filtering and escaping.

@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-10-17T20:39:52.606909+00:00",
+  "sourceCommit": "407f99fb168143f8d378aaae2d3b7b4d598f99ea",
+  "method": "Authenticated owner HTTP byte comparison; no browser or storage inspection",
+  "checks": [
+    {
+      "path": "career-ops.html",
+      "status": 200,
+      "bytes": 4657,
+      "sha256": "4f664bea4b1024110bacef7c8e247891410eba82b4ebae8809b3f7470349a144",
+      "matchesLocal": true
+    },
+    {
+      "path": "career-ops.js",
+      "status": 200,
+      "bytes": 11100,
+      "sha256": "842d977f6ad957381b6249476e025f8e558cc5f4e69eeb1a2b51a6138e2cd4bf",
+      "matchesLocal": true
+    },
+    {
+      "path": "career-review-data.js",
+      "status": 200,
+      "bytes": 247600,
+      "sha256": "0e6009e29e8f48583dcc83aed5a9114e8e7b5b43e22f3a76fb1666dfa0c184ea",
+      "matchesLocal": true
+    },
+    {
+      "path": "workflow-improvements.txt",
+      "status": 200,
+      "bytes": 15771,
+      "sha256": "620d440b00cefbbf1a8680fcb336c0185ff88ce16091f640bb36cd1eedfe1a80",
+      "matchesLocal": true
+    },
+    {
+      "path": "data.js",
+      "status": 200,
+      "bytes": 5208129,
+      "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0",
+      "matchesLocal": true
+    },
+    {
+      "path": "tracking.js",
+      "status": 200,
+      "bytes": 6780,
+      "sha256": "7bab08f41459a194c6afffa575ba21f6d5577739bf642588cdc7c1c6d985dce6",
+      "matchesLocal": true
+    },
+    {
+      "path": "career-ops-report.json",
+      "status": 200,
+      "bytes": 965545,
+      "sha256": "797076729523bef438297b8bcbd233155eb1c7bf87b8a687e02735e594ed3884",
+      "matchesLocal": true
+    },
+    {
+      "path": "prepare.html",
+      "status": 200,
+      "bytes": 7362,
+      "sha256": "07dc92cff0efba69fc586ac6271d84f9a0f36c99dbcb406ab8be22c30d9136af",
+      "matchesLocal": true
+    }
+  ],
+  "passed": true
+}
