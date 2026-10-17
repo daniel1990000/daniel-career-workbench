@@ -1,3 +1,7 @@
+# Released owner-private v37
+
+Open /prepare.html for the connected preparation workflow. Exact deployed source: 2b21e5225e68d271b4b70ca802aa407370c8ff1d. Read ops/ai-job-search-integration/RELEASE.json and REPORT.md. Both source remotes carry that runtime plus a following receipt-only commit. All three current-advert cohort cases remain held. No application or employer message was sent. Actual browser rendering and a complete manual-effort envelope remain unverified.
+
 # Connected preparation update
 
 See ops/ai-job-search-integration/REPORT.md and authoring/workbench/README-preparation.md. Current release receipts remain in ops/releases/latest.json; a tested source commit or local package is not a deployment. The three-case cohort maps current official adverts but all cases remain held. Resolve their stated requirements, contract/authorization/NOC questions and repeat-application checks before drafting. Do not mark those cases submitted. Use a request exported by the current browser for a returning result.

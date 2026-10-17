@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T13:19:35.028161+00:00",
+  "state": "published_owner_private_github_mirrored",
+  "publishedVersion": 37,
+  "deployedSourceCommit": "2b21e5225e68d271b4b70ca802aa407370c8ff1d",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "workspaceUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+  "github": "https://github.com/daniel1990000/daniel-career-workbench",
+  "sourceSynchronization": "Exact tested runtime commit pushed to both main branches before saving/deployment; release receipts follow as a documentation-only commit.",
+  "deploymentReceipt": "ops/ai-job-search-integration/DEPLOYMENT.json",
+  "packageReceipt": "ops/ai-job-search-integration/PACKAGE.json",
+  "ownerReadback": "ops/ai-job-search-integration/OWNER-READBACK.json",
+  "accessReceipt": "ops/ai-job-search-integration/ACCESS.json",
+  "validationReceipt": "ops/ai-job-search-integration/VALIDATION.json",
+  "checks": {
+    "npmTest": "passed on final runtime source",
+    "nodeTestRunner": {
+      "tests": 30,
+      "failed": 0,
+      "skipped": 0
+    },
+    "handoffFieldChecks": 615,
+    "semanticScannerComparisons": 40,
+    "semanticParity": true,
+    "candidateRecoveryIntegrity": true,
+    "historicalPublishedFilesUnchanged": 4880,
+    "preexistingAllowedNavigationChanges": 2,
+    "newApplicationPDFs": 0,
+    "acceptedApplicationArtifacts": 0,
+    "submissions": 0,
+    "employerMessages": 0,
+    "authenticatedOwnerFilesMatch": 6,
+    "unauthenticatedAccessStatus": 401,
+    "browserRendering": "unverified; no supported browser tooling"
+  },
+  "cohort": {
+    "cases": 3,
+    "held": 3,
+    "requirementsMapped": 24,
+    "browserHistory": "unknown",
+    "fullManualEffortEnvelope": "not measured; no overall preparation-speed claim"
+  },
+  "automation": [],
+  "ownerOnly": true,
+  "aiJobSearchCommit": "407dc34a2c4951e4ea3b047eaccdf2e4081a139a",
+  "nativeStoredArchive": {
+    "format": "tar (native normalized storage)",
+    "sha256": "456c2549d4bd3f5c7648493910fc0d06d99d8a454dd2b5c906460a8002a624ed",
+    "bytes": 267079680,
+    "fileCount": 4892,
+    "sedimentFileId": "file_000000001dfc81f59771c5838d683ce8"
+  },
+  "limits": [
+    "Actual browser rendering and keyboard/mobile usability unverified.",
+    "No accepted-artifact timing or complete manual preparation effort measurement.",
+    "Specific supported STAR events still need evidence or user confirmation.",
+    "FreeHire not active; usefulness not established; LinkedIn automation not adopted.",
+    "Unknown provider usage, tokens and costs remain unknown."
+  ]
+}

@@ -1,71 +1,29 @@
 {
   "schema": 1,
-  "preparedAt": "2026-10-17T10:02:32.808814+00:00",
+  "preparedAt": "2026-10-17T13:19:35.028161+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "baselineSiteVersion": 34,
-  "baselineSource": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
-  "upstreamReviewedVersion": 30,
-  "github": {
-    "repository": "daniel1990000/daniel-career-workbench",
-    "url": "https://github.com/daniel1990000/daniel-career-workbench",
-    "state": "private_mirror_verified",
-    "privateVerified": true,
-    "initialVerifiedCommit": "5bdeefbf4be3f54490decc17c3eb76488b0c9a23",
-    "verification": "ops/releases/github-sync.json",
-    "localCheckout": "/workspace/daniel-career-workbench"
-  },
-  "checks": {
-    "existingCareerRegressions": "passed",
-    "newNodeTests": 16,
-    "newPythonArtifactTest": "passed, including invalid-receipt cases",
-    "documentChecks": "all ten October 17 pairs passed",
-    "originalPublishedFilesUnchanged": 4880,
-    "allowedNavigationChanges": 2,
-    "simulatedDOM": "passed",
-    "browserRendering": "unverified: no supported browser tool is available",
-    "liveScannerResume": "Actual scanner tested with retained availability fixtures; no live source requests.",
-    "authenticatedOwnerReadback": "passed: 13 deployed files match exact bytes; request without owner token returned 403",
-    "privateAudienceReadback": "passed: owner is the only allowed user; no automations",
-    "handoffFieldChecks": 615,
-    "recoveryIntegrity": "Passed: altered completed result rejected; original observation dates preserved."
-  },
-  "pilot": {
-    "asOf": "2026-10-17",
-    "source": "retained saved career scope; browser records unavailable to source command",
-    "review": 17,
-    "verify": 22,
-    "newJobsFound": 0,
-    "applicationsSubmitted": 0,
-    "providerCostSavings": null
-  },
-  "releasedAt": "2026-10-17T12:28:42.931914+00:00",
-  "publishedVersion": 36,
-  "deployedSourceCommit": "d5170ea3fca64870065ea93e69955360b446c4f1",
+  "publishedVersion": 37,
+  "deployedSourceCommit": "2b21e5225e68d271b4b70ca802aa407370c8ff1d",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
-  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench",
-  "deploymentReceipt": "ops/benchmark-20261017/DEPLOYMENT.json",
-  "ownerReadback": "ops/benchmark-20261017/LIVE-READBACK.json",
+  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
+  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
   "ownerOnly": true,
   "automations": [],
-  "archive": {
-    "sha256": "7e783c64a87be09b75eab093cd5cdf53980733f2230dfae2a21dd4f31c6ba951",
-    "compressedBytes": 238620488,
-    "expandedTarBytes": 267520000,
-    "exactCommittedFilesVerified": 4887,
-    "archiveRetainedLocally": "/workspace/shared/career-speed-quality-release.tar.gz",
-    "includedInGit": false
+  "github": {
+    "repository": "daniel1990000/daniel-career-workbench",
+    "privateVerified": true,
+    "runtimeCommit": "2b21e5225e68d271b4b70ca802aa407370c8ff1d"
   },
-  "sourceSynchronization": {
-    "nativeSiteSource": "pushed and read back",
-    "github": "Private mirror uploaded; source commit and complete file tree verified against local and native source.",
-    "documentationFollowup": "Release receipt is a subsequent documentation-only commit; dist matches deployedSourceCommit."
-  },
+  "releaseReceipt": "ops/ai-job-search-integration/RELEASE.json",
+  "deploymentReceipt": "ops/ai-job-search-integration/DEPLOYMENT.json",
+  "ownerReadback": "ops/ai-job-search-integration/OWNER-READBACK.json",
+  "validationReceipt": "ops/ai-job-search-integration/VALIDATION.json",
+  "integrationReport": "ops/ai-job-search-integration/REPORT.md",
+  "sourceSynchronization": "Exact tested runtime commit pushed to both main branches before saving/deployment; release receipts follow as a documentation-only commit.",
   "previousRelease": {
-    "publishedVersion": 35,
-    "deployedSourceCommit": "f00a70148472fc07c38dcb5c63732ddc0cddbbed",
-    "deploymentReceipt": "ops/releases/deployment.json",
-    "ownerReadback": "ops/releases/live-readback.json"
-  },
-  "speedQualityReport": "ops/benchmark-20261017/REPORT.md"
+    "publishedVersion": 36,
+    "deployedSourceCommit": "d5170ea3fca64870065ea93e69955360b446c4f1",
+    "releaseReceipt": "ops/benchmark-20261017/RELEASE.json"
+  }
 }

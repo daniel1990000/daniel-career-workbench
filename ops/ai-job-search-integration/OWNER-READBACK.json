@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-10-17T13:18:16.337974+00:00",
+  "authenticatedOwnerReadback": true,
+  "files": [
+    {
+      "path": "prepare.html",
+      "status": 200,
+      "sha256": "07dc92cff0efba69fc586ac6271d84f9a0f36c99dbcb406ab8be22c30d9136af",
+      "bytes": 7362
+    },
+    {
+      "path": "preparation-core.js",
+      "status": 200,
+      "sha256": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+      "bytes": 21328
+    },
+    {
+      "path": "preparation-ui.js",
+      "status": 200,
+      "sha256": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3",
+      "bytes": 18077
+    },
+    {
+      "path": "workbench.html",
+      "status": 200,
+      "sha256": "d3bca6ae706d916a86c4a2cc4283dafce4f7cbb716302a0b054965833d35f8eb",
+      "bytes": 5498
+    },
+    {
+      "path": "workbench-core.js",
+      "status": 200,
+      "sha256": "67b59786e1c28fe4cc750fdf86d73d96528e0b355df74b87d116771231d76c3c",
+      "bytes": 8621
+    },
+    {
+      "path": "batch_2026-10-16/O16-001/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "c15d0618552414a810a71e26cf6175b0fe6325da7f5917b78dca10e8db4111cd",
+      "bytes": 50279
+    }
+  ],
+  "browserRecords": "Not accessible by HTTP readback; not modified by this release.",
+  "rendering": "Not verified; supported browser tooling unavailable.",
+  "unauthenticatedReadback": {
+    "path": "/prepare.html",
+    "status": 401,
+    "accessDenied": true
+  }
+}
