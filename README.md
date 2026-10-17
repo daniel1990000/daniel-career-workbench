@@ -1,3 +1,8 @@
+Next chat objective: complete one extensive real application preparation pilot.
+Read ops/handover/HANDOVER.txt; ops/handover/NEXT-CHAT-PROMPT.txt is ready to paste.
+The v41 software work is released. The real accepted-package/full-effort pilot is
+still held; begin timing before setup and use current vacancy/candidate evidence.
+
 Owner-private v41 is published and owner-verified. Runtime source a70bff3b094f5631a5b0f963930b287b0134bf08.
 Current release: ops/workflow-stages-20261017/RELEASE.json. Receipt-only closeout changes no dist bytes.
 

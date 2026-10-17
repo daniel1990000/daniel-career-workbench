@@ -1,3 +1,9 @@
+Latest next-chat instruction: extensive REAL application preparation pilot.
+Read ops/handover/HANDOVER.txt and NEXT.md before resuming. Start complete session
+timing before setup/recovery; use the released workflow rather than restarting
+an audit/benchmark. Preserve holds and distinguish accepted delivery from actual
+submission. Preparation is authorized; employer actions still need instruction.
+
 Three-stage operating controls: read ops/workflow-stages-20261017/REPORT.txt.
 Private operating events use the optional operations map in the existing
 preparation store. Preserve it in complete backups; keep contacts and receipt

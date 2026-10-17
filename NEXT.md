@@ -1,84 +1,63 @@
-Owner-private v41 is published and owner-verified. Runtime source a70bff3b094f5631a5b0f963930b287b0134bf08.
-Current release: ops/workflow-stages-20261017/RELEASE.json. Receipt-only closeout changes no dist bytes.
+NEXT CHAT: EXTENSIVE REAL APPLICATION PREPARATION PILOT
 
-Three-stage implementation follow-up: read
-ops/workflow-stages-20261017/REPORT.txt and RELEASE.json for publication state.
-The source-bound Outlook confirmation establishes basic use only. WCH has a
-current public-advert/guest-form assessment with twelve criteria and unresolved
-questionnaire, degree/evidence, history/contact/permit/NOC gates. Its retained
-assessment can be imported explicitly; existing browser revisions are preserved.
-New operating records use the existing preparation backup. No application,
-employer message, accepted new PDF, schedule or provider resulted.
+Daniel asked for a handover and said the next chat will do the real application
+pilot extensively. Start with ops/handover/HANDOVER.txt. Paste-ready instructions:
+ops/handover/NEXT-CHAT-PROMPT.txt. These replace the older discovery-first objective.
 
-Owner-private v40 is published. Tested runtime b359c9ea75c5c03313f5ea01c313d29d530069b0.
-See ops/workflow-optimization-20261017/RELEASE.json and ops/releases/latest.json.
-Today/Prepare cold local loads measured about 5.35x/4.77x baseline-to-candidate
-ratios under fixed emulation; these are not total preparation-time savings.
+Start the next session's complete effort ledger BEFORE setup, source recovery or
+collection. Use existing released software; focus on a real vacancy, actual
+candidate originals, final employer questions/documents, independent factual and
+every-page PDF review and usable delivery. Reuse unchanged technical QA; do not
+repeat scanner timing or restart a redesign. Record material friction in the
+continuing improvement log while doing the application work.
 
-17 October authorized workflow/performance implementation: read
-ops/workflow-optimization-20261017/REPORT.txt, VALIDATION.json and RELEASE.json
-for the current tested/published state. The compact daily index, shared holds,
-reviewed-lead promotion, evidence reuse, due/filtered exports, task/timing controls
-and bounded rendering are implemented. Existing browser keys and historical
-downloads remain intact. WCH 823 is a tracked held lead, not a newly cleared
-vacancy. Real application/PDF, source/form and candidate facts remain unresolved
-where stated. No application, employer message or automation was started.
+First reassess Women's College Hospital Research Assistant II - WIHV, requisition
+823 / posting 3826, UID f6a232c2ec20cfdc8eda. Retained evidence and twelve mapped
+criteria: authoring/preparation-pilot-20261017/. It remains HELD. Last public advert
+check was 17 October 22:11 UTC; recorded expiry is 24 October 03:59 UTC (23 October
+11:59 p.m. Toronto). Recheck current availability/deadline. Only the public guest
+Candidate Info step was inspected; later Questionnaire/upload limits/parser output
+remain unverified. Reassess genuine related-degree/evidence gates; do not turn
+preferred assets or "as applicable" language into invented mandatory credentials.
+If blocked, keep the hold and choose a better current role.
 
-17 October whole-workflow audit and /plan: read
-ops/workflow-audit-20261017/PLAN.txt and VALIDATION.json, plus IMP-014..022 in
-ops/improvements/WORKFLOW-IMPROVEMENTS.txt. Proposed fixes are not implemented.
-Local Chromium checks now cover selected desktop/mobile and browser round trips;
-they found due-task export omission, display defects and preparation integration
-gaps. Product runtime, scan and actual browser records are unchanged. The audit
-made no new job search, PDF, submission, message, automation or deployment.
+Use the exact current browser request and complete backup when supplied. Ask once
+for useful exports while continuing independent source checks. CLI history stays
+unknown; do not repeat the earlier broad application-history question or infer
+never applied. Preserve browser revisions, operations, actual outcomes and files.
 
-17 October workflow refinement release: owner-private v39 is published.
-Runtime source: 407f99fb168143f8d378aaae2d3b7b4d598f99ea. Current publication
-receipt: ops/workflow-refinements-20261017/RELEASE.json; ops/releases/latest.json
-supersedes prior publication pointers below. Both source remotes carry the same
-runtime plus receipt-only notes. No additional deployment is needed for these
-notes. The completed 17 October scan and all application records/downloads stay
-unchanged. /career-ops.html now defaults to career-review triage and shows separate
-reviewed evidence holds and identity relationships. Use npm run startup, bounded
-npm run records and npm run review:refresh; maintain the continuing improvement
-log. Existing factual/application/NOC holds stay unresolved. The immediate
-improvement pass is complete; resume current job discovery when requested.
+Basic Outlook email/calendar and scheduling/invitation use is user-confirmed in
+authoring/candidate-evidence/outlook-confirmation-20261017.json. Advanced Office,
+Word/Access and agency coordination are not established. Read current preferences
+and complete v15 before drafting. Preserve employment exclusions, allowed facts,
+month-only February 2028 permit expiry and unresolved printed conditions/contact/
+language/NOC facts. Ask only missing facts material to this actual application.
 
-17 October improvement pass: Daniel requested immediate implementation. Read
-ops/workflow-refinements-20261017/REPORT.txt and the continuing log for completed
-changes. Start with `npm run startup`; use the career view and separate reviewed
-holds. No new search/application/source-access resolution is implied.
+Owner-private v41 is published and owner-verified.
+Runtime: a70bff3b094f5631a5b0f963930b287b0134bf08.
+Pre-handover source: 277de893c65da67728d3d5f179d58e134dbbd822; use actual current HEAD.
+Release/validation: ops/workflow-stages-20261017/{RELEASE.json,REPORT.txt,VALIDATION.json}.
+Publication pointer: ops/releases/latest.json.
+Private repository: https://github.com/daniel1990000/daniel-career-workbench
+Site: https://daniel-career-search-september-2026.ds69999.chatgpt.site
+Prepare: /prepare.html | Today: /workbench.html
 
-# Next chat: find current jobs
+64 Node tests, Python/preservation and 630/630 retained-field checks passed. Both
+isolated Chromium workflows passed; 15 owner-authenticated deployed files matched
+the runtime commit. No accepted new PDF, complete later questionnaire, actual
+user browser inspection, submission or employer message is claimed. Complete
+prior-session effort/provider cost is unknown. The next pilot must establish its
+own evidence; software tests do not establish application quality or hiring fit.
 
-Maintain [the continuing improvement log](ops/improvements/WORKFLOW-IMPROVEMENTS.txt)
-during authorized work. Daniel requested ongoing notes on workflow/process
-updates and refinements. Keep discovery as the main task; record engineering
-ideas with evidence; implement safe scoped changes when explicitly requested.
+Native normalized archive: 268,144,640 bytes / 4,906 files; 290,816 bytes headroom
+under 256 MiB. Check additions before publication, including PDFs/DOCX/ZIPs. Keep
+historical URLs and package guards; design compatible private delivery if needed.
+Do not delete downloads or weaken checks to force completion.
 
-17 October discovery follow-up: read authoring/search_october17_live/SHORTLIST.txt
-and review.json before repeating discovery. WCH Research Assistant II - WIHV,
-requisition 823 (Dayforce posting 3826), is an apparently new closer-fit lead.
-Dentsu Buying Coordinator R1132954 is apparently new but conditional on Outlook
-and specific coordination evidence; the focused Outlook question is unanswered
-unless later session evidence records an answer. Klick Media Planning REF2197X
-is already O06-013. WildBrain Digital Asset REF489Q is held: its duties do not
-settle specialized records management versus data entry (TEER 2 versus 4), and
-linkage to DS26-038 remains unresolved. Browser submission history stays unknown.
-Preserve WSP/Dentsu holds and review the newly retained source/form limits.
+This handover changes documentation only. No deployment is needed. Source-only
+handover commits should be synchronized to origin and sites with no dist changes.
+Full prior handovers/NEXT.md remain in Git at 277de893c65da67728d3d5f179d58e134dbbd822.
 
-Daniel's current work is job discovery, with a continuing workflow improvement log. Start with [the current handover](ops/handover/HANDOVER.txt). [NEXT-CHAT-PROMPT.txt](ops/handover/NEXT-CHAT-PROMPT.txt) is ready to paste into the new chat. The latest completed discovery and publication receipts are under ops/job-discovery-20261017/.
-
-Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions. Search for credible full-time employee career roles in Toronto/GTA, then Ontario-eligible Canada remote. Keep qualifications, advertised employee terms and NOC/CEC questions separate. The career-only scope supersedes historical income-search instructions. No fresh job quota was set here.
-
-Daniel does not know current browser submission statuses and supplied no export. Keep history unknown, continue discovery and retain the repeat-application check. Source history cannot establish that a role is unsubmitted. Do not ask the same broad history question before starting. Preserve the existing UID/requisition identities, application outcomes, documents and holds.
-
-The two Dentsu cohort roles remain conditional; WSP Environmental Planner 96713 remains held on its four-year Ontario assessment requirement. Both selected WSP stretches stay visible. Their checks and exact sources are in the handover. Find additional current roles instead of treating the saved queue as a fresh search. Read full employer adverts and report source/form limitations before recommending jobs.
-
-The workflow integration was released as owner-private v37. Current job-review/scan release: owner-private v38. Exact deployed runtime: `34cf7bd6d974214d13dea6d3132896ffecf2f771`. The preparation workspace is `/prepare.html`; Today is `/workbench.html`. Read ops/releases/latest.json and ops/job-discovery-20261017/RELEASE.json for current publication facts. The v37 integration receipts remain in ops/ai-job-search-integration/. Later receipt and handover commits change no dist bytes. Fetch and reconcile both source remotes before edits; keep the same tested source on GitHub and native Sites. No additional deployment is needed for these receipt-only handover notes.
-
-Current session checkout: `/workspace/daniel-career-workbench`; locate the current source in a new environment. The independent private repository is https://github.com/daniel1990000/daniel-career-workbench. `origin` is GitHub and `sites` is native source. The sales Workbench is a separate project.
-
-Use authoring/career-ops/README.md for discovery and recovery. Its older income-search sections are historical. FreeHire is not active; LinkedIn automation was not adopted. Keep public-source restrictions, original capture dates and uncertainty. Opening the static dashboard runs no search or model task.
-
-Use authoring/workbench/README-preparation.md if document work is requested. Preserve the v15 template; new/revised PDFs require independent factual and every-page visual review. Do not submit, send employer messages or enable automation without explicit instructions. Actual browser rendering and complete manual preparation effort remain unverified/unmeasured. The 40-comparison scanner replay is already complete; no repeat benchmark or software redesign is requested.
+The next chat is authorized for preparation. Actual submission, employer/referral
+messages, account creation, paid providers and schedules need specific instruction.
+Keep the final package, its remaining-check list and the effort ledger truthful.
