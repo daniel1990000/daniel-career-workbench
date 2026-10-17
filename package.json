@@ -1,4 +1,15 @@
 {
+  "name": "daniel-career-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs",
+    "handoff": "node authoring/workbench/handoff.mjs",
+    "upstream:check": "node authoring/workbench/upstream-check.mjs",
+    "check:preservation": "node authoring/workbench/verify-preservation.mjs",
+    "scan": "node --import ./authoring/career-ops/proxy-runtime.mjs authoring/career-ops/refresh.mjs",
+    "preview": "python -m http.server 5173 --bind 127.0.0.1 --directory dist"
+  },
   "devDependencies": {
     "js-yaml": "^4.1.0",
     "undici": "^7.30.1"

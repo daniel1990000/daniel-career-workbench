@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#102e36">
+  <title>Today | Daniel’s Career Workbench</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="workbench.css">
+  <script defer src="data.js"></script><script defer src="availability-data.js"></script>
+  <script defer src="search-october06-data.js"></script><script defer src="search-october06-overlay.js"></script>
+  <script defer src="search-october10-data.js"></script><script defer src="search-october10-overlay.js"></script>
+  <script defer src="search-october13-data.js"></script><script defer src="search-october13-overlay.js"></script>
+  <script defer src="search-october16-data.js"></script><script defer src="search-october16-overlay.js"></script>
+  <script defer src="career-scope-data.js"></script><script defer src="search-october17-data.js"></script><script defer src="search-october17-overlay.js"></script>
+  <script defer src="career-ops-data.js"></script><script defer src="career-ops-overlay.js"></script><script defer src="availability.js"></script>
+  <script defer src="tracking.js"></script><script defer src="pr-tracking.js"></script><script defer src="workbench-core.js"></script><script defer src="workbench.js"></script>
+</head>
+<body class="workbench-page">
+  <a class="skip" href="#workbench-main">Skip to next actions</a>
+  <header class="wb-header"><a class="brand" href="index.html"><span class="monogram">DS</span><span>Daniel Spurr<small>Career workbench</small></span></a><nav aria-label="Career navigation"><a href="index.html">All applications</a><a href="career-ops.html">Discovery &amp; checks</a><a href="direct-employer-search-october17.html">Employer coverage</a></nav></header>
+  <main id="workbench-main" class="wb-main">
+    <section class="wb-intro"><p class="eyebrow" id="wb-date"></p><h1>A useful next step.</h1><p class="lede">Start with the strongest career options already researched. Resolve a specific gap, review an application, or handle a recorded task.</p><div class="wb-actions"><button class="button primary" id="wb-export">Download next 5 for Codex</button><a class="button" href="index.html">Update application records</a></div><p class="wb-small">The handoff includes private preparation notes. Use it in your private career workspace.</p></section>
+    <p id="wb-error" class="wb-error" role="alert" hidden></p>
+    <div id="wb-stats" class="wb-stats" aria-label="Next action counts"></div>
+    <section class="wb-context" aria-label="Search scope"><strong>Career roles · Toronto/GTA and Ontario-eligible remote.</strong><p>Qualification, Canadian employee terms and NOC duties remain separate checks. A prepared pair still needs your final review and the employer’s current form.</p><p id="wb-scan"></p></section>
+    <div class="wb-tools"><label for="wb-search">Find a role</label><input id="wb-search" type="search" placeholder="Employer, title or saved gap"><span id="wb-count" aria-live="polite"></span></div>
+    <section aria-labelledby="wb-review-title"><div class="wb-section-title"><h2 id="wb-review-title">Review an application</h2><span>Existing career shortlist</span></div><p class="wb-small">Recent saved evidence and documents are available. Check the essential requirements and current application route before submitting.</p><div id="wb-review" class="wb-list"></div></section>
+    <section aria-labelledby="wb-verify-title"><div class="wb-section-title"><h2 id="wb-verify-title">Resolve one thing first</h2><span>Holds stay visible</span></div><p class="wb-small">Your selected WSP stretches appear here with their gaps. A saved check older than seven days prompts a refresh; it does not close the vacancy.</p><div id="wb-verify" class="wb-list"></div></section>
+    <section aria-labelledby="wb-followup-title"><div class="wb-section-title"><h2 id="wb-followup-title">Recorded tasks due</h2><span>From your application history</span></div><p class="wb-small">Only explicit saved due dates create tasks. Review the latest employer response and contact instructions before following up.</p><div id="wb-followup" class="wb-list"></div></section>
+    <details class="wb-details"><summary>How this queue works</summary><p>It uses the existing career scope, saved vacancy checks and this browser’s application records. Deadlines within three days come first, followed by the existing career rank. Holds, stale evidence and duplicate warnings route to a check. Earlier and out-of-scope research stays in the application archive.</p><p>Opening this page performs no job search. Application records are stored in your browser; export a backup from All applications to transfer them. Codex downloads contain the saved source details, requirements, gaps and evidence rules. They do not contain your browser’s personal application notes.</p><p>Career Workbench has its own releases. Workbench v30’s evidence, scope, recovery and PDF-review rules have been adapted for this project. Future upstream changes are reviewed and tested individually.</p></details>
+    <footer class="wb-footer"><a href="index.html">Open applications and backup controls</a><span>Private career workspace</span></footer>
+  </main>
+</body></html>

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "preparedAt": "2026-10-17T10:02:32.808814+00:00",
+  "state": "tested_ready_for_private_publication",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "baselineSiteVersion": 34,
+  "baselineSource": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
+  "upstreamReviewedVersion": 30,
+  "github": {
+    "repository": "daniel1990000/daniel-career-workbench",
+    "state": "creation_blocked_by_installed_integration",
+    "error": "Resource not accessible by integration (createRepository)",
+    "localCheckout": "/workspace/daniel-career-workbench"
+  },
+  "checks": {
+    "existingCareerRegressions": "passed",
+    "newNodeTests": 15,
+    "newPythonArtifactTest": "passed, including invalid-receipt cases",
+    "documentChecks": "all ten October 17 pairs passed",
+    "originalPublishedFilesUnchanged": 4880,
+    "allowedNavigationChanges": 2,
+    "simulatedDOM": "passed",
+    "browserRendering": "unverified: no supported browser tool is available",
+    "liveScannerResume": "not exercised; actual offline discovery resume passed"
+  },
+  "pilot": {
+    "asOf": "2026-10-17",
+    "source": "retained saved career scope; browser records unavailable to source command",
+    "review": 17,
+    "verify": 22,
+    "newJobsFound": 0,
+    "applicationsSubmitted": 0,
+    "providerCostSavings": null
+  }
+}

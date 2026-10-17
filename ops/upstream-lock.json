@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "repository": "daniel1990000/daniel-workbench",
+  "reviewedVersion": 30,
+  "reviewedMergeCommit": "b42aefca5754f24af14c17f571c97edad2565d37",
+  "nativeSourceCommit": "cc3c2763e040d85ee1ef187ddbaac45898c66947",
+  "releaseReceipt": "ops/final-refinement-20261017/RELEASE.json",
+  "reviewedAt": "2026-10-17",
+  "strategy": "Independent career releases; selectively adapt upstream changes. Never merge the sales application tree into this project.",
+  "adaptations": [
+    {"lesson":"Exact source and scope binding","implementation":["dist/workbench-core.js","authoring/workbench/handoff.mjs"],"status":"adapted","limits":"Browser handoffs contain dated saved summaries; CLI also includes source-file SHA-256. Original evidence still requires inspection."},
+    {"lesson":"Reuse completed work with unchanged dependencies","implementation":["authoring/career-ops/checkpoint.mjs","authoring/career-ops/refresh.mjs"],"status":"adapted","limits":"Manual scanner only. Interrupted read-only requests may repeat on explicit resume. No scheduled worker."},
+    {"lesson":"Independent factual and every-page PDF review","implementation":["AGENTS.md","dist/workbench-core.js","authoring/workbench/verify-artifact.py"],"status":"adapted","limits":"Validator checks file bindings and coverage receipts; it cannot prove a reviewer actually inspected a page. Existing historical documents are preserved, not recertified."},
+    {"lesson":"Deterministic checks before bounded model work","implementation":["dist/workbench-core.js","authoring/career-ops/refresh.mjs"],"status":"adapted","limits":"No model API, automatic model routing or proven cost reduction is introduced."},
+    {"lesson":"Measure the full work envelope","implementation":["dist/workbench-core.js","authoring/workbench/handoff.mjs","authoring/career-ops/refresh.mjs"],"status":"adapted","limits":"No overall speed, token or dollar savings have been established."}
+  ],
+  "notCarriedOver": ["Sales offers, pricing, prospects, contacts, outreach state and production controls", "Sales database and worker runtime", "Model-routing callbacks and sales-specific coordinator contracts"],
+  "sharedPackage": "Deferred until identical reusable code exists in both projects and has tested consumers. Current adaptations have different data and runtime contracts."
+}

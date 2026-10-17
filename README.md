@@ -1,11 +1,40 @@
-# Daniel Spurr career dashboard
+# Daniel Career Workbench
 
-Private static dashboard for the September 12, 2026 search batch. Scope: Toronto, Markham and Ontario-eligible remote career roles.
+Private career dashboard based on the existing Career Search v34, with selected research and preparation lessons adapted from Daniel Workbench v30. Current scope: career-only, Toronto/GTA and Ontario-eligible remote. Qualifications, duties, employee terms and CEC/NOC questions remain separate checks.
 
-The data contains 71 new leads, 61 prepared resume/letter pairs, 10 specific holds, 239 merged historical role groups and 108 additional screening decisions. Each new lead links to its advert and documents. The previous application to Waste to Resource Ontario remains a historical submitted record.
+Live Site: https://daniel-career-search-september-2026.ds69999.chatgpt.site
 
-Serve `dist` as static files. There is no build step or external runtime dependency. User-entered application records stay in the browser, keyed to stable vacancy identities, with JSON backup export/import. CSV export preserves the current filtered view. Import retains newer local records and validates accepted fields.
+Start at `/workbench.html` for the daily queue. It groups existing career options into application review, specific checks and explicitly recorded tasks due. User-selected WSP stretches stay visible with their holds. It reads the same browser records as the original dashboard. All historical application identities, downloads and storage keys are preserved.
 
-Validation: JavaScript syntax; isolated DOM-harness checks of rendering, search, location and priority filters, details, record save and cohort arithmetic; 122 document links; unique vacancy identities; allowed locations; PDF page counts, text bounds and extraction; visual inspection of representative PDFs. No browser QA was requested or performed.
+The dashboard is static, with no build step or runtime provider. `dist/` is the published application. `authoring/` contains private preparation tools, retained research and checks. Application updates stay in your browser; export/import a backup from All applications to move them between devices. Browser records are separate from source and Site publication.
 
-Source snapshots are dated. A prepared packet is not a submission. Most final employer screening forms require login and remain unverified. Keep all private preparation notes out of employer uploads.
+## Work in Codex
+
+```sh
+npm ci --ignore-scripts
+npm test
+npm run upstream:check
+npm run handoff -- --out /tmp/career-handoff.json
+```
+
+Open this repository in Codex and read `NEXT.md` and `AGENTS.md`. The handoff command makes a compact packet from current saved source files, including source-file SHA-256 values. CLI packets cannot access browser application records and say so. For a queue reflecting your application history, download a handoff from Today. Neither method submits applications, connects a model API or starts an unattended worker.
+
+Use `npm run preview` to serve the static app on your own machine. A remote workspace's localhost is not a public preview URL. Regression suites use a simulated DOM; actual browser rendering is a separate check.
+
+## Discovery and recovery
+
+The existing scanner covers configured public employer sources, normalizes vacancy identities and separates discovery from full-ad review. It now checkpoints completed boards and availability tasks, binds resume to the exact inputs, and groups equivalent ATS URLs before checking them.
+
+```sh
+CAREER_OPS_TRUST_PROXY_EGRESS=1 npm run scan
+# After interruption, inspect the lock owner, then resume with identical flags:
+CAREER_OPS_TRUST_PROXY_EGRESS=1 npm run scan -- --resume authoring/career-ops/runs/EXACT_RUN_DIRECTORY
+```
+
+Retain the same `--scan-cache`, `--board-config` and `--discovery-only` options on resume. An interrupted read-only request without a stored result can repeat on explicit resume; a persisted result retains its original observation date. Changed inputs need a new run. A stale `.refresh.lock` requires confirming the recorded process is no longer running before removing it. Errors stay uncertain. Only completed runs update the published scan. See `authoring/career-ops/README.md` for source limitations.
+
+## Releases and upstream updates
+
+Career releases are independent. `ops/upstream-lock.json` records Workbench v30 and each adapted lesson. `npm run upstream:check` detects newer release metadata without modifying code. Follow `ops/UPDATES.md` to review, port and test applicable changes. Shared packages are deferred until identical code justifies one.
+
+`ops/career-baseline.json` records all 4,882 original published files. `npm run check:preservation` checks them against an explicit navigation-change allowlist. Historical documents are unchanged, not recertified. New PDFs require independent factual and every-page visual review. No fresh vacancy search or application submission is claimed for this release.

@@ -2,6 +2,11 @@ node_modules/
 *.tar
 *.tar.gz
 *.log
+.refresh.lock/
+work/
+.env
+.env.*
+!.env.example
 .DS_Store
 
 __pycache__/

@@ -1,5 +1,41 @@
 # Career dashboard authoring rules
 
+This is the independent Career Workbench repository, based on Career Search v34.
+Start with README.md, NEXT.md and ops/upstream-lock.json. Check newer Workbench
+releases with `npm run upstream:check`; follow ops/UPDATES.md. Port applicable
+fixes selectively. Never merge the sales app tree or import its candidate defaults.
+The native Site and private GitHub repository should carry the same source commit.
+Verify current native source before publication and reconcile newer edits first.
+
+Run `npm test` for career changes. Existing historical source commits are used by
+preservation tests; retain native Git history when mirroring the repository.
+The live dashboard is static. Saved scans are dated snapshots. Browser application
+records remain in the existing storage keys; a checkout cannot read those records.
+Use the Today page's handoff for a queue that includes browser application status.
+CLI handoffs explicitly lack that browser history and must not imply no prior
+submission. Do not submit applications or contact employers without instructions.
+
+Workbench v30 lessons: keep code responsible for exact IDs, hashes, deadlines,
+deduplication, scope binding and serialization. Use bounded language work only
+from retained facts. Missing evidence requires a check or a hold. Stronger models
+cannot supply missing facts. Reuse unchanged source evidence with dates and hashes;
+never silently replace contradictions with summaries. Read truncated inputs in
+bounded portions and reconcile uncertain writes through readback before retrying.
+
+Every new or revised application requires independent factual review and visual
+inspection of every actual generated PDF page. Record author, independent reviewer,
+receipt ID, vacancy UID, original candidate/vacancy evidence references, exact PDF
+SHA-256, actual page count and pdfPagesInspected=[1..N], with passed factual/visual
+statuses. `python authoring/workbench/verify-artifact.py PDF RECEIPT.json` checks
+bindings and coverage, not the truth of an inspection claim. Rendering is not review.
+Preserve historical documents; this release does not retroactively certify them.
+Keep the existing v15 template and evidence rules authoritative.
+
+Measure complete session effort including source checks, waiting, retries and
+corrections. Local timings, packet bytes and model names do not establish token,
+dollar or overall speed savings. Unknown usage/cost remains unknown. No provider,
+automatic routing, unattended search or schedule is implied by this repository.
+
 Read authoring/current_preferences.md and authoring/Daniel_Spurr_Project_Instructions_v15.md before preparing or editing applications. The full v15 rules supersede v14 and all historical generators.
 
 Exclude all prior retail, fast-food, bar, hospitality, cinema and casual service employment from resumes, cover letters and candidate-fit evidence. This includes KFC, Tesco, Cineplex, XOYO, Wetherspoons, Superdrug, Tim Hortons, Wendy's and admissions/ticketing work. Never anonymously reuse excluded work as customer-service experience, stock handling, payments or shift work. Actual freelance client communication belongs with the business website projects.
