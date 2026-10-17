@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "at": "2026-10-17T22:28:48.725839+00:00",
+  "state": "published_owner_private_verified",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 41,
+  "versionId": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_11f7b2beccc08191af527a1632446a3c",
+  "deploymentId": "appgdep_6ad3f654d8008191bda1414aa05da0bd",
+  "deployedSourceCommit": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+  "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+  "guideUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-stages.txt",
+  "sourceRemotes": {
+    "originMainAtPublication": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+    "sitesMainAtPublication": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+    "sameExactSource": true,
+    "forcePushed": false
+  },
+  "privateAccess": {
+    "ownerOnly": true,
+    "externalVisitors": 0,
+    "automations": [],
+    "verifiedAfterPublication": true
+  },
+  "localPackage": {
+    "commit": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+    "archive": "/tmp/career-stages-release.tar.gz",
+    "sha256": "e1f8104cd57eba3ee48d95d41b90bbff268f6ca3ecb855ccb7de5c3a2b85979d",
+    "files": 4906,
+    "fileBytes": 262601253,
+    "expandedTarBytes": 266813440,
+    "compressedBytes": 238282949,
+    "limitBytes": 268435456,
+    "expandedHeadroomBytes": 1622016,
+    "allGitBlobsVerified": true
+  },
+  "nativeArchive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000006fa481f581023e7b8129768c",
+    "content_hash": "sha256:9ad35902934b7c48a6a76b323dfd05861bfb0adf08cc599e9ef4740f7b0a8c5c",
+    "size_bytes": 268144640,
+    "file_count": 4906,
+    "limitBytes": 268435456,
+    "headroomBytes": 290816
+  },
+  "verification": {
+    "npmTest": "64/64 Node tests plus Python, preservation and 630/630 quality checks passed",
+    "independentReview": "INDEPENDENT-REVIEW.json",
+    "browser": "BROWSER.json; prior and new isolated browser workflows passed with no page-script errors",
+    "performance": "PERFORMANCE.json; final isolated cold/warm run and all six budgets passed; no total-time or provider saving claim",
+    "authenticatedOwnerReadback": {
+      "receipt": "OWNER-READBACK.json",
+      "matchedFiles": 15,
+      "allMatch": true
+    }
+  },
+  "actualApplicationPilot": {
+    "uid": "f6a232c2ec20cfdc8eda",
+    "requisition": "823",
+    "state": "held",
+    "assessment": "authoring/preparation-pilot-20261017/record.json",
+    "newPDFs": 0,
+    "acceptedPackage": false,
+    "form": "Public guest Candidate Info inspected without personal data or upload. Later Questionnaire and actual parser/output limits unverified.",
+    "remaining": "Degree interpretation, material examples, final form, browser history/contact, permit/NOC checks and independent exact-PDF factual/every-page visual review."
+  },
+  "candidateConfirmation": "Original Outlook question and answer retained; basic use only, advanced Office criteria remain partially supported.",
+  "noApplicationsOrEmployerMessages": true,
+  "actualUserBrowserHistory": "unknown; never read or changed by source/deployment work",
+  "receiptOnlyCloseout": "Later source receipt/instruction commits do not change deployed dist bytes."
+}

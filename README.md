@@ -1,3 +1,6 @@
+Owner-private v41 is published and owner-verified. Runtime source a70bff3b094f5631a5b0f963930b287b0134bf08.
+Current release: ops/workflow-stages-20261017/RELEASE.json. Receipt-only closeout changes no dist bytes.
+
 Current three-stage implementation: see ops/workflow-stages-20261017/REPORT.txt
 and its release/validation receipts. Prepare now includes source-yield review,
 material-fact dependency controls, actual-event records and written-offer checks.

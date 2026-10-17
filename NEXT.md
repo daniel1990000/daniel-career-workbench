@@ -1,3 +1,6 @@
+Owner-private v41 is published and owner-verified. Runtime source a70bff3b094f5631a5b0f963930b287b0134bf08.
+Current release: ops/workflow-stages-20261017/RELEASE.json. Receipt-only closeout changes no dist bytes.
+
 Three-stage implementation follow-up: read
 ops/workflow-stages-20261017/REPORT.txt and RELEASE.json for publication state.
 The source-bound Outlook confirmation establishes basic use only. WCH has a

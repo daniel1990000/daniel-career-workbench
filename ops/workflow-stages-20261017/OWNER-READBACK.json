@@ -1,0 +1,184 @@
+{
+  "at": "2026-10-17T22:28:07.959574+00:00",
+  "commit": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+  "origin": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "authenticatedOwnerHTTP": true,
+  "allFilesMatch": true,
+  "files": [
+    {
+      "path": "workbench.html",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench",
+      "httpStatus": 200,
+      "bytes": 5331,
+      "sha256": "0eb6c48da7283ecf95e44e1789b411e5ad98327d7e529148ce5b0debe28b16e1",
+      "expectedSha256": "0eb6c48da7283ecf95e44e1789b411e5ad98327d7e529148ce5b0debe28b16e1",
+      "matches": true,
+      "redirects": [
+        {
+          "status": 307,
+          "from": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
+          "to": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench"
+        }
+      ]
+    },
+    {
+      "path": "prepare.html",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare",
+      "httpStatus": 200,
+      "bytes": 16963,
+      "sha256": "beef534d558928f05fb988ade7865d805bf6e42a16863c855a1e2ce8ff6c0738",
+      "expectedSha256": "beef534d558928f05fb988ade7865d805bf6e42a16863c855a1e2ce8ff6c0738",
+      "matches": true,
+      "redirects": [
+        {
+          "status": 307,
+          "from": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+          "to": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare"
+        }
+      ]
+    },
+    {
+      "path": "career-ops.html",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops",
+      "httpStatus": 200,
+      "bytes": 4778,
+      "sha256": "19b2abd4c3e56f00724389a8a2a377028b96a10a274f6babe4a5f802218de6a4",
+      "expectedSha256": "19b2abd4c3e56f00724389a8a2a377028b96a10a274f6babe4a5f802218de6a4",
+      "matches": true,
+      "redirects": [
+        {
+          "status": 307,
+          "from": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops.html",
+          "to": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops"
+        }
+      ]
+    },
+    {
+      "path": "index.html",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/",
+      "httpStatus": 200,
+      "bytes": 17970,
+      "sha256": "fb73943c65fc6002ccf3728e0cf2c8563ab0f1775ee5130425934406c3315adb",
+      "expectedSha256": "fb73943c65fc6002ccf3728e0cf2c8563ab0f1775ee5130425934406c3315adb",
+      "matches": true,
+      "redirects": [
+        {
+          "status": 307,
+          "from": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/index.html",
+          "to": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/"
+        }
+      ]
+    },
+    {
+      "path": "preparation-core.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/preparation-core.js",
+      "httpStatus": 200,
+      "bytes": 22949,
+      "sha256": "823ca0fda202d7dc51df25f8581d90bf8838d6a4c6398d2b5cdaab6f437b8cd1",
+      "expectedSha256": "823ca0fda202d7dc51df25f8581d90bf8838d6a4c6398d2b5cdaab6f437b8cd1",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "career-loop-core.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-loop-core.js",
+      "httpStatus": 200,
+      "bytes": 13921,
+      "sha256": "79256bd46d17b141fffe3be3cd8397e279b347ffae70f4c4db29a8d4a0f53cf1",
+      "expectedSha256": "79256bd46d17b141fffe3be3cd8397e279b347ffae70f4c4db29a8d4a0f53cf1",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "preparation-loop-ui.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/preparation-loop-ui.js",
+      "httpStatus": 200,
+      "bytes": 14709,
+      "sha256": "c9c4c197466f0eb3fbbd6f1b42fed26caf2b191b687bc0c29999bb9e8ed32f99",
+      "expectedSha256": "c9c4c197466f0eb3fbbd6f1b42fed26caf2b191b687bc0c29999bb9e8ed32f99",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workbench.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.js",
+      "httpStatus": 200,
+      "bytes": 6884,
+      "sha256": "13b7a9f0bb93b0826cde879c586fa8cf32cd487a7c31fee34ceeac7d14cbaa1f",
+      "expectedSha256": "13b7a9f0bb93b0826cde879c586fa8cf32cd487a7c31fee34ceeac7d14cbaa1f",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workbench-core.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench-core.js",
+      "httpStatus": 200,
+      "bytes": 9801,
+      "sha256": "2bbcc1ffe3b922944e0e4026e94f0fceabeb3264317f1aaac4603320a9145bca",
+      "expectedSha256": "2bbcc1ffe3b922944e0e4026e94f0fceabeb3264317f1aaac4603320a9145bca",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "readiness-core.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/readiness-core.js",
+      "httpStatus": 200,
+      "bytes": 3787,
+      "sha256": "4246860b73a4003488c178857f34e9005068c28c803e8a0d1d194361a586397b",
+      "expectedSha256": "4246860b73a4003488c178857f34e9005068c28c803e8a0d1d194361a586397b",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workbench-data.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench-data.js",
+      "httpStatus": 200,
+      "bytes": 673240,
+      "sha256": "af31bfe1a997a09cbcdf76b0933d93ba13a72571f45b407a9453e41fd9bf3f6a",
+      "expectedSha256": "af31bfe1a997a09cbcdf76b0933d93ba13a72571f45b407a9453e41fd9bf3f6a",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workflow-data.js",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-data.js",
+      "httpStatus": 200,
+      "bytes": 11374,
+      "sha256": "4287cf5b32239f8803c76e7d2c1198f3589a4248499be3cbcd560a84544c9bb9",
+      "expectedSha256": "4287cf5b32239f8803c76e7d2c1198f3589a4248499be3cbcd560a84544c9bb9",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "source-yield.json",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/source-yield.json",
+      "httpStatus": 200,
+      "bytes": 39894,
+      "sha256": "5f2d63a1933ff6a07918fed5c279bc33f306e8a3ca6b0e3f010b6a2873c5d42d",
+      "expectedSha256": "5f2d63a1933ff6a07918fed5c279bc33f306e8a3ca6b0e3f010b6a2873c5d42d",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workflow-stages.txt",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-stages.txt",
+      "httpStatus": 200,
+      "bytes": 11616,
+      "sha256": "14785d788e7e70421aa57edb4f2ed83ce9e3ecb1e22f0aec6c49f906ff717b7f",
+      "expectedSha256": "14785d788e7e70421aa57edb4f2ed83ce9e3ecb1e22f0aec6c49f906ff717b7f",
+      "matches": true,
+      "redirects": []
+    },
+    {
+      "path": "workflow-improvements.txt",
+      "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-improvements.txt",
+      "httpStatus": 200,
+      "bytes": 32220,
+      "sha256": "05c67743eb124ad84304ae803feaeab16f4e581f1d09fbe6c6feaa453581c0c9",
+      "expectedSha256": "05c67743eb124ad84304ae803feaeab16f4e581f1d09fbe6c6feaa453581c0c9",
+      "matches": true,
+      "redirects": []
+    }
+  ],
+  "limits": "Exact deployed static bytes only. Does not read actual user browser localStorage or certify employer forms/PDFs."
+}
