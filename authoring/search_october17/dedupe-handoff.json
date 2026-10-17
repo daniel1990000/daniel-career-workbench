@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-10-17 UTC",
+  "documents_prepared": 2,
+  "documents_paused": "Parent requested no further documents until next approved shortlist.",
+  "items": [
+    {
+      "employer": "Toronto Hydro",
+      "id": "606654317",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "dedupe": "new",
+      "documents": "batch01"
+    },
+    {
+      "employer": "Intact",
+      "id": "R156044",
+      "title": "Communications and Marketing Advisor I",
+      "dedupe": "new exact ID/title/URL; separate older Executive Communications role retained",
+      "related_uid": "577501188941b7a7c36c",
+      "documents": "batch01"
+    },
+    {
+      "employer": "Princess Margaret Cancer Foundation / UHN",
+      "id": "744000154688959 / REF13309F",
+      "title": "Junior Coordinator, Mass Marketing",
+      "dedupe": "existing duplicate dashboard records",
+      "existing_ids": [
+        "O10-016",
+        "O16-006"
+      ],
+      "existing_uids": [
+        "c9be4830ebdf85da0135",
+        "d5936f0275bebd9a6550"
+      ],
+      "action": "Preserve statuses; revalidate and reconcile references; do not count new. No new pair."
+    },
+    {
+      "employer": "Canada Life",
+      "id": "6926",
+      "title": "Marketing Coordinator - 12 Month Contract",
+      "dedupe": "potential repost of exact-title/pay/requirements completed record",
+      "existing_id": "DS26-024",
+      "existing_uid": "f1e7cfc256d03e826095",
+      "existing_linkedin_id": "4460601621",
+      "action": "Preserve Completed (user reported) status. Verify identity/application before recommending another submission. No new pair."
+    },
+    {
+      "employer": "BMO",
+      "id": "R260028627",
+      "title": "Blue Rewards - Marketing Specialist, Partner Marketing",
+      "dedupe": "exact existing screened record",
+      "action": "Preserve Not promoted; two-year related experience remains unconfirmed. No new pair."
+    },
+    {
+      "employer": "Sun Life",
+      "id": "JR00128671",
+      "title": "Strategy Consultant - Market Research",
+      "dedupe": "exact existing screened record in two URLs",
+      "action": "Preserve Not promoted; 3\u20135-year/equivalence and strategy-report/PowerPoint gaps. No new pair."
+    },
+    {
+      "employer": "Toronto Public Library",
+      "id": "J0926-0484",
+      "title": "Digital Design Technician",
+      "dedupe": "new hold",
+      "action": "No pair; graphic/imaging/format/hardware experience not established. York Woods, evening/Saturday schedule, vulnerable-sector check. Closes October 19."
+    },
+    {
+      "employer": "CAMH",
+      "id": "1770",
+      "title": "CH&E Assistant, Patient & Family Education",
+      "dedupe": "new hold",
+      "action": "No pair; routine admin duties make career/TEER fit unclear. Six-month term."
+    },
+    {
+      "employer": "CAMH",
+      "id": "1838",
+      "title": "Communications Coordinator - Public Affairs",
+      "dedupe": "potential repost of older exact-title record",
+      "existing_url": "https://ca.indeed.com/viewjob?jk=1ce4734a035338ae",
+      "action": "Preserve prior Deprioritize decision unless evidence changes; 3\u20135-year corporate communications not established. No pair."
+    },
+    {
+      "employer": "Northland Power",
+      "id": "R-26123",
+      "title": "Digital & Social Media Specialist",
+      "dedupe": "not completed because fit gate fails first",
+      "action": "No pair; 3\u20135+ years corporate digital/social and advanced required skills not established. Keep source pay conflict visible."
+    }
+  ]
+}

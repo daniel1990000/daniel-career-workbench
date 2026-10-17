@@ -15,6 +15,12 @@
   const output=new Uint8Array(offset+length+22);let pos=0;for(const p of [...parts,...central,end]){output.set(p,pos);pos+=p.length;}return output;
  }
  async function pair(job,fetcher){
+  if(job.kind==='october17'){
+   const files=job.pair_files;
+   if(!Array.isArray(files)||files.length!==5||files.some(p=>typeof p!=='string'||!/^applications_2026-10-17\/[A-Za-z0-9_-]+\/[A-Za-z0-9_.-]+$/.test(p)))throw Error('Invalid application files.');
+   const entries=await Promise.all(files.map(async file=>{const response=await fetcher(file);if(!response.ok)throw Error('A document could not be downloaded. Open the separate files or try again.');return{name:file.split('/').pop(),data:new Uint8Array(await response.arrayBuffer())};}));
+   return zip(entries);
+  }
   const folder=job.client_pair_folder;if(!/^batch_2026-10-16\/O16-\d{3}$/.test(folder||''))throw Error('Invalid application folder.');
   const names=['Daniel_Spurr_resume.pdf','Daniel_Spurr_cover_letter.pdf','editable_content.json','cover_letter.txt','preparation_notes.txt'];
   const entries=await Promise.all(names.map(async name=>{const response=await fetcher(folder+'/'+name);if(!response.ok)throw Error('A document could not be downloaded. Open the separate files or try again.');return{name,data:new Uint8Array(await response.arrayBuffer())};}));
