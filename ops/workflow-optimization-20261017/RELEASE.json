@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "state": "published_owner_private",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 40,
+  "deployedSourceCommit": "b359c9ea75c5c03313f5ea01c313d29d530069b0",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
+  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+  "discoveryUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops.html",
+  "ownerOnly": true,
+  "automations": [],
+  "deploymentId": "appgdep_6ad3e77b18ec8191a01f1c0f2367518d",
+  "versionId": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_509139052a7c8191b131e830b28d8c2d",
+  "validationReceipt": "ops/workflow-optimization-20261017/VALIDATION.json",
+  "performanceReceipt": "ops/workflow-optimization-20261017/PERFORMANCE.json",
+  "packageReceipt": "ops/workflow-optimization-20261017/PACKAGE.json",
+  "deploymentReceipt": "ops/workflow-optimization-20261017/DEPLOYMENT.json",
+  "runtimeCommitOnBothSourceRemotes": true,
+  "nativeArchive": {
+    "bytes": 268021760,
+    "files": 4902,
+    "limitBytes": 268435456,
+    "headroomBytes": 413696,
+    "contentHash": "sha256:387d3b48da9df4991bde363cf469545d2a67f214ee3af8f1f13ec6fb494997fe"
+  },
+  "limits": [
+    "Cold local UI timings under fixed CPU/network emulation; not total job-search/preparation or hiring performance.",
+    "All historical data/downloads/keys retained; user browser records not inspected.",
+    "WCH tracked as held using retained evidence; no new application PDF, submission, employer message or automation.",
+    "Candidate/form/source/NOC questions and the actual independently reviewed application pilot remain evidence-dependent."
+  ],
+  "ownerReadback": "ops/workflow-optimization-20261017/OWNER-READBACK.json",
+  "ownerReadbackPassed": true,
+  "ownerReadbackFiles": 10,
+  "sourceSynchronization": "Runtime b359c9ea75c5c03313f5ea01c313d29d530069b0 was pushed to both remotes before private publication. A receipt/handover-only follow-up preserves every dist byte."
+}

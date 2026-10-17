@@ -1,3 +1,8 @@
+Owner-private v40 is published. Tested runtime b359c9ea75c5c03313f5ea01c313d29d530069b0.
+See ops/workflow-optimization-20261017/RELEASE.json and ops/releases/latest.json.
+Today/Prepare cold local loads measured about 5.35x/4.77x baseline-to-candidate
+ratios under fixed emulation; these are not total preparation-time savings.
+
 17 October authorized workflow/performance implementation: read
 ops/workflow-optimization-20261017/REPORT.txt, VALIDATION.json and RELEASE.json
 for the current tested/published state. The compact daily index, shared holds,

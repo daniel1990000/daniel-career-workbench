@@ -1,0 +1,93 @@
+{
+  "at": "2026-10-17T21:25:53.832057+00:00",
+  "commit": "b359c9ea75c5c03313f5ea01c313d29d530069b0",
+  "scope": "Authenticated owner HTTP byte readback only; no actual browser storage access. Only same-origin canonical redirects followed; cross-origin redirects refused.",
+  "passed": true,
+  "files": [
+    {
+      "file": "workbench.html",
+      "status": 200,
+      "sha256": "7d984bcf68ba1e084017db0dfa1813fb6bbf9ae8484ca9dc19646f96a3f105a0",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": [
+        {
+          "status": 307,
+          "path": "/workbench"
+        }
+      ]
+    },
+    {
+      "file": "prepare.html",
+      "status": 200,
+      "sha256": "213defffbc757b125491439b5ed43161d0931c1f1e96c9a4de8d4a402136eccc",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": [
+        {
+          "status": 307,
+          "path": "/prepare"
+        }
+      ]
+    },
+    {
+      "file": "workbench-data.js",
+      "status": 200,
+      "sha256": "d8bd5d0a6da186338e6258009a0abc891203920daa5dfc8ff71e0382b28f0838",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "workbench.js",
+      "status": 200,
+      "sha256": "84e022a1f40c3fc7d86edcd4e5b3716f4031e9fe19cf86c86322f61ad1c25b19",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "preparation-core.js",
+      "status": 200,
+      "sha256": "4af4b94bc699487a83e59062d4bf27e0b0fd36911efb0a23fd0bc5c0c1c0f26d",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "preparation-ui.js",
+      "status": 200,
+      "sha256": "91b63d3036514569da24dee21ec1b76a7bd752e301ba4735df297b040ad259c8",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "career-ops.html",
+      "status": 200,
+      "sha256": "19b2abd4c3e56f00724389a8a2a377028b96a10a274f6babe4a5f802218de6a4",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": [
+        {
+          "status": 307,
+          "path": "/career-ops"
+        }
+      ]
+    },
+    {
+      "file": "career-ops.js",
+      "status": 200,
+      "sha256": "7e70eef920310327da8016bb728c93e61f5f23799830b68d0d0eae92cabb1a56",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "workflow-improvements.txt",
+      "status": 200,
+      "sha256": "c3306d21d8b04a67708bf5eb141f9fd289d13feedae12252506f75c37b707175",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    },
+    {
+      "file": "reviewed-leads-data.js",
+      "status": 200,
+      "sha256": "45ca471d354ff0602797d839a122246783e5db55a3619fe9c1174972fa7357f5",
+      "matchesCommittedRuntime": true,
+      "sameOriginRedirects": []
+    }
+  ]
+}

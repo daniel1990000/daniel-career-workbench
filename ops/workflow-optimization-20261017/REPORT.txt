@@ -130,3 +130,14 @@ large additions need a compatible asset-delivery design before moving any file.
 The Sites helper is unavailable in this image, so native credential-based source
 reconciliation/push plus the repository's exact-commit archive guard are used.
 Private access is retained; RELEASE.json records source and deployment receipts.
+
+PUBLICATION COMPLETE
+
+Owner-private v40 is live at
+https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html
+Runtime/source: b359c9ea75c5c03313f5ea01c313d29d530069b0 on both remotes before
+publication. Native archive: 268,021,760 bytes, 4,902 files, 413,696 bytes
+headroom under 256 MiB. Ten owner-authenticated deployed files match the exact
+commit. Initial HTML checks returned canonical .html redirects; the retained
+follow-up follows same-origin canonical paths only and all ten hashes pass.
+Receipt-only closeout changes no deployed runtime or browser record.
