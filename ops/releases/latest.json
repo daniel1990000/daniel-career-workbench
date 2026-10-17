@@ -17,16 +17,18 @@
   },
   "checks": {
     "existingCareerRegressions": "passed",
-    "newNodeTests": 15,
+    "newNodeTests": 16,
     "newPythonArtifactTest": "passed, including invalid-receipt cases",
     "documentChecks": "all ten October 17 pairs passed",
     "originalPublishedFilesUnchanged": 4880,
     "allowedNavigationChanges": 2,
     "simulatedDOM": "passed",
     "browserRendering": "unverified: no supported browser tool is available",
-    "liveScannerResume": "not exercised; actual offline discovery resume passed",
-    "authenticatedOwnerReadback": "passed: 13 deployed files matched exact bytes; request without owner token returned 403",
-    "privateAudienceReadback": "passed: owner is the only allowed user; no automations"
+    "liveScannerResume": "Actual scanner tested with retained availability fixtures; no live source requests.",
+    "authenticatedOwnerReadback": "passed: 13 deployed files match exact bytes; request without owner token returned 403",
+    "privateAudienceReadback": "passed: owner is the only allowed user; no automations",
+    "handoffFieldChecks": 615,
+    "recoveryIntegrity": "Passed: altered completed result rejected; original observation dates preserved."
   },
   "pilot": {
     "asOf": "2026-10-17",
@@ -37,26 +39,33 @@
     "applicationsSubmitted": 0,
     "providerCostSavings": null
   },
-  "releasedAt": "2026-10-17T10:07:21.229926+00:00",
-  "publishedVersion": 35,
-  "deployedSourceCommit": "f00a70148472fc07c38dcb5c63732ddc0cddbbed",
+  "releasedAt": "2026-10-17T12:28:42.931914+00:00",
+  "publishedVersion": 36,
+  "deployedSourceCommit": "d5170ea3fca64870065ea93e69955360b446c4f1",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench",
-  "deploymentReceipt": "ops/releases/deployment.json",
-  "ownerReadback": "ops/releases/live-readback.json",
+  "deploymentReceipt": "ops/benchmark-20261017/DEPLOYMENT.json",
+  "ownerReadback": "ops/benchmark-20261017/LIVE-READBACK.json",
   "ownerOnly": true,
   "automations": [],
   "archive": {
-    "sha256": "343ed0e957bad8b5a196cdce33330e8e61b76c9ae40ca3536dbdac50f6b515f7",
-    "compressedBytes": 238620117,
+    "sha256": "7e783c64a87be09b75eab093cd5cdf53980733f2230dfae2a21dd4f31c6ba951",
+    "compressedBytes": 238620488,
     "expandedTarBytes": 267520000,
     "exactCommittedFilesVerified": 4887,
-    "archiveRetainedLocally": "/workspace/shared/career-workbench-release.tar.gz",
+    "archiveRetainedLocally": "/workspace/shared/career-speed-quality-release.tar.gz",
     "includedInGit": false
   },
   "sourceSynchronization": {
     "nativeSiteSource": "pushed and read back",
     "github": "Private mirror uploaded; source commit and complete file tree verified against local and native source.",
-    "documentationFollowup": "Release and GitHub setup receipts are documentation-only followups; dist tree remains unchanged from deployedSourceCommit."
-  }
+    "documentationFollowup": "Release receipt is a subsequent documentation-only commit; dist matches deployedSourceCommit."
+  },
+  "previousRelease": {
+    "publishedVersion": 35,
+    "deployedSourceCommit": "f00a70148472fc07c38dcb5c63732ddc0cddbbed",
+    "deploymentReceipt": "ops/releases/deployment.json",
+    "ownerReadback": "ops/releases/live-readback.json"
+  },
+  "speedQualityReport": "ops/benchmark-20261017/REPORT.md"
 }

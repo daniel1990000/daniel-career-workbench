@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-17T12:28:42.931914+00:00",
+  "state": "published_owner_private_verified",
+  "version": 36,
+  "sourceCommit": "d5170ea3fca64870065ea93e69955360b446c4f1",
+  "sourceTree": "36cb2ab0bd208ac0f6a007ec04e51540af4dbd4a",
+  "deployment": {
+    "id": "appgdep_6ad369bca370819192eb77972850a0d4",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_bd25bca0d504819183c56e152818a001",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-17T12:27:51.453219+00:00"
+  },
+  "report": "ops/benchmark-20261017/REPORT.md",
+  "results": "ops/benchmark-20261017/results.json",
+  "validation": "ops/benchmark-20261017/VALIDATION.json",
+  "readback": "ops/benchmark-20261017/LIVE-READBACK.json",
+  "summary": {
+    "continuousOverheadPercent": 16.9470657442931,
+    "interruptedElapsedReductionPercent": 8.33164617114478,
+    "completedChecksReductionPercent": 33.98876404494382,
+    "completedChecksRepeatedAfterInterruption": {
+      "original": 120,
+      "corrected": 0
+    },
+    "quality": {
+      "cases": 41,
+      "checks": 615,
+      "beforePassed": 408,
+      "afterPassed": 615
+    },
+    "parityComparisonsPassed": 30,
+    "overallLiveSpeedupEstablished": false,
+    "humanReviewSpeedup": null,
+    "providerTokens": null,
+    "providerCostSavings": null
+  },
+  "ownerOnly": true,
+  "automations": [],
+  "runtimeChange": "Compact handoffs retain practical fields; local scanner rejects altered saved availability rows/overrides. Historical data, documents and browser storage keys unchanged."
+}

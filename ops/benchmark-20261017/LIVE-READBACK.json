@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-10-17T12:28:15.966320+00:00",
+  "status": "passed",
+  "authenticatedFiles": [
+    {
+      "path": "workbench.html",
+      "status": 200,
+      "bytes": 5408,
+      "sha256": "734ecfe84b7273791cc882cb603f90314d6346f2c5397bebe85e64c7e704605a"
+    },
+    {
+      "path": "workbench.js",
+      "status": 200,
+      "bytes": 5087,
+      "sha256": "8e74915dfeec366c2db8189ce11107195d42d2721b8964d86f974f5851a7e952"
+    },
+    {
+      "path": "workbench-core.js",
+      "status": 200,
+      "bytes": 8067,
+      "sha256": "c15e1ad9b9044ae0dbb9da6b20f715d5a7fbd468888baab36af1b0b627ca657a"
+    },
+    {
+      "path": "workbench.css",
+      "status": 200,
+      "bytes": 3332,
+      "sha256": "4c6b79bab8b94030b599f4666a73574de2baa055a353b3f9e344cf9e9b191318"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 17724,
+      "sha256": "5a50365f00f13e4f6a685b5031e7d788fb9a362acf4401c57350632d2e671a59"
+    },
+    {
+      "path": "career-ops.html",
+      "status": 200,
+      "bytes": 4063,
+      "sha256": "20a8162a80d62296bf0ad1a7314c448da36a8b578f9da41c257e85532f64feeb"
+    },
+    {
+      "path": "tracking.js",
+      "status": 200,
+      "bytes": 6780,
+      "sha256": "7bab08f41459a194c6afffa575ba21f6d5577739bf642588cdc7c1c6d985dce6"
+    },
+    {
+      "path": "pr-tracking.js",
+      "status": 200,
+      "bytes": 4854,
+      "sha256": "d547e5843dc053e1d6cf82e7bea80461f839c24c1e3329e517b5448629cdc257"
+    },
+    {
+      "path": "data.js",
+      "status": 200,
+      "bytes": 5208129,
+      "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0"
+    },
+    {
+      "path": "career-scope-data.js",
+      "status": 200,
+      "bytes": 58181,
+      "sha256": "867481108cd8828b468723f9e246cf375a187e7f1dbc9ceec442eebab803d8cb"
+    },
+    {
+      "path": "search-october17-data.js",
+      "status": 200,
+      "bytes": 55924,
+      "sha256": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23"
+    },
+    {
+      "path": "career-ops-report.json",
+      "status": 200,
+      "bytes": 1013195,
+      "sha256": "f1622450e75f6178bfd0186e0fe9e932199edb0478d734f873235e633e7d368e"
+    },
+    {
+      "path": "applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_resume.pdf",
+      "status": 200,
+      "bytes": 77759,
+      "sha256": "52bab1b15ee7db3ce7d29ae7765739ff510887e9de318468bbe6ea458e936c17"
+    }
+  ],
+  "unauthenticated": {
+    "status": 403,
+    "servesApplication": false
+  },
+  "browserRendering": "unverified; authenticated HTTP readback and simulated DOM only",
+  "browserApplicationRecords": "not accessible from server readback"
+}
