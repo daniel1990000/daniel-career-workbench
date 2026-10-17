@@ -1,25 +1,17 @@
-# Released owner-private v37
+# Next chat: find current jobs
 
-Open /prepare.html for the connected preparation workflow. Exact deployed source: 2b21e5225e68d271b4b70ca802aa407370c8ff1d. Read ops/ai-job-search-integration/RELEASE.json and REPORT.md. Both source remotes carry that runtime plus a following receipt-only commit. All three current-advert cohort cases remain held. No application or employer message was sent. Actual browser rendering and a complete manual-effort envelope remain unverified.
+Daniel's latest request is a handover for a session focused on finding jobs. Start with [the current handover](ops/handover/HANDOVER.txt). [NEXT-CHAT-PROMPT.txt](ops/handover/NEXT-CHAT-PROMPT.txt) is ready to paste into the new chat. This handover starts no search and changes no runtime files.
 
-# Connected preparation update
+Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions. Search for credible full-time employee career roles in Toronto/GTA, then Ontario-eligible Canada remote. Keep qualifications, advertised employee terms and NOC/CEC questions separate. The career-only scope supersedes historical income-search instructions. No fresh job quota was set here.
 
-See ops/ai-job-search-integration/REPORT.md and authoring/workbench/README-preparation.md. Current release receipts remain in ops/releases/latest.json; a tested source commit or local package is not a deployment. The three-case cohort maps current official adverts but all cases remain held. Resolve their stated requirements, contract/authorization/NOC questions and repeat-application checks before drafting. Do not mark those cases submitted. Use a request exported by the current browser for a returning result.
+Daniel does not know current browser submission statuses and supplied no export. Keep history unknown, continue discovery and retain the repeat-application check. Source history cannot establish that a role is unsubmitted. Do not ask the same broad history question before starting. Preserve the existing UID/requisition identities, application outcomes, documents and holds.
 
-# Start here
+The two Dentsu cohort roles remain conditional; WSP Environmental Planner 96713 remains held on its four-year Ontario assessment requirement. Both selected WSP stretches stay visible. Their checks and exact sources are in the handover. Find additional current roles instead of treating the saved queue as a fresh search. Read full employer adverts and report source/form limitations before recommending jobs.
 
-Next-chat context: `ops/handover/HANDOVER.txt`. Copy/paste prompt: `ops/handover/NEXT-CHAT-PROMPT.txt`. These record the verified v36 state, measurement limits and next priorities.
+The workflow integration is released as owner-private v37. Exact deployed runtime: `2b21e5225e68d271b4b70ca802aa407370c8ff1d`. The preparation workspace is `/prepare.html`; Today is `/workbench.html`. Read ops/releases/latest.json and ops/ai-job-search-integration/RELEASE.json for publication facts. Later receipt and handover commits change no dist bytes. Fetch and reconcile both source remotes before edits; keep the same tested source on GitHub and native Sites. No new deployment is needed for this handover.
 
-Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions before preparing applications. Current scope is career-only; historical income searches remain archived. Keep the existing document template and exclusions. Preserve vacancy identities, downloads and browser storage keys.
+Current checkout: `/workspace/daniel-career-native`; locate the current source in a new environment. The independent private repository is https://github.com/daniel1990000/daniel-career-workbench. `origin` is GitHub and `sites` is native source. The sales Workbench is a separate project.
 
-This project starts from Career Search v34, native commit `97a7c18dfdd3b9a4b53af404de6d902f7d46b70d`. Workbench v30 is reviewed at merge commit `b42aefca5754f24af14c17f571c97edad2565d37`. See ops/upstream-lock.json and ops/UPDATES.md. Inspect ops/releases/latest.json for actual publication state, and source synchronization.
+Use authoring/career-ops/README.md for discovery and recovery. Its older income-search sections are historical. FreeHire is not active; LinkedIn automation was not adopted. Keep public-source restrictions, original capture dates and uncertainty. Opening the static dashboard runs no search or model task.
 
-Run `npm ci --ignore-scripts`, `npm test`, then `npm run upstream:check`. Use the published Today page to download a handoff reflecting browser records. `npm run handoff -- --out /tmp/career-handoff.json` works from source but cannot access browser history. Check for a prior submission before recommending a repeat.
-
-The first retained-data pilot produced 17 application-review items and 22 verification items on 17 October, before browser-specific statuses. These are saved-scope counts, not 39 new or fully eligible jobs. Both selected WSP stretches remain held. No fresh search, application submission or employer contact occurred in this release.
-
-Next useful substantive work: use a current browser handoff, check the top few employer adverts and essential requirements, resolve specific employment/NOC gaps, and prepare only supported changes. Use the existing scanner for an authorized fresh discovery/availability refresh; checkpointed runs can resume explicitly. Search excerpts do not establish qualification, and a prepared packet is not a submission.
-
-Private GitHub source: https://github.com/daniel1990000/daniel-career-workbench. The completed source and native history are mirrored there. `origin` points to GitHub; `sites` points to the existing native Site source. Fetch both before changes, reconcile any newer edits, and push the same tested source commit to both. Site publication remains a separate step. See ops/releases/github-sync.json for the initial mirror verification.
-
-Speed/quality comparison and fixes: ops/benchmark-20261017/REPORT.md. The controlled replay found checkpoint overhead on continuous scans and less repeated work after interruption. The corrected handoff preserves practical fields and checkpoint resume rejects altered availability results. Read the report limits before making speed or quality claims; no live-network, drafting-quality or hiring improvement is established.
+Use authoring/workbench/README-preparation.md if document work is requested. Preserve the v15 template; new/revised PDFs require independent factual and every-page visual review. Do not submit, send employer messages or enable automation without explicit instructions. Actual browser rendering and complete manual preparation effort remain unverified/unmeasured. The 40-comparison scanner replay is already complete; no repeat benchmark or software redesign is requested.

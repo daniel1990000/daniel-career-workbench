@@ -1,100 +1,99 @@
-RELEASED OWNER-PRIVATE v37
-Runtime 2b21e5225e68d271b4b70ca802aa407370c8ff1d; native publication and six exact authenticated readbacks passed. See ops/ai-job-search-integration/RELEASE.json. The source notes below retain prior context.
+CAREER SEARCH HANDOVER: FIND CURRENT JOBS
+Prepared 17 October 2026. Latest user instruction: make a handover for the next chat, with the focus on finding jobs. This handover starts no new search and changes no runtime files.
 
-CONNECTED PREPARATION UPDATE
-Read ops/ai-job-search-integration/REPORT.md, RELEASE.json when present, and authoring/workbench/README-preparation.md. The older v36 notes below remain historical. Preserve unknown application history and all three cohort holds. No new application PDF, submission or employer message was produced.
+NEXT SESSION OBJECTIVE
+Find current, distinct career vacancies Daniel could credibly pursue. Start useful discovery and employer-advert checks after reading the current scope. Spend the session on jobs and evidence checks. The v37 workflow integration is released; no further engineering project or benchmark is requested.
 
-CAREER WORKBENCH — NEXT CHAT HANDOVER
-Prepared 17 October 2026. This is the independent career project, not the sales app.
+Search Toronto first, then practical GTA locations, then Canada-remote positions that permit working from Ontario. Prioritize full-time Canadian employee career roles whose actual duties could support TEER 0-3. Keep NOC/CEC assessment separate from hiring fit and advertised employment terms. No vacancy guarantees CEC eligibility, an invitation or permanent residence. Do not turn an unresolved classification into a confirmed immigration claim.
 
-PURPOSE AND WORKSPACE
-Daniel wants to apply the useful research, evidence, recovery and preparation lessons from the website sales tool to his career dashboard, to find suitable jobs and prepare applications more efficiently. The separate private GitHub repository is complete. Current request was to save a next-chat handover; no further job search was started for that request.
+Relevant routes include environmental/climate/policy support, junior GIS or spatial work at Daniel's evidenced level, research/editorial roles, market research and business/marketing coordination. Read duties and requirements before choosing a route. Do not revive the historical retail/frontline/general-service income search; Daniel already has DataAnnotation for part-time income. No SDR/cold-calling roles. No new numeric vacancy target was set in this handover: do not import old targets of 20 or 100 as a fresh quota or pad a list to reach them.
 
-Private repository: https://github.com/daniel1990000/daniel-career-workbench
-Current checkout: /workspace/daniel-career-workbench (locate the checkout in a new environment).
-Main dashboard: https://daniel-career-search-september-2026.ds69999.chatgpt.site
-Today queue: https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench
-Site project ID: appgprj_6aa4df2a84fc819195baef27de76738c
-origin = private GitHub; sites = native Site source. Keep both on the same source commit. GitHub is source, not the live Site or browser application records.
+START HERE
+1. Locate or clone the independent private career repository, retaining its full history:
+   https://github.com/daniel1990000/daniel-career-workbench
+   Current working checkout: /workspace/daniel-career-native
+   /workspace/daniel-career-workbench is another checkout that may lag. Inspect remotes and HEAD before using either. The sales repository /workspace/daniel-workbench belongs to a different project.
+2. Read AGENTS.md, NEXT.md, authoring/current_preferences.md and the complete authoring/Daniel_Spurr_Project_Instructions_v15.md. Use ops/releases/latest.json for release facts. Read authoring/career-ops/README.md for current collector behavior, with the latest career-only preferences overriding its historical income-search sections.
+3. Fetch GitHub and native Site source and reconcile newer work before edits or publication. Preserve vacancy UIDs, requisitions, outcomes, storage keys, prior downloads and holds.
+4. Use the integrated Career Ops collector and targeted employer/ATS research. Reuse unchanged candidate evidence; recheck dated vacancy evidence as needed. Work in bounded batches and report source errors, pagination caps, unavailable adverts and incomplete coverage.
+5. Read each shortlisted full employer advert and inspect the final application route/questions where accessible. Record an inaccessible form as unverified. Compare employer/requisition and possible employer/title/location aliases against existing source records before calling a lead distinct.
+6. Return a short ranked list of the strongest current options, a separate conditional/held list and a useful explanation of the largest remaining gap. Continue discovery when the first batch contains few credible options. Report a shortfall instead of filling the list with unsuitable roles.
 
-VERIFIED RELEASE AND SOURCE
-Owner-private Site v36 is deployed. Only the owner is allowed; no automations are registered. Authenticated readback matched 13 tested files, including the changed handoff core, unchanged application data, tracking scripts and a sample PDF. A request without the owner token returned 403.
+APPLICATION HISTORY: DO NOT REPEAT THE SAME QUESTION
+Daniel answered "idk" when asked for current browser application statuses. No browser handoff or export was supplied. Keep prior submissions unknown. This does not stop public job discovery or qualification checks. A source-only record can establish that a posting is already known; it cannot establish that Daniel has never applied. Label apparent new discoveries as absent from known source history with browser submission history unknown. Retain the repeat-application check before recommending a repeat or preparing a submission. Use a browser export if Daniel later provides one; do not reconstruct it from Git or PDF dates.
 
-Deployed source: d5170ea3fca64870065ea93e69955360b446c4f1.
-Pre-handover source head: cb0a0f095b2b95f284c1a930d767968054ff3835, a documentation-only release-receipt followup. This handover is another documentation-only commit. Its actual hash is available from git log; do not assume the pre-handover hash is still HEAD.
-Baseline Career Search v34: 97a7c18dfdd3b9a4b53af404de6d902f7d46b70d.
-Reviewed sales Workbench v30 merge: b42aefca5754f24af14c17f571c97edad2565d37.
+The main application key is daniel-career-search-records-v1, legacy PR ticks use daniel-pr-routes-records-v1 and preparation uses daniel-career-preparation-v1. These stores live in the browser. Neither source checkout nor an authenticated HTTP readback can inspect their live contents. Preserve them. Prepared, submitted, vacancy closed and employer rejected are separate states.
 
-Read ops/releases/latest.json, ops/benchmark-20261017/RELEASE.json, DEPLOYMENT.json and LIVE-READBACK.json for actual receipts. Preserve historical receipts rather than rewriting them. Fetch both remotes and inspect current Site metadata before new changes; reconcile newer work instead of overwriting it. Verify privacy before pushing private source.
+CANDIDATE FACTS AND LIMITS
+- Formal qualifications: MSc Climate Change: Environment, Science & Policy, Merit; coursework completed in 2024 and award recorded January 2025. BA (Hons) Marketing Management, 2023, 2:1. Keep academic work distinct from professional experience.
+- Current DataAnnotation freelance work: March 2026 to present, AI response evaluation and text revision. Past Outlier work: November 2024 to September 2026, Tier 3 Earth Science Specialist / Senior Reviewer. Do not transfer the Outlier title/duties to DataAnnotation or invent staff management.
+- Relevant evidence includes academic SPSS survey analysis, stakeholder interviews/NVivo, academic GIS/remote sensing, paid AI review, real client website projects and independent research. Use the exact v15 context and limitations. Do not infer professional Python/SQL/Esri, unaided coding, corporate carbon accounting, regulatory delivery or management experience from projects or job titles.
+- Excel PivotTables and VLOOKUP are user-confirmed. General advanced Office and Outlook proficiency are not established. Daniel confirmed no GHG Protocol/SBTi/CDP carbon-accounting experience.
+- Permit expiry is February 2028, month only. Exact day, printed conditions and approved immigration language-test status/results remain unknown. His preference is to start qualifying employee work well before February 2027, with a buffer for hiring delays and gaps. Verify current official policy when assessing an immigration route.
+- Last established constraints include no full driving licence and beginner French. Do not assume later progress. Resolve a material change when relevant; do not repeat a broad personal questionnaire before searching.
+- Exclude all prior retail, fast-food, bar, hospitality, cinema and casual service employment from resumes, letters and candidate-fit evidence, including anonymous reuse. This exclusion governs Daniel's presented history; it does not prohibit suitable professional roles at a retailer or hospitality company.
+- Use Toronto, ON in application headers. The v15 source contains the established application contact details and an unresolved monitored-email question; address that when preparing a submission, not as a prerequisite to finding jobs.
 
-WHAT WAS BUILT
-- Today queue groups existing career options into application review, unresolved checks and explicitly recorded tasks due. It respects current scope, dates, holds and browser application statuses. It does not establish vacancy eligibility or submission.
-- Browser downloads provide compact Codex handoffs. The CLI handoff also records source-file SHA-256 values, but cannot access browser application records.
-- The existing integrated Career Ops scanner now consolidates canonical ATS identities and checkpoints completed board/availability work. Explicit resume requires unchanged configuration, source capture, dashboard inputs and collector code. Original observation dates survive reuse. Interrupted read-only requests without a saved result can repeat; unknown writes need readback before retrying.
-- v36 fixes handoff omissions: location, employment/contract terms, working arrangement, final-form/CEC caveats and source certainty are retained. Requirements, gaps and evidence summaries remain unchanged.
-- v36 rejects altered saved availability rows/overrides using their SHA-256 binding. This detects changed bytes; it is not independent authentication of a provider.
-- Existing candidate rules and document templates remain authoritative. Historical documents are preserved, not retroactively approved. No new jobs, application PDFs, submissions or employer messages were produced by these engineering releases.
+KNOWN ROLES: CHECK THEM, BUT SEARCH BEYOND THEM
+The 17 October operational cohort retained current official adverts and mapped 24 requirements across three roles. All three remain held. Source captures, requests, records and results are under authoring/preparation-cohort/; the case report is ops/ai-job-search-integration/cohort/cases.json.
 
-SPEED AND QUALITY RESULTS — DO NOT OVERSTATE
-Read ops/benchmark-20261017/REPORT.md and PROTOCOL.md first. Raw results, input/code hashes, each trial and earlier failures are retained in that directory.
+Dentsu Coordinator, Planning, R1131685
+UID 1258009d35e4143b03f4
+https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685
+Seven mapped requirements, three supported. Marketing education and confirmed Excel/PowerPoint are relevant. Check Outlook, cross-functional/media-planning evidence, attendance, employee/authorization/NOC questions and prior submission. The advert states permanent, full-time Toronto work; the final form remains unverified.
 
-Thirty final scanner-command comparisons: five runs per version/scenario. Same saved 77-board capture and availability outcomes. Every fixture response had an explicitly injected 25 ms delay. These are controlled retained-input replays, not measured live network latency or complete application-preparation sessions.
+Dentsu Creative Account Coordinator, R1130852
+UID 5b86c1d33fee0d6d82c2
+https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Account-Coordinator_R1130852-1
+Ten mapped requirements, two supported. Client projects and paid review may support an entry-level pitch. Office/Outlook and specific coordination examples need checking. Do not invent agency employment. Keep employee/NOC and history questions separate from fit.
 
-Original v34 versus corrected candidate medians:
-- Continuous: 2.296 s -> 2.685 s; 16.9% slower.
-- Interrupted invocation plus restart/resume: 3.356 s -> 3.076 s; 8.3% faster.
-- Original repeats 120 completed checks; candidate repeats none of those completed checks.
-- Completed fixture calls in interrupted scenario: 356 -> 235. Attempts including deliberate failures: 360 -> 239. One equivalent ATS URL is also consolidated.
+WSP Environmental Planner, 96713
+UID 6035f470f072f508ee51
+https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96713
+Seven mapped requirements, one supported. Four-plus years of Ontario environmental assessment/regulatory experience are not established. Retain this user-selected stretch and its hold; prioritize genuinely junior alternatives in new discovery.
 
-All 30 final comparisons preserved source boards, discovered leads, duplicate groups, per-vacancy decisions and prior evidence. The first literal comparator failed on array order and one equivalent Broadridge Workday URL alias; its failed results are retained. The correction compares by UID/canonical vacancy identity, and an adversarial test confirms different requisitions, decisions and reasons still fail. The complete timing round was repeated after correcting the comparator.
+WSP Intermediate Spatial Ecologist, 89839
+UID 65579382286521623cb7
+Also an existing user-selected stretch with experience/eligibility holds. Do not clear it because a referral may exist. Daniel knows someone who could refer him; their team, office and referral status remain unknown. No contact is authorized by that fact.
 
-Handoff audit: 41 retained roles, 615 field-preservation checks. Before: 408 passed, 207 missing-field failures. After: 615 passed. This is not 615 independently verified claims or a hiring-quality score. The actual scanner accepted an altered completed result before the fix and rejects it after; valid reuse preserves original timestamps.
+The older queue count of 17 review items and 22 verification items describes saved scope before browser-specific statuses. It is not 39 fresh or eligible jobs. Recheck source dates, closures and requirements. Existing documents are not evidence that a vacancy is suitable or unsubmitted.
 
-Full npm test passed: existing career regressions, 16 Node tests, PDF artifact rejection tests, the 615 field checks, and actual retained-fixture recovery tests. 4,880 original published files are byte-identical; only two original navigation files changed since the v34 baseline. Actual browser rendering remains unverified; simulated DOM and authenticated HTTP checks passed. No new PDF visual review is claimed.
+DISCOVERY TOOLS AND RESTRICTIONS
+Read authoring/career-ops/README.md before a fresh run. Use configured public employer/ATS sources, plus targeted manual research for coverage gaps. Source restrictions, uncertainty and original capture dates must survive every summary.
 
-Do not claim an overall live speedup, faster accepted applications, better writing, improved hiring outcomes, token savings or monetary savings. Human/model review, engineering, fixture construction and publication effort were outside the child-command timings and their total was not measured. Token usage/cost remains unknown.
+npm ci --ignore-scripts                         # only if dependencies are missing
+CAREER_OPS_TRUST_PROXY_EGRESS=1 npm run scan     # in the managed proxy environment
+node authoring/career-ops/test.mjs
+npm run handoff -- --out work/source-handoff.json
 
-CANDIDATE SCOPE AND FACTS
-Read AGENTS.md, authoring/current_preferences.md and the full authoring/Daniel_Spurr_Project_Instructions_v15.md before application work.
-- CAREER ONLY. Toronto/GTA and Ontario-eligible Canada remote. Prioritize full-time Canadian employee roles with plausible TEER 0-3 duties; uncertain classification/employment stays held. No role guarantees CEC/PR.
-- Permit expiry is February 2028, month only. Exact day/conditions and approved language-test facts remain unknown. Do not invent them.
-- Daniel has DataAnnotation for part-time income; do not revive historical retail/frontline income searches. No SDR/cold calling.
-- Exclude ALL prior retail, fast-food, hospitality, bar, cinema and casual service employment from resumes, letters and fit evidence, including anonymous reuse of those duties.
-- Lead with supported paid AI evaluation/senior review, business education, research and real client/applied-AI projects. Excel PivotTables/VLOOKUP are confirmed. Carbon-accounting experience, advanced Office generally, professional Esri, strong Python, regulatory writing and agent deployment must not be inferred.
-- Preserve the v15 document template and short natural letters. A new/revised application requires independent factual review plus inspection of every actual PDF page, with exact hashes and a separate reviewer. The receipt validator cannot prove someone inspected a page.
-- Both selected WSP stretches remain visible with their actual experience gaps. A referral contact exists, but team/office and actual referral status are unknown; no contact or submission is authorized merely by knowing this.
+The configured collector has 77 employer sources with bounded concurrency and provider page caps. Its output describes coverage, not individually qualified vacancies. The proxy opt-in retains existing URL/SSRF guards. Do not bypass source restrictions or install another scanner.
 
-DATA, HANDOFFS AND RECOVERY
-The static Site serves saved scan results. Opening it does not run an unattended search or model. No model API or automatic routing has been installed by this work. A configured environment credential does not prove a provider is connected to this app.
+A cached replay retains the board capture date and makes fresh availability checks; it is not a fresh discovery search. Resume only with the exact original --board-config, --scan-cache and --discovery-only flags. Inspect the lock owner/process before removing a confirmed stale lock. Do not forge a checkpoint or reuse an incompatible run. Only completed runs publish a saved scan. Keep raw research, temporary files and QA outside dist.
 
-Application records live in browser storage, not GitHub or D1. Preserve existing vacancy UIDs, outcomes and storage keys. Use a current Today-page download if browser records are available. CLI packets explicitly lack that history; check prior submissions before calling a role new or unsubmitted. A prepared packet is not submitted. Closing a vacancy is not an employer rejection.
+FreeHire stays outside active board configuration. Its two-query trial returned 20 postings and two preliminary leads but no verified suitable additions; wrong-country labels and review burden prevented a usefulness claim. See ops/ai-job-search-integration/discovery-trial.json before repeating it. LinkedIn's checked robots notice prohibited automated access without permission; automated guest-endpoint collection was not adopted. Manual supplied adverts can enter the existing pipeline with:
+node authoring/career-ops/manual-advert.mjs INPUT.json OUTPUT.json
+This command performs no fetch and does not promote a lead to qualified status.
 
-The dated 17 October queue pilot was 17 application-review items and 22 verification items before browser-specific statuses. These are historical retained-scope counts, not 39 new or fully eligible jobs. Source fields have their own capture dates; a replay does not make an old advert fresh.
+OUTPUT FOR DANIEL
+For each strongest lead, give the employer/title, exact requisition and original employer URL, work location/remote eligibility, employee/full-time terms, source check date, real deadline or unknown, essential versus preferred requirements, two or three relevant evidence links and the largest gap. State whether it is already in known source history and whether submission history is unknown. Explain the priority in plain language; no numeric hiring probability or inherited upstream fit weighting.
 
-For discovery/availability work, read authoring/career-ops/README.md and use the integrated refresh command. Preserve the same --board-config, --scan-cache and --discovery-only arguments on --resume. If .refresh.lock remains after interruption, inspect its owner/process before removing a genuinely stale lock. Collector upgrades invalidate old checkpoints; do not forge bindings to reuse them. Complete runs alone update the saved report. Restore any needed .json.gz capture locally; do not overwrite tracked originals or import live data to make a test pass.
+Keep promising-but-unresolved leads in a separate list with the exact missing check. Distinguish missing evidence from a skill gap, required experience and a credential. Do not require an actual signed offer before considering an advertised employee role, but retain uncertain contract/authorization/NOC facts and avoid declaring CEC eligibility. A more powerful model cannot replace missing evidence.
 
-STARTUP AND COMMANDS
-Use full Git history: historical preservation tests read earlier source commits, including v32/v33. If a new checkout is shallow, recover the needed history before treating missing refs as an app failure.
+The next session focuses on discovery and assessment. Do not automatically produce PDFs for every lead. If Daniel requests preparation, use the existing /prepare.html request/result workflow and the v15 template. Every new or revised PDF requires independent factual review and inspection of every actual page, bound to exact hashes. Do not submit applications or message employers without explicit instructions.
 
-Node 24 was used (24.19.0 in the handover environment). Python 3 and PyMuPDF are needed for the PDF checks; existing document generators also use ReportLab.
+VERIFIED SOFTWARE AND RELEASE STATE
+Owner-private Site v37:
+https://daniel-career-search-september-2026.ds69999.chatgpt.site
+Today: /workbench.html; preparation: /prepare.html; saved scan: /career-ops.html
+Project ID: appgprj_6aa4df2a84fc819195baef27de76738c
+Deployed runtime: 2b21e5225e68d271b4b70ca802aa407370c8ff1d
+Source head before this handover: 68a44ee47d8574b3e852efca37f0f467fe9a3ea8, receipt-only follow-up. Obtain the current handover commit from Git; do not assume this remains HEAD.
+Both remotes matched that source when this handover began. Site metadata still showed owner-only v37 and no automations. This handover needs source synchronization, not a new deployment.
 
-npm ci --ignore-scripts
-npm test
-npm run upstream:check
-npm run test:quality
-npm run benchmark -- --out work/benchmark/results.json
-npm run handoff -- --out /tmp/career-handoff.json
-npm run check:preservation
+Read ops/ai-job-search-integration/RELEASE.json, VALIDATION.json, OWNER-READBACK.json and REPORT.md for receipts. The released workflow covers evidence, requirements, research, document versions, form answers, review, interviews, learning gaps and progress. It installs no model provider or unattended search. ai-job-search is pinned to 407dc34a2c4951e4ea3b047eaccdf2e4081a139a. The sales Workbench and ai-job-search have separate update checks; no update/refactor is needed merely to begin finding jobs.
 
-Run checks appropriate to new changes. Read existing evidence before repeating full timing trials. The benchmark makes no employer-network requests. Use work/ or /tmp for new test outputs; keep credentials volatile and archives/QA bytes out of Git.
+Forty retained-input scanner comparisons passed semantic parity; the candidate improved on v36 by 9.3% uninterrupted and 6.8% with controlled interruption. These are replay measurements with an explicit fixture delay. Complete manual preparation effort, provider tokens and cost remain unknown. Actual browser rendering/keyboard/mobile usability remain unverified. Do not repeat benchmarks or claim hiring/overall preparation improvements from these results.
 
-FUTURE WORK AND UPDATE POLICY
-The useful next test is a small measured end-to-end job-preparation cohort using current vacancy evidence and actual application history where available. Record time through final factual/artifact acceptance, genuine gaps, corrections and rework. Keep later interview/outcome tracking separate. Do not call old saved summaries fresh or send applications as part of a test.
+The latest local expanded archive was 267,571,200 bytes against a 268,435,456-byte limit. Preserve existing downloads and preflight both compressed and expanded size before publishing new artifacts. Follow the Sites workflow for any later runtime/data publication, using the same owner-private project and exact tested source. Run npm test and affected checks before releasing career changes; document-only handovers require content/diff checks. Keep automation disabled and credentials out of files, commits and output.
 
-The known engineering target is the 16.9% uninterrupted-scan overhead: profile checkpoint/input processing and reduce waste while retaining locks, exact input binding, original dates, corruption rejection and uncertainty. Do not remove safeguards just to produce a faster benchmark. Use the same paired comparison before claiming an improvement.
-
-Career releases are independent from sales Workbench releases. Run npm run upstream:check, inspect ops/upstream-lock.json and follow ops/UPDATES.md. Selectively adapt tested applicable changes; never merge the sales app tree, prospect database, offer rules or upstream candidate defaults. No automatic update/deployment watcher exists. Workbench v30 is the last reviewed release; check for newer facts at the next maintenance session. Do not resume sales production or its automation from the career repo.
-
-Native publication uses the existing owner-private Site, the exact pushed source and an archive of dist plus .openai/hosting.json. Both compressed and expanded input limits are 256 MiB. v36 expanded TAR was 267,520,000 bytes against a 268,435,456-byte limit, leaving only 915,456 bytes. Preflight sizes before adding downloadable artifacts. Do not delete existing downloads to create room. Source-only handover changes need source synchronization, not another Site deployment.
-
-Latest user instruction always governs the next chat. Do not restart repository migration or replay completed releases. This handover itself introduces no runtime change or new job-search result.
+Earlier engineering handover content remains in Git at 68a44ee47d8574b3e852efca37f0f467fe9a3ea8:ops/handover/HANDOVER.txt. Consult it only if needed. Start the next chat with the current job-finding objective.
