@@ -1,0 +1,94 @@
+CAREER WORKBENCH — NEXT CHAT HANDOVER
+Prepared 17 October 2026. This is the independent career project, not the sales app.
+
+PURPOSE AND WORKSPACE
+Daniel wants to apply the useful research, evidence, recovery and preparation lessons from the website sales tool to his career dashboard, to find suitable jobs and prepare applications more efficiently. The separate private GitHub repository is complete. Current request was to save a next-chat handover; no further job search was started for that request.
+
+Private repository: https://github.com/daniel1990000/daniel-career-workbench
+Current checkout: /workspace/daniel-career-workbench (locate the checkout in a new environment).
+Main dashboard: https://daniel-career-search-september-2026.ds69999.chatgpt.site
+Today queue: https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench
+Site project ID: appgprj_6aa4df2a84fc819195baef27de76738c
+origin = private GitHub; sites = native Site source. Keep both on the same source commit. GitHub is source, not the live Site or browser application records.
+
+VERIFIED RELEASE AND SOURCE
+Owner-private Site v36 is deployed. Only the owner is allowed; no automations are registered. Authenticated readback matched 13 tested files, including the changed handoff core, unchanged application data, tracking scripts and a sample PDF. A request without the owner token returned 403.
+
+Deployed source: d5170ea3fca64870065ea93e69955360b446c4f1.
+Pre-handover source head: cb0a0f095b2b95f284c1a930d767968054ff3835, a documentation-only release-receipt followup. This handover is another documentation-only commit. Its actual hash is available from git log; do not assume the pre-handover hash is still HEAD.
+Baseline Career Search v34: 97a7c18dfdd3b9a4b53af404de6d902f7d46b70d.
+Reviewed sales Workbench v30 merge: b42aefca5754f24af14c17f571c97edad2565d37.
+
+Read ops/releases/latest.json, ops/benchmark-20261017/RELEASE.json, DEPLOYMENT.json and LIVE-READBACK.json for actual receipts. Preserve historical receipts rather than rewriting them. Fetch both remotes and inspect current Site metadata before new changes; reconcile newer work instead of overwriting it. Verify privacy before pushing private source.
+
+WHAT WAS BUILT
+- Today queue groups existing career options into application review, unresolved checks and explicitly recorded tasks due. It respects current scope, dates, holds and browser application statuses. It does not establish vacancy eligibility or submission.
+- Browser downloads provide compact Codex handoffs. The CLI handoff also records source-file SHA-256 values, but cannot access browser application records.
+- The existing integrated Career Ops scanner now consolidates canonical ATS identities and checkpoints completed board/availability work. Explicit resume requires unchanged configuration, source capture, dashboard inputs and collector code. Original observation dates survive reuse. Interrupted read-only requests without a saved result can repeat; unknown writes need readback before retrying.
+- v36 fixes handoff omissions: location, employment/contract terms, working arrangement, final-form/CEC caveats and source certainty are retained. Requirements, gaps and evidence summaries remain unchanged.
+- v36 rejects altered saved availability rows/overrides using their SHA-256 binding. This detects changed bytes; it is not independent authentication of a provider.
+- Existing candidate rules and document templates remain authoritative. Historical documents are preserved, not retroactively approved. No new jobs, application PDFs, submissions or employer messages were produced by these engineering releases.
+
+SPEED AND QUALITY RESULTS — DO NOT OVERSTATE
+Read ops/benchmark-20261017/REPORT.md and PROTOCOL.md first. Raw results, input/code hashes, each trial and earlier failures are retained in that directory.
+
+Thirty final scanner-command comparisons: five runs per version/scenario. Same saved 77-board capture and availability outcomes. Every fixture response had an explicitly injected 25 ms delay. These are controlled retained-input replays, not measured live network latency or complete application-preparation sessions.
+
+Original v34 versus corrected candidate medians:
+- Continuous: 2.296 s -> 2.685 s; 16.9% slower.
+- Interrupted invocation plus restart/resume: 3.356 s -> 3.076 s; 8.3% faster.
+- Original repeats 120 completed checks; candidate repeats none of those completed checks.
+- Completed fixture calls in interrupted scenario: 356 -> 235. Attempts including deliberate failures: 360 -> 239. One equivalent ATS URL is also consolidated.
+
+All 30 final comparisons preserved source boards, discovered leads, duplicate groups, per-vacancy decisions and prior evidence. The first literal comparator failed on array order and one equivalent Broadridge Workday URL alias; its failed results are retained. The correction compares by UID/canonical vacancy identity, and an adversarial test confirms different requisitions, decisions and reasons still fail. The complete timing round was repeated after correcting the comparator.
+
+Handoff audit: 41 retained roles, 615 field-preservation checks. Before: 408 passed, 207 missing-field failures. After: 615 passed. This is not 615 independently verified claims or a hiring-quality score. The actual scanner accepted an altered completed result before the fix and rejects it after; valid reuse preserves original timestamps.
+
+Full npm test passed: existing career regressions, 16 Node tests, PDF artifact rejection tests, the 615 field checks, and actual retained-fixture recovery tests. 4,880 original published files are byte-identical; only two original navigation files changed since the v34 baseline. Actual browser rendering remains unverified; simulated DOM and authenticated HTTP checks passed. No new PDF visual review is claimed.
+
+Do not claim an overall live speedup, faster accepted applications, better writing, improved hiring outcomes, token savings or monetary savings. Human/model review, engineering, fixture construction and publication effort were outside the child-command timings and their total was not measured. Token usage/cost remains unknown.
+
+CANDIDATE SCOPE AND FACTS
+Read AGENTS.md, authoring/current_preferences.md and the full authoring/Daniel_Spurr_Project_Instructions_v15.md before application work.
+- CAREER ONLY. Toronto/GTA and Ontario-eligible Canada remote. Prioritize full-time Canadian employee roles with plausible TEER 0-3 duties; uncertain classification/employment stays held. No role guarantees CEC/PR.
+- Permit expiry is February 2028, month only. Exact day/conditions and approved language-test facts remain unknown. Do not invent them.
+- Daniel has DataAnnotation for part-time income; do not revive historical retail/frontline income searches. No SDR/cold calling.
+- Exclude ALL prior retail, fast-food, hospitality, bar, cinema and casual service employment from resumes, letters and fit evidence, including anonymous reuse of those duties.
+- Lead with supported paid AI evaluation/senior review, business education, research and real client/applied-AI projects. Excel PivotTables/VLOOKUP are confirmed. Carbon-accounting experience, advanced Office generally, professional Esri, strong Python, regulatory writing and agent deployment must not be inferred.
+- Preserve the v15 document template and short natural letters. A new/revised application requires independent factual review plus inspection of every actual PDF page, with exact hashes and a separate reviewer. The receipt validator cannot prove someone inspected a page.
+- Both selected WSP stretches remain visible with their actual experience gaps. A referral contact exists, but team/office and actual referral status are unknown; no contact or submission is authorized merely by knowing this.
+
+DATA, HANDOFFS AND RECOVERY
+The static Site serves saved scan results. Opening it does not run an unattended search or model. No model API or automatic routing has been installed by this work. A configured environment credential does not prove a provider is connected to this app.
+
+Application records live in browser storage, not GitHub or D1. Preserve existing vacancy UIDs, outcomes and storage keys. Use a current Today-page download if browser records are available. CLI packets explicitly lack that history; check prior submissions before calling a role new or unsubmitted. A prepared packet is not submitted. Closing a vacancy is not an employer rejection.
+
+The dated 17 October queue pilot was 17 application-review items and 22 verification items before browser-specific statuses. These are historical retained-scope counts, not 39 new or fully eligible jobs. Source fields have their own capture dates; a replay does not make an old advert fresh.
+
+For discovery/availability work, read authoring/career-ops/README.md and use the integrated refresh command. Preserve the same --board-config, --scan-cache and --discovery-only arguments on --resume. If .refresh.lock remains after interruption, inspect its owner/process before removing a genuinely stale lock. Collector upgrades invalidate old checkpoints; do not forge bindings to reuse them. Complete runs alone update the saved report. Restore any needed .json.gz capture locally; do not overwrite tracked originals or import live data to make a test pass.
+
+STARTUP AND COMMANDS
+Use full Git history: historical preservation tests read earlier source commits, including v32/v33. If a new checkout is shallow, recover the needed history before treating missing refs as an app failure.
+
+Node 24 was used (24.19.0 in the handover environment). Python 3 and PyMuPDF are needed for the PDF checks; existing document generators also use ReportLab.
+
+npm ci --ignore-scripts
+npm test
+npm run upstream:check
+npm run test:quality
+npm run benchmark -- --out work/benchmark/results.json
+npm run handoff -- --out /tmp/career-handoff.json
+npm run check:preservation
+
+Run checks appropriate to new changes. Read existing evidence before repeating full timing trials. The benchmark makes no employer-network requests. Use work/ or /tmp for new test outputs; keep credentials volatile and archives/QA bytes out of Git.
+
+FUTURE WORK AND UPDATE POLICY
+The useful next test is a small measured end-to-end job-preparation cohort using current vacancy evidence and actual application history where available. Record time through final factual/artifact acceptance, genuine gaps, corrections and rework. Keep later interview/outcome tracking separate. Do not call old saved summaries fresh or send applications as part of a test.
+
+The known engineering target is the 16.9% uninterrupted-scan overhead: profile checkpoint/input processing and reduce waste while retaining locks, exact input binding, original dates, corruption rejection and uncertainty. Do not remove safeguards just to produce a faster benchmark. Use the same paired comparison before claiming an improvement.
+
+Career releases are independent from sales Workbench releases. Run npm run upstream:check, inspect ops/upstream-lock.json and follow ops/UPDATES.md. Selectively adapt tested applicable changes; never merge the sales app tree, prospect database, offer rules or upstream candidate defaults. No automatic update/deployment watcher exists. Workbench v30 is the last reviewed release; check for newer facts at the next maintenance session. Do not resume sales production or its automation from the career repo.
+
+Native publication uses the existing owner-private Site, the exact pushed source and an archive of dist plus .openai/hosting.json. Both compressed and expanded input limits are 256 MiB. v36 expanded TAR was 267,520,000 bytes against a 268,435,456-byte limit, leaving only 915,456 bytes. Preflight sizes before adding downloadable artifacts. Do not delete existing downloads to create room. Source-only handover changes need source synchronization, not another Site deployment.
+
+Latest user instruction always governs the next chat. Do not restart repository migration or replay completed releases. This handover itself introduces no runtime change or new job-search result.

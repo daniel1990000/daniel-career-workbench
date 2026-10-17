@@ -1,5 +1,7 @@
 # Start here
 
+Next-chat context: `ops/handover/HANDOVER.txt`. Copy/paste prompt: `ops/handover/NEXT-CHAT-PROMPT.txt`. These record the verified v36 state, measurement limits and next priorities.
+
 Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions before preparing applications. Current scope is career-only; historical income searches remain archived. Keep the existing document template and exclusions. Preserve vacancy identities, downloads and browser storage keys.
 
 This project starts from Career Search v34, native commit `97a7c18dfdd3b9a4b53af404de6d902f7d46b70d`. Workbench v30 is reviewed at merge commit `b42aefca5754f24af14c17f571c97edad2565d37`. See ops/upstream-lock.json and ops/UPDATES.md. Inspect ops/releases/latest.json for actual publication state, and source synchronization.
