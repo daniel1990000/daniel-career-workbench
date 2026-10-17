@@ -16,7 +16,7 @@ settle specialized records management versus data entry (TEER 2 versus 4), and
 linkage to DS26-038 remains unresolved. Browser submission history stays unknown.
 Preserve WSP/Dentsu holds and review the newly retained source/form limits.
 
-Daniel's latest request is a handover for a session focused on finding jobs. Start with [the current handover](ops/handover/HANDOVER.txt). [NEXT-CHAT-PROMPT.txt](ops/handover/NEXT-CHAT-PROMPT.txt) is ready to paste into the new chat. This handover starts no search and changes no runtime files.
+Daniel's current work is job discovery, with a continuing workflow improvement log. Start with [the current handover](ops/handover/HANDOVER.txt). [NEXT-CHAT-PROMPT.txt](ops/handover/NEXT-CHAT-PROMPT.txt) is ready to paste into the new chat. The latest completed discovery and publication receipts are under ops/job-discovery-20261017/.
 
 Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions. Search for credible full-time employee career roles in Toronto/GTA, then Ontario-eligible Canada remote. Keep qualifications, advertised employee terms and NOC/CEC questions separate. The career-only scope supersedes historical income-search instructions. No fresh job quota was set here.
 
@@ -24,9 +24,9 @@ Daniel does not know current browser submission statuses and supplied no export.
 
 The two Dentsu cohort roles remain conditional; WSP Environmental Planner 96713 remains held on its four-year Ontario assessment requirement. Both selected WSP stretches stay visible. Their checks and exact sources are in the handover. Find additional current roles instead of treating the saved queue as a fresh search. Read full employer adverts and report source/form limitations before recommending jobs.
 
-The workflow integration is released as owner-private v37. Exact deployed runtime: `2b21e5225e68d271b4b70ca802aa407370c8ff1d`. The preparation workspace is `/prepare.html`; Today is `/workbench.html`. Read ops/releases/latest.json and ops/ai-job-search-integration/RELEASE.json for publication facts. Later receipt and handover commits change no dist bytes. Fetch and reconcile both source remotes before edits; keep the same tested source on GitHub and native Sites. No new deployment is needed for this handover.
+The workflow integration was released as owner-private v37. Current job-review/scan release: owner-private v38. Exact deployed runtime: `34cf7bd6d974214d13dea6d3132896ffecf2f771`. The preparation workspace is `/prepare.html`; Today is `/workbench.html`. Read ops/releases/latest.json and ops/job-discovery-20261017/RELEASE.json for current publication facts. The v37 integration receipts remain in ops/ai-job-search-integration/. Later receipt and handover commits change no dist bytes. Fetch and reconcile both source remotes before edits; keep the same tested source on GitHub and native Sites. No additional deployment is needed for these receipt-only handover notes.
 
-Current checkout: `/workspace/daniel-career-native`; locate the current source in a new environment. The independent private repository is https://github.com/daniel1990000/daniel-career-workbench. `origin` is GitHub and `sites` is native source. The sales Workbench is a separate project.
+Current session checkout: `/workspace/daniel-career-workbench`; locate the current source in a new environment. The independent private repository is https://github.com/daniel1990000/daniel-career-workbench. `origin` is GitHub and `sites` is native source. The sales Workbench is a separate project.
 
 Use authoring/career-ops/README.md for discovery and recovery. Its older income-search sections are historical. FreeHire is not active; LinkedIn automation was not adopted. Keep public-source restrictions, original capture dates and uncertainty. Opening the static dashboard runs no search or model task.
 

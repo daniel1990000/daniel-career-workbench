@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "preparedAt": "2026-10-17T17:24:15.060676+00:00",
+  "state": "published_owner_private_github_mirrored",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 38,
+  "deployedSourceCommit": "34cf7bd6d974214d13dea6d3132896ffecf2f771",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
+  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+  "jobReviewUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/job-review-october17.html",
+  "improvementLogUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-improvements.txt",
+  "ownerOnly": true,
+  "automations": [],
+  "github": {
+    "repository": "daniel1990000/daniel-career-workbench",
+    "privateVerified": true,
+    "runtimeCommit": "34cf7bd6d974214d13dea6d3132896ffecf2f771"
+  },
+  "releaseReceipt": "ops/job-discovery-20261017/RELEASE.json",
+  "deploymentReceipt": "ops/job-discovery-20261017/DEPLOYMENT.json",
+  "ownerReadback": "ops/job-discovery-20261017/OWNER-READBACK.json",
+  "validationReceipt": "ops/job-discovery-20261017/VALIDATION.json",
+  "sourceSynchronization": "Exact tested runtime pushed to both main branches before deployment. Receipt/handover-only commit follows without dist changes.",
+  "scan": {
+    "sources": 77,
+    "postingOccurrences": 20804,
+    "titleLocationCandidates": 389,
+    "recordChecks": 236,
+    "uncertainChecks": 11,
+    "sourceErrors": 2,
+    "fullReview": "See authoring/search_october17_live/review.json; scanner matches are not individually qualified."
+  },
+  "improvements": {
+    "file": "ops/improvements/WORKFLOW-IMPROVEMENTS.txt",
+    "entries": 11,
+    "maintenance": "AGENTS.md and NEXT.md require updates during authorized work; no schedule."
+  },
+  "previousRelease": {
+    "publishedVersion": 37,
+    "deployedSourceCommit": "2b21e5225e68d271b4b70ca802aa407370c8ff1d",
+    "releaseReceipt": "ops/ai-job-search-integration/RELEASE.json"
+  },
+  "limitations": [
+    "Browser application history unknown; repeat check retained.",
+    "Final application questions for ranked roles unverified.",
+    "Preliminary NOC comparisons are not final classifications or a CEC determination.",
+    "Actual browser rendering/mobile/keyboard QA unverified."
+  ],
+  "noApplicationsOrEmployerMessages": true
+}

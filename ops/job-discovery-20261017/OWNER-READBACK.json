@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-10-17T17:23:16.356891+00:00",
+  "authenticatedOwnerReadback": true,
+  "files": [
+    {
+      "path": "job-review-october17.html",
+      "status": 200,
+      "bytes": 20204,
+      "sha256": "a494ea20a8586150c11e65f59d2b16632a718f53c2c96bcec3b6b8052a33072b",
+      "matchesSource": true
+    },
+    {
+      "path": "job-review-october17.json",
+      "status": 200,
+      "bytes": 25734,
+      "sha256": "807271d58c840284151d4a25fd3f280d7abfeda4bc937cd1fe15105bfc9c8911",
+      "matchesSource": true
+    },
+    {
+      "path": "workflow-improvements.txt",
+      "status": 200,
+      "bytes": 8419,
+      "sha256": "bcd0ea73a08346891ef6b5637cfbdae9118caafaa02b47ebde5ad56f800062a5",
+      "matchesSource": true
+    },
+    {
+      "path": "career-ops-report.json",
+      "status": 200,
+      "bytes": 965545,
+      "sha256": "797076729523bef438297b8bcbd233155eb1c7bf87b8a687e02735e594ed3884",
+      "matchesSource": true
+    },
+    {
+      "path": "data.js",
+      "status": 200,
+      "bytes": 5208129,
+      "sha256": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0",
+      "matchesSource": true
+    },
+    {
+      "path": "tracking.js",
+      "status": 200,
+      "bytes": 6780,
+      "sha256": "7bab08f41459a194c6afffa575ba21f6d5577739bf642588cdc7c1c6d985dce6",
+      "matchesSource": true
+    }
+  ],
+  "passed": true,
+  "browserQA": "Not performed; HTTP byte readback does not inspect rendering or browser storage"
+}
