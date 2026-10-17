@@ -4,6 +4,8 @@ Private career dashboard based on the existing Career Search v34, with selected 
 
 Live Site: https://daniel-career-search-september-2026.ds69999.chatgpt.site
 
+Private source: https://github.com/daniel1990000/daniel-career-workbench
+
 Start at `/workbench.html` for the daily queue. It groups existing career options into application review, specific checks and explicitly recorded tasks due. User-selected WSP stretches stay visible with their holds. It reads the same browser records as the original dashboard. All historical application identities, downloads and storage keys are preserved.
 
 The dashboard is static, with no build step or runtime provider. `dist/` is the published application. `authoring/` contains private preparation tools, retained research and checks. Application updates stay in your browser; export/import a backup from All applications to move them between devices. Browser records are separate from source and Site publication.

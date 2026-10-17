@@ -2,7 +2,7 @@
 
 Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions before preparing applications. Current scope is career-only; historical income searches remain archived. Keep the existing document template and exclusions. Preserve vacancy identities, downloads and browser storage keys.
 
-This project starts from Career Search v34, native commit `97a7c18dfdd3b9a4b53af404de6d902f7d46b70d`. Workbench v30 is reviewed at merge commit `b42aefca5754f24af14c17f571c97edad2565d37`. See ops/upstream-lock.json and ops/UPDATES.md. Inspect ops/releases/latest.json for actual publication state, including incomplete GitHub mirror setup.
+This project starts from Career Search v34, native commit `97a7c18dfdd3b9a4b53af404de6d902f7d46b70d`. Workbench v30 is reviewed at merge commit `b42aefca5754f24af14c17f571c97edad2565d37`. See ops/upstream-lock.json and ops/UPDATES.md. Inspect ops/releases/latest.json for actual publication state, and source synchronization.
 
 Run `npm ci --ignore-scripts`, `npm test`, then `npm run upstream:check`. Use the published Today page to download a handoff reflecting browser records. `npm run handoff -- --out /tmp/career-handoff.json` works from source but cannot access browser history. Check for a prior submission before recommending a repeat.
 
@@ -10,4 +10,4 @@ The first retained-data pilot produced 17 application-review items and 22 verifi
 
 Next useful substantive work: use a current browser handoff, check the top few employer adverts and essential requirements, resolve specific employment/NOC gaps, and prepare only supported changes. Use the existing scanner for an authorized fresh discovery/availability refresh; checkpointed runs can resume explicitly. Search excerpts do not establish qualification, and a prepared packet is not a submission.
 
-GitHub creation may require the owner to create the empty private repository `daniel1990000/daniel-career-workbench`; the installed GitHub app returned `Resource not accessible by integration (createRepository)`. When it exists, verify private visibility, preserve native history, add the GitHub remote and push the tested source. Do not change credentials or make the repo public.
+Private GitHub source: https://github.com/daniel1990000/daniel-career-workbench. The completed source and native history are mirrored there. `origin` points to GitHub; `sites` points to the existing native Site source. Fetch both before changes, reconcile any newer edits, and push the same tested source commit to both. Site publication remains a separate step. See ops/releases/github-sync.json for the initial mirror verification.

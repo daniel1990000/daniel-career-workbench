@@ -1,15 +1,18 @@
 {
   "schema": 1,
   "preparedAt": "2026-10-17T10:02:32.808814+00:00",
-  "state": "published_owner_private_github_creation_pending",
+  "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
   "baselineSiteVersion": 34,
   "baselineSource": "97a7c18dfdd3b9a4b53af404de6d902f7d46b70d",
   "upstreamReviewedVersion": 30,
   "github": {
     "repository": "daniel1990000/daniel-career-workbench",
-    "state": "creation_blocked_by_installed_integration",
-    "error": "Resource not accessible by integration (createRepository)",
+    "url": "https://github.com/daniel1990000/daniel-career-workbench",
+    "state": "private_mirror_verified",
+    "privateVerified": true,
+    "initialVerifiedCommit": "5bdeefbf4be3f54490decc17c3eb76488b0c9a23",
+    "verification": "ops/releases/github-sync.json",
     "localCheckout": "/workspace/daniel-career-workbench"
   },
   "checks": {
@@ -53,7 +56,7 @@
   },
   "sourceSynchronization": {
     "nativeSiteSource": "pushed and read back",
-    "github": "waiting for empty private repository; owner request pending",
-    "documentationFollowup": "The deployment receipt is committed after publication; dist tree is unchanged from deployedSourceCommit."
+    "github": "Private mirror uploaded; source commit and complete file tree verified against local and native source.",
+    "documentationFollowup": "Release and GitHub setup receipts are documentation-only followups; dist tree remains unchanged from deployedSourceCommit."
   }
 }
