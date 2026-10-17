@@ -1,5 +1,27 @@
 # Preparation workflow
 
+Today and Prepare now load the compact daily index. Historical-role selection
+loads original archive scripts on demand. The complete backup still carries all
+browser preparation and application stores; no storage key changed.
+
+Use the explicit retained-assessment button to load a checked existing Dentsu/WSP
+assessment into an empty local record. Existing local revisions and pending
+requests require reconciliation first. The candidate evidence drawer offers only
+retained supported claims whose candidate source bytes still match. Reusing a
+claim preserves its original category, level, date and source hash; it does not
+map a requirement or clear a hold. Review exact requirements before drafting.
+
+The task editor writes an explicit next action, optional date and private contact
+route while preserving submission state. A saved due date creates a Today task,
+not a sent message or scheduled reminder. Phase timing records only the interval
+you start and stop. Select the actual phase, include waiting/corrections and keep
+unrecorded time/usage unknown. Changes advance the preparation revision where
+applicable; export a fresh request before processing later results.
+
+New derived source holds do not corrupt historical preparation records. Current
+readiness shows the new blockers; newly accepted ready states must satisfy them.
+Original document versions and review receipts retain their historical meaning.
+
 Open `/prepare.html` from Today. Select an exact vacancy and export a request for Codex. The request contains its UID, requisition, source references, preparation revision, selected application status and provenance. It excludes personal application notes. Exporting records a pending request in the separate `daniel-career-preparation-v1` browser key. Opening the dashboard runs no search or AI task.
 
 Process the exported request in this private repository. Read the current preferences and v15 instructions, retain the full advert and candidate originals under `authoring/`, and map the employer’s wording before drafting. Keep academic work, paid work, independent projects and user-confirmed facts distinct. A repository dependency does not establish Daniel’s proficiency. A company summary does not independently verify its source.

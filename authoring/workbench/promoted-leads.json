@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "uid": "f6a232c2ec20cfdc8eda",
+      "id": "REVIEW-review-1",
+      "kind": "reviewed",
+      "employer": "Women's College Hospital",
+      "title": "Research Assistant II - WIHV",
+      "requisition": "823",
+      "url": "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826",
+      "application_url": "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826",
+      "source_urls": [
+        "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826"
+      ],
+      "location": "76 Grenville Street, Toronto; Ontario residence and legal work eligibility required. Remote work is not advertised.",
+      "employment": "Temporary full-time employee position, up to one year. Advert describes benefits, HOOPP and employee pre-placement health review. Exact weekly hours and end date are unstated.",
+      "pay": "CAD $31.01-$38.12 per hour",
+      "requirements": "Related undergraduate/graduate degree OR one to three years of equivalent experience; research/analysis, writing, organization, confidentiality and independent problem solving. Successful hire must satisfy credential and health/immunization checks.",
+      "duties": "Read the retained complete primary advert; the structured review does not replace its duties.",
+      "gap": "Health-services research, participant consent and REB administration are new. The MSc supplies social-research evidence; the employer has not confirmed its interpretation of related field. Do not claim clinical experience.",
+      "form_note": "Primary full advert recovered from public embedded jobData (HTTP 200). Final application route/questions were not accessible to the web parser; no sign-in or submission performed.",
+      "checked": "2026-10-17",
+      "checked_at": "2026-10-17T17:02:38.689951+00:00",
+      "source_status": "Retained complete employer advert; availability and final form require a current check.",
+      "source_type": "primary employer advert",
+      "source_reference": "authoring/search_october17_live/sources/wch-823.json",
+      "source_sha256": "a43ddb9b3ddb02f3fa32d1a8d19bdcef3c3d4dabbaa1734342bd62b3d4268066",
+      "review_id": "review-1",
+      "packet": false,
+      "initial_stage": "Previously found",
+      "scope_decision": "hold",
+      "scope_reason": "Review the related-degree interpretation, current application form, employee/NOC conditions and prior-submission history.",
+      "cec_hold": true,
+      "cec_note": "Preliminary duty comparison suggests 41404 (TEER 1): health-services literature/interview/data research, information management and evaluation support. This is a research-support post; actual duty proportions and employer documentation need confirmation before selecting a NOC. Employee/full-time terms are advertised; exact weekly hours remain unstated. No CEC eligibility determination.",
+      "scope_rank": 1,
+      "deadline_utc": "2026-10-24T03:59:00Z",
+      "history_note": "Apparently absent from retained source history: exact title/posting search found no earlier match. An earlier WCH anesthesia role is a different department/identity. Browser submissions remain unknown.",
+      "vacancy_audit": {
+        "state": "unverified",
+        "checked_date": "2026-10-17",
+        "checked_at": "2026-10-17T17:02:38.689951+00:00",
+        "reason": "Retained full advert only; refresh the employer route before applying.",
+        "evidence_url": "https://jobs.dayforcehcm.com/en-US/wch/CANDIDATEPORTAL/jobs/3826"
+      }
+    }
+  ]
+}

@@ -28,7 +28,7 @@ for(const[rIndex,r]of rows.entries()){
  if(!r.packet){assert(r.access_blocked);assert.equal(r.state,'unverified');assert(!r.resume_path&&!r.letter_path);}
  for(const[k,v]of Object.entries(r))if(k.endsWith('_path'))assert(fs.existsSync(path.join('dist',v)),r.id+' '+k);
 }
-assert.equal(readDashboard('dist').rows.length,1040+JSON.parse(fs.readFileSync('authoring/search_october17/records.json')).rows.length);
+assert.equal(readDashboard('dist').rows.length,1040+JSON.parse(fs.readFileSync('authoring/search_october17/records.json')).rows.length+(fs.existsSync('authoring/workbench/promoted-leads.json')?JSON.parse(fs.readFileSync('authoring/workbench/promoted-leads.json')).records.length:0));
 assert.equal(b.meta.income_early_night,0);assert.equal(b.meta.income_fulltime,8);
 const excluded=JSON.parse(fs.readFileSync('authoring/search_october16/excluded_unpublished_income_ids.json'));for(const id of excluded)assert(!fs.existsSync('dist/batch_2026-10-16/'+id),'Removed unpublished night packet remains in downloads');
 const evidence=JSON.parse(fs.readFileSync('dist/batch_2026-10-16/source_evidence.json'));

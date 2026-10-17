@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "private": true,
   "scripts": {
-    "test": "node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs authoring/career-ops/verify-snapshot.test.mjs authoring/career-ops/review.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py",
+    "test": "npm run runtime:check && node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs authoring/career-ops/verify-snapshot.test.mjs authoring/career-ops/review.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py",
     "handoff": "node authoring/workbench/handoff.mjs",
     "upstream:check": "node authoring/workbench/upstream-check.mjs",
     "check:preservation": "node authoring/workbench/verify-preservation.mjs",
@@ -22,8 +22,11 @@
     "upstream:jobs": "node authoring/workbench/jobs-upstream-check.mjs",
     "startup": "node authoring/career-ops/startup.mjs",
     "records": "node authoring/career-ops/records.mjs",
-    "review:refresh": "node authoring/career-ops/review.mjs",
-    "test:review": "node --test authoring/career-ops/review.test.mjs"
+    "review:refresh": "node authoring/career-ops/review.mjs && node authoring/workbench/build-runtime.mjs",
+    "test:review": "node --test authoring/career-ops/review.test.mjs",
+    "runtime:build": "node authoring/workbench/build-runtime.mjs",
+    "runtime:check": "node authoring/workbench/build-runtime.mjs --check",
+    "lead:promote": "node authoring/workbench/promote.mjs"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",

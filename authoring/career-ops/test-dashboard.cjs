@@ -21,7 +21,7 @@ vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREE
 
 
 assert.equal(q.state.view,'skilled');
-const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length);
+const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length+(D.reviewed||[]).length);
 const fresh=all.find(j=>j.packet&&!T.isApplied(j,{})&&!T.isDone(j,{})&&!T.isClosed(j,{}));
 assert(fresh);
 const before=JSON.stringify(q.getRecords());

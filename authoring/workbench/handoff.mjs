@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {loadJobs} from './preparation.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import {createHash} from 'node:crypto';
@@ -15,10 +16,10 @@ for(const [,name]of html.matchAll(/<script defer src="([^"]+)"/g)){
   sources.push({path:'dist/'+name,sha256:createHash('sha256').update(bytes).digest('hex')});
 }
 const args=process.argv.slice(2),value=flag=>{const i=args.indexOf(flag);return i<0?null:args[i+1];};
-const jobs=W.rows(window.CAREER_DATA,window.CAREER_SCOPE),uid=value('--uid'),asOf=value('--as-of')||W.today();
+const jobs=loadJobs(),uid=value('--uid'),asOf=value('--as-of')||W.today();
 let items;
 if(uid){const job=jobs.find(j=>j.uid===uid);if(!job)throw Error('Unknown vacancy UID');items=[{job,task:'Review this exact vacancy',issues:[],gap:job.gap}];}
-else{const plan=W.plan(jobs,window.CAREER_SCOPE,{},T,{asOf});items=[...plan.review,...plan.verify].slice(0,5);}
+else{const plan=W.plan(jobs,window.CAREER_SCOPE,{},T,{asOf});items=plan.actions.slice(0,5);}
 const result=W.packet(items,{asOf,scanMeta:window.CAREER_OPS_DATA?.meta});
 result.applicationHistory='Browser application records were not supplied. Check the current dashboard before treating any role as unsubmitted.';
 result.sourceFiles=sources;

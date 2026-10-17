@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#102e36">
   <title>Discovery & checks | Daniel’s career search</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="career-ops.css">
-  <script defer src="career-ops-data.js"></script><script defer src="career-review-data.js"></script><script defer src="career-ops.js"></script>
+  <script defer src="career-ops-data.js"></script><script defer src="career-review-data.js"></script><script defer src="reviewed-leads-data.js"></script><script defer src="career-ops.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to results</a>
@@ -37,7 +37,7 @@
       <div class="toolbar"><label class="search"><input id="ops-search" type="search" placeholder="Search employer, title or location" aria-label="Search results"></label><label><span class="sr-only">Check result</span><select id="ops-status" hidden><option value="">Every result</option><option value="active">API returns posting</option><option value="expired">Removed / inactive</option><option value="uncertain">Inconclusive</option></select></label></div>
       <label id="ops-profile-label">Discovery scope <select id="ops-profile"><option value="career_review">Career review candidates</option><option value="scope_unknown">Scope needs review</option><option value="excluded">Outside current scope</option><option value="all">All broad matches</option></select></label>
       <div class="results-line"><span id="ops-count" role="status"></span></div>
-      <div id="ops-results" class="results"></div>
+      <div id="ops-results" class="results"></div><button id="ops-more" class="quiet" hidden>Show more results</button>
     </section>
     <section class="notes-grid"><article><h3>Review the full advert.</h3><p>Title and location filters find leads. They do not establish that you meet the experience, licence or work-location requirements. Read the screening decision before spending time on a candidate.</p></article><article><h3>History stays separate.</h3><p>API results can update a vacancy’s availability. They do not change Applied, Done, Closed, dates or documents. Duplicate warnings keep both records.</p></article><article><h3>Refresh status</h3><p>This is the latest saved scan. No background schedule is running. Ask for a dashboard refresh to run the checks again.</p></article></section>
     <footer><span>Uses selected <a href="https://github.com/career-ops-hq/career-ops" target="_blank" rel="noopener noreferrer">Career Ops</a> components · <a href="career-ops-license.txt">MIT licence</a></span><span>Toronto / Markham / remote Canada leads</span></footer>

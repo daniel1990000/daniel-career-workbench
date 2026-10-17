@@ -1,0 +1,48 @@
+PAIRED USER-INTERFACE PERFORMANCE CHECK
+Written before the retained release comparison, 17 October 2026.
+
+Baseline: dc8c87f0c499a70e66a071be4ec6abd6c4c34337 in a detached full-history
+worktree. Candidate: working source with exact JavaScript hashes in results.
+Both serve existing static assets through Python HTTP servers on localhost.
+
+For Today, Prepare and Discovery, run five fresh-context cold loads per arm,
+alternating arm order on successive trials. Use the same Chromium 154 executable,
+1440x1000 viewport, disabled cache, CPU throttle 4, emulated 80 ms latency and
+1,250,000 bytes/second download/upload. Block non-local requests. Measure from
+navigation start until load plus the actual page's rendered status element.
+Record every trial, decoded/transfer resource bytes, nodes, cards, document height,
+script errors and the range/median page-ready times. Stop other browser/test
+commands during the retained experiment. Do not change runtime inputs mid-run.
+
+Quality controls: unchanged original candidate/application files and download
+paths; exact selected requirement/duty/evidence fields; every historical UID;
+retained source dates and holds; no write to real user browser records. One new
+WCH held identity is an explicit promoted retained review, not a fresh vacancy
+search. Both source versions carry the same original archive. New tests check
+promotion idempotency, stale/unsafe imports, due actions, retained sources and
+historical data loading. Complete regression suite and real browser paths must
+pass before publication.
+
+Interpretation: this compares local static page-ready time with uncompressed
+localhost responses under browser emulation. It is not a live-site transfer,
+real phone, live scanner, total search/preparation effort, hiring, token or cost
+benchmark. Fixed throughput and latency are experimental inputs. Lower initial
+bytes do not by themselves establish the same percentage time saving.
+
+Keep the full archive available on explicit historical-role selection. That
+interaction intentionally fetches the original larger data and is outside the
+common daily-page cold-load result. All applications retains its full historical
+runtime; do not describe this release as shrinking every legacy page equally.
+
+An earlier exploratory invocation was interrupted while source/review changes
+and other QA were still in progress. It produced no retained comparison result.
+Retain that log and use only the isolated final run for reported measurements.
+
+Reproduce in this environment:
+  python -m http.server 5174 --bind 127.0.0.1 --directory BASELINE/dist
+  python -m http.server 5173 --bind 127.0.0.1 --directory CANDIDATE/dist
+  node authoring/workbench/browser-performance.cjs OUTPUT.json
+
+The harness uses the installed Playwright/Chromium paths in this execution image.
+Other machines need the corresponding local tooling; do not infer identical
+absolute timings. Preserve all failed checks and any changes to this protocol.

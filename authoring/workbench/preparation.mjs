@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
+import {originalRuntime} from './build-runtime.mjs';
 import {identity as vacancyKey} from '../career-ops/core.mjs';
 const require=createRequire(import.meta.url);
 export const P=require('../../dist/preparation-core.js'),W=require('../../dist/workbench-core.js'),T=require('../../dist/tracking.js');
@@ -15,7 +16,9 @@ export function loadJobs(){
     if(!/(?:data|overlay|availability)\.js$/.test(name))continue;
     vm.runInNewContext(fs.readFileSync(path.join(root,'dist',name),'utf8'),{window},{timeout:3000});
   }
-  return W.rows(window.CAREER_DATA,window.CAREER_SCOPE);
+  const compact=W.rows(window.CAREER_DATA,window.CAREER_SCOPE);
+  if(window.CAREER_DATA.meta?.runtime){const original=originalRuntime().window,full=W.rows(original.CAREER_DATA,original.CAREER_SCOPE),byId=new Map(compact.map(j=>[j.uid,j]));for(const j of full)if(byId.get(j.uid)?.workflow)j.workflow=byId.get(j.uid).workflow;return full;}
+  return compact;
 }
 export async function interview(packet,{stage='screen',feedback=[]}={}){
   await P.checkRequest(packet);
@@ -41,6 +44,15 @@ async function main(){
     const store={schema:1,records:{[job.uid]:packet.preparation},requests:{[packet.requestId]:packet}};
     result={schema:1,kind:'daniel-career-preparation-result',requestId:packet.requestId,requestHash:packet.requestHash,uid:packet.uid,baseRevision:packet.baseRevision,preparation:record};
     await P.accept(store,result,job);
+    // Reuse local evidence only while its actual original bytes still match.
+    for(const source of record.sources){
+      if(/^https:\/\//.test(source.reference))continue;
+      const candidates=[path.resolve(root,source.reference),path.resolve(root,'dist',source.reference)];
+      const original=candidates.find(file=>file.startsWith(root+path.sep)&&fs.existsSync(file));
+      if(!original)throw Error('Original local source bytes are required for '+source.id+'.');
+      const sha256=(await import('node:crypto')).createHash('sha256').update(fs.readFileSync(original)).digest('hex');
+      if(sha256!==source.sha256)throw Error('Original source bytes changed for '+source.id+'; reconcile evidence before importing a result.');
+    }
     // Validate actual local artifact bytes as well as the browser metadata.
     for(const doc of record.documents){
       const candidates=[path.resolve(root,doc.reference),path.resolve(root,'dist',doc.reference)];

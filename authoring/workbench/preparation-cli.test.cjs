@@ -1,5 +1,9 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),{spawnSync}=require('node:child_process'),{createHash}=require('node:crypto');
 const root=path.resolve(__dirname,'../..');
+test('local results reject changed original evidence bytes before import',()=>{
+ const base=root+'/authoring/preparation-cohort/1258009d35e4143b03f4',dir=fs.mkdtempSync(path.join(os.tmpdir(),'career-source-binding-'));
+ try{const record=JSON.parse(fs.readFileSync(base+'/record.json'));record.sources[0].sha256='0'.repeat(64);fs.writeFileSync(dir+'/record.json',JSON.stringify(record));const checked=spawnSync(process.execPath,[root+'/authoring/workbench/preparation.mjs','result','--request',base+'/request.json','--record',dir+'/record.json','--out',dir+'/result.json'],{encoding:'utf8'});assert.notEqual(checked.status,0);assert.match(checked.stderr,/Original source bytes changed/);assert(!fs.existsSync(dir+'/result.json'));}finally{fs.rmSync(dir,{recursive:true,force:true});}
+});
 test('local command validates the real held cohort and rejects metadata-only PDF results',()=>{
  const base=root+'/authoring/preparation-cohort/1258009d35e4143b03f4',script=root+'/authoring/workbench/preparation.mjs';
  const valid=spawnSync(process.execPath,[script,'validate','--request',base+'/request.json','--result',base+'/result.json'],{encoding:'utf8'});assert.equal(valid.status,0,valid.stderr);

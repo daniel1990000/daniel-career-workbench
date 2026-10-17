@@ -1,0 +1,53 @@
+/** Reproducible daily index. Original records/downloads remain the archive. */
+import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';import {createHash} from 'node:crypto';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';import {identity} from '../career-ops/core.mjs';
+const require=createRequire(import.meta.url),W=require('../../dist/workbench-core.js'),P=require('../../dist/preparation-core.js');
+export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const hash=b=>createHash('sha256').update(b).digest('hex');
+export function originalRuntime(base=root){
+ const window={},sources={};const inputs=JSON.parse(fs.readFileSync(path.join(base,'authoring/workbench/runtime-inputs.json')));
+ for(const name of inputs){const file=path.join(base,'dist',name);if(!fs.existsSync(file)&&name==='reviewed-leads-data.js')continue;const bytes=fs.readFileSync(file);sources['dist/'+name]=hash(bytes);vm.runInNewContext(bytes.toString(),{window},{timeout:3000});}
+ return {window,sources,inputs:inputs.filter(n=>fs.existsSync(path.join(base,'dist',n)))};
+}
+export function buildRuntime(base=root){
+ const {window,sources,inputs}=originalRuntime(base),jobs=W.rows(window.CAREER_DATA,window.CAREER_SCOPE),scope=window.CAREER_SCOPE;
+ const promoted=path.join(base,'authoring/workbench/promoted-leads.json');if(fs.existsSync(promoted)&&JSON.stringify(window.CAREER_DATA.reviewed||[])!==JSON.stringify(JSON.parse(fs.readFileSync(promoted)).records))throw Error('Promoted registry and published overlay differ. Reconcile the lead overlay before rebuilding.');
+ const extra=file=>{const bytes=fs.readFileSync(path.join(base,file));sources[file]=hash(bytes);return JSON.parse(bytes);};
+ const ledger=extra('authoring/career-ops/review-evidence.json');
+ for(const [name,digest]of Object.entries(ledger.source_hashes||{}))if(hash(fs.readFileSync(path.join(base,name)))!==digest)throw Error('Reconcile changed review evidence: '+name);
+ const seeds={};
+ for(const job of jobs){
+  const urls=[job.url,job.application_url].filter(Boolean).map(identity),aliases=(ledger.aliases||[]).filter(a=>a.kind==='verified_alias'&&a.uids.includes(job.uid));
+  const reviews=ledger.records.filter(r=>r.urls.some(u=>urls.includes(identity(u)))||aliases.some(a=>r.urls.some(u=>a.urls.map(identity).includes(identity(u)))));
+  const holds=reviews.flatMap(r=>[...(r.holds||[]),...(!['supported','verified'].includes(r.requirements)?['Requirements: '+r.requirements.replace(/_/g,' ')+'.']:[]),...(r.occupation?.startsWith('hold')?['Occupation: '+r.occupation.replace(/_/g,' ')+'.']:[]),...(r.form!=='verified'?['Final application form remains unverified.']:[])]);
+  const observations=reviews.map(r=>({id:r.id,observedAt:r.checked_at,decision:r.decision,terms:r.terms,requirements:r.requirements,occupation:r.occupation,form:r.form}));
+  const sourceRefs=reviews.flatMap(r=>r.evidence||[]);
+  const cohort='authoring/preparation-cohort/'+job.uid+'/record.json';
+  if(fs.existsSync(path.join(base,cohort))){
+   const record=extra(cohort);P.validate(record,job);
+   const changed=record.sources.filter(s=>!fs.existsSync(path.join(base,s.reference))||hash(fs.readFileSync(path.join(base,s.reference)))!==s.sha256);
+   holds.push(...P.blockers(record,job));sourceRefs.push(cohort);
+   if(changed.length)holds.push('Retained preparation source bindings need reconciliation: '+changed.map(s=>s.id).join(', ')+'.');
+   else seeds[job.uid]=record;
+  }
+  if(holds.length||observations.length)job.workflow={holds:[...new Set(holds)],observations,sourceRefs:[...new Set(sourceRefs)],deadlineUtc:reviews.find(r=>r.deadline_utc)?.deadline_utc||null,form:reviews[0]?.form||'unverified'};
+ }
+ const active=new Set([...scope.active_uids,...scope.hold_uids]);
+ const trackingFields=['uid','id','employer','title','url','application_url','requisition','initial_record','initial_stage','legacy_pr_id','scope_decision','scope_reason','cec_hold','cec_note','user_requested'];
+ const rows=jobs.map(j=>active.has(j.uid)?Object.fromEntries(Object.entries(j).filter(([key])=>!['raw_research','resume','letter'].includes(key))):Object.fromEntries(trackingFields.filter(k=>Object.hasOwn(j,k)).map(k=>[k,j[k]])));
+ const annotations=Object.fromEntries(Object.entries(scope.annotations||{}).filter(([id])=>active.has(id)));
+ const runtime={schema:1,fullUIDs:[...active],archiveScripts:inputs,sourceHashes:sources,limits:'Daily index: full active career records, tracking identities for historical records. Original archive loads only when selected.'};
+ const data={meta:{...window.CAREER_DATA.meta,runtime},jobs:rows};
+ const register=new Map();for(const record of Object.values(seeds))for(const evidence of record.evidence){const refs=evidence.sourceIds.map(id=>record.sources.find(s=>s.id===id));if(evidence.verification!=='supported'||!refs.length||refs.some(s=>s.kind!=='candidate'))continue;const id=hash(JSON.stringify([evidence.claim,evidence.kind,evidence.level,refs.map(s=>s.sha256)])).slice(0,20);register.set(id,{id,evidence,sources:refs});}
+ const output='window.CAREER_DATA='+JSON.stringify(data)+';\nwindow.CAREER_SCOPE='+JSON.stringify({...scope,annotations})+';\nwindow.CAREER_OPS_DATA='+JSON.stringify({meta:window.CAREER_OPS_DATA.meta})+';\nwindow.CAREER_PREPARATION_SEEDS='+JSON.stringify(seeds)+';\nwindow.CAREER_EVIDENCE_REGISTER='+JSON.stringify([...register.values()])+';\n';
+ const workflow=Object.fromEntries(jobs.filter(j=>j.workflow).map(j=>[j.uid,j.workflow]));
+ return {workflow,output:output.replace(/</g,'\\u003c'),stats:{records:rows.length,fullRecords:active.size,seedRecords:Object.keys(seeds).length,bytes:Buffer.byteLength(output),sourceFiles:Object.keys(sources).length}};
+}
+function runtimeOutputs(built){return {'workbench-data.js':built.output,'workflow-data.js':'window.CAREER_WORKFLOW='+JSON.stringify(built.workflow).replace(/</g,'\\u003c')+';for(const list of Object.values(window.CAREER_DATA||{}))if(Array.isArray(list))for(const job of list)if(window.CAREER_WORKFLOW[job.uid])job.workflow=window.CAREER_WORKFLOW[job.uid];\n'};}
+function persist(base,outputs){for(const [name,text]of Object.entries(outputs)){const file=path.join(base,'dist',name);fs.writeFileSync(file+'.tmp',text);fs.renameSync(file+'.tmp',file);}}
+export function writeRuntime(base=root){const built=buildRuntime(base);persist(base,runtimeOutputs(built));return built.stats;}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ const built=buildRuntime(),outputs=runtimeOutputs(built);
+ if(process.argv.includes('--check')){for(const[name,text]of Object.entries(outputs)){const file=path.join(root,'dist',name);if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==text)throw Error('Daily index is stale. Run npm run runtime:build after source/review changes.');}}
+ else persist(root,outputs);
+ console.log(JSON.stringify(built.stats));
+}

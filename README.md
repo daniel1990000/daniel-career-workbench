@@ -1,5 +1,28 @@
 # Daniel Career Workbench
 
+The daily pages use a generated compact index. Today includes recorded due tasks,
+shared evidence holds and an explicit overall/filtered export choice. Prepare can
+load checked retained assessments, reuse supported candidate claims with their
+source hashes, record a task/referral route and time a work phase. These actions
+keep application outcomes separate. Selecting an older role loads its original
+archive data on demand; All applications retains the historical runtime.
+
+After source or review changes run `npm run runtime:build`; `npm test` rejects a
+stale index. A full scanner refresh updates it too. `npm run review:refresh`
+regenerates both review and daily layers without a new source scan. Use
+`npm run lead:promote -- --review EXACT_REVIEW_ID` to track a retained full-ad
+review; the command preserves identities and unresolved checks. Promotion does
+not establish current availability or create application documents.
+
+The WCH 823 lead is tracked with its original 17 October observation and holds.
+Retained Dentsu/WSP assessments remain held. New source holds appear as current
+blockers while existing preparation bytes stay readable. A changed record
+revision invalidates pending results; export a new request after editing it.
+
+The performance comparison and its limits are in
+`ops/workflow-optimization-20261017/`. Local page-loading measurements do not
+establish overall application-preparation, hiring, token or cost improvements.
+
 The connected preparation workspace is `/prepare.html`. It covers evidence mapping, document versions, form answers, review, interview examples, learning gaps and recorded progress. Export explicit requests for Codex and import validated results. Start with [the preparation guide](authoring/workbench/README-preparation.md). Historical downloads and application keys remain unchanged.
 
 Private career dashboard based on the existing Career Search v34, with selected research and preparation lessons adapted from Daniel Workbench v30. Current scope: career-only, Toronto/GTA and Ontario-eligible remote. Qualifications, duties, employee terms and CEC/NOC questions remain separate checks.

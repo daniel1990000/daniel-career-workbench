@@ -1,3 +1,12 @@
+17 October authorized workflow/performance implementation: read
+ops/workflow-optimization-20261017/REPORT.txt, VALIDATION.json and RELEASE.json
+for the current tested/published state. The compact daily index, shared holds,
+reviewed-lead promotion, evidence reuse, due/filtered exports, task/timing controls
+and bounded rendering are implemented. Existing browser keys and historical
+downloads remain intact. WCH 823 is a tracked held lead, not a newly cleared
+vacancy. Real application/PDF, source/form and candidate facts remain unresolved
+where stated. No application, employer message or automation was started.
+
 17 October whole-workflow audit and /plan: read
 ops/workflow-audit-20261017/PLAN.txt and VALIDATION.json, plus IMP-014..022 in
 ops/improvements/WORKFLOW-IMPROVEMENTS.txt. Proposed fixes are not implemented.

@@ -45,7 +45,7 @@ for(const r of rows){
 assert.equal(c.window.CAREER_DATA.meta.october13_count,rows.length);
 assert.equal(c.window.CAREER_DATA.meta.october13_pairs,rows.filter(r=>r.packet).length+Object.keys(b.existing_updates||{}).length);
 const subsequent={window:{}};vm.runInNewContext(fs.readFileSync('dist/search-october16-data.js','utf8'),subsequent);
-assert.equal(readDashboard('dist').rows.length,909+rows.length+subsequent.window.OCTOBER16_BATCH.rows.length+JSON.parse(fs.readFileSync('authoring/search_october17/records.json')).rows.length);
+assert.equal(readDashboard('dist').rows.length,909+rows.length+subsequent.window.OCTOBER16_BATCH.rows.length+JSON.parse(fs.readFileSync('authoring/search_october17/records.json')).rows.length+(fs.existsSync('authoring/workbench/promoted-leads.json')?JSON.parse(fs.readFileSync('authoring/workbench/promoted-leads.json')).records.length:0));
 assert(fs.readFileSync('dist/tracking.js','utf8').includes('daniel-career-search-records-v1'));
 assert(fs.readFileSync('dist/pr-tracking.js','utf8').includes('daniel-pr-routes-records-v1'));
 if(b.meta.status==='complete'){

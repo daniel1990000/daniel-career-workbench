@@ -1,0 +1,132 @@
+CAREER WORKBENCH: IMPLEMENTED WORKFLOW AND PERFORMANCE REWORK
+17 October 2026 | Private release facts: RELEASE.json
+
+The daily workflow now loads a compact source-bound index, carries known source
+and preparation holds across views, and provides a complete task/export path.
+The retained full archive, application identities, browser keys and downloads
+remain intact. Publication state belongs to RELEASE.json; source push alone is
+not publication.
+
+MEASURED UI RESULTS
+
+workbench.html: 7.435 s -> 1.391 s; 5.35x baseline/candidate ratio; 81.3% lower median page-ready time.
+  Ranges: before 7.358-7.512 s; after 1.362-1.414 s.
+  Decoded resources 8,155,137 -> 1,074,663 bytes; initial cards 38 -> 8; document height 12,608 -> 3,917 CSS pixels.
+
+prepare.html: 7.495 s -> 1.570 s; 4.77x baseline/candidate ratio; 79.1% lower median page-ready time.
+  Ranges: before 7.398-7.506 s; after 1.529-1.607 s.
+  Decoded resources 8,190,610 -> 1,092,700 bytes; initial cards 0 -> 0; document height 3,453 -> 3,578 CSS pixels.
+
+career-ops.html: 1.902 s -> 1.711 s; 1.11x baseline/candidate ratio; 10.1% lower median page-ready time.
+  Ranges: before 1.884-1.965 s; after 1.671-1.715 s.
+  Decoded resources 1,483,211 -> 1,487,570 bytes; initial cards 139 -> 20; document height 52,958 -> 8,862 CSS pixels.
+
+These are five alternating cold trials per arm/page: 30 real Chromium page
+loads against local static servers, disabled cache, CPU throttle 4, 80 ms latency
+and 1,250,000 bytes/second. Every trial/range and all top-level runtime hashes
+are retained in PERFORMANCE.json. Inputs stayed unchanged through that run and
+still match the release candidate. No page-script error occurred.
+
+The daily pages use about 87% fewer decoded resource bytes. Discovery's initial
+card count falls from 139 to 20 and its document becomes much shorter; its payload
+is slightly larger because it also links the tracked reviewed lead. Its measured
+page-ready improvement is smaller than the daily pages. Do not equate fewer DOM
+nodes or bytes with the same percentage total-time saving.
+
+This experiment does not measure the live host's compression, a real mobile
+phone, warm-cache browsing, source searching, writing, independent review,
+publication effort or hiring success. All applications keeps the complete
+historical runtime. Selecting an archived role in Prepare deliberately loads the
+original larger data. Provider tokens/costs and total preparation-time savings
+remain unknown. Engineering, source checks, failed attempts and corrections are
+outside the page-load stopwatch and have not disappeared.
+
+IMPLEMENTED
+
+- Deterministic workbench-data.js from original datasets, scope, review evidence,
+  promoted registry and checked assessment sources. It keeps 1,002 tracking
+  identities and the full relevant fields of 42 active/held career records, while
+  omitting duplicate embedded resume/letter text and raw archive research from
+  daily startup. Historical selection loads the original archive on demand.
+- Exact regeneration checks reject stale daily/workflow outputs. The scanner and
+  manual review commands share the atomic writer. Registry/overlay mismatch and
+  changed retained evidence are refused. CLI handoffs/preparation still load full
+  original facts, with browser history explicitly unknown when not provided.
+- Shared recorded source/cohort/local-preparation holds in Today, Prepare and role
+  details. New source holds leave historical records readable and their recorded
+  review intact; new ready results must pass current checks. Timed deadlines,
+  full adverts, forms, terms, qualifications and NOC remain independent.
+- Explicit full-primary-review promotion, stable UID and exact-identity/alias
+  checks. WCH 823 / posting 3826 enters tracked preparation as held UID
+  f6a232c2ec20cfdc8eda with original 17 October source time/hash. No fresh vacancy
+  check, newly qualified job, document or submission is implied.
+- Explicit import of three retained Dentsu/WSP assessments into empty preparation,
+  protected against existing local revisions and pending requests. A deduplicated
+  supported-candidate-claim drawer preserves original source hashes, capture
+  dates, evidence categories and proficiency limits. Reuse clears no requirement.
+- Local result validation now checks actual relative original-source bytes as
+  well as actual PDFs. Changed or missing local evidence stops import. HTTPS
+  references still require original capture/factual review; no automatic fetch or
+  claim of remote-byte authentication was added.
+- Due-task-first exports, due-only queues and explicit overall/filtered selection.
+  Exports retain exact identities, source limitations and browser provenance,
+  while excluding personal application notes/contact details as before.
+- Four initial actions per Today group; accessible Show more. Discovery renders
+  20 rows and searches precomputed text, with counts and reachability of all rows.
+- Explicit next-action, optional due date and private contact/referral route
+  editor using existing application fields. It preserves submission/outcome state
+  and sends nothing. Phase timing records only explicitly started/stopped time,
+  advances preparation revision and invalidates stale pending results.
+- Scoped light-header text colors, employer-coverage grid/prose reflow at 320/390,
+  actual generated-document links where the reference is downloadable, and
+  operating/maintenance documentation. Existing submitted-version, interview,
+  learning, progress and backup behavior remains available.
+
+VERIFICATION
+
+Complete npm test passes: 43 Node tests, scanner/cohort/Python checks,
+630/630 retained-field checks across 42 roles, original download/data preservation
+and checkpoint tamper/recovery checks. Both upstream metadata checks are current.
+The narrow historical count tests include the additive held UID while preserving
+all original identity/document/status comparisons. The UI preservation allowlist
+adds only app.js and employer-coverage HTML to previously allowed UI changes;
+4,875 original files remain byte-identical and candidate/application files remain
+protected. No historical PDF or ZIP was rewritten or recertified.
+
+Real Chromium checks cover five pages at 1440/390/320 and representative visual/
+keyboard inspection. Browser request -> local validation -> import, stale replay,
+complete backup restore, explicit corrupt recovery, application tick propagation,
+filtered/due exports, retained assessments, candidate reuse, task editing, phase
+timing, WCH preparation and historical loading pass in isolated test storage.
+Actual user browser records were never inspected or modified. This does not
+certify Safari/iOS, assistive technology, every interaction or full WCAG conformance.
+
+FAILED ATTEMPTS RETAINED
+
+Initial pagination tests expected all rows at once; final tests require bounded
+rendering and full Show more reachability. Additive WCH identity changed exact
+counts and derived history; old fields remain checked. Recovery fixtures exposed
+an optional-scope-file assumption and the daily-writer helper's root scope; both
+were corrected. An initial exploratory performance run was interrupted during
+source/QA changes. Only the final isolated frozen-input run supports the metrics.
+Raw command logs and browser artifacts stay under work/optimization/ outside the
+published bundle. VALIDATION.json retains the bounded verification receipt.
+
+REMAINING EVIDENCE AND CAPACITY
+
+The software supports a supervised search; it cannot establish missing candidate
+facts, current employer form acceptance, actual submission history or immigration
+eligibility. Outlook/coordination, project dates, monitored contact details,
+permit conditions, NOC duty boundaries and inaccessible sources remain held where
+recorded. The real accepted-new-PDF/full-effort pilot remains evidence-dependent.
+Every actual new/revised PDF still needs independent factual and every-page visual
+review against exact bytes. No review receipt, screening answer or factual event
+was fabricated. No employer message, application, unattended monitor, schedule or
+new model provider was introduced.
+
+The host still has a 256 MiB expanded input limit. PACKAGE.json records exact-commit
+Git-blob verification and remaining headroom. Keep historical URLs intact; future
+large additions need a compatible asset-delivery design before moving any file.
+The Sites helper is unavailable in this image, so native credential-based source
+reconciliation/push plus the repository's exact-commit archive guard are used.
+Private access is retained; RELEASE.json records source and deployment receipts.

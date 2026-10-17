@@ -341,3 +341,77 @@ checkbox harness timed out after click; the final harness uses click plus actual
 storage and cross-page assertions. Initial output is retained. No runtime fix
 was needed for that harness change. Browser/script success does not certify
 historical PDFs, inaccessible employer forms, factual fit or hiring outcomes.
+
+AUTHORIZED IMPLEMENTATION FOLLOW-UP
+Daniel requested implementation and substantial time/efficiency improvements,
+including rework where useful. See ops/workflow-optimization-20261017/REPORT.txt,
+PROTOCOL.txt, VALIDATION.json and RELEASE.json for measured/release facts. Earlier
+proposals and failures remain above; the outcomes below supersede their status.
+
+IMP-014 outcome: implemented shared Readiness assessment and a derived workflow
+layer. Today, Prepare and role details retain exact source/cohort holds. Browser
+preparation adds current local holds; a newly inherited hold does not make an
+older record unreadable or erase its recorded review. New ready results must
+satisfy current checks. Timed source deadlines and unknown forms stay separate.
+
+IMP-015 outcome: implemented explicit, idempotent retained-review promotion.
+WCH 823 / Dayforce 3826 is tracked as UID f6a232c2ec20cfdc8eda, held, with the
+original source hash/date, related-degree/form/history/terms/NOC checks and no
+documents. Repeat promotion returns the existing identity. Inaccessible full
+adverts cannot be promoted as new. Discovery links the tracked review to Prepare.
+No new availability observation, application or qualification is implied.
+
+IMP-016 outcome: implemented due-task-first action exports, due-only export and
+explicit overall-queue versus filtered-results selection. Real browser tests
+confirm the saved due task appears in the export and filtered Dentsu results
+stay filtered. Preparation tasks do not record an employer contact as sent.
+
+IMP-017 outcome: fixed generator and employer-coverage prose/grid wrapping at
+320/390 widths. Scoped light-header colors make Today/Prepare names readable.
+Real screenshots and keyboard checks cover representative desktop/mobile pages;
+this is not a complete accessibility certification or a real-phone/Safari test.
+
+IMP-018 outcome: implemented a deterministic compact daily index, lazy original
+archive loading, four initial actions per Today group, 20 Discovery rows with
+Show more, and precomputed discovery search text. All historical UIDs and files
+remain available. All applications keeps its historical runtime. Five alternating
+cold trials per arm/page measure local page-ready time under fixed conditions;
+exact values, ranges, source hashes and limits are in the release report.
+
+IMP-019 outcome: real browser request -> local result validation -> import,
+stale replay, complete restore, corrupt recovery, submission-tick propagation,
+retained assessment, evidence reuse, task/timer and historical loading pass.
+These are isolated synthetic software fixtures. A real newly accepted application
+PDF/full-effort pilot remains held on current role/candidate/form facts and actual
+independent artifact review. No review receipt or hiring result was invented.
+
+IMP-020 outcome: added a private contact/referral next-step editor using the
+existing application store fields, with optional explicit due dates. It preserves
+submission state and sends nothing. Existing source coverage/error/cap reporting
+remains intact; useful-lead yield and contact outcomes still need real manual
+records. No new feed, paid provider, unattended scan or schedule was introduced.
+
+IMP-021 outcome: added explicit loading of three hash-checked retained assessment
+records and a deduplicated bank of supported candidate claims from those sources.
+User-selected reuse keeps category, proficiency level, capture date and source
+hash, advances revision, and clears no requirement or hold. Local work/pending
+requests cannot be overwritten by a seed. Outlook, project dates, contact details,
+permit conditions and other material unknowns remain evidence-dependent.
+
+IMP-022 outcome: existing submitted-version, interview, learning and progress
+tools are preserved. The preparation guide and task/phase controls support the
+operating loop; a timer measures only explicitly recorded intervals. Actual
+submission versions, interview feedback and written-offer checks still require
+real events/evidence. No cause of rejection, total-time saving or PR outcome is
+claimed. Unknown provider usage and cost remain unknown.
+
+Validation history: initial pagination checks assumed all cards rendered at once;
+revised checks require bounded rendering and access to every result via Show more.
+The additive held UID required updating exact total-count checks while retaining
+all historical field comparisons. Derived review was regenerated after that UID
+entered history. Offline recovery found a missing optional scope fixture and then
+a root-argument issue in daily-index synchronization; both were corrected and
+the original failures retained locally. The scanner now uses the same atomic
+runtime writer as manual regeneration. Preserved original data/documents and
+saved-scan integrity checks remain active. The paired UI report distinguishes
+these engineering/QA efforts from measured page-loading time.

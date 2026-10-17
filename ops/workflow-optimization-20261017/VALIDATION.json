@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "at": "2026-10-17T21:21:17.052196+00:00",
+  "state": "passed_candidate_checks",
+  "checks": {
+    "nodeTests": 43,
+    "nodePassed": 43,
+    "nodeFailed": 0,
+    "completeNpmTest": "passed",
+    "quality": {
+      "cases": 42,
+      "checks": 630,
+      "passed": 630,
+      "meaning": "Retained-field preservation, not independent factual accuracy."
+    },
+    "upstreamChecks": "Both current at 21:19 UTC; no automatic adoption."
+  },
+  "preservation": {
+    "status": "passed",
+    "baselineVersion": 34,
+    "unchangedOriginalFiles": 4875,
+    "allowedNavigationChanges": 2,
+    "allowedSavedScanChanges": 2,
+    "allowedDiscoveryUIChanges": 3,
+    "savedScanVerification": {
+      "runDirectory": "authoring/career-ops/runs/2026-10-17T17-00-11-919Z",
+      "checkedAt": "2026-10-17T17:14:58.717Z",
+      "outputHash": "a1114e66fac207b55caeaa57a5b79d9f9822ef360068f2ad0d44f5893a801a10"
+    },
+    "existingDataAndDocumentsUnchanged": true,
+    "browserHistory": "Not accessible from this source check; storage keys and browser behavior are covered by regression tests."
+  },
+  "performance": {
+    "file": "PERFORMANCE.json",
+    "allRuntimeInputsUnchangedDuringExperiment": true,
+    "runs": 30,
+    "scriptErrors": 0
+  },
+  "browser": {
+    "engine": "154.0.8037.57",
+    "pageVisits": 15,
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "pageErrors": 0,
+    "failedResponses": 0,
+    "interactionChecks": [
+      {
+        "name": "Today search",
+        "passed": true,
+        "count": "Showing 2 of 2 actions"
+      },
+      {
+        "name": "Today browser handoff",
+        "passed": true,
+        "cases": 5
+      },
+      {
+        "name": "Real browser request -> local result validator -> browser import",
+        "passed": true,
+        "revision": 2,
+        "applicationBytesPreserved": true
+      },
+      {
+        "name": "Replayed result rejected",
+        "passed": true
+      },
+      {
+        "name": "Complete browser backup -> empty-profile restore",
+        "passed": true
+      },
+      {
+        "name": "Corrupt preparation stops export; explicit recovery retains original",
+        "passed": true
+      },
+      {
+        "name": "Application checkbox -> Today removes submitted role",
+        "passed": true,
+        "scope": "isolated browser fixture only"
+      },
+      {
+        "name": "Due task included in next-5 export",
+        "passed": true,
+        "dueTaskVisible": true
+      },
+      {
+        "name": "Discovery tabs, scope and search",
+        "passed": true,
+        "result": "Showing 20 of 182 matching results (389 total)"
+      },
+      {
+        "name": "Employer coverage search",
+        "passed": true
+      },
+      {
+        "name": "Keyboard skip link focus",
+        "passed": true,
+        "focus": {
+          "text": "Skip to next actions",
+          "outline": "rgb(72, 134, 120) solid 3px",
+          "rect": {
+            "x": 20,
+            "y": 10,
+            "width": 169.65625,
+            "height": 48.796875,
+            "top": 10,
+            "right": 189.65625,
+            "bottom": 58.796875,
+            "left": 20
+          }
+        }
+      },
+      {
+        "name": "Keyboard after skip activation",
+        "focus": {
+          "tag": "SELECT",
+          "id": "wb-export-scope",
+          "text": "Overall priority queueCurrent search results"
+        }
+      },
+      {
+        "name": "Task/referral editor preserves submission; phase timer records effort",
+        "passed": true
+      },
+      {
+        "name": "Historical preparation loads on demand with original downloads",
+        "passed": true
+      },
+      {
+        "name": "Candidate reuse retains original references and qualification holds",
+        "passed": true
+      },
+      {
+        "name": "Promoted WCH is available with retained holds",
+        "passed": true
+      }
+    ],
+    "actualUserHistory": "Not inspected; isolated local browser fixtures only."
+  },
+  "newTrackedLead": {
+    "uid": "f6a232c2ec20cfdc8eda",
+    "requisition": "823",
+    "state": "held",
+    "sourceObservation": "2026-10-17T17:02:38.689951+00:00",
+    "freshSourceCheck": false,
+    "newPdfs": 0
+  },
+  "limits": [
+    "Cold localhost page-ready comparison with emulated CPU/network; no overall task/hiring/token/cost claim.",
+    "All applications retains full historical runtime; old-role preparation loads its archive explicitly.",
+    "Current browser history, final employer forms and unresolved candidate/immigration facts remain unknown.",
+    "No real newly accepted PDF or full-effort application pilot; independent factual/every-page review still required.",
+    "One headless Chromium engine, representative screenshots/keyboard paths; not full accessibility or real-device certification."
+  ],
+  "localEvidence": "work/optimization/",
+  "productRuntimeHashes": {
+    "ai-search-october13.html": "d5fd9c6740c6562f6534bd05f410eae7ea2ec5aa16e80bb45507c87f81ff471a",
+    "app.js": "b3bbaa3408b4d3a97d7599091eca784cc5c05284e20ca5d9a4fa0e079c646349",
+    "availability-data.js": "58c231e5dfefa9bc494e79efc0f11d5701e8ce8cfbd97c4443014d69665d86a6",
+    "availability.js": "9c367f7e7893e101011a73ecbb59a05504de4125d14bf57d8af5cab77eab0313",
+    "career-cec-october16.html": "1cc6dd5593474335ac50121ac5ca0eb947e3a2879fbdabdadc3e6e6566ab429f",
+    "career-ops-data.js": "e40348e7721071b1aa3be7642e10780d238f90780613901cd0e5a8af4067157e",
+    "career-ops-overlay.js": "e35f36ff4beb68ec3b0761bc2a6c3eaa88290daedc1ce1ed4c2e6027610e53a6",
+    "career-ops.css": "e0cfdda36cb6b172d9db6defe7c6655032aa1d5d083927edf8a7a6935abb50c9",
+    "career-ops.html": "19b2abd4c3e56f00724389a8a2a377028b96a10a274f6babe4a5f802218de6a4",
+    "career-ops.js": "7e70eef920310327da8016bb728c93e61f5f23799830b68d0d0eae92cabb1a56",
+    "career-review-data.js": "5f1e20d8fdaece2640f537abde73594f94489c1fca801e1d8b0da060cc6dce1b",
+    "career-scope-data.js": "867481108cd8828b468723f9e246cf375a187e7f1dbc9ceec442eebab803d8cb",
+    "data.js": "e3b45e570253eba35cd566572cf87cce5e1f4386c7f13999baf40f3b9125b0c0",
+    "direct-employer-search-october17.html": "cae89122c40ec37611b2795436718e1e73830dc736f3f82dc59cbb37b121d516",
+    "expansion.css": "a8f53e0f825c54234317154c04ded5ec7bcb448738b5253403a4245f1a976ac4",
+    "full-search-october06.html": "48438f152d0739a4ec94ff1290022c8e469cdd1be316828739a0dcacb8e112cf",
+    "full-search-october10.html": "a9cf3a82a011369b062706cdedb78c90a461e29af074c41bb250d7fa43100020",
+    "full-search-october16.html": "a229661377e6c1f87234d076fb574b6c3dd696406e770fa5ec549851807e5d16",
+    "index.html": "14cb4689b309fd22751a0149a81e98f06441ebefcb8a655996a066e6dcb97927",
+    "job-review-october17.html": "a494ea20a8586150c11e65f59d2b16632a718f53c2c96bcec3b6b8052a33072b",
+    "pair-zip.js": "4d00e0fcb2959b15330a82352e40fb46c0b7a4fbc3fe0beeb1e44af173b7845c",
+    "pr-app.js": "43eac735e29bd899ae14aeb473d74e68edddbb75e948bd590016fb2653e8a326",
+    "pr-data.js": "76729b5e8a5be12c427db15605029bb8d82556b0003d3270ac4239b761fe41e5",
+    "pr-tracking.js": "d547e5843dc053e1d6cf82e7bea80461f839c24c1e3329e517b5448629cdc257",
+    "pr.css": "e48e1e752d6e7aea09fcb15e2e4317ff23718c7570586144c8464d0275865084",
+    "pr.html": "832ff65980cfd0d4223d814cc4d3769c4720610483cafc2e0a46c0b8e26b7bb0",
+    "preparation-core.js": "4af4b94bc699487a83e59062d4bf27e0b0fd36911efb0a23fd0bc5c0c1c0f26d",
+    "preparation-ui.js": "91b63d3036514569da24dee21ec1b76a7bd752e301ba4735df297b040ad259c8",
+    "preparation.css": "2340233ac2259ce94ffb0e06014a3b6c04cc48f4b12fa4c7c652dbef91180c16",
+    "prepare.html": "213defffbc757b125491439b5ed43161d0931c1f1e96c9a4de8d4a402136eccc",
+    "ranking.js": "c6e873341a0a24c3fd8e6948d397d7f3adefd270b8e810b9a0a754aaf794d9e5",
+    "readiness-core.js": "648df46e620e11b65308c8b39635d10c484ba1173a7a7c3ddf9ac264fcfe6a82",
+    "reviewed-leads-data.js": "45ca471d354ff0602797d839a122246783e5db55a3619fe9c1174972fa7357f5",
+    "runtime-loader.js": "d027984ba27b4531661f4c179298fd91a82b6dd6398c9f4be3feba5b8d5e6dd3",
+    "search-october06-data.js": "39ee1063a686fe1cb8dd0800c6fcd8ec668ca86774eae09349532e28358e0baa",
+    "search-october06-overlay.js": "de106b2acc2702210da5d738575c0ff9c6d6f374c9fbad03e0dbf1c6c989a6d3",
+    "search-october10-data.js": "3f734c74258774350b39f79e1374ee9ac90a819d7677e6e4afc3bdd302877ede",
+    "search-october10-overlay.js": "ac013acfe9b967c6c1f8da7641df81dc8ec610c6b5a1f2187b6ad3184a811960",
+    "search-october13-data.js": "77473703d14978b4dc7cb71a25032d74bb01b2bdacb91ce1b3d0aa0b01561792",
+    "search-october13-overlay.js": "8e00400db0b540a522eb7f20ce1a42c5f07a906f17fc05ed00c00d2b6cd5e6b9",
+    "search-october16-data.js": "c7533fd519f326015caace4af6af935d289c1de40c8392f4e3286bef928b6263",
+    "search-october16-overlay.js": "ba92ad7c1a6584038d2a5d9045da5ca2492e2a0fda4928628a1c0600b1151da9",
+    "search-october17-data.js": "e27634b13fdf48e067634246b2486492384dcbd748e9d8d20fc788180941eb23",
+    "search-october17-overlay.js": "f923e6d4d018d44c2734efc5fccaa98917ac6d3c8bdae7b34dc92d9c8b8ee8fa",
+    "styles.css": "397dd40bb2325d76e9063dc0de8bb35cb72d035fbb3f54d4398f96cbb02f02c9",
+    "tracking.js": "7bab08f41459a194c6afffa575ba21f6d5577739bf642588cdc7c1c6d985dce6",
+    "workbench-core.js": "3145157b929d2600f4f181b234d1ab139db387218f17b30916e23b7b42304a02",
+    "workbench-data.js": "d8bd5d0a6da186338e6258009a0abc891203920daa5dfc8ff71e0382b28f0838",
+    "workbench.css": "d95c44bf21a5280575419451907eddc1cc5e31129a3c97e50b9bb184cafdefea",
+    "workbench.html": "7d984bcf68ba1e084017db0dfa1813fb6bbf9ae8484ca9dc19646f96a3f105a0",
+    "workbench.js": "84e022a1f40c3fc7d86edcd4e5b3716f4031e9fe19cf86c86322f61ad1c25b19",
+    "workflow-data.js": "9e8b718130a693794a2a33620aca72223cad06815850d8821e5406f54b0f3811",
+    "wsp-referral-october16.html": "c2fb978eaedc896d331138836d7bada54bb2d8c37e31857d678c43a6a21b221d"
+  },
+  "deployment": "Recorded separately in RELEASE.json"
+}
