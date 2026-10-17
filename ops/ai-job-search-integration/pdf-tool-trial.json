@@ -1,0 +1,58 @@
+[
+  {
+    "path": "dist/batch_2026-10-16/O16-001/Daniel_Spurr_resume.pdf",
+    "sha256": "c15d0618552414a810a71e26cf6175b0fe6325da7f5917b78dca10e8db4111cd",
+    "verify_pdf.py": {
+      "exitCode": 0,
+      "stdout": "Verified dist/batch_2026-10-16/O16-001/Daniel_Spurr_resume.pdf (extractor: pypdf, pages: 1)\n",
+      "stderr": ""
+    },
+    "verify_layout.py": {
+      "exitCode": 0,
+      "stdout": "dist/batch_2026-10-16/O16-001/Daniel_Spurr_resume.pdf: 1 page(s) (page count is verify_pdf.py's job, not checked here)\n  p1: text y 34..672 of 792pt | bottom 120pt (15%) | largest gap 45pt at y73\nlayout: clean\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "dist/batch_2026-10-16/O16-001/Daniel_Spurr_cover_letter.pdf",
+    "sha256": "1e4235547d7ead03042769efd6719edfd93cdab0f70bb64afe275425e78008ed",
+    "verify_pdf.py": {
+      "exitCode": 0,
+      "stdout": "Verified dist/batch_2026-10-16/O16-001/Daniel_Spurr_cover_letter.pdf (extractor: pypdf, pages: 1)\n",
+      "stderr": ""
+    },
+    "verify_layout.py": {
+      "exitCode": 0,
+      "stdout": "dist/batch_2026-10-16/O16-001/Daniel_Spurr_cover_letter.pdf: 1 page(s) (page count is verify_pdf.py's job, not checked here)\n  p1: text y 34..489 of 792pt | bottom 303pt (38%) | largest gap 41pt at y73\nlayout: clean\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_resume.pdf",
+    "sha256": "52bab1b15ee7db3ce7d29ae7765739ff510887e9de318468bbe6ea458e936c17",
+    "verify_pdf.py": {
+      "exitCode": 0,
+      "stdout": "Verified dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_resume.pdf (extractor: pypdf, pages: 1)\n",
+      "stderr": ""
+    },
+    "verify_layout.py": {
+      "exitCode": 0,
+      "stdout": "dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_resume.pdf: 1 page(s) (page count is verify_pdf.py's job, not checked here)\n  p1: text y 46..626 of 792pt | bottom 166pt (21%) | largest gap 27pt at y46\nlayout: clean\n",
+      "stderr": ""
+    }
+  },
+  {
+    "path": "dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.pdf",
+    "sha256": "2f3be709d1ed54d848d6dbb0f4ded44b58a998627366557699125e7058dc52c3",
+    "verify_pdf.py": {
+      "exitCode": 0,
+      "stdout": "Verified dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.pdf (extractor: pypdf, pages: 1)\n",
+      "stderr": ""
+    },
+    "verify_layout.py": {
+      "exitCode": 0,
+      "stdout": "dist/applications_2026-10-17/WSP_96713/Daniel_Spurr_WSP_96713_cover_letter.pdf: 1 page(s) (page count is verify_pdf.py's job, not checked here)\n  p1: text y 55..388 of 792pt | bottom 404pt (51%) | largest gap 31pt at y118\nlayout: clean\n",
+      "stderr": ""
+    }
+  }
+]

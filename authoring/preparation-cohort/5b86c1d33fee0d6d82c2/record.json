@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "uid": "5b86c1d33fee0d6d82c2",
+  "identity": {
+    "uid": "5b86c1d33fee0d6d82c2",
+    "requisition": "R1130852",
+    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Account-Coordinator_R1130852-1"
+  },
+  "revision": 1,
+  "updatedAt": "2026-10-17T13:12:31.666Z",
+  "state": "held",
+  "holds": [
+    "Check Office proficiency and truthful agency-support examples. Confirm employee/NOC conditions and application history; no prior agency employment is established."
+  ],
+  "sources": [
+    {
+      "id": "advert",
+      "kind": "advert",
+      "reference": "authoring/preparation-cohort/account.json",
+      "capturedAt": "2026-10-17T13:00:38.277782+00:00",
+      "sha256": "0465e74564762edd856ba7d10ea90bf84d9b978f12a8a58ac5add2225bf13410",
+      "original": true,
+      "summary": "Current official employer response; complete text retained in local authoring files."
+    },
+    {
+      "id": "v15",
+      "kind": "candidate",
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "capturedAt": "2026-10-17T13:12:31.666Z",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "original": true,
+      "summary": "Authoritative project record; retain its stated original-source limitations."
+    },
+    {
+      "id": "preferences",
+      "kind": "candidate",
+      "reference": "authoring/current_preferences.md",
+      "capturedAt": "2026-10-17T13:12:31.666Z",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "original": true,
+      "summary": "Authoritative project record; retain its stated original-source limitations."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "excel",
+      "claim": "Daniel confirmed confident PivotTables and VLOOKUP use on 16 October 2026.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "preferences"
+      ],
+      "level": "user-confirmed use; no professional-duration claim",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "powerpoint",
+      "claim": "Daniel confirmed extensive PowerPoint use across both degrees.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "academic",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "paid",
+      "claim": "Outlier freelance senior review included factual/data checks and concurrent projects with different specifications and deadlines; November 2024 to September 2026.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "paid freelance review; no staff-management claim",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "clients",
+      "claim": "Built and manages WordPress sites for two businesses, including client briefs, content and client communication.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "client projects; no agency-employment or unaided-coding claim",
+      "verification": "supported",
+      "confirmedAt": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "wording": "Up to 1 year of relevant experience (including internships or co-op placements)",
+      "importance": "essential",
+      "category": "experience",
+      "status": "unresolved",
+      "evidenceIds": [
+        "clients"
+      ],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Relevant entry-level account support"
+    },
+    {
+      "id": "requirement-2",
+      "wording": "Strong verbal and written communication skills",
+      "importance": "essential",
+      "category": "skill",
+      "status": "partially supported",
+      "evidenceIds": [
+        "paid",
+        "clients"
+      ],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Written and verbal communication"
+    },
+    {
+      "id": "requirement-3",
+      "wording": "Highly organized with the ability to manage multiple priorities and deadlines",
+      "importance": "essential",
+      "category": "experience",
+      "status": "supported",
+      "evidenceIds": [
+        "paid"
+      ],
+      "sourceId": "advert",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "requirement-4",
+      "wording": "Detail-oriented with a proactive and solutions-focused mindset",
+      "importance": "essential",
+      "category": "skill",
+      "status": "partially supported",
+      "evidenceIds": [
+        "paid"
+      ],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Specific accuracy example"
+    },
+    {
+      "id": "requirement-5",
+      "wording": "Comfortable working both independently and collaboratively within a team",
+      "importance": "essential",
+      "category": "experience",
+      "status": "partially supported",
+      "evidenceIds": [
+        "paid",
+        "clients"
+      ],
+      "sourceId": "advert",
+      "gap": "experience",
+      "skill": "Collaborative project work"
+    },
+    {
+      "id": "requirement-6",
+      "wording": "Eager to learn, grow, and take on new challenges",
+      "importance": "essential",
+      "category": "skill",
+      "status": "unresolved",
+      "evidenceIds": [],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Learning motivation"
+    },
+    {
+      "id": "requirement-7",
+      "wording": "Adaptable in a dynamic, fast-paced environment",
+      "importance": "essential",
+      "category": "experience",
+      "status": "unresolved",
+      "evidenceIds": [],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Adaptability example"
+    },
+    {
+      "id": "requirement-8",
+      "wording": "Resourceful in finding information and solving problems",
+      "importance": "essential",
+      "category": "skill",
+      "status": "supported",
+      "evidenceIds": [
+        "paid"
+      ],
+      "sourceId": "advert",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "requirement-9",
+      "wording": "Passion for advertising, marketing, or creative industries",
+      "importance": "essential",
+      "category": "skill",
+      "status": "unresolved",
+      "evidenceIds": [],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Candidate motivation"
+    },
+    {
+      "id": "requirement-10",
+      "wording": "Proficiency in Microsoft Office (Word, Excel, PowerPoint, Outlook)",
+      "importance": "essential",
+      "category": "skill",
+      "status": "partially supported",
+      "evidenceIds": [
+        "excel",
+        "powerpoint"
+      ],
+      "sourceId": "advert",
+      "gap": "evidence",
+      "skill": "Outlook proficiency"
+    }
+  ],
+  "gates": [
+    {
+      "category": "qualifications",
+      "status": "unresolved",
+      "reason": "Relevant education/project evidence exists; remaining essential Office/experience criteria require checks.",
+      "sourceIds": [
+        "advert",
+        "v15"
+      ]
+    },
+    {
+      "category": "location",
+      "status": "supported",
+      "reason": "Current official advert lists Toronto, within the authorized GTA scope; attendance and commute details still require confirmation.",
+      "sourceIds": [
+        "advert"
+      ]
+    },
+    {
+      "category": "employee terms",
+      "status": "unresolved",
+      "reason": "Advert states full-time and permanent; actual Canadian employee contract remains unverified.",
+      "sourceIds": [
+        "advert"
+      ]
+    },
+    {
+      "category": "authorization",
+      "status": "unresolved",
+      "reason": "User confirmed permit expiry month February 2028; exact printed conditions and future authorization questions remain unknown.",
+      "sourceIds": [
+        "preferences"
+      ]
+    },
+    {
+      "category": "NOC/CEC",
+      "status": "unresolved",
+      "reason": "Keep duties, NOC comparison and immigration eligibility separate. No current individual CEC determination was performed.",
+      "sourceIds": [
+        "advert",
+        "preferences"
+      ]
+    },
+    {
+      "category": "history",
+      "status": "unresolved",
+      "reason": "User does not know current tracker status and supplied no browser export. Repeat-application check remains required.",
+      "sourceIds": []
+    }
+  ],
+  "research": [],
+  "documents": [],
+  "formAnswers": [],
+  "reviews": [],
+  "findings": [],
+  "examples": [],
+  "submittedDocumentIds": [],
+  "learningPlans": [],
+  "nextAction": "Check Office proficiency and truthful agency-support examples. Confirm employee/NOC conditions and application history; no prior agency employment is established.",
+  "effort": [
+    {
+      "activity": "collection",
+      "seconds": 1,
+      "recordedAt": "2026-10-17T13:00:38.277782+00:00",
+      "note": "Measured complete curl invocation for the current official advert."
+    }
+  ]
+}

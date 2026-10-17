@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "receipts": [
+    {
+      "query": "research analyst",
+      "url": "https://freehire.me/api/v1/agent/jobs/search?q=research+analyst&countries=CA&limit=10&offset=0&semantic_ratio=0&include_description=true&description_format=text&posted_within_days=30",
+      "httpStatus": "200",
+      "exitCode": 0,
+      "seconds": 1.2715824279999879,
+      "sha256": "639753477ffe4af7508b80b68c82944e6a7f3257bb370484aa7dbb3d81ad4980",
+      "capturedAt": "2026-10-17T13:03:38.676530+00:00",
+      "error": ""
+    },
+    {
+      "query": "environmental",
+      "url": "https://freehire.me/api/v1/agent/jobs/search?q=environmental&countries=CA&limit=10&offset=0&semantic_ratio=0&include_description=true&description_format=text&posted_within_days=30",
+      "httpStatus": "200",
+      "exitCode": 0,
+      "seconds": 0.31725985399998535,
+      "sha256": "924d0f7f1f1d2f6c9b0dfe5e8623f374a1d67e7b108b5768f84df9d10e1b2e99",
+      "capturedAt": "2026-10-17T13:03:38.994182+00:00",
+      "error": ""
+    }
+  ],
+  "queries": 2,
+  "postings": 20,
+  "uniqueCanonicalIdentities": 20,
+  "sourceFailures": 0,
+  "knownDashboardMatches": 0,
+  "exactDuplicates": 0,
+  "possibleAliases": [
+    "University of Waterloo research-financial postings have employer/title aliases and differing requisition suffixes; do not silently collapse them."
+  ],
+  "sourceQuality": [
+    "CA query includes a Sacramento US role and a Saint Paul entry labelled Canada. Country facets need employer/location verification.",
+    "Aggregator enrichments are excluded from candidate facts and final requirements.",
+    "CAMH clinical research advert includes MRI/rTMS and patient-experience requirements; do not infer these from academic SPSS/NVivo.",
+    "Local environmental-services cleaning role falls outside the career-only scope; environmental management roles require substantial sector experience."
+  ],
+  "coreScannerDecisions": [
+    {
+      "company": "Centre for Addiction and Mental Health",
+      "title": "Research Analyst - Slaight Centre Research",
+      "location": "Toronto, ON, Canada",
+      "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1931",
+      "decision": "Needs full advert review",
+      "existing_uid": null
+    },
+    {
+      "company": "uwaterloo",
+      "title": "Research Financial Analyst",
+      "location": "Waterloo, Ontario, Canada",
+      "url": "https://uwaterloo.wd3.myworkdayjobs.com/uw_careers/job/Waterloo-Ontario-Canada/Research-Financial-Analyst_2026-02809-1",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "University of Waterloo",
+      "title": "Research Financial Analyst",
+      "location": "Waterloo, Ontario, Canada",
+      "url": "https://uwaterloo.wd3.myworkdayjobs.com/uw_careers_tis/job/Waterloo-Ontario-Canada/Research-Financial-Analyst_2026-02809",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "Nova Scotia Health",
+      "title": "Research Project Coordinator Analyst - Cancer Care - Department of Research",
+      "location": "",
+      "url": "https://jobs.nshealth.ca/nsha/job/Halifax-Research-Project-Coordinator-Analyst-Cancer-Care-Department-of-Research-Nova-B3H-2Y9/606465217/",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "pelmorex",
+      "title": "Marketing Research Analyst - Bilingual (Analyste en recherche marketing)",
+      "location": "Oakville, Canada",
+      "url": "https://jobs.lever.co/pelmorex/99b2074a-7c21-429a-8b22-f1e7697d37c5",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "Minnesota Direct Care and Treatment",
+      "title": "Data Analyst / Research Analysis Specialist Senior",
+      "location": "Saint Paul, Canada",
+      "url": "https://en-ca.whatjobs.com/pub_api__cpl__146626441__7103?geoID=5314&utm_campaign=publisher&utm_medium=api",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "University of Waterloo",
+      "title": "Graduate Research Assistant - Central Prairies Living Lab Data Analyst",
+      "location": "Waterloo, Ontario, Canada",
+      "url": "https://uwaterloo.wd3.myworkdayjobs.com/CUPE_5524/job/Waterloo-Ontario-Canada/Graduate-Research-Assistant---Central-Prairies-Living-Lab-Data-Analyst---Fall-2026_2026-03311",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "Allstate Insurance Company",
+      "title": "Accounting Senior Research Analyst",
+      "location": "Canadian Head Office",
+      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Canadian-Head-Office/Accounting-Senior-Research-Analyst_R36168",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "City of Mississauga",
+      "title": "Business Analyst, Economic Development Research",
+      "location": "",
+      "url": "https://jobs.mississauga.ca/job/Mississauga-Business-Analyst%2C-Economic-Development-Research-ON/606527017/",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "Alberta Innovates",
+      "title": "Senior Data Analyst",
+      "location": "Edmonton, AB, CA",
+      "url": "https://jobs.dayforcehcm.com/en-US/innovates/albertainnovates/jobs/567",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "jobgether",
+      "title": "Environmental Project Manager",
+      "location": "Canada",
+      "url": "https://jobs.lever.co/jobgether/dcd8f068-95ef-4e8e-94a0-3776df06a42f",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "gflenv",
+      "title": "Environmental Health and Safety Advisor",
+      "location": "Rosslyn, Ontario",
+      "url": "https://wd3.myworkdaysite.com/recruiting/gflenv/Careers/job/Rosslyn-Ontario/Environmental-Health-and-Safety-Advisor_R40177",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "gflenv",
+      "title": "Environmental Class 5/3 Driver",
+      "location": "Delta, British Columbia",
+      "url": "https://wd3.myworkdaysite.com/recruiting/gflenv/Careers/job/Delta-British-Columbia/Environmental-Class-5-3-Driver_R40180",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "GHD",
+      "title": "Environmental Engineer or Scientist (Field) - Emergency Response",
+      "location": "Edmonton, AB, Canada",
+      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/28235",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "Trillium Health Partners",
+      "title": "Environmental Associate (Full Time) M Patient Support Services",
+      "location": "Mississauga, ON, Canada",
+      "url": "https://iadyup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/8632",
+      "decision": "Needs full advert review",
+      "existing_uid": null
+    },
+    {
+      "company": "John Deere",
+      "title": "Environmental Health & Safety Specialist",
+      "location": "",
+      "url": "https://jobs.deere.com/eightfold/job/LANGLEY-Environmental-Health-&-Safety-Specialist-Brit-V4W-3Y2/1439659000/",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "scm",
+      "title": "Environmental Project Manager, Hybrid- Edmonton, Alberta, Canada",
+      "location": "Edmonton",
+      "url": "https://scm.wd3.myworkdayjobs.com/DaviesNorthAmerica/job/Edmonton/Environmental-Project-Manager--Hybrid--Edmonton--Alberta--Canada_R0007126",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "Clean Harbors",
+      "title": "Environmental Sales Rep",
+      "location": "Sacramento, CA, United States",
+      "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/162101",
+      "decision": "Outside location filter or location missing",
+      "existing_uid": null
+    },
+    {
+      "company": "GHD",
+      "title": "Environmental Engineer or Scientist",
+      "location": "Calgary, AB, Canada",
+      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29037",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    },
+    {
+      "company": "VINCI Construction Grands Projets Canada",
+      "title": "Environmental Manager H/F",
+      "location": "toronto , Canada",
+      "url": "https://jobs.vinci.com/en/job/bay-street-corridor/environmental-manager-h-f/1440/45471340544",
+      "decision": "Outside title filters",
+      "existing_uid": null
+    }
+  ],
+  "preliminaryLeads": [
+    {
+      "id": "research-analyst-slaight-centre-research-centre-for-addiction-and-mental-health-glxo5vr7",
+      "title": "Research Analyst - Slaight Centre Research",
+      "company": "Centre for Addiction and Mental Health",
+      "location": "Toronto, ON, Canada",
+      "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1931",
+      "description": "The Slaight Family Centre for youth in transition serves people who are at-risk for, or at early stages of severe mental illness. The main goal of the centre is to put more young people with psychosis on a path to recovery through the development of new treatments, enhanced early detection, and clinical research.\n\nWe are seeking a full-time, contract, (one (1) year) Research Analyst who supports clinical, preclinical, and patient-oriented research activities through data collection, participant engagement, laboratory procedures, analysis, documentation, and knowledge translation. Reporting to the Research Operations Manager and working within interdisciplinary research teams, the Research Analyst contributes to scheduling and conducting screening and study visits, including accompanying participants for laboratory tests, MRI, rTMS visits and so on. You will assist in centralized recruitment and facilitate recruitment for multiple studies, screening and schedule research participants. You will assist with administering and scoring clinical/functional scales and neuropsychological assessments. Other duties include preparing and maintaining records and databases (i.e., REDCap) and preparing data for presentations. You will prepare and maintain research documentation in accordance with regulatory guidelines, as well as supporting Research Ethics Board (REB) submissions and renewals. You will ensure compliance with ethical, legislative, and institutional research requirements. You will also oversee tracking and documentation of study costs, budgets, and progress reports. Other administrative duties are also required. Some evening shifts may be required.\n\nBachelor's degree in Psychology, Neuroscience, Biology, Pharmacology, Health Science, or a related field\n- Minimum one (1) year of relevant research or clinical research experience (experience with individuals with severe mental illness or psychosis is preferred)\n- Experience with research data collection and documentation; Previous experience in administration of neuropsychological assessments (e.g., MATRICS, RBANS, etc.), structured diagnostic interviewing (e.g., SCID) and clinical rating scales (e.g., SANS, BPRS, CIRSG) is preferred\n- Demonstrated ability in the use of electronic data capture programs for participant research data collection (e.g., REDCap).\n- Prior experience with multi-site clinical trials is an asset.\n- Experience with neuroimaging (MRI) or rTMS\n- Experience and comfort working with acute patient populations, such as patients on inpatient psychiatric units.\n- Experience with statistical or qualitative analysis software (R/Python, SPSS, NVivo, etc.)\n- Strong organizational skills and attention to detail\n- Excellent interpersonal and communication skills, especially with acute psychiatric patient populations\n- Ability to work independently with minimal supervision, while managing multiple priorities and deadlines\n- Ability to demonstrate initiative, sound judgment, and attention to detail\n- Ability to collaborate effectively within interdisciplinary teams\n- Computer proficiency\n- Ability to work effectively with individuals from diverse backgrounds\n- Bilingualism or proficiency in a second language is an asset\n\n*Salary Range:* $27.95 – $37.28 per hour\n\n*CAMH is a fully affiliated teaching hospital and research institute of the University of Toronto. As a CAMH employee, you will contribute to our mission by supporting teaching, research, and clinical care across the hospital.*\n\n*CAMH is dedicated to equity, diversity, and inclusion. Our commitment is to foster a workplace, teaching, and learning environment that is inclusive, respectful, and free from discrimination or harassment.*\n\n*CAMH strongly encourages applications from candidates who reflect the diversity of the communities we serve, including First Nations, Métis, and Inuit Peoples; Black and other racialized communities; LGBTQ2S+ communities; women; and people with disabilities, including those with live",
+      "source": "FreeHire aggregator; original employer check required",
+      "source_url": "https://freehire.me/api/v1/agent/jobs/search?q=research+analyst&countries=CA&limit=10&offset=0&semantic_ratio=0&include_description=true&description_format=text&posted_within_days=30",
+      "captured_at": "2026-10-17T13:03:38.676530+00:00",
+      "capture_sha256": "639753477ffe4af7508b80b68c82944e6a7f3257bb370484aa7dbb3d81ad4980",
+      "aggregator_country_tags": [
+        "ca"
+      ],
+      "original_posted_at": "2026-10-02T00:00:00Z",
+      "key": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1931",
+      "provider": "freehire-trial",
+      "location_note": "Toronto area listed",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    },
+    {
+      "id": "environmental-associate-full-time-m-patient-support-services-trillium-health-partners-fu3emuiu",
+      "title": "Environmental Associate (Full Time) M Patient Support Services",
+      "company": "Trillium Health Partners",
+      "location": "Mississauga, ON, Canada",
+      "url": "https://iadyup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/8632",
+      "description": "*CUPE 5180*\n\n*Requisition Number:* 8632\n\n*Position:* ** Environmental Services Associate\n\n*Status:* Full Time\n\n*Number of Vacancies:* 1\n\n*Department:* Patient Support Services\n\n*Role Level:* CUPEC01 $26.111 – $30.146 per hour\n\n*Site:* Mississauga Hospital*\n\n*Work Model:* On-Site\n\n*Shift/Hours of Work:* 0700-1500\n\n*Posted:* October 13,2026\n\n*Deadline:* October 20,2026\n\n**The location of any vacancy/position may be changed or reassigned as per operational need*\n\nTrillium Health Partners is one of Canada’s largest community-based teaching hospitals, serving the growing and diverse populations of Mississauga, West Toronto, and surrounding communities through the Credit Valley Hospital, the Mississauga Hospital, the Queensway Health Centre, the Reactivation care Centre (Church Site) and the new THP-UHN Reactivation Care Centre. Guided by our values of compassion, excellence, and courage, and through our strategic roadmap, Plan to 2030 , we are creating a new kind of health care - defined not by illness, but by the health and well-being of people and communities.\n\n*Job Description* :\n\n* Demonstrated floor care experience\n* Knowledge and experience with stripping and waxing required\n* The ability to be self motivated and complete project tasks without need of assistance\n* Knowledge and experience in burnishing, auto-scrubbing and buffing.\n* Clean public areas, washrooms, stairwells, elevators, corridors, call rooms and equipment in your area. May also be assigned to patient floors, lounges, corridors, etc.\n* Collect garbage, recyclables and biomedical waste\n* Collect outside garbage/leaves, checks grounds and disposes of garbage\n* Snow removal as needed\n* Heavy lifting required, able to complete all tasks including set ups\n* As assigned, transport supplies and equipment throughout the hospital\n* Set up conference rooms as needed\n* Biomedical waste clean up and packaging according to specified guidelines\n* Uses chemicals and cleaning agents, cleans up spills\n* Washing, drying and mending of in-house laundry\n* Clean and vacuum rehabilitation pool\n* Maintain open and timely communication with team members and management staff\n* Uses the pager as required to perform job duties\n* Other duties as required\n\n*Qualifications*\n\n* Minimum Grade 12 education and/or equivalent in support services role preferred\n* Ability to communicate with customers, patients and co-workers\n* Ability to read and write, follow instructions, and use basic math skills\n* Work on a daily basis as part of a team, supporting HA’s, etc.\n* Must complete the required training program\n* May include shift work\n* A positive work and attendance record is essential\n\n*Physical Demands:*\n\n* Must have the physical strength to meet requirements of job\n\n*To pursue this career opportunity, please visit our website:*\n\nInternal Candidates who believe they possess the necessary qualifications and experience for this position and who have been in their current position for at least six (6) months are encouraged to apply.\n\nCandidates are selected on the basis of their skill, ability, experience and qualifications.\n\nWhere these factors are relatively equal seniority shall govern providing the successful applicant.\n\nTrillium Health Partners’ (THP) is an equal opportunity employer who values the importance of antiracism work and is committed to integrating antiracism, diversity, equity and inclusion best practices throughout THP operations, policies and culture. Therefore, we ask that even if you do not see yourself fully reflected in every job requirement listed on this posting, we still encourage you to reach out and apply. Research has shown that candidates from underrepresented groups often only apply when they feel 100% qualified. We encourage all applicants who are members of groups that have been marginalized on any grounds enumerated under the Ontario Human Rights Code based on race, gender identity or expression, sex, sexual orientation, disability, political belief, religion, mari",
+      "source": "FreeHire aggregator; original employer check required",
+      "source_url": "https://freehire.me/api/v1/agent/jobs/search?q=environmental&countries=CA&limit=10&offset=0&semantic_ratio=0&include_description=true&description_format=text&posted_within_days=30",
+      "captured_at": "2026-10-17T13:03:38.994182+00:00",
+      "capture_sha256": "924d0f7f1f1d2f6c9b0dfe5e8623f374a1d67e7b108b5768f84df9d10e1b2e99",
+      "aggregator_country_tags": [
+        "ca"
+      ],
+      "original_posted_at": "2026-10-13T00:00:00Z",
+      "key": "https://iadyup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/8632",
+      "provider": "freehire-trial",
+      "location_note": "GTA worksite listed; verify travel from Markham",
+      "status": "Needs full advert review",
+      "description_note": "Scanner excerpt only; review the complete employer advert, including essential requirements."
+    }
+  ],
+  "verifiedSuitableNewVacancies": 0,
+  "decision": "Keep the capture adapter as an optional trial utility. Leave it out of the active board configuration: useful added coverage and lower review effort were not established in this bounded sample.",
+  "reviewEffortSeconds": null,
+  "reviewEffortLimit": "Collection curl timings are retained. Manual full-text inspection and classification were not timed, so no total review saving is claimed.",
+  "linkedin": {
+    "automation": "not adopted",
+    "evidence": "authoring/preparation-cohort/discovery-trial/linkedin-robots.txt",
+    "reason": "Current robots notice prohibits automated access without express permission. Retain manual URL/advert ingestion and original-employer verification."
+  }
+}

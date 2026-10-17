@@ -1,0 +1,78 @@
+{
+  "elapsedMs": 2269.568517,
+  "counts": {
+    "read": {
+      "calls": 52,
+      "bytes": 22623432,
+      "ms": 24.047775000000115
+    },
+    "write": {
+      "calls": 949,
+      "bytes": 31862770,
+      "ms": 52.35276100000016
+    },
+    "checkpointWrite": {
+      "calls": 472,
+      "bytes": 7155445,
+      "ms": 11.317595999998133
+    },
+    "stringify": {
+      "calls": 2438,
+      "bytes": 39022001,
+      "ms": 148.0319469999889
+    },
+    "checkpointSerialize": {
+      "calls": 237,
+      "bytes": 6712125,
+      "ms": 15.245780000000309
+    },
+    "parse": {
+      "calls": 5,
+      "bytes": 15231734,
+      "ms": 37.535116000000095
+    }
+  },
+  "phases": [
+    {
+      "name": "dashboard-start",
+      "atMs": 24.860085
+    },
+    {
+      "name": "dashboard-end",
+      "atMs": 125.082131
+    },
+    {
+      "name": "hashing-start",
+      "atMs": 130.40893599999998
+    },
+    {
+      "name": "hashing-end",
+      "atMs": 179.99606599999998
+    },
+    {
+      "name": "capture-parse-start",
+      "atMs": 180.002496
+    },
+    {
+      "name": "capture-parse-end",
+      "atMs": 216.84541
+    },
+    {
+      "name": "identity-start",
+      "atMs": 319.908231
+    },
+    {
+      "name": "availability-start",
+      "atMs": 348.121822
+    },
+    {
+      "name": "discovery-start",
+      "atMs": 1930.9954619999999
+    },
+    {
+      "name": "output-start",
+      "atMs": 2201.6599100000003
+    }
+  ],
+  "limits": "Instrumented retained-input diagnostic. Categories overlap; do not add them or compare these timings with uninstrumented trials."
+}

@@ -3,14 +3,23 @@
   "version": "1.0.1",
   "private": true,
   "scripts": {
-    "test": "node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality",
+    "test": "node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/checkpoint.test.mjs authoring/career-ops/refresh-resume.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py",
     "handoff": "node authoring/workbench/handoff.mjs",
     "upstream:check": "node authoring/workbench/upstream-check.mjs",
     "check:preservation": "node authoring/workbench/verify-preservation.mjs",
     "scan": "node --import ./authoring/career-ops/proxy-runtime.mjs authoring/career-ops/refresh.mjs",
     "preview": "python -m http.server 5173 --bind 127.0.0.1 --directory dist",
     "benchmark": "node authoring/workbench/benchmark.mjs",
-    "test:quality": "node authoring/workbench/quality-audit.cjs --out work/qa/quality.json && node authoring/workbench/benchmark.mjs --recovery-audit-only --out work/qa/recovery.json"
+    "test:quality": "node authoring/workbench/quality-audit.cjs --out work/qa/quality.json && node authoring/workbench/benchmark.mjs --recovery-audit-only --out work/qa/recovery.json",
+    "prepare:packet": "node authoring/workbench/preparation.mjs packet",
+    "prepare:result": "node authoring/workbench/preparation.mjs result",
+    "prepare:validate": "node authoring/workbench/preparation.mjs validate",
+    "prepare:interview": "node authoring/workbench/preparation.mjs interview",
+    "prepare:gaps": "node authoring/workbench/preparation.mjs gaps",
+    "prepare:evidence": "node authoring/workbench/preparation.mjs evidence",
+    "prepare:document": "python authoring/workbench/check-document.py",
+    "test:preparation": "node --test authoring/workbench/preparation*.test.cjs && python authoring/workbench/test_document_checks.py",
+    "upstream:jobs": "node authoring/workbench/jobs-upstream-check.mjs"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",

@@ -16,14 +16,14 @@ const repeats=Number(arg('--repeats')||5),delayMs=Number(arg('--delay-ms')||25),
 if(!Number.isInteger(repeats)||repeats<3||repeats>9||!Number.isFinite(delayMs)||delayMs<0||delayMs>100)throw Error('Invalid bounded benchmark options');
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const read=(ref,name)=>ref==='working'?fs.readFileSync(path.join(root,name)):execFileSync('git',['show',ref+':'+name],{cwd:root,maxBuffer:20e6});
-const baseline='97a7c18dfdd3b9a4b53af404de6d902f7d46b70d',released='b6a8364017a65137e5910474a47836fdda57408e';
+const baseline='97a7c18dfdd3b9a4b53af404de6d902f7d46b70d',released='b6a8364017a65137e5910474a47836fdda57408e',v36='d5170ea3fca64870065ea93e69955360b446c4f1';
 const capture='authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json.gz';
 const captureBytes=fs.readFileSync(path.join(root,capture)),boards=gunzipSync(captureBytes);
 const saved=JSON.parse(fs.readFileSync(path.join(root,'dist/career-ops-report.json')));
 const sourceFiles=['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js'];
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'career-paired-benchmark-'));
 const records=[],parity=[];
-const recoveryOnly=process.argv.includes('--recovery-audit-only'),diagnostic=process.argv.includes('--diagnostic');
+const recoveryOnly=process.argv.includes('--recovery-audit-only'),diagnostic=process.argv.includes('--diagnostic'),profile=process.argv.includes('--profile');
 const reduced=scannerSemantics;
 const wrapper=`import fs from 'node:fs';
 import path from 'node:path';
@@ -50,6 +50,7 @@ function fixture(arm,ref,trial){
   fs.renameSync(path.join(ops,'vendor/liveness-api.mjs'),path.join(ops,'vendor/liveness-api-original.mjs'));
   fs.writeFileSync(path.join(ops,'vendor/liveness-api.mjs'),wrapper);
   for(const f of ['refresh.mjs','core.mjs','upstream.json','config.json'])fs.writeFileSync(path.join(ops,f),read(ref,'authoring/career-ops/'+f));
+  if(profile){let code=fs.readFileSync(path.join(ops,'refresh.mjs'),'utf8');for(const [needle,name]of [["const { rows, audit }",'dashboard-start'],["const resumeIndex",'dashboard-end'],["const checkpoint=",'hashing-start'],["if(checkpoint.state.complete)",'hashing-end'],["if (cacheFile) {",'capture-parse-start'],["fs.writeFileSync(path.join(runDir, 'boards.json')",'capture-parse-end'],["const tasks =",'identity-start'],["const checks =",'availability-start'],["const { leads, decisions }",'discovery-start'],["const output =",'output-start']])code=code.replace(needle,"globalThis.careerPhase?.('"+name+"');\n"+needle);fs.writeFileSync(path.join(ops,'refresh.mjs'),code);}
   if(ref!==baseline)fs.writeFileSync(path.join(ops,'checkpoint.mjs'),read(ref,'authoring/career-ops/checkpoint.mjs'));
   fs.writeFileSync(path.join(ops,'fixture-checks.json'),JSON.stringify(saved.checks));
   fs.writeFileSync(path.join(dir,'boards.json'),boards);
@@ -60,10 +61,10 @@ function fixture(arm,ref,trial){
 }
 function execute(dir,{failure=false,resume=null,delay=delayMs}={}){
   const log=path.join(dir,'calls.jsonl'),ops=path.join(dir,'authoring/career-ops');
-  const args=[path.join(ops,'refresh.mjs'),'--scan-cache',path.join(dir,'boards.json')];
+  const args=[...(profile?['--import',path.join(root,'authoring/workbench/profile.mjs')]:[]),path.join(ops,'refresh.mjs'),'--scan-cache',path.join(dir,'boards.json')];
   if(resume)args.push('--resume',resume);
   const start=performance.now();
-  const run=spawnSync(process.execPath,args,{cwd:dir,encoding:'utf8',maxBuffer:3e6,timeout:45000,env:{...process.env,CAREER_BENCH_LOG:log,CAREER_BENCH_DELAY_MS:String(delay),CAREER_BENCH_FAIL_AFTER:failure?String(interruptAfter):'Infinity'},stdio:['ignore','pipe','pipe']});
+  const run=spawnSync(process.execPath,args,{cwd:dir,encoding:'utf8',maxBuffer:3e6,timeout:45000,env:{...process.env,CAREER_PROFILE_OUT:profile?path.join(root,'work/benchmark/profile-'+path.basename(dir)+'.json'):'',CAREER_BENCH_LOG:log,CAREER_BENCH_DELAY_MS:String(delay),CAREER_BENCH_FAIL_AFTER:failure?String(interruptAfter):'Infinity'},stdio:['ignore','pipe','pipe']});
   const elapsedMs=performance.now()-start;
   if(failure){if(run.status===0||!run.stderr.includes('Deliberate offline benchmark interruption'))throw Error('Expected deliberate interruption was not observed: '+run.stderr);}
   else if(run.status!==0)throw Error('Benchmark command failed: '+run.stderr);
@@ -72,8 +73,8 @@ function execute(dir,{failure=false,resume=null,delay=delayMs}={}){
 function metrics(dir){const calls=fs.readFileSync(path.join(dir,'calls.jsonl'),'utf8').trim().split('\n').filter(Boolean).map(s=>JSON.parse(s));return {attempts:calls.filter(c=>c.phase==='attempt').length,completed:calls.filter(c=>c.phase==='complete').length};}
 let expected=null;
 try{
-  const recoveryAudit=[];
-  for(const [arm,ref]of [['v35',released],['candidate','working']]){
+  const recoveryAudit=[];if(profile)fs.mkdirSync(path.join(root,'work/benchmark'),{recursive:true});
+  for(const [arm,ref]of (profile?[]:[['v35',released],['v36',v36],['candidate','working']])){
     const dir=fixture(arm,ref,'recovery-audit');execute(dir,{delay:0});
     const ops=path.join(dir,'authoring/career-ops'),runs=path.join(ops,'runs'),resume=path.join(runs,fs.readdirSync(runs)[0]),file=path.join(resume,'checkpoint.json');
     let state=JSON.parse(fs.readFileSync(file));state.complete=false;fs.writeFileSync(file,JSON.stringify(state));
@@ -82,14 +83,14 @@ try{
     const after=JSON.parse(fs.readFileSync(path.join(dir,'dist/career-ops-report.json')));
     const datesRetained=before.checks.every((row,i)=>row.checked_at===after.checks[i].checked_at);
     state=JSON.parse(fs.readFileSync(file));state.complete=false;
-    const key=Object.keys(state.checks)[0],original=state.checks[key].rows[0].result;
-    state.checks[key].rows[0].result=original==='expired'?'active':'expired';fs.writeFileSync(file,JSON.stringify(state));
+    const key=Object.keys(state.checks)[0],original=state.schema===2?null:state.checks[key].rows[0].result;
+    if(state.schema===2){const target=path.join(resume,'checkpoint-results',state.checks[key].file),entry=JSON.parse(fs.readFileSync(target));entry.value.rows[0].result=entry.value.rows[0].result==='expired'?'active':'expired';fs.writeFileSync(target,JSON.stringify(entry));fs.writeFileSync(file,JSON.stringify(state));}else{state.checks[key].rows[0].result=original==='expired'?'active':'expired';fs.writeFileSync(file,JSON.stringify(state));}
     let tamperRejected=false,detail=null;
     try{execute(dir,{resume,delay:0});}catch(error){tamperRejected=/Retained availability hash changed/.test(error.message);detail=error.message.split('\n').find(s=>s.includes('Retained availability hash changed'))||error.message.slice(0,200);}
     recoveryAudit.push({arm,datesRetained,tamperRejected,detail});fs.rmSync(dir,{recursive:true,force:true});
   }
   for(const scenario of recoveryOnly?[]:diagnostic?['continuous']:['continuous','interrupted'])for(let trial=0;trial<(diagnostic?1:repeats);trial++){
-    const arms=[['v34',baseline],['v35',released],['candidate','working']];
+    const arms=[['v34',baseline],['v35',released],['v36',v36],['candidate','working']];
     if(trial%2)arms.reverse();
     for(const [arm,ref]of arms){
       const dir=fixture(arm,ref,scenario+'-'+trial);
@@ -117,12 +118,12 @@ try{
   }
   const median=a=>{const s=a.toSorted((x,y)=>x-y);return s[Math.floor(s.length/2)];};
   const summary=[];
-  for(const arm of ['v34','v35','candidate'])for(const scenario of ['continuous','interrupted']){
+  for(const arm of ['v34','v35','v36','candidate'])for(const scenario of ['continuous','interrupted']){
     const group=records.filter(r=>r.arm===arm&&r.scenario===scenario),times=group.map(r=>r.elapsedMs);if(!group.length)continue;
     summary.push({arm,scenario,runs:group.length,medianMs:median(times),minMs:Math.min(...times),maxMs:Math.max(...times),attempts:group[0].attempts,completed:group[0].completed});
   }
-  const result={schema:1,recordedAt:new Date().toISOString(),measurementScope:'Complete child scanner commands, including startup, input read, discovery, checks, checkpoint writes and output serialization. Fixture setup and result analysis excluded and timed separately by host.',limits:['All API results are retained fixtures, not fresh vacancy observations.','Each completed fixture API call has an explicitly injected delay; elapsed differences are not measured live network speedups.','No models, applications, messages or original live records are changed.','Timing does not measure human review, job outcomes, tokens or provider cost.'],source:{baseline,released,candidateBase:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),capture,captureSha256:digest(captureBytes),data:sourceFiles.map(f=>({path:'dist/'+f,sha256:digest(fs.readFileSync(path.join(root,'dist',f)))})),candidateFiles:['refresh.mjs','core.mjs','checkpoint.mjs'].map(f=>({path:'authoring/career-ops/'+f,sha256:digest(fs.readFileSync(path.join(root,'authoring/career-ops',f)))}))},protocol:{repeats,delayMs,interruptAfter,order:'Alternate v34/v35/candidate ordering each trial; continuous then interrupted.',nativeNetworkRequests:0},summary,recoveryAudit,parity:{passed:parity.every(x=>x.passed),comparisons:parity.length,records:parity},records,providerTokens:null,providerCost:null};
+  const result={schema:1,recordedAt:new Date().toISOString(),measurementScope:'Complete child scanner commands, including startup, input read, discovery, checks, checkpoint writes and output serialization. Fixture setup and result analysis excluded and timed separately by host.',limits:['All API results are retained fixtures, not fresh vacancy observations.','Each completed fixture API call has an explicitly injected delay; elapsed differences are not measured live network speedups.','No models, applications, messages or original live records are changed.','Timing does not measure human review, job outcomes, tokens or provider cost.'],source:{baseline,released,v36,candidateBase:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),capture,captureSha256:digest(captureBytes),data:sourceFiles.map(f=>({path:'dist/'+f,sha256:digest(fs.readFileSync(path.join(root,'dist',f)))})),candidateFiles:['refresh.mjs','core.mjs','checkpoint.mjs'].map(f=>({path:'authoring/career-ops/'+f,sha256:digest(fs.readFileSync(path.join(root,'authoring/career-ops',f)))}))},protocol:{repeats,delayMs,interruptAfter,order:'Alternate v34/v35/v36/candidate ordering each trial; continuous then interrupted.',nativeNetworkRequests:0},summary,recoveryAudit,parity:{passed:parity.every(x=>x.passed),comparisons:parity.length,records:parity},records,providerTokens:null,providerCost:null};
   fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify({out,summary,recoveryAudit,semanticParity:result.parity},null,2));
-  if(!result.parity.passed||!recoveryAudit.find(r=>r.arm==='candidate')?.tamperRejected||!recoveryAudit.find(r=>r.arm==='candidate')?.datesRetained)process.exitCode=1;
+  if(!profile&&(!result.parity.passed||!recoveryAudit.find(r=>r.arm==='candidate')?.tamperRejected||!recoveryAudit.find(r=>r.arm==='candidate')?.datesRetained))process.exitCode=1;
 }finally{fs.rmSync(temporary,{recursive:true,force:true});}

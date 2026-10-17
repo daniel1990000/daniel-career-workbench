@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "repository": "madslorentzen/ai-job-search",
+  "commit": "407dc34a2c4951e4ea3b047eaccdf2e4081a139a",
+  "license": "MIT",
+  "reviewedAt": "2026-10-17T12:54:17.606602+00:00",
+  "policy": "Selective adaptation. v15 evidence and existing templates prevail. No upstream candidate defaults, numeric fit weights, services or automation.",
+  "files": [
+    {
+      "path": ".claude/commands/apply.md",
+      "sha256": "74be9883ca93f3ef7743cb264ff366d9758d60600397baa426c4bf407da46d49",
+      "decision": "adapt",
+      "localPaths": [
+        "dist/preparation-core.js",
+        "dist/preparation-ui.js",
+        "authoring/workbench/preparation.mjs"
+      ],
+      "modifications": "Adapted to explicit Codex request/result workflow, preserved v15 evidence and templates, added identity/revision binding and hold gates.",
+      "localHashes": {
+        "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+        "dist/preparation-ui.js": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3",
+        "authoring/workbench/preparation.mjs": "2d14704aad86146ce2d83949e86f7d941bdcb2c1ad94e7342e37b29073ef675a"
+      }
+    },
+    {
+      "path": ".claude/commands/rank.md",
+      "sha256": "86d569fb27ad7e2f63253821c27f41037fa539391fa2a40f2943694e3d78268e",
+      "decision": "adapt",
+      "localPaths": [
+        "dist/workbench-core.js"
+      ],
+      "modifications": "Retained existing scope/deadline queue; selected status and provenance added to compatible handoffs. Upstream numeric weights and automatic expiry outcomes excluded.",
+      "localHashes": {
+        "dist/workbench-core.js": "67b59786e1c28fe4cc750fdf86d73d96528e0b355df74b87d116771231d76c3c"
+      }
+    },
+    {
+      "path": ".claude/skills/job-application-assistant/08-application-forms.md",
+      "sha256": "cbf4b833b6d4e9357b0128237d72c601414e375b55d17531f3fa3313a0ae81df",
+      "decision": "adapt",
+      "localPaths": [
+        "dist/preparation-core.js",
+        "dist/preparation-ui.js"
+      ],
+      "modifications": "Exact questions, evidence-linked answers, measured word/Unicode/UTF-16 counts and hard limits.",
+      "localHashes": {
+        "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+        "dist/preparation-ui.js": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3"
+      }
+    },
+    {
+      "path": ".claude/commands/interview.md",
+      "sha256": "6db14af6679143d9d8ff9a87ec360ace5482c9fa202dc0b8fb81695b6c2665bb",
+      "decision": "adapt",
+      "localPaths": [
+        "authoring/workbench/preparation.mjs"
+      ],
+      "modifications": "Stage packets use exact requisition and explicitly selected submitted versions; missing documents and proposed examples retain labels.",
+      "localHashes": {
+        "authoring/workbench/preparation.mjs": "2d14704aad86146ce2d83949e86f7d941bdcb2c1ad94e7342e37b29073ef675a"
+      }
+    },
+    {
+      "path": ".claude/commands/expand.md",
+      "sha256": "2a1fa8b850f0973b926b56fce643dda83e31b5cce2b56936b2a832984445c95b",
+      "decision": "adapt with inferred competency promotion removed",
+      "localPaths": [
+        "dist/preparation-core.js",
+        "authoring/workbench/README-preparation.md"
+      ],
+      "modifications": "Evidence provenance and proposed status retained; inferred competencies and repository technology-to-proficiency promotion removed.",
+      "localHashes": {
+        "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+        "authoring/workbench/README-preparation.md": "c9b48256f2a5f48ff475236634eedb3615e4350528e52d4fac2b380af0d780b0"
+      }
+    },
+    {
+      "path": ".claude/skills/upskill/SKILL.md",
+      "sha256": "62e07abe6a7de056a4c8c30f742cebf41884da196fd1885d58cf39c625111e6c",
+      "decision": "adapt with numeric weighting and inferred requirements removed",
+      "localPaths": [
+        "dist/preparation-core.js",
+        "authoring/workbench/preparation.mjs"
+      ],
+      "modifications": "Explicit requirements only, canonical vacancy counts, separate learning/evidence/credential/experience gaps and source-bound resources; no inferred skills or numeric fit score.",
+      "localHashes": {
+        "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+        "authoring/workbench/preparation.mjs": "2d14704aad86146ce2d83949e86f7d941bdcb2c1ad94e7342e37b29073ef675a"
+      }
+    },
+    {
+      "path": ".claude/commands/outcome.md",
+      "sha256": "25e8585c7ea846c58ea6015fcc9e91ad28ffe927312d19a1bbedbf192ec4ff0a",
+      "decision": "adapt",
+      "localPaths": [
+        "dist/preparation-core.js",
+        "dist/preparation-ui.js"
+      ],
+      "modifications": "Read existing browser records; group duplicate identities, preserve unknown dates/outcomes and separate follow-up drafts from sending.",
+      "localHashes": {
+        "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+        "dist/preparation-ui.js": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3"
+      }
+    },
+    {
+      "path": ".claude/commands/html-report.md",
+      "sha256": "36a41dbe56aa48fcea9efef193be68326a1c6752497504bfffdb7757505ca076",
+      "decision": "adapt",
+      "localPaths": [
+        "dist/preparation-ui.js"
+      ],
+      "modifications": "Integrated progress views into the existing browser tracker; explicit denominator and cohort, no second tracker or CSV authority.",
+      "localHashes": {
+        "dist/preparation-ui.js": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3"
+      }
+    },
+    {
+      "path": "tools/verify_pdf.py",
+      "sha256": "1763f8f37f672a16faba76380fb3f9703a0d4e99512117dd166ebc68af030db9",
+      "decision": "trial",
+      "localPath": "authoring/workbench/vendor/ai-job-search/verify_pdf.py",
+      "modifications": "Unchanged upstream bytes. Career wrapper retains v15 page expectations, a calibrated 28pt safety margin, and advisory page-break findings. No whitespace fill gate.",
+      "localSha256": "1763f8f37f672a16faba76380fb3f9703a0d4e99512117dd166ebc68af030db9"
+    },
+    {
+      "path": "tools/verify_layout.py",
+      "sha256": "c876e62bdf36ec3d1d662bb92871265df1eafb4aa8942fda6cf5b11622af4bd3",
+      "decision": "trial",
+      "localPath": "authoring/workbench/vendor/ai-job-search/verify_layout.py",
+      "modifications": "Unchanged upstream bytes. Career wrapper retains v15 page expectations, a calibrated 28pt safety margin, and advisory page-break findings. No whitespace fill gate.",
+      "localSha256": "c876e62bdf36ec3d1d662bb92871265df1eafb4aa8942fda6cf5b11622af4bd3"
+    },
+    {
+      "path": ".agents/skills/freehire-search/cli/src/commands/search.ts",
+      "sha256": "274d94d16634f553518b31aab953a44a34f1e7c7839aeb1c1d9dfdfdbb1e5a12",
+      "decision": "trial",
+      "localPaths": [
+        "authoring/career-ops/freehire.mjs",
+        "authoring/workbench/freehire-trial.mjs"
+      ],
+      "modifications": "Bounded public-API capture trial through existing Career Ops filters; no active board enabled after inconclusive usefulness.",
+      "localHashes": {
+        "authoring/career-ops/freehire.mjs": "7dfb46c88c9a606d88c07376627658221c7b25ea34d1f54bb3136b27a529d7fe",
+        "authoring/workbench/freehire-trial.mjs": "df650d1784630447d2e66400bc268c10fc8d0fc9e8cee6e0e74deb1dc384cb2f"
+      }
+    },
+    {
+      "path": ".agents/skills/freehire-search/cli/src/helpers.ts",
+      "sha256": "00c40669835284308d21062cce127d6665d68ea6d0bc43f6235ae60315a38c2f",
+      "decision": "trial",
+      "localPaths": [
+        "authoring/career-ops/freehire.mjs"
+      ],
+      "modifications": "Normalized original URLs and full descriptions with raw capture hashes/dates; aggregator enrichments excluded.",
+      "localHashes": {
+        "authoring/career-ops/freehire.mjs": "7dfb46c88c9a606d88c07376627658221c7b25ea34d1f54bb3136b27a529d7fe"
+      }
+    },
+    {
+      "path": ".agents/skills/linkedin-search/cli/src/helpers.ts",
+      "sha256": "9c98c66abf9746bbdd99dd0672e56067174ac1357470647412d36fe8334a9cbb",
+      "decision": "manual ingestion only",
+      "localPaths": [
+        "authoring/career-ops/manual-advert.mjs"
+      ],
+      "modifications": "Automated guest-endpoint collection rejected after current robots notice review. Manual supplied advert ingestion only.",
+      "localHashes": {
+        "authoring/career-ops/manual-advert.mjs": "76d97811239395923a6ca6152a8f6a0ef48c34b5f50166a5f2e467a714c14661"
+      }
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "accbf0accb87b7b905dd7ee0c7013075f0453637acf354ddae6fc0e4d8282e8e",
+      "decision": "retain MIT attribution",
+      "localPaths": [
+        "dist/ai-job-search-NOTICE.txt",
+        "authoring/workbench/vendor/ai-job-search/LICENSE"
+      ],
+      "modifications": "Retained full MIT text and upstream attribution.",
+      "localHashes": {
+        "dist/ai-job-search-NOTICE.txt": "98b04dbc07a03f8b12cbef0c6b454ee5ccdb92d84507efe070d12172741bc813",
+        "authoring/workbench/vendor/ai-job-search/LICENSE": "accbf0accb87b7b905dd7ee0c7013075f0453637acf354ddae6fc0e4d8282e8e"
+      }
+    }
+  ],
+  "dependencies": {
+    "python": "3.10+",
+    "node": "22+",
+    "existing": "js-yaml and undici from locked package.json",
+    "documentChecks": "PyMuPDF and Poppler; pypdf optional; no runtime AI provider"
+  },
+  "deferred": [
+    "Gmail sync",
+    "Notion sync",
+    "paid services",
+    "unattended schedules",
+    "alternative templates"
+  ]
+}

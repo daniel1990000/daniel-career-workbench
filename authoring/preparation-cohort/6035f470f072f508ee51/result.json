@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "kind": "daniel-career-preparation-result",
+  "requestId": "3e959bfc-d04d-4d98-a9b7-fa3e2672b3fd",
+  "requestHash": "5bab0abb5431bd0c42211020786b70de656b94dde95c72555d6bf93c3ab9a49a",
+  "uid": "6035f470f072f508ee51",
+  "baseRevision": 0,
+  "preparation": {
+    "schema": 1,
+    "uid": "6035f470f072f508ee51",
+    "identity": {
+      "uid": "6035f470f072f508ee51",
+      "requisition": "96713",
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96713"
+    },
+    "revision": 1,
+    "updatedAt": "2026-10-17T13:12:31.666Z",
+    "state": "held",
+    "holds": [
+      "Retain the user-selected stretch and referral possibility. Four years of Ontario assessment/regulatory experience are not established; stop new drafting. Employee terms, NOC duties and prior submission also remain unresolved."
+    ],
+    "sources": [
+      {
+        "id": "advert",
+        "kind": "advert",
+        "reference": "authoring/preparation-cohort/wsp.json",
+        "capturedAt": "2026-10-17T13:00:40.786377+00:00",
+        "sha256": "fd849f588372543347c5b01102db9f64fba7b65ea10d4641fe49914067b130be",
+        "original": true,
+        "summary": "Current official employer response; complete text retained in local authoring files."
+      },
+      {
+        "id": "v15",
+        "kind": "candidate",
+        "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+        "capturedAt": "2026-10-17T13:12:31.666Z",
+        "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+        "original": true,
+        "summary": "Authoritative project record; retain its stated original-source limitations."
+      },
+      {
+        "id": "preferences",
+        "kind": "candidate",
+        "reference": "authoring/current_preferences.md",
+        "capturedAt": "2026-10-17T13:12:31.666Z",
+        "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+        "original": true,
+        "summary": "Authoritative project record; retain its stated original-source limitations."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "msc",
+        "claim": "MSc Climate Change: Environment, Science & Policy, Merit; coursework completed in 2024, award recorded January 2025.",
+        "kind": "academic",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "degree",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "paid",
+        "claim": "Outlier freelance senior review included factual/data checks and concurrent projects with different specifications and deadlines; November 2024 to September 2026.",
+        "kind": "paid",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "paid freelance review; no staff-management claim",
+        "verification": "supported",
+        "confirmedAt": null
+      },
+      {
+        "id": "clients",
+        "claim": "Built and manages WordPress sites for two businesses, including client briefs, content and client communication.",
+        "kind": "project",
+        "sourceIds": [
+          "v15"
+        ],
+        "level": "client projects; no agency-employment or unaided-coding claim",
+        "verification": "supported",
+        "confirmedAt": null
+      }
+    ],
+    "requirements": [
+      {
+        "id": "requirement-1",
+        "wording": "Bachelor’s or Master’s degree in environmental studies, planning, science, or a related discipline.",
+        "importance": "essential",
+        "category": "qualification",
+        "status": "supported",
+        "evidenceIds": [
+          "msc"
+        ],
+        "sourceId": "advert",
+        "gap": "none",
+        "skill": null
+      },
+      {
+        "id": "requirement-2",
+        "wording": "4+ years of experience completing environmental assessments and navigating regulatory processes in Ontario.",
+        "importance": "essential",
+        "category": "experience",
+        "status": "missing",
+        "evidenceIds": [],
+        "sourceId": "advert",
+        "gap": "experience",
+        "skill": "Ontario environmental assessment experience"
+      },
+      {
+        "id": "requirement-3",
+        "wording": "Thorough knowledge of Ontario’s Environmental Assessment Act and/or the federal Impact Assessment Act.",
+        "importance": "essential",
+        "category": "skill",
+        "status": "missing",
+        "evidenceIds": [],
+        "sourceId": "advert",
+        "gap": "learning",
+        "skill": "Ontario EAA and federal IAA"
+      },
+      {
+        "id": "requirement-4",
+        "wording": "Proven ability to manage or support complex projects and work effectively with multidisciplinary teams.",
+        "importance": "essential",
+        "category": "experience",
+        "status": "partially supported",
+        "evidenceIds": [
+          "clients"
+        ],
+        "sourceId": "advert",
+        "gap": "experience",
+        "skill": "Multidisciplinary environmental projects"
+      },
+      {
+        "id": "requirement-5",
+        "wording": "Experience preparing proposals, scopes of work, budgets, schedules, and related project documentation.",
+        "importance": "essential",
+        "category": "experience",
+        "status": "unresolved",
+        "evidenceIds": [
+          "clients"
+        ],
+        "sourceId": "advert",
+        "gap": "experience",
+        "skill": "Environmental project proposals and budgets"
+      },
+      {
+        "id": "requirement-6",
+        "wording": "Familiarity with Ontario and federal regulators and permitting processes.",
+        "importance": "essential",
+        "category": "experience",
+        "status": "missing",
+        "evidenceIds": [],
+        "sourceId": "advert",
+        "gap": "experience",
+        "skill": "Ontario permitting processes"
+      },
+      {
+        "id": "requirement-7",
+        "wording": "Ability to work independently with minimal supervision and collaborate effectively within a team while meeting deadlines.",
+        "importance": "essential",
+        "category": "experience",
+        "status": "partially supported",
+        "evidenceIds": [
+          "paid"
+        ],
+        "sourceId": "advert",
+        "gap": "evidence",
+        "skill": "Environmental teamwork example"
+      }
+    ],
+    "gates": [
+      {
+        "category": "qualifications",
+        "status": "missing",
+        "reason": "Degree is relevant; four years of Ontario assessments and regulatory experience are not established.",
+        "sourceIds": [
+          "advert",
+          "v15"
+        ]
+      },
+      {
+        "category": "location",
+        "status": "supported",
+        "reason": "Current official advert lists Toronto, within the authorized GTA scope; attendance and commute details still require confirmation.",
+        "sourceIds": [
+          "advert"
+        ]
+      },
+      {
+        "category": "employee terms",
+        "status": "unresolved",
+        "reason": "Full-time listing does not establish Canadian employee contract terms.",
+        "sourceIds": [
+          "advert"
+        ]
+      },
+      {
+        "category": "authorization",
+        "status": "unresolved",
+        "reason": "User confirmed permit expiry month February 2028; exact printed conditions and future authorization questions remain unknown.",
+        "sourceIds": [
+          "preferences"
+        ]
+      },
+      {
+        "category": "NOC/CEC",
+        "status": "unresolved",
+        "reason": "Keep duties, NOC comparison and immigration eligibility separate. No current individual CEC determination was performed.",
+        "sourceIds": [
+          "advert",
+          "preferences"
+        ]
+      },
+      {
+        "category": "history",
+        "status": "unresolved",
+        "reason": "User does not know current tracker status and supplied no browser export. Repeat-application check remains required.",
+        "sourceIds": []
+      }
+    ],
+    "research": [],
+    "documents": [],
+    "formAnswers": [],
+    "reviews": [],
+    "findings": [],
+    "examples": [],
+    "submittedDocumentIds": [],
+    "learningPlans": [],
+    "nextAction": "Retain the user-selected stretch and referral possibility. Four years of Ontario assessment/regulatory experience are not established; stop new drafting. Employee terms, NOC duties and prior submission also remain unresolved.",
+    "effort": [
+      {
+        "activity": "collection",
+        "seconds": 3,
+        "recordedAt": "2026-10-17T13:00:40.786377+00:00",
+        "note": "Measured complete curl invocation for the current official advert."
+      }
+    ]
+  }
+}

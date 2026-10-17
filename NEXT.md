@@ -1,3 +1,7 @@
+# Connected preparation update
+
+See ops/ai-job-search-integration/REPORT.md and authoring/workbench/README-preparation.md. Current release receipts remain in ops/releases/latest.json; a tested source commit or local package is not a deployment. The three-case cohort maps current official adverts but all cases remain held. Resolve their stated requirements, contract/authorization/NOC questions and repeat-application checks before drafting. Do not mark those cases submitted. Use a request exported by the current browser for a returning result.
+
 # Start here
 
 Next-chat context: `ops/handover/HANDOVER.txt`. Copy/paste prompt: `ops/handover/NEXT-CHAT-PROMPT.txt`. These record the verified v36 state, measurement limits and next priorities.

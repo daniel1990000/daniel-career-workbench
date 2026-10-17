@@ -32,7 +32,8 @@ if(!runDir.startsWith(path.join(here,'runs')+path.sep))throw Error('Resume path 
 fs.mkdirSync(runDir, { recursive: true });
 const cacheIndex = process.argv.indexOf('--scan-cache');
 const cacheFile = cacheIndex >= 0 ? process.argv[cacheIndex + 1] : null;
-const checkpoint=openCheckpoint(runDir,{config:hash(config),dashboard:hash({rows,audit}),collector:hash([fs.readFileSync(fileURLToPath(import.meta.url),'utf8'),fs.readFileSync(path.join(here,'core.mjs'),'utf8'),fs.readFileSync(path.join(here,'checkpoint.mjs'),'utf8'),fs.readFileSync(path.join(here,'upstream.json'),'utf8')]),capture:cacheFile?hash(fs.readFileSync(cacheFile)):null,discoveryOnly:process.argv.includes('--discovery-only')},{resume:resuming});
+const cacheBytes=cacheFile?fs.readFileSync(cacheFile):null;
+const checkpoint=openCheckpoint(runDir,{config:hash(config),dashboard:hash({rows,audit}),collector:hash([fs.readFileSync(fileURLToPath(import.meta.url),'utf8'),fs.readFileSync(path.join(here,'core.mjs'),'utf8'),fs.readFileSync(path.join(here,'checkpoint.mjs'),'utf8'),fs.readFileSync(path.join(here,'upstream.json'),'utf8')]),capture:cacheBytes?hash(cacheBytes):null,discoveryOnly:process.argv.includes('--discovery-only')},{resume:resuming});
 if(checkpoint.state.complete){console.log(JSON.stringify({runDir,status:'already_complete',completedAt:checkpoint.state.completedAt}));return;}
 const boards = [];
 let requests = 0;
@@ -50,7 +51,7 @@ const ctx = { fetchJson: async (url, opts = {}) => {
   return raw;
 }};
 if (cacheFile) {
-  const cached = JSON.parse(fs.readFileSync(cacheFile));
+  const cached = JSON.parse(cacheBytes);
   for (const board of cached) {
     if (!config.boards.some(b => b.careers_url === board.board.careers_url)) throw Error('Cache includes an unconfigured board');
     boards.push(board);

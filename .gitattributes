@@ -1,0 +1,3 @@
+# Preserve exact source captures and the user-supplied plan, including whitespace.
+authoring/preparation-cohort/*.txt -whitespace
+ops/ai-job-search-integration/PLAN.md -whitespace

@@ -1,5 +1,7 @@
 # Daniel Career Workbench
 
+The connected preparation workspace is `/prepare.html`. It covers evidence mapping, document versions, form answers, review, interview examples, learning gaps and recorded progress. Export explicit requests for Codex and import validated results. Start with [the preparation guide](authoring/workbench/README-preparation.md). Historical downloads and application keys remain unchanged.
+
 Private career dashboard based on the existing Career Search v34, with selected research and preparation lessons adapted from Daniel Workbench v30. Current scope: career-only, Toronto/GTA and Ontario-eligible remote. Qualifications, duties, employee terms and CEC/NOC questions remain separate checks.
 
 Live Site: https://daniel-career-search-september-2026.ds69999.chatgpt.site

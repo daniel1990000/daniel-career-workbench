@@ -13,3 +13,5 @@ Update the lock only after the release was actually reviewed and each applicable
 Keep the native Site source and GitHub source synchronized to the same commit. `origin` is the private GitHub repository; `sites` is the existing native Site source. Before a release, fetch both, reconcile newer changes on a branch and verify the Site's live version. Push the tested source commit to both, then deploy an archive built from that commit. Do not force-push or overwrite a newer Site edit.
 
 This is a manual reviewed update process. No background watcher, automatic merge, model service or paid dependency is installed. If genuinely identical low-level modules later appear in both projects, extract a small versioned package with tests and pin it independently in each app.
+
+The second independent upstream is madslorentzen/ai-job-search, pinned in ops/ai-job-search-integration/upstream-adoption.json. Run `npm run upstream:jobs` separately. Keep the two ledgers independent; a newer head requests a selective review. Retain the MIT notice, adopted file hashes and local modifications.

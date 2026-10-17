@@ -54,3 +54,5 @@ human/model work distinct. Preserve earlier failures and all factual comparisons
 Canonical ATS aliases may compare by vacancy identity; different requisitions,
 results, reasons, requirements and evidence must remain distinct. A field-preservation
 pass does not establish factual accuracy, visual approval or hiring success.
+
+Connected preparation: read authoring/workbench/README-preparation.md and ops/ai-job-search-integration/REPORT.md. ai-job-search is pinned at 407dc34a2c4951e4ea3b047eaccdf2e4081a139a; its candidate defaults, numeric fit weights and templates are excluded. Browser preparation uses a separate versioned store. Keep application outcomes, source holds, actual submitted versions and personal notes separate. Use local prepare:result for exact artifact checks before browser import. A metadata receipt does not prove inspection. The three-case cohort remains held, with unknown browser history and no new application PDFs.

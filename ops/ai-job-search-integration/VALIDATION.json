@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-10-17T13:14:33.590104+00:00",
+  "baseCommit": "a50480a39871621e1df8b01bb83c569e48588e14",
+  "validation": [
+    "npm test",
+    "npm run test:preparation",
+    "npm run check:preservation",
+    "40 alternating scanner comparisons with explicit pinned v36",
+    "upstream PDF trial on four unchanged files",
+    "node --check for new browser and CLI scripts",
+    "git diff --check"
+  ],
+  "sourceHashes": {
+    "dist/preparation-core.js": "4446be59465c2a1f74f83eabb96509e0b6658467014107f8b118d66e5d8b265d",
+    "dist/preparation-ui.js": "2041aff0b20b2ee8484e91687c1a13ac73b46437b02c7b889b9f0ee12bfb59f3",
+    "dist/preparation.css": "2340233ac2259ce94ffb0e06014a3b6c04cc48f4b12fa4c7c652dbef91180c16",
+    "dist/prepare.html": "07dc92cff0efba69fc586ac6271d84f9a0f36c99dbcb406ab8be22c30d9136af",
+    "dist/workbench-core.js": "67b59786e1c28fe4cc750fdf86d73d96528e0b355df74b87d116771231d76c3c",
+    "dist/workbench.js": "faf68541db8cd517028020c82ad000a8016e513a4b2359b2a6036314cbc42067",
+    "dist/workbench.html": "d3bca6ae706d916a86c4a2cc4283dafce4f7cbb716302a0b054965833d35f8eb",
+    "authoring/career-ops/checkpoint.mjs": "6bcb37f90afea330bd4ca08fcd615abe5db5b8dcbfc3a0e241d21ef70191c363",
+    "authoring/career-ops/refresh.mjs": "bd127b1e1bdc0febab4a7df37825a5a8830f97b39383a0488aface3310f10221",
+    "authoring/workbench/preparation.mjs": "2d14704aad86146ce2d83949e86f7d941bdcb2c1ad94e7342e37b29073ef675a"
+  },
+  "preservation": {
+    "historicalFiles": 4882,
+    "historicalDocumentsRevised": 0,
+    "existingApplicationKeysChanged": false,
+    "sourceHoldsCleared": 0
+  },
+  "site": {
+    "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "audience": "owner only",
+    "automations": []
+  },
+  "browserRendering": "unverified; no supported browser tool available",
+  "cohort": "3 held cases; no accepted artifacts, submissions or employer messages",
+  "measurementLimits": "Complete manual preparation envelope, provider tokens and cost remain unknown. See REPORT.md."
+}

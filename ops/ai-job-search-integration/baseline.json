@@ -1,0 +1,18 @@
+{
+  "recordedAt": "2026-10-17T12:54:17.607874+00:00",
+  "githubHead": "a50480a39871621e1df8b01bb83c569e48588e14",
+  "nativeHead": "a50480a39871621e1df8b01bb83c569e48588e14",
+  "deployedV36": "d5170ea3fca64870065ea93e69955360b446c4f1",
+  "reconciliation": "Same native and GitHub head. Seven post-deployment files are receipts/handover only; dist and scanner unchanged.",
+  "baselineSuite": {
+    "command": "npm test",
+    "exitCode": 0,
+    "output": "ops/ai-job-search-integration/baseline-tests.txt"
+  },
+  "siteOwnerOnly": true,
+  "automations": [],
+  "browserHistory": "unknown; user has no current handoff",
+  "applicationsSent": 0,
+  "messagesSent": 0,
+  "sourceHelper": "Sites packaged script is unavailable in this executor and failed skill resource retrieval. Native Git transport uses ephemeral credential through hidden stdin; no token is persisted."
+}
