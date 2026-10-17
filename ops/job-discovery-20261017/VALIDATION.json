@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-17T17:18:25.813151+00:00",
+  "status": "passed",
+  "npmTest": "Passed: 31 Node tests, existing document/Python checks, scanner/DOM/history tests, quality/recovery checks and preservation guard. No new application PDFs generated.",
+  "initialFailure": "npm-test-initial.txt: inherited assertion froze the replaceable saved scan to October 16. Existing historical CSV/application/document assertions retained; saved scans now bind to completed run and checkpoint.",
+  "snapshotNegativeTests": "Changed script, report, metadata, retained result and incomplete checkpoint rejected; restored completed run accepted.",
+  "reviewChecks": "JSON/source bindings, 22 snapshot hashes, report internal links and downloadable improvement-log equality checked.",
+  "preservation": {
+    "originalFilesUnchanged": 4878,
+    "allowedNavigationChanges": 2,
+    "allowedSavedScanChanges": 2,
+    "existingApplicationDataAndDocumentsUnchanged": true
+  },
+  "browserQA": "No browser-control capability available; actual rendering/mobile/keyboard inspection unverified. HTTP readback is not browser QA.",
+  "usage": "Scanner reports no model API calls. Complete session tokens, cost and total effort not instrumented; no savings claim."
+}

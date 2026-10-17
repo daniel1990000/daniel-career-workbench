@@ -69,3 +69,10 @@ authoring/search_wsp_october16/qa/
 authoring/search_wsp_october16/api-test.json
 authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json
 authoring/career-ops/runs/2026-10-16T01-31-53-184Z/screening-decisions.json
+
+# Retain the completed 17 October scan, not redundant HTTP/board mirrors.
+authoring/career-ops/runs/2026-10-17T17-00-11-919Z/*
+!authoring/career-ops/runs/2026-10-17T17-00-11-919Z/boards.json.gz
+!authoring/career-ops/runs/2026-10-17T17-00-11-919Z/screening-decisions.json.gz
+!authoring/career-ops/runs/2026-10-17T17-00-11-919Z/result.json
+!authoring/career-ops/runs/2026-10-17T17-00-11-919Z/checkpoint.json

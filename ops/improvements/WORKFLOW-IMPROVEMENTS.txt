@@ -1,0 +1,128 @@
+CAREER WORKBENCH: CONTINUING WORKFLOW IMPROVEMENTS
+Started 17 October 2026 at Daniel's request. Maintain during authorized sessions.
+
+Purpose: retain observed problems and actionable updates/refinements while
+continuing the current task. This file does not schedule monitoring or authorize
+automation, application submission, employer contact or a software redesign.
+Record evidence before proposing a fix. Keep completed and rejected entries.
+
+Entry fields: stable ID; observed date; priority; status; evidence/problem;
+proposed change; completion check; outcome/limits. Add observations at the point
+of discovery, deduplicate existing entries, and review at the session handover.
+Measure actual effort where available; unknown tokens/cost remain unknown.
+
+IMP-001 | 2026-10-17 | High | Open
+Problem: startup initially found /workspace/daniel-workbench, a separate project.
+The career handover names a checkout that is absent in this environment. A full
+history clone of the career repository was needed before local tools could run.
+Evidence: ops/handover/HANDOVER.txt; career origin is
+https://github.com/daniel1990000/daniel-career-workbench, HEAD a23176e6 at startup.
+Proposal: keep repository identity, current checkout discovery and required reads
+in a compact startup checklist; verify origin before applying project rules.
+Completion: a fresh environment identifies the career repository and obtains
+the current scope without treating the sales workbench as career source.
+
+IMP-002 | 2026-10-17 | High | Open
+Problem: manual discovery resurfaced MD Analytics Research Associate via its
+official careers page. The dashboard already retains two records, 066
+(6fe26d0ebb7f5b5695ff) and S22-067 (5ad7f215384453239cb6), under different URLs.
+Proposal: retain both UIDs and outcomes; link these employer/title/location/ATS
+aliases for review before labelling a discovery new. A changed requisition still
+needs a possible-repost check. Browser submission history remains unknown.
+Completion: an official /careers/87 lead is labelled already known or unresolved
+repost; both historical UIDs and downloads survive unchanged.
+
+IMP-003 | 2026-10-17 | Medium | Open
+Problem: search results displayed circulating adverts with elapsed deadlines
+(e.g. BMO R260026600, 11 October; MaRS health market-intelligence role, 21 August).
+Canacre H4bXVt5UBR says entry level but requires one year of professional GIS.
+Proposal: check real deadline and mandatory requirements before full fit writing;
+retain expired roles as historical evidence and distinguish required from asset.
+Completion: none of these appears as a qualified new live recommendation without
+current employer evidence resolving the specific deadline/requirement.
+
+IMP-004 | 2026-10-17 | Medium | Open
+Problem: some source JSON/JS files use one long line. A text search of dist/data.js
+reported an original output size over a million tokens before tool truncation,
+despite only a few target employers.
+Proposal: parse structured records with the existing readDashboard helper and
+print selected fields; use bounded excerpts for full source reads.
+Completion: source-history checks retain exact UID/requisition and gap fields
+without dumping unrelated records. This practice was used for the next check;
+no measured token, cost or overall time saving is claimed.
+
+IMP-005 | 2026-10-17 | Medium | Open
+Problem: MD Analytics' official careers page lists Toronto BambooHR vacancy 87;
+the web parser returns no advert content and a direct /87/detail request returned
+HTTP 403. A listing link alone cannot verify full requirements or final questions.
+Proposal: record advert and form accessibility separately; reuse dated complete
+captures as history and retain a hold until a current permitted source supplies
+the missing text. Do not bypass a source restriction or infer requirements.
+Completion: shortlist labels disclose exact capture date, primary-source limit
+and remaining form checks; an empty parser result never becomes a passed form.
+
+IMP-006 | 2026-10-17 | High | Open
+Problem: Torstar 744000151470989 returns active=true from SmartRecruiters, while
+its full advert gives an elapsed 2 October deadline. UHN 744000155795589 has a
+generic API employment id of permanent but its advert says temporary, one year.
+Proposal: keep availability, explicit deadline, stated term, and final-form access
+as separate observations. Use advert wording for duration; flag contradictions.
+Completion: an API-active result never clears a deadline or employment-term hold.
+Retain both source fields and their dates rather than overwriting either.
+
+IMP-007 | 2026-10-17 | Medium | Partly adopted
+Problem: the web parser returned only a sign-in shell for WCH posting 3826.
+The ordinary public page returned HTTP 200 and embedded complete vacancy jobData
+in __NEXT_DATA__. This supplied the full advert without signing in or submitting.
+Proposal: when permitted, inspect embedded public structured vacancy data before
+treating a parser's empty result as a missing advert. Keep source URL, date, raw
+response hash and retained vacancy fields; exclude anonymous session/apply flags.
+Completion: full-ad review uses primary text while final application questions
+remain unverified. Applied here for WCH requisition 823; reusable tooling remains
+a later proposal. Do not bypass a 403 or another source's restrictions.
+
+IMP-008 | 2026-10-17 | Medium | Open
+Problem: Range Social Impact Coordinator 5255577007 is already in earlier source
+captures, while the dashboard retains coordinator 5184178007 and specialist
+5255032007. Same employer/title does not prove a new hiring seat or same vacancy.
+Proposal: show known source history and possible reposts as separate states,
+preserve all requisitions/UIDs, and retain the prior-application/interview check.
+Completion: no extra opportunity count or repeat application recommendation
+without resolving the identity and checking available submission evidence.
+
+IMP-009 | 2026-10-17 | Medium | Open
+Problem: the configured discovery title filters retain historical income terms
+such as pharmacy, operator and support. The fresh source batch includes frontline
+health/shipping roles outside Daniel's current career-only request. Broad source
+collection can also return wrong-country remote matches during manual triage.
+Proposal: review a career-only presentation/filter profile in a later scoped
+change. Preserve broad source evidence, history and holds; do not treat a filter
+match as a qualified vacancy. In this session, screen the ranked report by the
+current career-only instruction and report the actual shortfall.
+Completion: a career view separates qualifying employee career leads from
+historical income routes, without changing source restrictions or stored outcomes.
+
+IMP-010 | 2026-10-17 | High | Open
+Problem: WildBrain Digital Asset Coordinator combines metadata entry/checking
+with access and system work. Its professional title alone cannot resolve a
+12112 records-management (TEER 2) versus 14111 data-entry (TEER 4) boundary.
+Proposal: retain a separate occupation hold and record a duty comparison against
+current official NOC lead statements/main duties, independent of hiring fit.
+Completion: no CEC-route promotion from title/degree/API data alone; unresolved
+classifications remain held. This session moved WildBrain to the held list.
+
+IMP-011 | 2026-10-17 | High | Implemented and checked
+Problem: npm test froze the replaceable saved scan to an October 16 snapshot in
+the October 17 cohort test; the general preservation guard also treated these
+two generated scan files as immutable. An authorized fresh refresh could not
+pass release checks. Initial failure retained under ops/job-discovery-20261017/.
+Change: preserve the historical application/document/CSV assertions; validate
+the two saved scan formats against the retained completed run, checkpoint output
+hash and latest-run metadata. No scanner, application data or browser logic changed.
+Completion: full suite passes; mismatched script/report/run or incomplete
+checkpoint fails the guard; original application/document checks still pass.
+
+IMP-011 outcome: full npm suite passed after the fix. Focused offline checks
+reject changed published formats, metadata, retained result and an incomplete
+checkpoint, and accept the restored completed run. Hash binding detects changed
+bytes; it does not authenticate provider facts or establish vacancy suitability.

@@ -1,5 +1,21 @@
 # Next chat: find current jobs
 
+Maintain [the continuing improvement log](ops/improvements/WORKFLOW-IMPROVEMENTS.txt)
+during authorized work. Daniel requested ongoing notes on workflow/process
+updates and refinements. Keep discovery as the main task; record engineering
+ideas for later unless they are needed to complete the current authorized work.
+
+17 October discovery follow-up: read authoring/search_october17_live/SHORTLIST.txt
+and review.json before repeating discovery. WCH Research Assistant II - WIHV,
+requisition 823 (Dayforce posting 3826), is an apparently new closer-fit lead.
+Dentsu Buying Coordinator R1132954 is apparently new but conditional on Outlook
+and specific coordination evidence; the focused Outlook question is unanswered
+unless later session evidence records an answer. Klick Media Planning REF2197X
+is already O06-013. WildBrain Digital Asset REF489Q is held: its duties do not
+settle specialized records management versus data entry (TEER 2 versus 4), and
+linkage to DS26-038 remains unresolved. Browser submission history stays unknown.
+Preserve WSP/Dentsu holds and review the newly retained source/form limits.
+
 Daniel's latest request is a handover for a session focused on finding jobs. Start with [the current handover](ops/handover/HANDOVER.txt). [NEXT-CHAT-PROMPT.txt](ops/handover/NEXT-CHAT-PROMPT.txt) is ready to paste into the new chat. This handover starts no search and changes no runtime files.
 
 Read AGENTS.md, authoring/current_preferences.md and the complete v15 instructions. Search for credible full-time employee career roles in Toronto/GTA, then Ontario-eligible Canada remote. Keep qualifications, advertised employee terms and NOC/CEC questions separate. The career-only scope supersedes historical income-search instructions. No fresh job quota was set here.

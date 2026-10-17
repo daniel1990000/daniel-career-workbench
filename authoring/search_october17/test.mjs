@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {readDashboard,identity} from '../career-ops/core.mjs';
+import {verifySavedSnapshot} from '../career-ops/verify-snapshot.mjs';
 const require=createRequire(import.meta.url),Z=require('../../dist/pair-zip.js');
 const b=JSON.parse(fs.readFileSync('authoring/search_october17/records.json'));
 const before={window:{}};vm.createContext(before);
@@ -25,7 +26,8 @@ const v33=JSON.parse(execFileSync('git',['show','b694e2e98870a23d452a909d1c667c8
 assert.deepEqual(b.rows.slice(0,9),v33.rows);
 const add=b.rows.at(-1);assert.equal(add.uid,'54699580952398837fec');assert.equal(add.employer,'IntuitionLabs');assert.equal(add.fit_classification,'Lower-priority adjacent stretch');assert.equal(add.rank,10);
 assert(add.requirements.includes('0-3 years')&&add.requirements.includes('flawless'));assert(add.gap.includes('Zero years is permitted'));
-for(const file of ['employer-coverage-october17.csv','role-assessments-october17.csv','career-ops-data.js','career-ops-report.json'])assert.equal(fs.readFileSync('dist/'+file,'utf8'),execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:dist/'+file],{encoding:'utf8',maxBuffer:20e6}));
+for(const file of ['employer-coverage-october17.csv','role-assessments-october17.csv'])assert.equal(fs.readFileSync('dist/'+file,'utf8'),execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:dist/'+file],{encoding:'utf8',maxBuffer:20e6}));
+verifySavedSnapshot();
 const coverage=JSON.parse(fs.readFileSync('dist/direct-employer-search-october17.json'));
 const oldCoverage=JSON.parse(execFileSync('git',['show','b694e2e98870a23d452a909d1c667c805c155804:dist/direct-employer-search-october17.json'],{encoding:'utf8',maxBuffer:2e6}));
 for(const k of Object.keys(oldCoverage))assert.deepEqual(coverage[k],oldCoverage[k]);

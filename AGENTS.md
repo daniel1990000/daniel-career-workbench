@@ -1,5 +1,14 @@
 # Career dashboard authoring rules
 
+During authorized work, keep `ops/improvements/WORKFLOW-IMPROVEMENTS.txt` current.
+Record observed workflow/process problems, evidence, proposed refinements,
+priority and a concrete completion check. Deduplicate existing entries and retain
+their status/history. Capture ideas as they arise and update the log at handover;
+do not divert a job-discovery session into an engineering project or imply an
+unimplemented proposal is complete. Do not enable unattended monitoring.
+When publishing a job review, refresh its downloadable improvement-log copy
+from that source file (the current report generator does this).
+
 This is the independent Career Workbench repository, based on Career Search v34.
 Start with README.md, NEXT.md and ops/upstream-lock.json. Check newer Workbench
 releases with `npm run upstream:check`; follow ops/UPDATES.md. Port applicable
