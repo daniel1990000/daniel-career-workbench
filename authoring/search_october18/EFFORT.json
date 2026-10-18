@@ -14,9 +14,18 @@
       "phase": "verification and publication",
       "event": "milestone",
       "detail": "Configured scan complete; expanded283canonicalleadURLs,106completebodycaptures177listingonly;6pairs12exactPDFspassedindependentreview;9localbrowserviewsand48fileZIPbytespassed. Fullsuitepassed after preserved historical reference and fixture dependency corrections. Initial recovery start and active/providerusage remain unknown."
+    },
+    {
+      "at": "2026-10-18T01:17:59.857182+00:00",
+      "phase": "publication complete",
+      "event": "private release and readback",
+      "detail": "Version 43 succeeded; 72 authenticated deployed files match exact source bytes; 15 local page/viewport checks and all 48 ZIP entries verified. No application action. Receipt-only source synchronization follows."
     }
   ],
   "providerUsage": null,
   "providerCost": null,
-  "activeSeconds": null
+  "activeSeconds": null,
+  "ledgerEndedAt": "2026-10-18T01:17:59.857182+00:00",
+  "measuredLedgerWallSeconds": 1985.614,
+  "timingScope": "Only ledger interval; excludes earlier recovery and reads, not full-session or active time."
 }

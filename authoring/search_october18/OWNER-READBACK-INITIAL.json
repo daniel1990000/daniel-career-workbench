@@ -1,0 +1,500 @@
+{
+  "checkedAt": "2026-10-18T01:17:15.513708+00:00",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "sourceCommit": "694b563669c091914fea74bb2d915c64498f24fc",
+  "authentication": "Existing owner-only bypass token; no sharing or token rotation",
+  "filesChecked": 63,
+  "allBytesMatch": false,
+  "results": [
+    {
+      "path": "search-october18/O18-001/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18372,
+      "expectedSha256": "7cee53fc7c656a110c211ce53f50aab171ae0eeb2e7e0d9cd58018ba98dd086e",
+      "actualSha256": "7cee53fc7c656a110c211ce53f50aab171ae0eeb2e7e0d9cd58018ba98dd086e",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30239,
+      "expectedSha256": "db323b1640a1373fd9352b596175e5084963432e467a2cbe1ecfb9885d6ebb2d",
+      "actualSha256": "db323b1640a1373fd9352b596175e5084963432e467a2cbe1ecfb9885d6ebb2d",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/cover_letter.txt",
+      "status": 200,
+      "bytes": 934,
+      "expectedSha256": "f877fe1f077e3047e88ff6d2b5e47b6089cd4fa0b9382b4fce1e78a033eb678f",
+      "actualSha256": "f877fe1f077e3047e88ff6d2b5e47b6089cd4fa0b9382b4fce1e78a033eb678f",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2602,
+      "expectedSha256": "651246b6936525867c88beb351b52ffc3e18d07528b85d5887e8aebd2434362c",
+      "actualSha256": "651246b6936525867c88beb351b52ffc3e18d07528b85d5887e8aebd2434362c",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/editable_content.json",
+      "status": 200,
+      "bytes": 3605,
+      "expectedSha256": "a9cbc47a392b42412c83ebf9a051b28ec54ed49c5bad4b3ff471ef78cbc7226d",
+      "actualSha256": "a9cbc47a392b42412c83ebf9a051b28ec54ed49c5bad4b3ff471ef78cbc7226d",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/manifest.json",
+      "status": 200,
+      "bytes": 1302,
+      "expectedSha256": "b61bdeeb0dcc71e6067918186c1875698f2ed4bd8a5a0226f155d2084be553c4",
+      "actualSha256": "b61bdeeb0dcc71e6067918186c1875698f2ed4bd8a5a0226f155d2084be553c4",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1286,
+      "expectedSha256": "7e13049adb4fb0593ea545b1a5e95ee64a3eeed98de57f85364c55e552ed5400",
+      "actualSha256": "7e13049adb4fb0593ea545b1a5e95ee64a3eeed98de57f85364c55e552ed5400",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-001/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2626,
+      "expectedSha256": "394661b97266c928c34d710cbdc28854984f800615c2d3a7e3ff663156e1ed95",
+      "actualSha256": "394661b97266c928c34d710cbdc28854984f800615c2d3a7e3ff663156e1ed95",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18793,
+      "expectedSha256": "087a0520dcfe7171552bce88f06ba8d15fc1bf665b7cd4e95a4117eada330a96",
+      "actualSha256": "087a0520dcfe7171552bce88f06ba8d15fc1bf665b7cd4e95a4117eada330a96",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30391,
+      "expectedSha256": "c0b0dbf9d54d297061eeca0406ca1e9bca4ff1f313e5755133a4e72da4f8ed6c",
+      "actualSha256": "c0b0dbf9d54d297061eeca0406ca1e9bca4ff1f313e5755133a4e72da4f8ed6c",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/cover_letter.txt",
+      "status": 200,
+      "bytes": 1021,
+      "expectedSha256": "3bd72c8f39c22f2d210109e54de2a28e5137f2c57afaed7a7ac617ccd436f2c4",
+      "actualSha256": "3bd72c8f39c22f2d210109e54de2a28e5137f2c57afaed7a7ac617ccd436f2c4",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2610,
+      "expectedSha256": "5c2bcfd08aeec5ca392f272c6b73e9bc2d1e94c109581413ff1453faea224ecb",
+      "actualSha256": "5c2bcfd08aeec5ca392f272c6b73e9bc2d1e94c109581413ff1453faea224ecb",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/editable_content.json",
+      "status": 200,
+      "bytes": 3669,
+      "expectedSha256": "83e32521522eb90e6a28d862bb2094120fcf0d7135d44aee6d25a57d28472561",
+      "actualSha256": "83e32521522eb90e6a28d862bb2094120fcf0d7135d44aee6d25a57d28472561",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/manifest.json",
+      "status": 200,
+      "bytes": 1303,
+      "expectedSha256": "6065d6c8afa4a27d92f48cdadfdcfae7694479499c7d79fdc8863e52850849e8",
+      "actualSha256": "6065d6c8afa4a27d92f48cdadfdcfae7694479499c7d79fdc8863e52850849e8",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1320,
+      "expectedSha256": "dd0046665d04b5bac92339512eb3345e4f07a1c98e59218d1ecdabea7a4cc024",
+      "actualSha256": "dd0046665d04b5bac92339512eb3345e4f07a1c98e59218d1ecdabea7a4cc024",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-002/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2596,
+      "expectedSha256": "1c76998bcd1d2c4b7340b576430bb71f8aa51b75f706648a8053638fd2c1c272",
+      "actualSha256": "1c76998bcd1d2c4b7340b576430bb71f8aa51b75f706648a8053638fd2c1c272",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18614,
+      "expectedSha256": "46ab9a80ce8810bf1816d9a6ac1821be6a4f83ad089773e159c87fb366f94a65",
+      "actualSha256": "46ab9a80ce8810bf1816d9a6ac1821be6a4f83ad089773e159c87fb366f94a65",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30685,
+      "expectedSha256": "53eacfd7557709a12a0e4f581843308b3dfdefadd2365524ef6c41d1a9592b55",
+      "actualSha256": "53eacfd7557709a12a0e4f581843308b3dfdefadd2365524ef6c41d1a9592b55",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/cover_letter.txt",
+      "status": 200,
+      "bytes": 983,
+      "expectedSha256": "45e38e2738320a795846a5436621dbc4887d9c182688615b74178223e73bd7b9",
+      "actualSha256": "45e38e2738320a795846a5436621dbc4887d9c182688615b74178223e73bd7b9",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2541,
+      "expectedSha256": "cd848a4fb4942cbba0f2c8a4bb826d6e7b8a0bc1d59f7165e01a7d0341e68696",
+      "actualSha256": "cd848a4fb4942cbba0f2c8a4bb826d6e7b8a0bc1d59f7165e01a7d0341e68696",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/editable_content.json",
+      "status": 200,
+      "bytes": 3664,
+      "expectedSha256": "7ed284c50de8bcbcc5ed3abf5cd7c346385cdaac47fc5ab771551fb4d1a40792",
+      "actualSha256": "7ed284c50de8bcbcc5ed3abf5cd7c346385cdaac47fc5ab771551fb4d1a40792",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/manifest.json",
+      "status": 200,
+      "bytes": 1302,
+      "expectedSha256": "6c069f858fbe2292841fb5e2c2a3dc3178602e1a19e9bc78a8cc95750b46eaf4",
+      "actualSha256": "6c069f858fbe2292841fb5e2c2a3dc3178602e1a19e9bc78a8cc95750b46eaf4",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1356,
+      "expectedSha256": "63d6fb900536acd205daf648963248464bd48a453fe0c0986697d27fbe13f83a",
+      "actualSha256": "63d6fb900536acd205daf648963248464bd48a453fe0c0986697d27fbe13f83a",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-003/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2611,
+      "expectedSha256": "91e1302e366ce7e07f15ac0d875238859bb4f6d667225c516263b7e2a342a234",
+      "actualSha256": "91e1302e366ce7e07f15ac0d875238859bb4f6d667225c516263b7e2a342a234",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18049,
+      "expectedSha256": "baec8ccce11b2705f951b94c35d73907607da6103d73465d5d0b0ac749dff410",
+      "actualSha256": "baec8ccce11b2705f951b94c35d73907607da6103d73465d5d0b0ac749dff410",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30482,
+      "expectedSha256": "b3fd1311e4b61aba0a73f8b9958c60dd0519711628cbbd5cf1cdaaffa79728b6",
+      "actualSha256": "b3fd1311e4b61aba0a73f8b9958c60dd0519711628cbbd5cf1cdaaffa79728b6",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/cover_letter.txt",
+      "status": 200,
+      "bytes": 968,
+      "expectedSha256": "db96ac4360f6d4a9dba8ff9dabf7b6196260fd9efd498ad32a877c4b2a1aba64",
+      "actualSha256": "db96ac4360f6d4a9dba8ff9dabf7b6196260fd9efd498ad32a877c4b2a1aba64",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2590,
+      "expectedSha256": "711684abc46bfe383df3dc1eb7b3c75e8c33ae3f8ff3250a6015d8be6589f6b7",
+      "actualSha256": "711684abc46bfe383df3dc1eb7b3c75e8c33ae3f8ff3250a6015d8be6589f6b7",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/editable_content.json",
+      "status": 200,
+      "bytes": 3612,
+      "expectedSha256": "a1c5c04ed959c37372b05d32075aeeb038ec7fd02e9d348f3ef0e48797a7c91a",
+      "actualSha256": "a1c5c04ed959c37372b05d32075aeeb038ec7fd02e9d348f3ef0e48797a7c91a",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/manifest.json",
+      "status": 200,
+      "bytes": 1330,
+      "expectedSha256": "be3ded8779b22a69d341c899848ad3daa5b967debbf3d2f31128ccaa669c5e9e",
+      "actualSha256": "be3ded8779b22a69d341c899848ad3daa5b967debbf3d2f31128ccaa669c5e9e",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1415,
+      "expectedSha256": "d0e889ad2e79470eb52217b9d42e043c8abfd38a9c3f5c5ab86b062d8d3275a0",
+      "actualSha256": "d0e889ad2e79470eb52217b9d42e043c8abfd38a9c3f5c5ab86b062d8d3275a0",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-004/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2621,
+      "expectedSha256": "5c49d29b26481ef4e9f593580346b8cf086dcbfe9ced7a7b8c6f88ef596f17bd",
+      "actualSha256": "5c49d29b26481ef4e9f593580346b8cf086dcbfe9ced7a7b8c6f88ef596f17bd",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18170,
+      "expectedSha256": "85bf04746d7d134b0e1cf412e0408f0f83a042cb9a92cb1d4ce4334399349b31",
+      "actualSha256": "85bf04746d7d134b0e1cf412e0408f0f83a042cb9a92cb1d4ce4334399349b31",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30061,
+      "expectedSha256": "9eb4a0fe7b492a5852f4bb74c7f659ceaac6a41183d09a0d05f8aeb88d3191f2",
+      "actualSha256": "9eb4a0fe7b492a5852f4bb74c7f659ceaac6a41183d09a0d05f8aeb88d3191f2",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/cover_letter.txt",
+      "status": 200,
+      "bytes": 973,
+      "expectedSha256": "32332e2db3d119f46971e6121a542f7447fc111fe0c77c578705ec6570dfa99f",
+      "actualSha256": "32332e2db3d119f46971e6121a542f7447fc111fe0c77c578705ec6570dfa99f",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2645,
+      "expectedSha256": "d33a430a0dec92789fd9e640a36a772580206f0b2101ae73ce47aaaf0c8410bb",
+      "actualSha256": "d33a430a0dec92789fd9e640a36a772580206f0b2101ae73ce47aaaf0c8410bb",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/editable_content.json",
+      "status": 200,
+      "bytes": 3645,
+      "expectedSha256": "9cdd9d03209c18ebcc8e113602d00bf0e7cfa872f2e70fc91c718d162788e0cf",
+      "actualSha256": "9cdd9d03209c18ebcc8e113602d00bf0e7cfa872f2e70fc91c718d162788e0cf",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/manifest.json",
+      "status": 200,
+      "bytes": 1304,
+      "expectedSha256": "20b50ad4829280e610df3c058144b1765f9a75729f9cdfcaea2a5c3c85cd4cc4",
+      "actualSha256": "20b50ad4829280e610df3c058144b1765f9a75729f9cdfcaea2a5c3c85cd4cc4",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1903,
+      "expectedSha256": "4357942c1677a66f24ba61c927e4f8b984b0a960394ad96e0411fd8e432043bd",
+      "actualSha256": "4357942c1677a66f24ba61c927e4f8b984b0a960394ad96e0411fd8e432043bd",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-005/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2696,
+      "expectedSha256": "27a4f6942a55f68016ccca36f9e3599015c8e5d9f3d5c3595442b1f98d79b167",
+      "actualSha256": "27a4f6942a55f68016ccca36f9e3599015c8e5d9f3d5c3595442b1f98d79b167",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 17471,
+      "expectedSha256": "24f4145329634bae72432aba9fe4dfc88ef963760cc26729b3e6ab6fb20bb7fc",
+      "actualSha256": "24f4145329634bae72432aba9fe4dfc88ef963760cc26729b3e6ab6fb20bb7fc",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30389,
+      "expectedSha256": "a9fdf6a9a3814546a5fcab10c9766d382f3e5bbf7c5922c1d9babd36d67d44d6",
+      "actualSha256": "a9fdf6a9a3814546a5fcab10c9766d382f3e5bbf7c5922c1d9babd36d67d44d6",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/cover_letter.txt",
+      "status": 200,
+      "bytes": 951,
+      "expectedSha256": "aa0fb4bf19a2c1d6c68a84c3582c98575e947e31e645c9180d502e2f582b6d51",
+      "actualSha256": "aa0fb4bf19a2c1d6c68a84c3582c98575e947e31e645c9180d502e2f582b6d51",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/cover_letter_review_receipt.json",
+      "status": 200,
+      "bytes": 2732,
+      "expectedSha256": "c56bd6a0d07c02c1a86ef4242abcf35eef6c53a84e1df55337927b935a25dc96",
+      "actualSha256": "c56bd6a0d07c02c1a86ef4242abcf35eef6c53a84e1df55337927b935a25dc96",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/editable_content.json",
+      "status": 200,
+      "bytes": 3580,
+      "expectedSha256": "6b976d073e73928ccea2391da5c39a3b077e62ed9c8fcb076fb7c7d08bca3153",
+      "actualSha256": "6b976d073e73928ccea2391da5c39a3b077e62ed9c8fcb076fb7c7d08bca3153",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/manifest.json",
+      "status": 200,
+      "bytes": 1330,
+      "expectedSha256": "7d88b4109e417ff20294a616e03460112e80dbefe5a419fa9f24fc6e6352bc34",
+      "actualSha256": "7d88b4109e417ff20294a616e03460112e80dbefe5a419fa9f24fc6e6352bc34",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/preparation_notes.txt",
+      "status": 200,
+      "bytes": 1450,
+      "expectedSha256": "8a669c6bb7b5535cd78944671913e95cf8a64da8481c81958eb660336b497951",
+      "actualSha256": "8a669c6bb7b5535cd78944671913e95cf8a64da8481c81958eb660336b497951",
+      "matches": true
+    },
+    {
+      "path": "search-october18/O18-006/resume_review_receipt.json",
+      "status": 200,
+      "bytes": 2651,
+      "expectedSha256": "bcce48c140b8ddee484aa248f781c6a4ce4b92d5c16cda1a9d5c1a3ccd45f3d1",
+      "actualSha256": "bcce48c140b8ddee484aa248f781c6a4ce4b92d5c16cda1a9d5c1a3ccd45f3d1",
+      "matches": true
+    },
+    {
+      "path": "index.html",
+      "matches": false,
+      "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+    },
+    {
+      "path": "ranked-jobs.html",
+      "matches": false,
+      "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+    },
+    {
+      "path": "ranked-jobs.js",
+      "status": 200,
+      "bytes": 5667,
+      "expectedSha256": "12b34ae2adc607f40180fc25718a490f107693a32037005488e2cc425d859dcd",
+      "actualSha256": "12b34ae2adc607f40180fc25718a490f107693a32037005488e2cc425d859dcd",
+      "matches": true
+    },
+    {
+      "path": "ranked-jobs-data.js",
+      "status": 200,
+      "bytes": 136339,
+      "expectedSha256": "c6c5ab314375f84f2acde564104fd31c0bc1dbbcfb308bfbd77f6bd6b63ef3e7",
+      "actualSha256": "c6c5ab314375f84f2acde564104fd31c0bc1dbbcfb308bfbd77f6bd6b63ef3e7",
+      "matches": true
+    },
+    {
+      "path": "workbench.html",
+      "matches": false,
+      "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+    },
+    {
+      "path": "prepare.html",
+      "matches": false,
+      "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+    },
+    {
+      "path": "career-ops.html",
+      "matches": false,
+      "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+    },
+    {
+      "path": "workbench-core.js",
+      "status": 200,
+      "bytes": 9855,
+      "expectedSha256": "228023c35de9e226fc7a1248ccf601edf76748d5f4ef3db875f017299c30e06e",
+      "actualSha256": "228023c35de9e226fc7a1248ccf601edf76748d5f4ef3db875f017299c30e06e",
+      "matches": true
+    },
+    {
+      "path": "workbench-data.js",
+      "status": 200,
+      "bytes": 352743,
+      "expectedSha256": "d2c2550c1ce2f037401f51b4031fdda4e0875494505ea1a3d659f54f9ce7503b",
+      "actualSha256": "d2c2550c1ce2f037401f51b4031fdda4e0875494505ea1a3d659f54f9ce7503b",
+      "matches": true
+    },
+    {
+      "path": "search-october18-overlay.js",
+      "status": 200,
+      "bytes": 10613,
+      "expectedSha256": "e8aeae9f691beb4da4fe1aee4fd94b52f3e7ab55741e1b5214b175e3f25ca136",
+      "actualSha256": "e8aeae9f691beb4da4fe1aee4fd94b52f3e7ab55741e1b5214b175e3f25ca136",
+      "matches": true
+    },
+    {
+      "path": "pair-zip.js",
+      "status": 200,
+      "bytes": 3989,
+      "expectedSha256": "1ced0d919c4b2ea49ad1f1b66dadc38930ebc504523bc342a17d725d761cc1ff",
+      "actualSha256": "1ced0d919c4b2ea49ad1f1b66dadc38930ebc504523bc342a17d725d761cc1ff",
+      "matches": true
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "bytes": 49655,
+      "expectedSha256": "bea062b13c9e5541328e8c1a3e34db528a73e2a278eeb52624b4269830f4be30",
+      "actualSha256": "bea062b13c9e5541328e8c1a3e34db528a73e2a278eeb52624b4269830f4be30",
+      "matches": true
+    },
+    {
+      "path": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_combined_application.pdf",
+      "status": 200,
+      "bytes": 45142,
+      "expectedSha256": "d50cf531424626d0ec44a73fd8be6162ffc49a583348591dc3a2dd3507379660",
+      "actualSha256": "d50cf531424626d0ec44a73fd8be6162ffc49a583348591dc3a2dd3507379660",
+      "matches": true
+    },
+    {
+      "path": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "bytes": 18037,
+      "expectedSha256": "cbdeefbd967ba7757c76aefb39b47bac4a82cc7db0771b0b2e5e886c967804b2",
+      "actualSha256": "cbdeefbd967ba7757c76aefb39b47bac4a82cc7db0771b0b2e5e886c967804b2",
+      "matches": true
+    },
+    {
+      "path": "application-pilot-20261017/Dentsu_R1131685/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "bytes": 30285,
+      "expectedSha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+      "actualSha256": "85ed6a8dbea28d0487c12f8a1a9d043bb264fd1502401b3ca421564c76123b8f",
+      "matches": true
+    }
+  ],
+  "limitation": "HTTP owner readback does not establish actual user browser history or employer form acceptance."
+}

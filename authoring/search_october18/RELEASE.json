@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-10-18T01:17:00.329729+00:00",
+  "state": "published_owner_private_github_mirrored",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 43,
+  "deployedSourceCommit": "694b563669c091914fea74bb2d915c64498f24fc",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "rankedJobsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/ranked-jobs.html",
+  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
+  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "scan": {
+    "feeds": 77,
+    "postingOccurrences": 20954,
+    "titleLocationCandidates": 396,
+    "recordChecks": 236,
+    "conclusive": 225,
+    "uncertain": 11,
+    "sourceErrors": 2
+  },
+  "expanded": {
+    "canonicalURLsBeyondConfiguredList": 283,
+    "noMatchInBoundedDashboardAndOct16Comparison": 222,
+    "completeCapturedBodies": 106,
+    "listingOnly": 177,
+    "combinedLeadURLs": 679,
+    "qualifiedNewVacancies": "Not established; counts are source leads, cross-board vacancy duplication possible."
+  },
+  "preparation": {
+    "updatedRoleSpecificPairs": 6,
+    "PDFs": 12,
+    "everyPageIndependentlyReviewed": true,
+    "browserBatchZIPEntries": 48,
+    "exactZIPBytesMatched": true,
+    "applicationState": "held",
+    "existingDashboardRecordsUpdated": 5,
+    "previouslyFoundLeadNewlyTracked": 1
+  },
+  "validation": {
+    "nodeTests": 70,
+    "retainedFieldChecks": 645,
+    "localBrowserVisits": 15,
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "hostedReadbackFiles": 72,
+    "allHostedBytesMatch": true,
+    "receipt": "authoring/search_october18/VALIDATION.json",
+    "independentReviews": "authoring/search_october18/reviews/"
+  },
+  "nativeArchive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000022f081f589040abe01ac3e34",
+    "content_hash": "sha256:6134e66fbb9e0f2e6be8fb828e36fd82a87ef6797a2515544319b0cdd9732bb5",
+    "size_bytes": 268288000,
+    "file_count": 4972,
+    "limitBytes": 268435456,
+    "headroomBytes": 147456
+  },
+  "receipts": {
+    "package": "authoring/search_october18/PACKAGE.json",
+    "deployment": "authoring/search_october18/DEPLOYMENT.json",
+    "version": "authoring/search_october18/NATIVE-VERSION.json",
+    "readback": "authoring/search_october18/OWNER-READBACK.json"
+  },
+  "noApplicationsOrEmployerMessages": true,
+  "actualUserBrowserHistory": "unknown",
+  "limitations": [
+    "Expanded lead counts are not hundreds of verified qualified vacancies.",
+    "Role-specific evidence gaps, current contact monitoring, permit/employee/NOC and final form checks remain held.",
+    "Initial recovery preceded timing ledger; complete-session/active/provider usage and cost remain unknown.",
+    "Receipt-only follow-up may advance source HEAD; dist remains exactly the deployed source commit."
+  ]
+}
