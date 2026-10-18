@@ -22,13 +22,22 @@ test('out-of-scope income, archived and handled records never enter application 
   for(const status of ['done','closed','applied']){const p=plan(job,scope,{[uid]:{status,applied:status==='applied'}});assert.equal(p.review.length+p.verify.length,0);}
   const p=plan({...job,vacancy_audit:{state:'expired',checked_date:'2026-10-17'}});assert.equal(p.review.length+p.verify.length,0);
 });
-test('deadline parsing is strict and urgent dates take precedence without guessed dates',()=>{
+test('deadline parsing is strict and urgent dates are flagged without guessed dates',()=>{
   assert.equal(W.day('2026-02-30'),null);assert.equal(W.day('17 October 2026'),null);
   assert.equal(plan({...job,deadline:'2026-10-16'}).review.length,0);
   assert.equal(plan({...job,deadline:'2026-10-18'}).review[0].urgent,true);
   assert.equal(plan({...job,deadline:'Open until filled'}).review[0].deadline,null);
   assert.throws(()=>plan(job,scope,{},'2026-02-30'),/calendar date/);
   assert.equal(W.today(new Date('2026-10-17T02:00:00Z')),'2026-10-16');
+});
+test('checked fit precedes urgency, held roles stay separate, and due tasks retain first priority',()=>{
+ const close={...job,uid:'b'.repeat(20),scope_rank:1,deadline:'2026-11-01'},urgent={...job,uid:'c'.repeat(20),scope_rank:8,deadline:'2026-10-18'},held={...job,uid:'d'.repeat(20),scope_rank:0,deadline:'2026-10-18',cec_hold:true};
+ const s={active_uids:[close.uid,urgent.uid,held.uid],hold_uids:[held.uid]};
+ const p=W.plan([urgent,held,close],s,{},T,{asOf:'2026-10-17'});
+ assert.deepEqual(p.actions.map(x=>x.job.uid),[close.uid,urgent.uid,held.uid]);
+ assert.equal(p.verify[0].job.uid,held.uid);assert.deepEqual(p.actions.map(x=>x.priority),[1,2,3]);
+ const due=W.plan([urgent,held,close],s,{[held.uid]:{next_due:'2026-10-17',next_action:'Resolve recorded evidence question'}},T,{asOf:'2026-10-17'});
+ assert.equal(due.actions[0].job.uid,held.uid);assert.equal(due.actions[0].task,'Resolve recorded evidence question');
 });
 test('duplicates route to verification and missing documents do not become prepared',()=>{
   assert.equal(plan({...job,duplicate_records:[{uid:'b'}]}).verify.length,1);

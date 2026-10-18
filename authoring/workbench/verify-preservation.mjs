@@ -9,7 +9,9 @@ const allowed=new Set(['dist/index.html','dist/career-ops.html']);
 // The career discovery renderer is intentionally revised in the authorized
 // improvement pass. test-discovery.cjs covers filters, holds, escaping and fallback;
 // candidate/application datasets, browser stores and documents stay immutable.
-const discoveryUI=new Set(['dist/career-ops.js','dist/app.js','dist/direct-employer-search-october17.html']);
+// The current-packet ZIP handler adds an exact-folder route; legacy ZIP and
+// all historical asset bytes remain checked by the retained and packet tests.
+const discoveryUI=new Set(['dist/career-ops.js','dist/app.js','dist/pair-zip.js','dist/direct-employer-search-october17.html']);
 const savedScan=new Set(['dist/career-ops-data.js','dist/career-ops-report.json']);
 let unchanged=0,changed=0,scanChanges=0,uiChanges=0;
 for(const [name,digest]of Object.entries(baseline.files)){

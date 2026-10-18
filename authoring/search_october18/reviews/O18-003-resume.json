@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-003-resume-review-20261018-v1",
+  "documentId": "O18-003-resume-20261018-v1",
+  "uid": "8507402f6e3016f9be79",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "53eacfd7557709a12a0e4f581843308b3dfdefadd2365524ef6c41d1a9592b55",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/dentsu-buying.json sha256:cc1aca806578ba59d492bda906926377a788db2b210be5dac17afee16d32c1c9; authoring/search_october18/manual/dentsu-buying.raw sha256:98c5a8dbb5422aa72327b99ca1679400cd60f08a53f0d137853293e797b6bfa0",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact resume targets Dentsu Media's data-integrity, anomaly, commentary and reporting duties without claiming benchmarking, invoice-clearing or auditor-support experience.",
+    "Employment dates and duties, client projects, SPSS/NVivo work, degrees, Excel functions, PowerPoint and basic Outlook match the retained candidate evidence within its limits.",
+    "No blanket strong-to-advanced Office claim, digital-media-tool claim, agency tenure, Nature publication credit, excluded work or unsupported technical skill appears.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with selectable text and working website/email annotations."
+  ],
+  "limits": [
+    "Dentsu requires strong-to-advanced MS Office. Only confirmed Excel PivotTables/VLOOKUP, PowerPoint use and basic Outlook functions are established; Word and overall advanced Office breadth remain unresolved.",
+    "Benchmark normalization, finance processes, Media Auditor support, digital media tools, final questionnaire, exact browser history, contact monitoring, permit terms, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

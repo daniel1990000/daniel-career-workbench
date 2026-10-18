@@ -1,0 +1,22 @@
+{
+  "ledgerStartedAt": "2026-10-18T00:44:54.242802+00:00",
+  "sessionStart": null,
+  "preLedgerRecoveryAndReads": "Occurred before this ledger; exact complete session start/active time unknown. Do not claim full-session timing.",
+  "events": [
+    {
+      "at": "2026-10-18T00:44:54.242802+00:00",
+      "phase": "discovery and ranking",
+      "event": "ledger start",
+      "detail": "Source recovery, scope reading and main scan launch already occurred. Main scan and independent expanded collection run concurrently."
+    },
+    {
+      "at": "2026-10-18T01:11:30.372531+00:00",
+      "phase": "verification and publication",
+      "event": "milestone",
+      "detail": "Configured scan complete; expanded283canonicalleadURLs,106completebodycaptures177listingonly;6pairs12exactPDFspassedindependentreview;9localbrowserviewsand48fileZIPbytespassed. Fullsuitepassed after preserved historical reference and fixture dependency corrections. Initial recovery start and active/providerusage remain unknown."
+    }
+  ],
+  "providerUsage": null,
+  "providerCost": null,
+  "activeSeconds": null
+}

@@ -15,6 +15,13 @@
   const output=new Uint8Array(offset+length+22);let pos=0;for(const p of [...parts,...central,end]){output.set(p,pos);pos+=p.length;}return output;
  }
  async function pair(job,fetcher){
+  if(job.current_pair_files){
+   const files=job.current_pair_files;
+   if(!Array.isArray(files)||files.length!==8||new Set(files).size!==8||files.some(p=>typeof p!=='string'||!/^search-october18\/O18-\d{3}\/(?:Daniel_Spurr_(?:resume|cover_letter)\.pdf|editable_content\.json|cover_letter\.txt|preparation_notes\.txt|(?:resume|cover_letter)_review_receipt\.json|manifest\.json)$/.test(p)))throw Error('Invalid current application files.');
+   const folders=new Set(files.map(p=>p.slice(0,p.lastIndexOf('/'))));if(folders.size!==1)throw Error('Application files must belong to one exact packet.');
+   const entries=await Promise.all(files.map(async file=>{const response=await fetcher(file);if(!response.ok)throw Error('A document could not be downloaded. Open the separate files or try again.');return{name:file.split('/').pop(),data:new Uint8Array(await response.arrayBuffer())};}));
+   return zip(entries);
+  }
   if(job.kind==='october17'){
    const files=job.pair_files;
    if(!Array.isArray(files)||files.length!==5||files.some(p=>typeof p!=='string'||!/^applications_2026-10-17\/[A-Za-z0-9_-]+\/[A-Za-z0-9_.-]+$/.test(p)))throw Error('Invalid application files.');

@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-003-cover-letter-review-20261018-v1",
+  "documentId": "O18-003-cover-letter-20261018-v1",
+  "uid": "8507402f6e3016f9be79",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "46ab9a80ce8810bf1816d9a6ac1821be6a4f83ad089773e159c87fb366f94a65",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/dentsu-buying.json sha256:cc1aca806578ba59d492bda906926377a788db2b210be5dac17afee16d32c1c9; authoring/search_october18/manual/dentsu-buying.raw sha256:98c5a8dbb5422aa72327b99ca1679400cd60f08a53f0d137853293e797b6bfa0",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact letter correctly names Coordinator, Buying, Dentsu Media and requisition R1132954 and connects supported source/data review and academic analysis to the advert's core reporting duties.",
+    "Its Outlier, DataAnnotation, Excel, PowerPoint, basic Outlook, SPSS, WordPress and PPC-CPA claims match retained candidate evidence.",
+    "The professional body is 131 words and explicitly treats Dentsu benchmarking and finance processes as learning areas rather than past experience.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with a visible matching header and working website/email annotations."
+  ],
+  "limits": [
+    "The letter does not clear Dentsu's strong-to-advanced Office requirement; only the specifically listed Excel, PowerPoint and basic Outlook uses are supported.",
+    "Benchmark normalization, finance processes, Media Auditor support, digital media tools, final questionnaire, exact browser history, contact monitoring, permit terms, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

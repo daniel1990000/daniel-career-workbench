@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-001-cover-letter-review-20261018-v1",
+  "documentId": "O18-001-cover-letter-20261018-v1",
+  "uid": "f70c2038fdb13138a91a",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "7cee53fc7c656a110c211ce53f50aab171ae0eeb2e7e0d9cd58018ba98dd086e",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/klick-media.json sha256:b90fd040a9341bc4d756501aae2e64c8013f823f9ae482c839795b49043b5029; authoring/search_october18/manual/klick-media.raw sha256:5a4142763b28bd8114590f9b3043ed0faede3a5efadb15acfb487444025c2e89",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact letter correctly names Media Planning Coordinator, Klick Health and requisition REF2197X and connects supported academic/client evidence to planning research and campaign reporting.",
+    "Its BA, client website/PPC-CPA, SPSS, Excel, PowerPoint, Outlier and DataAnnotation claims match the retained candidate evidence and do not imply unsupported media-platform or agency experience.",
+    "The professional body is 131 words and contains none of the excluded employment, publication-credit or unsupported technical claims screened in the review.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with a visible matching header and working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not clear the advert's detailed financial tracking, structured quality-control, shared-deliverable, regulated-industry, billing/reconciliation or media-platform evidence gates.",
+    "Final application-form questions, exact browser submission history, monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "url": "https://api.smartrecruiters.com/v1/companies/Torstar/postings",
+  "checkedAt": "2026-10-18T00:49:45.112445+00:00",
+  "httpStatus": 200,
+  "sha256": "531a5f6dd8c13f5166fa46adada0921b537217dc602d97ab3f96f48a90bd890d",
+  "text": "",
+  "fields": {
+    "offset": 0,
+    "limit": 100,
+    "totalFound": 10,
+    "content": [
+      {
+        "id": "744000155347613",
+        "name": "Digital Producer Audience Engagement (Full-time)",
+        "uuid": "c5360be9-6c46-4c53-b885-37d251eef9bf",
+        "jobAdId": "d2442378-4232-4df0-9b63-88710a5af9a1",
+        "defaultJobAd": true,
+        "refNumber": "REF1473W",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-10-13T19:50:20.951Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506598",
+          "label": "Editorial"
+        },
+        "function": {
+          "id": "writing_editing",
+          "label": "Writing/Editing"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "mid_senior_level",
+          "label": "Mid-Senior Level"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "a64706d8-34f4-4737-8beb-50852be670b9",
+            "valueLabel": "Toronto Star Newsroom  - Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506598",
+            "valueLabel": "Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000155347613",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000154462009",
+        "name": "Journalist - Housing (Full-time)",
+        "uuid": "a1d7a3fb-0eee-4c52-8d6d-da50a2b67c1d",
+        "jobAdId": "d718e1d9-1cb3-4fdd-8a15-12e1ab8fe1d6",
+        "defaultJobAd": true,
+        "refNumber": "REF1488H",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-10-08T14:48:26.223Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506598",
+          "label": "Editorial"
+        },
+        "function": {
+          "id": "writing_editing",
+          "label": "Writing/Editing"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "mid_senior_level",
+          "label": "Mid-Senior Level"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "a64706d8-34f4-4737-8beb-50852be670b9",
+            "valueLabel": "Toronto Star Newsroom  - Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506598",
+            "valueLabel": "Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000154462009",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000154432090",
+        "name": "Advertising Sales Representative",
+        "uuid": "a7e29bff-0bcb-4d8b-9b27-bccbbff44283",
+        "jobAdId": "5550b01a-fc51-42ac-8200-81f2706ef707",
+        "defaultJobAd": true,
+        "refNumber": "REF1490T",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-10-08T12:59:40.647Z",
+        "location": {
+          "city": "Peterborough",
+          "region": "ON",
+          "country": "ca",
+          "address": "Ontario 115",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Peterborough, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506564",
+          "label": "Advertising"
+        },
+        "function": {
+          "id": "sales",
+          "label": "Sales"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "6d05f59f-527c-48d3-a70d-765855d1a654",
+            "valueLabel": "Centre of Excellence - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506564",
+            "valueLabel": "Advertising"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "98113af1-3dfd-48ef-8be6-cabdc115eadd",
+            "valueLabel": "Peterborough Examiner"
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000154432090",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000151470989",
+        "name": "Public Relations Coordinator",
+        "uuid": "bd51cee7-7726-4abb-b6f6-0fda0dcfba93",
+        "jobAdId": "f181dc7c-54f9-4257-bf4a-0982c527011a",
+        "defaultJobAd": true,
+        "refNumber": "REF1485A",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-09-23T20:54:46.761Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": true,
+          "hybridDescription": "2 Days per week ",
+          "latitude": "43.6524873",
+          "longitude": "-79.397752",
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506632",
+          "label": "Administration/Clerical"
+        },
+        "function": {
+          "id": "marketing",
+          "label": "Marketing"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "6d05f59f-527c-48d3-a70d-765855d1a654",
+            "valueLabel": "Centre of Excellence - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506632",
+            "valueLabel": "Administration/Clerical"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000151470989",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000149599499",
+        "name": "Senior Director, Business Solutions & Technology Delivery",
+        "uuid": "332274ba-68a0-4a0c-bb12-9b54893636c0",
+        "jobAdId": "12e52e82-b844-4db6-9b42-118a5693aa75",
+        "defaultJobAd": true,
+        "refNumber": "REF1481S",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-09-15T13:05:41.789Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1507482",
+          "label": "Information Technology"
+        },
+        "function": {
+          "id": "administrative",
+          "label": "Administrative"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "entry_level",
+          "label": "Entry Level"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "6d05f59f-527c-48d3-a70d-765855d1a654",
+            "valueLabel": "Centre of Excellence - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1507482",
+            "valueLabel": "Information Technology"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000149599499",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000148567944",
+        "name": "Editor, Production",
+        "uuid": "73c2c25a-541f-406b-b58a-a784de37aaa0",
+        "jobAdId": "cb49c14d-3fc2-4dfc-bbff-b4397b9f0417",
+        "defaultJobAd": true,
+        "refNumber": "REF1478E",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-09-09T16:58:04.230Z",
+        "location": {
+          "city": "Hamilton",
+          "region": "ON",
+          "country": "ca",
+          "address": "4 Innovation Drive",
+          "postalCode": "L9H 7P3",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Hamilton, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506598",
+          "label": "Editorial"
+        },
+        "function": {
+          "id": "production",
+          "label": "Production"
+        },
+        "typeOfEmployment": {
+          "id": "part-time",
+          "label": "Part-time"
+        },
+        "experienceLevel": {
+          "id": "entry_level",
+          "label": "Entry Level"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "4e3c42ae-d6e2-4ef3-b228-508390c8f14c",
+            "valueLabel": "Regional Dailies - Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506598",
+            "valueLabel": "Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "3d389ca8-180b-4e34-873e-24ba1977ff64",
+            "valueLabel": "Metroland Media Group Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000148567944",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000147010199",
+        "name": "Product Manager",
+        "uuid": "3272d379-5563-4326-adac-13a0583239ea",
+        "jobAdId": "eccd5181-6418-4ac2-9945-c0514020b3e5",
+        "defaultJobAd": true,
+        "refNumber": "REF1480Q",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-09-02T14:31:02.164Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1507244",
+          "label": "Product Managment"
+        },
+        "function": {
+          "id": "product_management",
+          "label": "Product Management"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "6d05f59f-527c-48d3-a70d-765855d1a654",
+            "valueLabel": "Centre of Excellence - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1507244",
+            "valueLabel": "Product Managment"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000147010199",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000145781429",
+        "name": "Event Sales Manager, Live Events",
+        "uuid": "f1e7dbf3-ae28-4551-a06e-280e50c27b7b",
+        "jobAdId": "c0f5d9b4-9eac-4090-85c5-d61c17dca7b0",
+        "defaultJobAd": true,
+        "refNumber": "REF1477P",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-08-26T15:47:33.659Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "8 Spadina Avenue",
+          "postalCode": "M5V 0S8",
+          "remote": false,
+          "hybrid": true,
+          "hybridDescription": "2 Days per week in office ",
+          "latitude": "43.6428965",
+          "longitude": "-79.3949653",
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1507142",
+          "label": "Sales"
+        },
+        "function": {
+          "id": "sales",
+          "label": "Sales"
+        },
+        "typeOfEmployment": {
+          "id": "contract",
+          "label": "Contract"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "6d05f59f-527c-48d3-a70d-765855d1a654",
+            "valueLabel": "Centre of Excellence - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1507142",
+            "valueLabel": "Sales"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000145781429",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000144782150",
+        "name": "Student journalists Editorial Trainee (Temp Full-time)",
+        "uuid": "7ff8945f-9bed-4338-a6ff-6928a52aa70f",
+        "jobAdId": "eb0370c6-7aec-4a89-9809-f639aa2750ff",
+        "defaultJobAd": true,
+        "refNumber": "REF1427N",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-08-21T14:42:06.749Z",
+        "location": {
+          "city": "Toronto",
+          "region": "ON",
+          "country": "ca",
+          "address": "Spadina Avenue",
+          "remote": false,
+          "hybrid": false,
+          "latitude": "43.6524873",
+          "longitude": "-79.397752",
+          "fullLocation": "Toronto, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506598",
+          "label": "Editorial"
+        },
+        "function": {
+          "id": "writing_editing",
+          "label": "Writing/Editing"
+        },
+        "typeOfEmployment": {
+          "id": "intern",
+          "label": "Intern"
+        },
+        "experienceLevel": {
+          "id": "entry_level",
+          "label": "Entry Level"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "a64706d8-34f4-4737-8beb-50852be670b9",
+            "valueLabel": "Toronto Star Newsroom  - Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506598",
+            "valueLabel": "Editorial"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "84bff1ce-619d-4ac0-a680-be6a1f61c56e",
+            "valueLabel": "Toronto Star Newspapers Ltd."
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "fb3571b0-fdbe-4b29-b3f5-74cedd93d315",
+            "valueLabel": "Hourly"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000144782150",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "744000135109760",
+        "name": "Account Executive - The Hamilton Spectator",
+        "uuid": "51aeeb53-e8c9-4f11-b570-9941f2ceed3d",
+        "jobAdId": "ee51f9d3-37f2-45b3-8c25-748e640b7bb1",
+        "defaultJobAd": true,
+        "refNumber": "REF1454D",
+        "company": {
+          "identifier": "Torstar",
+          "name": "Torstar"
+        },
+        "releasedDate": "2026-06-30T21:09:04.864Z",
+        "location": {
+          "city": "Hamilton",
+          "region": "ON",
+          "country": "ca",
+          "address": "4 Innovation Drive",
+          "postalCode": "L9H 7P3",
+          "remote": false,
+          "hybrid": true,
+          "hybridDescription": "2 days in office for meetings",
+          "fullLocation": "Hamilton, ON, Canada"
+        },
+        "industry": {
+          "id": "media_production",
+          "label": "Media Production"
+        },
+        "department": {
+          "id": "1506564",
+          "label": "Advertising"
+        },
+        "function": {
+          "id": "sales",
+          "label": "Sales"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "5e45864ca5dc7148f1d14eef",
+            "fieldLabel": "Job Approval Chain",
+            "valueId": "415f4358-8e31-4b8a-9d9b-4dcdaee1340a",
+            "valueLabel": "Communities (Non-Editorial) - ALL ROLES"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2237",
+            "fieldLabel": "Department",
+            "valueId": "1506564",
+            "valueLabel": "Advertising"
+          },
+          {
+            "fieldId": "5e2f38d641815214fb5d2236",
+            "fieldLabel": "Brands",
+            "valueId": "a713da20-1fb2-47c0-a5d3-6c2e9022cd23",
+            "valueLabel": "The Hamilton Spectator"
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "ca",
+            "valueLabel": "Canada"
+          },
+          {
+            "fieldId": "5e67dab020b84c432fea7562",
+            "fieldLabel": "Salary Class",
+            "valueId": "72753518-456a-4902-ac24-07eab6b393bd",
+            "valueLabel": "Salaried"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000135109760",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      }
+    ]
+  }
+}

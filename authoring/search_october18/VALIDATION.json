@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-10-18T01:14:14.405488+00:00",
+  "fullRepositorySuite": "passed",
+  "independentReviewedPDFs": 12,
+  "independentPageReview": "passed for exact final bytes",
+  "localChromiumViews": 15,
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "browserConsoleErrors": 0,
+  "browserZIP": {
+    "entries": 48,
+    "allBytesMatch": true
+  },
+  "applicationState": "held",
+  "browserHistory": "unknown; no real user backup or request supplied",
+  "sourceCounts": {
+    "configuredPostingOccurrences": 20954,
+    "configuredCandidates": 396,
+    "additionalCanonicalURLs": 283,
+    "noMatchInBoundedHistory": 222,
+    "completeExpandedBodies": 106,
+    "listingOnly": 177
+  },
+  "tokens": null,
+  "providerCost": null,
+  "limits": [
+    "Local isolated Chromium does not establish hosted authentication or actual user browser history.",
+    "Captured source bodies and lead counts do not establish eligible vacancies.",
+    "No employer form submission, upload, account, email or referral message."
+  ],
+  "sourceOnlyPreparationRequests": 6,
+  "sourceOnlyRequestResultAndExactArtifactChecks": "passed; not a real browser import"
+}

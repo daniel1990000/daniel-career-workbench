@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-006-resume-review-20261018-v1",
+  "documentId": "O18-006-resume-20261018-v1",
+  "uid": "97afe39557487f702861",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "a9fdf6a9a3814546a5fcab10c9766d382f3e5bbf7c5922c1d9babd36d67d44d6",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/chatbase-board.json sha256:c10f8adf46d55accb8d3224ae39b47a8c00271965451492db71de4ff6b5ff6e5; authoring/search_october18/manual/chatbase-board.raw sha256:7d48c6fd35d7433ed501cfdd863b9d93d53182beb08597983a714ddee7bd9fa9",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact resume leads with the Marketing BA and explicitly AI-assisted web/game projects for Chatbase's hands-on product-content route.",
+    "Client WordPress/PPC-CPA work and paid AI evaluation/review are presented with accurate dates, duties and project context; academic SPSS remains labelled coursework.",
+    "It does not claim professional software engineering, unaided coding, product-video/tutorial production, customer interviews, adoption analytics, advanced Office, agency work or excluded employment.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with selectable text and working website, email and project annotations."
+  ],
+  "limits": [
+    "The advert's product-video/tutorial/social/launch content, customer interviews, distribution experiments and product-adoption evidence remain unestablished or require a portfolio demonstration.",
+    "The description explicitly requires five days a week in downtown Toronto despite contradictory API metadata marking the posting remote; schedule feasibility, final form, employee terms, browser history, contact monitoring, permit terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

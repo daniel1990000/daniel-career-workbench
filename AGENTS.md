@@ -1,3 +1,5 @@
+Current 18 October work: rankings resumed, 283 additional canonical lead URLs retained, and six new resume/letter versions independently reviewed. Read authoring/search_october18/REPORT.txt and its release receipt when resuming. All six application preparations remain held; source/body captures are not approved vacancies. Historical documents and browser outcomes remain separate.
+
 Latest next-chat instruction: extensive REAL application preparation pilot.
 Read ops/handover/HANDOVER.txt and NEXT.md before resuming. Start complete session
 timing before setup/recovery; use the released workflow rather than restarting

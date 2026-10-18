@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-005-resume-review-20261018-v1",
+  "documentId": "O18-005-resume-20261018-v1",
+  "uid": "57cfb0b62b9f8a3c13c1",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "9eb4a0fe7b492a5852f4bb74c7f659ceaac6a41183d09a0d05f8aeb88d3191f2",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/storm-copy.json sha256:cde93b6a06fcee0fbb8801ef4f27896bfa75f02a7c225a46b1281d76f6a37428; authoring/search_october18/manual/storm-copy.raw sha256:c9396ac676fcbc9929b808e83a05d0d58499106f0553a3a7b109ce6f6b6f91ff",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact resume leads with paid AI evaluation/review and labels Sahel Futures as an independent research project with AI assistance and editorial review.",
+    "DataAnnotation and Outlier remain separate with correct dates and duties; the AI-assisted application/game projects and client WordPress/PPC-CPA work retain their supported project context.",
+    "It contains no publication counts, Nature credit, unaided-development claim, professional community-management/social-platform claim, advanced Office claim or excluded employment.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with selectable text and working website, email, Sahel Futures and project annotations."
+  ],
+  "limits": [
+    "Storm's mid-level social-copy/community judgment, fan/TV interest, accessibility and platform-formatting knowledge, reusable agent-method demonstration, social/community portfolio and ability to teach a method remain unestablished or require work samples.",
+    "Required writing samples, application questions, 9:00-5:30 Pacific availability, immigration-status answer, exact browser history, monitored contact confirmation, Canadian employing terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

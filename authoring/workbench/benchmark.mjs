@@ -20,7 +20,7 @@ const baseline='97a7c18dfdd3b9a4b53af404de6d902f7d46b70d',released='b6a8364017a6
 const capture='authoring/career-ops/runs/2026-10-16T01-31-53-184Z/boards.json.gz';
 const captureBytes=fs.readFileSync(path.join(root,capture)),boards=gunzipSync(captureBytes);
 const saved=JSON.parse(fs.readFileSync(path.join(root,'dist/career-ops-report.json')));
-const sourceFiles=['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js'];
+const sourceFiles=['data.js','pr-data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js','search-october18-overlay.js'];
 const temporary=fs.mkdtempSync(path.join(os.tmpdir(),'career-paired-benchmark-'));
 const records=[],parity=[];
 const recoveryOnly=process.argv.includes('--recovery-audit-only'),diagnostic=process.argv.includes('--diagnostic'),profile=process.argv.includes('--profile');
@@ -54,6 +54,8 @@ function fixture(arm,ref,trial){
   // modules and evidence bindings in the disposable fixture, without live fetches.
   if(ref==='working'){
     for(const f of ['review.mjs','review-evidence.json'])fs.copyFileSync(path.join(root,'authoring/career-ops',f),path.join(ops,f));
+    fs.mkdirSync(path.join(dir,'authoring/workbench'),{recursive:true});
+    fs.copyFileSync(path.join(root,'authoring/workbench/packed-runtime.mjs'),path.join(dir,'authoring/workbench/packed-runtime.mjs'));
     const evidence=JSON.parse(fs.readFileSync(path.join(ops,'review-evidence.json')));
     for(const file of Object.keys(evidence.source_hashes||{})){
       const target=path.join(dir,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,file),target);

@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-10-18T01:08:52.063Z",
+  "sourceUniverseSearched": {
+    "freshMainScan": {
+      "checkedAt": "2026-10-18T00:56:46.054Z",
+      "boards": 77,
+      "postings": 20954,
+      "careerTitleLocationLeads": 396
+    },
+    "expandedATS": {
+      "boardsAttempted": 280,
+      "boardsResponded": 85,
+      "boards404": 195,
+      "postings": 6803,
+      "fullDescriptionTitleLocationRows": 54
+    },
+    "workInNonProfits": {
+      "jobPagesAttempted": 310,
+      "fullAdvertPages": 309,
+      "errors": 1,
+      "titleLocationRows": 21
+    },
+    "govJobsGTA": {
+      "categoryPages": 52,
+      "uniqueJobListingURLs": 155,
+      "careerCategories": 13,
+      "detailPagesRead": 19
+    },
+    "charityVillage": {
+      "listingPages": 21,
+      "listingOccurrences": 205,
+      "titleLocationListingRows": 53,
+      "detailPagesRead": 12,
+      "robotsCrawlDelaySeconds": 10
+    }
+  },
+  "combined": {
+    "distinctCanonicalPostingIdentities": 283,
+    "historyCounts": {
+      "in_fresh_2026-10-18_main_scan": 0,
+      "dashboard_identity_exists": 9,
+      "in_oct16_expanded_source_capture": 52,
+      "not_found_in_checked_dashboard_or_oct16_sources": 222
+    },
+    "fullAdvertHistoryCounts": {
+      "in_fresh_2026-10-18_main_scan": 0,
+      "dashboard_identity_exists": 1,
+      "in_oct16_expanded_source_capture": 52,
+      "not_found_in_checked_dashboard_or_oct16_sources": 53
+    },
+    "listingOnlyHistoryCounts": {
+      "in_fresh_2026-10-18_main_scan": 0,
+      "dashboard_identity_exists": 8,
+      "in_oct16_expanded_source_capture": 0,
+      "not_found_in_checked_dashboard_or_oct16_sources": 169
+    },
+    "completeBodyCaptured": 106,
+    "excerptOnly": 0,
+    "listingOnly": 177,
+    "sourceNewFullAdvertLeads": 53,
+    "shortfallTo200NewFullAdvertLeads": 147,
+    "candidateFitApprovedByThisTask": 0,
+    "eligibilityCountStatus": "not assessed; no job was independently approved as eligible by this discovery pass"
+  },
+  "strictGoal": "The fresh main scanner reviewed 20,954 postings; expanded ATS returned 6,803 postings; WorkInNonProfits capture attempted 310 sitemap pages (309 succeeded); CharityVillage captured 205 listing occurrences across 21 pages; and GovJobsGTA captured 644 listing occurrences across 52 category pages. These are distinct units and are reported separately. The combined sources contain 283 distinct canonical posting identities: 106 with a complete source body captured and 177 listing-only. Of the complete-body rows, 53 were not found in the checked dashboard or Oct 16 expanded-source captures; 169 further identities are likewise absent from those bounded history sources but remain listing-only. The complete-body shortfall to 200 source-new leads is 147. This history comparison is bounded, not all-time. Candidate eligibility and full-time employee status were not adjudicated; no lead here is approved on fit.",
+  "sourceErrors": {
+    "expandedATS": {
+      "attempted": 280,
+      "responded": 85,
+      "http404": 195,
+      "manifest": "authoring/search_october18/expansion/boards-manifest.json"
+    },
+    "workInNonProfits": {
+      "attempted": 310,
+      "success": 309,
+      "errors": 1,
+      "manifest": "authoring/search_october18/expansion/winp-manifest.json"
+    },
+    "govJobsGTA": {
+      "categoryPages": 52,
+      "errors": 4,
+      "detailPages": 19
+    },
+    "workdayProbes": {
+      "attempted": 14,
+      "errors": 14,
+      "manifest": "work/search-oct18/workday-probes/manifest.json"
+    },
+    "blockedSearchSources": [
+      "WorkInTech robots.txt returned HTTP 403; no collection",
+      "WCT-FCT robots.txt returned HTTP 403; no collection",
+      "DuckDuckGo human verification was not bypassed"
+    ]
+  },
+  "outputs": {
+    "combinedLeads": "authoring/search_october18/expansion/combined-leads.json",
+    "fullAdvertLeads": "authoring/search_october18/expansion/leads.json",
+    "charityVillageListings": "authoring/search_october18/expansion/charity-listing-leads.json",
+    "charityVillageFullAds": "authoring/search_october18/expansion/charityvillage-full-ads.json",
+    "govJobsFullAds": "authoring/search_october18/expansion/govjobsgta-full-ads.json",
+    "rawATS": "work/search-oct18/expanded-boards/",
+    "rawWorkInNonprofits": "work/search-oct18/workinnonprofits/",
+    "rawGovJobs": "work/search-oct18/govjobsgta/",
+    "rawCharityVillage": "work/search-oct18/charityvillage/",
+    "selectedEvidenceBundle": "authoring/search_october18/expansion/selected-evidence.tar.gz",
+    "selectedEvidenceManifest": "authoring/search_october18/expansion/selected-evidence-manifest.json"
+  },
+  "notes": [
+    "Rows are genuine public listing/source identities; listing-only rows are not advert-reviewed. Complete-body capture and automated title/location filtering do not mean a human reviewed requirements or approved candidate fit.",
+    "Source statuses preserve current 2026-10-18 scan, dashboard retention, Oct 16 source capture and absence from the checked dashboard and Oct 16 expanded-source captures only; this is not all-time history. Possible reposts are retained, not merged.",
+    "No resume or cover letter packets, eligibility decisions, or applications were made."
+  ]
+}

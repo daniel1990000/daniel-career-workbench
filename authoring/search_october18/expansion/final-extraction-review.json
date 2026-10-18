@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-10-18T01:08:00Z",
+  "requestedListingIdsNotFoundInCapturedCards": [
+    "CharityVillage 3767 Development Assistant: not present among the 21 captured listing pages / 53 title-location rows; no detail URL available from captured listing source."
+  ],
+  "newFullAdCaptures": [
+    {
+      "identity": "charityvillage:351748",
+      "title": "Office & Project Coordinator",
+      "employer": "Parkdale Community Food Bank",
+      "sourceUrl": "https://www.charityvillage.com/job/office-project-coordinator-351748",
+      "originalFileUrl": "https://backend.charityvillage.com/sites/default/files/jobs/office-project-coordinator-jd.docx-2.pdf",
+      "workplace": "Onsite, 5 Brock Avenue, Toronto",
+      "employment": "Full-time",
+      "pay": "$60,900 starting salary",
+      "published": "2026-10-09",
+      "listingExpiration": "2026-12-08",
+      "deadline": "No application deadline stated; application by email in one PDF",
+      "mustHave": [
+        "Detailed financial records accuracy",
+        "Managing multiple external vendor relations",
+        "QuickBooks Online",
+        "Donor CRM such as DonorPerfect",
+        "First point of contact for calls/email/walk-ins and triage",
+        "Ability to juggle finance, administration, project coordination and event logistics in one day",
+        "Relevant post-secondary education"
+      ],
+      "preferred": [
+        "Nonprofit audit support",
+        "Restricted funds or grant reporting",
+        "Event coordination"
+      ],
+      "fitReview": "not performed; key accounting software and donor-CRM requirements are explicit."
+    },
+    {
+      "identity": "charityvillage:349106",
+      "title": "Program and Events Coordinator",
+      "employer": "Institute of Public Administration of Canada",
+      "sourceUrl": "https://www.charityvillage.com/job/program-and-events-coordinator-349106",
+      "workplace": "Toronto, ON (detail page); office/hybrid schedule not stated",
+      "employment": "Full-time category; contract length not stated",
+      "published": "2026-10-01",
+      "listingExpiration": "2026-11-30",
+      "deadline": "No separate deadline in advert; listing expiry 2026-11-30",
+      "mustHave": [
+        "College diploma or combination of relevant experience",
+        "2–3 years experience in a similar role (source text ends after this phrase)",
+        "Excellent written and verbal communications, detail accuracy, organization and multi-tasking",
+        "Coordinate learning-program/event delivery, speakers, logistics, stakeholder follow-up"
+      ],
+      "preferred": [
+        "Microsoft Teams webinar-hosting experience is an asset"
+      ],
+      "fitReview": "not performed; of the final pass this is the closest academic/sector-adjacent alternative, but the 2–3 years similar experience gate is not evidenced by candidate history."
+    },
+    {
+      "identity": "charityvillage:341069",
+      "title": "Communications Coordinator",
+      "employer": "Toronto Military Family Resource Centre",
+      "sourceUrl": "https://www.charityvillage.com/job/communications-coordinator-341069",
+      "workplace": "Toronto MFRC, 5 Yukon Lane, North York",
+      "employment": "Full-time permanent; 37.5 hours/week, Mon–Fri 8–4; occasional evenings/weekends; public-facing",
+      "published": "2026-09-03",
+      "listingExpiration": "2026-11-02",
+      "deadline": "Rolling screening; fill ASAP",
+      "mustHave": [
+        "University degree or college diploma in communications/PR/marketing/journalism/design/videography or related field plus professional application",
+        "Bilingual English/French spoken and written",
+        "Advanced Office 365, Canva, Meta Business Suite, social/video/virtual and web/cloud applications",
+        "Graphic design/digital production/videography/video editing experience",
+        "Accessible/AODA communications experience",
+        "Digital promotional content/newsletters/social/website experience",
+        "Customer-facing experience with diverse communities"
+      ],
+      "preferred": [
+        "Military/Veteran family-program knowledge"
+      ],
+      "fitReview": "not performed; mandatory bilingual French and advanced multimedia requirements are not evidenced."
+    }
+  ],
+  "additionalFullAdChecks": [
+    {
+      "identity": "govjobsgta:4905",
+      "title": "Events & Communications Coordinator",
+      "employer": "University of Toronto, Career Centre",
+      "sourceUrl": "https://govjobsgta.com/jobs/4905/events-communications-coordinator",
+      "originalEmployerUrl": "https://jobs.utoronto.ca/job/Toronto-Events-&-Communications-Coordinator-ON/607018317/",
+      "sourceCapture": "work/search-oct18/govjobsgta/details/4905.html",
+      "sourceSha256": "623351d3096406fdb88693fc6ec5dd41c17e7d692a7d3b25ee1bd2d9b6e0698f",
+      "originalEmployerCapture": "403 via configured network; complete GovJobs copy preserved",
+      "workplace": "St. George campus, downtown Toronto",
+      "employment": "Full-time continuing, USW Pay Band 09; $70,633–$90,329/year",
+      "deadline": "2026-10-29 11:59 pm ET (detail page says Oct 29; aggregator validThrough differs by one day)",
+      "essential": [
+        "Bachelor degree or acceptable equivalent",
+        "Minimum 3 years relevant experience in events coordination/planning",
+        "Successful special events, volunteers and committees; end-to-end event plans and promotional materials; concurrent multi-day events; extensive databases; virtual events/webinars",
+        "Microsoft Office / Zoom/Teams; budgeting; surveys, analysis and reporting"
+      ],
+      "fitReview": "not performed; three-year relevant event-planning experience is mandatory."
+    },
+    {
+      "identity": "govjobsgta:4901",
+      "title": "Administrative & Project Coordinator",
+      "employer": "University of Toronto, Computer Science Strategic Initiatives",
+      "sourceUrl": "https://govjobsgta.com/jobs/4901/administrative-project-coordinator",
+      "originalEmployerUrl": "https://jobs.utoronto.ca/job/Toronto-Administrative-&-Project-Coordinator-ON/607013717/",
+      "sourceCapture": "work/search-oct18/govjobsgta/details/4901.html",
+      "sourceSha256": "cb5c621d2339aea28a7dc3bf85210b6a0bb4f6ab123802314bfd063e207ee1e1",
+      "originalEmployerCapture": "403 via configured network; complete GovJobs copy preserved",
+      "workplace": "St. George campus, downtown Toronto",
+      "employment": "Full-time continuing, USW Pay Band 10; $75,004–$95,915/year",
+      "deadline": "2026-10-28 11:59 pm ET",
+      "essential": [
+        "Advanced college diploma (3 years) or acceptable equivalent",
+        "Minimum 5 years relevant progressive project coordination/admin supporting large-scale projects",
+        "senior stakeholder engagement; complex schedules/travel; project planning, milestones, evaluation; Office 365/SharePoint/Teams"
+      ],
+      "preferred": [
+        "Project Management Certificate; corporate-stakeholder experience"
+      ],
+      "fitReview": "not performed; five-year senior project coordination requirement."
+    },
+    {
+      "identity": "govjobsgta:5178",
+      "title": "Website Design and Digital Storytelling Officer (TERM)",
+      "employer": "University of Toronto, Jackman Faculty of Law",
+      "sourceUrl": "https://govjobsgta.com/jobs/5178/website-design-and-digital-storytelling-officer-term",
+      "originalEmployerUrl": "https://jobs.utoronto.ca/job/Toronto-Website-Design-and-Digital-Storytelling-Officer-%28TERM%29-ON/607100917/",
+      "sourceCapture": "work/search-oct18/govjobsgta/details/5178.html",
+      "sourceSha256": "51a8c5e3cee3b5d109169bef493a5dfa5b4699d60a2edbd9b25d80bbe58e9b92",
+      "originalEmployerCapture": "403 via configured network; complete GovJobs copy preserved",
+      "workplace": "St. George campus, downtown Toronto",
+      "employment": "Full-time, one-year term; $79,640–$101,845/year",
+      "deadline": "2026-10-27 11:59 pm ET",
+      "essential": [
+        "Bachelor degree or acceptable equivalent",
+        "Minimum 4 years website management/digital communications/content/marketing",
+        "CMS, HTML, multimedia editing, design, accessibility and analytics; required tools include Drupal/WordPress, Adobe Creative Suite, Canva, Mailchimp, Google Analytics"
+      ],
+      "fitReview": "not performed; substantial 4-year digital production and web-tool requirements."
+    },
+    {
+      "identity": "govjobsgta:5259",
+      "title": "District Assistant (Contract)",
+      "employer": "LCBO",
+      "sourceUrl": "https://govjobsgta.com/jobs/5259/district-assistant-contract",
+      "originalEmployerUrl": "https://lcbo.wd3.myworkdayjobs.com/LCBOCareerSite/job/North-York-Ontario/District-Assistant--Contract-_JR26-30140",
+      "originalEmployerCapture": "https://work/search-oct18/employer-originals/5259.html",
+      "workplace": "Onsite, 2901 Bayview Ave, North York",
+      "employment": "Full-time, non-union; 36.25h/week; contract up to 12 months; $45,821–$72,488/year",
+      "deadline": "2026-10-15 (passed at 2026-10-18 check)",
+      "essential": [
+        "Postsecondary business administration diploma/degree or equivalent",
+        "2–5 years administrative support"
+      ],
+      "preferred": [
+        "Workday/workforce management",
+        "high proficiency in MS Office incl OneNote, Excel, Outlook, Teams"
+      ],
+      "fitReview": "not performed; prior deadline has passed and 2–5 years admin experience required."
+    }
+  ],
+  "assessment": "No clearly entry-level or academically qualified new match emerged in this requested final pass. IPAC is the closest sector-adjacent listing but requires 2–3 years in a similar role; the rest have material mandatory software, language, experience or deadline barriers. These are screening observations only, not candidate eligibility decisions."
+}

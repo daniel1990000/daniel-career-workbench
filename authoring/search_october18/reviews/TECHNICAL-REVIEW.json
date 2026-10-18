@@ -1,0 +1,31 @@
+{
+  "receiptId": "o18-technical-review-20261018-v1",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "reviewedAt": "2026-10-18T01:00:04Z",
+  "technicalStatus": "passed",
+  "scope": [
+    "authoring/workbench/build-runtime.mjs",
+    "authoring/workbench/packed-runtime.mjs",
+    "authoring/workbench/rankings.mjs",
+    "authoring/workbench/promote.mjs",
+    "dist/workbench-core.js",
+    "dist/workbench.js",
+    "dist/workbench.html",
+    "targeted unit tests for packing, rankings, promotion and queue behavior"
+  ],
+  "findings": [
+    "The lz-string runtime is self-contained, performs no fetch or eval, and round-trips nested data, Unicode, empty fields and script-looking source text without executing it.",
+    "The generated packed runtime preserves the semantic window data represented by the uncompressed build while reducing the generated runtime footprint; original archive and retained source files remain available.",
+    "The explicit rankings register now validates schema, unique UIDs and fit positions, URL identity, complete review fields, safe retained-source paths and exact source SHA-256 before rankings enter the runtime.",
+    "Queue behavior preserves due recorded tasks first, keeps review and held groups distinct, applies reviewed fit order within each group, and labels displayed priorities as queue order.",
+    "Generalized structured-review promotion now requires the review and original source to be ledger-bound, resolves a relative source from the structured review directory, checks the retained primary URL/status, and preserves promotion as a held lead.",
+    "The initial blank Dentsu UID, under-validated ranking register, hard-coded structured-source directory and missing structured-review hash binding were corrected before this receipt. A targeted generalized-promotion fixture now covers the new branch and tamper failures.",
+    "Targeted tests passed 14 of 14 for core queue behavior, lossless packing, ranking validation and generalized held promotion. The full repository suite and main scanner were deliberately outside this independent review assignment."
+  ],
+  "limitations": [
+    "This receipt reviews the current working-tree implementation and targeted behavior; it is not a submission, deployment, employer contact or account action.",
+    "The six prepared roles remain held on their recorded vacancy, eligibility, history, contact and final-form gates regardless of document or technical review status."
+  ]
+}

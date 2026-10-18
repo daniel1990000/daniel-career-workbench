@@ -1,0 +1,44 @@
+{
+  "uid": "1caab18f83d863ea0eb4",
+  "requisition": "4d29a67b-3984-43f1-bbbf-c049675ecd9f",
+  "version": "2026-10-18-v1",
+  "applicationState": "held",
+  "documentReview": "passed for exact files",
+  "files": [
+    {
+      "name": "Daniel_Spurr_resume.pdf",
+      "sha256": "b3fd1311e4b61aba0a73f8b9958c60dd0519711628cbbd5cf1cdaaffa79728b6",
+      "bytes": 30482
+    },
+    {
+      "name": "Daniel_Spurr_cover_letter.pdf",
+      "sha256": "baec8ccce11b2705f951b94c35d73907607da6103d73465d5d0b0ac749dff410",
+      "bytes": 18049
+    },
+    {
+      "name": "editable_content.json",
+      "sha256": "a1c5c04ed959c37372b05d32075aeeb038ec7fd02e9d348f3ef0e48797a7c91a",
+      "bytes": 3612
+    },
+    {
+      "name": "cover_letter.txt",
+      "sha256": "db96ac4360f6d4a9dba8ff9dabf7b6196260fd9efd498ad32a877c4b2a1aba64",
+      "bytes": 968
+    },
+    {
+      "name": "preparation_notes.txt",
+      "sha256": "d0e889ad2e79470eb52217b9d42e043c8abfd38a9c3f5c5ab86b062d8d3275a0",
+      "bytes": 1415
+    },
+    {
+      "name": "resume_review_receipt.json",
+      "sha256": "5c49d29b26481ef4e9f593580346b8cf086dcbfe9ced7a7b8c6f88ef596f17bd",
+      "bytes": 2621
+    },
+    {
+      "name": "cover_letter_review_receipt.json",
+      "sha256": "711684abc46bfe383df3dc1eb7b3c75e8c33ae3f8ff3250a6015d8be6589f6b7",
+      "bytes": 2590
+    }
+  ]
+}

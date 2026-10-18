@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-001-resume-review-20261018-v1",
+  "documentId": "O18-001-resume-20261018-v1",
+  "uid": "f70c2038fdb13138a91a",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "db323b1640a1373fd9352b596175e5084963432e467a2cbe1ecfb9885d6ebb2d",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/klick-media.json sha256:b90fd040a9341bc4d756501aae2e64c8013f823f9ae482c839795b49043b5029; authoring/search_october18/manual/klick-media.raw sha256:5a4142763b28bd8114590f9b3043ed0faede3a5efadb15acfb487444025c2e89",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact resume names the Klick Health Media Planning Coordinator route through role-specific media-planning, research and reporting language without claiming agency or healthcare tenure.",
+    "Employment dates, Outlier title and duties, client WordPress/PPC-CPA work, SPSS/NVivo context, education, Excel, PowerPoint and basic Outlook claims match the retained candidate evidence within its limits.",
+    "No excluded service employment, anonymous reuse, Nature publication credit, advanced Office claim, SQL, Python, GHG, clinical or supervisory claim appears.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with selectable text and working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not establish media-platform/ad-server experience, regulated-industry experience, billing/reconciliation experience, or detailed financial-tracking and shared-deliverable evidence required or desired by the advert.",
+    "Final application-form questions, exact browser submission history, monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

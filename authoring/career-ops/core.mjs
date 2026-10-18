@@ -5,7 +5,7 @@ import { buildTitleFilter } from './vendor/title-keywords.mjs';
 
 export function readDashboard(dist) {
   const window = {};
-  for (const name of ['data.js', 'pr-data.js', 'availability-data.js', 'search-october06-data.js', 'search-october06-overlay.js', 'search-october10-data.js', 'search-october10-overlay.js', 'search-october13-data.js', 'search-october13-overlay.js', 'search-october16-data.js', 'search-october16-overlay.js', 'search-october17-data.js', 'search-october17-overlay.js','career-scope-data.js','reviewed-leads-data.js']) {
+  for (const name of ['data.js', 'pr-data.js', 'availability-data.js', 'search-october06-data.js', 'search-october06-overlay.js', 'search-october10-data.js', 'search-october10-overlay.js', 'search-october13-data.js', 'search-october13-overlay.js', 'search-october16-data.js', 'search-october16-overlay.js', 'search-october17-data.js', 'search-october17-overlay.js','career-scope-data.js','reviewed-leads-data.js','search-october18-overlay.js']) {
     if(['reviewed-leads-data.js','career-scope-data.js'].includes(name)&&!fs.existsSync(`${dist}/${name}`))continue;
     vm.runInNewContext(fs.readFileSync(`${dist}/${name}`, 'utf8'), { window }, { timeout: 3000 });
   }

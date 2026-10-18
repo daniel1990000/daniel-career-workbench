@@ -47,12 +47,14 @@
       const item={job,checked,age,deadline,urgent:!!deadline&&daysBetween(asOf,deadline)<=3,issues,task:issues.length?'Resolve before applying':'Review application',reason:issues[0]||'Review the existing documents, essential requirements and live submission form.',gap:job.gap||job.cec_note||'Confirm all essential requirements against the full advert.'};
       result[issues.length?'verify':'review'].push(item);
     }
-    const compare=(a,b)=>Number(b.urgent)-Number(a.urgent)||(a.urgent&&b.urgent?a.deadline.localeCompare(b.deadline):0)||(a.job.scope_rank||a.job.action_rank||a.job.rank||999)-(b.job.scope_rank||b.job.action_rank||b.job.rank||999)||String(a.job.employer).localeCompare(String(b.job.employer))||a.job.uid.localeCompare(b.job.uid);
+      const fitOrder=item=>Number.isFinite(item.job.priority_review?.fitRank)?item.job.priority_review.fitRank:(item.job.scope_rank||item.job.action_rank||item.job.rank||999);
+      const compare=(a,b)=>fitOrder(a)-fitOrder(b)||Number(b.urgent)-Number(a.urgent)||(a.urgent&&b.urgent?a.deadline.localeCompare(b.deadline):0)||String(a.job.employer).localeCompare(String(b.job.employer))||a.job.uid.localeCompare(b.job.uid);
     result.review.sort(compare);
     // User-selected stretches remain visible without clearing their holds.
     result.verify.sort((a,b)=>Number(!!b.job.user_requested)-Number(!!a.job.user_requested)||compare(a,b));
     result.followup.sort((a,b)=>a.due.localeCompare(b.due)||a.job.uid.localeCompare(b.job.uid));
-    result.actions=[...result.followup,...result.review.filter(x=>x.urgent),...result.verify.filter(x=>x.urgent),...result.review.filter(x=>!x.urgent),...result.verify.filter(x=>!x.urgent)];
+    result.actions=[...result.followup,...result.review,...result.verify];
+    for(const [index,item] of result.actions.entries())item.priority=index+1;
     return result;
   }
   function packet(items,{asOf=today(),scanMeta=null,applicationRecords=null,historyProvenance='unknown',preparation={}}={}){

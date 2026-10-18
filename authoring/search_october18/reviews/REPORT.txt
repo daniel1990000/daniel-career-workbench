@@ -1,0 +1,35 @@
+Independent review report — October 18, 2026
+
+Reviewer: /root/independent_review
+Author: /root
+Independent: true
+
+Result
+
+All 12 exact one-page PDFs passed factual and visual review. Each PDF has a separate JSON receipt in this directory with its exact SHA-256, page count, ordered inspected pages, UID, candidate evidence, vacancy evidence, review time and factual/visual status. I freshly rendered and visually inspected page 1 of every exact PDF. The pages are readable and unclipped, with consistent headers, contact details and typography. Text extraction and link annotations were also checked.
+
+The first shared PNG render set exposed a rendering-process defect: one cover-letter header disappeared from the PNG even though the exact PDF retained it. The author regenerated every canonical page through a separate pdftoppm subprocess. The final manifest records each render SHA-256 and the exact source-PDF SHA-256; all 12 bindings match the unchanged PDF bytes.
+
+Factual review
+
+The resumes and letters stay within the retained candidate evidence. They use DataAnnotation response evaluation and text revision from March 2026 to present; Outlier Tier 3 Earth Science Specialist and Senior Reviewer work from November 2024 to September 2026; the KCL MSc with Merit awarded January 2025; the Greenwich BA 2:1 awarded 2023; confirmed Excel PivotTables/VLOOKUP, PowerPoint and basic Outlook; the independent Sahel project without invented counts; and AI-assisted labels for application and game projects.
+
+No document claims advanced Office breadth, SQL, Python, GHG accounting, clinical expertise, agency tenure, excluded retail/service/hospitality work, anonymous prior-work reuse or Nature publication credit. The dissertation-supported St Helena/Blue Belt, stakeholder-interview, policy-document and NVivo statements were checked against the retained original dissertation. The six role identities and duties are distinct. Cover-letter body counts are 131, 138, 131, 132, 134 and 140 words.
+
+The role-specific limits remain explicit in the receipts and preparation notes: media platforms and regulated budget/reporting workflows for O18-001; professional project-management, awards-platform and approval experience for O18-002; strong-to-advanced Office breadth, benchmarking, audit and finance tasks for O18-003; B2B demand generation, webinars, case studies, CRM/automation and pipeline ownership for O18-004; social/community/fandom/TV, accessibility, reusable agent-method, portfolio and Pacific-schedule evidence for O18-005; and a working demo/product story, video/tutorial performance and five-day downtown attendance for O18-006. The Chatbase API/advert location conflict is retained rather than resolved by inference.
+
+Technical review
+
+Technical status: passed.
+
+The self-contained lz-string packing round-trips the generated runtime without network access or eval and preserves the semantic window data. The rankings register now rejects bad schema, duplicate UIDs or positions, identity mismatches, incomplete review fields, unsafe source paths and source-hash changes. Queue tests confirm that due recorded tasks remain first, reviewed fit controls order within the review/hold groups, and holds remain separate.
+
+The generalized promotion path now binds its structured review and original source to the review-evidence ledger, resolves local source names relative to the selected review file, verifies the primary source URL/status and promotes only as a held lead. A synthetic fixture exercises this path and its missing-binding/tamper failures. The targeted packing, ranking, promotion and workbench-core run passed 14 of 14 tests. I did not run the full suite or main scanner under the assigned independent-review boundary.
+
+Minor copy note
+
+O18-003 uses “manage concurrent assignment specifications.” It is understandable in context and does not claim people-management or project authority, but it is less natural than the surrounding copy. This is nonblocking and the reviewed bytes remain unchanged.
+
+Control status
+
+All six preparations remain HELD. Passing document and technical review does not establish eligibility, current vacancy/form state, prior-submission history, permit/employee conditions, NOC/CEC, contact resolution or submission. No upload, employer contact, account action or submission occurred.

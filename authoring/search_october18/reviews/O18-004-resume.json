@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-004-resume-review-20261018-v1",
+  "documentId": "O18-004-resume-20261018-v1",
+  "uid": "1caab18f83d863ea0eb4",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "b3fd1311e4b61aba0a73f8b9958c60dd0519711628cbbd5cf1cdaaffa79728b6",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/manual/limina-board.json sha256:690b0f0f73d4a10a74d50c9248293330a1817be12819568b0028f7a5514eeb74; authoring/search_october18/manual/limina-board.raw sha256:6837960e985cdc95c7c94b5890e4e72a41ec2030ac8987c2191745f3e56b8b9f",
+  "reviewedAt": "2026-10-18T00:56:17Z",
+  "findings": [
+    "The exact resume presents the relevant Marketing BA, client WordPress/PPC-CPA work, paid AI review, academic analysis and explicitly AI-assisted web/game project evidence for Limina.",
+    "Employment dates, duties, software, education and project labels match the retained candidate evidence and preserve the distinction between paid work, academic work and independent AI-assisted projects.",
+    "It does not claim HubSpot/CRM, LinkedIn Ads, webinars, ABM, MQL/pipeline ownership, B2B tenure, advanced Office, agency work or excluded history.",
+    "The exact one-page PDF was freshly rendered from the bound bytes and visually inspected; it is readable, unclipped and internally consistent, with selectable text and working website, email and project annotations."
+  ],
+  "limits": [
+    "The advert's 0-2 years of B2B marketing/demand-generation/marketing-operations experience and end-to-end email, landing-page, form, webinar, segmentation, case-study, ABM and pipeline duties remain only partially matched or unestablished.",
+    "Final application form, Toronto hybrid schedule, compensation/employee terms, exact browser history, contact monitoring, permit terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

@@ -5,6 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
 import {readDashboard,identity,locationDecision} from './core.mjs';
+import {packWindow} from '../workbench/packed-runtime.mjs';
 const digest=x=>createHash('sha256').update(x).digest('hex');
 const norm=x=>String(x||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 export function careerProfile(job){
@@ -61,5 +62,5 @@ export function buildReview(root){
  const checkReviews=Object.fromEntries(scan.checks.flatMap(c=>{const r=reviews.find(r=>r.urls.some(u=>identity(u)===identity(c.url)));return r?[[c.uid,r.id]]:[];}));
  return {schema:1,history_inputs:index.inputs,checkReviews,scan_checked_at:scan.meta.checked_at,scan_sha256:digest(scanBytes),evidence_sha256:digest(evidenceBytes),policy:'Derived from retained captures. No new source check, qualification, application history or NOC determination.',byKey,reviews,aliases:evidence.aliases};
 }
-export function writeReview(root){const out=buildReview(root);const file=path.join(root,'dist/career-review-data.js');fs.writeFileSync(file+'.tmp','window.CAREER_REVIEW_DATA='+JSON.stringify(out).replace(/</g,'\\u003c')+';\n');fs.renameSync(file+'.tmp',file);return out;}
+export function writeReview(root){const out=buildReview(root);const file=path.join(root,'dist/career-review-data.js');fs.writeFileSync(file+'.tmp',packWindow({CAREER_REVIEW_DATA:out}));fs.renameSync(file+'.tmp',file);return out;}
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){const out=writeReview(path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'));console.log(JSON.stringify({records:Object.keys(out.byKey).length,reviews:out.reviews.length,scan:out.scan_checked_at}));}
