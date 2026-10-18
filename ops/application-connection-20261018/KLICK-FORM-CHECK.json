@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-18T04:17:14.233751+00:00",
+  "provider": "TinyFish",
+  "runId": "f5c97465-69fc-4bd0-86e6-6173c744dd9a",
+  "status": "completed",
+  "steps": 26,
+  "durationSeconds": 145,
+  "uid": "f70c2038fdb13138a91a",
+  "vacancyUrl": "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator",
+  "applicationUrl": "https://jobs.smartrecruiters.com/oneclick-ui/company/Klick1/publication/e3c8deb7-8b83-4fbb-9bc8-c65c783b130b?dcr_ci=Klick1",
+  "scope": "Read-only current vacancy and initial application page; no personal information, uploads, account, draft or submission.",
+  "observations": {
+    "title": "Media Planning Coordinator",
+    "jobId": "744000149408370",
+    "location": "Toronto, Ontario, Canada",
+    "workMode": "Hybrid",
+    "employment": "Full-time",
+    "baseSalaryCAD": [
+      46500,
+      60000
+    ],
+    "signInRequiredOnInitialPage": false,
+    "upload": {
+      "required": true,
+      "sizeLimitMB": 10,
+      "method": "Local file chooser / drag-and-drop",
+      "acceptedTypes": "Not displayed; do not infer PDF acceptance from platform defaults."
+    },
+    "requiredPersonalFields": [
+      "First name",
+      "Last name",
+      "Email",
+      "Confirm email",
+      "City / place of residence",
+      "Phone number and country code"
+    ],
+    "optionalObserved": [
+      "Experience entries",
+      "Education entries",
+      "LinkedIn",
+      "Website",
+      "Message to hiring team"
+    ],
+    "nextButtonPresent": true,
+    "authorizationSponsorshipSalaryHistoryAIPolicyQuestionsOnInitialPage": "Not observed"
+  },
+  "qualification": {
+    "currentAdvertAccess": "confirmed",
+    "initialFormAccess": "confirmed",
+    "laterFormAndFinalScreening": "unverified",
+    "applicationAcceptance": "No submission attempted; accessible initial form is not evidence of receipt.",
+    "salaryFloor": "Advert overlaps above CAD50000 but also includes lower pay; requires check.",
+    "uploadExecutionCapability": "Not tested; remote TinyFish has no provided local-file parameter.",
+    "savedContactAndHistory": "Not received from original browser.",
+    "sharedDeliverableExample": "Existing WordPress/client brief evidence supports client work; multiple-stakeholder detail not established."
+  },
+  "assessmentCaveat": "Provider called the form single-page and stated no screening questions. Because Next could not advance without required data/upload, retain those claims only for the observed initial page, not the full application.",
+  "submitted": false,
+  "source": "Terminal TinyFish wait_for_run result in this conversation; observations summarized without implying independent DOM verification."
+}

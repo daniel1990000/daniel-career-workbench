@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-10-18T04:16:00.982170+00:00",
+  "provider": "TinyFish",
+  "executableToolsAvailable": true,
+  "wallet": {
+    "availableBalanceUSD": "10",
+    "autoReload": "unconfigured",
+    "agentRateUSDPerStep": "0.016",
+    "browserRateUSDPerMinute": "0.002"
+  },
+  "profile": {
+    "id": "prof_e624aa2afa0b4634",
+    "name": "Default",
+    "signedInSites": [],
+    "domainCount": 0
+  },
+  "userReplyToSignInOffer": "do whYsvers best idk",
+  "setupLinkOffered": true,
+  "setupLinkContainsSensitiveHandoff": true,
+  "setupUrlRetained": false,
+  "setupCompleted": false,
+  "savedDashboardDataReceived": false,
+  "applicationHistory": "unknown; original browser localStorage does not transfer on sign-in",
+  "publicFormInspection": {
+    "runId": "f5c97465-69fc-4bd0-86e6-6173c744dd9a",
+    "uid": "f70c2038fdb13138a91a",
+    "status": "completed",
+    "personalInformationEntered": false,
+    "submissionAuthorizedInRun": false,
+    "steps": 26,
+    "durationSeconds": 145
+  },
+  "submissions": 0,
+  "notes": [
+    "Installing TinyFish establishes callable tools, not authenticated employer access or saved dashboard settings.",
+    "User asked once for complete original-browser backup while form inspection continues.",
+    "No wallet top-up or auto-reload changes made."
+  ],
+  "walletAfter": {
+    "availableBalanceUSD": "10.584",
+    "asOf": "2026-10-18T04:16:45.495Z",
+    "observedCostUSD": null,
+    "note": "Balance increased between reads; no reliable spend calculation. No top-up or auto-reload change requested."
+  }
+}
