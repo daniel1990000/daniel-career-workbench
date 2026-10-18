@@ -1,5 +1,5 @@
 {
-  "status": "local checks passed; publication pending",
+  "status": "passed; owner-private v46 deployed and exact owner readback verified",
   "nodeTests": 74,
   "nodeFailures": 0,
   "fullRepositorySuite": "passed",
@@ -20,5 +20,10 @@
   "newDocuments": 0,
   "csvRows": 1033,
   "historicalDownloads": "All prior links retained under More tools; original file bytes unchanged",
-  "oldRankedBookmark": "redirects to the primary To apply list"
+  "oldRankedBookmark": "redirects to the primary To apply list",
+  "publishedVersion": 46,
+  "sourceCommit": "39fbf3f6202f6b643eabfa42028fadeb0ce0a726",
+  "ownerReadbackExactFiles": 99,
+  "nativeArchiveBytes": 267827200,
+  "nativeArchiveHeadroomBytes": 608256
 }

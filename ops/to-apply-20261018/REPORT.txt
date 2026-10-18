@@ -30,4 +30,10 @@ No source facts, PDFs, application submissions or employer contacts changed.
 Publication uses the existing owner-private Site, exact tested source on both
 Git remotes and committed-archive checks. Source-helper remains absent in this
 image; the documented volatile Git fallback and exact committed packager are
-used. RELEASE, PACKAGE and OWNER-READBACK receipts follow publication.
+used. Owner-private v46 is published from exact source
+39fbf3f6202f6b643eabfa42028fadeb0ce0a726. Both Git remotes received
+that tested source before deployment. Authenticated owner readback matched all
+99 checked runtime/download files, including the new primary job-list assets.
+Native archive 267827200bytes leaves 608256bytes headroom. Final receipt-only
+source follow-up leaves all deployed dist bytes unchanged. Exact RELEASE, PACKAGE
+and OWNER-READBACK receipts are retained here.
