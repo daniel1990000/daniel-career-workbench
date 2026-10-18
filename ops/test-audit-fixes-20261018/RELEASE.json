@@ -1,0 +1,61 @@
+{
+  "recordedAt": "2026-10-18T07:38:28.382Z",
+  "status": "owner_private_deployed_protected_assets_verified",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "sourceCommit": "322c18397c5b5e1720949e1a57bce4bf3dea651f",
+  "publishedVersion": 50,
+  "savedVersion": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_6a55987b73f08191875c4d3d12974906",
+  "deployment": {
+    "id": "appgdep_6ad4772d34c881919ceb8cc4f1dc4b57",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_6a55987b73f08191875c4d3d12974906",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-18T07:37:28.227455+00:00"
+  },
+  "rollbackVersion": 49,
+  "accessPolicyUnchanged": true,
+  "nativeSchedulesUnchanged": true,
+  "allSchedulesDisabled": true,
+  "protectedAssets": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "5dd82caad0210fb19c902b48a57d01891d6cdbfc01409b4a2af079d48af47bdc",
+      "matchesCommitted": true
+    },
+    {
+      "path": "/to-apply-core.js",
+      "status": 200,
+      "sha256": "48136e9758c5354428e47719fe4f47b9d3b29c53bcdb1ed1d55b5126e365cbd3",
+      "matchesCommitted": true
+    },
+    {
+      "path": "/application-activity-data.js",
+      "status": 200,
+      "sha256": "2df1f9894a052e8fe70c4e365e88bede4d928d7487bcac70703916524fe29b7a",
+      "matchesCommitted": true
+    }
+  ],
+  "probeCorrection": "An initial request used nonexistent email-activity-data.js (404); actual application-activity-data.js returned200 and matched committed bytes.",
+  "nativeSavedArchive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000017ac81f5a1b3deff8c7ef906",
+    "content_hash": "sha256:4a81825e1417df229c8b41a9e4c59d761970f446951b77177cef9f04665a9945",
+    "size_bytes": 267980800,
+    "file_count": 5018
+  },
+  "actualBrowserSSOTested": false,
+  "ownerBrowserStorageReadOrWritten": false,
+  "messagesSent": 0,
+  "applicationsSubmitted": 0,
+  "liveScanPerformed": false,
+  "historicalDownloadsPreserved": true
+}

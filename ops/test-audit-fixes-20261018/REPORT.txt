@@ -6,8 +6,12 @@ No additional career runtime defect was found. All 85 Node tests, four Python
 unit tests, document checks, 705 field checks and 4,873-file preservation pass.
 The full dependency audit reports zero advisories. Runtime derivation is exact.
 
-The tested changes are ready for the existing owner-private Site. RELEASE.json
-will record actual source, archive, deployment and authenticated access checks.
+Published as owner-private version50. RELEASE.json records the successful
+deployment, exact pushed source and protected-asset byte readback. Both source
+remotes received322c18397c5b5e1720949e1a57bce4bf3dea651f. Site access and
+schedules are unchanged. Archive contains5,018exact committed files; expanded
+size266,659,840bytes is within256MiB, with1,775,616bytes headroom. Native
+archive normalization retains the same5,018file count and is also below limit.
 Existing seven sent-email records, historical downloads, browser storage keys
 and source/application holds remain intact. No employer message, application,
 live scan or browser-history import is authorized by this engineering fix.
