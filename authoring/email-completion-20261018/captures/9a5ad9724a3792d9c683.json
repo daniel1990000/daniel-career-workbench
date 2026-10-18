@@ -1,0 +1,114 @@
+{
+  "url": "https://www.directfocus.com/careers/",
+  "uid": "e1a0b9dee34b724c8e7c",
+  "title": "Account Coordinator",
+  "employer": "Direct Focus Marketing Communications Inc.",
+  "checkedAt": "2026-10-18T05:51:56.946695+00:00",
+  "previousCoverage": "no_exact_url_source_body_found_in_retained_capture_set",
+  "status": 200,
+  "finalUrl": "https://www.directfocus.com/careers/",
+  "contentType": "text/html; charset=UTF-8",
+  "bytes": 68463,
+  "sha256": "eb0fe2da7b6c6087ff5111b922dca0d675b95a555c8cfc5ad183fbee22b6cbf5",
+  "pageTitle": "Careers - Direct Focus",
+  "jobJsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.directfocus.com/careers/",
+          "url": "https://www.directfocus.com/careers/",
+          "name": "Careers - Direct Focus",
+          "isPartOf": {
+            "@id": "https://www.directfocus.com/#website"
+          },
+          "datePublished": "2025-03-19T19:22:45+00:00",
+          "dateModified": "2026-06-10T14:27:38+00:00",
+          "breadcrumb": {
+            "@id": "https://www.directfocus.com/careers/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://www.directfocus.com/careers/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.directfocus.com/careers/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.directfocus.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Careers"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.directfocus.com/#website",
+          "url": "https://www.directfocus.com/",
+          "name": "Direct Focus",
+          "description": "A Marketing Operations Firm",
+          "publisher": {
+            "@id": "https://www.directfocus.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.directfocus.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.directfocus.com/#organization",
+          "name": "Direct Focus",
+          "url": "https://www.directfocus.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.directfocus.com/#/schema/logo/image/",
+            "url": "https://www.directfocus.com/wp-content/uploads/2025/04/DF-icon-transparent.png",
+            "contentUrl": "https://www.directfocus.com/wp-content/uploads/2025/04/DF-icon-transparent.png",
+            "width": 92,
+            "height": 92,
+            "caption": "Direct Focus"
+          },
+          "image": {
+            "@id": "https://www.directfocus.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/direct-focus-marketing-communications/?originalSubdomain=ca"
+          ]
+        }
+      ]
+    }
+  ],
+  "mailtoLinks": [],
+  "outboundLinks": [],
+  "rawEmailContexts": [],
+  "text": "Careers - Direct Focus\nWhy Choose Us\nOur core values are rooted in who we are, and are baked right into everything we do. We’re always striving to live our values with every decision we make, and every interaction we have.\nOur Values\nOwnIt\nBetter2.0\nMakeTrust\nDeliverGreat\nBeHuman\nOwn it\nBetter 2.0\nMake Trust\nDeliver Great\nBe Human\nOwn it\nThinking like an owner opens the door to making better decisions. Find solutions to challenges without the perceived limitations of your role. Consider all the people and moving parts to deliver a result that’s best for everyone involved and for the business as a whole. Thinking like a leader is the first step to being one.\nBetter 2.0\nBeing part of something great starts with you. Strive to be a better version of who you are for your family, your team, and yourself. Personal growth means doing away with the status quo and questioning how you can be better by listening, learning, and wondering.\nMake trust\nNothing meaningful happens without trust. It is the single most important part of a team that works, but it is also the single hardest thing to build. It’s up to you to develop relationships that demonstrate value through your actions and your intent. You only win when we all win because not one of us ever does this alone. Together is better.\nDeliver “great”\nThis is literally our business model. In times of change, transition, and flux, delivering on client needs is the single most important part of success. Yes, we are client-focused, and that means figuring out what matters to them and delivering greatness above expectation without pause, judgement, or hesitation.\nBe human\nYou have permission to drop your armour and be yourself. We like the real you, and your authenticity unleashes your true value. The ability to be vulnerable is a strength—it shows confidence, openness, trustworthiness, bravery, and transparency, and it builds a safe space for innovative mistakes, brave decisions, and joy. Bottom line, if you are courageous enough to risk failure, you can innovate, create, and be better.\nWorking at Direct Focus\nWhy choose Direct Focus? We’re client-focused, but people make it happen. We’ve listed just some of the reasons why we’re a great place to work – but if you ask anyone the top reason? It’s the people.\nFlexible  Environment\nRapid Career Advancement\nTraining Programs\nRRSP Matching Program\nSocial Events\nMentorship And Coaching\nWork with Top Global Brands\nAnd... There are a few dogs!\nWorking With Us\nWe’re always looking for a great fit!  If our story and values resonate with you, submit your info – we’d love to hear from you. For Current Openings, please take a look at the opportunities below.  You can always apply directly here.\nAccount Coordinator\nAccount Manager\nAccount Director\nLet’s start the conversation",
+  "emailContexts": [],
+  "fetchState": "retrieved"
+}

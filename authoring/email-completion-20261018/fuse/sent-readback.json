@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a14d9563e3d77d8",
+    "thread_id": "1a14d9563e3d77d8",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi FUSE Create team, Please find attached my resume and cover letter for the Account Coordinator role. I have a BA in Marketing Management and freelance experience delivering client websites and",
+    "history_id": "629905",
+    "internal_date": "1792302997000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 01:56:37 -0400"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 01:56:37 -0400"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============5478092068448579744==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application: Account Coordinator - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "work@fusecreate.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Sun, 18 Oct 2026 01:56:37 -0400"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXR4NDXPcUWfLvU84rewU-T1=G9_euMWPvqgY_oNXrRcEA@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            }
+          ],
+          "body": {
+            "size": 347,
+            "base64_url_content": null,
+            "content": "<p>Hi FUSE Create team,</p><p>Please find attached my resume and cover letter for the Account Coordinator role.</p><p>I have a BA in Marketing Management and freelance experience delivering client websites and managing PPC/CPA campaigns. I'm based in Toronto and available immediately.</p><p>Thanks for your time,<br>Daniel Spurr<br>4374321860</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 30245,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ_MQ2AcqmMqEHESUeawlxG1GN1kSXNmCSr_bzEkgQ2aLzcd_R77tAIrxAtDLoWsIqhm8rtFrgVrgsLwNytlRE3KPCicmCWhK8OzptRmsuRavgCjAHakbKWkZbfGnmWQYW6JQ7XoqZGj5xWPbieUy0UilDgCnYo9i7QEddS4mxnjDWO0ZKRDUVWOUKDmz8brdpmHIj-H8IMi-PGs7C3ogIZY7_rV0Qk7v43zUrQPfJFZUy2l4Ae7zaZrJjPtOLfJi3Ji_6DZNvOrlEe0iAGjreikRw-ALpsSiy67ikJT6Re9IYQ4xfudbm3HuuXIhOvN2IDTJJWiciPrc6GejGpJ-noV_2EsrM_rJYdKbhV3bkGN0fQ3sP5mxbt2e4Rc5Sv1Mx0iaKjLZe8ldH1x"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 37070,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ-8YacactKVgm-OvWJysWip483XhsmDOkfiUqk-csdhOpTsU3KQANUuyUBxsijheqQ-hReVX6TjnciLHbeviTLpWFQAbGglv8sm4gFFwsj_7blhAKpiLP9_rmWQrp5j5NBuuQCBlDk64pN0SDI9CDF3kdLNdQcHBbydRgaU4z9pcWA5bWHROvOHqMbSQ6oYkplIeg0R_kZ1GhfK4aEwXLuh8Pn5TxVdm8OIlfKOpo3R_ROTzWZ5QbOCxwG1AnLM0Jx8GF7_obGIMqwQ9zditDaAJZ-h5buvqveyi0c2ne8HLTkATGAd-J1dUKW4JtXKCfcmiUrxi0PUOFy_30mN5FhvlFRiPuRjwi3i2WUJR3MwYV6V6yXhc46j-RbGiANeseFWDTrfMxDenV6b"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 92390,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

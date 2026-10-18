@@ -1,0 +1,51 @@
+EMAIL SWEEP CONTINUATION — 18 October 2026
+
+Three additional application emails sent, with independently reviewed resume and cover letter, verified recipient/sender/subject and two attachments in Gmail Sent:
+Lane Four — Quality Assurance (QA) Technician — careers@lanefour.com — 1a14d95499d24f30.
+FUSE Create — Account Coordinator — work@fusecreate.com — 1a14d9563e3d77d8.
+Global Aerospace — Underwriting Assistant — humanresourcescanada@global-aero.com — 1a14d97967769c48. Employer's exact subject used.
+No employer acknowledgements established. Do not resend. Three prior email-sweep applications plus earlier KCI bring these sessions to seven actual emails, not eight jobs: Elmer was one email covering two advertised roles.
+
+Coverage: all 2,053 exact-URL records now have an explicit check outcome. This is not a full manual qualification review of 2,053 jobs and does not mean every email opportunity is exhausted. The missing-body set was 1,110 URLs; this pass resolved body/closed/not-found outcomes for 593 of them. 517 remain source-unresolved (including 156 Job Bank maintenance cases). Other previously captured pages remain current-unverified. Full per-URL states and source refs: coverage.json. HTTP429 triggered a host pause; scheduled maintenance also paused further requests. No denial, CAPTCHA or rate limit was bypassed.
+
+Retrieved normal pages, public Workday/Ashby/SmartRecruiters data where HTML was a shell, and 54 rendered-page recovery attempts (47 returned results, which may still be shells). The literal email text scan now includes mailto Apply buttons. That recovered FUSE's work@ address. All 21 WorkInNonProfits pages were manually reviewed and their public script-obfuscated addresses decoded without executing page scripts. None of their six email routes meets the current scope/gates.
+
+Route review: all 1,745 previous route-context entries are accounted for as 986 source/address groups, but most received context/metadata triage rather than a full advert read. Extra full reads include Global Aerospace, Woodsworth, IVCF and Woodbine. See retained-route-audit.json, targeted-route-fullreads.json, ambiguous-context-resolution.json and workinnonprofits-review.json. Those are distinct levels of review, not 986 verified email vacancies.
+
+Other live routes reviewed by parent: Inhabit Education Staff Writer/Editor pays40–50k, below exclusive50k floor; Commerce Dynamics Junior Client Services45–50k and expired; Winston Wilmont deadlineOct16 passed; MusiCounts application instructions sayOct15 despite later boardexpiry; Equal Routes20–30h contract outsideFTemployee scope; Smartland560biweekly belowfloor; Sahara Centre globalremote researchplacement lacks confirmedCanadianFTemployee/pay and requiresLagosworkinghours. Octacom employerApplymailto careers@octacom.ca is verified but ADP548790 requirements remain inaccessible (HTTP200shell, API500, renderedtimeout). No application sent there without readable requirements. ROM/OPTrust addresses are accommodation-only, not submissions. Prior exclusions and user application history preserved.
+
+All three new applications are truthful career moves, not claims of established sector experience. Lane Four: AI review and independent AI-assisted development, no professional softwareQA or Salesforce/HubSpot experience. FUSE: Marketing BA and client web/PPC work, no agency/trafficking/budget claims; salary/hours unstated. Global: related-field review/client work, no insuranceadministration or underwriting claims. No advancedOfficeclaim. Every exactPDFpage independently reviewed and receipt verified. Ordinary short emails, no salary/hours questions, resume spelling, phone4374321860.
+
+Private source records only; no dashboard runtime or deployment changed. No schedule, account creation or unattended sends. First recorded clock checkpoint was05:49:13UTC; setup began before that checkpoint and its exact duration is unknown. Report creation time appears below. Exact token/cost totals are unknown.
+
+Report created 2026-10-18T06:02:44.402616+00:00
+
+Coverage summary:
+{
+  "generatedAt": "2026-10-18T06:01:06.527327+00:00",
+  "exactURLRecords": 2053,
+  "states": {
+    "not_found_or_gone": 91,
+    "body_scanned_no_literal_email_detected": 779,
+    "source_unresolved": 361,
+    "body_scanned_contact_candidates": 305,
+    "maintenance_unresolved": 156,
+    "retained_body_only_current_unresolved": 299,
+    "closed_notice": 62
+  },
+  "initialCaptureGap": 1110,
+  "initialGapNowBodyOrClosure": 593,
+  "livePublicAPIBodies": 329,
+  "renderedRecoveryResults": 47,
+  "newEmailsSent": 3,
+  "previousSweepEmailsSent": 3,
+  "priorKCISeparate": 1,
+  "limitations": [
+    "A state for every URL is not full manual review of every vacancy.",
+    "A no-literal-email text result is not proof that no application email exists; mailto links also scanned and public obfuscation reviewed separately.",
+    "Rate-limited hosts were paused; no circumvention or access denials bypassed.",
+    "404/410 indicates unavailable at checked URL, not proof every employer alias is closed.",
+    "Job Bank maintenance and blocked/unreadable sources remain explicit unresolved records.",
+    "No dashboard deployment; source records only."
+  ]
+}

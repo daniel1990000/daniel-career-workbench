@@ -1,0 +1,31 @@
+{
+  "receiptId": "fuse-account-coordinator-cover-letter-review-20261018-v1",
+  "documentId": "fuse-account-coordinator-cover-letter-20261018-v1",
+  "uid": "1b93c06323228bc5edc9",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "ad51377e7e98daa004e5b84a32b44e7ee4ce042fd9d62da0a90f9b595b80360b",
+  "sourceSha256": "d49c9b06d8d6c41cc6cdeacbab410528235a73e8a939464065051f6b7ded05f3",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/email-completion-20261018/fuse/content.json sha256:3402502138a789b0d852f341397ecac69d49a9fb7c07a30995b34a75cedc64cf; authoring/candidate-evidence/application-settings-confirmation-20261018.json sha256:f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9; ops/application-batch-20261018/candidate-confirmation.json sha256:6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4; ops/application-batch-20261018/reconciled-settings.json sha256:7d8eeca6d849bdb534b2019e852b6af7a05ce2dc2270f92933974bd3eaa2f0a1",
+  "vacancyEvidenceRef": "authoring/email-completion-20261018/fuse/current-source.json sha256:d49c9b06d8d6c41cc6cdeacbab410528235a73e8a939464065051f6b7ded05f3; captured employer-page body sha256:d83b1decab2991634ede633e18b840545619a7f10da51915f4013e4d92d5bdd3",
+  "renderEvidenceRef": "authoring/email-completion-20261018/fuse/pages/cover_letter-page-1.png sha256:01ad1e3afafb4bf539fe9993871282612064e86c241376b218fa502edea0e581",
+  "reviewedAt": "2026-10-18T05:55:15Z",
+  "findings": [
+    "The exact letter correctly names Account Coordinator and FUSE Create. Its Marketing Management BA, two client WordPress websites, client briefs and revisions, PPC/CPA campaigns, concurrent paid-review assignments, source checking and current text-revision work match retained evidence.",
+    "The letter says the BA and website work provide a starting point for learning FUSE's campaign processes. It does not claim agency tenure, integrated campaign execution, media trafficking, budget ownership, estimates, docket analysis, profitability reporting or daily client-portfolio management.",
+    "No broad or advanced Office proficiency is claimed. The letter contains no salary or terms question, consistent with the latest instruction for a plain short application email.",
+    "The three body paragraphs contain 118 words, or 128 including greeting, closing and name, within the retained approximately 100-150-word preference. No excluded service work, unsupported duration, metric, management claim or publication credit appears.",
+    "Page 1 of the exact PDF and its actual PNG were inspected individually. The page body and separately inspected header crop show the full identity/contact header, date, exact role and employer, greeting, body, closing and signature; all are readable, aligned and unclipped."
+  ],
+  "limits": [
+    "Industry experience is a plus rather than mandatory, but the role still asks for integrated marketing and agency-process understanding, client portfolio support, schedule and budget control, estimates, docket reporting and finance coordination. Those duties remain unestablished.",
+    "The employer asks for proficiency in all MS Office programs with emphasis on Excel and PowerPoint. The packet does not claim or clear that broader requirement.",
+    "Salary, weekly hours, employment type, schedule and work arrangement are not stated in the retained employer page. Those terms remain unresolved, and the letter does not ask about them under the latest user instruction.",
+    "The current employer page's Apply Now link is mailto:work@fusecreate.com. No email, employer contact, submission, offer or final qualification decision is established by this receipt."
+  ]
+}

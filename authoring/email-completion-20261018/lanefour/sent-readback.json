@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a14d95499d24f30",
+    "thread_id": "1a14d95499d24f30",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi Lane Four team, Please find attached my resume and cover letter for the Quality Assurance Technician role. My experience includes paid AI evaluation, written error feedback and AI-assisted web",
+    "history_id": "629880",
+    "internal_date": "1792302991000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:56:31 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:56:31 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============0032472953120904181==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application: Quality Assurance Technician - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "careers@lanefour.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Sun, 18 Oct 2026 00:56:31 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXT+hqUpNzw1awRVnw-5bwRN8-Q+5BnjJOLLuE1qXav-LA@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            }
+          ],
+          "body": {
+            "size": 342,
+            "base64_url_content": null,
+            "content": "<p>Hi Lane Four team,</p><p>Please find attached my resume and cover letter for the Quality Assurance Technician role.</p><p>My experience includes paid AI evaluation, written error feedback and AI-assisted web application projects. I'm based in Toronto and available immediately.</p><p>Thanks for your time,<br>Daniel Spurr<br>4374321860</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 30194,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ_gkn04IFKEwOHpVULpY1kSL7dEUZZlUQ6Zre7DzOPTVpGO4QQ9A-1mM_o3Ehbix_TYjOO0z3ebdoz0uAKXGzzKRo7zxZBaUyf_WDfL4PNh09vmK-AbjnCqagwQ8VEid5h49GzPcgzvqAxmXgsGDFTaU700Bjpz-4mNp3cUZTG3jsQj06LeskbLafhYeLTX9wphBjRwxNhT3RPTt8Z5ljb8yixUbETbme1PFdexM8U6MfFkuR_UtmwsKO62g2I8r6fr2YrsRduwpq6N5Sd640955elwwpjvHVTuWz_YCAowtKpGy3O63YSfUIlzYzJ1_QzRo7m9xmatu05u-ugLlz__XEvSvBC0Ez98EnyAu5pB20XPwygBMxyIgpRooHA7yMMNISXuPrWu36U8"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 37093,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ8N5SatvTlk1ytbo5Xf_aNNpwYSUReRXKdhbdpWxHANU9HaJOcysj3TVHRAyrkg6maReKSw763GRnpPn6X7Yl-wAZ3ZxYH_G0IVvuQOCP5g8nD64Z2Lha2quMKY_d9BuNXiHytFoHCfMdWmQEwPHezQo8wSZFuwanGs8O48oCpAmPBDqLQJVUfQXCvDLvQ6ZYYmm-kxC3e7Ljh_9mkX8TZSVFdQVfdlZUpbypkcBcvtnJ-i96CrhngdxOe9qauptZ-P0B93we-f2Ryo9Ygjz6Ewz1RcNXOXACrEQCW7rvbnVBGknmBl15CSIaqMS4OsP3QVcRTeP0LhvSDPPMT5a6a4-T4-reCnzk1AU9eBMs8YAtXvKr6fR6mFJbEMPtJ0k3g3H2KmE6zvE020"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 92358,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

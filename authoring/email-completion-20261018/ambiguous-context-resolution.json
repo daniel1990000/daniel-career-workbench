@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-10-18T06:00:00Z",
+  "method": "Individually classified each of the 27 groups previously labeled ambiguous using retained source context/full advert where available and parent-confirmed reads; exact duplicate route remains separate row to preserve route inventory identity.",
+  "counts": {
+    "groups": 27,
+    "explicitApplicationOrHistoricalEmail": 6,
+    "fraudReporting": 18,
+    "informationOrRecruitmentContact": 2,
+    "accommodationContact": 1
+  },
+  "rows": [
+    {
+      "routeGroupId": "RTE-0022",
+      "email": "u003erecruiting@torontomfrc.ca",
+      "title": "Communications Coordinator - Toronto | CharityVillage",
+      "sourceURL": "https://www.charityvillage.com/job/communications-coordinator-341069",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/341069.html",
+          "sha256": "e9ef48f7742b0402706f741ae06bbc573eca0d7006e95df580ea40998614028d",
+          "bodySha256": "e9ef48f7742b0402706f741ae06bbc573eca0d7006e95df580ea40998614028d",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "explicit_application_email",
+      "finding": "The source directs applicants to submit materials to the listed email. Toronto Military Family Resource Centre Communications Coordinator; full source read; parent says French required, so not a suitable route.",
+      "candidateRoute": true,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0044",
+      "email": "u003elaetitia@eveningsandweekendsconsulting.com",
+      "title": "Coordinator, Human Resources & Administration - Toronto | CharityVillage",
+      "sourceURL": "https://www.charityvillage.com/job/coordinator-human-resources-administration-344908",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/344908.html",
+          "sha256": "dc05eb23851f801043e7c8076e6c2719da50e3e6982add44e24b7cf2effadd12",
+          "bodySha256": "dc05eb23851f801043e7c8076e6c2719da50e3e6982add44e24b7cf2effadd12",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "information_contact_not_application",
+      "finding": "Email context says “For more information”; actual application is through the linked Apply Here portal.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0150",
+      "email": "u003ezoryan@zoryaninstitute.org",
+      "title": "Development Officer - North York, ON, Canada | CharityVillage",
+      "sourceURL": "https://www.charityvillage.com/job/development-officer-349081",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/349081.html",
+          "sha256": "1ea6c1d11f2f2c29d78bfac4bc59721e09143866b9412cfea178a85425d7d7b2",
+          "bodySha256": "1ea6c1d11f2f2c29d78bfac4bc59721e09143866b9412cfea178a85425d7d7b2",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "explicit_application_email_historical",
+      "finding": "The advert instructs applicants to submit a PDF directly to the listed email. Zoryan Institute Development Officer; historical source, not a current opportunity.",
+      "candidateRoute": true,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0165",
+      "email": "u003ecareers@acrossboundaries.ca",
+      "title": "Administrative Support Worker - Toronto | CharityVillage",
+      "sourceURL": "https://www.charityvillage.com/job/administrative-support-worker-349647",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/349647.html",
+          "sha256": "c2fdb3dfa2eeb63a25d51d0ab8421c34a0b2d0de4349c554d1a88070591f6882",
+          "bodySha256": "c2fdb3dfa2eeb63a25d51d0ab8421c34a0b2d0de4349c554d1a88070591f6882",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "explicit_application_email",
+      "finding": "Full advert says “Send your applications to” the careers email. Across Boundaries Administrative Support Worker, Toronto; approx. C$45,000.36 annualized/pro-rated; two years nonprofit customer-service/admin preferred. Support/front-desk scope and below pay floor.",
+      "candidateRoute": true,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0203",
+      "email": "reportfraud@spglobal.com",
+      "title": "OTC Derivatives Analyst",
+      "sourceURL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/OTC-Derivatives-Analyst_331925-1",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/candidate-311.json",
+          "sha256": "17c91c6803fead8c4a5eb05b926e87d1a7103f3493df20d9a726b08f983d36b5",
+          "bodySha256": "db596ef2c59279ce7f276a34a6c3cb619b8a23f0e899bbdf4a85f50d07fcb4d2",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {
+            "key": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/OTC-Derivatives-Analyst_331925-1"
+          }
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud/reporting contact, not vacancy application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0205",
+      "email": "reportfraud@spglobal.com",
+      "title": null,
+      "sourceURL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Houston-TX/Commercial-Specialist--Gas---Power-Insights_331978-1",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/candidate-312.json",
+          "sha256": "da36de2cf9a2559984f10f0886684607ed73647e6d800ec1dd1807ac56ad6354",
+          "bodySha256": "928ddac3da43a56f291d7530d329d179c3bf6d510cb9174e98fdd1ed42b1388a",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {
+            "key": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Houston-TX/Commercial-Specialist--Gas---Power-Insights_331978-1"
+          }
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud/reporting contact; Houston role also outside geography.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0207",
+      "email": "reportfraud@spglobal.com",
+      "title": "Rating Analyst – Infrastructure & Project Finance Ratings, Toronto or Mexico City",
+      "sourceURL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mexico-City-MX/Rating-Analyst---Infrastructure---Project-Finance-Ratings--Toronto-or-Mexico-City_331815",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/candidate-313.json",
+          "sha256": "f63f05f230b90b69e6c00f6d41b01c3b564df2f75b938d7b6980affb56f562e7",
+          "bodySha256": "c9193133f56fb222d2c7062d5d75e1a86af583c5354ecd82fe2aa97509f88ad4",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {
+            "key": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mexico-City-MX/Rating-Analyst---Infrastructure---Project-Finance-Ratings--Toronto-or-Mexico-City_331815"
+          }
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud/reporting contact, not an application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0209",
+      "email": "reportfraud@spglobal.com",
+      "title": "Credit Product Specialist",
+      "sourceURL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/Credit-Product-Specialist_330792",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/candidate-314.json",
+          "sha256": "aa043ef4bc42045fab773adf10184b06f5b5709b83b9e6ef7a9d1278a1b926c9",
+          "bodySha256": "1da319ecfe3020496db68e4f58a1ce706f0800be9fb6f5cfe6410f2a136cc672",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {
+            "key": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/Credit-Product-Specialist_330792"
+          }
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud/reporting contact, not an application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0211",
+      "email": "reportfraud@spglobal.com",
+      "title": null,
+      "sourceURL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/candidate-315.json",
+          "sha256": "1c3b3a616b7e1f844c4aa387d420925abada4b5e24ecbf9a29eead150accc992",
+          "bodySha256": "3665a0258e5094c8d9ea655e4339bd40dd92d067b6a50725c427c11885415809",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {
+            "key": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto-CAN/Digital-Content-Editor---Ratings-Editorial--Toronto_331024-1"
+          }
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud/reporting contact, not an application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0231",
+      "email": "hiring@hanen.org",
+      "title": null,
+      "sourceURL": null,
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october06_full/sources/charity-344291.txt",
+          "sha256": "eb8ac8c6a727de07bb7099edc02628bb9ce1ee45cf2d2f4f363c365eb3337b8c",
+          "bodySha256": "eb8ac8c6a727de07bb7099edc02628bb9ce1ee45cf2d2f4f363c365eb3337b8c",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "explicit_application_email_closed",
+      "finding": "Hanen advert gives direct application email; parent has fully checked current page and confirms application deadline 2026-09-28 passed. Generic board expiry does not extend it.",
+      "candidateRoute": true,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0665",
+      "email": "mat@matsfineoilsandflour.ca",
+      "title": null,
+      "sourceURL": "https://www.goodwork.ca/jobs/regenerative-farming-and-sustainable-agriculture-jobs-62176",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/extraction/goodwork_extraction.json",
+          "sha256": "c2a99dc21342542863f0c2bd25689562feb801ed9c2111322486bbfeb23835d4",
+          "bodySha256": "919334a0d7f081209789f4f156d0e796248b24f9a30d129ccd44f7687b250d99",
+          "capturedAt": "2026-10-16",
+          "field": "full_advert_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/extraction/goodwork_extraction.json",
+          "sha256": "c2a99dc21342542863f0c2bd25689562feb801ed9c2111322486bbfeb23835d4",
+          "bodySha256": "919334a0d7f081209789f4f156d0e796248b24f9a30d129ccd44f7687b250d99",
+          "capturedAt": "2026-10-16",
+          "field": "description",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "explicit_application_email_expired_out_of_scope",
+      "finding": "GoodWork source says applicants should write to the listed address, but source is an archived 2024 posting replaced by a 2025 posting; farm work requires years of farm experience/driver licence and is outside role scope.",
+      "candidateRoute": true,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0672",
+      "email": "hr@hrh.ca",
+      "title": "Clerical Support Associate - Haemodialysis, Wilson",
+      "sourceURL": "https://govjobsgta.com/jobs/1708/clerical-support-associate-haemodialysis-wilson",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1708.json",
+          "sha256": "88a066ae371fb0e05778ffb329963054bcb32dfb42332e3696e3ce65a420faa8",
+          "bodySha256": "f90ddb1e884ab6f4285eb8d5b3acfc48f89e6a25416e35dc7946ae36f5bb81aa",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "f90ddb1e884ab6f4285eb8d5b3acfc48f89e6a25416e35dc7946ae36f5bb81aa",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in boilerplate instructing readers to report suspicious recruitment/fraud; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0673",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24352/clerical-support-associate---haemodialysis,-wilson/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1708.json",
+          "sha256": "88a066ae371fb0e05778ffb329963054bcb32dfb42332e3696e3ce65a420faa8",
+          "bodySha256": "0642b69455e1067992788b4fd20c30a62ba3b158a2436c0f76f2d73480827302",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "0642b69455e1067992788b4fd20c30a62ba3b158a2436c0f76f2d73480827302",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/1708.json",
+          "sha256": "88a066ae371fb0e05778ffb329963054bcb32dfb42332e3696e3ce65a420faa8",
+          "bodySha256": "60a7a58e5211347a93378ee790627f93e0438e6fc4b66c24d287773ac32b88a2",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "60a7a58e5211347a93378ee790627f93e0438e6fc4b66c24d287773ac32b88a2",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0674",
+      "email": "hr@hrh.ca",
+      "title": "Clerical Support Associate, Emergency Department, Part time",
+      "sourceURL": "https://govjobsgta.com/jobs/1737/clerical-support-associate-emergency-department-part-time",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1737.json",
+          "sha256": "390cace099214ba21a4d985e5d9c4617fe96d66343bb43ce6bd1f0106482d00a",
+          "bodySha256": "bef7bd794c6972e05b9021e0e0dc0dbd0beb167ee299d9e50afe2b7bb4b5c508",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "bef7bd794c6972e05b9021e0e0dc0dbd0beb167ee299d9e50afe2b7bb4b5c508",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0675",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24313/clerical-support-associate,-emergency-department,-part-time/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1737.json",
+          "sha256": "390cace099214ba21a4d985e5d9c4617fe96d66343bb43ce6bd1f0106482d00a",
+          "bodySha256": "63dcf353152b3a64c350543867f92ca95c5ee13c03eff141ebaef0ac0af3ee14",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "63dcf353152b3a64c350543867f92ca95c5ee13c03eff141ebaef0ac0af3ee14",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/1737.json",
+          "sha256": "390cace099214ba21a4d985e5d9c4617fe96d66343bb43ce6bd1f0106482d00a",
+          "bodySha256": "b1ffb83fff611eb69af0d51560f1825e8236b454c4aa9e6233a815f4eacff299",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "b1ffb83fff611eb69af0d51560f1825e8236b454c4aa9e6233a815f4eacff299",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0676",
+      "email": "hr@hrh.ca",
+      "title": "Clerical Support Associate, Post Anesthesia Care Unit (PACU)",
+      "sourceURL": "https://govjobsgta.com/jobs/1874/clerical-support-associate-post-anesthesia-care-unit-pacu",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1874.json",
+          "sha256": "4772606759cddf961836c4ff1c96d6e97e2642daa3eddb110805771d3a2dd969",
+          "bodySha256": "29e9a11f24b8e323d5aeecb626dddaf30a74762949c36868403aa37ca6959a88",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "29e9a11f24b8e323d5aeecb626dddaf30a74762949c36868403aa37ca6959a88",
+          "capturedAt": null,
+          "field": "description",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0677",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24046/clerical-support-associate,-post-anesthesia-care-unit-(pacu)/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/1874.json",
+          "sha256": "4772606759cddf961836c4ff1c96d6e97e2642daa3eddb110805771d3a2dd969",
+          "bodySha256": "3835e755a2f84ac82e0b5cf89772879f9ed7773038fc70df1cbde25d9d7b5a45",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "3835e755a2f84ac82e0b5cf89772879f9ed7773038fc70df1cbde25d9d7b5a45",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/1874.json",
+          "sha256": "4772606759cddf961836c4ff1c96d6e97e2642daa3eddb110805771d3a2dd969",
+          "bodySha256": "2c98d08de72b4d15c0c16b68c5ceab42ee5843337141c3c55fc7f45dc4ce8714",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "2c98d08de72b4d15c0c16b68c5ceab42ee5843337141c3c55fc7f45dc4ce8714",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0691",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24434/clerical-support-associate-mental-health---op-child-&-adololescent/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/3664.json",
+          "sha256": "0f3de35a74deb6b352be4a1b7ee9eafc96fbd53a50f7e8a6e933bcd5452752e9",
+          "bodySha256": "b9ecd9a46098e16ae60d43fb38199a88a54d8d5da468d47d9d3f2b35bc90fba2",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "b9ecd9a46098e16ae60d43fb38199a88a54d8d5da468d47d9d3f2b35bc90fba2",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/3664.json",
+          "sha256": "0f3de35a74deb6b352be4a1b7ee9eafc96fbd53a50f7e8a6e933bcd5452752e9",
+          "bodySha256": "e6cdbc82c3fb1532fb84180b6ff2918692a10fcd01a51665a3cf63caa1722ebb",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "e6cdbc82c3fb1532fb84180b6ff2918692a10fcd01a51665a3cf63caa1722ebb",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0697",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24458/switchboard-operator/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/3865.json",
+          "sha256": "c16aca50097d5762f54729348977d7f1d484472e941b0d07b69a86994278489a",
+          "bodySha256": "a3421c3c848379dd5b825f1446a7d43622eebd1aa050929f7bfdfb704f5d0b90",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "a3421c3c848379dd5b825f1446a7d43622eebd1aa050929f7bfdfb704f5d0b90",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/3865.json",
+          "sha256": "c16aca50097d5762f54729348977d7f1d484472e941b0d07b69a86994278489a",
+          "bodySha256": "d6ee9bc41e667369d329f200305b69cb23939fa9478a9f2cd0ee6669fd57767a",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "d6ee9bc41e667369d329f200305b69cb23939fa9478a9f2cd0ee6669fd57767a",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0701",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24479/clerical-support-associate,-operating-room/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/3981.json",
+          "sha256": "7cb7161e88672e75806c691b646e882d09994c4bd1aba3259181c731071f2fc2",
+          "bodySha256": "2b96359a28d0301c5274606a7a8734e395f7c02ac446e9729082516df01b0b42",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "2b96359a28d0301c5274606a7a8734e395f7c02ac446e9729082516df01b0b42",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/3981.json",
+          "sha256": "7cb7161e88672e75806c691b646e882d09994c4bd1aba3259181c731071f2fc2",
+          "bodySha256": "6234226afc8c61df39edb447b919059419f6250497306e9b33b6bffed7859b05",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "6234226afc8c61df39edb447b919059419f6250497306e9b33b6bffed7859b05",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0713",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24516/clerical-support-associate,-day-surgery-(pre-&-post-op)/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/4431.json",
+          "sha256": "dd4ff5be743cee2975c7aaf57592c124dcc40077bab582e32acd4ab81dc4674a",
+          "bodySha256": "1c29b54f0f9434fa643477247bd83bf9667d92839253aa4998fb2ac32535cdd5",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "1c29b54f0f9434fa643477247bd83bf9667d92839253aa4998fb2ac32535cdd5",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/4431.json",
+          "sha256": "dd4ff5be743cee2975c7aaf57592c124dcc40077bab582e32acd4ab81dc4674a",
+          "bodySha256": "14bb37de610e3f0a9f62a9e3658cab57185bcc50a73ec3f791681181d94aeaa0",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "14bb37de610e3f0a9f62a9e3658cab57185bcc50a73ec3f791681181d94aeaa0",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0725",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24534/clerical-support-associate,-emergency-department/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/4566.json",
+          "sha256": "d9e1a30ef078f490b8f5073c9b25f6de72e6b82022208538b409337816f8f42d",
+          "bodySha256": "0de595e4ce680aea296ae175ad8559d99c056ca61f0bc2072aa5f9dac228b78d",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "0de595e4ce680aea296ae175ad8559d99c056ca61f0bc2072aa5f9dac228b78d",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/4566.json",
+          "sha256": "d9e1a30ef078f490b8f5073c9b25f6de72e6b82022208538b409337816f8f42d",
+          "bodySha256": "56d9d4836403cb195197f1121b620993a6434fb5605ece444cc6d15b0c71be01",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "56d9d4836403cb195197f1121b620993a6434fb5605ece444cc6d15b0c71be01",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0753",
+      "email": "hr@hrh.ca",
+      "title": null,
+      "sourceURL": "https://careersen-hrrh.icims.com/jobs/24540/clerical-support-associate,-11-east-&-west-inpatient-surgery/job",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/4963.json",
+          "sha256": "57164ba915c045d040da1ee959000cef5c5d5cce12e529bf186e4d12de2cb9bf",
+          "bodySha256": "8b2db1ad7ac98e15b743c0af3cb1447cf1ed1cc8a6b0efa3f431e5ce778a2c8d",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "8b2db1ad7ac98e15b743c0af3cb1447cf1ed1cc8a6b0efa3f431e5ce778a2c8d",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/4963.json",
+          "sha256": "57164ba915c045d040da1ee959000cef5c5d5cce12e529bf186e4d12de2cb9bf",
+          "bodySha256": "10cad3bab97ab0700e3e0751fb4e2b0f9de56aef33ae4110e07ccb23d4c01b7e",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "10cad3bab97ab0700e3e0751fb4e2b0f9de56aef33ae4110e07ccb23d4c01b7e",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "Humber River Health HR email appears in recruitment-fraud warning boilerplate; not an application address.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0755",
+      "email": "ressources_humaines@uontario.ca",
+      "title": null,
+      "sourceURL": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1659117b-37b8-490e-b868-11f2f27164f6&ccId=19000101_000001&lang=fr_CA&jobId=545130",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/govjobs/560.json",
+          "sha256": "807ff576c299dc6ef2ba749a1aac1d1ee2fb0995a5cfecd9c20aff263cad22fc",
+          "bodySha256": "8838f9a84b31e84be753343256d2b1a3f0ea84bbcf47eb6f63ebe29d72aa5170",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "8838f9a84b31e84be753343256d2b1a3f0ea84bbcf47eb6f63ebe29d72aa5170",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/560.json",
+          "sha256": "807ff576c299dc6ef2ba749a1aac1d1ee2fb0995a5cfecd9c20aff263cad22fc",
+          "bodySha256": "15ed9908ca574351a951b983527523791e73f800b5fac40ecd22a513a1957275",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        },
+        {
+          "file": "authoring/search_october16/govjobs/full-adverts.json",
+          "sha256": "c76388d5b748a2c87b0f01f8f1749424c12ae29c405a7981f359c5ba88d3c358",
+          "bodySha256": "15ed9908ca574351a951b983527523791e73f800b5fac40ecd22a513a1957275",
+          "capturedAt": null,
+          "field": "page_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "accommodation_contact_not_application",
+      "finding": "University of Ontario Institute of Technology page identifies this address for confidential accommodation requests during the application process; it is not the application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0774",
+      "email": "nreportfraud@spglobal.com",
+      "title": null,
+      "sourceURL": null,
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/main-details.json.gz",
+          "sha256": "b7d62e8d6d8c8855a37259560a29b19a12cb4ab7565a249da1f2934110299bc0",
+          "bodySha256": "b7d62e8d6d8c8855a37259560a29b19a12cb4ab7565a249da1f2934110299bc0",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "fraud_reporting_not_application",
+      "finding": "S&P Global email is identified as fraud-reporting contact, not an application channel.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0867",
+      "email": "recruitment@labatt.com",
+      "title": null,
+      "sourceURL": "https://abinbev.wd1.myworkdayjobs.com/CAN/job/Toronto-Ontario/Sales-and-Merchandising-Representative---Windsor_30104581",
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october16/workday-details.json",
+          "sha256": "5c01685429bfef85cc06aeedeb011ca369d555a8cc062d52c5ddc0e22db58bcf",
+          "bodySha256": "9f5f3d619e099e3c9c2682e36f7cd3fca92c82e3b8d1f1e189670f3e72d4e978",
+          "capturedAt": null,
+          "field": "full_text",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "recruitment_questions_not_application",
+      "finding": "Labatt/AB InBev address is described as recruitment-team questions/concerns contact; actual application route is employer ATS. Role is Sales & Merchandising Representative.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    },
+    {
+      "routeGroupId": "RTE-0949",
+      "email": "u003erecruiting@torontomfrc.ca",
+      "title": null,
+      "sourceURL": null,
+      "sourceReferences": [
+        {
+          "file": "authoring/search_october18/expansion/selected-evidence.tar.gz",
+          "sha256": "526e5266e1ae50a15447343fb7a190136bd4eeb688fce55178691e681ba5aa45",
+          "bodySha256": "526e5266e1ae50a15447343fb7a190136bd4eeb688fce55178691e681ba5aa45",
+          "capturedAt": null,
+          "field": "whole_file",
+          "recordHint": {}
+        }
+      ],
+      "resolution": "duplicate_explicit_application_email_closed",
+      "finding": "Encoded duplicate of Toronto Military Family Resource Centre application email in RTE-0022; French required per parent’s full-read; not suitable.",
+      "candidateRoute": false,
+      "reviewDepth": "retained_source_context_and_full_body_where_available",
+      "manualReviewDate": "2026-10-18"
+    }
+  ]
+}

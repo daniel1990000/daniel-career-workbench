@@ -1,0 +1,31 @@
+{
+  "receiptId": "global-aerospace-underwriting-assistant-resume-review-20261018-v1",
+  "documentId": "global-aerospace-underwriting-assistant-resume-20261018-v1",
+  "uid": "8166fc7b937434c94bb1",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "98d8e6d04a5550a48b833a056e10b0df197217d3805f9fc2a53485c424efc40d",
+  "sourceSha256": "65f522598520b9cc39a5573c3b367dd7748e471e86859973250d99e08fe51a9b",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/email-completion-20261018/global/content.json sha256:6e4142321f09490cb306e79a0ef72d66c8b0250b22dec9a0534eb8b361e1380b; authoring/candidate-evidence/application-settings-confirmation-20261018.json sha256:f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9; ops/application-batch-20261018/candidate-confirmation.json sha256:6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4; ops/application-batch-20261018/reconciled-settings.json sha256:7d8eeca6d849bdb534b2019e852b6af7a05ce2dc2270f92933974bd3eaa2f0a1",
+  "vacancyEvidenceRef": "authoring/email-completion-20261018/global/current-source.json sha256:65f522598520b9cc39a5573c3b367dd7748e471e86859973250d99e08fe51a9b; captured employer-page body sha256:14500cd753883efe310ba850133bb2f35a6fa3359287226726df61d751eb6787",
+  "renderEvidenceRef": "authoring/email-completion-20261018/global/pages/resume-page-1.png sha256:55dde29bfc69a17cebb2fb0bcbd1d128e8cd30b650c59728a72b1fcdd3977018",
+  "reviewedAt": "2026-10-18T05:58:02Z",
+  "findings": [
+    "The exact resume correctly names Global Aerospace's Underwriting Assistant route and uses supported Marketing Management education, paid AI-output and documentation review, data-consistency checks, concurrent specifications, two client WordPress projects, academic SPSS and the named Excel skills.",
+    "The adjacent client evidence stays tied to website briefs, requirements discussions and revisions for two businesses. The resume does not reuse excluded retail/service work or claim insurance customer service, insurance administration, underwriting, policy administration, broker support, premium calculations, policy issuance, certificates or compliance responsibility.",
+    "Office evidence is limited to Excel PivotTables and VLOOKUP, PowerPoint and basic Outlook. The resume does not claim proficiency across Microsoft 365, Word, Teams, advanced Excel or insurance systems.",
+    "Employment dates, Outlier title and duties, current DataAnnotation work, client-project scope and education match retained evidence. No client-project dates, duration, metrics or one-to-two-year insurance/administrative tenure are invented.",
+    "Page 1 of the exact PDF and its actual PNG were inspected individually. The complete header, summary, experience, projects, education and skills are visible, readable, aligned and unclipped, with consistent spacing and no overlap or stray marks."
+  ],
+  "limits": [
+    "The employer requires at least one to two years in insurance administration, customer service or a related field. The packet supplies adjacent review and client-project evidence, but whether it qualifies as a related field is an employer judgement; insurance and underwriting experience remain absent.",
+    "New and renewal policy processing, quotations, endorsements, premium calculations and discrepancies, certificates, loss runs, compliance checks, regulatory requirements and broker liaison remain unsupported.",
+    "The role is an established vacant position, hybrid in Markham, with an advertised CAD 58,000-61,000 salary. Exact hybrid schedule and final employment terms remain employer-confirmed.",
+    "The employer page directs a resume to humanresourcescanada@global-aero.com with the exact subject `Underwriting Assistant`. No email, employer contact, submission, offer or final qualification decision is established by this receipt."
+  ]
+}

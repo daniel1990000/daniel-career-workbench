@@ -1,0 +1,80 @@
+{
+  "apiUrl": "https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/job/Toronto-ON-CAN/Senior-Lead--Site-Reliability-Engineering--SRE-_R260027120",
+  "vacancyURLs": [
+    "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Lead--Site-Reliability-Engineering--SRE-_R260027120"
+  ],
+  "checkedAt": "2026-10-18T05:55:22.337111+00:00",
+  "status": 200,
+  "data": {
+    "jobPostingInfo": {
+      "id": "6b6dd139b206100115ce9b0f65670000",
+      "title": "CIAM Operations Lead / Site Reliability Engineering (SRE) Lead",
+      "jobDescription": "<div><div><div><div><div><div><div><div><div><div><div><div><div><div><p style=\"text-align:left\"><span>Application Deadline:</span></p></div></div></div></div></div></div></div></div></div></div></div></div></div></div>10/30/2026<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span>Address:</span></p>4100 Gordon Baker Road<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><div><div><div><div><div><div><div><p style=\"text-align:left\">Job Family Group:</p></div></div></div></div></div></div></div>Technology<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p>The CIAM Operations Lead / SRE Lead is responsible for ensuring the reliability, availability, security, scalability, and operational excellence of Customer Identity and Access Management (CIAM) platforms. The role leads day-to-day operations, production support, automation initiatives, platform modernization efforts, and Site Reliability Engineering practices across critical identity services supporting customer authentication, authorization, MFA, SSO, consent management, and digital onboarding journeys.</p><p>This individual will be responsible for platform stability, incident management, observability, infrastructure lifecycle management, security compliance, and continuous service improvement while partnering closely with Development, Security, Infrastructure, Architecture, and Business stakeholders. Responsibilities align closely with CIAM Engineering &amp; Operations activities such as infrastructure management, deployments, vulnerability remediation, monitoring, and 24x7 operational support.</p><p><b>Key Responsibilities</b></p><p><b>Site Reliability &amp; Service Ownership</b></p><ul><li>Own the operational health, availability, performance, and resilience of CIAM platforms.</li><li>Define and maintain SLIs, SLOs, and error budgets for critical customer identity services.</li><li>Drive adoption of SRE practices, reliability engineering standards, and operational excellence principles.</li><li>Lead capacity planning, performance tuning, and resiliency testing.</li><li>Ensure high availability architectures, disaster recovery readiness, and failover capabilities.</li></ul><p><b>Production Operations Leadership</b></p><ul><li>Lead 24x7 operational support for CIAM services and platforms.</li><li>Manage major incidents, problem management activities, and root cause analysis efforts.</li><li>Coordinate production support across engineering, infrastructure, security, and vendor teams.</li><li>Establish operational runbooks, support procedures, and knowledge management practices.</li><li>Drive continuous improvement initiatives based on incident trends and operational metrics.</li></ul><p><b>CIAM Platform Engineering</b></p><ul><li>Provide technical leadership for CIAM technologies including: IBM Security Verify Access (ISVA/ISAM)Identity Directories and LDAP servicesWebSphere / Application PlatformsOAuth 2.0, OpenID Connect, SAMLMFA and Adaptive AuthenticationAPI Security and Gateway integrations</li><li>Review solution designs and architecture proposals to ensure supportability and operational readiness.</li></ul><p><b>Automation &amp; Platform Modernization</b></p><ul><li>Champion Infrastructure-as-Code and automation-first operational practices.</li><li>Eliminate manual operational activities through tooling and self-service capabilities.</li><li>Define and maintain enterprise monitoring and observability standards.</li><li>Develop proactive alerting, anomaly detection, dashboards, and operational reporting.</li><li>Improve signal-to-noise ratio and reduce false-positive alerts.</li></ul><p><b>Security &amp; Compliance</b></p><ul><li>Ensure compliance with cybersecurity policies, regulatory requirements, and audit standards.</li><li>Lead vulnerability remediation and platform currency initiatives.</li><li>Oversee security controls for customer identity data and authentication services.</li><li>Partner with Security and Risk teams during audits, assessments, and regulatory reviews.</li></ul><p><b>Release &amp; Change Management</b></p><ul><li>Lead production deployments and release management activities.</li><li>Ensure successful execution of maintenance windows and platform upgrades.</li><li>Implement DevSecOps and CI/CD best practices.</li><li>Review deployment readiness and post-implementation validation activities.</li></ul><p><b>Leadership &amp; Stakeholder Management</b></p><ul><li>Lead and mentor Operations Engineers and SRE team members.</li><li>Foster a culture of accountability, reliability, automation, and continuous learning.</li><li>Collaborate with Development, Architecture, Product, Security, and Infrastructure teams.</li><li>Provide executive-level communication regarding service health, incidents, risks, and improvement initiatives.</li></ul><p><b>Required Qualifications</b></p><p><b>Education</b></p><ul><li><span style=\"font-size:inherit\">University degree in Computer Science, Engineering, Information Technology, or a related discipline.</span></li><li><span style=\"font-size:inherit\">Relevant industry certifications are considered an asset.</span></li></ul><p><b>Experience</b></p><ul><li>6&#43; years of experience supporting enterprise IAM/CIAM platforms.</li><li><span style=\"font-size:inherit\">3&#43; years of experience providing technical leadership for enterprise-scale platforms and complex engineering initiatives.</span></li><li>Experience managing mission-critical customer-facing applications.</li><li>Experience operating large-scale, highly available authentication and authorization platforms.</li></ul><p><b>Technical Skills</b></p><ul><li>CIAM/IAM technologies (ISVA, ISAM, or equivalent)</li><li>OAuth 2.0, OpenID Connect, SAML</li><li>Linux and middleware administration</li><li>WebSphere, LDAP</li><li><span style=\"font-size:inherit\">Knowledge of AWS, Azure, or GCP cloud platforms.</span></li><li><span style=\"font-size:inherit\">Strong knowledge of CI/CD pipelines, GitHub, Infrastructure as Code, and cloud-native technologies.</span></li><li>Ansible, Terraform, Python, Shell scripting</li><li><span style=\"font-size:inherit\">Hands-on experience with enterprise monitoring and observability platforms such as Dynatrace, Splunk, Grafana, and AppDynamics.</span></li><li><span style=\"font-size:inherit\">Experience with AIOps tools, event management platforms, and intelligent automation solutions.</span></li></ul><p> </p><p><b>Success Metrics</b></p><p>The CIAM Operations Lead / SRE will be measured on:</p><ul><li><span style=\"font-size:inherit\">Platform reliability, resiliency, and operational stability.</span></li><li>SLA/SLO attainment</li><li>MTTR reduction</li><li>Incident reduction and prevention</li><li>Automation adoption and operational efficiency gains <span style=\"font-size:inherit\">through AIOps capabilities.</span></li><li>Team engagement and capability development</li><li><span style=\"font-size:inherit\">Drive measurable contributions toward BMO&#39;s Ambition 2030 objectives through innovation, accountability, automation, and engineering excellence.</span></li></ul><p>This role combines traditional Operations leadership with modern Site Reliability Engineering practices to deliver secure, resilient, highly available CIAM services that support critical digital banking and customer identity journeys.</p><div><div><div><div><div><div><div><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><b><span>Salary</span></b><b>:</b></p></div></div></div></div></div></div></div>$70,000.00 - $150,000.00<p style=\"text-align:inherit\"></p><div><div><div><div><div><div><div><p style=\"text-align:left\"><b>Pay Type: </b></p></div></div></div></div></div></div></div>Salaried<p style=\"text-align:inherit\"></p><p style=\"text-align:left\">The above represents BMO Financial Group’s pay range and type.</p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\">Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.</p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\">BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit: <a href=\"https://jobs.bmo.com/global/en/Total-Rewards\" target=\"_blank\"><span><span><span><span><span class=\"WKM1\">https://jobs.bmo.com/global/en/Total-Rewards</span></span></span></span></span></a></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p><b>About Us</b></p><p></p><p>At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.</p><p></p><p>As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact. We strive to help you make an impact from day one – for yourself and our customers. We’ll support you with the tools and resources you need to reach new milestones, as you help our customers reach theirs. From in-depth training and coaching, to manager support and network-building opportunities, we’ll help you gain valuable experience, and broaden your skillset.</p><p></p><p>To find out more visit us at <a href=\"https://jobs.bmo.com/ca/en\" target=\"_blank\"><span><span><span>https://jobs.bmo.com/ca/en</span></span></span></a>.</p><p></p><p>BMO is committed to an inclusive, equitable and accessible workplace. By learning from each other’s differences, we gain strength through our people and our perspectives. Accommodations are available on request for candidates taking part in all aspects of the selection process. To request accommodation, please contact your recruiter.</p><p></p><p>Note to Recruiters: BMO does not accept unsolicited resumes from any source other than directly from a candidate. Any unsolicited resumes sent to BMO, directly or indirectly, will be considered BMO property. BMO will not pay a fee for any placement resulting from the receipt of an unsolicited resume. A recruiting agency must first have a valid, written and fully executed agency agreement contract for service to submit resumes.</p>",
+      "location": "Toronto, ON, CAN",
+      "postedOn": "Posted 15 Days Ago",
+      "startDate": "2026-10-02",
+      "timeType": "Full time",
+      "jobReqId": "R260027120",
+      "jobPostingId": "Senior-Lead--Site-Reliability-Engineering--SRE-_R260027120",
+      "jobPostingSiteId": "External",
+      "country": {
+        "descriptor": "Canada",
+        "id": "a30a87ed25634629aa6c3958aa2b91ea"
+      },
+      "canApply": true,
+      "posted": true,
+      "includeResumeParsing": true,
+      "jobRequisitionLocation": {
+        "descriptor": "SCC",
+        "country": {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "alpha2Code": "CA"
+        }
+      },
+      "externalUrl": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Lead--Site-Reliability-Engineering--SRE-_R260027120",
+      "questionnaireId": "b0531cc2ff371001d8a9b45c6b3b0000",
+      "endDate": "2026-10-31"
+    },
+    "hiringOrganization": {
+      "name": "Bank of Montreal",
+      "url": ""
+    },
+    "similarJobs": [
+      {
+        "title": "DDI Network Engineer",
+        "externalPath": "/job/Toronto-ON-CAN/DDI-Network-Engineer_R260026568",
+        "timeType": "Full time",
+        "locationsText": "Toronto, ON, CAN",
+        "postedOn": "Posted 18 Days Ago",
+        "startDate": "2026-09-29"
+      },
+      {
+        "title": "ServiceNow Sr Developer (ITSM - AI - GRC)",
+        "externalPath": "/job/Toronto-ON-CAN/ServiceNow-Sr-Developer--ITSM---AI---GRC-_R260027442",
+        "timeType": "Full time",
+        "locationsText": "Toronto, ON, CAN",
+        "postedOn": "Posted 24 Days Ago",
+        "startDate": "2026-09-23"
+      },
+      {
+        "title": "Team Lead - L2 End User Desktop Support",
+        "externalPath": "/job/Toronto-ON-CAN/Team-Lead---L2-End-User-Desktop-Support_R260027558",
+        "timeType": "Full time",
+        "locationsText": "Toronto, ON, CAN",
+        "postedOn": "Posted 15 Days Ago",
+        "startDate": "2026-10-02"
+      },
+      {
+        "title": "Senior Manager, Service Transition & Operational Resiliency (ITSM, ITIL)",
+        "externalPath": "/job/Toronto-ON-CAN/Service-Transition---Operational-Resiliency-Leader_R260022411",
+        "timeType": "Full time",
+        "locationsText": "Toronto, ON, CAN",
+        "postedOn": "Posted 22 Days Ago",
+        "startDate": "2026-09-25"
+      }
+    ],
+    "userAuthenticated": false
+  },
+  "sha256": "27bc3f6c102345bf1c761bc664149e259967308f904c9e79970be1f1a4ed2524"
+}

@@ -1,0 +1,38 @@
+{
+  "newEmailsThisPass": 3,
+  "records": [
+    {
+      "uid": "b0e88c624a23b6dd1cb2",
+      "employer": "Lane Four",
+      "title": "Quality Assurance (QA) Technician",
+      "to": "careers@lanefour.com",
+      "messageId": "1a14d95499d24f30",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-completion-20261018/lanefour/send-result.json"
+    },
+    {
+      "uid": "1b93c06323228bc5edc9",
+      "employer": "FUSE Create",
+      "title": "Account Coordinator",
+      "to": "work@fusecreate.com",
+      "messageId": "1a14d9563e3d77d8",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-completion-20261018/fuse/send-result.json"
+    },
+    {
+      "uid": "8166fc7b937434c94bb1",
+      "employer": "Global Aerospace",
+      "title": "Underwriting Assistant",
+      "to": "humanresourcescanada@global-aero.com",
+      "messageId": "1a14d97967769c48",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-completion-20261018/global/send-result.json"
+    }
+  ],
+  "priorEmailSweep": 3,
+  "earlierKCI": 1,
+  "totalActualEmailsAcrossThesePasses": 7
+}
