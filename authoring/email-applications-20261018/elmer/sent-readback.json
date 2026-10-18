@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a14d823d253d853",
+    "thread_id": "1a14d823d253d853",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi Elmer Press team, Please find attached my resume and cover letter for your Editorial Assistant opening and consideration for Copyeditor. I&#39;m based in Toronto and available immediately. I&#39;m",
+    "history_id": "629505",
+    "internal_date": "1792301742000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:35:42 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:35:42 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============0061271134224933684==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application: Editorial Assistant / Copyeditor - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "hr@elmerpress.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Sun, 18 Oct 2026 00:35:42 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXROx08jp0iFKXeqqSeQ8s2mcHHKyZhyQNLQBZPUg7TRwQ@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            }
+          ],
+          "body": {
+            "size": 387,
+            "base64_url_content": null,
+            "content": "<p>Hi Elmer Press team,</p><p>Please find attached my resume and cover letter for your Editorial Assistant opening and consideration for Copyeditor.</p><p>I'm based in Toronto and available immediately. I'm seeking a full-time employee position; could you confirm the salary range and working arrangements for these openings?</p><p>Thanks for your time,<br>Daniel Spurr<br>4374321860</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 29999,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ9LsKf872VkmFiELq3ufwdYX4Xe0Gx8lodnnqyKnj4QQ9wQEiIriQFbdy7jdBjIXOX4XBaqzVRJpHVuv55nGjz4N70V3-MwJ84SSiMt6Z0IGUik3AsUErxYQ_bnrW-UvaJwddw6zZecmqP7PMgzt5bFO9IppXTASxFzd7OaOU_rqNqdqmSzjabe--B7R8ipe0YfAgQWXj_kSlK5qBj2jamfYuZGeNhw-EfKExqQhXzVYMh-Qb9EIAt93NDvOsvdabvZ_HpcF-LWm7KUdpyWl0XjMeIHvhQrkUtQhh0s_fub_zN3qEB3FKPpJOBcLEamkCQKFWVA7Ic67q3LNLMqUrTze6ge58VzjhTSgnFOnNxxcCqq0c7i5wtPVn59NS9a92z7YbR6CjTKabi9"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 37196,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ827DN46fPwufLgNzzUSvvdsizgrgOMnAIuHpzn96UKr_dKsIfbODsm7qdTHSOfbz9ttXshbhI5mv2vPLYxsOvX67QD2r-HGr5FTQUR8SO3yun510YACaOQkR4WaikpAtSYWKT2iywD-VLp7e4VvgLRP7V5tP5EArwFjB4ZYKYCfKYsn2jCbnD_Td5kvEVkrWhv6gRcjruh-t4QyHR-yPszrlkGAlBsBOTEbjECR7RLOiEcvr6HYavtSdkMvQ6ylD9Y_fluBjPb04iFtpV1s0jQ7uxgV4pDZNLoJrfw4qvjsuubq4OGY_UyxC90bh8125b-aEA3mnb9iuGs6sX43pbdUW4Fjxb2XDxSTxpeSHgr7W54pRJ4LeLWdyxq5iofuoOkVwiOiAD20kb3"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 92279,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

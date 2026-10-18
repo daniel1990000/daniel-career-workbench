@@ -1,0 +1,33 @@
+{
+  "receiptId": "carbonzero-76815-resume-review-20261018-v1",
+  "documentId": "carbonzero-76815-resume-20261018-v1",
+  "uid": "173be9a1ea2496f2c70f",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "7ac66f31cf7d1da745f54ef98ab6e8bc48e60850bffe7e9db8be4a083966597e",
+  "sourceSha256": "30b7fa9e887c76bd3f433acd74ecf96176bfa5ee2f1e402682a678485caf66c8",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/email-applications-20261018/carbonzero/content.json sha256:bf25eebd1c020c034eed9a40755d211166760eae74dd8310aa63e8b12883f298; authoring/candidate-evidence/application-settings-confirmation-20261018.json sha256:f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9; ops/application-batch-20261018/candidate-confirmation.json sha256:6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4; ops/application-batch-20261018/reconciled-settings.json sha256:7d8eeca6d849bdb534b2019e852b6af7a05ce2dc2270f92933974bd3eaa2f0a1",
+  "vacancyEvidenceRef": "authoring/email-applications-20261018/carbonzero/current-source.json sha256:30b7fa9e887c76bd3f433acd74ecf96176bfa5ee2f1e402682a678485caf66c8",
+  "renderEvidenceRef": "authoring/email-applications-20261018/carbonzero/pages/resume-page-1.png sha256:088e5e306acf79eb2c964f55ce2610f84f2cf933c07b9a6a1665ff42c22e7f98",
+  "reviewedAt": "2026-10-18T05:42:57Z",
+  "findings": [
+    "The exact resume correctly names Carbonzero's Greenhouse Gas (GHG) Analyst route and uses only supported climate-policy education, paid scientific and policy AI-output review, source and citation checking, data-consistency review, academic SPSS analysis, stakeholder research and the named Excel PivotTables and VLOOKUP skills.",
+    "The resume does not claim GHG inventory delivery, emissions calculations, Scope 1/2/3 accounting, GHG Protocol knowledge, SBTi alignment, CDP questionnaires, corporate sustainability consulting, advanced Excel, emissions workbooks, client GHG reporting or other carbon-accounting expertise.",
+    "Employment dates, the Outlier title and duties, current DataAnnotation work, academic project scope, exact MSc and BA titles, grades and award date match the retained evidence. No duration is invented for client work or converted into one to three years of carbon-management experience.",
+    "The header uses Toronto, ON, danielspurr60@gmail.com and confirmed phone 4374321860. The packet uses `resume` without an accented spelling; correct proper names and standard bullets extract correctly.",
+    "Page 1 of the exact PDF and its actual PNG were inspected individually. The identity header, contact details, summary, experience, projects, education and skills are visible, readable, aligned and unclipped, with consistent spacing and no overlap or stray marks."
+  ],
+  "limits": [
+    "Although the advert says one to three years is not a specific requirement when complex data-analysis competence is demonstrated, it separately requires fundamental GHG Protocol understanding, SBTi/CDP familiarity and advanced Excel/data-management proficiency. Those technical requirements remain unmet and are not treated as optional by this receipt.",
+    "Corporate GHG inventories, emissions factors and calculations, technical climate disclosures, methodology briefs, executive summaries, client data requests and advisory deliverables remain unsupported professional experience.",
+    "The role is full-time, Canada-remote with Eastern Time preferred, CAD 60,000-75,000 plus incentives and benefits, and may involve roughly twice-yearly travel to Toronto or a central Ontario city. The resume states Toronto only and does not independently clear every employment or travel term.",
+    "Availability is verified through the current GoodWork source, which says open until filled and directs applications to careers@carbonzero.ca; no employer-origin vacancy page was retained. No email, employer contact, submission, offer or final qualification decision is established by this receipt."
+  ]
+}

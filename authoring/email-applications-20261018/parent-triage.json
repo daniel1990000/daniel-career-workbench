@@ -1,0 +1,38 @@
+{
+  "decisions": [
+    {
+      "employer": "CCFE",
+      "postingId": "76717",
+      "decision": "Do not send",
+      "reason": "Current live fetch reports posting closed; historical prepared packet is not current vacancy proof."
+    },
+    {
+      "employer": "ERA Architects",
+      "title": "Proposal Coordinator",
+      "decision": "Do not send",
+      "reason": "Source deadline September25 2026; current LinkedIn redirects via expired_jd_redirect. No extension verified.",
+      "source": "authoring/wide_search_2026-09-19/adverts/era.json"
+    },
+    {
+      "employer": "CATIE",
+      "postingId": "347563",
+      "decision": "Do not send",
+      "reason": "Current source returns404.",
+      "source": "authoring/email-applications-20261018/remaining-current-checks.json"
+    },
+    {
+      "employer": "IPAC",
+      "postingId": "349106",
+      "decision": "Portal route; no email sent",
+      "reason": "Open advert. Embedded applicationEmails field exists but applicationWorkflow is internal; no visible invitation to apply by email.",
+      "source": "authoring/search_october06_full/sources/349106.html"
+    },
+    {
+      "employer": "Carbonzero",
+      "postingId": "76815",
+      "decision": "Sent once as truthful stretch; Gmail Sent readback verified",
+      "reason": "Climate MSc and scientific review transferable. Required technical GHGProtocol/SBTi/CDP familiarity and advancedExcel unsupported and not claimed; letter states training needed.",
+      "source": "authoring/email-applications-20261018/carbonzero/current-source.json"
+    }
+  ]
+}

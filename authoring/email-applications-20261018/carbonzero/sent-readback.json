@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a14d898f1d456dc",
+    "thread_id": "1a14d898f1d456dc",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi Carbonzero team, Please find attached my resume and cover letter for the GHG Analyst role advertised on GoodWork.ca. I have an MSc in Climate Change: Environment, Science &amp; Policy and experience",
+    "history_id": "629630",
+    "internal_date": "1792302222000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:43:42 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:43:42 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============5672517016014721112==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application: GHG Analyst - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "careers@carbonzero.ca"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Sun, 18 Oct 2026 00:43:42 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXRyr0yqrZ3jCeQ0Tn9vpxV2=jOjkUcWwNVmQMV7qwyGwQ@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            }
+          ],
+          "body": {
+            "size": 357,
+            "base64_url_content": null,
+            "content": "<p>Hi Carbonzero team,</p><p>Please find attached my resume and cover letter for the GHG Analyst role advertised on GoodWork.ca.</p><p>I have an MSc in Climate Change: Environment, Science &amp; Policy and experience reviewing scientific material. I'm based in Toronto and available immediately.</p><p>Thanks for your time,<br>Daniel Spurr<br>4374321860</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 30267,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ96PS3i5lyIyJIxpgmrhp_ZWWX1jHBzkLaOtjvXtqlsD8iQvuJeIDz3umA2tyBD9q0OECEWdv7cr8WZPq15ICIUjcows0xQYaPOknj0yu0Yxja6nbI8A-8s4VeV0dDelw19Pswa0iFkblNMGjlgTNEM9hld4BMI6bsj61wgQzClQOQleSYm9WFX6fz3nJtxLB1RwO6G9Js5IvuaMGfobuboTjtbabEtlbFw5tumRWaUqhtaZU00uHBARcYzaZDappA-CDlvdYLm-WACrwVnyscHaMY9bO7H9TfYSqm19Stx4PkBGe-RnZBCcZmIOGwPK8nXinD-8cjYrGq-VzYWS6UxBNcKuA-cdsmD3hHQOQRpgFi1TWgusA8O0WekRtNBu3IIP0BTdbf0I3vn"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 37234,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ-F1g0tXgFCCR7O4z8mXvcn9Ptx46xZCqd2QOw9fo-f8VmE4lcvJ-qHfmxSPMqqSCubNcdSUn_jkvVt2DlCRNPGPOEFGaOQCazdsP-JrBOlXb6shjCk6nR8niwEPb9MZ2mQbCYsFn_FsVYcN2-DGAiOB-t461MCEBsQ-TzdGruokVsrOJu0hSsbyyPL2e4CmrK84lEgGazh55e4d8EzcDx8TOBDgSu_Nxb5hLp_vNgHWdpSETLcI6Urhq0QkwnVfcvOaSKjrNUJ70yBmDDuEclRIUFY7uA89g0CPXF8IOgFaHrrBEe7J_Be_WouwS_pllqWUPA1IAHAg2RqBYBAT-otbC3Qfp-LsODgfRj3BO9t1-uxg2OgmOPNQTjqfyFSp8uOtU72hRep3gmo"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 92645,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

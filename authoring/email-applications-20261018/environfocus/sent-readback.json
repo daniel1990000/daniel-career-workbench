@@ -1,0 +1,159 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a14d838eb771a7f",
+    "thread_id": "1a14d838eb771a7f",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi EnvironFocus team, Please find attached my resume and cover letter for the Environmental &amp; Sustainability Consultant/Specialist position advertised on GoodWork.ca. I&#39;m based in Toronto and",
+    "history_id": "629539",
+    "internal_date": "1792301829000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:37:09 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Sun, 18 Oct 2026 00:37:09 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============7806894208818205705==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application: Environmental & Sustainability Consultant/Specialist - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "info@environfocus.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Sun, 18 Oct 2026 00:37:09 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXQGyE=KREYknsxuUnqiyDfeRWM1T8giB=5bY2jybqjBtQ@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            }
+          ],
+          "body": {
+            "size": 436,
+            "base64_url_content": null,
+            "content": "<p>Hi EnvironFocus team,</p><p>Please find attached my resume and cover letter for the Environmental &amp; Sustainability Consultant/Specialist position advertised on GoodWork.ca.</p><p>I'm based in Toronto and available immediately for full-time employment. Could you confirm the working hours and whether the position is office-based, hybrid or includes regular site work?</p><p>Thanks for your time,<br>Daniel Spurr<br>4374321860</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 31003,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ_mkM5Q0iqUVItX-1W0B3Rv6nN6NCqCqMH-BW2gXv8iPKv98pvr1-eRjY9C1EvB-XHo9NjgcJzc0-4d93w59QM3IGmvcMjN3qDGXghru5SEXGuJ5FDR27_S3iQz4pntxTGtb6FFsjRY_PF7KQYeB_BAiu0Mbq-zMfQRd5uWzSyg3ozN3Q_YOjQcTY9Dx43t09TJcCNIJMjABDo5GuFf2R9tgeiWorkIeAR2_s_6RDDZaCEKTSluFM5-kBa02WMD6YpZpyESHIeVvCy3cWshf4To-OMnMPSJEF5Cg2BnUhKYRMRPhAYFllanqv0i7WZGbNtVae_xZSs_KuAWE4vAOdi5ZzK-a8zxLGuukMimZkzL939Jp9saDEHk8Jib8VC-BfO1exH-S7ad2MC6"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 37327,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ-oy_Z0nMhVvkoGxWMFeru1CpFIetGAFxOyHzq_GjzJRdrbVa1LEIFL03FTlIpEE_WYSIRZKvv5r7kB5w1sIBMpiNQalBMzYiQs9boUVVfiB1Swmaf4B5U4hHrUBuJ4didSZqtXvJBi5ZshGHteI-XLwYOhcSd-yn_T1QoRjNu2WhnYGucXfwqcmO19Y7iwmfkXuZq8K_mER9m3jApFoh_oKYIJdTJXGKBgjQuROl6VCf_ChaWtbrTB1UiV8YrgxllQdHt0_WGfroh6mMOzmc5o8pUSnPTE2Mld0gjxkUU_4BHs6bpWhq4azMRv8bBT-GN-JILWm4S37ybAgX3q6Iv-GVfooUmiuP3LgFGMCbVVCXk0xEc2PnhuAUGF6A9u6Wfye7IV6phPdxxH"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 93889,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

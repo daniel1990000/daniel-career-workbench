@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-10-18T05:44:29.287563+00:00",
+  "scope": {
+    "currentDistDashboardRecords": 1056,
+    "oct18ReviewedLeads": 1019,
+    "oct16HistoricalExistingRecords": 928,
+    "oct18Recommendations": 10,
+    "uniqueVacancyURLsExact": 2053,
+    "identityRule": "Canonical exact URL (tracking params removed); no employer/title-only merge. Similar titles or requisitions remain separate unless exact URL matches."
+  },
+  "captureScan": {
+    "directories": [
+      "authoring/search_october18",
+      "authoring/search_october17_live/sources",
+      "authoring/search_october17/sources",
+      "authoring/search_october16",
+      "authoring/search_october10_full/sources",
+      "authoring/search_october06_full/sources",
+      "authoring/search_wsp_october16",
+      "authoring/career_only_october16",
+      "authoring/wide_search_2026-09-19/adverts",
+      "authoring/extra_search_2026-09-19/adverts",
+      "authoring/typesafe_search_2026-09-19/adverts",
+      "authoring/published_september19"
+    ],
+    "filesDiscovered": 1561,
+    "filesScanned": 1561,
+    "jsonFilesParsed": 1262,
+    "emailOccurrencesBeforeDedup": 2654,
+    "uniqueAddressOccurrences": 1745,
+    "sourceObjectsWithUrlAndBody": 10616,
+    "sourceUrlsWithCapturedBody": 10616,
+    "emailApplicationRouteRows": 742,
+    "otherEmailRouteRows": 1003,
+    "universeExactUrlsWithRetainedSourceBody": 943,
+    "universeExactUrlsNoRetainedCapture": 1110,
+    "universeExactUrlsWithAnyEmailInSourceBody": 84,
+    "errors": []
+  },
+  "routeClassCounts": {
+    "explicit_email_application": 742,
+    "accommodation_only": 393,
+    "recruiter_or_process_contact": 45,
+    "general_or_unclear": 346,
+    "possible_email_application_context": 136,
+    "general_contact": 33,
+    "privacy_only": 50
+  },
+  "candidateEmailRouteCount": 742,
+  "importantLimit": "A negative result means no explicit email route was found in the retained body capture, not that none exists. Records without an exact captured full/substantial body are marked no source body; no live network checks were made. Accommodation/privacy/general contact addresses are separate and are not application routes. Source deadline/status may be historical; verify before any action.",
+  "candidateFacts": {
+    "workPermitExpiry": "February 2029 (month only)",
+    "start": "immediate",
+    "salary": "annual base above CAD 50,000; preferred CAD 55,000-65,000+",
+    "French": "not fluent",
+    "fullDriversLicence": "not held",
+    "excludedCandidateHistory": "retail/frontline/general-service work"
+  }
+}

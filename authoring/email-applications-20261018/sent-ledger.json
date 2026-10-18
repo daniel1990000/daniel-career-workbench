@@ -1,0 +1,45 @@
+{
+  "newEmailsSent": 3,
+  "records": [
+    {
+      "uid": "5a15c08bac83e7872bf4",
+      "employer": "Elmer Press",
+      "title": "Editorial Assistant / Copyeditor",
+      "recipient": "hr@elmerpress.com",
+      "gmailMessageId": "1a14d823d253d853",
+      "recordedAt": "2026-10-18T05:35:43.518Z",
+      "state": "email_sent_receipt_unconfirmed",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-applications-20261018/elmer/send-result.json",
+      "readback": "authoring/email-applications-20261018/elmer/sent-readback.json"
+    },
+    {
+      "uid": "59062c030d62f0080dc5",
+      "employer": "EnvironFocus Incorporated",
+      "title": "Environmental & Sustainability Consultant/Specialist",
+      "recipient": "info@environfocus.com",
+      "gmailMessageId": "1a14d838eb771a7f",
+      "recordedAt": "2026-10-18T05:37:10.233Z",
+      "state": "email_sent_receipt_unconfirmed",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-applications-20261018/environfocus/send-result.json",
+      "readback": "authoring/email-applications-20261018/environfocus/sent-readback.json"
+    },
+    {
+      "uid": "173be9a1ea2496f2c70f",
+      "employer": "Carbonzero",
+      "title": "Greenhouse Gas (GHG) Analyst",
+      "recipient": "careers@carbonzero.ca",
+      "gmailMessageId": "1a14d898f1d456dc",
+      "recordedAt": "2026-10-18T05:43:52.537Z",
+      "state": "email_sent_receipt_unconfirmed",
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "source": "authoring/email-applications-20261018/carbonzero/send-result.json",
+      "readback": "authoring/email-applications-20261018/carbonzero/sent-readback.json"
+    }
+  ],
+  "priorKCIExcludedFromNewCount": true
+}
