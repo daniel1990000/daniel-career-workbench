@@ -1,5 +1,5 @@
 {
-  "status": "passed before publication",
+  "status": "passed; published and owner readback verified",
   "reviewCount": 679,
   "fullAdvertReviews": 627,
   "sourceLimitedReviews": 52,
@@ -28,6 +28,12 @@
     "Isolated browser QA does not read real application history.",
     "A first test run caught stale generated review data; review:refresh then full suite passed.",
     "A premature UI run before packet integration failed; final integrated browser run passed.",
-    "Browser ZIP was re-downloaded into an empty task directory to avoid trusting a historical file."
-  ]
+    "Browser ZIP was re-downloaded into an empty task directory to avoid trusting a historical file.",
+    "Initial owner readback immediately after deployment saw16 transient404 responses; repeated full102-file readback passed exact hashes. Initial receipt retained."
+  ],
+  "publishedVersion": 44,
+  "sourceCommit": "e6463ee623144fda360d6481742bd149d48db3ff",
+  "ownerReadbackExactFiles": 102,
+  "nativeArchiveBytes": 268410880,
+  "nativeArchiveHeadroomBytes": 24576
 }

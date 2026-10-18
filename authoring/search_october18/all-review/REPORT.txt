@@ -36,3 +36,14 @@ No employer contact, accounts, uploads, applications or unattended schedule occu
 Real browser application history is unknown and existing storage keys/outcomes
 remain authoritative. Full session/active/provider usage and cost remain unknown;
 EFFORT.json starts after preliminary setup reads and does not claim total savings.
+
+Release completed: owner-private version44 uses exacte6463ee623144fda360d6481742bd149d48db3ff,
+pushed to both remotes before private publication. Full repository suite passed
+70 Node tests plus Python, preservation and quality/recovery checks. Final local
+Chromium passed15 page/viewport views at1440/390/320px,8 review filters, actual
+679-row CSV and80-file ZIP exact-byte checks. All8 new PDFs passed independent
+factual/every-page review and12 preparation command round trips passed. Native
+archive268410880bytes leaves24576bytes under256MiB. No historical file removed.
+Initial immediate readback saw16 transient404s; full repeated102-file readback
+matched every committed file. Both receipts retained. Receipt-only follow-up
+changes no deployed runtime bytes. Complete session/active/provider cost unknown.

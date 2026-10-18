@@ -11,8 +11,15 @@
     {
       "at": "2026-10-18T01:55:14.486046+00:00",
       "event": "All679 source-bound reviews compiled; eight new PDFs independently passed; full tests,15 viewport/page checks,8 filter checks, actual679-row CSV and80-file ZIP checks passed. Publication/readback next."
+    },
+    {
+      "at": "2026-10-18T01:57:52.734831+00:00",
+      "event": "Private version44 published; full repeated102-file owner readback passed exact hashes. Initial16 transient404s retained in separate receipt. Receipt-only mirror follow-up next."
     }
   ],
   "completeSessionSeconds": null,
-  "usageTokens": null
+  "usageTokens": null,
+  "ledgerEndedAt": "2026-10-18T01:57:52.734831+00:00",
+  "ledgerElapsedSeconds": 2206.08316,
+  "measurementLimit": "Elapsed ledger excludes preliminary setup and does not establish active, complete-session, provider token or dollar usage."
 }

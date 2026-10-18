@@ -1,0 +1,38 @@
+{
+  "deployment": {
+    "id": "appgdep_6ad4275ba918819181b63763abeb7048",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_4e0f783f50a48191aef98f649cad90b0",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-18T01:56:58.553451+00:00"
+  },
+  "version": {
+    "id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_4e0f783f50a48191aef98f649cad90b0",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "version_number": 44,
+    "source": {
+      "commit_sha": "e6463ee623144fda360d6481742bd149d48db3ff"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000a33081f5906454d33bcc3502",
+      "content_hash": "sha256:03ba20b21b466868ce7d6dc58faab6c3d14892433593fbcd7971608da7268bee",
+      "size_bytes": 268410880,
+      "file_count": 5004
+    },
+    "screenshot_url": null,
+    "deployment_id": "appgdep_6ad4275ba918819181b63763abeb7048"
+  },
+  "exactSourceCommit": "e6463ee623144fda360d6481742bd149d48db3ff",
+  "privateAudience": "Existing owner-only audience preserved",
+  "localPackageReceipt": "PACKAGE.json",
+  "nativeExpandedHeadroomBytes": 24576
+}
