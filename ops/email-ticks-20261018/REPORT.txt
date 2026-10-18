@@ -1,0 +1,5 @@
+Seven verified emails reconciled into dashboard Applied with Email sent label. Elmer Press has one sent event and two role aliases. Four browser/sign-in attempts remain unconfirmed. No new applications or emails sent in this update.
+
+Read authoring/workbench/application-activity.json and the linked original Gmail Sent receipts. Newer browser edits, closed/done outcomes and recorded applied stages retain precedence. On-load reconciliation is in memory; normal user saves/backups can retain it. Existing historical documents are unchanged.
+
+Infrastructure: Sites source helper is absent from the filesystem and its script cannot be read through the cloud skill resource. Used existing Git checkout with fresh native credential via hidden stdin/in-memory auth; fetched native source and confirmed ancestor before editing. Existing exact-commit package-site.py is the packaging fallback. No browser QA capability used; source and integration tests verify behavior.

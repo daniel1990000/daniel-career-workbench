@@ -714,3 +714,5 @@ Do not call an incomplete source sweep all possible applications. Of1110 prior
 missing-body URLs,593 now have body/closure/not-found outcomes;517remain unresolved.
 Three additional sends verified with independently reviewed exact PDFs.
 Completion evidence: authoring/email-completion-20261018/REPORT.txt and coverage.json.
+
+18 October — IMPLEMENTED: reconcile verified email sends into the main application list. Earlier send receipts were retained privately but not ticked on the published dashboard. Seven explicit sent facts now supply Applied ticks and Email sent labels; exact source aliases leave To apply. Preserve newer browser edits, notes and outcomes. Completion check: seven sent records, duplicate-role URL suppression, four portal holds unchanged, full suite and private deployment. No new sends.
