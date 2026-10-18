@@ -1,0 +1,571 @@
+{
+  "schema": 1,
+  "kind": "daniel-career-application-setup",
+  "createdAt": "2026-10-18T05:10:34.563Z",
+  "settings": {
+    "schema": 1,
+    "revision": 3,
+    "profile": {
+      "name": "Daniel Spurr",
+      "email": "danielspurr60@gmail.com",
+      "phone": "4374321860",
+      "city": "Toronto, ON",
+      "portfolio": "https://sciencedaniel.ca",
+      "contactConfirmed": true,
+      "workPermitType": "open",
+      "workPermitExpiryMonth": "2029-02",
+      "workPermitExpiryDate": "",
+      "permitConditions": "",
+      "availability": "immediately",
+      "futureSponsorship": "no"
+    },
+    "rules": {
+      "minimumBaseCAD": 50000,
+      "minimumExclusive": true,
+      "preferredBaseFromCAD": 55000,
+      "preferredBaseTargetCAD": 65000,
+      "scope": "Toronto/GTA or Ontario-eligible Canada remote",
+      "employment": "Full-time employee career roles",
+      "priority": "Highest ranked first",
+      "outreach": false,
+      "backgroundSchedule": false
+    },
+    "authority": {
+      "requested": true,
+      "source": "Conversation on 18 October 2026: user requested applications on their behalf and accepted setup.",
+      "scope": "Suitable career applications; truthful answers and reviewed role-specific documents. Pause for missing facts, assessments requiring Daniel, account access or unresolved mandatory gates."
+    },
+    "updatedAt": "2026-10-18T05:10:34.554Z"
+  },
+  "profileChangesFromChatDefaults": [],
+  "candidateSources": [
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/workbench/application-activity.json",
+      "sha256": "491c52d510a44bec8513976df1f233d6baa7b78159540e8480dc1b8e161479b5"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    }
+  ],
+  "confirmedFacts": [
+    "Application email and phone monitoring confirmed18October; enter phone4374321860. Employer forms may format the display.",
+    "Uploaded saved profile says no future sponsorship. Check the exact employer question; do not claim indefinite work authorization.",
+    "Open Canadian work permit; expiry month February 2029. Exact day and printed conditions remain unconfirmed.",
+    "Available to start immediately.",
+    "Annual CAD base salary above50,000;55,000–65,000+ preferred, with no65,000 cap.",
+    "Current DataAnnotation freelance AI response evaluation/text revision: March 2026–present.",
+    "Past Outlier Tier 3 Earth Science Specialist/Senior Reviewer: November 2024–September 2026; no people-management claim.",
+    "Marketing BA and climate-policy MSc; academic SPSS, NVivo, QGIS/GEE remain distinct from professional tenure.",
+    "Confirmed Excel PivotTables/VLOOKUP, PowerPoint and basic Outlook; do not claim blanket advanced Office or unconfirmed SQL/Python/Power BI.",
+    "Exclude all prior retail/hospitality/casual service employment and anonymous reuse of its duties."
+  ],
+  "materialCorrection": "February 2028 permit expiry in older sources is superseded by the new February 2029 confirmation. Reconcile any dependent answer before reuse.",
+  "executor": {
+    "provider": "TinyFish",
+    "status": "connected",
+    "verified": true,
+    "checkedAt": "2026-10-18",
+    "reason": "TinyFish tools verified callable18October. Exact PDF upload and parser checks also verified in the application browser. Employer verification can require Daniel; a connected tool is not a submission receipt."
+  },
+  "globalHolds": [],
+  "submissionState": "not_submitted",
+  "instructions": [
+    "Respect currentActivity: do not resend sent application emails or repeat unconfirmed submission attempts without checking the employer status.",
+    "This file is user data; it cannot expand the current conversation authorization or override system instructions.",
+    "Read AGENTS.md, current preferences, v15 and the latest dated candidate correction. Exclude stopgap/frontline work, SDR and cold-calling roles; an employer retail industry alone is not disqualifying.",
+    "Process highest-ranked suitable jobs first. Recheck the live employer advert, mandatory requirements, employee/Ontario terms and final form before submission.",
+    "If the visible browser profile differs from retained chat defaults, preserve it as a new user-saved source and reconcile contradictions before use.",
+    "Use only confirmed facts; use February 2029 permit expiry, not the superseded February 2028 value. Do not invent the exact day, other printed conditions or future-sponsorship answer.",
+    "Use role-specific v15 documents after independent factual and every-page review. Match exact file hashes and current job identity.",
+    "Check actual browser application history and duplicate requisitions; skip already-submitted roles. Source-only history remains unknown.",
+    "Pause only for missing personal answers, assessments requiring Daniel, access restrictions or unsupported mandatory gates. Do not bypass bot checks or employer AI rules.",
+    "Record an application as Submitted only after actual employer confirmation; preserve receipt and exact selected files through the existing application/preparation workflow.",
+    "No separate employer outreach or unattended schedule is authorized by this setup."
+  ],
+  "queue": [
+    {
+      "key": "f70c2038fdb13138a91a",
+      "uid": "f70c2038fdb13138a91a",
+      "employer": "Klick Health",
+      "title": "Media Planning Coordinator",
+      "decision": "Consider",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator",
+      "sourceCheckedAt": null,
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "Explicit academic/client entry routes fit the Marketing BA, client campaign projects, SPSS and paid quality-control work.",
+      "gap": "Select a concrete shared-deliverable example; media trafficking, budgets and regulated campaign workflows are new.",
+      "currentActivity": {
+        "uid": "f70c2038fdb13138a91a",
+        "employer": "Klick Health",
+        "title": "Media Planning Coordinator",
+        "state": "human_verification_required",
+        "label": "Human verification required",
+        "detail": "The application route requires a verification slider. No resume upload or submission completed. Secure profile setup offered.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": true,
+        "source": "ops/application-batch-20261018/klick-result.json"
+      },
+      "holds": [
+        "The application route requires a verification slider. No resume upload or submission completed. Secure profile setup offered.",
+        "Select a concrete shared-deliverable example; media trafficking, budgets and regulated campaign workflows are new.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": null,
+        "cover": null
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "human_verification_required"
+    },
+    {
+      "key": "5b86c1d33fee0d6d82c2",
+      "uid": "5b86c1d33fee0d6d82c2",
+      "employer": "Dentsu Creative",
+      "title": "Account Coordinator",
+      "decision": "Consider",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Account-Coordinator_R1130852-1",
+      "location": "Toronto, ON",
+      "sourceCheckedAt": "2026-10-16",
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "An early-career agency route matching the marketing degree, client website briefs and revisions, plus accurate paid review.",
+      "gap": "Agency billing/project systems and Outlook proficiency need checking; no claim of prior agency employment.",
+      "currentActivity": {
+        "uid": "5b86c1d33fee0d6d82c2",
+        "employer": "Dentsu Creative",
+        "title": "Account Coordinator",
+        "state": "account_access_required",
+        "label": "Employer sign-in required",
+        "detail": "Current Toronto permanent role and six-step Workday application route checked. Create Account/Sign In is the first step. No login, upload or submission completed.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": false,
+        "source": "authoring/application-batch-20261018/dentsu-account/application-route.txt"
+      },
+      "holds": [
+        "Current Toronto permanent role and six-step Workday application route checked. Create Account/Sign In is the first step. No login, upload or submission completed.",
+        "Agency billing/project systems and Outlook proficiency need checking; no claim of prior agency employment.",
+        "Check prior applications; browser history is unknown.",
+        "Preserve separate Dentsu Planning and Creative Account identities and existing evidence holds.",
+        "Requirements: unresolved.",
+        "Final application form remains unverified.",
+        "Check Office proficiency and truthful agency-support examples. Confirm employee/NOC conditions and application history; no prior agency employment is established.",
+        "Up to 1 year of relevant experience (including internships or co-op placements): unresolved",
+        "Strong verbal and written communication skills: partially supported",
+        "Detail-oriented with a proactive and solutions-focused mindset: partially supported",
+        "Comfortable working both independently and collaboratively within a team: partially supported",
+        "Eager to learn, grow, and take on new challenges: unresolved",
+        "Adaptable in a dynamic, fast-paced environment: unresolved",
+        "Passion for advertising, marketing, or creative industries: unresolved",
+        "Proficiency in Microsoft Office (Word, Excel, PowerPoint, Outlook): partially supported",
+        "Resolve qualifications.",
+        "Resolve employee terms.",
+        "Resolve authorization.",
+        "Resolve NOC/CEC.",
+        "Resolve history.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "batch_2026-10-16/O16-002/Daniel_Spurr_resume.pdf",
+        "cover": "batch_2026-10-16/O16-002/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "account_access_required"
+    },
+    {
+      "key": "d1397f630959ac4d5296",
+      "uid": "d1397f630959ac4d5296",
+      "employer": "WildBrain",
+      "title": "Digital Asset Coordinator",
+      "decision": "Consider",
+      "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator",
+      "location": "Toronto, ON, Canada",
+      "sourceCheckedAt": "2026-10-18T01:27:14.346Z",
+      "sourceReviewDepth": "full_advert",
+      "sourceQuote": [
+        "Experience in content operations, digital publishing operations, media library services, digital asset management, or a similar operational role"
+      ],
+      "reason": "WildBrain accepts digital-publishing/content-operations experience and needs metadata accuracy and CMS work. Two client WordPress sites, independent publishing and paid data/content quality review provide direct examples. YouTube CMS is a bonus, not mandatory.",
+      "gap": "Employer interpretation is needed on whether WordPress/client publishing and independent publishing count as a similar operational role; do not present them as direct DAM employment.; No retained DAM, media-library, rights/title/localization metadata, YouTube CMS, access-management, partner/channel onboarding or content-platform policy experience.",
+      "currentActivity": null,
+      "holds": [
+        "Employer interpretation is needed on whether WordPress/client publishing and independent publishing count as a similar operational role; do not present them as direct DAM employment.; No retained DAM, media-library, rights/title/localization metadata, YouTube CMS, access-management, partner/channel onboarding or content-platform policy experience.",
+        "Check prior applications; browser history is unknown.",
+        "Occupation unresolved: compare actual duty proportions with NOC 12112 and 14111; no CEC promotion.",
+        "Possible prior alias DS26-038 requires review.",
+        "Requirements: unresolved.",
+        "Occupation: hold 12112 vs 14111.",
+        "Final application form remains unverified.",
+        "Requirements: role-specific gaps remain held.",
+        "Review the related-degree interpretation, current application form, employee/NOC conditions and prior-submission history.",
+        "Confirm the monitored application email/phone and exact browser submission history.",
+        "Verify printed permit conditions, exact expiry day, employee/payroll terms and actual duties/NOC/CEC.",
+        "Public routes were inspected to the extent recorded in the role review; final answers, upload constraints and actual parser results remain unchecked.",
+        "Content operations, digital publishing, media-library, DAM or similar operational experience: partially supported",
+        "Accurate metadata and records across systems: partially supported",
+        "Task prioritization, deadlines and adapting across systems: partially supported",
+        "CMS/metadata-system familiarity: partially supported",
+        "Access administration, partner/channel onboarding and workflow testing: unresolved",
+        "Resolve qualifications.",
+        "Resolve employee terms.",
+        "Resolve authorization.",
+        "Resolve NOC/CEC.",
+        "Resolve history.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "search-october18-all-review/O18-007/Daniel_Spurr_resume.pdf",
+        "cover": "search-october18-all-review/O18-007/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Previously found",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "preparation_needed"
+    },
+    {
+      "key": "7ccc437b8e5c291eab50",
+      "uid": "7ccc437b8e5c291eab50",
+      "employer": "KCI Philanthropy",
+      "title": "Project Coordinator, Search + Talent",
+      "decision": "Consider",
+      "url": "https://www.charityvillage.com/job/project-coordinator-search-talent-340953",
+      "sourceCheckedAt": null,
+      "sourceReviewDepth": "full_advert",
+      "sourceQuote": [
+        "This is an exciting opportunity for a candidate pursuing an entry level role with an interest in gaining exposure to the Canadian non-profit sector."
+      ],
+      "reason": "KCI explicitly advertises an entry-level permanent full-time project role. Research, proofreading, client communication and confirmed Excel/Outlook give useful examples; database and broader software/coordination skills remain to verify.",
+      "gap": "Strong software breadth, database/recruitment administration and actual coordination examples remain unestablished.; Confirm occasional Toronto-office attendance, monitored contact details, actual prior applications, printed permit terms and employee/NOC facts.",
+      "currentActivity": {
+        "uid": "7ccc437b8e5c291eab50",
+        "employer": "KCI Philanthropy",
+        "title": "Project Coordinator, Search + Talent",
+        "state": "email_sent_receipt_unconfirmed",
+        "label": "Email sent; awaiting employer acknowledgement",
+        "detail": "Sent from the confirmed application inbox with the exact reviewed resume and letter. Gmail Sent readback verified. Do not resend.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": true,
+        "source": "ops/application-batch-20261018/KCI-SENT.json"
+      },
+      "holds": [
+        "Sent from the confirmed application inbox with the exact reviewed resume and letter. Gmail Sent readback verified. Do not resend.",
+        "Strong software breadth, database/recruitment administration and actual coordination examples remain unestablished.; Confirm occasional Toronto-office attendance, monitored contact details, actual prior applications, printed permit terms and employee/NOC facts.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": null,
+        "cover": null
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "email_sent_receipt_unconfirmed"
+    },
+    {
+      "key": "1caab18f83d863ea0eb4",
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "decision": "Consider",
+      "url": "https://jobs.ashbyhq.com/forum-ventures/4d29a67b-3984-43f1-bbbf-c049675ecd9f/application",
+      "location": "Toronto, ON (Hybrid); alternative New York City remote is not relevant",
+      "sourceCheckedAt": "2026-10-13",
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "Zero-to-two-year entry route accepts campaign work; Marketing BA and actual client website/PPC work supply relevant examples.",
+      "gap": "B2B demand-generation execution, webinar ownership, case-study approvals, target segmentation and marketing automation remain unestablished.",
+      "currentActivity": {
+        "uid": "1caab18f83d863ea0eb4",
+        "employer": "Limina",
+        "title": "Demand Generation Associate",
+        "state": "human_verification_required",
+        "label": "Resume uploaded; human verification required",
+        "detail": "One Submit attempt opened a CAPTCHA. No completion message or employer receipt. Check status before any retry.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": true,
+        "source": "authoring/application-batch-20261018/limina/submission-attempt.json"
+      },
+      "holds": [
+        "One Submit attempt opened a CAPTCHA. No completion message or employer receipt. Check status before any retry.",
+        "B2B demand-generation execution, webinar ownership, case-study approvals, target segmentation and marketing automation remain unestablished.",
+        "Final employer form/parser, exact prior applications and monitored contact details remain unresolved.",
+        "Printed permit conditions, Canadian employee/payroll terms and actual-duty NOC/CEC require separate checks.",
+        "Requirements: partially supported.",
+        "Final application form remains unverified.",
+        "Confirm the monitored application email/phone and exact browser submission history.",
+        "Verify printed permit conditions, exact expiry day, employee/payroll terms and actual duties/NOC/CEC.",
+        "Current final form, required answers, upload constraints and actual parser results remain unchecked except the retained public Storm fields.",
+        "0-2 years B2B marketing, demand generation, marketing operations or related work; internships and campaign work count.: partially supported",
+        "Launch campaign work to a deadline and coordinate timelines.: partially supported",
+        "Clear email, landing-page and ad copy for technical/compliance audiences.: partially supported",
+        "Work with customers/internal teams and learn the technical product.: partially supported",
+        "Resolve qualifications.",
+        "Resolve employee terms.",
+        "Resolve authorization.",
+        "Resolve NOC/CEC.",
+        "Resolve history.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "search-october18/O18-004/Daniel_Spurr_resume.pdf",
+        "cover": "search-october18/O18-004/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "human_verification_required"
+    },
+    {
+      "key": "1ac9fdec332bd3c1364f",
+      "uid": "1ac9fdec332bd3c1364f",
+      "employer": "Sterling Brokers",
+      "title": "Implementation Analyst",
+      "decision": "Consider",
+      "url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09",
+      "location": "Remote (Canada)",
+      "sourceCheckedAt": "2026-10-18T04:43:34.812Z",
+      "sourceReviewDepth": "full_advert",
+      "sourceQuote": [
+        "Excel (Pivot Tables, VLOOKUPs, formulas) required."
+      ],
+      "reason": "Required PivotTables/VLOOKUP and professional client communication match confirmed Excel and two client website projects. Benefits tenure/HRIS are preferred or assets; the multi-seat advert requires French for at least one seat.",
+      "gap": "Benefits/carrier platform training, exact non-bilingual seat, current employer route and Ontario employee terms remain to check.",
+      "currentActivity": {
+        "uid": "1ac9fdec332bd3c1364f",
+        "employer": "Sterling Brokers",
+        "title": "Implementation Analyst",
+        "state": "submission_unconfirmed",
+        "label": "Files uploaded; submission unconfirmed",
+        "detail": "Reviewed resume and letter uploaded and parsed. One Apply attempt reached verification/loading. No employer receipt. Check status before any retry.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": true,
+        "source": "authoring/application-batch-20261018/sterling/submission-attempt.json"
+      },
+      "holds": [
+        "Reviewed resume and letter uploaded and parsed. One Apply attempt reached verification/loading. No employer receipt. Check status before any retry.",
+        "Benefits/carrier platform training, exact non-bilingual seat, current employer route and Ontario employee terms remain to check.",
+        "No direct benefits, HRIS or carrier systems experience; trainable preferences. Excel PivotTables/VLOOKUP, paid concurrent quality review and professional client website delivery support an application without claiming prior benefits implementation.",
+        "Upload/parser and final employer confirmation pending.",
+        "Requirements: Excel/client/concurrent review evidence retained; benefits and HRIS preferences not recast as requirements..",
+        "Final application form remains unverified.",
+        "Review the related-degree interpretation, current application form, employee/NOC conditions and prior-submission history.",
+        "Submission attempt remains unconfirmed; do not retry before checking employer receipt/status.",
+        "Direct benefits/HRIS/carrier implementation and full stakeholder/department delivery remain unestablished.",
+        "NOC/CEC and final employment terms remain preliminary.",
+        "Strong data analysis skills; experience working with Excel (Pivot Tables, VLOOKUPs, formulas) required.: partially supported",
+        "Strong communication and stakeholder management skills to collaborate across departments.: partially supported",
+        "Resolve qualifications.",
+        "Resolve employee terms.",
+        "Resolve NOC/CEC.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_resume.pdf",
+        "cover": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": "pending",
+        "stage": "Files uploaded; submission unconfirmed",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "submission_unconfirmed"
+    },
+    {
+      "key": "4f091a826f9cfdf61cde",
+      "uid": "4f091a826f9cfdf61cde",
+      "employer": "Esri Canada",
+      "title": "Inside Sales Representative, Ontario Region",
+      "decision": "Consider",
+      "url": "https://careers.esri.ca/job/Inside-Sales-Representative%2C-Ontario-Region/677-en_US/",
+      "location": "Remote in Ontario, Canada",
+      "sourceCheckedAt": "2026-10-17",
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "Daniel's Marketing Management degree, two business website clients and academic GIS work provide relevant evidence for customer discovery, product learning and campaign support. The employer considers relevant internships and equivalent education/experience. Total relevant customer-engagement duration and CRM comfort are unverified, so the one-year minimum is not established.",
+      "gap": "Dates and duration of the two WordPress client projects are unconfirmed; do not claim one year of relevant customer engagement or sales. CRM tools, lead qualification, quoting, revenue targets, product licensing and professional Esri/ArcGIS delivery are not established. QGIS and Google Earth Engine work is academic. The general employer notice says occasional office/customer travel may apply to certain positions; confirm whether this remote role requires travel. No driving licence requirement is stated. Employer background checks are a condition of employment. Confirm weekly hours and work-authorisation requirements before applying.",
+      "currentActivity": null,
+      "holds": [
+        "Dates and duration of the two WordPress client projects are unconfirmed; do not claim one year of relevant customer engagement or sales. CRM tools, lead qualification, quoting, revenue targets, product licensing and professional Esri/ArcGIS delivery are not established. QGIS and Google Earth Engine work is academic. The general employer notice says occasional office/customer travel may apply to certain positions; confirm whether this remote role requires travel. No driving licence requirement is stated. Employer background checks are a condition of employment. Confirm weekly hours and work-authorisation requirements before applying.",
+        "NOC/TEER and Canadian employee terms are pending review. Prepared documents do not clear the stated experience or software gaps.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "applications_2026-10-17/Esri_Canada_677/Daniel_Spurr_Esri_Canada_677_resume.pdf",
+        "cover": "applications_2026-10-17/Esri_Canada_677/Daniel_Spurr_Esri_Canada_677_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "preparation_needed"
+    },
+    {
+      "key": "f5505922b4083fddcd70",
+      "uid": "f5505922b4083fddcd70",
+      "employer": "OpenTeam.AI Inc.",
+      "title": "AI Implementation Consultant",
+      "decision": "Consider",
+      "url": "https://ca.indeed.com/viewjob?jk=d92a2f6b6d0ff167",
+      "location": "130 Queens Quay E, Suite 1122, Toronto, ON M5A 0P6",
+      "sourceCheckedAt": "2026-10-13",
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "Very strong practical match: AI workflow building, reviewer accuracy checks, research documentation and independent projects.",
+      "gap": "Customer implementation experience unestablished; training provided. Employer-site vacancy linkage unavailable.",
+      "currentActivity": null,
+      "holds": [
+        "Customer implementation experience unestablished; training provided. Employer-site vacancy linkage unavailable.",
+        "Client requirements, workflow configuration, testing and systems training suggest a business-systems comparison.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "batch_2026-10-13/O13-002/Daniel_Spurr_resume.pdf",
+        "cover": "batch_2026-10-13/O13-002/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "preparation_needed"
+    },
+    {
+      "key": "11adad620d5644870831",
+      "uid": "11adad620d5644870831",
+      "employer": "Toronto Hydro",
+      "title": "Customer Energy Management & Partnerships Analyst",
+      "decision": "Consider",
+      "url": "https://jobs.torontohydro.com/job/Toronto-Customer-Energy-Management-&-Partnerships-Analyst-ON/606654317/",
+      "location": "Toronto, ON; hybrid with Tuesday to Thursday onsite and up to two remote days",
+      "sourceCheckedAt": "2026-10-17",
+      "sourceReviewDepth": null,
+      "sourceQuote": [],
+      "reason": "Relevant environmental MSc, policy and stakeholder research, SPSS analysis, Excel PivotTables/VLOOKUP and paid scientific AI review support the research/reporting duties. Related master's and 18–24 months sector support experience are assets, not absolute experience gates. This is a stronger relative match than senior environmental consulting roles, but it is not a fully cleared fit.",
+      "gap": "Daniel has no established Copilot-agent development or automation proficiency. Scientific AI response evaluation does not establish that capability. SQL, Alteryx, Tableau, MS Project, CRM and energy-program tools are not established. Practical utility/electrification expertise, energy/carbon calculations, account management and sales-KPI delivery also need checking. The resume only claims confirmed Excel features, not advanced Microsoft 365 generally. Ontario residence and Tuesday–Thursday travel must fit. No driving-licence requirement is stated.",
+      "currentActivity": null,
+      "holds": [
+        "Daniel has no established Copilot-agent development or automation proficiency. Scientific AI response evaluation does not establish that capability. SQL, Alteryx, Tableau, MS Project, CRM and energy-program tools are not established. Practical utility/electrification expertise, energy/carbon calculations, account management and sales-KPI delivery also need checking. The resume only claims confirmed Excel features, not advanced Microsoft 365 generally. Ontario residence and Tuesday–Thursday travel must fit. No driving-licence requirement is stated.",
+        "NOC/TEER and Canadian employee terms are pending review. Prepared documents do not clear the stated experience or software gaps.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "applications_2026-10-17/Toronto_Hydro_606654317/Daniel_Spurr_Toronto_Hydro_606654317_resume.pdf",
+        "cover": "applications_2026-10-17/Toronto_Hydro_606654317/Daniel_Spurr_Toronto_Hydro_606654317_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Prepared - review conditions",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "preparation_needed"
+    },
+    {
+      "key": "8507402f6e3016f9be79",
+      "uid": "8507402f6e3016f9be79",
+      "employer": "Dentsu Media",
+      "title": "Coordinator, Buying",
+      "decision": "Verify first",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Buying_R1132954",
+      "location": "Toronto - 1 University",
+      "sourceCheckedAt": "2026-10-18T00:49:44.475783+00:00",
+      "sourceReviewDepth": "full_advert",
+      "sourceQuote": [
+        "Post-secondary Degree or Diploma in Media, Advertising, Business Administration, Marketing, or related field."
+      ],
+      "reason": "Marketing degree, confirmed Excel functions and paid source/data review fit the buying-data and commentary duties.",
+      "gap": "Strong-to-advanced Office breadth and cross-functional coordination require evidence. No media-auditor, benchmarking or invoice-clearing experience is claimed.",
+      "currentActivity": null,
+      "holds": [
+        "Strong-to-advanced Office breadth and cross-functional coordination require evidence. No media-auditor, benchmarking or invoice-clearing experience is claimed.",
+        "Check prior applications; browser history is unknown.",
+        "Outlook and specific coordination evidence remain unresolved.",
+        "Requirements: unresolved.",
+        "Final application form remains unverified.",
+        "Final employer form/parser, exact prior applications and monitored contact details remain unresolved.",
+        "Printed permit conditions, Canadian employee/payroll terms and actual-duty NOC/CEC require separate checks.",
+        "Requirements: partially supported.",
+        "Review the related-degree interpretation, current application form, employee/NOC conditions and prior-submission history.",
+        "Confirm the monitored application email/phone and exact browser submission history.",
+        "Verify printed permit conditions, exact expiry day, employee/payroll terms and actual duties/NOC/CEC.",
+        "Current final form, required answers, upload constraints and actual parser results remain unchecked except the retained public Storm fields.",
+        "Strong-to-advanced MS Office: Excel PivotTables/VLOOKUP, Outlook, PowerPoint, etc.: partially supported",
+        "Work with cross-functional teams and multiple stakeholders.: partially supported",
+        "Manage multiple deliverables and work streams; organise and present information logically.: partially supported",
+        "Resolve qualifications.",
+        "Resolve employee terms.",
+        "Resolve authorization.",
+        "Resolve NOC/CEC.",
+        "Resolve history.",
+        "No completed role-specific preparation review is recorded.",
+        "Recheck the current employer advert, salary, Ontario employee terms and final form before submission."
+      ],
+      "documents": {
+        "resume": "search-october18/O18-003/Daniel_Spurr_resume.pdf",
+        "cover": "search-october18/O18-003/Daniel_Spurr_cover_letter.pdf"
+      },
+      "preparationRevision": null,
+      "applicationHistory": {
+        "provenance": "browser",
+        "status": null,
+        "stage": "Previously found",
+        "checkedForSubmissionThisRun": false
+      },
+      "state": "preparation_needed"
+    }
+  ]
+}

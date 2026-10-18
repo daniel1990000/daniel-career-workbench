@@ -1,0 +1,44 @@
+{
+  "profileReconciledToRevision": 2,
+  "applicationPreparationAndLegacyBytesUnchanged": true,
+  "next10States": [
+    {
+      "uid": "f70c2038fdb13138a91a",
+      "state": "human_verification_required"
+    },
+    {
+      "uid": "5b86c1d33fee0d6d82c2",
+      "state": "account_access_required"
+    },
+    {
+      "uid": "7ccc437b8e5c291eab50",
+      "state": "email_sent_receipt_unconfirmed"
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "state": "human_verification_required"
+    },
+    {
+      "uid": "1ac9fdec332bd3c1364f",
+      "state": "submission_unconfirmed"
+    }
+  ],
+  "desktopMobileWidths": [
+    {
+      "view": 1440,
+      "scroll": 1440
+    },
+    {
+      "view": 390,
+      "scroll": 390
+    },
+    {
+      "view": 320,
+      "scroll": 320
+    }
+  ],
+  "confirmedSubmissions": "Tool connection only; no confirmed submissions",
+  "mainToApplyShowsEmailSent": true,
+  "sterlingIdentityCount": 1,
+  "cacheDisabledForFinalRead": true
+}

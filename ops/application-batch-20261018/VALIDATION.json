@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-10-18T05:11:13.287173+00:00",
+  "npmTest": "passed",
+  "nodeTests": 77,
+  "pythonPreservationQuality": "passed through npm test",
+  "testLogSha256": "884a55ca1e4091507b0ad3334d1b7600b55a40c47e016b4e8ea406efa62cd0d7",
+  "browserReceipt": "ops/application-batch-20261018/BROWSER.json",
+  "originalUploadedBackupSha256": "bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed",
+  "confirmedEmployerSubmissions": 0,
+  "applicationEmailsSent": 1,
+  "newPdfPair": "Independent factual and every-page visual review passed; exact files validated.",
+  "limitations": [
+    "Employer human checks/account access remain unresolved.",
+    "No employer receipt for KCI, Sterling or Limina observed.",
+    "Remote TinyFish exact-file transfer remains unverified; ordinary local PDF uploads/parser verified.",
+    "User browser records are dated overrides, not universal proof of application history."
+  ]
+}

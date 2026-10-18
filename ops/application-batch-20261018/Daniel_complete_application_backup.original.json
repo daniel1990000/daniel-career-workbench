@@ -1,0 +1,60 @@
+{
+  "format": "daniel-career-complete-backup",
+  "version": 1,
+  "exportedAt": "2026-10-18T04:36:57.567Z",
+  "applications": {
+    "format": "daniel-career-tracker",
+    "version": 2,
+    "records": {
+      "dd2ebc10d3554765a01e": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:13.425Z"
+      },
+      "84327682565df3ee0607": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:21.512Z"
+      },
+      "e2ff33d7b554e485537c": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:39:43.793Z",
+        "applied_at": "2026-10-11T04:39:43.793Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "6e134227261fd0f9a9cf": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:41:09.843Z",
+        "applied_at": "2026-10-11T04:41:09.843Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "5178fa82dd58c70c5971": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:45:03.929Z",
+        "applied_at": "2026-10-11T04:45:03.929Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "6af99608564f73257003": {
+        "status": "closed",
+        "applied": false,
+        "closed_at": "2026-10-11T04:45:10.923Z",
+        "updated_at": "2026-10-11T04:45:10.923Z"
+      }
+    }
+  },
+  "legacyRecords": {},
+  "preparation": {
+    "schema": 1,
+    "records": {},
+    "requests": {}
+  },
+  "applicationSettingsRaw": "{\"schema\":1,\"revision\":1,\"profile\":{\"name\":\"Daniel Spurr\",\"email\":\"danielspurr60@gmail.com\",\"phone\":\"4374321860\",\"city\":\"Toronto, ON\",\"portfolio\":\"https://sciencedaniel.ca\",\"contactConfirmed\":false,\"workPermitType\":\"open\",\"workPermitExpiryMonth\":\"2029-02\",\"workPermitExpiryDate\":\"\",\"permitConditions\":\"\",\"availability\":\"immediately\",\"futureSponsorship\":\"no\"},\"rules\":{\"minimumBaseCAD\":50000,\"minimumExclusive\":true,\"preferredBaseFromCAD\":55000,\"preferredBaseTargetCAD\":65000,\"scope\":\"Toronto/GTA or Ontario-eligible Canada remote\",\"employment\":\"Full-time employee career roles\",\"priority\":\"Highest ranked first\",\"outreach\":false,\"backgroundSchedule\":false},\"authority\":{\"requested\":true,\"source\":\"Conversation on 18 October 2026: user requested applications on their behalf and accepted setup.\",\"scope\":\"Suitable career applications; truthful answers and reviewed role-specific documents. Pause for missing facts, assessments requiring Daniel, account access or unresolved mandatory gates.\"},\"updatedAt\":\"2026-10-18T04:11:10.874Z\"}"
+}

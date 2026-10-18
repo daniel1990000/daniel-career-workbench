@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "confirmedAt": "2026-10-18T04:38:34.049286+00:00",
+  "source": "Direct reply in conversation after inspecting uploaded backup",
+  "originalReply": "yes use both but type in 4374321860 just like that so it don't get filtered out by weird formatting",
+  "confirmed": {
+    "email": "danielspurr60@gmail.com",
+    "phone": "4374321860",
+    "contactMonitoring": true,
+    "formPhoneFormatting": "Digits exactly4374321860; use separate country selector+1 where required."
+  },
+  "uploadedSource": {
+    "path": "ops/application-batch-20261018/Daniel_complete_application_backup.original.json",
+    "sha256": "bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed"
+  },
+  "savedProfileObservations": {
+    "futureSponsorship": "no",
+    "source": "User-saved application settings revision1, uploaded by Daniel",
+    "scope": "Self-reported answer; reconcile exact employer wording and do not infer indefinite work authorization."
+  }
+}

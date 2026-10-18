@@ -1,0 +1,95 @@
+{
+  "format": "daniel-career-complete-backup",
+  "version": 1,
+  "exportedAt": "2026-10-18T05:06:54.550611+00:00",
+  "applications": {
+    "format": "daniel-career-tracker",
+    "version": 2,
+    "records": {
+      "dd2ebc10d3554765a01e": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:13.425Z"
+      },
+      "84327682565df3ee0607": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:21.512Z"
+      },
+      "e2ff33d7b554e485537c": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:39:43.793Z",
+        "applied_at": "2026-10-11T04:39:43.793Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "6e134227261fd0f9a9cf": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:41:09.843Z",
+        "applied_at": "2026-10-11T04:41:09.843Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "5178fa82dd58c70c5971": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:45:03.929Z",
+        "applied_at": "2026-10-11T04:45:03.929Z",
+        "applied_timezone": "America/Toronto"
+      },
+      "6af99608564f73257003": {
+        "status": "closed",
+        "applied": false,
+        "closed_at": "2026-10-11T04:45:10.923Z",
+        "updated_at": "2026-10-11T04:45:10.923Z"
+      },
+      "7ccc437b8e5c291eab50": {
+        "status": "pending",
+        "applied": false,
+        "stage": "Email sent; awaiting employer acknowledgement",
+        "next_action": "Sent from the confirmed application inbox with the exact reviewed resume and letter. Gmail Sent readback verified. Do not resend.",
+        "updated_at": "2026-10-18T05:03:07.714649+00:00"
+      },
+      "f70c2038fdb13138a91a": {
+        "status": "pending",
+        "applied": false,
+        "stage": "Human verification required",
+        "next_action": "The application route requires a verification slider. No resume upload or submission completed. Secure profile setup offered.",
+        "updated_at": "2026-10-18T05:03:07.714649+00:00"
+      },
+      "1ac9fdec332bd3c1364f": {
+        "status": "pending",
+        "applied": false,
+        "stage": "Files uploaded; submission unconfirmed",
+        "next_action": "Reviewed resume and letter uploaded and parsed. One Apply attempt reached verification/loading. No employer receipt. Check status before any retry.",
+        "updated_at": "2026-10-18T05:03:07.714649+00:00"
+      },
+      "1caab18f83d863ea0eb4": {
+        "status": "pending",
+        "applied": false,
+        "stage": "Resume uploaded; human verification required",
+        "next_action": "One Submit attempt opened a CAPTCHA. No completion message or employer receipt. Check status before any retry.",
+        "updated_at": "2026-10-18T05:03:07.714649+00:00"
+      },
+      "5b86c1d33fee0d6d82c2": {
+        "stage": "Employer sign-in required",
+        "status": "pending",
+        "applied": false,
+        "next_action": "Current Toronto permanent role and six-step Workday application route checked. Create Account/Sign In is the first step. No login, upload or submission completed.",
+        "updated_at": "2026-10-18T05:06:54.550611+00:00"
+      }
+    }
+  },
+  "legacyRecords": {},
+  "preparation": {
+    "schema": 1,
+    "records": {},
+    "requests": {}
+  },
+  "applicationSettingsRaw": "{\"schema\":1,\"revision\":2,\"profile\":{\"name\":\"Daniel Spurr\",\"email\":\"danielspurr60@gmail.com\",\"phone\":\"4374321860\",\"city\":\"Toronto, ON\",\"portfolio\":\"https://sciencedaniel.ca\",\"contactConfirmed\":true,\"workPermitType\":\"open\",\"workPermitExpiryMonth\":\"2029-02\",\"workPermitExpiryDate\":\"\",\"permitConditions\":\"\",\"availability\":\"immediately\",\"futureSponsorship\":\"no\"},\"rules\":{\"minimumBaseCAD\":50000,\"minimumExclusive\":true,\"preferredBaseFromCAD\":55000,\"preferredBaseTargetCAD\":65000,\"scope\":\"Toronto/GTA or Ontario-eligible Canada remote\",\"employment\":\"Full-time employee career roles\",\"priority\":\"Highest ranked first\",\"outreach\":false,\"backgroundSchedule\":false},\"authority\":{\"requested\":true,\"source\":\"Conversation on 18 October 2026: user requested applications on their behalf and accepted setup.\",\"scope\":\"Suitable career applications; truthful answers and reviewed role-specific documents. Pause for missing facts, assessments requiring Daniel, account access or unresolved mandatory gates.\"},\"updatedAt\":\"2026-10-18T04:38:34.049286+00:00\"}"
+}

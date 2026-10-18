@@ -630,6 +630,34 @@
       "structured_reference": "authoring/search_october18/all-review/packet-review.json",
       "deadline_utc": null,
       "availability": "posting_returned_at_capture"
+    },
+    {
+      "id": "review-application-20261018-sterling",
+      "employer": "Sterling Brokers",
+      "title": "Implementation Analyst",
+      "requisition": "1e038908-9c04-45d7-91ea-cd2ee226de09",
+      "urls": [
+        "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09"
+      ],
+      "checked_at": "2026-10-18T04:43:34.812Z",
+      "decision": "Consider",
+      "note": "Current original employer advert confirms Canada-remote work and CAD55\u201365k. Required named Excel tools and professional client work have retained evidence; direct benefits experience and HRIS are preferred/plus.",
+      "advert": "complete_primary",
+      "form": "Current initial public form inspected; no upload/submission yet",
+      "requirements": "Excel/client/concurrent review evidence retained; benefits and HRIS preferences not recast as requirements.",
+      "occupation": "preliminary_only",
+      "terms": "Full-time employee career role advertised; benefits and GRRSP match. Final employment terms remain employer-confirmed.",
+      "holds": [
+        "No direct benefits, HRIS or carrier systems experience; trainable preferences. Excel PivotTables/VLOOKUP, paid concurrent quality review and professional client website delivery support an application without claiming prior benefits implementation.",
+        "Upload/parser and final employer confirmation pending."
+      ],
+      "evidence": [
+        "authoring/application-batch-20261018/sterling/review.json",
+        "authoring/application-batch-20261018/sterling/advert.json"
+      ],
+      "structured_reference": "authoring/application-batch-20261018/sterling/review.json",
+      "deadline_utc": null,
+      "availability": "current_advert_and_form_accessible"
     }
   ],
   "aliases": [
@@ -712,6 +740,8 @@
     "authoring/search_october18/all-review/sources/O18-007.json": "e35b554b57a5e0be57f410d116779509b6c096f09ba2399d86d262a1988a72fd",
     "authoring/search_october18/all-review/sources/O18-008.json": "e20cd4adf17f99edf83dbb5fda0305067ebed3d3a6300bcfc1fded9256b05bd9",
     "authoring/search_october18/all-review/sources/O18-009.json": "8a872ea82004d22f7bc1f32121396250eb821b1210740783227105d7635ec012",
-    "authoring/search_october18/all-review/sources/O18-010.json": "8b1c0d22417d31be273d417f7e08e4aee081c619fff26e95d15d93f0d2315993"
+    "authoring/search_october18/all-review/sources/O18-010.json": "8b1c0d22417d31be273d417f7e08e4aee081c619fff26e95d15d93f0d2315993",
+    "authoring/application-batch-20261018/sterling/review.json": "2b49f2afb269bbe6f15de3eda395770c7461e96d6b6d48820b48277cfc5d8a49",
+    "authoring/application-batch-20261018/sterling/advert.json": "0d9edcba479291022d74fe423d49b5a542a400a53b369c6998fd62744dbb3ec0"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-10-18T04:53:10.337Z",
+  "uid": "7ccc437b8e5c291eab50",
+  "employer": "KCI Philanthropy",
+  "title": "Project Coordinator, Search + Talent",
+  "to": "ProjectCoordinator@kcitalent.com",
+  "from": "danielspurr60@gmail.com",
+  "phoneTyped": "4374321860",
+  "sendResult": {
+    "id": "1a14d5ad3e1154a2",
+    "thread_id": "1a14d5ad3e1154a2",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": null,
+    "history_id": null,
+    "internal_date": null,
+    "payload": null,
+    "size_estimate": null,
+    "classification_label_values": null
+  },
+  "transmissionState": "sent_by_gmail",
+  "employerAcknowledgement": "not_yet_observed",
+  "submissionState": "email_sent_receipt_unconfirmed",
+  "submittedAutomaticallyConfirmed": false,
+  "files": [
+    {
+      "path": "dist/search-october18-all-review/O18-010/Daniel_Spurr_resume.pdf",
+      "sha256": "e1d74ba26b2230044c8dbe25b6ec9bc080d921e282c750459289a3d68f53b169"
+    },
+    {
+      "path": "dist/search-october18-all-review/O18-010/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "758bf752e6c0b9698ebd023dcfdea1503690450584122ad99591527e21d33a77"
+    }
+  ],
+  "duplicateChecks": {
+    "uploadedBrowserBackup": "No KCI applied override; known applied/closed records preserved",
+    "gmailQuery": "in:anywhere {to:ProjectCoordinator@kcitalent.com from:ProjectCoordinator@kcitalent.com \"Project Coordinator, Search + Talent\"}",
+    "gmailResultsBeforeSend": 0
+  },
+  "doNotResubmit": true
+}

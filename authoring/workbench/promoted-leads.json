@@ -218,6 +218,67 @@
       "possible_alias_uids": [
         "cc33b7db108ec7f7c513"
       ]
+    },
+    {
+      "uid": "1ac9fdec332bd3c1364f",
+      "id": "REVIEW-review-application-20261018-sterling",
+      "kind": "reviewed",
+      "employer": "Sterling Brokers",
+      "title": "Implementation Analyst",
+      "requisition": "1e038908-9c04-45d7-91ea-cd2ee226de09",
+      "url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09",
+      "application_url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09",
+      "source_urls": [
+        "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09",
+        "https://himalayas.app/companies/sterling-brokers/jobs/implementation-analyst"
+      ],
+      "location": "Remote (Canada)",
+      "employment": "Full-time employee career role advertised; benefits and GRRSP match. Final employment terms remain employer-confirmed.",
+      "pay": "CAD55,000\u201365,000 annual base advertised",
+      "requirements": [
+        "Strong data analysis skills; experience working with Excel (Pivot Tables, VLOOKUPs, formulas) required.",
+        "Ability to manage multiple projects simultaneously and meet tight deadlines.",
+        "Experience working with clients in a professional capacity.",
+        "Strong communication and stakeholder management skills to collaborate across departments."
+      ],
+      "duties": "Client onboarding; kick-off meetings; client/carrier data validation; implementation forms; carrier/platform setup; internal/external coordination.",
+      "gap": "No direct benefits, HRIS or carrier systems experience; trainable preferences. Excel PivotTables/VLOOKUP, paid concurrent quality review and professional client website delivery support an application without claiming prior benefits implementation.",
+      "form_note": "Current public application form inspected; resume and cover-letter PDF upload supported. Legal eligibility, Canadian residency, sales-role licensing, salary, referral and SMS questions observed; final upload/parser/receipt pending.",
+      "checked": "2026-10-18T04:43:34.812Z",
+      "checked_at": "2026-10-18T04:43:34.812Z",
+      "source_status": "Retained complete employer advert; availability and final form require a current check.",
+      "source_type": "primary employer advert",
+      "source_reference": "authoring/application-batch-20261018/sterling/advert.json",
+      "source_sha256": "0d9edcba479291022d74fe423d49b5a542a400a53b369c6998fd62744dbb3ec0",
+      "review_id": "review-application-20261018-sterling",
+      "packet": true,
+      "initial_stage": "Previously found",
+      "scope_decision": "hold",
+      "scope_reason": "Review the related-degree interpretation, current application form, employee/NOC conditions and prior-submission history.",
+      "cec_hold": true,
+      "cec_note": "Paid Canada-remote analyst/client implementation duties warrant career review; no final NOC/CEC determination.",
+      "scope_rank": 6,
+      "deadline_utc": null,
+      "history_note": "Uploaded18October browser backup has no Sterling applied override. Original known applied/closed records and current source defaults preserved; final employer duplicate checks remain.",
+      "vacancy_audit": {
+        "state": "unverified",
+        "checked_date": "2026-10-18T04:43:34.812Z",
+        "checked_at": "2026-10-18T04:43:34.812Z",
+        "reason": "Retained full advert only; refresh the employer route before applying.",
+        "evidence_url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09"
+      },
+      "alias_note": "Existing MJ-R0008 exact-role employer route independently checked18October; retain original discovery URL as alias, not a second seat.",
+      "resume_path": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_resume.pdf",
+      "letter_path": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_cover_letter.pdf",
+      "document_version": "2026-10-18-v1",
+      "document_note": "Exact independent factual and every-page visual reviews passed. Employer upload/submission status remains separate.",
+      "initial_record": {
+        "stage": "Files uploaded; submission unconfirmed",
+        "status": "pending",
+        "applied": false,
+        "next_action": "Do not repeat the Apply attempt until checking for a receipt; verification/loading stopped completion.",
+        "document_version": "2026-10-18-v1"
+      }
     }
   ]
 }

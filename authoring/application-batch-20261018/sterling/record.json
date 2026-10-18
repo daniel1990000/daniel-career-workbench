@@ -1,0 +1,506 @@
+{
+  "schema": 1,
+  "uid": "1ac9fdec332bd3c1364f",
+  "identity": {
+    "uid": "1ac9fdec332bd3c1364f",
+    "requisition": "1e038908-9c04-45d7-91ea-cd2ee226de09",
+    "url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09"
+  },
+  "revision": 1,
+  "updatedAt": "2026-10-18T05:05:34.921140+00:00",
+  "state": "held",
+  "holds": [
+    "Submission attempt remains unconfirmed; do not retry before checking employer receipt/status.",
+    "Direct benefits/HRIS/carrier implementation and full stakeholder/department delivery remain unestablished.",
+    "NOC/CEC and final employment terms remain preliminary."
+  ],
+  "sources": [
+    {
+      "id": "v15",
+      "kind": "candidate",
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "capturedAt": "2026-10-13T00:00:00Z",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "preferences",
+      "kind": "candidate",
+      "reference": "authoring/current_preferences.md",
+      "capturedAt": "2026-10-16T00:00:00Z",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "outlook",
+      "kind": "candidate",
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "capturedAt": "2026-10-17T22:10:13.417101+00:00",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "dissertation",
+      "kind": "candidate",
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "capturedAt": "2026-10-17T23:46:52.410735+00:00",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "advert-sterling",
+      "kind": "advert",
+      "reference": "authoring/application-batch-20261018/sterling/advert.json",
+      "capturedAt": "2026-10-18T05:05:34.921140+00:00",
+      "sha256": "0d9edcba479291022d74fe423d49b5a542a400a53b369c6998fd62744dbb3ec0",
+      "original": true,
+      "summary": "Current complete official employer advert"
+    },
+    {
+      "id": "route-sterling",
+      "kind": "route",
+      "reference": "authoring/application-batch-20261018/sterling/initial-form.html",
+      "capturedAt": "2026-10-18T05:05:34.921140+00:00",
+      "sha256": "2b5f8d3a609db16e06b43ce1d863399436720be15893c138c52624946f64f393",
+      "original": true,
+      "summary": "Current public application route and exact required questions"
+    },
+    {
+      "id": "permit-latest",
+      "kind": "candidate",
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "capturedAt": "2026-10-18T05:05:34.921140+00:00",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9",
+      "original": true,
+      "summary": "Latest direct open-permit month and immediate-start confirmation; supersedesFebruary2028"
+    },
+    {
+      "id": "contact-latest",
+      "kind": "candidate",
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "capturedAt": "2026-10-18T05:05:34.921140+00:00",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4",
+      "original": true,
+      "summary": "Exact latest monitored contacts and digits-only form-phone instruction"
+    },
+    {
+      "id": "browser-backup",
+      "kind": "candidate",
+      "reference": "ops/application-batch-20261018/Daniel_complete_application_backup.original.json",
+      "capturedAt": "2026-10-18T05:05:34.921140+00:00",
+      "sha256": "bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed",
+      "original": true,
+      "summary": "User-supplied current browser records and self-reported saved settings"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "education",
+      "claim": "BA (Hons) Marketing Management, University of Greenwich, 2023, 2:1; MSc Climate Change: Environment, Science & Policy, King's College London, Merit, awarded January 2025.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "current",
+      "claim": "DataAnnotation, March 2026 to present: freelance AI response evaluation and text revision.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "review",
+      "claim": "Outlier.AI, November 2024 to September 2026: freelance Tier 3 Earth Science Specialist / Senior Reviewer, source/data/citation checks and documented corrections across concurrent assignments.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "web",
+      "claim": "Built WordPress websites for two business clients from briefs through content revisions and launch; managed PPC/CPA campaigns. Duration, budgets, metrics and specific platforms beyond WordPress are unestablished.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "survey",
+      "claim": "Academic SPSS climate-attitudes survey analysis using cross-tabulations, charts and chi-square tests; sampling and interpretation limits. Original coursework output not recovered for this session.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "dissertation",
+      "claim": "Conducted stakeholder interviews for the St Helena Blue Belt governance dissertation; generated initial codes in NVivo and compared accounts with policy documents.",
+      "kind": "academic",
+      "sourceIds": [
+        "dissertation",
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "excel",
+      "claim": "Daniel confirmed Excel PivotTables and VLOOKUP, and extensive academic PowerPoint use. No blanket advanced Office claim.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "preferences",
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "outlook",
+      "claim": "Basic Outlook email/calendar work, including scheduling meetings and invitations; advanced proficiency not established.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "outlook"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "ai",
+      "claim": "Directed AI-assisted web application and playable-game development with iteration and output review; no unaided software-engineering proficiency or measured results claimed.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "sahel",
+      "claim": "Founder and Editor of Sahel Futures, an independent research project on resource politics and governance in West Africa, with AI assistance and editorial review. No current publication count asserted.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "current-authorization",
+      "claim": "Open Canadian work permit throughFebruary2029 month only; available immediately. Exact expiry day and other printed conditions are unknown.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "permit-latest"
+      ],
+      "level": "Direct user confirmation; no indefinite authorization or immigration conclusion.",
+      "verification": "supported",
+      "confirmedAt": "2026-10-18T05:05:34.921140+00:00"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "sterling-1",
+      "wording": "Strong data analysis skills; experience working with Excel (Pivot Tables, VLOOKUPs, formulas) required.",
+      "status": "partially supported",
+      "evidenceIds": [
+        "excel"
+      ],
+      "category": "skill",
+      "importance": "essential",
+      "sourceId": "advert-sterling",
+      "gap": "evidence",
+      "skill": null
+    },
+    {
+      "id": "sterling-2",
+      "wording": "Ability to manage multiple projects simultaneously and meet tight deadlines.",
+      "status": "supported",
+      "evidenceIds": [
+        "review"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-sterling",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "sterling-3",
+      "wording": "Experience working with clients in a professional capacity.",
+      "status": "supported",
+      "evidenceIds": [
+        "web"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-sterling",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "sterling-4",
+      "wording": "Strong communication and stakeholder management skills to collaborate across departments.",
+      "status": "partially supported",
+      "evidenceIds": [
+        "web",
+        "review"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-sterling",
+      "gap": "experience",
+      "skill": null
+    },
+    {
+      "id": "sterling-5",
+      "wording": "1+ year of experience in Group Benefits or a related industry preferred.",
+      "status": "missing",
+      "evidenceIds": [],
+      "category": "experience",
+      "importance": "preferred",
+      "sourceId": "advert-sterling",
+      "gap": "experience",
+      "skill": null
+    },
+    {
+      "id": "sterling-6",
+      "wording": "Familiarity with HRIS platforms, data feeds, and carrier systems is a plus.",
+      "status": "missing",
+      "evidenceIds": [],
+      "category": "skill",
+      "importance": "preferred",
+      "sourceId": "advert-sterling",
+      "gap": "learning",
+      "skill": null
+    }
+  ],
+  "gates": [
+    {
+      "category": "qualifications",
+      "status": "unresolved",
+      "reason": "Named Excel features/client/concurrent review supported; broader formulas and formal implementation/cross-department stakeholder delivery remain limited.",
+      "sourceIds": [
+        "advert-sterling",
+        "v15",
+        "preferences"
+      ]
+    },
+    {
+      "category": "location",
+      "status": "supported",
+      "reason": "Employer advertises Remote(Canada); Toronto profile withinCanada.",
+      "sourceIds": [
+        "advert-sterling",
+        "browser-backup"
+      ]
+    },
+    {
+      "category": "employee terms",
+      "status": "unresolved",
+      "reason": "Full-time with employee benefits advertised; final employing entity/paid hours and contract require employer confirmation.",
+      "sourceIds": [
+        "advert-sterling"
+      ]
+    },
+    {
+      "category": "authorization",
+      "status": "supported",
+      "reason": "Exact current-form question asks present Canadian eligibility; user confirmed open work permit throughFebruary2029. No future-sponsorship answer or exact day required.",
+      "sourceIds": [
+        "permit-latest",
+        "route-sterling"
+      ]
+    },
+    {
+      "category": "NOC/CEC",
+      "status": "unresolved",
+      "reason": "Client implementation/data/administrative duties warrant individual occupation review; no final NOC/CEC eligibility statement.",
+      "sourceIds": [
+        "advert-sterling"
+      ]
+    },
+    {
+      "category": "history",
+      "status": "supported",
+      "reason": "Uploaded current browser backup and original known states reconciled; no Sterling applied override; one current Apply attempt remains unconfirmed, so do not repeat.",
+      "sourceIds": [
+        "browser-backup",
+        "route-sterling"
+      ]
+    }
+  ],
+  "research": [],
+  "documents": [
+    {
+      "id": "sterling-resume-20261018-v1",
+      "kind": "resume",
+      "version": "18October2026v1",
+      "reference": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_resume.pdf",
+      "sha256": "cd9aa3200a50846912b7a3f31beceb9217787a1d38542306bbd61992bd3c63c1",
+      "sourceReference": "application-batch-20261018/Sterling_Implementation_Analyst/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "DataAnnotation",
+          "evidenceIds": [
+            "current"
+          ]
+        },
+        {
+          "text": "Excel PivotTables and VLOOKUP",
+          "evidenceIds": [
+            "excel"
+          ]
+        }
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "sterling-cover_letter-20261018-v1",
+      "kind": "letter",
+      "version": "18October2026v1",
+      "reference": "application-batch-20261018/Sterling_Implementation_Analyst/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "90d2b86dc73631cd81bc8b0acb62b296d4541dbdbd4ff573f60b0418d6114460",
+      "sourceReference": "application-batch-20261018/Sterling_Implementation_Analyst/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "DataAnnotation",
+          "evidenceIds": [
+            "current"
+          ]
+        },
+        {
+          "text": "Excel PivotTables and VLOOKUP",
+          "evidenceIds": [
+            "excel"
+          ]
+        }
+      ],
+      "supersedes": null
+    }
+  ],
+  "formAnswers": [
+    {
+      "id": "eligible",
+      "question": "Are you legally eligible to work in Canada with appropriate residency or work visa?",
+      "answer": "Yes",
+      "wordLimit": null,
+      "characterLimit": null,
+      "claims": [
+        {
+          "text": "Yes",
+          "evidenceIds": [
+            "current-authorization"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "residency",
+      "question": "What is your residency status in Canada?",
+      "answer": "Work Permit Holder",
+      "wordLimit": null,
+      "characterLimit": null,
+      "claims": [
+        {
+          "text": "Work Permit Holder",
+          "evidenceIds": [
+            "current-authorization"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sales-licence",
+      "question": "For All Sales Roles - Are you licensed in your home province with E&O coverage in place?",
+      "answer": "N/A",
+      "wordLimit": null,
+      "characterLimit": null,
+      "claims": []
+    },
+    {
+      "id": "salary",
+      "question": "Please share your salary expectations for this role",
+      "answer": "CAD 60,000 annual base, negotiable.",
+      "wordLimit": null,
+      "characterLimit": null,
+      "claims": []
+    },
+    {
+      "id": "sms",
+      "question": "Application text-message updates",
+      "answer": "No",
+      "wordLimit": null,
+      "characterLimit": null,
+      "claims": []
+    }
+  ],
+  "reviews": [
+    {
+      "receiptId": "sterling-implementation-analyst-resume-review-20261018-v1",
+      "author": "/root",
+      "reviewer": "/root/independent_review",
+      "independent": true,
+      "sha256": "cd9aa3200a50846912b7a3f31beceb9217787a1d38542306bbd61992bd3c63c1",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/application-batch-20261018/sterling/content.json sha256:65fdf07e857bdaee4e64b5d7a76475cb00b127fa3c5268eb5f870dd1215cbd04; authoring/candidate-evidence/application-settings-confirmation-20261018.json sha256:f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9; ops/application-batch-20261018/Daniel_complete_application_backup.original.json sha256:bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed; ops/application-batch-20261018/candidate-confirmation.json sha256:6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4; ops/application-batch-20261018/reconciled-settings.json sha256:7d8eeca6d849bdb534b2019e852b6af7a05ce2dc2270f92933974bd3eaa2f0a1",
+      "vacancyEvidenceRef": "authoring/application-batch-20261018/sterling/advert.json sha256:0d9edcba479291022d74fe423d49b5a542a400a53b369c6998fd62744dbb3ec0; authoring/application-batch-20261018/sterling/advert.html sha256:bf3c3ed1246df9b32ec1e41a8e6543a6f25cc7a64303834b835e51dadb05f0ef; authoring/application-batch-20261018/sterling/initial-form.txt sha256:d99c7c58a27105d573883b938a93af07c273ea5b16b81825bba91e8c932b76bf",
+      "reviewedAt": "2026-10-18T04:46:12Z",
+      "documentId": "sterling-resume-20261018-v1"
+    },
+    {
+      "receiptId": "sterling-implementation-analyst-cover-letter-review-20261018-v1",
+      "author": "/root",
+      "reviewer": "/root/independent_review",
+      "independent": true,
+      "sha256": "90d2b86dc73631cd81bc8b0acb62b296d4541dbdbd4ff573f60b0418d6114460",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/application-batch-20261018/sterling/content.json sha256:65fdf07e857bdaee4e64b5d7a76475cb00b127fa3c5268eb5f870dd1215cbd04; authoring/candidate-evidence/application-settings-confirmation-20261018.json sha256:f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9; ops/application-batch-20261018/Daniel_complete_application_backup.original.json sha256:bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed; ops/application-batch-20261018/candidate-confirmation.json sha256:6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4; ops/application-batch-20261018/reconciled-settings.json sha256:7d8eeca6d849bdb534b2019e852b6af7a05ce2dc2270f92933974bd3eaa2f0a1",
+      "vacancyEvidenceRef": "authoring/application-batch-20261018/sterling/advert.json sha256:0d9edcba479291022d74fe423d49b5a542a400a53b369c6998fd62744dbb3ec0; authoring/application-batch-20261018/sterling/advert.html sha256:bf3c3ed1246df9b32ec1e41a8e6543a6f25cc7a64303834b835e51dadb05f0ef; authoring/application-batch-20261018/sterling/initial-form.txt sha256:d99c7c58a27105d573883b938a93af07c273ea5b16b81825bba91e8c932b76bf",
+      "reviewedAt": "2026-10-18T04:49:04Z",
+      "documentId": "sterling-cover_letter-20261018-v1"
+    }
+  ],
+  "findings": [],
+  "examples": [],
+  "submittedDocumentIds": [],
+  "learningPlans": [],
+  "nextAction": "Check for actual employer receipt before any retry. Do not mark Submitted from file-upload success or the Apply click.",
+  "effort": []
+}

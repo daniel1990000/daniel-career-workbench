@@ -1,0 +1,87 @@
+- list:
+  - listitem:
+    - link "Forum Ventures":
+      - /url: https://www.forumvc.com/
+      - img "Forum Ventures"
+  - link "Back to Forum Ventures’s Job Listings":
+    - /url: https://www.forumvc.com/careers
+    - img
+  - listitem
+- heading "Demand Generation Associate" [level=1]
+- heading "Location" [level=2]
+- paragraph: Toronto; New York
+- heading "Employment Type" [level=2]
+- paragraph: Full time
+- heading "Location Type" [level=2]
+- paragraph: Hybrid
+- heading "Department" [level=2]
+- paragraph: Portfolio Companies › Join a Forum company
+- heading "Compensation" [level=2]
+- list:
+  - listitem: CA$90K – CA$110K • Offers Equity • Offers Bonus
+- tablist:
+  - tab "Overview"
+  - tab "Application" [selected]
+- tabpanel "Application":
+  - img
+  - text: This job has application limits
+  - img
+  - paragraph: "Please note: to ensure that candidates select the most relevant opportunities for their skills, we have set up limits to the number of times candidates can apply. The following limits apply to all roles posted through Forum Ventures:"
+  - list:
+    - listitem:
+      - paragraph: Candidates may not apply more than 3 times for any job within 60 days
+    - listitem:
+      - paragraph: Candidates may not re-apply to the same role within 90 days if not presented with an offer.
+  - button "Choose File"
+  - img
+  - heading "Autofill from resume" [level=3]
+  - paragraph: Upload your resume here to autofill key application fields.
+  - button "Upload file"
+  - text: Name*
+  - textbox "Name*":
+    - /placeholder: Type here...
+    - text: Daniel Spurr
+  - text: Email*
+  - textbox "Email*":
+    - /placeholder: hello@example.com...
+    - text: danielspurr60@gmail.com
+  - text: Phone
+  - textbox "Phone":
+    - /placeholder: 1-415-555-1234...
+    - text: "4374321860"
+  - text: Location*
+  - combobox "Start typing...": Toronto, Ontario, Canada
+  - button:
+    - img
+  - text: LinkedIn / Personal Website *
+  - textbox "LinkedIn / Personal Website *":
+    - /placeholder: Type here...
+    - text: https://sciencedaniel.ca
+  - text: Resume*
+  - button "Resume*"
+  - paragraph:
+    - img
+    - text: Daniel_Spurr_resume.pdf
+  - button "Delete file":
+    - img
+  - button "Replace"
+  - paragraph: or drag and drop here
+  - button "Submit Application":
+    - text: Submit Application
+    - img
+  - paragraph:
+    - text: Forum Ventures may use Artificial Intelligence with this application.
+    - link "Learn more.":
+      - /url: /forum-ventures/automation-notice
+- contentinfo:
+  - link "Learn more about Ashby":
+    - /url: https://www.ashbyhq.com
+    - text: Powered by
+    - img "Ashby"
+  - paragraph:
+    - link "Privacy Policy":
+      - /url: https://www.ashbyhq.com/privacy
+    - link "Security":
+      - /url: https://www.ashbyhq.com/security
+    - link "Vulnerability Disclosure":
+      - /url: https://www.ashbyhq.com/disclosure

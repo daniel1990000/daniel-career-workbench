@@ -1,0 +1,90 @@
+- 'heading "Application: Implementation Analyst" [level=6]'
+- button "Exit to job board"
+- progressbar "Progress bar"
+- 'heading "Application: Implementation Analyst" [level=4]'
+- text: Résumé* Total 1 file selected
+- button "Daniel_Spurr_re...pdf"
+- text: remove
+- button "remove Daniel_Spurr_re...pdf"
+- status: File Daniel_Spurr_resume.pdf uploaded successfully
+- text: The résumé will be parsed to fill in the application details. First name*
+- textbox "First name": Daniel
+- text: Last name*
+- textbox "Last name": Spurr
+- text: Email*
+- textbox "Email": danielspurr60@gmail.com
+- text: Pronouns
+- combobox "Pronouns"
+- text: Add pronouns to your application so interviewers know how to refer to you when talking to or about you. Current company
+- textbox "Current company": DataAnnotation (freelance)
+- text: Phone number*
+- combobox "Search": +1 CA
+- textbox "Phone number": 437-432-1860
+- text: Location*
+- textbox "Location": Toronto, ON
+- text: LinkedIn Link
+- textbox "LinkedIn Link"
+- text: Website link
+- textbox "Website link": https://sciencedaniel.ca
+- text: Cover letter Total 1 file selected
+- button "Daniel_Spurr_co...pdf"
+- text: remove
+- button "remove Daniel_Spurr_co...pdf"
+- status: File Daniel_Spurr_cover_letter.pdf uploaded successfully
+- paragraph: Are you legally eligible to work in Canada with appropriate residency or work visa? *
+- combobox "Select": "Yes"
+- button "Add comment"
+- paragraph: What is your residency status in Canada? *
+- group:
+  - checkbox "Canadian Citizen":
+    - img
+    - paragraph: Canadian Citizen
+  - checkbox "Permanent Resident":
+    - img
+    - paragraph: Permanent Resident
+  - checkbox "Work Permit Holder" [checked]:
+    - img
+    - paragraph: Work Permit Holder
+  - checkbox "Student Visa Holder":
+    - img
+    - paragraph: Student Visa Holder
+  - checkbox "Visitor Visa Holder":
+    - img
+    - paragraph: Visitor Visa Holder
+  - checkbox "Other":
+    - img
+    - paragraph: Other
+- paragraph: For All Sales Roles - Are you licensed in your home province with E&O coverage in place? *
+- combobox "Select": N/A
+- button "Add comment"
+- paragraph: Please share your salary expectations for this role *
+- textbox: CAD 60,000 annual base, negotiable.
+- paragraph: Are you a referral of a company employee? If yes, please enter the name of your referrer below.
+- textbox
+- paragraph:
+  - text: Check
+  - strong: "Yes"
+  - text: or
+  - strong: "No"
+  - text: to indicate your agreement to receive text message updates from Sterling Capital Brokers Ltd. o/a Sterling Brokers regarding your job application. Frequency may vary. Message and data rates may apply. Reply HELP for assistance. Reply STOP to opt out of future messaging.
+- radiogroup:
+  - radio "Yes – I consent to receiving text messages":
+    - paragraph: Yes – I consent to receiving text messages
+  - radio "No – I do not consent to receiving text messages" [checked]:
+    - paragraph: No – I do not consent to receiving text messages
+- paragraph:
+  - paragraph:
+    - strong: "Our Employee Value Proposition:"
+  - paragraph: A community of collaborative high performers where wellbeing is prioritized, excellence is recognized, and growth is possible.
+  - text: By clicking "Apply" you agree to Rippling's
+  - link "Terms of Service":
+    - /url: https://app.rippling.com/legal/user
+  - text: and
+  - link "User Privacy Notice.":
+    - /url: https://app.rippling.com/legal/privacy
+    - text: User Privacy Notice
+    - link ".":
+      - /url: https://app.rippling.com/legal/privacy
+- paragraph
+- button "Apply"
+- alert: Apply - Implementation Analyst
