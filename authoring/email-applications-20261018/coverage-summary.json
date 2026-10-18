@@ -47,7 +47,7 @@
     "privacy_only": 50
   },
   "candidateEmailRouteCount": 742,
-  "importantLimit": "A negative result means no explicit email route was found in the retained body capture, not that none exists. Records without an exact captured full/substantial body are marked no source body; no live network checks were made. Accommodation/privacy/general contact addresses are separate and are not application routes. Source deadline/status may be historical; verify before any action.",
+  "importantLimit": "No claim that all 2,053 vacancy URLs were human-read or live-checked. The route classifier is a heuristic candidate finder, not a verified count. A negative result means no explicit email was found in retained capture, not that no route exists. Exact URL matching only.",
   "candidateFacts": {
     "workPermitExpiry": "February 2029 (month only)",
     "start": "immediate",
@@ -55,5 +55,10 @@
     "French": "not fluent",
     "fullDriversLicence": "not held",
     "excludedCandidateHistory": "retail/frontline/general-service work"
+  },
+  "automatedRouteClassifier": {
+    "status": "heuristic_unverified",
+    "candidateRows": 742,
+    "knownFalsePositives": "Examples include application process questions, non-application contact fields and encoded metadata. This is not an actionable route count."
   }
 }
