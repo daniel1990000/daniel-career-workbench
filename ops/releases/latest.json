@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "preparedAt": "2026-10-17T22:28:48.725839+00:00",
+  "preparedAt": "2026-10-18T00:08:29.595171+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 41,
-  "deployedSourceCommit": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+  "publishedVersion": 42,
+  "deployedSourceCommit": "6fff48690edf73f7eb1aa8205b385b8502392807",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
   "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
@@ -15,13 +15,13 @@
   "github": {
     "repository": "daniel1990000/daniel-career-workbench",
     "privateVerified": true,
-    "runtimeCommit": "a70bff3b094f5631a5b0f963930b287b0134bf08"
+    "runtimeCommit": "6fff48690edf73f7eb1aa8205b385b8502392807"
   },
-  "releaseReceipt": "ops/workflow-stages-20261017/RELEASE.json",
-  "deploymentReceipt": "ops/workflow-stages-20261017/DEPLOYMENT.json",
-  "ownerReadback": "ops/workflow-stages-20261017/OWNER-READBACK.json",
-  "validationReceipt": "ops/workflow-stages-20261017/VALIDATION.json",
-  "sourceSynchronization": "Exact tested source on both remotes before private v41 publication; receipt-only closeout preserves deployed runtime bytes.",
+  "releaseReceipt": "authoring/application-pilot-20261017/RELEASE.json",
+  "deploymentReceipt": "authoring/application-pilot-20261017/DEPLOYMENT.json",
+  "ownerReadback": "authoring/application-pilot-20261017/OWNER-READBACK.json",
+  "validationReceipt": "authoring/application-pilot-20261017/VALIDATION.json",
+  "sourceSynchronization": "Receipt-only follow-up may advance source HEAD; dist remains exactly deployed commit.",
   "scan": {
     "sources": 77,
     "postingOccurrences": 20804,
@@ -33,21 +33,20 @@
   },
   "improvements": {
     "file": "ops/improvements/WORKFLOW-IMPROVEMENTS.txt",
-    "entries": 22,
+    "entries": 23,
     "maintenance": "AGENTS.md and NEXT.md require updates during authorized work; no schedule.",
     "implementation": "Three-stage software implementation released; actual application/PDF and evidence-dependent gates remain held."
   },
   "previousRelease": {
-    "publishedVersion": 40,
-    "deployedSourceCommit": "b359c9ea75c5c03313f5ea01c313d29d530069b0",
-    "releaseReceipt": "ops/workflow-optimization-20261017/RELEASE.json"
+    "publishedVersion": 41,
+    "deployedSourceCommit": "a70bff3b094f5631a5b0f963930b287b0134bf08",
+    "releaseReceipt": "ops/workflow-stages-20261017/RELEASE.json"
   },
   "limitations": [
-    "Accepted new-PDF/full-effort pilot remains held; WCH public Candidate Info only, later questionnaire unverified.",
-    "Current basic Outlook use confirmed; advanced Office and remaining candidate facts stay unresolved.",
-    "64 Node tests and local synthetic Chromium QA do not certify actual user records, employer submissions, Safari or full accessibility.",
-    "Cold/warm local payload/CPU/transfer measurements are bounded; added controls increase daily-page payload versus v40.",
-    "Native normalized archive has 290816 bytes headroom; historical URLs preserved and exact package guards remain mandatory."
+    "Later employer questions, upload constraints and parser output remain unverified behind sign-in.",
+    "Office breadth, cross-functional/Canadian-media evidence, printed permit conditions, contact monitoring and exact role history remain unresolved.",
+    "Initial handover read unmeasured; active/provider costs unknown. No savings benchmark.",
+    "Native archive headroom126976 bytes; historical URLs/files preserved."
   ],
   "noApplicationsOrEmployerMessages": true,
   "discoveryUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/career-ops.html",
@@ -60,21 +59,23 @@
     "qualification": "Not established by triage counts."
   },
   "nativeArchive": {
-    "bytes": 268144640,
-    "files": 4906,
+    "archive_format": "tar",
+    "sediment_file_id": "file_0000000044dc81f9b6f22ebfaccd2e4e",
+    "content_hash": "sha256:1487f5ebeafd0a5acb366ce9054b01c553d42f397a2d729ced6f9db88040c371",
+    "size_bytes": 268308480,
+    "file_count": 4920,
     "limitBytes": 268435456,
-    "headroomBytes": 290816,
-    "contentHash": "sha256:9ad35902934b7c48a6a76b323dfd05861bfb0adf08cc599e9ef4740f7b0a8c5c"
+    "headroomBytes": 126976
   },
   "performanceReceipt": "ops/workflow-stages-20261017/PERFORMANCE.json",
   "preparation": {
-    "trackedIdentities": 1002,
-    "fullDailyRecords": 42,
-    "checkedRetainedAssessments": 4,
-    "newTrackedHeldUid": "f6a232c2ec20cfdc8eda",
-    "actualUserBrowserHistory": "unknown",
-    "operatingRecords": "Optional operations map in existing preparation store; private events excluded from preparation requests",
-    "realPilot": "held"
+    "uid": "1258009d35e4143b03f4",
+    "requisition": "R1131685",
+    "reviewedPDFs": 3,
+    "everyPageIndependentlyReviewed": true,
+    "applicationState": "held",
+    "actualUserBrowserHistory": "unknown"
   },
-  "guideUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-stages.txt"
+  "guideUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workflow-stages.txt",
+  "pilotUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/application-pilot-20261017.html"
 }

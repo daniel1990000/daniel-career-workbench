@@ -1,0 +1,22 @@
+Effort measurement
+
+Ledger start: 2026-10-17T23:33:48.768745+00:00
+Measured through: 2026-10-18T00:08:54.243029+00:00
+Measured elapsed: 35.1 minutes (2105.474 seconds).
+
+source-recovery: 124.4 seconds
+collection: 108.2 seconds
+source-review: 284.2 seconds
+drafting: 85.4 seconds
+factual and visual review: 125.2 seconds
+correction: 327.3 seconds
+checks and integration: 32.9 seconds
+saving and publication: 478.2 seconds
+publication retry: 514.9 seconds
+readback, saving and closeout: 24.2 seconds
+source receipt synchronization: 0.5 seconds
+
+Initial handover read preceded the ledger; elapsed and active time for that read are unknown.
+Wall intervals include tool waits, reviews, retries, corrections and overlapping work; they are not CPU-only active time. Reviewer intervals must not be added to wall time.
+Provider usage/cost and independently timed active effort are unavailable. This is not a complete-effort savings benchmark.
+This is a timestamped measurement through the stated checkpoint; subsequent final handoff overhead is outside that measurement.

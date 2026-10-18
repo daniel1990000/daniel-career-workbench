@@ -1,0 +1,24 @@
+{
+  "attempt2": {
+    "content": [
+      {
+        "type": "text",
+        "text": "SitesConnectorError: Sites archive exceeds the 256 MiB expanded archive limit. Package only the required build output or configured static assets. Remove unused files or reduce large media, then package and upload again."
+      }
+    ],
+    "structuredContent": {
+      "error": "SitesConnectorError: Sites archive exceeds the 256 MiB expanded archive limit. Package only the required build output or configured static assets. Remove unused files or reduce large media, then package and upload again.",
+      "error_code": "INVALID_ARGUMENT",
+      "error_data": {
+        "type": "invalid_archive",
+        "message": "Sites archive exceeds the 256 MiB expanded archive limit. Package only the required build output or configured static assets. Remove unused files or reduce large media, then package and upload again.",
+        "code": 400
+      }
+    },
+    "isError": true
+  },
+  "at": "2026-10-18T00:06:22.744Z",
+  "cause": "Official helper tar expanded to 268800000 bytes despite exact unchanged static blobs. Existing USTAR exact-commit packager produced266977280 bytes. Retry3 uses that guarded archive; no further output removed.",
+  "helperExpandedTarBytes": 268800000,
+  "guardExpandedTarBytes": 266977280
+}

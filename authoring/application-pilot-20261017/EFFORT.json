@@ -58,6 +58,95 @@
       "phase": "publication retry",
       "event": "start",
       "detail": "Keep every historical runtime URL and byte. Retain new complete ZIP under private source delivery/ and save it as the user-facing Library download; serve individual reviewed PDFs/editable source/receipts from existing owner-private Site. New ZIP had never been deployed, so no historical URL removed. No PDF changed."
+    },
+    {
+      "at": "2026-10-18T00:08:29.595171+00:00",
+      "phase": "readback, saving and closeout",
+      "event": "start",
+      "detail": "Private v42 succeeded from exact USTAR guarded archive. Native expanded268308480 bytes, headroom126976. Authenticated owner readback matched14 files. Both official-helper attempts and archive metadata cause retained. Source-only release receipts and user package remain to save."
+    },
+    {
+      "at": "2026-10-18T00:08:53.792386+00:00",
+      "phase": "source receipt synchronization",
+      "event": "start",
+      "detail": "Final24-entry reviewed package saved successfully. Publication and owner readback complete. Source-only release receipts are being synchronized; subsequent final handoff is bounded bookkeeping, not a savings benchmark."
+    }
+  ],
+  "measuredThrough": "2026-10-18T00:08:54.243029+00:00",
+  "measuredWallSeconds": 2105.474284,
+  "activeEffortSeconds": null,
+  "measurementLimits": [
+    "Initial handover read preceded the ledger; elapsed and active time for that read are unknown.",
+    "Wall intervals include tool waits, reviews, retries, corrections and overlapping work; they are not CPU-only active time. Reviewer intervals must not be added to wall time.",
+    "Provider usage/cost and independently timed active effort are unavailable. This is not a complete-effort savings benchmark.",
+    "This is a timestamped measurement through the stated checkpoint; subsequent final handoff overhead is outside that measurement."
+  ],
+  "phaseIntervals": [
+    {
+      "phase": "source-recovery",
+      "from": "2026-10-17T23:33:48.768745+00:00",
+      "to": "2026-10-17T23:35:53.167249+00:00",
+      "elapsedSeconds": 124.398504
+    },
+    {
+      "phase": "collection",
+      "from": "2026-10-17T23:35:53.167249+00:00",
+      "to": "2026-10-17T23:37:41.360037+00:00",
+      "elapsedSeconds": 108.192788
+    },
+    {
+      "phase": "source-review",
+      "from": "2026-10-17T23:37:41.360037+00:00",
+      "to": "2026-10-17T23:42:25.530443+00:00",
+      "elapsedSeconds": 284.170406
+    },
+    {
+      "phase": "drafting",
+      "from": "2026-10-17T23:42:25.530443+00:00",
+      "to": "2026-10-17T23:43:50.955718+00:00",
+      "elapsedSeconds": 85.425275
+    },
+    {
+      "phase": "factual and visual review",
+      "from": "2026-10-17T23:43:50.955718+00:00",
+      "to": "2026-10-17T23:45:56.202074+00:00",
+      "elapsedSeconds": 125.246356
+    },
+    {
+      "phase": "correction",
+      "from": "2026-10-17T23:45:56.202074+00:00",
+      "to": "2026-10-17T23:51:23.536791+00:00",
+      "elapsedSeconds": 327.334717
+    },
+    {
+      "phase": "checks and integration",
+      "from": "2026-10-17T23:51:23.536791+00:00",
+      "to": "2026-10-17T23:51:56.470027+00:00",
+      "elapsedSeconds": 32.933236
+    },
+    {
+      "phase": "saving and publication",
+      "from": "2026-10-17T23:51:56.470027+00:00",
+      "to": "2026-10-17T23:59:54.693865+00:00",
+      "elapsedSeconds": 478.223838
+    },
+    {
+      "phase": "publication retry",
+      "from": "2026-10-17T23:59:54.693865+00:00",
+      "to": "2026-10-18T00:08:29.595171+00:00",
+      "elapsedSeconds": 514.901306
+    },
+    {
+      "phase": "readback, saving and closeout",
+      "from": "2026-10-18T00:08:29.595171+00:00",
+      "to": "2026-10-18T00:08:53.792386+00:00",
+      "elapsedSeconds": 24.197215
+    },
+    {
+      "phase": "source receipt synchronization",
+      "from": "2026-10-18T00:08:53.792386+00:00",
+      "to": "2026-10-18T00:08:54.243029+00:00",
+      "elapsedSeconds": 0.450643
     }
   ]
 }
