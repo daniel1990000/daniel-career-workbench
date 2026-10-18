@@ -46,4 +46,10 @@ export, default permit/salary/availability values, no profile-save writes to the
 other stores, full backup/restore, reload and conflicting-profile rejection all
 pass. QA used isolated local storage; actual user browser history was not read.
 No new PDF, application, upload, employer contact or scheduled automation occurred.
-Private publication and exact deployed-file readback receipts follow here.
+Owner-private version47 is published from exact source
+7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad. Both source remotes carried
+that commit before deployment. Authenticated owner readback matched all102
+checked files, including the new settings/profile/queue assets and daily bank.
+Native archive 267857920bytes leaves 577536bytes headroom. Final receipt-only
+source follow-up changes no deployed dist bytes. No actual submission or browser
+connection is claimed by publication.

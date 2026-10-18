@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-18T03:17:28.050861+00:00",
+  "publishedAt": "2026-10-18T03:41:15.378814+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 46,
-  "deployedSourceCommit": "39fbf3f6202f6b643eabfa42028fadeb0ce0a726",
+  "publishedVersion": 47,
+  "deployedSourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "primaryJobsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/index.html?view=pending",
   "researchReviewsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/search-reviews.html",
@@ -15,35 +15,55 @@
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/to-apply-20261018/RELEASE.json",
+  "releaseReceipt": "ops/application-setup-20261018/RELEASE.json",
   "validation": {
-    "nodeTests": 74,
-    "localBrowserVisits": 24,
-    "csvRows": 1033,
-    "hostedReadbackFiles": 99,
+    "nodeTests": 76,
+    "localBrowserVisits": 12,
+    "hostedReadbackFiles": 102,
     "allHostedBytesMatch": true,
-    "receipt": "ops/to-apply-20261018/VALIDATION.json"
+    "receipt": "ops/application-setup-20261018/VALIDATION.json"
   },
   "nativeArchive": {
     "archive_format": "tar",
-    "sediment_file_id": "file_000000001fc081f59d29c37374dff2ae",
-    "content_hash": "sha256:3b4cf5b6ae2797530d70a0723689fa6791ecfbb1c8f9a1583460fc9118752da5",
-    "size_bytes": 267827200,
-    "file_count": 5007,
+    "sediment_file_id": "file_00000000131481f588aa9d23f17d8fda",
+    "content_hash": "sha256:c783df444f35120f4365c93d2cc04f17ef59ad5e5e1be5a7c3b466bd2902002f",
+    "size_bytes": 267857920,
+    "file_count": 5011,
     "limitBytes": 268435456,
-    "headroomBytes": 608256
+    "headroomBytes": 577536
   },
   "previousRelease": {
-    "publishedVersion": 45,
-    "deployedSourceCommit": "fa98a9c9e49223c676f9209d518d866653067058",
-    "releaseReceipt": "authoring/search_october18/more-jobs/RELEASE.json"
+    "publishedVersion": 46,
+    "deployedSourceCommit": "39fbf3f6202f6b643eabfa42028fadeb0ce0a726",
+    "releaseReceipt": "ops/to-apply-20261018/RELEASE.json"
   },
   "noApplicationsOrEmployerMessages": true,
   "actualUserBrowserHistory": "unknown; all live counts depend on browser records",
   "limitations": [
-    "Saved lead entries are not proven unique hiring seats or cleared applications.",
-    "Unmatched source leads remain read-only, with unknown previous submission history.",
-    "Receipt-only follow-up advances Git HEAD while dist stays byte-identical to deployed source."
+    "Actual signed-in browser tools are unavailable; TinyFish requires installation/connection and verification before submission.",
+    "Candidate facts remain user reported; exact permit day/printed conditions, future sponsorship and saved contact monitoring are unresolved.",
+    "All per-role qualification, form, document and prior-submission checks remain.",
+    "Setup exports are instruction files, not executable submissions.",
+    "Receipt-only follow-up advances Git HEAD while deployed dist stays byte-identical."
   ],
-  "automations": []
+  "automations": [],
+  "applicationSettingsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/application-settings.html",
+  "applicationSetup": {
+    "configured": true,
+    "browserProvider": "TinyFish",
+    "browserInstalledOrConnected": false,
+    "actualBrowserToolsAvailable": false,
+    "submissions": 0,
+    "profileSource": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+    "currentPermitType": "open",
+    "currentPermitExpiryMonth": "2029-02",
+    "exactExpiryDay": null,
+    "availability": "immediately",
+    "baseCADAbove": 50000,
+    "preferredBaseCAD": [
+      55000,
+      65000
+    ],
+    "preferredIsNotCap": true
+  }
 }

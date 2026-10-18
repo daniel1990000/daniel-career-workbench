@@ -1,0 +1,39 @@
+{
+  "deployment": {
+    "id": "appgdep_6ad43fcd63688191bea37c78c804f12f",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_678160369cfc8191a28670aacfafbbbd",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-18T03:41:15.378814+00:00"
+  },
+  "version": {
+    "id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_678160369cfc8191a28670aacfafbbbd",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "version_number": 47,
+    "source": {
+      "commit_sha": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000131481f588aa9d23f17d8fda",
+      "content_hash": "sha256:c783df444f35120f4365c93d2cc04f17ef59ad5e5e1be5a7c3b466bd2902002f",
+      "size_bytes": 267857920,
+      "file_count": 5011
+    },
+    "screenshot_url": null,
+    "deployment_id": "appgdep_6ad43fcd63688191bea37c78c804f12f"
+  },
+  "exactSourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
+  "privateAudience": "Existing owner-only audience preserved",
+  "nativeExpandedHeadroomBytes": 577536,
+  "localPackageReceipt": "PACKAGE.json",
+  "applicationSubmissionEngine": "Not enabled; TinyFish not installed/connected and no executable tools are available"
+}

@@ -1,5 +1,5 @@
 {
-  "status": "local setup checks passed; publication pending; browser submission connection unavailable",
+  "status": "setup published owner-private v47;102 deployed files match; browser integration still not connected",
   "nodeTests": 76,
   "nodeFailures": 0,
   "fullRepositorySuite": "passed including Python/preservation/derivation/quality/recovery",
@@ -36,5 +36,10 @@
     "Current contact monitoring, exact expiry day/other printed conditions/future-sponsorship answer remain unknown.",
     "Existing per-role eligibility, current form, reviewed documents and prior-submission checks remain."
   ],
-  "materialCorrection": "Exact prior preference-source SHA and earlier February2028 claim retained; new source supersedes that claim. All dependent current uses require reconciliation; historical bindings remain unchanged."
+  "materialCorrection": "Exact prior preference-source SHA and earlier February2028 claim retained; new source supersedes that claim. All dependent current uses require reconciliation; historical bindings remain unchanged.",
+  "publishedVersion": 47,
+  "sourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
+  "ownerReadbackExactFiles": 102,
+  "nativeArchiveBytes": 267857920,
+  "nativeArchiveHeadroomBytes": 577536
 }

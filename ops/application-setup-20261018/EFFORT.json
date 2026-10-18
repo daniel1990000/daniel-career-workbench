@@ -4,5 +4,8 @@
   "setupBeforeFirstClock": true,
   "activeSeconds": null,
   "cost": null,
-  "tokens": null
+  "tokens": null,
+  "completedAt": "2026-10-18T03:42:30.656084+00:00",
+  "completeSessionSeconds": null,
+  "notes": "Initial recovery preceded first clock.76 Node tests,12 local browser views, next10 export, four-store backup/restore/conflict rejection and102 exact deployed-file hashes passed. TinyFish not connected. No applications, messages, uploads or new PDFs."
 }
