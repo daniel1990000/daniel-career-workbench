@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+date: Sun, 18 Oct 2026 01:43:54 GMT
+server: envoy
+
+HTTP/2 200 
+server: envoy
+date: Sun, 18 Oct 2026 01:43:56 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding,Accept-Encoding
+cache-control: no-cache, max-age=0, s-maxage=2592000
+link: <https://lsrca.on.ca/index.php/wp-json/>; rel="https://api.w.org/", <https://lsrca.on.ca/index.php/wp-json/wp/v2/pages/3482>; rel="alternate"; title="JSON"; type="application/json", <https://lsrca.on.ca/?p=3482>; rel=shortlink
+expires: Sun, 18 Oct 2026 01:43:55 GMT
+age: 0
+x-cache: MISS
+accept-ranges: bytes
+x-envoy-upstream-service-time: 1663
+

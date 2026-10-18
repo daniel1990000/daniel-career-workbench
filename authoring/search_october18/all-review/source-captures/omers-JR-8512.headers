@@ -1,0 +1,29 @@
+HTTP/1.1 200 OK
+date: Sun, 18 Oct 2026 01:43:53 GMT
+server: envoy
+
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+content-length: 73306
+date: Sun, 18 Oct 2026 01:43:53 GMT
+x-frame-options: SAMEORIGIN
+vary: Accept-Encoding,Origin
+set-cookie: PLAY_SESSION=eyJhbGciOiJIUzI1NiJ9.eyJkYXRhIjp7IkpTRVNTSU9OSUQiOiJiYTcyZDY5NC1iZDVmLTQ2NDUtOTMwZS0yY2YyNjdlNzFlYzEiLCJjc3JmVG9rZW4iOiIwODMxYTBmZjgwNmQ0NTI4YmZkMzNmMmU0MDA4ZTIxZCJ9LCJuYmYiOjE3OTIyODc4MzMsImlhdCI6MTc5MjI4NzgzM30.FwsFtlhvq1F6rRs_3fsNwa9pmEZ-EifGIJ-x0py4Bco; Path=/; Secure; HTTPOnly
+set-cookie: PHPPPE_ACT=ba72d694-bd5f-4645-930e-2cf267e71ec1; Path=/; Secure
+set-cookie: VISITED_LANG=en; Max-Age=31536000; Expires=Mon, 18 Oct 2027 01:43:53 GMT; Path=/; Secure
+set-cookie: VISITED_COUNTRY=ca; Max-Age=31536000; Expires=Mon, 18 Oct 2027 01:43:53 GMT; Path=/; Secure
+cache-control: no-cache, no-store, must-revalidate
+access-control-allow-origin: https://careers.omers.com
+x-permitted-cross-domain-policies: master-only
+x-content-type-options: nosniff
+pragma: no-cache
+x-xss-protection: 1; mode=block
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+referrer-policy: strict-origin-when-cross-origin
+x-cache: Miss from cloudfront
+via: 1.1 a3fcfc1aa68473c1f8608ba55a0e426e.cloudfront.net (CloudFront)
+x-amz-cf-pop: PHX50-P1
+x-amz-cf-id: L63pW5ysRXkD-7eiwqPQbhfiDBU6tYuq4IT8s1D8yHBiNfajdPpwMA==
+x-envoy-upstream-service-time: 270
+server: envoy
+

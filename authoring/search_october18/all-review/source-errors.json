@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-10-18T01:39:08.837Z",
+  "records": [
+    {
+      "source": "Job Bank Canada",
+      "policyUrl": "https://www.jobbank.gc.ca/robots.txt",
+      "policyStatus": 503,
+      "policyFirstObservedAt": null,
+      "policyObservationNote": "HTTP 503 was observed during the initial robots-policy check; that response's exact timestamp was not retained in the capture manifest.",
+      "followupAttempts": [
+        {
+          "checkedAt": "2026-10-18T01:37:32.543Z",
+          "status": "fetch failed",
+          "error": "fetch failed"
+        },
+        {
+          "checkedAt": "2026-10-18T01:39:08.837Z",
+          "status": "fetch failed",
+          "error": "fetch failed"
+        }
+      ],
+      "postingPagesFetched": 0,
+      "action": "Posting detail requests were not made because robots policy could not be retrieved.",
+      "policyLastCheckedAt": "Sun, 18 Oct 2026 01:45:00 GMT",
+      "policyLastStatus": 503,
+      "policyReceiptPath": "authoring/search_october18/all-review/source-captures/jobbank-robots-attempt.json",
+      "policyBodySha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "policyBodyBytes": 91
+    }
+  ]
+}

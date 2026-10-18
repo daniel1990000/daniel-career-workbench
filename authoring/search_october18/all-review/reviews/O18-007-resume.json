@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-007-resume-review-20261018-v1",
+  "documentId": "O18-007-resume-20261018-v1",
+  "uid": "d1397f630959ac4d5296",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "ba96f5956b7d9d747db53e20da7621537d9d1fda5fff19b21d11353dd2f3008d",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-007.json sha256:e35b554b57a5e0be57f410d116779509b6c096f09ba2399d86d262a1988a72fd; authoring/search_october18/all-review/sources/O18-007-original.json sha256:389f8da9bb0e51a906dc216020d245216b7af00d8c719da304921b6af9409bb9",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact resume uses supported WordPress client work, independent publishing and paid source/data-quality review to address WildBrain's content-record and publishing duties without claiming direct DAM, media-library or YouTube CMS employment.",
+    "Employment dates, Outlier title and duties, undated client work, education, SPSS, Excel, PowerPoint and basic Outlook claims match the retained candidate evidence; Sahel Futures is labelled an independent, AI-assisted project.",
+    "No excluded service employment, anonymous reuse, Nature publication credit, invented client dates, advanced Office claim, DAM expertise, YouTube CMS expertise or people-management claim appears.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the page is readable, unclipped and internally consistent, with selectable text and working website/email/project annotations."
+  ],
+  "limits": [
+    "The receipt does not establish that the client and independent publishing work meets the advert's similar-operational-role requirement, or establish DAM, rights/title/localization metadata, access administration, channel/partner onboarding or platform-policy experience.",
+    "The possible historical employer/title alias remains unresolved; final form questions, exact browser submission history, monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

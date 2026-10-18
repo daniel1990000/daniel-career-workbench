@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "reviewId": "o18-three-role-final-eligibility-20261018-v1",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "reviewedAt": "2026-10-18T01:36:58Z",
+  "scope": {
+    "indices": [
+      433,
+      409,
+      674
+    ],
+    "purpose": "Bounded final eligibility and preparation check after the full 679-lead review; this does not repeat the broad hunt or establish an application outcome.",
+    "controls": [
+      "No account was created or accessed, no file was uploaded, no form was populated or submitted, and no employer was contacted.",
+      "All three roles remain HELD until the stated evidence, contact, form, permit, history and immigration-classification checks are resolved.",
+      "Client website work has no established duration and is not converted into an invented year of marketing, coordination or content-operations employment.",
+      "AI response evaluation and senior review are not described as people management, department ownership or formal project management.",
+      "Only confirmed Excel PivotTables/VLOOKUP, PowerPoint use and basic Outlook are available; no blanket Microsoft Office proficiency is established.",
+      "WordPress publishing and website maintenance are not relabelled as DAM, YouTube CMS, CRM, Jira, Confluence or another unconfirmed platform."
+    ]
+  },
+  "candidateEvidence": [
+    {
+      "path": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "path": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "path": "authoring/search_october18/content.json",
+      "sha256": "7ddf4de0d93f5ff78f534b3640cdc2f3db6951946103bc82d383ef74c0f9b3e1"
+    }
+  ],
+  "sharedCandidateFacts": {
+    "location": "Toronto, ON header requested; Daniel currently lives in Markham, Ontario.",
+    "workAuthorization": "British citizen in Canada under IEC Working Holiday arrangements; current work permit is confirmed only through February 2028, without an exact day or complete printed conditions.",
+    "futureSponsorship": "Unresolved. Current authorization does not answer whether sponsorship will be needed in the future.",
+    "availability": "Current preferences seek full-time employee career roles in Toronto/GTA or Canada-remote roles workable from Ontario. Exact start date, commute tolerance and hybrid-day availability are not confirmed.",
+    "contact": "The saved application contact is danielspurr60@gmail.com and (437) 432-1860. The monitored email choice and current phone/voicemail remain pending confirmation before any application.",
+    "immigration": "Actual-duty NOC/TEER and CEC eligibility have not been determined for any role; no vacancy guarantees CEC eligibility, invitation or permanent residence."
+  },
+  "roles": [
+    {
+      "index": 433,
+      "employer": "Leadership Connect",
+      "title": "Data Operations Analyst",
+      "identity": "https://jobs.lever.co/leadershipconnect/c2339b0d-646a-47aa-9df0-178f0cf55199",
+      "decision": "verify_first",
+      "heldPacketJustified": true,
+      "decisionReason": "There is strong transferable evidence for public-source research, data-quality review, analytical writing and specific Excel functions, but the central 1-2 years of data-analysis and project-management experience is not established as stated. A truthful packet can be prepared only as held and must not claim that duration or formal project-management experience.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=433",
+        "fullTextSha256": "4b69e90c8df3f3f9d8b2b7c18e5e3b66313cc1d333b0940bbc6a65b85b3df5da",
+        "capturePath": "work/all-review-o18/retrieval/lever/0433.json",
+        "rawResponseSha256": "39ef1c9bb67fa2b8d00486443f6b5fabc7c7d899f3491d5560c05a1f0044324e",
+        "capturedAt": "2026-10-18T01:26:28.681Z",
+        "status": "Complete public Lever advert and live public application form returned HTTP 200 during this review."
+      },
+      "employmentAndLocation": {
+        "commitment": "Full-time",
+        "workplace": "Remote",
+        "listedLocation": "Toronto (Remote)",
+        "salary": "CAD 50,000-60,000 per year",
+        "employeeEvidence": "The Lever record labels the commitment Full-time and lists employee benefits. Exact contract terms still require the final offer/form.",
+        "locationFit": "Daniel lives in Ontario and the employer's Canadian entity says it operates in Ontario and Quebec. Confirm that Markham residence and Ontario-based remote work satisfy the employer's current policy.",
+        "deadline": "No deadline was established from the retained advert or inspected public form."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "Bachelor's degree or equivalent experience with an interest in government or policy",
+          "sourceQuote": "Bachelor's degree or equivalent experience with an interest in government or policy.",
+          "status": "supported",
+          "candidateEvidence": "BA (Hons) Marketing Management, 2:1; MSc Climate Change: Environment, Science & Policy, Merit; governance dissertation and independent public-record research.",
+          "limit": "Use the formal degree names. Academic and independent policy research do not establish professional government employment."
+        },
+        {
+          "criterion": "1-2 years of data analysis and project management",
+          "sourceQuote": "1-2 years of experience in data analysis and project management",
+          "status": "unestablished_essential",
+          "candidateEvidence": "Academic SPSS survey analysis, NVivo dissertation coding, paid AI-output data-consistency review, concurrent assignment delivery, and undated client website projects provide transferable evidence.",
+          "limit": "The evidence does not establish 1-2 years in a data-analysis/project-management role. Concurrent AI assignments are not people or programme management; the undated client projects cannot be used to manufacture a duration."
+        },
+        {
+          "criterion": "Advanced open-source research and synthesis for non-technical stakeholders",
+          "sourceQuote": "Undertake advanced open-source research and in-depth analysis into key entities across U.S. federal, state, and local government",
+          "status": "partially_supported",
+          "candidateEvidence": "Sahel Futures uses public sources and explicit evidence limits; the dissertation compared stakeholder interviews with policy documents; Outlier involved source and citation checks and documented corrections.",
+          "limit": "No established research on U.S. federal, state or local organizational structures and no professional government-leadership database work. Do not substitute Westminster knowledge for U.S. government familiarity."
+        },
+        {
+          "criterion": "Data quality, pattern analysis and workflow improvement",
+          "sourceQuote": "Employ data analysis techniques to discern patterns, derive insights, and identify data quality discrepancies.",
+          "status": "partially_supported",
+          "candidateEvidence": "Outlier work checked factual accuracy, data consistency and citation support; SPSS work used cross-tabulations, charts and chi-square tests and made a documented data-quality decision.",
+          "limit": "This is academic analysis and AI-content review, not commercial data-operations ownership or database administration."
+        },
+        {
+          "criterion": "Microsoft Excel proficiency",
+          "sourceQuote": "Proficiency in Microsoft Excel",
+          "status": "partially_supported",
+          "candidateEvidence": "Daniel confirms confident use of PivotTables and VLOOKUP.",
+          "limit": "State those functions directly. Broader or advanced Excel proficiency has not been demonstrated."
+        },
+        {
+          "criterion": "Jira and Confluence",
+          "sourceQuote": "Practical experience with project management and documentation tools such as Jira and Confluence is a plus",
+          "status": "unsupported_bonus",
+          "candidateEvidence": "None retained.",
+          "limit": "Do not list Jira or Confluence."
+        }
+      ],
+      "applicationRoute": {
+        "url": "https://jobs.lever.co/leadershipconnect/c2339b0d-646a-47aa-9df0-178f0cf55199/apply",
+        "checkedAt": "2026-10-18T01:36:00Z",
+        "access": "Public HTTP 200 form; no account required to inspect and no data entered.",
+        "requiredFormat": [
+          "Resume/CV file",
+          "Full name, email, phone and current location",
+          "Desired compensation goals as a text response",
+          "Whether the applicant works and lives in Ontario",
+          "Current legal authorization to work in Canada",
+          "Whether sponsorship will be required now or in the future",
+          "Whether a visa is required to travel to the United States based on the applicant's passport"
+        ],
+        "observedOptionalFields": "Pronouns, current company, LinkedIn/Twitter/GitHub/portfolio/other website, future-opportunity consent and demographic surveys were optional. No cover-letter input was observed.",
+        "answerReadiness": {
+          "ontarioResidence": "Supported: Markham, Ontario, subject to using the applicant's exact truthful residence where requested.",
+          "currentCanadaAuthorization": "Supported while the IEC permit remains valid; exact permit conditions and day of expiry still need checking if requested.",
+          "futureSponsorship": "Unresolved and must be answered by Daniel after checking his circumstances; do not infer 'No' from current IEC authorization.",
+          "usTravelVisa": "Unresolved applicant-specific form answer. British citizenship alone is not used here to infer the answer or current travel authorization.",
+          "compensation": "Unresolved preference. The retained employer range is CAD 50,000-60,000."
+        }
+      },
+      "remainingGaps": [
+        "Establish whether Daniel has a truthful dated combination amounting to 1-2 years of both data-analysis and project-management experience; current evidence does not.",
+        "Confirm any U.S. government structure research, if it exists; none is retained.",
+        "Confirm future-sponsorship, U.S.-travel-visa and compensation answers directly with Daniel.",
+        "Check exact employment terms, actual duties for NOC/TEER/CEC, prior-submission history, monitored contact details and live vacancy/form immediately before any submission."
+      ]
+    },
+    {
+      "index": 409,
+      "employer": "Isaac Operations",
+      "title": "Sales & Marketing Coordinator",
+      "identity": "https://jobs.ashbyhq.com/IsaacOperations/7fc01643-342c-40fc-8cdc-a39389b35356",
+      "decision": "verify_first",
+      "heldPacketJustified": true,
+      "decisionReason": "The Marketing Management BA and real client website/campaign work align well with an entry-level marketing coordinator route, and internships count. The retained record has no dates for that client work and therefore does not establish the required one year. A held packet is reasonable if it describes the work without inventing duration or platform experience.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=409",
+        "fullTextSha256": "1d2d6a01f2cabec01af2e9f221753ab406209a8750b7ddda13db25198f0181a8",
+        "rawProviderPath": "authoring/career-ops/runs/2026-10-18T00-43-29-548Z/bd98d16fc4ce8af6.json",
+        "rawProviderSha256": "c007451f5d75fc2056270560d1504a00f728e2c98c484a3538f1af1a1a262df3",
+        "capturedAt": "2026-10-18T00:56:46.054Z",
+        "status": "Complete saved Ashby provider record; the public application page and read-only public GraphQL form definition were available during this review."
+      },
+      "employmentAndLocation": {
+        "commitment": "Full-time",
+        "workplace": "Hybrid; the provider also marks the posting remote-enabled",
+        "listedLocation": "Isaac Operations, 219 Dufferin St, Toronto, Ontario M6K 3J1",
+        "salary": "CAD 65,000-68,000 total compensation; the live posting says the range includes base salary and profit share",
+        "employeeEvidence": "The provider labels the role FullTime, the advert calls it an existing vacancy and lists vacation and benefits. Exact base/profit-share split and contract terms require confirmation.",
+        "locationFit": "Toronto/GTA matches the requested geography. Exact required office days, commute feasibility and start date are not stated.",
+        "deadline": "The live Ashby record returned no application deadline."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "One year in marketing, sales support or coordination; internships count",
+          "sourceQuote": "1 year of experience in a marketing, sales support, or coordination role (internships count)",
+          "status": "unestablished_essential",
+          "candidateEvidence": "Daniel built WordPress websites for two businesses from client brief through content revisions and launch and managed PPC/CPA campaigns alongside that work.",
+          "limit": "The retained client-work record has no dates or verified duration. The BA and independent projects cannot be converted into one year of employment experience."
+        },
+        {
+          "criterion": "Relevant bachelor's degree",
+          "sourceQuote": "Bachelor's degree in Marketing, Business, Communications, or related field",
+          "status": "supported",
+          "candidateEvidence": "BA (Hons) Marketing Management, 2:1, University of Greenwich, 2023.",
+          "limit": "Use the exact degree and grade."
+        },
+        {
+          "criterion": "CRM administration, especially Microsoft Dynamics",
+          "sourceQuote": "Experience with CRM platforms (Microsoft Dynamics preferred) is an asset",
+          "status": "unsupported_bonus",
+          "candidateEvidence": "None retained.",
+          "limit": "Do not claim CRM or Dynamics experience."
+        },
+        {
+          "criterion": "Social media and content scheduling familiarity",
+          "sourceQuote": "Familiarity with social media platforms and content scheduling tools",
+          "status": "unestablished",
+          "candidateEvidence": "Website content revisions and Sahel Futures publishing are supported.",
+          "limit": "No retained evidence establishes social-calendar ownership, community management or a scheduling platform."
+        },
+        {
+          "criterion": "Microsoft Office, especially Excel",
+          "sourceQuote": "Proficiency in Microsoft Office (especially Excel)",
+          "status": "partially_supported",
+          "candidateEvidence": "Confirmed Excel PivotTables/VLOOKUP, extensive PowerPoint use and basic Outlook.",
+          "limit": "Do not claim blanket Office proficiency, advanced Excel or a Word level not established by the record."
+        },
+        {
+          "criterion": "Marketing operations breadth",
+          "sourceQuote": "Own day-to-day administration of the CRM platform (Dynamics), including data entry, hygiene, and user support",
+          "status": "substantial_unproven_duty_gap",
+          "candidateEvidence": "Client briefs, web content, PPC/CPA campaign work, AI-assisted project iteration and research/writing provide relevant transferable evidence.",
+          "limit": "No established Dynamics/CRM support, social scheduling, community management, Canva, agency-direction authority, event/sponsorship logistics, department reporting, budget tracking, invoice processing or departmental AI-tool maintenance."
+        }
+      ],
+      "applicationRoute": {
+        "url": "https://jobs.ashbyhq.com/IsaacOperations/7fc01643-342c-40fc-8cdc-a39389b35356/application",
+        "checkedAt": "2026-10-18T01:36:00Z",
+        "access": "Public HTTP 200 page and read-only public application-form query; no account, upload, field change or submission.",
+        "requiredFormat": [
+          "Name",
+          "Email",
+          "Resume file"
+        ],
+        "observedOptionalFields": "A separate optional diversity survey was present. No cover-letter field, work-authorization question or role-specific written question appeared in the live application form definition.",
+        "answerReadiness": {
+          "email": "Saved address is danielspurr60@gmail.com, but Daniel must confirm it is the intended monitored inbox before submission.",
+          "resume": "A role-specific resume can be truthful only if the one-year requirement remains explicit as unestablished and no CRM/Office breadth is invented."
+        }
+      },
+      "remainingGaps": [
+        "Obtain dates and scope for the two business website/PPC projects and determine whether they truthfully meet the one-year requirement; do not infer a year from the number of projects.",
+        "Confirm any actual CRM, Dynamics, social scheduling, Canva, marketing budget/invoice, event or external-agency work before mentioning it.",
+        "Confirm hybrid schedule, commute/start availability, compensation structure, monitored contact details, actual-duty NOC/TEER/CEC, prior-submission history and live form before any submission."
+      ]
+    },
+    {
+      "index": 674,
+      "employer": "WildBrain",
+      "title": "Digital Asset Coordinator",
+      "identity": "smartrecruiters:wildbrain:3743990014546296",
+      "decision": "consider_held",
+      "heldPacketJustified": true,
+      "decisionReason": "This is the strongest of the three on the stated threshold because the advert specifies no fixed number of years and explicitly accepts a similar operational role and transferable experience. Daniel has real WordPress publishing/content-maintenance work and paid data-quality review, but no formal DAM, media-library, metadata or YouTube CMS experience. The employer must decide whether the website/publishing work is sufficiently similar.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=674",
+        "fullTextSha256": "dfbe897eb657993c5685525d4bb5cadc154f8bb39c472f5ae3ae9dbf6bd66000",
+        "capturePath": "work/all-review-o18/retrieval/smartrecruiters/0674.json",
+        "rawResponseSha256": "31dcb7a2ef08c6853acce84c6692a8ad3c611a27a04e805af01b76320bb9b913",
+        "capturedAt": "2026-10-18T01:27:14.346Z",
+        "status": "The public SmartRecruiters API returned HTTP 200, active=true and visibility=PUBLIC. Direct application-page inspection was blocked by the provider's JavaScript/anti-bot challenge."
+      },
+      "employmentAndLocation": {
+        "commitment": "Permanent, full-time",
+        "workplace": "Hybrid",
+        "listedLocation": "Toronto, ON, Canada",
+        "salary": "CAD 45,000-52,000 per year",
+        "employeeEvidence": "The provider labels the vacancy permanent and full-time and the advert lists employee benefits.",
+        "locationFit": "Toronto matches the requested geography. Exact office address, required hybrid days, commute feasibility and start date are not stated.",
+        "deadline": "No deadline was established from the retained public API record."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "Content operations, digital publishing, media-library, DAM or similar operational experience",
+          "sourceQuote": "Experience in content operations, digital publishing operations, media library services, digital asset management, or a similar operational role",
+          "status": "plausible_transferable_not_direct",
+          "candidateEvidence": "Daniel built and maintains WordPress sites, handled client content revisions through launch, and publishes the Sahel Futures independent research project. Outlier supplied paid accuracy, data-consistency and documentation-quality review.",
+          "limit": "No formal content-operations, broadcaster, media-library or DAM role is established. Client-work dates are missing, and Sahel Futures is an independent project rather than salaried employment."
+        },
+        {
+          "criterion": "Accurate metadata and records across systems",
+          "sourceQuote": "Maintain a high standard of data accuracy, consistency, and completeness across records in all systems",
+          "status": "partially_supported",
+          "candidateEvidence": "Outlier work checked data consistency, factual accuracy, citation support and documentation quality across assignments; WordPress work involved content revisions and site maintenance.",
+          "limit": "AI-content review and website content are transferable, not evidence of title/localization metadata, rights records or DAM administration."
+        },
+        {
+          "criterion": "Task prioritization, deadlines and adapting across systems",
+          "sourceQuote": "Ability to manage multiple tasks, prioritize work, and meet deadlines in a fast-paced environment",
+          "status": "supported_with_scope_limit",
+          "candidateEvidence": "Outlier involved concurrent assignments with different specifications and deadlines; client websites involved requirements and changes.",
+          "limit": "Describe Daniel's own assignments and client communication. Do not imply staff management, departmental workflow ownership or enterprise rollouts."
+        },
+        {
+          "criterion": "CMS/metadata-system familiarity",
+          "sourceQuote": "Familiarity with content management, title management, or metadata-driven systems is a plus",
+          "status": "partially_supported_bonus",
+          "candidateEvidence": "Actual WordPress site building, publishing and maintenance.",
+          "limit": "Name WordPress and the tasks performed. Do not claim formal proficiency in DAM, title management, rights systems or metadata platforms."
+        },
+        {
+          "criterion": "YouTube CMS back-end experience",
+          "sourceQuote": "Back-end experience working in YouTube CMS is a bonus",
+          "status": "unsupported_bonus",
+          "candidateEvidence": "None retained.",
+          "limit": "Do not claim YouTube CMS, channel setup, platform permissions or policy administration."
+        },
+        {
+          "criterion": "Access administration, partner/channel onboarding and workflow testing",
+          "sourceQuote": "Administer user onboarding, offboarding, and access management across supported systems",
+          "status": "unestablished_duty_gap",
+          "candidateEvidence": "No retained direct evidence.",
+          "limit": "Do not infer access administration or partner onboarding from building websites or reviewing AI content."
+        }
+      ],
+      "applicationRoute": {
+        "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator?oga=true",
+        "checkedAt": "2026-10-18T01:36:00Z",
+        "access": "The official public posting API remained active, but the direct SmartRecruiters application route returned a JavaScript/anti-bot challenge to the read-only client. No form fields or questions were inspected.",
+        "requiredFormat": [],
+        "observedOptionalFields": "Unknown because the form was inaccessible.",
+        "answerReadiness": {
+          "form": "Unresolved. Inspect the live form in an ordinary browser before finalizing documents or answering any authorization, availability, salary, disclosure or assessment question.",
+          "assessment": "The advert says a role-specific assessment may be used; its format and content are unknown."
+        }
+      },
+      "remainingGaps": [
+        "Employer interpretation is needed on whether WordPress/client publishing and independent publishing count as a similar operational role; do not present them as direct DAM employment.",
+        "No retained DAM, media-library, rights/title/localization metadata, YouTube CMS, access-management, partner/channel onboarding or content-platform policy experience.",
+        "Inspect the accessible live form and any assessment, then confirm hybrid days, commute/start availability, monitored contact details, actual-duty NOC/TEER/CEC, prior-submission history and current vacancy immediately before any submission."
+      ]
+    }
+  ],
+  "overallFinding": "WildBrain is the closest supported match because it names no fixed duration and accepts similar operational experience, but it remains a held transferable-fit application. Leadership Connect and Isaac Operations both contain central experience-duration requirements that are not established by the retained evidence. Truthful held packets may be drafted for all three only if those limits remain visible; document preparation does not clear eligibility or authorize submission."
+}

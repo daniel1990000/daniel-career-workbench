@@ -1,0 +1,33 @@
+{
+  "status": "passed before publication",
+  "reviewCount": 679,
+  "fullAdvertReviews": 627,
+  "sourceLimitedReviews": 52,
+  "unreviewed": 0,
+  "uniqueIdentityCount": 679,
+  "pdfPairsCurrent": 10,
+  "newPdfFilesIndependentlyPassed": 8,
+  "nodeTests": 70,
+  "nodeFailures": 0,
+  "fullRepositorySuite": "passed, including Python, preservation, recovery/quality and source-derivation checks",
+  "browserViews": 15,
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "filterChecks": 8,
+  "csvRows": 679,
+  "actualZipExactFiles": 80,
+  "preparationRoundTripChecks": 12,
+  "candidateEvidenceAndSourceQuotes": "exact source-bound compilation passed",
+  "newApplications": 0,
+  "limits": [
+    "52 complete requirement sets unresolved due source access/completeness.",
+    "Source URLs include confirmed aliases and possible reposts.",
+    "Isolated browser QA does not read real application history.",
+    "A first test run caught stale generated review data; review:refresh then full suite passed.",
+    "A premature UI run before packet integration failed; final integrated browser run passed.",
+    "Browser ZIP was re-downloaded into an empty task directory to avoid trusting a historical file."
+  ]
+}

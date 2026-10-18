@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "id": "O18-007",
+      "command": "packet",
+      "status": "passed"
+    },
+    {
+      "id": "O18-007",
+      "command": "result",
+      "status": "passed"
+    },
+    {
+      "id": "O18-007",
+      "command": "validate",
+      "status": "passed"
+    },
+    {
+      "id": "O18-008",
+      "command": "packet",
+      "status": "passed"
+    },
+    {
+      "id": "O18-008",
+      "command": "result",
+      "status": "passed"
+    },
+    {
+      "id": "O18-008",
+      "command": "validate",
+      "status": "passed"
+    },
+    {
+      "id": "O18-009",
+      "command": "packet",
+      "status": "passed"
+    },
+    {
+      "id": "O18-009",
+      "command": "result",
+      "status": "passed"
+    },
+    {
+      "id": "O18-009",
+      "command": "validate",
+      "status": "passed"
+    },
+    {
+      "id": "O18-010",
+      "command": "packet",
+      "status": "passed"
+    },
+    {
+      "id": "O18-010",
+      "command": "result",
+      "status": "passed"
+    },
+    {
+      "id": "O18-010",
+      "command": "validate",
+      "status": "passed"
+    }
+  ],
+  "scope": "Source-only CLI; no real browser history or application form acceptance."
+}

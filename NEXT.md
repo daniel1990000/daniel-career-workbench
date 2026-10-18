@@ -1,3 +1,5 @@
+Latest follow-up: all679 saved lead URL reviews are retained in authoring/search_october18/all-review/REPORT.txt and reviews.json. Read its release/validation receipts before resuming. Source-limited reviews remain held; ten current prepared pairs do not imply submissions.
+
 18 October current result: owner-private version 43 is live. See authoring/search_october18/REPORT.txt, VALIDATION.json and RELEASE.json. Ranking and the wider saved hunt are in /ranked-jobs.html. Six independently reviewed pairs remain held before any application decision. Do not repeat the completed broad search without a new request.
 
 Current real preparation pilot: Dentsu Planning R1131685 has independently reviewed exact resume/letter/combined PDFs. Application remains held. Read authoring/application-pilot-20261017/REPORT.txt and reviews/REPORT.txt. WCH remains held; no submission or employer action. Earlier next-chat and v41-only status below is historical.

@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-009-cover-letter-review-20261018-v1",
+  "documentId": "O18-009-cover-letter-20261018-v1",
+  "uid": "2d3a6f4ba905bec5e0fb",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "5af554d704820de97be283e709772f389a66a527b6075c171b5068485b750c74",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-009.json sha256:8a872ea82004d22f7bc1f32121396250eb821b1210740783227105d7635ec012; authoring/search_october18/all-review/sources/O18-009-original.json sha256:5bebc798906d6cd99b36b44824dd7a69fe02ac4a2d71f7fb0d2b335412800644",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact letter correctly names Sales & Marketing Coordinator and Isaac Operations; its BA, two client websites, briefs, content revisions, launch, PPC/CPA, AI-assisted projects, Outlier, DataAnnotation, Excel and PowerPoint claims are supported.",
+    "The letter invents no dates for the client work, makes no one-year-experience claim and says Daniel would learn the employer's CRM/reporting processes instead of claiming formal proficiency.",
+    "The professional body is 122 words by the retained review count and contains no excluded employment, anonymous reuse, Nature publication credit, agency claim or unsupported technical expertise.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the complete header, role, employer and body are visible, readable and unclipped, with working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not clear the advert's one-year marketing, sales-support or coordination gate because dates and scope for the two client projects remain absent.",
+    "Social/content scheduling, CRM/Dynamics, marketing budget and invoice processing, Canva, event support and external-agency work remain unestablished; final form answers, monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

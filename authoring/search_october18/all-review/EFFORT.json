@@ -1,0 +1,18 @@
+{
+  "ledgerStartedAt": "2026-10-18T01:21:06.651671+00:00",
+  "scope": "All 679 saved lead URLs, full advert retrieval and individual evidence review; preliminary setup reads occurred before this ledger.",
+  "activeSeconds": null,
+  "providerCost": null,
+  "events": [
+    {
+      "at": "2026-10-18T01:46:00Z",
+      "event": "Final expanded review delivered; all679 decisions reconciled against source text."
+    },
+    {
+      "at": "2026-10-18T01:55:14.486046+00:00",
+      "event": "All679 source-bound reviews compiled; eight new PDFs independently passed; full tests,15 viewport/page checks,8 filter checks, actual679-row CSV and80-file ZIP checks passed. Publication/readback next."
+    }
+  ],
+  "completeSessionSeconds": null,
+  "usageTokens": null
+}

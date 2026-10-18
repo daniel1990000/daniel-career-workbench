@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-008-cover-letter-review-20261018-v1",
+  "documentId": "O18-008-cover-letter-20261018-v1",
+  "uid": "9e2a2c3d74b1fb9d5ddd",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "d97bd2c8a239cd324cee4ec2d0e05ac9fc7ac643b156251a8487ee2daa63aabf",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-008.json sha256:e20cd4adf17f99edf83dbb5fda0305067ebed3d3a6300bcfc1fded9256b05bd9; authoring/search_october18/all-review/sources/O18-008-original.json sha256:93551a1b9baca1b9ee2078673fbf9be970fffbf939f453e0bb9cb314ca77330c",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact letter correctly names Data Operations Analyst and Leadership Connect; all three body paragraphs accurately describe paid AI review, the St Helena dissertation, NVivo, SPSS and the two confirmed Excel functions.",
+    "The letter does not claim the unestablished one-to-two years of data-analysis/project-management experience, U.S. government expertise, Jira/Confluence experience, or people management.",
+    "The professional body is 118 words by the retained review count and contains no excluded employment, anonymous reuse, Nature publication credit or unsupported technical claim.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the complete header, role, employer and body are visible, aligned, readable and unclipped, with working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not clear the advert's one-to-two-year data-analysis/project-management gate, advanced professional open-source-research standard, U.S. government familiarity or blanket Excel-proficiency requirement.",
+    "Required compensation, Ontario residence, work-authorization, sponsorship and U.S.-travel-visa form answers remain unanswered; monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC also remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

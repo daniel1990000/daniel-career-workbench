@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "reviewId": "o18-extra-three-role-gate-check-20261018-v1",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "reviewedAt": "2026-10-18T01:44:55Z",
+  "scope": {
+    "indices": [
+      419,
+      447,
+      521
+    ],
+    "purpose": "Bounded independent gate check for three additional plausible rows from the completed expanded-lead review.",
+    "controls": [
+      "No account, upload, form entry, email, employer contact or submission occurred.",
+      "Any preparation remains HELD until the role-specific gaps, current route, contact details, permit terms, prior history and actual-duty NOC/TEER/CEC assessment are resolved.",
+      "Only confirmed Excel PivotTables/VLOOKUP, PowerPoint and basic Outlook are available. Word, Teams, Adobe Acrobat, Zoom, Asana and general Microsoft Office proficiency are not inferred.",
+      "AI review across concurrent assignments is not people management, recruitment coordination, formal project management or stakeholder-relationship ownership.",
+      "Excluded retail, hospitality and general-service history is not reused anonymously as customer-service or outreach evidence."
+    ],
+    "adjacentCorrection": "Index 296, PMCF Junior Coordinator, Mass Marketing, is temporary full-time for eight months and must not be rejected merely because it is temporary. Its central requirement is at least one year of hands-on marketing, communications or related experience; the retained undated freelance work does not establish that year, so its correct current gate is Verify first. It is outside this three-role evidence review."
+  },
+  "candidateEvidence": [
+    {
+      "path": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "path": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "path": "authoring/search_october18/content.json",
+      "sha256": "7ddf4de0d93f5ff78f534b3640cdc2f3db6951946103bc82d383ef74c0f9b3e1"
+    }
+  ],
+  "sharedCandidateFacts": {
+    "location": "Toronto, ON is the requested application header; Daniel lives in Markham, Ontario.",
+    "workAuthorization": "Daniel is a British citizen in Canada under IEC Working Holiday arrangements. Only a February 2028 permit-expiry month is confirmed; the exact day and complete printed conditions are unknown.",
+    "futureSponsorship": "Unresolved. Present authorization cannot be converted into a claim that sponsorship will never be needed.",
+    "transport": "No full driving licence is established. Commute tolerance, access to a vehicle and a feasible plan for frequent mobile GTA visits are unresolved.",
+    "availability": "Daniel previously confirmed days, evenings and weekends in the wider search, but unrestricted availability was not established. Reconfirm each role's office, event and travel schedule.",
+    "contact": "The saved application contact is danielspurr60@gmail.com and (437) 432-1860. The monitored inbox and current phone/voicemail remain pending confirmation before use.",
+    "immigration": "No actual-duty NOC/TEER or CEC assessment has been completed for these roles, and no vacancy establishes eligibility, an invitation or permanent residence."
+  },
+  "roles": [
+    {
+      "index": 419,
+      "employer": "Ketchum Canada Inc. - KCI Philanthropy",
+      "title": "Project Coordinator, Search + Talent",
+      "identity": "https://www.charityvillage.com/job/project-coordinator-search-talent-340953",
+      "decision": "consider_held",
+      "heldPacketJustified": true,
+      "decisionReason": "The advert explicitly describes an entry-level permanent role and sets no fixed experience duration. Daniel has credible transferable evidence for research, written-quality review, concurrent deadlines, client briefs and document preparation. The software/database breadth, recruitment administration, logistics and customer-service orientation remain substantial gaps, so a packet must stay held and state only the specific tools and tasks supported.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=419",
+        "fullTextSha256": "19a12c775e90a20bff086230f656b8b9bcabd6436c0d3e4027c50d054dac51f7",
+        "capturePath": "work/all-review-o18/retrieval/charityvillage/0419.json",
+        "rawResponseSha256": "6dd66d22c26b5ce4dfda61a6c199fb03a670bff9647a11cc844ba4362aabc346",
+        "capturedAt": "2026-10-18T01:32:31.294083+00:00",
+        "status": "Complete public CharityVillage advert returned HTTP 200 during capture and again during this review."
+      },
+      "employmentAndLocation": {
+        "commitment": "Full-time, permanent",
+        "workplace": "Flexible remote/hybrid; primarily a private home office with occasional Toronto head-office attendance",
+        "listedLocation": "Greater Toronto Area; head office at 214 King Street West, Suite 402, Toronto",
+        "salary": "CAD 48,000-53,000 per year plus vacation and benefits",
+        "employeeEvidence": "The advert explicitly calls the role full-time and permanent and describes employee benefits and an Employee Ownership Trust.",
+        "locationFit": "Markham is within the GTA. Daniel must confirm a private home-office setup and ability to attend occasional Toronto meetings/interviews.",
+        "deadline": "No fixed employer deadline is stated; candidates are reviewed on an ongoing basis and early submission is requested. The CharityVillage record carries a November 2, 2026 expiration, which is platform metadata rather than an employer deadline."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "Entry-level administration with multiple concurrent recruitment projects",
+          "sourceQuote": "This is an exciting opportunity for a candidate pursuing an entry level role with an interest in gaining exposure to the Canadian non-profit sector.",
+          "status": "plausible_transferable",
+          "candidateEvidence": "Outlier involved concurrent assignments with different specifications and deadlines, documented corrections to project leads and detailed source/quality checks. Client website projects involved briefs, content revisions, launches and direct client communication.",
+          "limit": "These facts do not establish recruitment administration, consultant support, candidate coordination or formal project-management authority."
+        },
+        {
+          "criterion": "Proofreading, grammar, spelling and client materials",
+          "sourceQuote": "Extremely detail-oriented with excellent proof-reading, grammar, and spelling skills",
+          "status": "supported_with_scope_limit",
+          "candidateEvidence": "Current DataAnnotation work covers AI response evaluation and text revision; Outlier covered factual, data and citation review with documented corrections; Sahel Futures and client websites provide real writing/editing and publishing work.",
+          "limit": "Do not turn AI/content review into professional recruitment-document production or claim unaided authorship of AI-assisted project text."
+        },
+        {
+          "criterion": "Internet research and position-brief support",
+          "sourceQuote": "Undertake internet-based research to help prepare the position briefs, and drop content and graphic images in the position briefs",
+          "status": "partially_supported",
+          "candidateEvidence": "Public-source research through Sahel Futures, dissertation policy-document research, Outlier source verification and extensive PowerPoint use are supported.",
+          "limit": "No retained evidence of executive-search briefs, candidate research, graphic-layout ownership or recruitment marketing collateral."
+        },
+        {
+          "criterion": "Software and database breadth",
+          "sourceQuote": "Strong computer software skills and some familiarity with data management and databases, including knowledge of Windows, Microsoft (Outlook, Word, Excel, Teams), Adobe Acrobat, Zoom, and Website software",
+          "status": "material_unestablished_breadth",
+          "candidateEvidence": "Confirmed Excel PivotTables/VLOOKUP, PowerPoint, basic Outlook and actual WordPress website building/maintenance.",
+          "limit": "No supported level for Word, Teams, Adobe Acrobat, Zoom, Windows administration, recruitment databases or ongoing database management. Do not claim blanket Office or database proficiency."
+        },
+        {
+          "criterion": "Search database accuracy, documentation and training",
+          "sourceQuote": "Maintain search database training documentation and ensure accuracy and consistency of data entry among users; train as necessary; and ongoing database management as required",
+          "status": "unsupported_core_duty",
+          "candidateEvidence": "Paid AI review supports individual accuracy checking and documentation quality.",
+          "limit": "No database ownership, user training, access management or multi-user data-entry governance is established."
+        },
+        {
+          "criterion": "Client, candidate, travel, expense and meeting logistics",
+          "sourceQuote": "Organize travel and logistics for consultant(s) and/or out of town candidates",
+          "status": "unsupported_core_duty",
+          "candidateEvidence": "Client website communication and requirements changes support limited direct-client interaction.",
+          "limit": "No recruitment scheduling, travel/catering, candidate communication, expense-reporting or reimbursement administration is retained. Excluded service work cannot be used to fill the customer-service gap."
+        },
+        {
+          "criterion": "French and English",
+          "sourceQuote": "Ability to work in French and English (oral and written) would be an asset",
+          "status": "unsupported_bonus",
+          "candidateEvidence": "English is established; only beginner French is retained.",
+          "limit": "Do not claim working French. The advert states French is an asset rather than a requirement."
+        }
+      ],
+      "applicationRoute": {
+        "method": "Email",
+        "destination": "ProjectCoordinator@kcitalent.com",
+        "requiredFormat": [
+          "Resume",
+          "Letter of interest"
+        ],
+        "observedQuestions": [],
+        "status": "The public advert instructs applicants to email Julie Donovan, Manager, Search + Talent Operations. No account or web form is specified.",
+        "control": "Files may be prepared, but sending the email is not authorized. Confirm the recipient, vacancy status, subject/body, monitored sender address and attachments immediately before any authorized send."
+      },
+      "remainingGaps": [
+        "Confirm any genuine Word, Teams, Acrobat, Zoom or database use before listing it; current evidence supports only the named Excel functions, PowerPoint, basic Outlook and WordPress tasks.",
+        "No direct recruitment database, candidate-file, travel/meeting logistics, expense-report or user-training experience is established.",
+        "Confirm private home-office suitability, occasional Toronto attendance, monitored contact details, prior-submission history, live vacancy and actual-duty NOC/TEER/CEC before submission."
+      ]
+    },
+    {
+      "index": 447,
+      "employer": "Médecins Sans Frontières / Doctors Without Borders Canada",
+      "title": "English Editorial Coordinator",
+      "identity": "https://www.charityvillage.com/job/english-editorial-coordinator-333387",
+      "decision": "archive_closed",
+      "heldPacketJustified": false,
+      "decisionReason": "The original employer route returns HTTP 410 and the retained employer page says applications closed at 09:00 EDT on August 28, 2026. CharityVillage's later October 24 expiration metadata is stale and does not reopen the employer application. Even as a reference role, direct gaps in print production/editorial workflow, digital optimization and accessibility remain material.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=447",
+        "fullTextSha256": "8c5b5fb666b24fab8453f7989cd5533d4a5aced64c0aa23cd1de52ef8a827b81",
+        "capturePath": "work/all-review-o18/retrieval/charityvillage/0447.json",
+        "rawResponseSha256": "05ab55b9583c236c3fec5a45fd63e59ea61d053f9f94a52197b43c97e3cfa56e",
+        "capturedAt": "2026-10-18T01:33:02.547446+00:00",
+        "originalEmployerUrl": "https://work.doctorswithoutborders.ca/jobs/8195619-english-editorial-coordinator",
+        "liveRouteCheckedAt": "2026-10-18T01:44:20Z",
+        "status": "Original employer route HTTP 410. Its retained page states applications accepted until 09:00 EDT Friday, August 28, 2026, and schema validThrough is August 28. CharityVillage metadata says October 24, but that conflict cannot override the employer closure."
+      },
+      "employmentAndLocation": {
+        "commitment": "Permanent, full-time individual-contributor role",
+        "workplace": "Hybrid, 40% in office per week",
+        "listedLocation": "Toronto",
+        "salary": "CAD 64,251 in the first year, non-negotiable",
+        "employeeEvidence": "The employer describes a permanent full-time role and employee benefits.",
+        "locationFit": "Toronto fits the requested geography, subject to confirming two office days per typical five-day week and commute feasibility.",
+        "workAuthorization": "The advert requires current Canadian work authorization and says MSF cannot support or relocate applicants from outside Canada. Daniel is currently authorized and already in Ontario, but exact permit conditions and future needs remain separate.",
+        "availability": "Closed; no live application route remains."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "English proofreading, copy editing and writing",
+          "sourceQuote": "Experience in English proofreading, copy editing and writing.",
+          "status": "partially_supported",
+          "candidateEvidence": "DataAnnotation text revision, Outlier factual/citation review, Sahel Futures editing and independent publishing, and client website content revisions are supported.",
+          "limit": "The record does not establish an employed English-editorial role, agency tenure or professional newsroom/publication workflow. AI-assisted project authorship must stay labelled."
+        },
+        {
+          "criterion": "Marketing, fundraising or advocacy copy across channels",
+          "sourceQuote": "Experience writing or adapting English marketing, fundraising or advocacy copy, including headlines, taglines, calls to action, email campaigns and web content.",
+          "status": "substantial_unestablished_gap",
+          "candidateEvidence": "BA Marketing Management, PPC/CPA campaign work and client website content revisions are relevant.",
+          "limit": "No retained fundraising/advocacy copy, email-campaign copy, calls-to-action portfolio or professional multi-channel campaign ownership."
+        },
+        {
+          "criterion": "Digital editing and optimization",
+          "sourceQuote": "Working knowledge of digital content best practices, including SEO, AEO, GEO, accessibility, readability and conversion-focused writing.",
+          "status": "material_unestablished_breadth",
+          "candidateEvidence": "WordPress publishing, web content work and PPC/CPA campaign management are supported at the task level.",
+          "limit": "No established SEO, AEO, GEO, WCAG/accessibility, conversion-copy or metadata/page-structure review proficiency."
+        },
+        {
+          "criterion": "Web publishing and CMS",
+          "sourceQuote": "Experience with web publishing and content management systems (e.g., WordPress or similar platforms).",
+          "status": "supported_with_scope_limit",
+          "candidateEvidence": "Daniel built WordPress websites for two businesses and built/maintains the Sahel Futures WordPress site.",
+          "limit": "Name WordPress and actual publishing/maintenance tasks; do not imply enterprise CMS administration or editorial-system governance."
+        },
+        {
+          "criterion": "Print production and editorial workflow",
+          "sourceQuote": "Demonstrated experience in print production and editorial workflows.",
+          "status": "unsupported_core_requirement",
+          "candidateEvidence": "None retained for print production. Independent publishing and AI review provide adjacent editorial evidence only.",
+          "limit": "Do not equate WordPress publishing, academic papers or AI-output review with print-production experience."
+        },
+        {
+          "criterion": "Inclusive language and accessible written communications",
+          "sourceQuote": "Experience applying inclusive language and accessibility principles to written communications.",
+          "status": "unsupported_core_requirement",
+          "candidateEvidence": "No retained applied accessibility or inclusive-language project evidence.",
+          "limit": "Do not claim WCAG or accessibility expertise from general editing."
+        },
+        {
+          "criterion": "French working knowledge",
+          "sourceQuote": "French working knowledge, spoken and written, is highly desirable.",
+          "status": "unsupported_desirable",
+          "candidateEvidence": "Only beginner French is retained.",
+          "limit": "French is highly desirable rather than mandatory, but Daniel cannot claim working knowledge."
+        }
+      ],
+      "applicationRoute": {
+        "url": "https://work.doctorswithoutborders.ca/jobs/8195619-english-editorial-coordinator/applications/new",
+        "checkedAt": "2026-10-18T01:44:20Z",
+        "access": "Closed with the parent employer posting; no application-form inspection or submission attempted.",
+        "requiredFormat": [],
+        "status": "No live application should be prepared or represented as available. A reference packet would require explicit user direction and clear closed-role labelling."
+      },
+      "remainingGaps": [
+        "Role closed on the employer route; stale aggregator availability must not be treated as current.",
+        "No demonstrated print production, professional editorial workflow, SEO/AEO/GEO/WCAG/accessibility, inclusive-language application, metadata/page-structure optimization or fundraising/advocacy copy portfolio.",
+        "Working French is not established."
+      ]
+    },
+    {
+      "index": 521,
+      "employer": "Scientists in School",
+      "title": "Outreach and Community Engagement Specialist",
+      "identity": "https://www.charityvillage.com/job/outreach-and-community-engagement-specialist-90107",
+      "decision": "verify_first",
+      "heldPacketJustified": false,
+      "decisionReason": "The preferred education and STEM interest are credible, and the advert fixes no experience duration. The actual job centres on frequent mobile GTA visits, proactive phone/in-person promotion to potential new customers and prior stakeholder-relationship stewardship. Transport feasibility is unknown, and the prospecting duties may conflict with Daniel's no-SDR/cold-calling preference. Resolve those practical and preference gates before investing in a packet.",
+      "vacancyEvidence": {
+        "corpusPath": "authoring/search_october18/all-review/corpus.ndjson#index=521",
+        "fullTextSha256": "8bec80a4f46c381291c02a9440688384f2487638e0d08b336b662ccde0224d82",
+        "capturePath": "work/all-review-o18/retrieval/charityvillage/0521.json",
+        "rawResponseSha256": "824a894383c2520674129b29fbee8e0724b44b1b8092960c48bac89ee4ab987d",
+        "originalAdvertUrl": "https://backend.charityvillage.com/sites/default/files/jobs/2026-scientists-in-school-gta-outreach-specialist.pdf",
+        "originalPdfSha256": "aa52afacf1cca9a2269bd1ca068347542ed194d0816bc42ee48aff9a27d6f3a8",
+        "capturedAt": "2026-10-18T01:34:47.488764+00:00",
+        "status": "Complete CharityVillage advert and original three-page employer PDF returned HTTP 200 during this review. The PDF says open until filled, with applications encouraged by October 2."
+      },
+      "employmentAndLocation": {
+        "commitment": "Full-time, 37.5 hours per week; no fixed term is stated",
+        "workplace": "Mobile work based from home, primarily remote with frequent visits to schools and customers",
+        "listedLocation": "Greater Toronto Area, with team/event work that may include Pickering and Morriston offices",
+        "salary": "CAD 44,000-47,000",
+        "employeeEvidence": "The advert describes a full-time role with employee benefits. It does not expressly use the word permanent.",
+        "locationFit": "Markham is within the GTA, but this role cannot be assessed as a home-based desk role: frequent in-person school/customer visits are central.",
+        "deadline": "Open until filled; applications were encouraged by October 2, 2026. The CharityVillage record expires October 18, so vacancy status should be rechecked directly immediately before any preparation or authorized email."
+      },
+      "centralCriteria": [
+        {
+          "criterion": "Relevant post-secondary education",
+          "sourceQuote": "A post-secondary degree in education, science, business, or marketing is preferred, or a combination of relevant education and experience.",
+          "status": "supported",
+          "candidateEvidence": "BA (Hons) Marketing Management, 2:1, and MSc Climate Change: Environment, Science & Policy, Merit.",
+          "limit": "The degrees support business/marketing and science-policy education; they do not establish elementary education or science-teaching experience."
+        },
+        {
+          "criterion": "Prior stakeholder-relationship building and stewardship",
+          "sourceQuote": "With your prior experience building and stewarding stakeholder relations, you are just as comfortable in face-to-face meetings as you are sending an email.",
+          "status": "partially_supported_not_stewardship",
+          "candidateEvidence": "Daniel conducted dissertation stakeholder interviews and communicated with two website clients about briefs, requirements and changes.",
+          "limit": "Interviews and project-based client communication do not establish ongoing school-board, partner or customer-portfolio stewardship. No years or scale are available for the client projects."
+        },
+        {
+          "criterion": "New-customer identification and phone/in-person promotion",
+          "sourceQuote": "Conduct regular outreach via phone and in-person visits to promote our programs.",
+          "status": "unestablished_and_preference_gate",
+          "candidateEvidence": "Website client communication and academic presentations are adjacent evidence only.",
+          "limit": "No retained phone prospecting, customer acquisition, program promotion or cold-outreach history. Current preferences say no SDR/cold calling; Daniel must decide whether mission-based school/customer prospecting is acceptable."
+        },
+        {
+          "criterion": "Frequent mobile GTA school and customer visits",
+          "sourceQuote": "This role is primarily remote, but you will be visiting schools and customers frequently.",
+          "status": "unresolved_practical_gate",
+          "candidateEvidence": "Daniel lives in Markham. No full driving licence is established.",
+          "limit": "The advert sets no explicit licence or vehicle requirement, so lack of a licence is not an automatic rejection. A workable frequent-travel plan, visit territory, mileage/transit reimbursement and access to Pickering/Morriston must be confirmed."
+        },
+        {
+          "criterion": "STEM education knowledge and mission fit",
+          "sourceQuote": "Knowledge of STEM education and the ability to promote our programs enthusiastically.",
+          "status": "interest_supported_experience_unestablished",
+          "candidateEvidence": "MSc science/policy training, earth-science AI review, environmental research and science communication provide credible STEM interest.",
+          "limit": "No retained elementary-school, classroom workshop, nonprofit outreach or science-education delivery experience."
+        },
+        {
+          "criterion": "Project management, databases and measurable outreach",
+          "sourceQuote": "Strong project management skills with the ability to manage timelines and expectations.",
+          "status": "partially_supported",
+          "candidateEvidence": "Daniel handled concurrent Outlier assignments and client website briefs/changes; SPSS provides academic data-analysis evidence.",
+          "limit": "Do not describe AI assignments as formal project management or SPSS as customer/outreach database experience. No CRM/database or outreach-effectiveness reporting is retained."
+        },
+        {
+          "criterion": "Vulnerable-sector police check and occasional events",
+          "sourceQuote": "Satisfactory Police Records Check for the vulnerable sector.",
+          "status": "unresolved_formal_gate",
+          "candidateEvidence": "No police-check status is retained. Daniel previously confirmed general evening/weekend availability, subject to role-specific confirmation.",
+          "limit": "Confirm ability and willingness to obtain the required check and the practical schedule; do not claim a completed check."
+        }
+      ],
+      "applicationRoute": {
+        "method": "Email",
+        "destination": "hr@scientistsinschool.ca",
+        "subject": "Outreach and Community Engagement Specialist",
+        "requiredFormat": [
+          "One combined PDF containing resume and cover letter"
+        ],
+        "observedQuestions": [],
+        "status": "The original employer PDF gives this email route and says applications are reviewed on a rolling basis until a suitable candidate is selected.",
+        "control": "Do not send. First confirm the role remains open, the no-cold-calling preference, travel feasibility, police-check willingness, monitored sender address and exact combined-PDF contents."
+      },
+      "remainingGaps": [
+        "Resolve whether regular phone and in-person promotion to potential new customers conflicts with Daniel's no-SDR/cold-calling preference.",
+        "Confirm a realistic plan for frequent GTA school/customer travel without assuming a driving licence, vehicle or employer reimbursement.",
+        "No established school-board/customer-portfolio stewardship, elementary/STEM education delivery, nonprofit outreach, program promotion or outreach database experience.",
+        "Confirm vulnerable-sector check, occasional evening/weekend availability, live vacancy, monitored contacts, prior-submission history and actual-duty NOC/TEER/CEC before any submission."
+      ]
+    }
+  ],
+  "overallFinding": "KCI is the only one of these three that currently justifies a new truthful held packet. MSF is closed on the original employer route and also has material direct editorial-production gaps. Scientists in School remains Verify first because frequent mobile GTA travel and new-customer phone/in-person promotion are central and unresolved, including a possible conflict with the no-cold-calling preference."
+}

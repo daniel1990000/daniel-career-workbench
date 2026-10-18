@@ -1,0 +1,13 @@
+{
+  "attempts": [
+    {
+      "checkedAt": "2026-10-18T01:47:00Z",
+      "source": "https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL",
+      "httpStatus": 200,
+      "finalUrl": "https://recruitregion.durham.ca/psc/recruit_rmd/?cmd=login&errorPg=ckreq&languageCd=ENG",
+      "bodyPath": "authoring/search_october18/all-review/source-captures/durham/body.html",
+      "bodySha256": "1f2e1251b1d5fab2f47bbfe3e09b149064e61571f98a5e02c6ace5f86bacb1d5",
+      "note": "Public source request redirects to login-gated generic search page; no bypass attempted."
+    }
+  ]
+}

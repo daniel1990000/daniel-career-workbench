@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-007-cover-letter-review-20261018-v1",
+  "documentId": "O18-007-cover-letter-20261018-v1",
+  "uid": "d1397f630959ac4d5296",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "79d7978bc9945c0bef5e8bc40e222f98ccb79a9f0afa075a7173d99384094231",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-007.json sha256:e35b554b57a5e0be57f410d116779509b6c096f09ba2399d86d262a1988a72fd; authoring/search_october18/all-review/sources/O18-007-original.json sha256:389f8da9bb0e51a906dc216020d245216b7af00d8c719da304921b6af9409bb9",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact letter correctly names Digital Asset Coordinator and WildBrain, and all three body paragraphs stay within supported WordPress, independent-publishing, Outlier and DataAnnotation evidence.",
+    "The letter presents asset-management systems as a learning need and does not imply DAM, content-library, metadata, permissions, partner onboarding or YouTube CMS expertise; no client-work dates are invented.",
+    "The professional body is 113 words by the retained review count and contains no excluded employment, anonymous reuse, Nature publication credit or unsupported technical claim.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the complete header, role, employer and body are visible, readable and unclipped, with working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not clear the advert's similar-operational-role, DAM, metadata, access administration, channel/partner onboarding or platform-policy evidence gates.",
+    "The possible historical employer/title alias remains unresolved; final form questions, exact browser submission history, monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

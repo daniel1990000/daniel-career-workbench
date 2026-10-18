@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-10-18T01:45:14.516011+00:00",
+  "universeRows": 679,
+  "retrievedCompleteBodies": 658,
+  "bodyTextAvailable": 663,
+  "pendingFullAdvert": 0,
+  "countsByDepth": {
+    "complete_public_API_or_employer_advert": 487,
+    "complete_raw_provider_description_from_saved_run": 36,
+    "complete_visible_job_page_with_navigation": 49,
+    "complete_provider_job_description": 54,
+    "source_blocked_robots_policy_unavailable": 16,
+    "complete_advert_description": 31,
+    "limited_GovJobs_detail_title_or_listing_only": 3,
+    "complete_employer_careers_page_with_full_advert": 1,
+    "limited_employer_page_job_closed": 2
+  },
+  "sources": {
+    "fetchedPublicCaptures": 521,
+    "mainSavedBoards": 20954,
+    "expandedATS": 54,
+    "workInNonProfits": 310,
+    "govJobsFullAds": 19,
+    "charityVillageFullAds": 12
+  },
+  "notes": [
+    "One record per dashboard lead, stable indices exactly matching dashboard-data.leads 1..679.",
+    "Source body hashes are SHA-256 of the exact cleaned fullText; raw response hashes and capture files are retained separately where available.",
+    "Retrieval/extraction depth is separate from candidate review. Preliminary evidence suggestions exist only for indices listed in expanded-review-decisions.json; they are not final fit decisions.",
+    "Snapshot 2026-10-18T01:25 was preliminary and is superseded by this source-depth-corrected corpus."
+  ]
+}

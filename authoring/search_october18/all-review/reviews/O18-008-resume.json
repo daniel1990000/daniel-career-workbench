@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-008-resume-review-20261018-v1",
+  "documentId": "O18-008-resume-20261018-v1",
+  "uid": "9e2a2c3d74b1fb9d5ddd",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "c72ef93a29b22e0d16acdd7f983aebf9c2ae453d3908f559069804d877c63e8c",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-008.json sha256:e20cd4adf17f99edf83dbb5fda0305067ebed3d3a6300bcfc1fded9256b05bd9; authoring/search_october18/all-review/sources/O18-008-original.json sha256:93551a1b9baca1b9ee2078673fbf9be970fffbf939f453e0bb9cb314ca77330c",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact resume uses supported government-policy research, source/data checks, stakeholder interviews, NVivo, SPSS and Excel examples for Leadership Connect's research and data-quality duties.",
+    "It does not claim the advert's unestablished one-to-two years of data-analysis and project-management experience, U.S. government-structure knowledge, Jira or Confluence experience, or people-management responsibility.",
+    "Employment dates, Outlier title and duties, dissertation scope, education and software claims match the retained evidence; no excluded service employment, anonymous reuse, Nature publication credit or advanced Office claim appears.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the page is readable, unclipped and internally consistent, with selectable text and working website/email/project annotations."
+  ],
+  "limits": [
+    "The receipt does not establish one-to-two years of both data analysis and project management, advanced open-source research in a professional setting, U.S. government-structure familiarity, Jira or Confluence experience, or blanket Excel proficiency.",
+    "Required compensation, Ontario residence, work-authorization, sponsorship and U.S.-travel-visa form answers remain unanswered; monitored contact confirmation, printed permit conditions, employee terms and actual-duty NOC/CEC also remain held.",
+    "Prepared and reviewed is not submitted; no upload, account action, employer contact or application is established."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "receiptId": "o18-010-resume-review-20261018-v1",
+  "documentId": "O18-010-resume-20261018-v1",
+  "uid": "7ccc437b8e5c291eab50",
+  "author": "/root",
+  "reviewer": "/root/independent_review",
+  "independent": true,
+  "sha256": "e1d74ba26b2230044c8dbe25b6ec9bc080d921e282c750459289a3d68f53b169",
+  "pageCount": 1,
+  "pdfPagesInspected": [1],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+  "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-010.json sha256:8b1c0d22417d31be273d417f7e08e4aee081c619fff26e95d15d93f0d2315993; authoring/search_october18/all-review/sources/O18-010-original.json sha256:5a1b7ffacf80193303ee1de1a7269bc0f9bc037a81e1cabb6c82fdf319415caa",
+  "reviewedAt": "2026-10-18T01:52:06Z",
+  "findings": [
+    "The exact resume uses supported paid review, client WordPress communication, stakeholder research and survey-analysis examples for KCI's entry-level research, proofreading and project-support route.",
+    "It preserves the limits of the evidence: senior review is described as review work rather than people management, client work remains undated, and no database, recruitment-administration or unsupported software proficiency is claimed.",
+    "Employment dates, Outlier title and duties, dissertation scope, education, Excel functions, PowerPoint and basic Outlook claims match the retained evidence; no excluded service employment, anonymous reuse or Nature publication credit appears.",
+    "The exact one-page PDF and its stored Poppler page render were visually inspected; the page is readable, unclipped and internally consistent, with selectable text and working website/email annotations."
+  ],
+  "limits": [
+    "The receipt does not establish broad proficiency across Windows, Word, Teams, Acrobat, Zoom and databases, or recruitment records, candidate logistics, formal multi-stakeholder coordination and database-management experience.",
+    "Occasional Toronto-office attendance, monitored contact confirmation, prior applications, printed permit conditions, employee terms and actual-duty NOC/CEC remain held; the employer's email-only route has not been used.",
+    "Prepared and reviewed is not submitted; no email, upload, account action, employer contact or application is established."
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "uid": "2d3a6f4ba905bec5e0fb",
+  "identity": {
+    "uid": "2d3a6f4ba905bec5e0fb",
+    "requisition": "7fc01643-342c-40fc-8cdc-a39389b35356",
+    "url": "https://jobs.ashbyhq.com/IsaacOperations/7fc01643-342c-40fc-8cdc-a39389b35356"
+  },
+  "revision": 1,
+  "updatedAt": "2026-10-18T01:53:23.641Z",
+  "state": "held",
+  "holds": [
+    "Obtain dates and scope for the two business website/PPC projects and determine whether they truthfully meet the one-year requirement; do not infer a year from the number of projects.; Confirm any actual CRM, Dynamics, social scheduling, Canva, marketing budget/invoice, event or external-agency work before mentioning it.",
+    "Confirm the monitored application email/phone and exact browser submission history.",
+    "Verify printed permit conditions, exact expiry day, employee/payroll terms and actual duties/NOC/CEC.",
+    "Public routes were inspected to the extent recorded in the role review; final answers, upload constraints and actual parser results remain unchecked."
+  ],
+  "sources": [
+    {
+      "id": "v15",
+      "kind": "candidate",
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "capturedAt": "2026-10-13T00:00:00Z",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "preferences",
+      "kind": "candidate",
+      "reference": "authoring/current_preferences.md",
+      "capturedAt": "2026-10-16T00:00:00Z",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "outlook",
+      "kind": "candidate",
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "capturedAt": "2026-10-17T22:10:13.417101+00:00",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "dissertation",
+      "kind": "candidate",
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "capturedAt": "2026-10-17T23:46:52.410735+00:00",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "original": true,
+      "summary": "Retained original candidate record; use only its supported facts and stated source limits."
+    },
+    {
+      "id": "advert-o18",
+      "kind": "advert",
+      "reference": "authoring/search_october18/all-review/sources/O18-009.json",
+      "capturedAt": "2026-10-18T00:56:46.054Z",
+      "sha256": "8a872ea82004d22f7bc1f32121396250eb821b1210740783227105d7635ec012",
+      "original": true,
+      "summary": "Complete current employer advert retained with raw response, public URL and actual capture time."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "education",
+      "claim": "BA (Hons) Marketing Management, University of Greenwich, 2023, 2:1; MSc Climate Change: Environment, Science & Policy, King's College London, Merit, awarded January 2025.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "current",
+      "claim": "DataAnnotation, March 2026 to present: freelance AI response evaluation and text revision.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "review",
+      "claim": "Outlier.AI, November 2024 to September 2026: freelance Tier 3 Earth Science Specialist / Senior Reviewer, source/data/citation checks and documented corrections across concurrent assignments.",
+      "kind": "paid",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "web",
+      "claim": "Built WordPress websites for two business clients from briefs through content revisions and launch; managed PPC/CPA campaigns. Duration, budgets, metrics and specific platforms beyond WordPress are unestablished.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "survey",
+      "claim": "Academic SPSS climate-attitudes survey analysis using cross-tabulations, charts and chi-square tests; sampling and interpretation limits. Original coursework output not recovered for this session.",
+      "kind": "academic",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "dissertation",
+      "claim": "Conducted stakeholder interviews for the St Helena Blue Belt governance dissertation; generated initial codes in NVivo and compared accounts with policy documents.",
+      "kind": "academic",
+      "sourceIds": [
+        "dissertation",
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "excel",
+      "claim": "Daniel confirmed Excel PivotTables and VLOOKUP, and extensive academic PowerPoint use. No blanket advanced Office claim.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "preferences",
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "outlook",
+      "claim": "Basic Outlook email/calendar work, including scheduling meetings and invitations; advanced proficiency not established.",
+      "kind": "confirmed",
+      "sourceIds": [
+        "outlook"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "ai",
+      "claim": "Directed AI-assisted web application and playable-game development with iteration and output review; no unaided software-engineering proficiency or measured results claimed.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    },
+    {
+      "id": "sahel",
+      "claim": "Founder and Editor of Sahel Futures, an independent research project on resource politics and governance in West Africa, with AI assistance and editorial review. No current publication count asserted.",
+      "kind": "project",
+      "sourceIds": [
+        "v15"
+      ],
+      "level": "Retained user/academic/paid/project context only; no missing professional experience inferred.",
+      "verification": "supported",
+      "confirmedAt": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "o18-requirement-1",
+      "wording": "One year in marketing, sales support or coordination; internships count",
+      "status": "unresolved",
+      "evidenceIds": [
+        "education",
+        "review",
+        "web",
+        "excel",
+        "dissertation",
+        "survey"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-o18",
+      "gap": "experience",
+      "skill": null
+    },
+    {
+      "id": "o18-requirement-2",
+      "wording": "Relevant bachelor's degree",
+      "status": "supported",
+      "evidenceIds": [
+        "education",
+        "review",
+        "web",
+        "excel",
+        "dissertation",
+        "survey"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-o18",
+      "gap": "none",
+      "skill": null
+    },
+    {
+      "id": "o18-requirement-3",
+      "wording": "Social media and content scheduling familiarity",
+      "status": "unresolved",
+      "evidenceIds": [
+        "education",
+        "review",
+        "web",
+        "excel",
+        "dissertation",
+        "survey"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-o18",
+      "gap": "experience",
+      "skill": null
+    },
+    {
+      "id": "o18-requirement-4",
+      "wording": "Microsoft Office, especially Excel",
+      "status": "partially supported",
+      "evidenceIds": [
+        "education",
+        "review",
+        "web",
+        "excel",
+        "dissertation",
+        "survey"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-o18",
+      "gap": "experience",
+      "skill": null
+    },
+    {
+      "id": "o18-requirement-5",
+      "wording": "Marketing operations breadth",
+      "status": "unresolved",
+      "evidenceIds": [
+        "education",
+        "review",
+        "web",
+        "excel",
+        "dissertation",
+        "survey"
+      ],
+      "category": "experience",
+      "importance": "essential",
+      "sourceId": "advert-o18",
+      "gap": "experience",
+      "skill": null
+    }
+  ],
+  "gates": [
+    {
+      "category": "qualifications",
+      "status": "unresolved",
+      "reason": "Obtain dates and scope for the two business website/PPC projects and determine whether they truthfully meet the one-year requirement; do not infer a year from the number of projects.; Confirm any actual CRM, Dynamics, social scheduling, Canva, marketing budget/invoice, event or external-agency work before mentioning it.",
+      "sourceIds": [
+        "advert-o18",
+        "v15"
+      ]
+    },
+    {
+      "category": "location",
+      "status": "supported",
+      "reason": "Isaac Operations, 219 Dufferin St, Toronto, Ontario M6K 3J1 Actual commute/schedule must fit.",
+      "sourceIds": [
+        "advert-o18"
+      ]
+    },
+    {
+      "category": "employee terms",
+      "status": "unresolved",
+      "reason": "Full-time; The provider labels the role FullTime, the advert calls it an existing vacancy and lists vacation and benefits. Exact base/profit-share split and contract terms require confirmation. Confirm actual employing entity, paid hours and final terms.",
+      "sourceIds": [
+        "advert-o18"
+      ]
+    },
+    {
+      "category": "authorization",
+      "status": "unresolved",
+      "reason": "February 2028 month-only expiry confirmed; exact conditions/day and future sponsorship wording unverified.",
+      "sourceIds": [
+        "preferences"
+      ]
+    },
+    {
+      "category": "NOC/CEC",
+      "status": "unresolved",
+      "reason": "No final duty/employee or individual immigration determination.",
+      "sourceIds": [
+        "advert-o18"
+      ]
+    },
+    {
+      "category": "history",
+      "status": "unresolved",
+      "reason": "Current browser history not supplied; do not assume this role is unsubmitted.",
+      "sourceIds": []
+    }
+  ],
+  "research": [],
+  "documents": [
+    {
+      "id": "O18-009-resume-20261018-v1",
+      "kind": "resume",
+      "version": "18 October 2026 v1",
+      "reference": "search-october18-all-review/O18-009/Daniel_Spurr_resume.pdf",
+      "sha256": "517d33ed8cbff44406ac39a2398ff3c870b4f3fc30601d3f970e5a22646e8e08",
+      "sourceReference": "search-october18-all-review/O18-009/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "DataAnnotation",
+          "evidenceIds": [
+            "current"
+          ]
+        },
+        {
+          "text": "November 2024 - September 2026",
+          "evidenceIds": [
+            "review"
+          ]
+        },
+        {
+          "text": "BA (Hons) Marketing Management",
+          "evidenceIds": [
+            "education"
+          ]
+        },
+        {
+          "text": "MSc Climate Change: Environment, Science & Policy",
+          "evidenceIds": [
+            "education"
+          ]
+        }
+      ],
+      "supersedes": null
+    },
+    {
+      "id": "O18-009-cover-letter-20261018-v1",
+      "kind": "letter",
+      "version": "18 October 2026 v1",
+      "reference": "search-october18-all-review/O18-009/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "5af554d704820de97be283e709772f389a66a527b6075c171b5068485b750c74",
+      "sourceReference": "search-october18-all-review/O18-009/editable_content.json",
+      "pageCount": 1,
+      "claims": [
+        {
+          "text": "Your role includes website updates, marketing copy, reporting and practical AI tools. Those duties connect with my client projects and AI-assisted application development. At Outlier, I checked scientific and policy outputs against sources and project criteria, then explained corrections. I now evaluate AI responses and revise text at DataAnnotation.",
+          "evidenceIds": [
+            "education",
+            "current",
+            "review",
+            "web",
+            "survey",
+            "ai",
+            "sahel",
+            "excel",
+            "outlook"
+          ]
+        }
+      ],
+      "supersedes": null
+    }
+  ],
+  "formAnswers": [],
+  "reviews": [
+    {
+      "receiptId": "o18-009-resume-review-20261018-v1",
+      "documentId": "O18-009-resume-20261018-v1",
+      "author": "/root",
+      "reviewer": "/root/independent_review",
+      "independent": true,
+      "sha256": "517d33ed8cbff44406ac39a2398ff3c870b4f3fc30601d3f970e5a22646e8e08",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-009.json sha256:8a872ea82004d22f7bc1f32121396250eb821b1210740783227105d7635ec012; authoring/search_october18/all-review/sources/O18-009-original.json sha256:5bebc798906d6cd99b36b44824dd7a69fe02ac4a2d71f7fb0d2b335412800644",
+      "reviewedAt": "2026-10-18T01:52:06Z"
+    },
+    {
+      "receiptId": "o18-009-cover-letter-review-20261018-v1",
+      "documentId": "O18-009-cover-letter-20261018-v1",
+      "author": "/root",
+      "reviewer": "/root/independent_review",
+      "independent": true,
+      "sha256": "5af554d704820de97be283e709772f389a66a527b6075c171b5068485b750c74",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/current_preferences.md sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/search_october18/all-review/content.json sha256:97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c; authoring/candidate-evidence/outlook-confirmation-20261017.json sha256:b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf sha256:ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "vacancyEvidenceRef": "authoring/search_october18/all-review/sources/O18-009.json sha256:8a872ea82004d22f7bc1f32121396250eb821b1210740783227105d7635ec012; authoring/search_october18/all-review/sources/O18-009-original.json sha256:5bebc798906d6cd99b36b44824dd7a69fe02ac4a2d71f7fb0d2b335412800644",
+      "reviewedAt": "2026-10-18T01:52:06Z"
+    }
+  ],
+  "findings": [],
+  "examples": [],
+  "submittedDocumentIds": [],
+  "learningPlans": [],
+  "nextAction": "Review the exact current packet and resolve the role-specific checks before deciding whether to apply.",
+  "effort": []
+}

@@ -1,0 +1,53 @@
+HTTP/1.1 200 OK
+date: Sun, 18 Oct 2026 01:43:33 GMT
+server: envoy
+
+HTTP/2 302 
+date: Sun, 18 Oct 2026 01:43:34 GMT
+content-type: text/html
+content-length: 401
+set-cookie: recruitrmdCORS=5ae7b488a47892796ecfa56e204d9211; Path=/; SameSite=None; Secure
+set-cookie: recruitrmd=5ae7b488a47892796ecfa56e204d9211; Path=/
+set-cookie: RECRUITRMD-PORTAL-PSJSESSIONID=nrBMr3BNw58-sUjt-Xg3k8hESpUVcK-n!-1057968067; domain=.durham.ca; path=/; secure; HttpOnly
+location: https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?&
+x-oracle-dms-ecid: 0fdbb305-70c8-4e0f-a29a-ccc7fe04762e-0000aa1c
+x-oracle-dms-rid: 0
+x-content-type-options: nosniff
+x-frame-options: DENY
+origin-agent-cluster: ?0
+strict-transport-security: max-age=63072000
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer, strict-origin-when-cross-origin
+x-envoy-upstream-service-time: 83
+server: envoy
+
+HTTP/2 302 
+date: Sun, 18 Oct 2026 01:43:34 GMT
+content-type: text/html
+content-length: 387
+set-cookie: recruitrmdCORS=8c2151e8e80e19b43d3a53fa3ee43e23; Path=/; SameSite=None; Secure
+set-cookie: recruitrmd=8c2151e8e80e19b43d3a53fa3ee43e23; Path=/
+set-cookie: RECRUITRMD-PORTAL-PSJSESSIONID=WnFMr4qzwb8ie9DukSe712YjHejmJ9ne!878725682; domain=.durham.ca; path=/; secure; HttpOnly
+location: https://recruitregion.durham.ca/psc/recruit_rmd/?cmd=login&errorPg=ckreq&languageCd=ENG
+x-oracle-dms-ecid: 44af3021-cdf6-481f-9b20-11647bd985be-0000ab3d
+x-oracle-dms-rid: 0
+x-content-type-options: nosniff
+x-frame-options: DENY
+origin-agent-cluster: ?0
+strict-transport-security: max-age=63072000
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer, strict-origin-when-cross-origin
+x-envoy-upstream-service-time: 82
+server: envoy
+
+HTTP/2 403 
+server: envoy
+date: Sun, 18 Oct 2026 01:43:34 GMT
+content-type: text/html
+content-length: 179
+strict-transport-security: max-age=63072000
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer, strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-envoy-upstream-service-time: 74
+

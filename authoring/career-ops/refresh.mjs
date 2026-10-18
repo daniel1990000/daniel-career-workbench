@@ -15,6 +15,7 @@ import icims from './vendor/providers/icims.mjs';
 import successfactors from './vendor/providers/successfactors.mjs';
 import teamtailor from './vendor/providers/teamtailor.mjs';
 import {writeReview} from './review.mjs';
+import {packWindow} from '../workbench/packed-runtime.mjs';
 async function syncDailyRuntime(root){if(fs.existsSync(path.join(root,'dist/workbench-data.js'))){const {writeRuntime}=await import('../workbench/build-runtime.mjs');writeRuntime(root);}}
 import {hash,atomicJSON,openCheckpoint,acquireLock,settledBatch} from './checkpoint.mjs';
 import {fetchJson as upstreamJson, fetchText as upstreamText} from './vendor/providers/_http.mjs';
@@ -123,9 +124,8 @@ const output = {
 };
 fs.writeFileSync(path.join(runDir,'result.json'), JSON.stringify(output,null,2));
 fs.writeFileSync(path.join(runDir,'screening-decisions.json'), JSON.stringify(decisions,null,2));
-const serialized = JSON.stringify(output).replace(/</g,'\\u003c');
 const out = path.join(dist,'career-ops-data.js');
-fs.writeFileSync(out+'.tmp', 'window.CAREER_OPS_DATA='+serialized+';\n'); fs.renameSync(out+'.tmp',out);
+fs.writeFileSync(out+'.tmp',packWindow({CAREER_OPS_DATA:output})); fs.renameSync(out+'.tmp',out);
 atomicJSON(path.join(dist,'career-ops-report.json'),output);
 fs.writeFileSync(path.join(here,'latest-run.json'), JSON.stringify({run_directory:path.relative(root,runDir),...output.meta},null,2));
 checkpoint.state.complete=true;checkpoint.state.completedAt=new Date().toISOString();checkpoint.state.outputHash=hash(output);checkpoint.save();
