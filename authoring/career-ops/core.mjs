@@ -59,7 +59,10 @@ export function duplicateGroups(rows) {
 
 export function locationDecision(location) {
   const s = String(location || '');
-  if (/United States|\bUSA\b|\bME\b/i.test(s) && !/Canada|Ontario|\bON\b|Toronto|Markham/i.test(s)) return null;
+  // City names alone do not establish Canada: Toronto, OH and Markham, IL
+  // are US locations. Retain multi-location adverts with an explicit ON site.
+  const usLocation = /United States|\bUSA\b|\bME\b/i.test(s) || /,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b/i.test(s);
+  if (usLocation && !/Canada|Ontario|\bON\b/i.test(s)) return null;
   if (/Toronto|Markham|North York|Scarborough|Etobicoke/i.test(s)) return 'Toronto area listed';
   if (/Mississauga|Vaughan|Thornhill|Richmond Hill|Pickering|Ajax/i.test(s)) return 'GTA worksite listed; verify travel from Markham';
   if (/remote/i.test(s) && /Canada|Ontario/i.test(s) && !/Vancouver|Quebec|Montr[eé]al|Calgary|Alberta|British Columbia/i.test(s)) return 'Remote Canada listed; Ontario eligibility needs review';
@@ -87,9 +90,11 @@ export function discover(boards, rows, config) {
     const key = identity(job.url);
     const location = locationDecision(job.location);
     const reason = !key ? 'Invalid posting URL' : seen.has(key) ? 'Duplicate in scan' : existing.has(key) ? 'Already in dashboard' : !titleMatch(job.title) ? 'Outside title filters' : !location ? 'Outside location filter or location missing' : null;
-    if (key) seen.add(key);
     decisions.push({ company: job.company, title: job.title, location: job.location, url: job.url, decision: reason || 'Needs full advert review', existing_uid: existing.get(key) || null });
     if (reason) continue;
+    // Overlapping catalogs may contain an incomplete or out-of-scope occurrence
+    // before a usable one. Only an accepted lead consumes its vacancy identity.
+    seen.add(key);
     leads.push({ ...job, key, provider: board.provider, location_note: location, status: 'Needs full advert review', description_note: 'Scanner excerpt only; review the complete employer advert, including essential requirements.', description: String(job.description || '').slice(0, 4000) });
   }
   return { leads, decisions };

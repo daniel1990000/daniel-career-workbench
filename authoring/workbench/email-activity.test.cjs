@@ -14,6 +14,25 @@ test('sent aliases disappear from To apply while unrelated leads remain',()=>{
  assert.deepEqual(L.queue([],{leads},{},{},()=>false,activity).map(j=>j.browseKey),['remaining']);
  const alias=L.withEmailActivity([{uid:'e15eed873fcc6aa6fdd3',employer:'Elmer Press',title:'Copyeditor'}],activity)[0];assert.equal(E.isApplied(alias,{}),true);
 });
+test('sent URL matching preserves query, fragment and port vacancy identities and rejects invalid URLs',()=>{
+ const sent={records:[{uid:'sent',state:'email_sent_receipt_unconfirmed',urls:['https://jobs.example.com/apply?jobId=100&lang=en']}]};
+ const job=url=>({uid:'other',url});
+ assert.ok(L.emailActivity(job('https://jobs.example.com/apply?lang=en&jobId=100'),sent));
+ assert.equal(L.emailActivity(job('https://jobs.example.com/apply?jobId=200&lang=en'),sent),undefined);
+ assert.equal(L.emailActivity(job('https://jobs.example.com:8443/apply?jobId=100&lang=en'),sent),undefined);
+ const fragment={records:[{uid:'sent',state:'email_sent_receipt_unconfirmed',url:'https://jobs.example.com/#/job/100'}]};
+ assert.equal(L.emailActivity(job('https://jobs.example.com/#/job/200'),fragment),undefined);
+ const invalid={records:[{uid:'sent',state:'email_sent_receipt_unconfirmed',url:'not a URL'}]};
+ assert.equal(L.emailActivity(job('another invalid URL'),invalid),undefined);
+ const noIdentity={records:[{state:'email_sent_receipt_unconfirmed',url:'also bad'}]};
+ assert.equal(L.emailActivity({url:'bad'},noIdentity),undefined);
+ assert.equal(L.emailActivity({uid:'',url:'bad'},{records:[{uid:'',state:'email_sent_receipt_unconfirmed',url:'also bad'}]}),undefined);
+ assert.equal(L.emailActivity({url:'bad'},{records:[{relatedUIDs:[null,undefined],state:'email_sent_receipt_unconfirmed',url:'also bad'}]}),undefined);
+ assert.ok(L.emailActivity({url:'https://jobs.example.com/apply?jobId=100&lang=en'},sent));
+ assert.equal(L.emailActivity(job('mailto:other@example.com'),{records:[{uid:'sent',state:'email_sent_receipt_unconfirmed',url:'mailto:sent@example.com'}]}),undefined);
+ const leads=[100,200].map(id=>({key:String(id),url:`https://jobs.example.com/apply?jobId=${id}&lang=en`,employer:'Employer',title:'Role',review:{decision:'Consider'}}));
+ assert.deepEqual(L.queue([],{leads},{},{},()=>false,sent).map(j=>j.browseKey),['200']);
+});
 test('older pending ticks reconcile; newer edits, outcome history, notes and underlying data survive',()=>{
  const j=L.withEmailActivity([],activity)[0];
  const old={[j.uid]:{status:'pending',applied:false,notes:'Keep this',updated_at:'2026-10-17T00:00:00Z'}};

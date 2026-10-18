@@ -1,0 +1,75 @@
+Deep code and test audit — 18 October 2026
+
+Baseline: cc43ca728845cd5879c5319fe7260345998752e2.
+Changes are local. No publication, live scan, employer action or browser-history
+import was performed. Exact checks and limits: VALIDATION.json.
+
+Fixed genuine defects
+
+1. Sent-email aliases previously discarded URL query parameters, fragments and
+   ports. Distinct ATS requisitions could inherit an email-sent state and leave
+   To apply. Matching now retains those identity fields and compares only valid
+   HTTP(S) URLs; query parameter ordering is normalized.
+2. Missing or empty UIDs could compare equal, incorrectly matching an unpromoted
+   lead to an incomplete activity record. UID matching now requires a nonempty
+   string. Valid URL matching still supports leads with no UID. A real local
+   Chromium check exposed this second issue after the initial targeted fix.
+3. Discovery marked a vacancy seen before title/location gates. An incomplete or
+   excluded capture could suppress a later valid capture from another board.
+   Only accepted leads now consume the identity; known dashboard IDs and accepted
+   alias deduplication remain covered.
+4. Toronto, OH and Markham, IL could pass the GTA location gate. Explicit US
+   country/state-qualified locations now fail unless an explicit Canadian/Ontario
+   location is also listed. Current retained leads were checked for unexpected
+   new rejection; none was found. This remains discovery, not a full-ad review.
+5. Updated the locked js-yaml parser from 4.1.0 to 4.3.2 within the existing 4.x
+   range, clearing the reported prototype-pollution/CPU-exhaustion advisories.
+
+Proof and coverage
+
+Regression tests reproduced the defects before fixes. The full suite increased
+from 81 to 85 Node tests, with zero failures or skips. All historical assertions
+remain. The test command now discovers authoring/career-ops/*.test.mjs, including
+the new scanner regressions. An unused discover import in test.mjs was removed;
+the function itself is directly tested.
+
+All 31 pre-existing executable test files were already reached by npm test;
+none proved obsolete. Historical October suites protect actual job IDs, download
+paths, archives, source bindings and storage contracts. They were retained.
+All 45 top-level published JavaScript modules have HTML consumers. Historical
+overlays also feed runtime loading, scanner and benchmark workflows. The earlier
+PR app is linked from pr.html. WeWorkRemotely is a live liveness dependency;
+Teamtailor remains a selectable provider with an upstream hash contract. These
+are not safe deletion candidates merely because they are old or nondefault.
+
+Verification
+
+Passed npm run startup and npm run upstream:check (no newer Workbench release).
+Passed npm test: exact runtime derivation, scanner/recovery tests, document/ZIP
+checks, 85 Node tests, Python artifact/document checks, historical preservation,
+705/705 retained-field checks and checkpoint tamper refusal.
+Preservation confirms 4,873 original files unchanged, with the existing explicit
+allowances for navigation, saved scans and lossless packed runtime representations.
+Existing historical data and application documents remain unchanged.
+
+Passed CLI handoff generation: five cases, retaining unknown browser history.
+Passed dependency audits: zero advisories in the full dependency audit.
+Passed git diff --check.
+
+Local Chromium checked To apply and Applied at 1440, 390 and 320 CSS pixels:
+valid same-requisition aliases match; other query requisitions and malformed
+missing-ID records do not. All seven verified email rows remain in Applied
+alongside older recorded applications. No horizontal overflow or script errors;
+loading pages did not write localStorage. External requests were blocked.
+The initial browser probe used a nonexistent selector, then assumed Applied had
+only the seven new emails. Those harness assumptions were corrected without
+changing application behavior or removing historical rows.
+
+Remaining limits
+
+No known failing relevant local check remains. Actual owner-browser records,
+real SSO, employer forms and application outcomes were not exercised. Existing
+vacancy/source and application holds remain separate from passing software tests.
+No new application document was created or recertified. No Site was published.
+Raw private outputs and screenshots are outside Git under
+/workspace/scratch/test-audit-20261018/; only sanitized validation is retained here.

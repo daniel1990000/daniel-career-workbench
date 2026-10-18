@@ -716,3 +716,26 @@ Three additional sends verified with independently reviewed exact PDFs.
 Completion evidence: authoring/email-completion-20261018/REPORT.txt and coverage.json.
 
 18 October — IMPLEMENTED: reconcile verified email sends into the main application list. Earlier send receipts were retained privately but not ticked on the published dashboard. Seven explicit sent facts now supply Applied ticks and Email sent labels; exact source aliases leave To apply. Preserve newer browser edits, notes and outcomes. Completion check: seven sent records, duplicate-role URL suppression, four portal holds unchanged, full suite and private deployment. No new sends.
+
+IMP-032 | 2026-10-18 | High | Test-audit fixes implemented locally; publication not performed
+Observed: sent-email alias matching discarded query requisitions, fragments and
+ports; missing UIDs also compared equal. Distinct or malformed vacancies could
+inherit a sent status and disappear from To apply. Match only explicit nonempty
+UIDs or valid HTTP(S) aliases preserving vacancy-bearing URL fields. Keep older
+browser edits and the seven verified sent facts authoritative.
+Discovery also consumed an identity before title/location eligibility, suppressing
+a later usable capture after an incomplete one. Accept an identity only after
+those gates; reject US Toronto/Markham locations, including state-only forms,
+while retaining explicit Ontario multi-location adverts and review holds.
+Tests reproduced the defects before fixing them. Current test discovery includes
+all Career Ops *.test.mjs files. The supported js-yaml 4.x lock update removes
+the reported parser advisories. No historic executable suite or runtime file
+proved obsolete: published HTML loads all 45 top-level JavaScript modules;
+archive, scanner, download and upstream-preservation consumers remain active.
+Completion check: full npm test, exact runtime derivation, historical preservation,
+705 retained-field checks, recovery/tamper checks, local desktop/mobile queue
+checks, and dependency audit. Evidence and remaining limits are recorded in
+ops/test-audit-20261018/REPORT.txt and VALIDATION.json. No application, source
+scan, browser-history import or employer action belongs to this audit.
+
+IMP032 follow-up,18 October: full revalidation passed85Node/fourPython tests,705fields and4873original-file preservation; npm audit0. Exact private release follows in ops/test-audit-fixes-20261018/RELEASE.json. Initial local-only audit remains historical. No further runtime defect found; existing employer/source holds unchanged.

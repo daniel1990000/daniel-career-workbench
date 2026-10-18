@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
-import {readDashboard,duplicateGroups,locationDecision,reconcile,discover,identity,annotateScreening} from './core.mjs';
+import {readDashboard,duplicateGroups,locationDecision,reconcile,identity,annotateScreening} from './core.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 process.chdir(root);
 const d=JSON.parse(fs.readFileSync('dist/career-ops-report.json'));

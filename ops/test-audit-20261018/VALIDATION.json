@@ -1,0 +1,136 @@
+{
+  "recordedAt": "2026-10-18T06:20:22.544645+00:00",
+  "baselineCommit": "cc43ca728845cd5879c5319fe7260345998752e2",
+  "scope": "Local audit and fixes; no publication, source collection or application action.",
+  "npmTest": {
+    "status": "passed",
+    "nodeTests": 85,
+    "skipped": 0,
+    "pythonArtifactTests": 1,
+    "pythonDocumentChecks": 3,
+    "qualityChecks": 705,
+    "qualityPassed": 705,
+    "preservation": "4873 original files unchanged plus explicitly permitted historical runtime/navigation/scan representations; existing data and documents unchanged.",
+    "runtimeDerivation": "passed",
+    "recoveryTamperChecks": "passed"
+  },
+  "dependencies": {
+    "jsYamlBefore": "4.1.0",
+    "jsYamlAfter": "4.3.2",
+    "audit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "browser": {
+    "checks": [
+      {
+        "width": 1440,
+        "view": "pending",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 100
+      },
+      {
+        "width": 1440,
+        "view": "applied",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 69,
+        "verifiedEmailRows": 7
+      },
+      {
+        "width": 390,
+        "view": "pending",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 100
+      },
+      {
+        "width": 390,
+        "view": "applied",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 69,
+        "verifiedEmailRows": 7
+      },
+      {
+        "width": 320,
+        "view": "pending",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 100
+      },
+      {
+        "width": 320,
+        "view": "applied",
+        "storage": 0,
+        "overflow": 0,
+        "correct": true,
+        "other": false,
+        "invalid": false,
+        "rows": 69,
+        "verifiedEmailRows": 7
+      }
+    ],
+    "errors": [],
+    "priorAttempts": [
+      "Local harness selected nonexistent .job class; corrected to actual #results .job-row without app changes.",
+      "Corrected browser test exposed missing-UID identity bug; added source fix and regression before rerun.",
+      "Initial email count assumed only seven Applied rows; corrected to seven Email sent rows while preserving older recorded applications."
+    ],
+    "scope": "Local Chromium with isolated empty browser storage. External requests blocked; no real application/browser history accessed."
+  },
+  "handoff": {
+    "cases": 5,
+    "history": "unknown from CLI; exported handoff retains that limit"
+  },
+  "proof": {
+    "runtimeConsumers": "All 45 top-level dist JavaScript files are referenced by published HTML; historical overlays also feed runtime/scanner/benchmark paths.",
+    "testDiscovery": "All 31 pre-existing executable test files were already reached by npm test; the new core.test.mjs is included by wildcard.",
+    "retainedProviders": "WeWorkRemotely is imported by liveness-api.mjs; Teamtailor remains selectable and upstream-hash-pinned."
+  },
+  "logHashes": {
+    "/tmp/career-final.log": "610b3f6df1cc068cf992f9fd93d44bf68b9fdf04d13c2a1dc79b045ce3c51e67",
+    "/tmp/career-final-audit.json": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9",
+    "/tmp/career-handoff.log": "4d1be388159885943c7b4c81a470e14eb09e0a4cae6b3d932cfa014ff57e180f",
+    "/tmp/career-startup.log": "0c60ddd241b2f0a93aff1816b2d99ad12e00e77467c91888b33b8959621acd02"
+  },
+  "limits": [
+    "No actual owner browser records, employer form actions, application submissions, real SSO or new PDF factual/visual review.",
+    "Changes remain local and have not been published."
+  ],
+  "testedSourceHashes": {
+    "authoring/career-ops/core.mjs": "46e4c444f36a3159713dc6ed074089495821f43587134395304e4cdfa5600463",
+    "authoring/career-ops/test.mjs": "befe18ab27bc81860bd1d13af38ec983b07254eb020d3d53dc06071c97c7ebe9",
+    "authoring/workbench/email-activity.test.cjs": "ce73dc264273825cd8f436eca8e32d58fbabd8e06c3bec0426eec5b1fa92877c",
+    "dist/to-apply-core.js": "48136e9758c5354428e47719fe4f47b9d3b29c53bcdb1ed1d55b5126e365cbd3",
+    "authoring/career-ops/core.test.mjs": "969d719104a7d5e67e695288caa15010eba066576ff9b860e7ebf9bdf22ee0f4"
+  },
+  "whitespace": "passed",
+  "independentReview": {
+    "status": "passed",
+    "reviewer": "career_tests subagent",
+    "historicalOutcomeProbeCases": 35,
+    "notes": "All retained URL aliases matched; newer edits and historical outcomes remained authoritative without mutation."
+  }
+}

@@ -1,8 +1,9 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.CareerJobList=api;})(typeof window!=='undefined'?window:this,function(){
 'use strict';
 const groups={'Consider':0,'Start here':0,'Next':1,'Verify first':1,'Hold':1,'Selective':2,'Stretch':2,'High stretch':2,'Deprioritize':2,'Optional':3,'Archive':4};
-function normalizeURL(value){try{const u=new URL(value);return u.hostname.toLowerCase().replace(/^www\./,'')+u.pathname.replace(/\/$/,'');}catch{return '';}}
-function emailActivity(job,activity){return (activity?.records||[]).find(a=>a.state==='email_sent_receipt_unconfirmed'&&(a.uid===job.uid||(a.relatedUIDs||[]).includes(job.uid)||[job.url,job.application_url,job.employerUrl].some(u=>u&&(a.urls||[a.url]).some(v=>v&&normalizeURL(u)===normalizeURL(v)))));}
+// Query parameters and fragments may identify distinct ATS requisitions.
+function normalizeURL(value){try{const u=new URL(value);if(!/^https?:$/.test(u.protocol))return null;u.searchParams.sort();return u.protocol+'//'+u.host.toLowerCase().replace(/^www\./,'')+u.pathname.replace(/\/$/,'')+u.search+u.hash;}catch{return null;}}
+function emailActivity(job,activity){return (activity?.records||[]).find(a=>a.state==='email_sent_receipt_unconfirmed'&&((typeof job.uid==='string'&&job.uid.length>0&&(a.uid===job.uid||(a.relatedUIDs||[]).includes(job.uid)))||[job.url,job.application_url,job.employerUrl].some(u=>{const key=normalizeURL(u);return key&&(a.urls||[a.url]).some(v=>key===normalizeURL(v));})));}
 function withEmailActivity(jobs,activity){
  const rows=jobs.map(j=>{const a=emailActivity(j,activity);return a?{...j,email_activity:a}:j;});
  for(const a of activity?.records||[])if(a.state==='email_sent_receipt_unconfirmed'&&!rows.some(j=>j.uid===a.uid))rows.push({uid:a.uid,employer:a.employer,title:a.title,url:a.url,kind:'email',cohort:'Email applications',email_activity:a});

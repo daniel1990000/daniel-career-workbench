@@ -1,0 +1,14 @@
+Audit fixes and release verification — 18 October 2026
+
+This follow-up closes the initial audit with a new full validation. The fixes
+and preserved coverage are detailed in ../test-audit-20261018/REPORT.txt.
+No additional career runtime defect was found. All 85 Node tests, four Python
+unit tests, document checks, 705 field checks and 4,873-file preservation pass.
+The full dependency audit reports zero advisories. Runtime derivation is exact.
+
+The tested changes are ready for the existing owner-private Site. RELEASE.json
+will record actual source, archive, deployment and authenticated access checks.
+Existing seven sent-email records, historical downloads, browser storage keys
+and source/application holds remain intact. No employer message, application,
+live scan or browser-history import is authorized by this engineering fix.
+Actual owner-browser records, real SSO and employer outcomes remain untested.

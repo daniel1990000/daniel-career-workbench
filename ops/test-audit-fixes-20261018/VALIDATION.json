@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "repository": "/workspace/daniel-career-workbench",
+  "head": "cc43ca728845cd5879c5319fe7260345998752e2",
+  "createdAt": "2026-10-18T07:35:16.699077+00:00",
+  "node": "v24.19.0",
+  "npm": "11.9.0",
+  "sourceChangesMade": false,
+  "checks": [
+    {
+      "name": "npm-test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-18T07:34:40.301597+00:00",
+      "finishedAt": "2026-10-18T07:35:16.694812+00:00",
+      "elapsedSeconds": 36.393,
+      "exitCode": 0,
+      "log": "/workspace/scratch/test-audit-fixes-20261018/career/npm-test.log",
+      "logSHA256": "cfee8a3e50a6ed38a58b307eca9b441d6539363091eca0c3fd8bf99fe1ed131e"
+    },
+    {
+      "name": "npm-audit",
+      "command": [
+        "npm",
+        "audit",
+        "--json"
+      ],
+      "startedAt": "2026-10-18T07:34:40.301889+00:00",
+      "finishedAt": "2026-10-18T07:34:41.184570+00:00",
+      "elapsedSeconds": 0.883,
+      "exitCode": 0,
+      "log": "/workspace/scratch/test-audit-fixes-20261018/career/npm-audit.log",
+      "logSHA256": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9"
+    },
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-18T07:34:40.302278+00:00",
+      "finishedAt": "2026-10-18T07:34:41.094489+00:00",
+      "elapsedSeconds": 0.792,
+      "exitCode": 0,
+      "log": "/workspace/scratch/test-audit-fixes-20261018/career/startup.log",
+      "logSHA256": "0c60ddd241b2f0a93aff1816b2d99ad12e00e77467c91888b33b8959621acd02"
+    },
+    {
+      "name": "preservation",
+      "command": [
+        "npm",
+        "run",
+        "check:preservation"
+      ],
+      "startedAt": "2026-10-18T07:34:40.304321+00:00",
+      "finishedAt": "2026-10-18T07:34:44.906496+00:00",
+      "elapsedSeconds": 4.602,
+      "exitCode": 0,
+      "log": "/workspace/scratch/test-audit-fixes-20261018/career/preservation.log",
+      "logSHA256": "3aaa483789e11c6bb4cf2c1c8821b7619b433ecc06c1819ffdbfe99daedac3a6"
+    }
+  ],
+  "allPassed": true,
+  "summary": {
+    "nodeTests": 85,
+    "nodePassed": 85,
+    "nodeFailed": 0,
+    "pythonUnitTests": 4,
+    "npmAudit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "preservation": {
+      "status": "passed",
+      "baselineVersion": 34,
+      "unchangedOriginalFiles": 4873,
+      "allowedNavigationChanges": 2,
+      "allowedSavedScanChanges": 2,
+      "allowedDiscoveryUIChanges": 4,
+      "losslessPackedHistoricalRuntimeChanges": 1,
+      "savedScanVerification": {
+        "runDirectory": "authoring/career-ops/runs/2026-10-18T00-43-29-548Z",
+        "checkedAt": "2026-10-18T00:56:46.054Z",
+        "outputHash": "e3581262d411a241ef682df3a54e78d13ae7f28dc63d282811aa423fe3550998"
+      },
+      "existingDataAndDocumentsUnchanged": true,
+      "browserHistory": "Not accessible from this source check; storage keys and browser behavior are covered by regression tests."
+    },
+    "fieldPreservation": {
+      "cases": 47,
+      "checks": 705,
+      "passed": 705,
+      "failed": 0,
+      "allPassed": true
+    },
+    "candidateRecovery": {
+      "arm": "candidate",
+      "datesRetained": true,
+      "tamperRejected": true,
+      "detail": "        if(!['boards','checks'].includes(row.kind)||typeof row.key!=='string'||row.binding!==binding||hash(row.value)!==row.sha256||name!==hash(row.kind+':'+row.key)+'.json')throw Error('Retained availability hash changed or incompatible checkpoint result.');"
+    },
+    "nativeNetworkRequestsInRecovery": 0
+  },
+  "artifacts": [
+    {
+      "name": "quality",
+      "path": "/workspace/scratch/test-audit-fixes-20261018/career/quality.json",
+      "sha256": "d9a9599e2e4f4ca813d262675fd7075ea70b81e7ff23b658aeff771b5adb4731"
+    },
+    {
+      "name": "recovery",
+      "path": "/workspace/scratch/test-audit-fixes-20261018/career/recovery.json",
+      "sha256": "9fcb7572b532a66601a07c493620e796ac4aa9f22494d134cca2966a8073e7d2"
+    }
+  ],
+  "testedFiles": [
+    {
+      "path": "package.json",
+      "sha256": "ad2d6b54696c091e0843e48963bdad426a43bfefe4d6f466dab1968279b65e03"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "7cd11243d9033c33ff5206e5172f722eb5f030b8b7a913b79f062d3dd16a9266"
+    },
+    {
+      "path": "authoring/career-ops/core.mjs",
+      "sha256": "46e4c444f36a3159713dc6ed074089495821f43587134395304e4cdfa5600463"
+    },
+    {
+      "path": "authoring/career-ops/core.test.mjs",
+      "sha256": "969d719104a7d5e67e695288caa15010eba066576ff9b860e7ebf9bdf22ee0f4"
+    },
+    {
+      "path": "authoring/career-ops/test.mjs",
+      "sha256": "befe18ab27bc81860bd1d13af38ec983b07254eb020d3d53dc06071c97c7ebe9"
+    },
+    {
+      "path": "dist/to-apply-core.js",
+      "sha256": "48136e9758c5354428e47719fe4f47b9d3b29c53bcdb1ed1d55b5126e365cbd3"
+    },
+    {
+      "path": "authoring/workbench/email-activity.test.cjs",
+      "sha256": "ce73dc264273825cd8f436eca8e32d58fbabd8e06c3bec0426eec5b1fa92877c"
+    }
+  ]
+}
