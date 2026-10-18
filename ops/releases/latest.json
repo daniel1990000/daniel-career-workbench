@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-18T03:41:15.378814+00:00",
+  "publishedAt": "2026-10-18T05:13:27.819393+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 47,
-  "deployedSourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
+  "publishedVersion": 48,
+  "deployedSourceCommit": "790c52331f84fa60ee94367fe43429bb0fc07ec6",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "primaryJobsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/index.html?view=pending",
   "researchReviewsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/search-reviews.html",
@@ -15,44 +15,45 @@
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/application-setup-20261018/RELEASE.json",
+  "releaseReceipt": "ops/application-batch-20261018/RELEASE.json",
   "validation": {
-    "nodeTests": 76,
-    "localBrowserVisits": 12,
-    "hostedReadbackFiles": 102,
+    "nodeTests": 77,
+    "browserReceipt": "ops/application-batch-20261018/BROWSER.json",
+    "hostedReadbackFiles": 110,
     "allHostedBytesMatch": true,
-    "receipt": "ops/application-setup-20261018/VALIDATION.json"
+    "receipt": "ops/application-batch-20261018/VALIDATION.json"
   },
   "nativeArchive": {
     "archive_format": "tar",
-    "sediment_file_id": "file_00000000131481f588aa9d23f17d8fda",
-    "content_hash": "sha256:c783df444f35120f4365c93d2cc04f17ef59ad5e5e1be5a7c3b466bd2902002f",
-    "size_bytes": 267857920,
-    "file_count": 5011,
+    "sediment_file_id": "file_00000000eabc81f58abae1d55f882aae",
+    "content_hash": "sha256:365c783f30472197bdc1d494e648c98a33defe1fe73245210a75128565f5fabb",
+    "size_bytes": 267970560,
+    "file_count": 5018,
     "limitBytes": 268435456,
-    "headroomBytes": 577536
+    "headroomBytes": 464896
   },
   "previousRelease": {
-    "publishedVersion": 46,
-    "deployedSourceCommit": "39fbf3f6202f6b643eabfa42028fadeb0ce0a726",
-    "releaseReceipt": "ops/to-apply-20261018/RELEASE.json"
+    "publishedVersion": 47,
+    "deployedSourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
+    "releaseReceipt": "ops/application-setup-20261018/RELEASE.json"
   },
-  "noApplicationsOrEmployerMessages": true,
-  "actualUserBrowserHistory": "unknown; all live counts depend on browser records",
+  "noApplicationsOrEmployerMessages": false,
+  "actualUserBrowserHistory": "User-supplied original backup exported2026-10-18T04:36:57.567Z:6explicit overrides (3applied,1closed,2pending); known source defaults retained. Absence is not universal proof of never applying.",
   "limitations": [
-    "Actual signed-in browser tools are unavailable; TinyFish requires installation/connection and verification before submission.",
-    "Candidate facts remain user reported; exact permit day/printed conditions, future sponsorship and saved contact monitoring are unresolved.",
-    "All per-role qualification, form, document and prior-submission checks remain.",
-    "Setup exports are instruction files, not executable submissions.",
-    "Receipt-only follow-up advances Git HEAD while deployed dist stays byte-identical."
+    "One application email sent; no employer acknowledgement observed. Do not resend.",
+    "Two portal submission attempts stopped at verification without receipt; check before retrying.",
+    "Klick human verification and Dentsu employer account access require Daniel.",
+    "Remote TinyFish exact-file transfer remains unverified; local uploads/parser verified.",
+    "Exact permit day/printed conditions and individual final employment/NOC interpretation remain unresolved.",
+    "Receipt-only follow-up advances Git HEAD while deployed dist stays unchanged."
   ],
   "automations": [],
   "applicationSettingsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/application-settings.html",
   "applicationSetup": {
     "configured": true,
-    "browserProvider": "TinyFish",
-    "browserInstalledOrConnected": false,
-    "actualBrowserToolsAvailable": false,
+    "browserProvider": "TinyFish and supported local browser",
+    "browserInstalledOrConnected": true,
+    "actualBrowserToolsAvailable": true,
     "submissions": 0,
     "profileSource": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
     "currentPermitType": "open",
@@ -64,6 +65,14 @@
       55000,
       65000
     ],
-    "preferredIsNotCap": true
+    "preferredIsNotCap": true,
+    "activity": "Five exact vacancy outcomes; no false Submitted flags",
+    "outcomes": {
+      "emailSent": 1,
+      "employerConfirmedSubmissions": 0,
+      "portalSubmissionAttempts": 2,
+      "humanOrVerificationHolds": 3,
+      "employerSignInHolds": 1
+    }
   }
 }

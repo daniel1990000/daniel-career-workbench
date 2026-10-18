@@ -1,0 +1,30 @@
+{
+  "publishedAt": "2026-10-18T05:13:27.819393+00:00",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "sourceCommit": "790c52331f84fa60ee94367fe43429bb0fc07ec6",
+  "versionNumber": 48,
+  "versionId": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_88df8d0ca3288191a831ceae905985f0",
+  "deploymentId": "appgdep_6ad4556b4ec48191b921146128eec1f1",
+  "status": "succeeded",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "archive": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_00000000eabc81f58abae1d55f882aae",
+    "content_hash": "sha256:365c783f30472197bdc1d494e648c98a33defe1fe73245210a75128565f5fabb",
+    "size_bytes": 267970560,
+    "file_count": 5018
+  },
+  "archiveHeadroomBytes": 464896,
+  "localPackageReceipt": "ops/application-batch-20261018/PACKAGE.json",
+  "validationReceipt": "ops/application-batch-20261018/VALIDATION.json",
+  "ownerReadback": "ops/application-batch-20261018/OWNER-READBACK.json",
+  "applicationOutcomes": {
+    "emailSent": 1,
+    "employerConfirmedSubmissions": 0,
+    "portalSubmissionAttempts": 2,
+    "humanOrVerificationHolds": 3,
+    "employerSignInHolds": 1
+  },
+  "noUnattendedSchedule": true
+}

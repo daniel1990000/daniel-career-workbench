@@ -4,5 +4,25 @@
   "scope": "Reconcile uploaded original browser backup and progress authorized suitable applications.",
   "tokens": null,
   "costUSD": null,
-  "startedAt": "2026-10-18T04:37:41.591659+00:00"
+  "startedAt": "2026-10-18T04:37:41.591659+00:00",
+  "completedAt": "2026-10-18T05:16:06.853021+00:00",
+  "completeSessionSeconds": 2330.9,
+  "activeSeconds": null,
+  "wallet": {
+    "beforeUSD": "10.584",
+    "afterUSD": "10.392",
+    "afterAsOf": "2026-10-18T05:12:18.968Z",
+    "autoReload": "unconfigured",
+    "topUpsRequested": false,
+    "note": "Observed balance differenceUSD0.192; this is not total model/tool/session cost. No browser-minute charge separately established."
+  },
+  "notes": [
+    "Original user backup retained and reconciled; direct contact confirmation retained.",
+    "One KCI application email sent with exact reviewed files; Sent readback verified. No employer acknowledgement.",
+    "One SterlingApply and oneLiminaSubmit attempt; no receipt, no retries or CAPTCHA bypass.",
+    "Dentsu employer sign-in and Klick human verification blocked further work.",
+    "Two new PDFs independently reviewed;77Node tests and required Python/preservation/quality checks passed.110live file hashes match deployed privatev48.",
+    "Waiting, source checks, failed derivation checks, corrections, browser retries and publication included in the timed envelope. Unknown tokens and total costs remain unknown.",
+    "Owned application/QA browsers and preview stopped; no unattended service enabled."
+  ]
 }
