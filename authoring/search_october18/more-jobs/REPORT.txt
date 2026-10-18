@@ -47,7 +47,13 @@ strict canonical-wrapper and deep-object-baseline checks protect its exact data.
 Fifteen local Chromium page/viewport checks passed at 1440/390/320 pixels, with
 no runtime errors/overflow. The actual 1,019-row CSV has individual reasons/gaps/
 next actions. All 80 files of the actual browser ZIP match retained source bytes.
-Private publication, exact commit and owner readback follow in release receipts.
+Published owner-private version45 from exact source fa98a9c9e49223c676f9209d518d866653067058.
+Both Git remotes carried this tested source before deployment. The native
+archive is 267806720 bytes, leaving 628736 bytes below the limit.
+Authenticated owner readback matched all 97 checked runtime/download files to the
+exact source, including the new ranked data and packed historical runtime.
+Release receipts retain exact hashes; the final receipt-only commit changes no
+deployed dist bytes. The old configured-scan source date is intentionally retained.
 
 Effort: ledger began after initial setup/recovery; complete-session start, active
 seconds, provider tokens and cost remain unknown. No unattended monitoring.

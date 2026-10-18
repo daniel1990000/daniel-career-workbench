@@ -1,5 +1,5 @@
 {
-  "status": "local checks passed; publication pending",
+  "status": "passed; privately published and exact owner readback verified",
   "addedLeads": 340,
   "totalSavedLeadURLs": 1019,
   "capturedCandidates": 507,
@@ -38,5 +38,11 @@
     "Isolated local browser storage cannot inspect actual user history.",
     "Initial quote assertions stopped two draft review scripts before any write; corrected exact anchors then passed.",
     "Web-search tool returned an empty error during an optional additional primary lookup; no web search result was treated as evidence."
-  ]
+  ],
+  "publishedVersion": 45,
+  "sourceCommit": "fa98a9c9e49223c676f9209d518d866653067058",
+  "ownerReadbackExactFiles": 97,
+  "nativeArchiveBytes": 267806720,
+  "nativeArchiveHeadroomBytes": 628736,
+  "testLogSha256": "4dc3bbb58881853c97c6ad70b121636d9fb00f0dd4a5ffaf5158800783030f1a"
 }
