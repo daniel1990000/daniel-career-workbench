@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "source": "Daniel's direct replies in this conversation on 18 October 2026",
+  "originalReplies": {
+    "salary": "well 45 is a bit shitty but honestly I'm happy with anything at this point aeclong as it's above 50 but preferably 55 or 65 at least you know",
+    "expiry": "Feb 2029",
+    "permitAndStart": "open amd immediately"
+  },
+  "confirmed": {
+    "workPermitType": "open",
+    "workPermitExpiryMonth": "2029-02",
+    "availability": "immediately",
+    "salaryCurrency": "CAD",
+    "minimumBaseAnnualExclusive": 50000,
+    "preferredBaseAnnualFrom": 55000,
+    "preferredBaseAnnualTarget": 65000,
+    "preferredSalaryIsNotACap": true
+  },
+  "interpretation": "Salary numbers are interpreted as Canadian annual base salary in the Toronto/GTA career-search context. Jobs with undisclosed or overlapping pay ranges require a salary check rather than an invented pay figure.",
+  "unknown": [
+    "exact permit expiry day",
+    "other printed work-permit conditions",
+    "future sponsorship answer",
+    "current monitoring of saved contact email/phone"
+  ],
+  "supersedes": {
+    "priorPermitExpiryMonth": "2028-02",
+    "sourceReference": "authoring/current_preferences.md",
+    "scope": "February 2029 supersedes February 2028 for all new preparation and application answers. Preserve historical source/document bindings; do not silently rewrite them.",
+    "sourceSha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+    "exactEarlierClaim": "Daniel confirmed his current work permit expires in February 2028.",
+    "reconciliation": "Any dependent current answer, requirement, document or example using the superseded expiry must be held for reconciliation. Historical source and artifact bytes retain their original bindings."
+  },
+  "authorizationContext": {
+    "userRequest": "How to setup so you apply to all of them for me",
+    "userAcceptance": "Okay so let's set it up",
+    "scope": "Set up suitable career applications on Daniel's behalf, highest-ranked first, using only confirmed facts. Preserve mandatory qualification, current-form, document and prior-application checks. This is not a request for unrelated outreach or a background schedule."
+  }
+}

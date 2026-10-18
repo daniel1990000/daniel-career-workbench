@@ -109,3 +109,28 @@ npm run prepare:interview -- --request work/request.json --store work/complete-b
 The source-checked WCH pilot remains held. Read
 `ops/workflow-stages-20261017/REPORT.txt` and its evidence directory for the exact
 public-form inspection, missing questionnaire checks and effort limits.
+
+## Applications on Daniel’s behalf —18October2026
+
+The user requested suitable applications on their behalf and accepted setup.
+Use application-settings.html for the reusable profile and next10 queue. The
+current confirmed facts are in candidate-evidence/application-settings-confirmation-20261018.json:
+open Canadian work permit, expiry month February2029 (correcting February2028),
+immediate start, CAD annual base above50,000 with55,000–65,000+ preferred. Exact
+expiry day, other printed conditions, future sponsorship and saved contact
+monitoring remain unconfirmed. Preserve historical sources and document bindings;
+reconcile the old permit answer rather than silently rebinding past artifacts.
+
+The source-confirmation bank appends the new permit claim with no automatic
+requirement attachment or gate clearance. Existing preparations and outcomes stay
+unchanged. The separate application-settings browser key joins complete backups;
+old backups retain current settings, and conflicting settings are rejected.
+
+TinyFish was found and suggested through the integration directory, but actual
+installation/connection and browser tools were not available during setup. No
+submission engine, background agent or schedule is enabled by this static page.
+Verify the actual connected tools and supported login/profile flow first. Never
+ask for passwords, cookies, login codes or session exports in chat. Apply only
+within the standing career rules after current advert, qualifications, form,
+documents and prior-submission checks. A setup export is not a cleared or submitted
+application. Employer confirmation is required before recording Submitted.

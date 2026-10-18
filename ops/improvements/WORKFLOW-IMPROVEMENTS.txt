@@ -641,3 +641,24 @@ The first test attempt exposed an outdated fixture/default and missing optional
 fallback; corrected fixtures now load the real new modules, while the fallback
 still renders the earlier list if the new data cannot load. Historical data,
 PDFs, browser storage keys and all original download links are retained.
+
+IMP-030 | 2026-10-18 | High | Application setup implemented; browser connection remains external
+Observed: the user requested applications on their behalf, but the static Site
+and current tools cannot operate signed-in employer sessions. Plugin discovery
+found TinyFish with advertised browser/profile/form capabilities; installation
+and actual executable tools remain unverified, so the UI truthfully shows not
+connected. No fake Apply all button, background worker or submission receipt.
+The user then corrected permit expiry from February2028 to February2029, confirmed
+an open permit and immediate start, and set annual CAD base above50,000 with
+55,000–65,000+ preferred. An appended original confirmation preserves those exact
+replies and supersedes the old month without altering historical source/PDF
+bindings. The shared bank appends a month-only claim without clearing any gate.
+Application settings, first10 instructions and per-role holds are now available;
+source/tailoring/history/form checks remain required. Saving settings never
+changes application outcomes. Complete backups include the new profile key;
+old backups retain current settings and conflicting settings fail before writes.
+Completion check:76 Node tests plus required checks pass;12 real local browser
+page/viewport checks, actual next10 export, four-store backup/restore and a
+conflicting-profile backup test pass. Current contact monitoring, exact permit
+day/other printed conditions and future sponsorship remain unconfirmed. Actual
+submission requires the installed/connected browser tool and current role checks.

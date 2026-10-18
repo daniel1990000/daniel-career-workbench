@@ -1,0 +1,40 @@
+{
+  "status": "local setup checks passed; publication pending; browser submission connection unavailable",
+  "nodeTests": 76,
+  "nodeFailures": 0,
+  "fullRepositorySuite": "passed including Python/preservation/derivation/quality/recovery",
+  "browserViews": 12,
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "actualBatchExport": 10,
+  "profileSavePreservesApplicationAndPreparationStores": true,
+  "completeBackupRoundTrip": true,
+  "conflictingProfileBackupRejected": true,
+  "executorConnected": false,
+  "submissions": 0,
+  "newPDFs": 0,
+  "currentPermit": {
+    "type": "open",
+    "expiryMonth": "2029-02",
+    "exactDay": null,
+    "otherPrintedConditions": null
+  },
+  "availability": "immediately",
+  "salary": {
+    "annualBaseCADAbove": 50000,
+    "preferredFrom": 55000,
+    "preferredTarget": 65000,
+    "targetIsNotCap": true
+  },
+  "testLogSha256": "285f4b12a2a96ec70ebf79985c0866730938302e4a09724a78463054a2dba90a",
+  "limits": [
+    "TinyFish found in the directory but not installed/connected; executable tools and actual login/profile behavior unverified.",
+    "Browser QA uses an isolated synthetic contact confirmation, not actual user confirmation/history.",
+    "Current contact monitoring, exact expiry day/other printed conditions/future-sponsorship answer remain unknown.",
+    "Existing per-role eligibility, current form, reviewed documents and prior-submission checks remain."
+  ],
+  "materialCorrection": "Exact prior preference-source SHA and earlier February2028 claim retained; new source supersedes that claim. All dependent current uses require reconciliation; historical bindings remain unchanged."
+}

@@ -33,6 +33,32 @@
           "requirement-10"
         ]
       }
+    },
+    {
+      "id": "permit-open-expiry-20261018",
+      "evidence": {
+        "id": "permit-open-expiry-20261018",
+        "claim": "Daniel reports an open Canadian work permit expiring in February 2029, month only; this supersedes the earlier February 2028 value.",
+        "kind": "confirmed",
+        "sourceIds": [
+          "application-settings-user-20261018"
+        ],
+        "level": "User-reported open permit and expiry month. Exact day, other printed conditions and future-sponsorship answer are unconfirmed.",
+        "verification": "supported",
+        "confirmedAt": "2026-10-18T03:32:57.580443+00:00"
+      },
+      "sources": [
+        {
+          "id": "application-settings-user-20261018",
+          "kind": "candidate",
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "capturedAt": "2026-10-18T03:32:57.580443+00:00",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9",
+          "original": true,
+          "summary": "Direct replies: corrected February 2029 expiry, open permit, immediate start and annual salary preference. Exact expiry day/other printed conditions/future sponsorship remain unknown."
+        }
+      ],
+      "attachTo": {}
     }
   ]
 }

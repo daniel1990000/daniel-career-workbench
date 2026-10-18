@@ -1,3 +1,5 @@
+Latest application setup: user requested suitable applications on their behalf and confirmed open work permit, expiry month February2029 (supersedes February2028), immediate start, salary aboveC$50k withC$55–65k+ preferred. Read authoring/candidate-evidence/application-settings-confirmation-20261018.json and ops/application-setup-20261018/. Preserve old source/document bindings and reconcile old permit answers before reuse. TinyFish was suggested but is not yet verified connected; no submissions or background schedule.
+
 Latest UI correction: main index opens one To apply list, highest rank first, combining old career records and all non-archived reviewed leads. See ops/to-apply-20261018/REPORT.txt and exact publication receipts. Source/application holds remain; real browser counts vary.
 
 Latest additional-jobs sweep: 340 ranked leads added;1,019 total saved reviewed URLs. Read authoring/search_october18/more-jobs/REPORT.txt and exact RELEASE/VALIDATION/OWNER-READBACK receipts. Newest additions is the default filter; source-limited and application holds remain. No application or employer contact.
