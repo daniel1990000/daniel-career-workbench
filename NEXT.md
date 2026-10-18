@@ -1,3 +1,5 @@
+Latest additional-jobs sweep: 340 ranked leads added;1,019 total saved reviewed URLs. Read authoring/search_october18/more-jobs/REPORT.txt and exact RELEASE/VALIDATION/OWNER-READBACK receipts. Newest additions is the default filter; source-limited and application holds remain. No application or employer contact.
+
 Latest follow-up: all679 saved lead URL reviews are retained in authoring/search_october18/all-review/REPORT.txt and reviews.json. Read its release/validation receipts before resuming. Source-limited reviews remain held; ten current prepared pairs do not imply submissions.
 
 18 October current result: owner-private version 43 is live. See authoring/search_october18/REPORT.txt, VALIDATION.json and RELEASE.json. Ranking and the wider saved hunt are in /ranked-jobs.html. Six independently reviewed pairs remain held before any application decision. Do not repeat the completed broad search without a new request.

@@ -1,0 +1,42 @@
+{
+  "status": "local checks passed; publication pending",
+  "addedLeads": 340,
+  "totalSavedLeadURLs": 1019,
+  "capturedCandidates": 507,
+  "excludedCandidates": 167,
+  "newBatchByDecision": {
+    "Consider": 1,
+    "Verify first": 29,
+    "Deprioritize": 296,
+    "Optional": 14
+  },
+  "completeAdvertReviews": 6,
+  "targetedSourceScreens": 334,
+  "nodeTests": 72,
+  "nodeFailures": 0,
+  "fullRepositorySuite": "passed including Python, preservation, generated-source, quality and recovery checks",
+  "unchangedHistoricalOriginalFiles": 4873,
+  "losslessHistoricalPackedRuntimeChanges": 1,
+  "browserViews": 15,
+  "browserErrors": [],
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "filtersChecked": 9,
+  "csvRows": 1019,
+  "actualZipExactFiles": 80,
+  "sourceQuoteAndCandidateHashes": "compile-more.py and --check passed for every included/excluded disposition",
+  "existingPreparedPairs": 10,
+  "newPDFs": 0,
+  "newApplications": 0,
+  "limits": [
+    "Source screening is not employer approval, eligibility clearance, a unique hiring-seat count or evidence of no earlier submission.",
+    "Six new-batch complete-advert reviews; 334 targeted qualification/source screens still need current complete employer checks.",
+    "The latest main configured 77-feed scan retains its original source date; this additional source sweep does not replace that snapshot.",
+    "Isolated local browser storage cannot inspect actual user history.",
+    "Initial quote assertions stopped two draft review scripts before any write; corrected exact anchors then passed.",
+    "Web-search tool returned an empty error during an optional additional primary lookup; no web search result was treated as evidence."
+  ]
+}

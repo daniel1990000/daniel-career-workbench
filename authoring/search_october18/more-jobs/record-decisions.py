@@ -1,0 +1,12 @@
+"""Helpers for explicit parent decisions. No automatic fit classification."""
+import json,re,html,datetime
+from pathlib import Path
+A=Path(__file__).parent
+rows={r['id']:r for r in json.loads((A/'review-inventory.json').read_text())}
+p=A/'parent-decisions.json';decisions=json.loads(p.read_text())if p.exists()else{}
+norm=lambda s:re.sub(r'\s+',' ',html.unescape(s)).strip()
+evidence={'data':('Paid AI source/data quality review, academic SPSS survey analysis and confirmed Excel PivotTables/VLOOKUP provide transferable evidence. They do not establish specialist commercial analytics or programming tenure.',['ai_review','spss','excel']),'research':('The climate-policy MSc, stakeholder interviews, NVivo and policy-document analysis support research methods. Professional domain leadership, specialist modelling and management are credited only when separately established.',['degree_msc','dissertation','nvivo','ai_review']),'editorial':('Paid scientific/policy AI review, source/citation checking, text revision and the independent Sahel Futures project provide writing and editorial examples. Publication credit and specialist industry tenure remain separate.',['ai_review','current_ai','sahel']),'business':('The Marketing BA, two client WordPress website projects and confirmed Excel support business/project examples; no client-project duration, formal IT business-analysis tenure or unconfirmed software proficiency is inferred.',['degree_ba','web','excel']),'none':('No excluded retail/hospitality/service work is used as evidence. Current confirmed education, AI review and project facts are preserved.',['degree_ba','degree_msc','ai_review'])}
+def add(n,decision,anchor,gap,reason=None,kind='data',include=True,action=None):
+ ident=f'MJ-R{n:04}';r=rows[ident];assert norm(anchor).casefold()in norm(r['fullText']).casefold(),(ident,anchor)
+ match,ids=evidence[kind];decisions[ident]={'decision':decision,'reason':reason or f"{r['title']} calls for {gap[0].lower()+gap[1:]}",'biggestGap':gap,'evidenceMatch':match,'candidateEvidenceIds':ids,'sourceQuotes':[anchor],'nextAction':action or('Resolve this exact requirement and current employer/employee/Ontario terms before preparing an application.'if decision in ['Consider','Verify first']else'Deprioritize unless previously unrecorded direct evidence changes this requirement.'),'include':include,'reviewedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'reviewer':'/root'}
+def save():p.write_text(json.dumps(decisions,ensure_ascii=False,indent=2)+'\n');print('PARENT DECISIONS',len(decisions))

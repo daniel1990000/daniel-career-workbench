@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-10-18T02:18:47.404Z",
+  "dashboardRows": 1055,
+  "dashboardIdentityCount": 1043,
+  "previous679IdentityCount": 679,
+  "sourcePoolRows": 542,
+  "newUniqueStrictGeoCompleteBodies": 25,
+  "byProvider": {
+    "ashby": 6,
+    "greenhouse": 12,
+    "lever": 4,
+    "workday": 3
+  },
+  "byCaptureSource": {
+    "current_2026-10-18_scan": 12,
+    "prior_2026-10-18_wider281_board_capture": 13
+  },
+  "fitReview": "not performed; cards are source excerpts only",
+  "activeStatus": "public listing remained in captured public feed at capture time; not rechecked after capture",
+  "completeBodyDefinition": "nonempty employer API body with extracted qualification cue; no exact 4,000-char clipped bodies; exclusions from both bounded history sets and non-GTA cities applied",
+  "notIncluded": "Canada-remote leads (handled by parent); source rows with unresolved/body-only excerpts; closed/expired not independently checked"
+}

@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada",
+      "page": 1,
+      "rows": 100,
+      "capturedAt": "2026-10-18T02:18:22.952378+00:00",
+      "path": "work/more-jobs-o18/jobicy/01.json.gz",
+      "rawSha256": "2b8a611febc4898ba9316ae56077aafe4d277161d5301ac0b5a8f8d1e1cff9d7"
+    },
+    {
+      "url": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada&cursor=AgAAAABq1CT6AAAAAGrLJbEAAAAAAAJdcAOzKI0Bki-FL-ODW5wmrlNJaiwLy8BvoRF1Ia3CB18WlnOlx6OIuZz2syg8l1VNKtS49osJZmsaQOrcZ3s-qqc",
+      "page": 2,
+      "rows": 12,
+      "capturedAt": "2026-10-18T02:18:24.432172+00:00",
+      "path": "work/more-jobs-o18/jobicy/02.json.gz",
+      "rawSha256": "40230431f6ff66fff4945338ab8a58e709c75776af4b99b96f04eed7b44a4fef"
+    }
+  ],
+  "candidateCount": 3
+}

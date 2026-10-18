@@ -1,0 +1,293 @@
+{
+  "requests": [
+    {
+      "query": "analyst",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:26:53.955213+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "9ed55fcf939570d7ee368cc503f1a3ff2ce3610acd0637ca8536b1a536171ffa",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-01.json.gz"
+    },
+    {
+      "query": "analyst",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:26:55.593914+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "d4c0bc2474dcbf7f13f86e97a83e9e4ef135463ebb462a2cd76ffe48aa791434",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-02.json.gz"
+    },
+    {
+      "query": "analyst",
+      "page": 3,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=3&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:26:57.150968+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "30a53e854f53f5961cc953634093af4606eebf2c889f79eda1772cc0c44a36e9",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-03.json.gz"
+    },
+    {
+      "query": "analyst",
+      "page": 4,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=4&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:26:58.736851+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "7879f73722553249242989fcd27c34752e9d1293ca83ded184425a51621fdf26",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-04.json.gz"
+    },
+    {
+      "query": "analyst",
+      "page": 5,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=5&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:00.309474+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 3,
+      "rawSha256": "067968d6b7cb48c047d5b4fd548cb1e4a368fa4e21f7385bee261edd5df505ed",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-05.json.gz"
+    },
+    {
+      "query": "analyst",
+      "page": 6,
+      "url": "https://himalayas.app/jobs/api/search?q=analyst&country=CA&employment_type=Full+Time&page=6&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:01.847316+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "6076362a57cafe88cae03c7d7d446944aefcbac8ae37307255fb16d3f29f5ad6",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-analyst-06.json.gz"
+    },
+    {
+      "query": "research",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=research&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:03.313412+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "c7f088df437fc44bd92be6a4b1f6b33146e60d7c388d5c1e0cf6bd7c8a4ccb88",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-research-01.json.gz"
+    },
+    {
+      "query": "research",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=research&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:04.770274+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "8bf0fd382c37d7f68bb6e2f2d52092bbf1b8d9fe8f5d3f0229f294ba07c087a4",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-research-02.json.gz"
+    },
+    {
+      "query": "research",
+      "page": 3,
+      "url": "https://himalayas.app/jobs/api/search?q=research&country=CA&employment_type=Full+Time&page=3&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:06.433582+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "12a48ad75133c819fdff6f30eca22110817d6da88618d8cf745c13d1f7bbbd73",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-research-03.json.gz"
+    },
+    {
+      "query": "research",
+      "page": 4,
+      "url": "https://himalayas.app/jobs/api/search?q=research&country=CA&employment_type=Full+Time&page=4&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:08.005319+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "e01e54d6923e9f86fbbf091c6f7239df6d0a77f32003970969e6b0d908d6bca7",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-research-04.json.gz"
+    },
+    {
+      "query": "research",
+      "page": 5,
+      "url": "https://himalayas.app/jobs/api/search?q=research&country=CA&employment_type=Full+Time&page=5&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:09.650126+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "9170253ca14c096a3b2a949e782796b5decc98a83f17981931cfa96ac29efdac",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-research-05.json.gz"
+    },
+    {
+      "query": "writer",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=writer&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:11.007605+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 11,
+      "rawSha256": "fd7803d27279f9b226cc0c662be9d5278242cc53a1a45a4180621d7ee4322bb8",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-writer-01.json.gz"
+    },
+    {
+      "query": "writer",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=writer&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:12.516909+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "10f31b8aeafb8790f39c5f5c1faf467f0512112ec341ccbcca19d80c3c7328a6",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-writer-02.json.gz"
+    },
+    {
+      "query": "editor",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=editor&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:13.805190+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 2,
+      "rawSha256": "938e91817618a7d54b870559a02110616973d26b24264d9665d6882d83aa2820",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-editor-01.json.gz"
+    },
+    {
+      "query": "editor",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=editor&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:15.137827+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "11cdc4d2a814e2a67d66de28414cfe9b5b1b105d62fa70a691df23765b10806c",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-editor-02.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:16.565988+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "543879e97a1b4de458761b077c1a44fe9f7fa7a6a8b3cbfd7572f31752544a65",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-01.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:18.001762+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "80166ac3a056bb0fad848367a96edd79d6635a7abd616b11aa5d82ab0eff2838",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-02.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 3,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=3&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:19.460560+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "e9db66e7a47d66755d712ca360b1b961d8cef187d1666146584e992a09eba240",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-03.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 4,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=4&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:20.974278+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "1da72e7dd0026effe7ca63870b9a13c20dd8754fa2909e706b7d9be72af63eac",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-04.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 5,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=5&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:22.561870+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 20,
+      "rawSha256": "3f7aadca73fe268c9e75cb9c082adaf9d166ef85dc97b951f7f76cc3c34c5b6b",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-05.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 6,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=6&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:24.204961+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 12,
+      "rawSha256": "5c5358cdbfc44928c835bb1001650994233c995740b36ad79fd4f166d5ab5baa",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-06.json.gz"
+    },
+    {
+      "query": "coordinator",
+      "page": 7,
+      "url": "https://himalayas.app/jobs/api/search?q=coordinator&country=CA&employment_type=Full+Time&page=7&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:25.650710+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "e643f8c625c5b05e5ea899aaef0c51e31815962871e438e469c03bdaeb99315f",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-coordinator-07.json.gz"
+    },
+    {
+      "query": "policy",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=policy&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:26.984152+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 8,
+      "rawSha256": "2ca767d773ac75b0d6359e6f84b53332333248759e97f07d4fdd3fcc0c6268c7",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-policy-01.json.gz"
+    },
+    {
+      "query": "policy",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=policy&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:28.398606+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "600947c47ab46b22b67fffc1fed4e856ffbb114a67795104d6129f3ab3f04b13",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-policy-02.json.gz"
+    },
+    {
+      "query": "environmental",
+      "page": 1,
+      "url": "https://himalayas.app/jobs/api/search?q=environmental&country=CA&employment_type=Full+Time&page=1&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:29.659282+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 3,
+      "rawSha256": "09946cc78e53811e47fc6676872e9a26519d561826d1337530da84d34d011527",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-environmental-01.json.gz"
+    },
+    {
+      "query": "environmental",
+      "page": 2,
+      "url": "https://himalayas.app/jobs/api/search?q=environmental&country=CA&employment_type=Full+Time&page=2&sort=recent&seniority=Entry-level",
+      "capturedAt": "2026-10-18T02:27:31.105268+00:00",
+      "capture": "fresh public API",
+      "httpStatus": 200,
+      "rows": 0,
+      "rawSha256": "513fa14fb6b259013e2135ba917b3a635f5a4827f1d36a5f36d46a3899b45d3d",
+      "rawPath": "work/more-jobs-o18/remote-entry-feeds/himalayas-environmental-02.json.gz"
+    }
+  ],
+  "failures": [],
+  "excludedGeoOrExpired": [],
+  "limit": "Keyword/page caps; API-country labels do not override employer restrictions or establish an employee relationship."
+}

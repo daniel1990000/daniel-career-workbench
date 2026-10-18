@@ -1,0 +1,10 @@
+import json,hashlib,datetime,re
+from pathlib import Path
+A=Path(__file__).parent;p=A/'review-inventory.json';rows=json.load(open(p));idx=json.load(open(A/'goodwork-index.json'));old=json.load(open(A/'previous-679-identities.json'));old+=json.load(open(A/'current-dashboard-identities.json'))['rows'];norm=lambda s:re.sub(r'[^a-z0-9]','',s.lower());seen={(norm(x['employer']),norm(x['title']))for x in old}
+selections=[(0,'ClearWater Futures Foundation','Ontario remote/hybrid'),(1,'Toronto and Region Conservation Authority','Toronto ON'),(2,'Wildlife Conservation Society Canada','Toronto ON / hybrid'),(3,'LGL','Greater Toronto Area ON'),(4,'Environmental Defence Canada','Toronto or Ottawa ON'),(6,'Forests Canada','Canada remote/hybrid'),(7,'Nature Conservancy of Canada','Toronto ON preferred'),(8,'Living Lakes Canada','Canada remote'),(10,'Environmental Defence Canada','Toronto or Ottawa ON'),(13,'Dunsky Energy + Climate Advisors','Toronto / Montreal / Vancouver hybrid'),(14,'EnvironFocus','Mississauga / GTA ON')]
+for i,em,loc in selections:
+ x=idx[i];j=json.load(open(A/'targeted-sources'/(x['id']+'.json')))
+ if any(r['url']==x['url']for r in rows):continue
+ if (norm(em),norm(x['title']))in seen:print('OLD ALIAS SKIP',x['title']);continue
+ n=len(rows)+1;rows.append(dict(id=f'MJ-R{n:04}',key=x['url'],url=x['url'],title=x['title'],employer=em,location=loc,provider='GoodWork.ca',source='GoodWork.ca public environmental jobs',sourceKind='third_party_full_advert',fullText=j['fullText'],fullTextSha256=j['fullTextSha256'],captureDepth='complete_page_captured',capturedAt=j['capturedAt'],rawSourcePath=str(A/'targeted-sources'/(x['id']+'.json')),rawSourceSha256=hashlib.sha256((A/'targeted-sources'/(x['id']+'.json')).read_bytes()).hexdigest(),terms='Full-time per GoodWork listing; employer terms need confirmation',scopeFlags={},applicationState='Unknown; source checkout cannot inspect user browser outcomes.',possibleAliasUids=[]));print(n,x['title'])
+p.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')

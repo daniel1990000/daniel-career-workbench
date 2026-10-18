@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "reviewType": "bounded_primary_source_verification",
+  "author": "/root/independent_review",
+  "independent": true,
+  "checkedAt": "2026-10-18T02:35:28Z",
+  "scope": {
+    "includedReviewIds": [
+      "MJ-R0008",
+      "MJ-R0009",
+      "MJ-R0070",
+      "MJ-R0095",
+      "MJ-R0100"
+    ],
+    "excludedActions": [
+      "account creation",
+      "form submission",
+      "file upload",
+      "employer contact"
+    ]
+  },
+  "evidenceBaselines": {
+    "reviewInventory": {
+      "path": "authoring/search_october18/more-jobs/review-inventory.json",
+      "sha256": "b451ecf69adf41cfaad2d56c43bb2140dadab457b9e760238c70feeb640aa444"
+    },
+    "candidateEvidenceV15Sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+    "currentPreferencesSha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+  },
+  "candidateFactsApplied": [
+    "MSc Climate Change: Environment, Science and Policy, Merit, King's College London, awarded January 2025",
+    "BA (Hons) Marketing Management, 2:1, University of Greenwich, 2023",
+    "Excel PivotTables and VLOOKUP; PowerPoint; basic Outlook; academic SPSS",
+    "Outlier data/source review November 2024 to September 2026; DataAnnotation response evaluation and text revision March 2026 to present",
+    "WordPress and PPC client projects have no supported dates or durations"
+  ],
+  "roles": [
+    {
+      "reviewId": "MJ-R0008",
+      "employer": "Sterling Brokers",
+      "title": "Implementation Analyst",
+      "feedEvidence": {
+        "fullTextSha256": "6e7db26b1387af920a4a386691af5141fbd519621b87c561d6a26c88a3a672cc",
+        "rawSourcePath": "work/more-jobs-o18/remote-feeds/himalayas-analyst-02.json.gz",
+        "rawSourceSha256": "f1f83a2388e7f0f8d3adf7aa455f4b31b2bcb7dd9405b6409603cb95e1c024a3"
+      },
+      "primaryRoute": {
+        "url": "https://ats.rippling.com/en-CA/sterling-careers/jobs/1e038908-9c04-45d7-91ea-cd2ee226de09",
+        "nativeId": "1e038908-9c04-45d7-91ea-cd2ee226de09",
+        "routeDiscovery": "Sterling Brokers' public Our Team page links the sterling-careers Rippling board; the exact role is present on that current board.",
+        "httpStatus": 200,
+        "availability": "active public job and application routes",
+        "closingDate": null
+      },
+      "nativeTerms": {
+        "employment": "full time",
+        "location": "Remote (Canada)",
+        "ontarioCompatibility": "supported by the Canada-wide remote location",
+        "compensation": "CAD 55,000-65,000"
+      },
+      "materialQualificationFindings": [
+        {
+          "quote": "1+ year of experience in Group Benefits or a related industry preferred.",
+          "classification": "preferred, not required",
+          "candidateStatus": "unsupported"
+        },
+        {
+          "quote": "Strong data analysis skills; experience working with Excel (Pivot Tables, VLOOKUPs, formulas) required.",
+          "classification": "required",
+          "candidateStatus": "partial: PivotTables and VLOOKUP are supported; formula breadth beyond those named functions is not established"
+        },
+        {
+          "quote": "Familiarity with HRIS platforms, data feeds, and carrier systems is a plus.",
+          "classification": "plus",
+          "candidateStatus": "unsupported"
+        },
+        {
+          "quote": "at least one of the successful candidates will be required to be bilingual (English/French)",
+          "classification": "one of multiple seats; French is also described as a plus",
+          "candidateStatus": "do not claim bilingual ability; a non-bilingual seat may exist"
+        }
+      ],
+      "candidateFit": {
+        "supported": [
+          "Excel PivotTables and VLOOKUP",
+          "client-facing project examples, without a supported duration",
+          "data checking and source review"
+        ],
+        "gaps": [
+          "group benefits experience",
+          "HRIS, data-feed and carrier-system familiarity",
+          "formal client implementation/onboarding ownership",
+          "supported evidence of managing multiple concurrent implementations",
+          "Excel formulas beyond the specifically supported VLOOKUP"
+        ],
+        "assessment": "closer review is justified, but keep held and verify the required implementation/project evidence; do not convert client projects into years of experience"
+      },
+      "publicForm": {
+        "observableWithoutAccount": true,
+        "requiredVisibleInputs": [
+          "resume",
+          "first name",
+          "last name",
+          "email",
+          "phone",
+          "location"
+        ],
+        "visibleQuestions": [
+          "legal eligibility to work in Canada",
+          "Canadian residency status",
+          "sales-role licensing and E&O coverage (appears generic; applicability to this analyst role is unresolved)",
+          "salary expectations",
+          "employee referral",
+          "SMS consent"
+        ],
+        "files": [
+          "MJ-R0008-primary.html.gz",
+          "MJ-R0008-form.html.gz"
+        ]
+      },
+      "status": "verified_with_candidate_gaps"
+    },
+    {
+      "reviewId": "MJ-R0009",
+      "employer": "Stanley Black & Decker",
+      "title": "Sales Order Management (SOM) Analyst - Retail",
+      "feedEvidence": {
+        "fullTextSha256": "4da67a2de1f751945a051e850a3ee8205910520c4cf98dc4f2b5f3935a275805",
+        "rawSourcePath": "work/more-jobs-o18/remote-feeds/himalayas-analyst-02.json.gz",
+        "rawSourceSha256": "f1f83a2388e7f0f8d3adf7aa455f4b31b2bcb7dd9405b6409603cb95e1c024a3"
+      },
+      "primaryRoute": {
+        "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Mississauga-Ontario-Canada/Sales-Order-Management--SOM--Analyst---Retail_REQ-1000051120",
+        "nativeId": "REQ-1000051120",
+        "workdayPostingId": "bc0800cad8471001ad9c44eea96a0000",
+        "httpStatus": 200,
+        "availability": "active current Workday listing; employer says it is an existing vacancy",
+        "posted": "Posted 30+ Days Ago",
+        "startDate": "2026-08-20",
+        "closingDate": null
+      },
+      "nativeTerms": {
+        "employment": "full time",
+        "location": "Mississauga, Ontario, Canada",
+        "ontarioCompatibility": "Ontario location confirmed; no remote or hybrid arrangement is stated on the primary posting",
+        "compensation": "CAD 50,000-60,000"
+      },
+      "feedDifference": {
+        "severity": "material",
+        "feedClaim": "Canada remote",
+        "primaryFinding": "Mississauga, Ontario, Canada; remote work is not stated",
+        "disposition": "treat the feed geo tag as false for this role"
+      },
+      "materialQualificationFindings": [
+        {
+          "quote": "Degree or Diploma in Business Administration / Supply Chain Management or equivalent",
+          "classification": "qualification",
+          "candidateStatus": "the BA in Marketing Management is plausibly related, but equivalence is the employer's decision"
+        },
+        {
+          "quote": "Supply Chain Experience Preferred (Internship or Coop)",
+          "classification": "preferred",
+          "candidateStatus": "unsupported"
+        },
+        {
+          "quote": "High level of Computer Proficiency (SAP, Excel, PowerPoint)",
+          "classification": "qualification",
+          "candidateStatus": "partial: named Excel functions and PowerPoint are supported; SAP and blanket high proficiency are unsupported"
+        }
+      ],
+      "candidateFit": {
+        "supported": [
+          "related business degree",
+          "Excel PivotTables and VLOOKUP",
+          "PowerPoint"
+        ],
+        "gaps": [
+          "SAP",
+          "supply-chain or sales-order-management experience",
+          "price blocks, rework scheduling and order-service metrics",
+          "ability and willingness to satisfy an unstated Mississauga attendance schedule"
+        ],
+        "assessment": "keep held; verify attendance expectations and weigh the SAP/order-management gaps before preparation"
+      },
+      "publicForm": {
+        "observableWithoutAccount": "application start only",
+        "accountGate": true,
+        "visibleStages": [
+          "account/sign in",
+          "My Information",
+          "My Experience",
+          "Application Questions 1 of 2",
+          "Application Questions 2 of 2",
+          "Review"
+        ],
+        "unresolved": "downstream fields and questions were not accessed because account creation was out of scope",
+        "files": [
+          "MJ-R0009-search.json.gz",
+          "MJ-R0009-primary.json.gz"
+        ]
+      },
+      "status": "verified_geo_contradiction_and_candidate_gaps"
+    },
+    {
+      "reviewId": "MJ-R0070",
+      "employer": "dentsu international",
+      "title": "Social Media Insight Analyst - International Remote",
+      "feedEvidence": {
+        "fullTextSha256": "2184dc6bb7283c5ff4b393b081f507455f638262575eca397511b27407e4c8d2",
+        "rawSourcePath": "work/more-jobs-o18/remote-feeds/himalayas-analyst-09.json.gz",
+        "rawSourceSha256": "8d0f601875b101efab20ef35953b20946a8420dda6f52e2f2e7bc03eaa394c1e"
+      },
+      "primaryRoute": {
+        "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Canada---International--Remote/Social-Media-Insight-Analyst_R1113378",
+        "nativeId": "R1113378",
+        "workdayPostingId": "8b86ca43896610016221d2e23c920000",
+        "httpStatus": 200,
+        "availability": "active application route for future roles; explicitly not an existing vacancy",
+        "startDate": "2026-03-02",
+        "closingDate": null
+      },
+      "nativeTerms": {
+        "employment": "permanent, full time",
+        "location": "Canada - International – Remote",
+        "ontarioCompatibility": "Canada remote location includes Ontario",
+        "compensation": "CAD 63,000-78,000 as intended by the range; the source contains a likely typo, 78,000k"
+      },
+      "materialAvailabilityFinding": {
+        "quotes": [
+          "This is an open opportunity for future roles—apply anytime.",
+          "Vacancy: Is this posting for the purposes of filling an existing vacancy? No"
+        ],
+        "disposition": "do not represent this as a current vacancy"
+      },
+      "materialQualificationFindings": [
+        {
+          "quote": "Minimum 2 years of experience in social media analytics, with a demonstrably strong track record of utilizing social listening tools",
+          "classification": "minimum",
+          "candidateStatus": "unsupported"
+        },
+        {
+          "quote": "Advanced proficiency in industry-standard social media analytics and listening tools such as Brandwatch, Talkwalker, Sprinklr, and Khoros.",
+          "classification": "qualification",
+          "candidateStatus": "unsupported"
+        }
+      ],
+      "candidateFit": {
+        "supported": [
+          "general data review, reporting and presentation examples"
+        ],
+        "gaps": [
+          "minimum two years of social-media analytics",
+          "social listening experience",
+          "advanced Brandwatch, Talkwalker, Sprinklr or Khoros proficiency"
+        ],
+        "assessment": "deprioritize: there is no current vacancy and essential experience/tool requirements are unsupported"
+      },
+      "publicForm": {
+        "observableWithoutAccount": "application start only",
+        "accountGate": true,
+        "visibleChoices": [
+          "Autofill with Resume",
+          "Apply Manually",
+          "Use My Last Application"
+        ],
+        "unresolved": "manual application redirected to sign in; no downstream questions were accessed",
+        "files": [
+          "MJ-R0070-search.json.gz",
+          "MJ-R0070-primary.json.gz"
+        ]
+      },
+      "status": "verified_no_existing_vacancy_and_essential_gaps"
+    },
+    {
+      "reviewId": "MJ-R0095",
+      "employer": "Policy Reporter",
+      "title": "Healthcare Policy Reporting Specialist I (HPRS I)",
+      "feedEvidence": {
+        "fullTextSha256": "3ed02b6432346cbdef2c8c9bbd3c9a6fe898a14830d72451ba222cb33e400d5f",
+        "rawSourcePath": "work/more-jobs-o18/remote-feeds/himalayas-analyst-13.json.gz",
+        "rawSourceSha256": "c403579a6798cec2cdc39dc58657af403011f056f12710b81985cb44a120a127"
+      },
+      "primaryRoute": {
+        "url": "https://policyreporter.na.teamtailor.com/jobs/706321-healthcare-policy-reporting-specialist-i-hprs-i",
+        "nativeId": "706321",
+        "httpStatus": 200,
+        "availability": "active current Teamtailor listing and public application form",
+        "closingDate": null
+      },
+      "nativeTerms": {
+        "employment": "employment type is not stated in the captured primary page",
+        "displayLocation": "Vancouver",
+        "workArrangement": "Fully Remote",
+        "ontarioCompatibility": "explicitly supported by the required province field, which includes Ontario",
+        "compensation": "CAD 50,000-57,000 per year"
+      },
+      "materialQualificationFindings": [
+        {
+          "quote": "Intermediate to advanced Microsoft Office Suite, particularly Excel skills",
+          "classification": "qualification",
+          "candidateStatus": "partial: specific Excel functions, PowerPoint and basic Outlook are supported; blanket intermediate/advanced Office is not"
+        },
+        {
+          "quote": "A bachelor’s degree in a relevant field (life science, social science, language-focused humanities), or 1-3 years of experience in a similar role (data quality management or research) is considered an asset",
+          "classification": "asset",
+          "candidateStatus": "the degree route is plausible; do not infer one to three years of similar work"
+        },
+        {
+          "quote": "Must have at least 1 year of Quantitative & Qualitative Research experience.",
+          "classification": "required",
+          "candidateStatus": "unresolved and unsupported as a duration; coursework/dissertation must not be converted into a year of employment experience"
+        },
+        {
+          "quote": "Experience and/or knowledge in Prior Authorization, Billing and Coding, and Medical reimbursement would be considered an asset",
+          "classification": "asset",
+          "candidateStatus": "unsupported"
+        }
+      ],
+      "candidateFit": {
+        "supported": [
+          "relevant social-science/environment-policy academic route",
+          "academic quantitative and qualitative research",
+          "data and source review",
+          "Excel PivotTables and VLOOKUP"
+        ],
+        "gaps": [
+          "documented one-year duration of quantitative and qualitative research experience",
+          "blanket intermediate-to-advanced Microsoft Office proficiency",
+          "healthcare policy, prior authorization, billing/coding and reimbursement knowledge"
+        ],
+        "assessment": "keep held and verify the mandatory one-year quant-and-qual research requirement before preparation; healthcare subject areas are mostly assets or preferences, but should not be claimed"
+      },
+      "publicForm": {
+        "observableWithoutAccount": true,
+        "eligibilityQuestions": [
+          "legally authorized to work in Canada",
+          "requires sponsorship in Canada",
+          "province, with Ontario among the explicit choices",
+          "base salary expectations"
+        ],
+        "requiredVisibleInputs": [
+          "first name",
+          "last name",
+          "email",
+          "phone",
+          "address",
+          "resume"
+        ],
+        "optionalVisibleInputs": [
+          "cover letter",
+          "additional file"
+        ],
+        "files": [
+          "MJ-R0095-primary.html.gz",
+          "MJ-R0095-form.html.gz"
+        ]
+      },
+      "status": "verified_ontario_remote_with_required_experience_gap"
+    },
+    {
+      "reviewId": "MJ-R0100",
+      "employer": "College of Immigration and Citizenship Consultants",
+      "title": "Research Assistant / Assistant·e à la recherche",
+      "feedEvidence": {
+        "fullTextSha256": "40ff98bbe6f5af2d5d412f6b15d864642086a1743a00c79ae5df241a1b7c414a",
+        "rawSourcePath": "work/more-jobs-o18/remote-feeds/himalayas-analyst-13.json.gz",
+        "rawSourceSha256": "c403579a6798cec2cdc39dc58657af403011f056f12710b81985cb44a120a127"
+      },
+      "primaryRoute": {
+        "url": "https://cicc.bamboohr.com/careers/218",
+        "nativeId": "218",
+        "httpStatus": 200,
+        "availability": "Open",
+        "posted": "2026-09-11",
+        "closingDate": null
+      },
+      "nativeTerms": {
+        "employment": "permanent, full time",
+        "location": "Canada; ATS location metadata also identifies Ontario",
+        "ontarioCompatibility": "supported by Canada/Ontario metadata and the required province field, which includes Ontario",
+        "workArrangement": "ongoing remote-work status is not established; the source says only that the College hires and onboards 100% remotely"
+      },
+      "materialQualificationFindings": [
+        {
+          "quote": "Language Requirement: Bilingual Non-Imperative",
+          "classification": "bilingualism is not essential",
+          "candidateStatus": "do not claim French; answer the form's bilingual question truthfully"
+        },
+        {
+          "quote": "University Degree (Master’s), in social sciences/humanities",
+          "classification": "required education",
+          "candidateStatus": "plausibly supported by the MSc in Climate Change: Environment, Science and Policy"
+        },
+        {
+          "quote": "1 to 3 years of experience working in research performing administrative duties.",
+          "classification": "required experience",
+          "candidateStatus": "unsupported; coursework, dissertation and general AI review work do not establish this duration or research-administration history"
+        }
+      ],
+      "candidateFit": {
+        "supported": [
+          "plausibly relevant master's degree",
+          "academic literature review and research methods",
+          "data and source review",
+          "report and presentation examples"
+        ],
+        "gaps": [
+          "one to three years of research administrative duties",
+          "supported employment history coordinating research correspondence, meetings, agendas, interview transcription or participant communication"
+        ],
+        "assessment": "keep held and verify the required research-administration duration; bilingualism is expressly non-imperative, and an ongoing remote job arrangement must not be inferred from remote hiring/onboarding"
+      },
+      "publicForm": {
+        "observableWithoutAccount": true,
+        "requiredVisibleInputs": [
+          "first name",
+          "last name",
+          "email",
+          "phone",
+          "resume"
+        ],
+        "requiredQuestions": [
+          "legally eligible to work in Canada",
+          "province or territory, with Ontario included",
+          "city",
+          "bilingual in English and French"
+        ],
+        "optionalVisibleInputs": [
+          "address",
+          "LinkedIn",
+          "date available",
+          "desired pay",
+          "cover letter",
+          "website"
+        ],
+        "postSelection": "criminal background check",
+        "files": [
+          "MJ-R0100-primary.json.gz"
+        ]
+      },
+      "status": "verified_ontario_compatible_with_required_experience_gap"
+    }
+  ],
+  "overallDisposition": {
+    "MJ-R0008": "closer review justified; held pending required-evidence check",
+    "MJ-R0009": "held; feed remote tag contradicted and SAP/order-management gaps remain",
+    "MJ-R0070": "deprioritize; future-opportunity pool, no existing vacancy, essential requirements unsupported",
+    "MJ-R0095": "held; Ontario remote confirmed, mandatory one-year quant-and-qual research duration unresolved",
+    "MJ-R0100": "held; Ontario-compatible, bilingualism non-imperative, mandatory research-administration duration unsupported"
+  }
+}

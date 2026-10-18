@@ -1,0 +1,6 @@
+import fs from'node:fs';import{identity,readDashboard,urls}from'../../career-ops/core.mjs';
+const A='authoring/search_october18/more-jobs',file=A+'/review-inventory.json',prior=JSON.parse(fs.readFileSync('authoring/search_october18/dashboard-data.json')).leads,{rows}=readDashboard('dist'),old=new Set([...prior.map(r=>r.key),...rows.flatMap(j=>urls(j).map(identity))]);
+const inventory=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):[],seen=new Set(inventory.map(r=>r.key));let excluded=0;
+const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+for(const r of JSON.parse(fs.readFileSync(A+'/remote-normalized-candidates.json'))){const key=identity(r.url);if(old.has(key)){excluded++;continue;}if(seen.has(key))continue;seen.add(key);const possibleAliases=rows.filter(j=>norm(j.employer)===norm(r.employer)&&norm(j.title)===norm(r.title)).map(j=>j.uid);inventory.push({...r,id:'MJ-R'+String(inventory.length+1).padStart(4,'0'),key,possibleAliasUids:[...new Set(possibleAliases)]});}
+fs.writeFileSync(file,JSON.stringify(inventory,null,2)+'\n');console.log(JSON.stringify({inventory:inventory.length,excludedExactOld:excluded,possibleTitleAliases:inventory.filter(r=>r.possibleAliasUids.length).length}));

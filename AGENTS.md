@@ -1,3 +1,5 @@
+Latest additional-jobs sweep: 340 ranked leads added;1,019 total saved reviewed URLs. Read authoring/search_october18/more-jobs/REPORT.txt and exact RELEASE/VALIDATION/OWNER-READBACK receipts. Newest additions is the default filter; source-limited and application holds remain. No application or employer contact.
+
 Latest follow-up: all679 saved lead URL reviews, including52 source-limited judgments, are in authoring/search_october18/all-review/REPORT.txt. Read its exact validation/release receipts. Four further held pairs join the earlier six. No application or employer message was sent.
 
 Current 18 October work: rankings resumed, 283 additional canonical lead URLs retained, and six new resume/letter versions independently reviewed. Read authoring/search_october18/REPORT.txt and its release receipt when resuming. All six application preparations remain held; source/body captures are not approved vacancies. Historical documents and browser outcomes remain separate.
