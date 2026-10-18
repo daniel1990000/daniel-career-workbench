@@ -1,0 +1,33 @@
+18 October 2026: restore one To apply job list
+
+The main index defaults to To apply. Its first, prominent tab combines the
+existing career records and all non-archived reviewed source leads, sorted by
+saved decision group and source-bound rank. It includes held roles with gaps;
+listing here does not clear eligibility or source/application holds. Older
+career records and latest leads are visible together, with exact-source aliases
+joining the original application UID. Unmatched source leads stay read-only and
+are not silently promoted or given a fabricated application history.
+
+The initial100 rows have Show100more and Showall controls in the same list.
+Search/sort/export operate over the entire list, including undisplayed rows.
+Documents and source links sit beside each job, with detailed evidence/checks
+collapsed. Applied, Closed and Done keep the original tracker/store/UID actions.
+Source-default local count is1,033 entries; real browser outcomes can change it.
+More tools retains research, historical downloads and preparation. The former ranked-jobs URL redirects to the same To apply list. Search reviews
+and batch downloads are preserved at search-reviews.html; links to old document
+anchors still open that research page. Other working pages link to To apply.
+The mobile header and main view now prioritize tabs/search/jobs over duplicate
+summary boxes and older batch banners. No historical download was removed.
+
+Validation:74 Node tests plus full required Python/preservation/quality/recovery
+suite passed. Generated canonical-source and rank matches are checked by
+runtime:check.24 local browser page/viewport views pass without runtime errors or
+horizontal overflow at1440/390/320px. All1,033 rows rendered with unique entry
+keys and sequential ranks. Search, original-UID Applied movement, Undo and reload
+passed in isolated local storage. Actual user browser history is unavailable.
+No source facts, PDFs, application submissions or employer contacts changed.
+
+Publication uses the existing owner-private Site, exact tested source on both
+Git remotes and committed-archive checks. Source-helper remains absent in this
+image; the documented volatile Git fallback and exact committed packager are
+used. RELEASE, PACKAGE and OWNER-READBACK receipts follow publication.

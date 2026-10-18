@@ -25,7 +25,7 @@
     "review:refresh": "node authoring/career-ops/review.mjs && node authoring/workbench/build-runtime.mjs",
     "test:review": "node --test authoring/career-ops/review.test.mjs",
     "runtime:build": "node authoring/workbench/build-runtime.mjs",
-    "runtime:check": "node authoring/workbench/build-runtime.mjs --check",
+    "runtime:check": "node authoring/workbench/build-runtime.mjs --check && node authoring/workbench/write-to-apply.mjs --check",
     "lead:promote": "node authoring/workbench/promote.mjs"
   },
   "devDependencies": {

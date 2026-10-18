@@ -1,3 +1,5 @@
+Latest UI correction: main index opens one To apply list, highest rank first, combining old career records and all non-archived reviewed leads. See ops/to-apply-20261018/REPORT.txt and exact publication receipts. Source/application holds remain; real browser counts vary.
+
 Latest additional-jobs sweep: 340 ranked leads added;1,019 total saved reviewed URLs. Read authoring/search_october18/more-jobs/REPORT.txt and exact RELEASE/VALIDATION/OWNER-READBACK receipts. Newest additions is the default filter; source-limited and application holds remain. No application or employer contact.
 
 Latest follow-up: all679 saved lead URL reviews, including52 source-limited judgments, are in authoring/search_october18/all-review/REPORT.txt. Read its exact validation/release receipts. Four further held pairs join the earlier six. No application or employer message was sent.

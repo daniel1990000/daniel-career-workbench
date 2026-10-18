@@ -622,3 +622,22 @@ values and executable wrapper changes are rejected. The build emits the same
 packed bytes. This recovers 815,962 file bytes while all historical downloads,
 identities and parsed data remain intact. Native archive size is still checked
 at release. No cost, model-token or whole-session speed saving is claimed.
+
+IMP-029 | 2026-10-18 | High | Implemented; publication receipts in ops/to-apply-20261018
+Observed: the growing dashboard split jobs between Today, the old career-only
+pending view, a newest-batch filter and a separate ranked-research page. The user
+could not find one familiar To apply list. Main index now opens To apply, with a
+prominent first tab and one rank-ordered list combining saved career records and
+all non-archived reviewed leads. Held leads stay visible with checks. Applied,
+Closed and Done remain separate; research/preparation tools are secondary.
+Exact canonical source matches retain original UIDs, documents and handled
+states. Unmatched source leads remain unpromoted/read-only, with history and
+source limitations explicit; no new application status is inferred. The initial
+100 rows expand to all saved entries. Export includes the full filtered list.
+Completion check:74 Node tests and the full suite pass;24 actual Chromium
+page/viewport checks, all1,033 locally eligible entries, rank/identity checks,
+search, Applied/Undo and reload pass. Counts vary with real browser history.
+The first test attempt exposed an outdated fixture/default and missing optional
+fallback; corrected fixtures now load the real new modules, while the fallback
+still renders the earlier list if the new data cannot load. Historical data,
+PDFs, browser storage keys and all original download links are retained.

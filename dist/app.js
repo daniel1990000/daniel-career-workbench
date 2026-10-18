@@ -15,8 +15,9 @@ const numbered=all.filter(j=>j.batch_number&&j.packet);
 const latestUIDs=new Set(D.meta.latest_batch_uids||[]);
 const rawRequestedView=new URLSearchParams(window.location.search).get('view');
 const requestedView=['income16','blue','fifo','resources'].includes(rawRequestedView)?'scopearchive':rawRequestedView;
-const state={view:['skilled','scopehold','scopearchive','october17','october16','career16','income16','live','uncertain','availability','october13','october10','october06','remotecec','remoteverify','newsearch','fifo','resources','fresh','expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'skilled',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
+const state={view:['skilled','scopehold','scopearchive','october17','october16','career16','income16','live','uncertain','availability','october13','october10','october06','remotecec','remoteverify','newsearch','fifo','resources','fresh','expanded','career','checked','blue','weekend','pending','sept17','imports','applied','closed','done','skipped','history','review','audit'].includes(requestedView)?requestedView:'pending',query:'',lane:'',location:'',priority:'',cohort:'',salary:'',teer:'',eligibility:'',sort:'priority'};
 const priorityRank={'Start here':0,'Next':1,'Selective':2,'Verify first':3,'Deprioritize':4,'Archive':9};
+let jobListLimit=100;
 let records={},storageReady=true,activeUID=null,toastTimer,undoAction=null;
 function mergePR(raw){
  const previousPR=window.PRTracker.parse(raw);
@@ -39,7 +40,7 @@ function refreshPreparation(){if(!window.CareerPreparation)return;let raw;try{ra
 const recordedHolds=j=>preparationWarning?['Preparation records could not be read. Restore a complete backup in Prepare before preparing this role.']:window.CareerReadiness?.assess(j,preparationRecords[j.uid]).holds||[];
 const available=j=>!recordedHolds(j).length&&scopeActive.has(j.uid)&&!expired(j)&&!j.access_blocked&&!applied(j)&&!closed(j)&&!finished(j)&&!j.excluded_sales;
 const blueRows=()=>[...new Map([...(D.blue||[]),...reviewed.filter(j=>j.blue_collar)].map(j=>[j.uid,j])).values()].filter(available);
-const pending=()=>all.filter(j=>(j.packet||j.kind==='weekend'||j.kind==='expansion'||(j.kind==='october05'&&!j.cec_hold)||j.done_marked_at)&&available(j));
+const pending=()=>window.CareerJobList&&window.CAREER_HUNT?window.CareerJobList.queue(all,window.CAREER_HUNT,scope,window.CAREER_BROWSE_MATCHES||{},j=>expired(j)||applied(j)||closed(j)||finished(j)):all.filter(available);
 const auditView=()=>['audit','review'].includes(state.view);
 const cohort=j=>j.kind==='history'&&j.reopened?'reopened':j.kind;
 function locationGroup(j){if(/^remote/i.test(j.mode||'')||/^remote/i.test(j.location||''))return 'Remote';if(/markham/i.test(j.location||''))return 'Markham';if(/ajax/i.test(j.location||''))return 'Ajax';return /toronto|north york|etobicoke|scarborough/i.test(j.location||'')?'Toronto':'Other';}
@@ -54,7 +55,7 @@ function save(next){
  if(!storageReady){toast('Restore a backup before changing ticks; your unreadable saved data has been kept.');return false;}
  try{records=T.persist(localStorage,next);return true;}catch{toast('Couldn’t save this change in your browser. Your previous ticks are unchanged.');return false;}
 }
-function resetFilters(){for(const key of ['query','lane','location','priority','cohort','salary','teer','eligibility'])state[key]='';state.sort=state.view==='applied'?'recent':'priority';$('search').value='';for(const key of ['lane','location','priority','cohort','salary','teer','eligibility','sort'])$(key).value=state[key];}
+function resetFilters(){jobListLimit=100;for(const key of ['query','lane','location','priority','cohort','salary','teer','eligibility'])state[key]='';state.sort=state.view==='applied'?'recent':'priority';$('search').value='';for(const key of ['lane','location','priority','cohort','salary','teer','eligibility','sort'])$(key).value=state[key];}
 function setView(view){state.view=view;resetFilters();const url=new URL(window.location.href);url.searchParams.set('view',view);window.history.replaceState(null,'',url);render();}
 function legacyBaseRows(){
  if(state.view==='live')return all.filter(j=>V.live(j)&&available(j));
@@ -89,6 +90,7 @@ function legacyBaseRows(){
  return screening;
 }
 function baseRows(){
+ if(state.view==='pending')return pending();
  if(state.view==='october17')return (D.october17||[]).filter(j=>!expired(j)&&!applied(j)&&!closed(j)&&!finished(j));
  if(state.view==='skilled')return all.filter(available);
  if(state.view==='scopehold')return all.filter(j=>(scopeHolds.has(j.uid)||recordedHolds(j).length)&&!expired(j)&&!applied(j)&&!closed(j)&&!finished(j));
@@ -109,6 +111,7 @@ function filteredRows(){
   const hay=[j.employer,j.title,j.location,j.lane,j.requirements,j.duties,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.ref,j.claude_ref,j.decision,j.existing_record,j.packet_number,j.cohort].filter(Boolean).join(' ').toLowerCase();
   return !state.query||hay.includes(state.query.toLowerCase());
  }).sort((a,b)=>{
+  if(state.view==='pending'&&window.CareerJobList&&['priority','fit'].includes(state.sort))return window.CareerJobList.compare(a,b);
   if(state.view==='skilled'&&['priority','fit'].includes(state.sort))return (a.priority_review?.fitRank||a.scope_rank||999)-(b.priority_review?.fitRank||b.scope_rank||999);
   if(['october17','october16','career16','income16'].includes(state.view)&&['priority','fit'].includes(state.sort))return a.rank-b.rank;
   if(state.view==='october13'&&state.sort==='priority'){const order=window.OCTOBER13_BATCH.selection_order||{};return order[a.uid]-order[b.uid];}
@@ -131,7 +134,21 @@ function checkControl(j,detail=false){
 function closedControl(j){if(expired(j))return '<span class="badge archive">Expired</span>';return `<button class="quiet close-role" data-closed="${j.uid}" aria-label="${closed(j)?'Reopen':'Mark closed'}: ${esc(j.employer+' '+j.title)}">${closed(j)?'Reopen':'Closed'}</button>`;}
 function doneControl(j){return `<button class="quiet" data-done="${j.uid}" aria-label="${finished(j)?'Reopen':'Mark done'}: ${esc(j.employer+' '+j.title)}">${finished(j)?'Reopen':'Done'}</button>`;}
 function docLinks(j){return j.packet?`<div class="doc-links"><a href="${esc(j.resume_path)}" target="_blank" rel="noopener">Resume</a><a href="${esc(j.letter_path)}" target="_blank" rel="noopener">Cover letter</a>${j.resume_docx_path?`<a href="${esc(j.resume_docx_path)}" download>Resume DOCX</a><a href="${esc(j.letter_docx_path)}" download>Cover DOCX</a>`:''}${j.writing_sample_path?`<a href="${esc(j.writing_sample_path)}" target="_blank" rel="noopener">Writing sample</a>`:''}${j.packet_zip_path?`<a href="${esc(j.packet_zip_path)}" download>Download pair</a>`:j.client_pair_folder?`<button class="text-button pair-download" data-pair-zip="${j.uid}">Download pair</button>`:''}${j.application_combined_path?`<a href="${esc(j.application_combined_path)}" target="_blank" rel="noopener">Combined PDF</a>`:''}</div>`:'<span class="metadata">No application documents for this record</span>';}
+function renderToApply(rows){
+ const ranks=new Map(pending().map((j,i)=>[j.browseKey,i+1]));
+ $('result-count').textContent=`Showing ${Math.min(jobListLimit,rows.length)} of ${rows.length} jobs`;
+ if(!rows.length){$('results').innerHTML='<div class="empty"><h3>No matching jobs.</h3><p>Clear the filters or check Applied, Closed and Done.</p></div>';return;}
+ $('results').innerHTML='<div class="job-list">'+rows.slice(0,jobListLimit).map(j=>{
+  const lead=j.hunt_lead,review=j.hunt_review||lead?.review,rank=ranks.get(j.browseKey),gap=j.browseGap||recordedHolds(j)[0]||'Review the current advert and employment terms.',reason=j.browseReason||'',url=safeURL(j.application_url||j.url);
+  return `<article class="job-row to-apply-row" data-job-key="${esc(j.browseKey)}" data-rank="${rank}">
+   <div class="queue-rank">#${rank}</div><div class="job-main"><div class="employer-line"><strong>${esc(j.employer)}</strong>${badge(j.browseDecision)}</div><h3>${esc(j.title)}</h3><p class="metadata">${esc(j.location||'Location needs checking')}${j.pay?' · '+esc(j.pay):''}${j.deadline?' · Due '+esc(T.dateLabel(j.deadline)):''}</p><p class="metadata"><strong>Check first:</strong> ${esc(gap.length>190?gap.slice(0,187)+'…':gap)}</p>
+   <details><summary>Details &amp; gaps</summary><p>${esc(reason)}</p><p><strong>Main gap:</strong> ${esc(gap)}</p>${review?.evidenceMatch?`<p><strong>Your evidence:</strong> ${esc(review.evidenceMatch)}</p>`:''}${review?.nextAction?`<p><strong>Next action:</strong> ${esc(review.nextAction)}</p>`:''}${(review?.sourceQuotes||[]).map(q=>`<blockquote>${esc(q)}</blockquote>`).join('')}${review?.sourceLimit?`<p class="metadata">${esc(review.sourceLimit)}</p>`:''}${!lead&&recordedHolds(j).length?`<p><strong>Application checks:</strong> ${esc(recordedHolds(j).join(' '))}</p>`:''}<p class="metadata">${lead?esc(lead.source)+' · Source checked '+esc(lead.checkedAt?.slice(0,10))+'. Source lead; previous application status needs checking.':esc(j.source_status||'Saved application record; recheck the current advert.')}</p>${lead?`<a href="${esc(safeURL(lead.url))}" target="_blank" rel="noopener noreferrer">${esc(lead.provider||lead.source)} source ↗</a>`:`<button class="text-button" data-open="${j.uid}">Full application record</button>`}</details></div>
+   <div class="job-actions">${url?`<a class="application-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Open job ↗</a>`:''}${!lead?docLinks(j):'<span class="metadata">Documents not prepared</span>'}${!lead?checkControl(j)+closedControl(j)+doneControl(j):''}</div></article>`;
+ }).join('')+'</div>'+(jobListLimit<rows.length?'<div class="queue-more"><button class="button primary" data-job-more="100">Show 100 more jobs</button><button class="button" data-job-more="all">Show all '+rows.length+' jobs</button></div>':'');
+}
+
 function renderJobs(rows){
+ if(state.view==='pending'&&window.CareerJobList&&window.CAREER_HUNT){renderToApply(rows);return;}
  if(!rows.length){
   const noFilters=!['query','lane','location','priority','cohort','salary','teer','eligibility'].some(k=>state[k]);
   const done=noFilters&&['october17','october13','october10','october06','remotecec','remoteverify','newsearch','fifo','resources','fresh','expanded','career','blue','weekend','pending','imports','sept17'].includes(state.view);
@@ -157,9 +174,10 @@ function renderAudit(rows){
 function refreshStats(){
  const counts={october17:(D.october17||[]).filter(j=>!expired(j)&&!applied(j)&&!closed(j)&&!finished(j)).length,skilled:all.filter(available).length,scopehold:all.filter(j=>(scopeHolds.has(j.uid)||recordedHolds(j).length)&&!expired(j)&&!applied(j)&&!closed(j)&&!finished(j)).length,scopearchive:all.filter(j=>!scopeActive.has(j.uid)&&!scopeHolds.has(j.uid)).length,career16:(D.october16||[]).filter(j=>j.route!=='income'&&!applied(j)&&!closed(j)&&!finished(j)).length,income16:(D.october16||[]).filter(j=>j.route==='income'&&available(j)).length,october16:(D.october16||[]).filter(j=>!applied(j)&&!closed(j)&&!finished(j)).length,october13:october13Rows().filter(available).length,october10:(D.october10||[]).filter(available).length,october06:(D.october06||[]).filter(available).length,live:all.filter(j=>V.live(j)&&available(j)).length,uncertain:all.filter(j=>j.vacancy_audit?.state==='unverified').length,availability:all.length,remotecec:(D.october05||[]).filter(j=>!j.cec_hold&&available(j)).length,remoteverify:(D.october05||[]).filter(j=>j.cec_hold&&available(j)).length,newsearch:(D.september26||[]).filter(available).length,fifo:(D.expansion||[]).filter(j=>j.transport?.category==='ontario'&&available(j)).length,resources:(D.expansion||[]).filter(j=>(['resources','fifo'].includes(j.raw_research?._sector)||/natural resources/i.test(j.title))&&available(j)).length,fresh:(D.expansion||[]).filter(j=>['wave2','wave3','resources','fifo'].includes(j.raw_research?._sector)&&available(j)).length,expanded:(D.expansion||[]).filter(available).length,career:reviewed.filter(j=>j.career_score>=85&&available(j)).length,checked:reviewed.length,blue:blueRows().length,done:all.filter(finished).length,weekend:(D.weekend||[]).filter(available).length,closed:all.filter(j=>closed(j)||expired(j)).length,skipped:all.filter(j=>j.excluded_sales&&!applied(j)&&!closed(j)&&!finished(j)).length,pending:pending().length,sept17:all.filter(j=>latestUIDs.has(j.uid)&&available(j)).length,imports:(D.imports||[]).filter(available).length,applied:all.filter(applied).length,history:D.history.length,review:(D.claude_audit||[]).length,audit:screening.length};
  for(const [id,n] of Object.entries(counts)){const node=$('nav-'+id);if(node)node.textContent=n;}
- $('stats').innerHTML=[['Career shortlist',counts.skilled,'Provisional TEER 0–3; employee terms still need checking','skilled'],['Resolve first',counts.scopehold,'Classification, employment or mandatory experience checks','scopehold'],['Applied',counts.applied,'Your recorded applications stay intact','applied'],['Research archive',counts.scopearchive,'Older unreviewed and out-of-scope records','scopearchive']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
+ $('stats').innerHTML=[['To apply',counts.pending,'All saved jobs · highest ranked first','pending'],['Applied',counts.applied,'Your recorded applications','applied'],['Closed / expired',counts.closed,'Unavailable or closed jobs','closed'],['Done',counts.done,'Jobs you have set aside','done']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
 }
 function render(){
+ document.body?.classList.toggle("jobs-view",state.view==="pending");
  refreshPreparation();
  const titles={
   october17:['17 October · direct employer applications',`${D.meta.october17_count||0} distinct new records with ${D.meta.october17_pairs||0} tailored resume and cover pairs, including both requested WSP stretches. All remain conditional: review experience, software and employment gaps. NOC/TEER is unclassified. Prepared is not submitted. Handled roles move to Applied, Closed or Done.`],
@@ -189,7 +207,7 @@ function render(){
   done:['Done','Earlier roles cleared at your request, including jobs you skipped or decided against. No application date has been invented. Reopen a role if you want to revisit it.'],
   closed:['Closed / expired','Includes source-confirmed closures and roles you marked closed. An expired advert can still appear in Applied; this does not record a rejection. Documents and application dates remain available.'],
   skipped:['Sales roles set aside','Earlier sales and prospecting roles, kept out of To apply. Your application ticks remain intact.'],
-  pending:['To apply','Open the documents and application link. Tick the box once you have submitted.'],
+  pending:['To apply','Highest ranked first. All saved career leads are included, with lower matches further down. Check each job’s gaps before applying.'],
   sept17:['17 September applications','Eight tailored pairs: five added roles and three refreshed records. Read the pay and eligibility notes before applying. Ticked roles move to Applied.'],
   imports:['Claude additions','16 new document pairs, after duplicate and location checks. Ticked roles move to Applied. Most are substantial stretches; read the gaps first.'],
   applied:['Applied','Your ticked jobs and the earlier batch you reported completed. Used Applied to hide a closed advert? Press Closed on that row to correct it.'],
@@ -258,6 +276,7 @@ function changeDone(uid){
  $('view-title').focus();
 }
 document.addEventListener('click',e=>{
+ const more=e.target.closest('[data-job-more]');if(more){jobListLimit=more.dataset.jobMore==='all'?Infinity:jobListLimit+100;render();return;}
  const pairButton=e.target.closest('[data-pair-zip]');if(pairButton){
   const job=byUID.get(pairButton.dataset.pairZip);if(!job)return;pairButton.disabled=true;
   window.CareerPairZip.pair(job,url=>fetch(url)).then(bytes=>download('Daniel_Spurr_'+job.id+'_application_pair.zip',bytes,'application/zip')).catch(error=>toast(error.message||'Could not download this pair. The separate files remain available.')).finally(()=>{pairButton.disabled=false;});return;
@@ -306,7 +325,8 @@ $('import-file').addEventListener('change',async e=>{
 const csvValue=value=>{let s=String(value??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
 $('export-csv').addEventListener('click',()=>{
  let cols,values;const rows=filteredRows();
- if(auditView()){cols=['Reference','Employer','Role','Decision','Reason','New folder','Existing record','Verified source','Original source','Checked'];values=rows.map(j=>[j.ref,j.employer,j.title,j.decision,j.reason,j.packet_number,j.existing_record,j.verified_url,j.url,j.checked]);}
+ if(state.view==='pending'){cols=['Rank','Employer','Role','Location','Decision','Reason','Main gap','Next action','Source','Checked','Resume','Cover letter'];const ranks=new Map(pending().map((j,i)=>[j.browseKey,i+1]));values=rows.map(j=>[ranks.get(j.browseKey),j.employer,j.title,j.location,j.browseDecision,j.browseReason,j.browseGap,j.hunt_lead?.review?.nextAction||j.hunt_review?.nextAction||'',j.application_url||j.url,j.checked,j.resume_path||'',j.letter_path||'']);}
+ else if(auditView()){cols=['Reference','Employer','Role','Decision','Reason','New folder','Existing record','Verified source','Original source','Checked'];values=rows.map(j=>[j.ref,j.employer,j.title,j.decision,j.reason,j.packet_number,j.existing_record,j.verified_url,j.url,j.checked]);}
  else{cols=['Folder','Earlier ID','Batch','Employer','Role','Location','Pattern','Pay','Fit score / 100','Priority / 100','Career fit / 100','TEER','NOC','NOC confidence','CEC checks','Eligibility','Status','Closed timestamp','Fit','Applied','Applied date and time (Toronto)','Applied timestamp (ISO)','Earlier submission date','Deadline','Source status','Source','Checked','Resume','Cover letter','Current vacancy status','Availability checked','Availability reason','Availability evidence','Career application rank'];values=rows.map(j=>{const r=T.record(j,records);return [j.id,j.prior_id,j.cohort,j.employer,j.title,j.location,j.mode,j.pay,j.scope_rank||['october16','october17'].includes(j.kind)?'':R.score(j),j.priority_score,j.career_score,j.teer,j.noc,j.noc_confidence,j.cec_note,j.eligibility,closed(j)?'Closed':applied(j)?'Applied':finished(j)?'Done':'To apply',r.closed_at||'',j.priority,applied(j)?'Yes':'No',T.appliedLabel(j,records),applied(j)?r.applied_at:'',r.submitted_date,j.deadline,j.source_status,j.url,j.checked,j.resume_path,j.letter_path,V.label(j),j.vacancy_audit?.checked_date,j.vacancy_audit?.reason,j.vacancy_audit?.evidence_url,j.scope_rank||(j.kind==='october16'?j.rank:'')];});}
  download('Daniel_Spurr_'+state.view+'_'+new Date().toISOString().slice(0,10)+'.csv','\uFEFF'+[cols,...values].map(row=>row.map(csvValue).join(',')).join('\r\n'),'text/csv;charset=utf-8');
 });
