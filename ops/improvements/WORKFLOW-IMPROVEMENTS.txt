@@ -522,3 +522,13 @@ source and exact basic-use limits remain unchanged. Added one invariant regressi
 Completion check: generated seed equals retained record when the confirmation is
 already incorporated; focused test and independent deep-field comparison passed.
 Full integrated release checks and publication receipts belong to the pilot record.
+
+IMP-012 publication capacity evidence | 17 October 2026
+The native service rejected the first new archive at the expanded256MiB limit,
+despite the conservative estimate showing about12KiB remaining. Keep that failure.
+Compatible private delivery: the new, never-deployed pilot ZIP remains in private
+source under authoring/application-pilot-20261017/delivery and is delivered as a
+ChatGPT Library file. All reviewed individual files stay on the existing private
+Site. Every historical runtime URL/byte stays intact. No required output was
+removed from delivery, and no PDF/review receipt changed. Native normalization,
+not a local estimate, remains the final capacity authority.

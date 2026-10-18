@@ -52,6 +52,12 @@
       "phase": "saving and publication",
       "event": "start",
       "detail": "Exact PDFs and independent receipts accepted; current record state remains held. Source-only preparation result validated. Final repository suite retry running after retaining and resolving a stale offline-fixture lock. Publication and Library delivery are necessary remaining work."
+    },
+    {
+      "at": "2026-10-17T23:59:54.693865+00:00",
+      "phase": "publication retry",
+      "event": "start",
+      "detail": "Keep every historical runtime URL and byte. Retain new complete ZIP under private source delivery/ and save it as the user-facing Library download; serve individual reviewed PDFs/editable source/receipts from existing owner-private Site. New ZIP had never been deployed, so no historical URL removed. No PDF changed."
     }
   ]
 }

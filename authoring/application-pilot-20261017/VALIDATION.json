@@ -1,5 +1,5 @@
 {
-  "at": "2026-10-17T23:53:28.249957+00:00",
+  "at": "2026-10-18T00:01:27.821925+00:00",
   "npmTest": "passed, exit0",
   "nodeTests": 65,
   "nodeFailed": 0,
@@ -9,5 +9,7 @@
   "independentPDFReviews": "3/3 exact documents, pages1+1+2 inspected",
   "sourceOnlyRequestResult": "passed; not an actual browser import",
   "browserQA": "v41 UI unchanged; no new managed browser QA capability available. Seed metadata fix independently checked by deep-field comparison and invariant test. Employer public forms observed separately.",
-  "upstream": "sales v31 and jobs reviewed pin unchanged; no adoption"
+  "upstream": "sales v31 and jobs reviewed pin unchanged; no adoption",
+  "deliveryStrategyNpmTest": "passed, exit0; final complete suite after new ZIP moved to private delivery",
+  "deliveryStrategyLogSha256": "2320858a0e56bb119059463846cf5b1678a06a17bf251bfa5c6c834c1d2b193a"
 }

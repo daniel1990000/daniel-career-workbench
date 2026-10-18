@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "helperArchive": "/tmp/career-pilot-v42.tar.gz",
+  "commit": "4eb5bfce3dff7d214bc9619a7bdab6dc34f3f315",
+  "allStaticGitBlobsVerified": true,
+  "files": 4921,
+  "manifest": "The official helper relocates .openai/hosting.json into dist/.openai/hosting.json and pretty-prints it. Exact JSON semantics/project/static directory verified against source. No other generated file allowed.",
+  "compressedBytes": 238636088,
+  "exactSourceGuardReceipt": "work/application-pilot-20261017/PACKAGE.json"
+}
