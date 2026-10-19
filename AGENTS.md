@@ -1,3 +1,5 @@
+Current handover: read CURRENT.md first. The 19 October task is implementation of improvement stages 1–2. Current sourced candidate defaults come from authoring/candidate-profile/index.json; it supersedes conflicting earlier status/permit statements below. Original evidence/PDF bindings remain historical. Run npm run release:check on committed source and verify its receipt immediately before publication. Previous dated status notes follow; enduring authoring/evidence rules remain in force.
+
 Latest engineering fixes: ops/test-audit-fixes-20261018/REPORT.txt and VALIDATION.json; RELEASE.json records publication when present. Initial audit evidence remains in ops/test-audit-20261018/. Preserve all application holds and historical artifacts.
 
 Latest dashboard update,18 October: seven Gmail-Sent-verified emails are represented in Applied as Email sent, with no employer acknowledgement claimed. Elmer Press is one email covering two roles. Exact source aliases are excluded from To apply. Existing closed/done/outcomes and newer browser edits remain authoritative; browser storage is not overwritten on load. See ops/email-ticks-20261018/REPORT.txt. DO NOT RESEND.

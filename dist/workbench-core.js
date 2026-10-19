@@ -59,7 +59,7 @@
   }
   function packet(items,{asOf=today(),scanMeta=null,applicationRecords=null,historyProvenance='unknown',preparation={}}={}){
     return {schema:1,kind:'daniel-career-workbench-handoff',createdAt:new Date().toISOString(),asOf,historyProvenance,applicationHistory:historyProvenance==='browser'?'Selected browser statuses supplied; repeat-application checks still required.':'Browser history unknown; check before applying.',sourceStatus:'Saved dashboard summaries; inspect retained full adverts and original candidate evidence before accepting claims.',upstream:{workbenchVersion:30,policy:'career-evidence-v1'},instructions:[
-      'Read AGENTS.md, authoring/current_preferences.md and authoring/Daniel_Spurr_Project_Instructions_v15.md in the career repository.',
+      'Read CURRENT.md, AGENTS.md, the current candidate-profile version and authoring/Daniel_Spurr_Project_Instructions_v15.md. Earlier current_preferences.md is source history; use the later sourced corrections.',
       'Career-only scope: Toronto/GTA or Ontario-eligible Canada remote. Keep NOC, employee terms, immigration eligibility and candidate fit separate. Preserve holds and explicit user-selected stretches.',
       'Read the complete employer advert and current final application route. Search summaries and prepared PDFs do not establish eligibility or submission.',
       'Use code for identity, hashes, dates, deduplication and serialization. Use AI for short supported language. A larger model cannot replace missing evidence.',

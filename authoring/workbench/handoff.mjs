@@ -23,6 +23,6 @@ else{const plan=W.plan(jobs,window.CAREER_SCOPE,{},T,{asOf});items=plan.actions.
 const result=W.packet(items,{asOf,scanMeta:window.CAREER_OPS_DATA?.meta});
 result.applicationHistory='Browser application records were not supplied. Check the current dashboard before treating any role as unsubmitted.';
 result.sourceFiles=sources;
-for(const name of ['AGENTS.md','authoring/current_preferences.md','authoring/Daniel_Spurr_Project_Instructions_v15.md'])result.sourceFiles.push({path:name,sha256:createHash('sha256').update(fs.readFileSync(path.join(root,name))).digest('hex')});
+for(const name of ['CURRENT.md','authoring/candidate-profile/index.json','AGENTS.md','authoring/current_preferences.md','authoring/Daniel_Spurr_Project_Instructions_v15.md'])result.sourceFiles.push({path:name,sha256:createHash('sha256').update(fs.readFileSync(path.join(root,name))).digest('hex')});
 result.packetHash=createHash('sha256').update(JSON.stringify(result)).digest('hex');
 const out=value('--out');if(out){fs.mkdirSync(path.dirname(path.resolve(out)),{recursive:true});fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({out,cases:result.cases.length,packetHash:result.packetHash}));}else process.stdout.write(JSON.stringify(result,null,2)+'\n');

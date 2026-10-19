@@ -1,78 +1,29 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-18T05:13:27.819393+00:00",
+  "publishedAt": "2026-10-18T07:38:28.382Z",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 48,
-  "deployedSourceCommit": "790c52331f84fa60ee94367fe43429bb0fc07ec6",
+  "publishedVersion": 50,
+  "deployedSourceCommit": "322c18397c5b5e1720949e1a57bce4bf3dea651f",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
-  "primaryJobsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/index.html?view=pending",
-  "researchReviewsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/search-reviews.html",
-  "workbenchUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/workbench.html",
-  "preparationUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/prepare.html",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/application-batch-20261018/RELEASE.json",
+  "releaseReceipt": "ops/test-audit-fixes-20261018/RELEASE.json",
   "validation": {
-    "nodeTests": 77,
-    "browserReceipt": "ops/application-batch-20261018/BROWSER.json",
-    "hostedReadbackFiles": 110,
-    "allHostedBytesMatch": true,
-    "receipt": "ops/application-batch-20261018/VALIDATION.json"
+    "receipt": "ops/test-audit-fixes-20261018/VALIDATION.json"
   },
   "nativeArchive": {
     "archive_format": "tar",
-    "sediment_file_id": "file_00000000eabc81f58abae1d55f882aae",
-    "content_hash": "sha256:365c783f30472197bdc1d494e648c98a33defe1fe73245210a75128565f5fabb",
-    "size_bytes": 267970560,
-    "file_count": 5018,
-    "limitBytes": 268435456,
-    "headroomBytes": 464896
+    "sediment_file_id": "file_0000000017ac81f5a1b3deff8c7ef906",
+    "content_hash": "sha256:4a81825e1417df229c8b41a9e4c59d761970f446951b77177cef9f04665a9945",
+    "size_bytes": 267980800,
+    "file_count": 5018
   },
   "previousRelease": {
-    "publishedVersion": 47,
-    "deployedSourceCommit": "7f6b080aa2c21b418f49fe526e9c4e796b7ba1ad",
-    "releaseReceipt": "ops/application-setup-20261018/RELEASE.json"
-  },
-  "noApplicationsOrEmployerMessages": false,
-  "actualUserBrowserHistory": "User-supplied original backup exported2026-10-18T04:36:57.567Z:6explicit overrides (3applied,1closed,2pending); known source defaults retained. Absence is not universal proof of never applying.",
-  "limitations": [
-    "One application email sent; no employer acknowledgement observed. Do not resend.",
-    "Two portal submission attempts stopped at verification without receipt; check before retrying.",
-    "Klick human verification and Dentsu employer account access require Daniel.",
-    "Remote TinyFish exact-file transfer remains unverified; local uploads/parser verified.",
-    "Exact permit day/printed conditions and individual final employment/NOC interpretation remain unresolved.",
-    "Receipt-only follow-up advances Git HEAD while deployed dist stays unchanged."
-  ],
-  "automations": [],
-  "applicationSettingsUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site/application-settings.html",
-  "applicationSetup": {
-    "configured": true,
-    "browserProvider": "TinyFish and supported local browser",
-    "browserInstalledOrConnected": true,
-    "actualBrowserToolsAvailable": true,
-    "submissions": 0,
-    "profileSource": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
-    "currentPermitType": "open",
-    "currentPermitExpiryMonth": "2029-02",
-    "exactExpiryDay": null,
-    "availability": "immediately",
-    "baseCADAbove": 50000,
-    "preferredBaseCAD": [
-      55000,
-      65000
-    ],
-    "preferredIsNotCap": true,
-    "activity": "Five exact vacancy outcomes; no false Submitted flags",
-    "outcomes": {
-      "emailSent": 1,
-      "employerConfirmedSubmissions": 0,
-      "portalSubmissionAttempts": 2,
-      "humanOrVerificationHolds": 3,
-      "employerSignInHolds": 1
-    }
+    "publishedVersion": 49,
+    "releaseReceipt": "ops/email-ticks-20261018/RELEASE.json"
   }
 }

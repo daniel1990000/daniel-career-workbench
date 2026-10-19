@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {execFileSync}from'node:child_process';import{loadProfile}from'./candidate-profile.mjs';
+const latest=JSON.parse(fs.readFileSync('ops/releases/latest.json')),profile=loadProfile();
+console.log(JSON.stringify({sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),deployedSourceCommit:latest.deployedSourceCommit||latest.sourceCommit,siteVersion:latest.publishedVersion,releaseReceipt:latest.releaseReceipt,siteUrl:latest.siteUrl,ownerOnly:latest.ownerOnly,profileVersion:profile.version,profileReference:profile.reference,missingDetails:profile.unknowns.map(q=>({id:q.id,when:q.when})),handover:'CURRENT.md',history:'Current owner-browser history is not accessible from this command.'},null,2));

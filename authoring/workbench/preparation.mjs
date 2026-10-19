@@ -36,7 +36,7 @@ async function main(){
     const store=incoming?P.parse(JSON.stringify(incoming.preparation||incoming),jobs):{records:{}};
     const record=store.records[job.uid]||P.empty(job);
     result=await P.request(job,record,null,{task:value('--task')||'prepare',provenance:'unknown'});
-    result.localSourceBindings=await Promise.all(['AGENTS.md','authoring/current_preferences.md','authoring/Daniel_Spurr_Project_Instructions_v15.md'].map(async reference=>({reference,sha256:await P.digest(fs.readFileSync(path.join(root,reference),'utf8'))})));
+    result.localSourceBindings=await Promise.all(['CURRENT.md','authoring/candidate-profile/index.json','AGENTS.md','authoring/current_preferences.md','authoring/Daniel_Spurr_Project_Instructions_v15.md'].map(async reference=>({reference,sha256:await P.digest(fs.readFileSync(path.join(root,reference),'utf8'))})));
     // Bind the local references into the request, too.
     delete result.requestHash;result.requestHash=await P.digest(result);
   }else if(command==='result'){

@@ -1,0 +1,42 @@
+name: Career release checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: career-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  release-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: authoring/workbench/requirements-checks.txt
+      - run: npm ci --ignore-scripts
+      - run: python -m pip install -r authoring/workbench/requirements-checks.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Validate the exact committed source
+        run: npm run release:check -- --out work/ci/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: career-release-checks
+          path: |
+            work/ci/
+            work/qa/browser.json
+          if-no-files-found: warn
+          retention-days: 14

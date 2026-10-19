@@ -1,0 +1,32 @@
+/** One release gate: tests, browser journeys, dependency audit, exact-commit archive. */
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {sourceState,verifyReport,hash} from './release-tools.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const args=process.argv.slice(2),value=flag=>{const i=args.indexOf(flag);return i<0?null:args[i+1];};
+if(value('--verify')){console.log(JSON.stringify(verifyReport(JSON.parse(fs.readFileSync(value('--verify'))),root),null,2));}
+else{
+ const output=path.resolve(value('--out')||'work/release-check/report.json'),logs=path.join(path.dirname(output),'logs');fs.mkdirSync(logs,{recursive:true});
+ const report={schema:1,status:'running',startedAt:new Date().toISOString(),source:sourceState(root),checks:[]};
+ const run=(name,command)=>{
+  console.log('Checking '+name+'…');const startedAt=new Date().toISOString(),result=spawnSync(command[0],command.slice(1),{cwd:root,encoding:'utf8',maxBuffer:20*1024*1024}),content=(result.stdout||'')+(result.stderr||'')+(result.error?String(result.error):''),log=path.join(logs,name+'.log');fs.writeFileSync(log,content);
+  report.checks.push({name,command,startedAt,finishedAt:new Date().toISOString(),exitCode:result.status??1,log,logSHA256:hash(content)});
+  if(result.status!==0)throw Error(name+' failed; see '+log);
+  return result.stdout;
+ };
+ try{
+  run('startup',['npm','run','startup']);
+  run('tests',['npm','test']);
+  run('browser',['npm','run','test:browser']);
+  run('dependencies',['npm','audit','--audit-level=high','--json']);
+  run('links',['node','authoring/workbench/site-links.mjs']);
+  const archive=path.resolve(value('--archive')||path.join(os.tmpdir(),'career-'+report.source.commit+'.tar.gz'));
+  report.package=JSON.parse(run('package',['python','authoring/workbench/package-site.py','--out',archive]));
+  const after=sourceState(root);if(after.commit!==report.source.commit||after.fingerprint!==report.source.fingerprint)throw Error('Source changed while checks were running.');
+  report.status='passed';
+ }catch(error){report.status='failed';report.error=error.message;process.exitCode=1;}
+ report.finishedAt=new Date().toISOString();fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({status:report.status,commit:report.source.commit,report:output,...(report.error?{error:report.error}:{})}));
+}

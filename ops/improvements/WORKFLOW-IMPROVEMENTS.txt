@@ -739,3 +739,28 @@ ops/test-audit-20261018/REPORT.txt and VALIDATION.json. No application, source
 scan, browser-history import or employer action belongs to this audit.
 
 IMP032 follow-up,18 October: full revalidation passed85Node/fourPython tests,705fields and4873original-file preservation; npm audit0. Exact private release follows in ops/test-audit-fixes-20261018/RELEASE.json. Initial local-only audit remains historical. No further runtime defect found; existing employer/source holds unchanged.
+
+19 OCTOBER 2026 — IMPROVEMENT STAGES 1–2
+
+IMP-023 | 2026-10-19 | High | Implemented; release validation pending
+Problem: no GitHub CI directory; the current release pointer still selected v48
+although the native Site and dated audit-fix receipt selected v50. Chronological
+handover notes repeatedly called different older states current.
+Change: full-history GitHub Actions, a clean-source test/browser/audit/link/archive
+release gate with stale-receipt rejection, CURRENT.md/status and corrected release
+pointer. Exact baseline/source/storage-key inventory retained.
+Completion: the complete gate passes on committed source; both remotes match and
+native private release/readback is recorded. Required branch rules are not claimed
+from workflow existence alone. See ops/stages-1-2-20261019/.
+
+IMP-021/022 follow-up | 2026-10-19 | Implemented; release validation pending
+Observed extension: old active-page permit notice used February2028, while later
+source/settings used February2029. Candidate defaults were independently hardcoded;
+later contact/sponsorship observations needed their own provenance.
+Change: immutable source-bound current profile, generated defaults/current guidance,
+conditional missing-details list, visible browser conflicts and structured impacts
+across evidence/requirements/documents/answers/examples. Existing material-change
+and history controls are extended, not replaced. Original sources/documents remain
+unchanged. Completion: tests reject tampering, current reuse of stale facts and
+stale-profile results, while historical records and browser edits survive; native
+publication/readback passes. Bounded matching does not certify every old PDF.

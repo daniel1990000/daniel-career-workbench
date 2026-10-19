@@ -1,0 +1,75 @@
+Career improvements, stages 1–2 — 19 October 2026
+
+Scope: automated checks/release traceability and consistent current candidate
+facts. Baseline source/native commit a45fd59877b5fc1f9d7087f30fa75bd6dbc2ca5d;
+Site owner-private v50. BASELINE.json records the original dist tree, file counts,
+storage keys and passing baseline test log hash. The source remotes agreed.
+The release pointer incorrectly selected v48; the retained v50 receipt and native
+Site agreed, so the current pointer was reconciled without changing history.
+
+Stage 1:
+- GitHub Actions checks PRs/main/manual runs with full Git history, Node24,
+  Python3.12, pinned Python checking dependencies and isolated Chromium journeys.
+  Reports/logs are retained as private-repository Actions artifacts. No automatic
+  Site deployment or employer action is added.
+- release:check runs startup, npm test, browser journeys, dependency audit,
+  active-page links and exact-commit packaging. It refuses uncommitted/untracked
+  source. Its receipt binds commit, content fingerprint, check exits/log hashes
+  and archive SHA. --verify rejects failed/stale receipts and changed source or
+  archive. Runtime source is synchronized before native private publication.
+- CURRENT.md and npm run status expose concise current facts and verified release
+  pointers. README/NEXT lead there; earlier long instructions remain in Git and
+  dated history. Source HEAD and deployed runtime can differ by receipt-only work.
+- Check enforcement covers the documented release gate and CI failures. Branch
+  protection is repository administration, separate from adding a workflow;
+  no existing ruleset was changed or falsely claimed enforced.
+
+Stage 2:
+- Append-only profile2026-10-19.1 binds21default fields to exact source JSON
+  selectors and SHA-256 values. Previously committed versions cannot be edited;
+  changed values require an explicit dependency correction in a new version.
+- Current defaults/guidance derive from that profile. Permit month February2029,
+  immediate start and >CAD50k / preferred55–65k+ retain direct confirmations.
+  Later contact monitoring and the user-saved no-sponsorship answer retain their
+  later source. Exact day/conditions remain unknown, not inferred. The original
+  outdated preferences and historical PDFs are unchanged.
+- Profile and missing-details links appear on the main, Today and Prepare pages.
+  Settings shows six conditional information items, saved browser differences,
+  source provenance and affected local preparation. Missing facts do not become
+  blanket blockers on unrelated jobs. Saved values/revisions are preserved.
+- Structured dependency checks identify affected evidence, requirements,
+  documents, form answers and examples. Shared readiness holds current reuse and
+  new ready results; historical records remain readable, with no silent rewrite.
+  Exact supported correction text may mention the old year without a false hold.
+  General requests omit contact values. Setup exports retain explicit private
+  settings plus version, differences and remaining questions. Profile changes
+  invalidate profile-bound pending results.
+
+Validation: see VALIDATION.json, BROWSER.json, PACKAGE.json and release receipts
+when present. The first full post-change suite passed91Node tests plus existing
+Python/cohort/preservation and705retained-field checks. Seven new Node tests cover
+source/default tampering, dependent fact holds, historical readability, corrected
+claims, browser conflicts, stale-profile requests and stale release receipts. A follow-up regression also
+checks that a sourced replacement and remapped current dependencies release the
+profile hold while obsolete document/source history stays intact.
+New browser journeys cover tracking/backup restore/exact PDF download,
+request/result/stale replay/complete backup, current guidance and saved profile
+conflicts at mobile width. These are isolated software fixtures, not owner data.
+
+An initial browser harness used a moving first-checkbox selector; list re-render
+caused it to select additional fixture jobs while checking. The test now selects
+one exact UID, clicks once and verifies saved state. No product defect was found.
+The failure and corrected run logs remain under work/ (ignored); no real user
+records or employer actions were involved. The corrected three journeys passed.
+
+Upstream checks: sales-workbench metadata check returned incomplete metadata;
+ai-job-search reports a newer upstream. Neither changes the adopted versions;
+reviewing/porting unrelated upstream changes is outside these two stages.
+
+Limits: structured impact checks cover declared obsolete phrases and linked
+metadata, not semantic inspection of every old PDF/free-text claim. Software
+checks do not certify factual application content, form acceptance or hiring.
+Current owner-browser history/SSO are not inspected. No application document was
+rewritten, application sent, employer contacted, live vacancy scan run, model API
+connected or schedule enabled. Cross-device storage and main-page loading
+optimisation remain later stages. Publication facts belong to RELEASE.json.

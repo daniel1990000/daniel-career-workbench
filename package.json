@@ -25,8 +25,13 @@
     "review:refresh": "node authoring/career-ops/review.mjs && node authoring/workbench/build-runtime.mjs",
     "test:review": "node --test authoring/career-ops/review.test.mjs",
     "runtime:build": "node authoring/workbench/build-runtime.mjs",
-    "runtime:check": "node authoring/workbench/build-runtime.mjs --check && node authoring/workbench/write-to-apply.mjs --check && node authoring/workbench/write-application-settings.mjs --check",
-    "lead:promote": "node authoring/workbench/promote.mjs"
+    "runtime:check": "npm run profile:check && node authoring/workbench/build-runtime.mjs --check && node authoring/workbench/write-to-apply.mjs --check && node authoring/workbench/write-application-settings.mjs --check",
+    "lead:promote": "node authoring/workbench/promote.mjs",
+    "profile:build": "node authoring/workbench/candidate-profile.mjs && node authoring/workbench/write-application-settings.mjs",
+    "profile:check": "node authoring/workbench/candidate-profile.mjs --check",
+    "release:check": "node authoring/workbench/release-check.mjs",
+    "test:browser": "python authoring/workbench/browser-checks.py",
+    "status": "node authoring/workbench/status.mjs"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",
