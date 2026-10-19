@@ -781,3 +781,10 @@ first-visit migration backup, remote-apply backup and server revision history ar
 implemented; current owner browser migration remains pending its first visit.
 Compatible fallback must stay live until all immutable objects are verified;
 thin packaging rejects incomplete verification. No schedule or employer action.
+
+Stages3–4 completion: private v55, exact-source preflight and GitHub Actions passed.
+All2,332original document objects verified after cutover; all old URLs/source files
+retained. Added explicit reconciliation when a previously unseen online tombstone
+meets an older device's local record. Tests retain the pre-migration backup and
+verify both ordinary deletion and explicit restoration paths. No owner-browser
+record read/seed, employer action, application PDF or unattended schedule.

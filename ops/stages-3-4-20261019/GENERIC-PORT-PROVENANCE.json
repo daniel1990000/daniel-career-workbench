@@ -1,0 +1,22 @@
+{
+  "sourceRepository": "daniel1990000/daniel-workbench",
+  "sourceCommit": "c8a79b8dd15410934517ffe57989b7e59efd39b2",
+  "scope": "Generic MIT build integration and bounded braces security fork only. Adapted installed-consumer regression omits the unused ESLint consumer. No sales application source/data/defaults adopted; no full upstream release adoption.",
+  "files": {
+    "runtime/build/sites-vite-plugin.ts": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+    "runtime/build/sites-vite-plugin.LICENSE": "7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+    "runtime/vendor/braces/LICENSE": "35bdd8a44339719441900fb50fbefc5e2dca1ca662cbaed7a687de842c8b70f2",
+    "runtime/vendor/braces/PROVENANCE.json": "48a7cdb2a6456a8e2bddf1bf2220803e700604a5dc6cbf33ee753ebf249d03f9",
+    "runtime/vendor/braces/README.txt": "2b2777464420aee6883d033c9783599802a163e21716bc6794589c0a423351bf",
+    "runtime/vendor/braces/index.js": "332ea07c7b006361aad12aa994ca75dc1db8e8382b884909e2f38f10b85c88a4",
+    "runtime/vendor/braces/lib/compile.js": "96f2bd56240131a216e00471c05927ba15194301f6bbd86fb2790a52512aa826",
+    "runtime/vendor/braces/lib/constants.js": "c18ac5adb57308f1ce42a28552da3a31f5d83709743ebd9a636336813a744d4b",
+    "runtime/vendor/braces/lib/depth.js": "e32de40d1717e4d123f26c75e25c977e4b6cac95b9f6c300cb70fb336bc6463a",
+    "runtime/vendor/braces/lib/expand.js": "596bf47107766cfead8b6530ddcc0c50f43ca4e938ee52116c0b935d71f381e9",
+    "runtime/vendor/braces/lib/parse.js": "5984b35fa764a6f199a96f9e145e048ac01246d2d8cbe70dc294df7c89b59e05",
+    "runtime/vendor/braces/lib/stringify.js": "142ec4b2f64e57ac4f69e3d629f47a64d4f3034da91f570714e1b72012ec90e0",
+    "runtime/vendor/braces/lib/utils.js": "6be60c9658cdadcc29dfbcbbc8671f75c368b864995c7b181e3593c15e3bb85b",
+    "runtime/vendor/braces/package.json": "207f8285ea7b7b547ce42c86e4b608fad313e096305b13a163dffdf3699e595d",
+    "runtime/tests/braces-security.test.mjs": "699c565d26e029cc771eed6f4800988d8914524a37cfd2162b4ca86e724a967b"
+  }
+}

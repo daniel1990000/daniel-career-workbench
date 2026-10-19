@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "passed": true,
-  "tests": 4,
+  "tests": 5,
   "checks": [
     {
       "test": "atomic/idempotent updates, concurrency, isolation, rejection and history",
@@ -9,6 +9,10 @@
     },
     {
       "test": "no eager details, deep-link failure/retry, lazy archive, retained filter",
+      "passed": true
+    },
+    {
+      "test": "older device cannot silently resurrect an online deletion; original migration backup retained",
       "passed": true
     },
     {

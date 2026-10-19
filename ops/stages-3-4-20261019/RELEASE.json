@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-10-19T07:33:48.472797+00:00",
+  "state": "published_owner_private_github_mirrored",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 55,
+  "deployedSourceCommit": "07c11b871ce097e635b8f49f1cc47fd482d2c5a9",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "deployment": {
+    "id": "appgdep_6ad5c7d1a8a0819189c1b967cfce379a",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_7065b4fb4d708191a884f24d68365487",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-19T07:33:48.472797+00:00"
+  },
+  "nativeVersionReceipt": "ops/stages-3-4-20261019/NATIVE-VERSION.json",
+  "validation": {
+    "receipt": "ops/stages-3-4-20261019/VALIDATION.json",
+    "nodeTests": 96,
+    "runtimeSecurityTests": 17,
+    "browserJourneys": 3,
+    "workerStorageJourneys": 5,
+    "githubActions": "https://github.com/daniel1990000/daniel-career-workbench/actions/runs/39216616009",
+    "githubActionsConclusion": "success",
+    "hostedReadbackFiles": 17,
+    "allHostedBytesMatch": true,
+    "hostedSchemaReady": true,
+    "serviceCallerWithoutOwnerIdentity": 401
+  },
+  "packageReceipt": "ops/stages-3-4-20261019/PACKAGE.json",
+  "documentStorage": {
+    "mode": "thin",
+    "objects": 2332,
+    "uniqueBytes": 242462128,
+    "fullVerification": "ops/stages-3-4-20261019/R2-FINAL-VERIFICATION.json",
+    "originalPathsAndGitSourceRetained": true
+  },
+  "personalRecords": {
+    "ownerBrowserInspected": false,
+    "migration": "The owner opens the Site on the existing device; original browser stores are backed up before private sync. No source backup is seeded as current owner history.",
+    "offlineOutboxAndRecovery": true,
+    "unseenOnlineDeletionsRequireReconciliation": true
+  },
+  "audienceUnchanged": true,
+  "schedules": [],
+  "previousRelease": {
+    "publishedVersion": 54,
+    "receipt": "ops/stages-3-4-20261019/V54-DEPLOYMENT.json"
+  },
+  "rollback": {
+    "compatibleVersion": 53,
+    "savedVersion": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_f53af64b0ab88191953ca587f6118648",
+    "sourceCommit": "2260fab65d99d544a6cbb3ed28d52575e5360db6",
+    "guidance": "Keep DB/BUCKET stable. Prefer rebuilding current sync source with storage-mode compatible to retain later sync safeguards; v53 is the retained emergency document fallback. No database/source document reset."
+  },
+  "candidateProfileVersion": "2026-10-19.1",
+  "limits": "Local fixture identities verify sync behavior; current owner browser and hosted SSO flow are not inspected. Cold-load timings are paired local browser measurements, not hosted or whole-task savings. No employer action or schedule."
+}
