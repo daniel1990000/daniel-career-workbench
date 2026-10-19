@@ -39,7 +39,7 @@ def package(commit,output):
    return self.target.write(data)
  with tmp.open('wb') as raw,gzip.GzipFile(filename='',fileobj=raw,mode='wb',mtime=0,compresslevel=6) as compressed:
   counter=Counted(compressed)
-  with tarfile.open(fileobj=counter,mode='w|',format=tarfile.USTAR_FORMAT) as archive:
+  with tarfile.open(fileobj=counter,mode='w|',format=tarfile.PAX_FORMAT) as archive:
    for file,name in files:
     data=file.read_bytes();info=tarfile.TarInfo(name);info.size=len(data);info.mode=0o644;info.mtime=0;archive.addfile(info,io.BytesIO(data))
   expanded=counter.count

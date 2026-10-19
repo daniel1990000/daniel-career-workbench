@@ -4,7 +4,7 @@ import {sync,assetAPI,json} from './service.mjs';
 export default {async fetch(request:Request,env:any,ctx:any){
  const url=new URL(request.url);if(url.pathname==='/api/career/sync')return sync(request,env);
  if(url.pathname.startsWith('/api/career/assets/'))return assetAPI(request,env,manifest);
- if(url.pathname==='/api/career/health')return json({runtime:true,storage:!!env.DB&&!!env.BUCKET,mode:manifest.mode,files:manifest.stats.files,objects:manifest.stats.uniqueObjects});
+ if(url.pathname==='/api/career/health'){try{await env.DB.prepare('SELECT revision FROM career_heads LIMIT 1').first();return json({runtime:true,storage:!!env.DB&&!!env.BUCKET,schemaReady:true,mode:manifest.mode,files:manifest.stats.files,objects:manifest.stats.uniqueObjects});}catch{return json({runtime:true,schemaReady:false},503);}}
  let pathname;try{pathname=decodeURIComponent(url.pathname);}catch{return new Response('Invalid path',{status:400});}
  if(pathname==='/')pathname='/index.html';let entry=manifest.entries[pathname];if(!entry&&!pathname.includes('.')){entry=manifest.entries[pathname+'.html'];if(entry)pathname+='.html';}
  if(!entry)return handler.fetch(request,env,ctx);if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405});
