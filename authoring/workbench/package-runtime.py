@@ -25,11 +25,14 @@ def package(commit,output):
   if hashlib.sha256(data).hexdigest()!=entry['sha256']:raise ValueError('Built static bytes differ: '+key)
  output=Path(output).resolve()
  if output.is_relative_to(ROOT):raise ValueError('Write archive outside source checkout')
- files=[]
- for folder,prefix in [('server','dist/server'),('client','dist/client'),('.openai','.openai')]:
+ files=[(ROOT/'runtime/.openai/hosting.json','.openai/hosting.json')]
+ for folder,prefix in [('server','dist/server'),('client','dist/client'),('.openai','dist/.openai')]:
   for file in sorted((ROOT/'runtime/dist'/folder).rglob('*')):
    if file.is_file():files.append((file,prefix+'/'+file.relative_to(ROOT/'runtime/dist'/folder).as_posix()))
  if json.loads((ROOT/'runtime/dist/.openai/hosting.json').read_text())!=hosting:raise ValueError('Built hosting manifest differs')
+ for file in (ROOT/'runtime/drizzle').rglob('*'):
+  if file.is_file() and file.read_bytes()!=(ROOT/'runtime/dist/.openai/drizzle'/file.relative_to(ROOT/'runtime/drizzle')).read_bytes():raise ValueError('Built migration differs from committed source')
+ if not any(name=='dist/.openai/drizzle/meta/_journal.json' for _,name in files):raise ValueError('Hosted migration metadata is absent')
  output.parent.mkdir(parents=True,exist_ok=True);tmp=output.with_suffix('.tmp');expanded=0
  class Counted:
   def __init__(self,target):self.target=target;self.count=0

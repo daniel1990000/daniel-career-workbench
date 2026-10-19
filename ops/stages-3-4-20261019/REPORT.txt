@@ -67,3 +67,12 @@ owner visit is required to migrate that device's actual records. Software fixtur
 checks do not certify employer submissions, source facts, PDFs or immigration
 eligibility. No application, employer message, vacancy scan or new application PDF
 was produced. Publication details and operational rollback belong to RELEASE.json.
+
+DEPLOYMENT REPAIR
+The first compatible deployment v52 reported success but health found no usable
+schema. The fallback packager incorrectly relocated built dist/.openai/drizzle
+to root .openai/drizzle. The supported Worker artifact retains dist/.openai and
+also includes the root source hosting manifest. Corrected the layout and added
+a guard for migration journal/source bytes. The same immutable migration is
+repackaged; no migration history or owner record is rewritten. Document migration
+was paused until hosted schema readiness succeeds. Local edits remain retained.

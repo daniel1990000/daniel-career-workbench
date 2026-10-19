@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "passed": true,
+  "tests": 4,
+  "checks": [
+    {
+      "test": "atomic/idempotent updates, concurrency, isolation, rejection and history",
+      "passed": true
+    },
+    {
+      "test": "no eager details, deep-link failure/retry, lazy archive, retained filter",
+      "passed": true
+    },
+    {
+      "test": "two browser devices, offline edits, explicit conflict resolution and recovery",
+      "passed": true
+    },
+    {
+      "test": "exact R2 document checksum, existing URL and byte ranges",
+      "passed": true
+    }
+  ],
+  "limits": "Fresh local D1/R2, fixture identities and isolated browsers. Actual owner browser and hosted SSO are not inspected."
+}
