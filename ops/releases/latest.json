@@ -1,29 +1,30 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-18T07:38:28.382Z",
+  "publishedAt": "2026-10-19T06:24:48.513954+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 50,
-  "deployedSourceCommit": "322c18397c5b5e1720949e1a57bce4bf3dea651f",
+  "publishedVersion": 51,
+  "deployedSourceCommit": "ffcb481cbebb2117909d647d6556eaef18be09d5",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/test-audit-fixes-20261018/RELEASE.json",
+  "releaseReceipt": "ops/stages-1-2-20261019/RELEASE.json",
   "validation": {
-    "receipt": "ops/test-audit-fixes-20261018/VALIDATION.json"
+    "receipt": "ops/stages-1-2-20261019/VALIDATION.json",
+    "nodeTests": 92,
+    "browserJourneys": 3,
+    "githubActions": "https://github.com/daniel1990000/daniel-career-workbench/actions/runs/39209391284",
+    "githubActionsConclusion": "success",
+    "hostedReadbackFiles": 12,
+    "allHostedBytesMatch": true
   },
-  "nativeArchive": {
-    "archive_format": "tar",
-    "sediment_file_id": "file_0000000017ac81f5a1b3deff8c7ef906",
-    "content_hash": "sha256:4a81825e1417df229c8b41a9e4c59d761970f446951b77177cef9f04665a9945",
-    "size_bytes": 267980800,
-    "file_count": 5018
-  },
+  "packageReceipt": "ops/stages-1-2-20261019/PACKAGE.json",
   "previousRelease": {
-    "publishedVersion": 49,
-    "releaseReceipt": "ops/email-ticks-20261018/RELEASE.json"
-  }
+    "publishedVersion": 50,
+    "releaseReceipt": "ops/test-audit-fixes-20261018/RELEASE.json"
+  },
+  "candidateProfileVersion": "2026-10-19.1"
 }

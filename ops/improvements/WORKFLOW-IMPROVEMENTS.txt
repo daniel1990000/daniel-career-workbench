@@ -742,7 +742,7 @@ IMP032 follow-up,18 October: full revalidation passed85Node/fourPython tests,705
 
 19 OCTOBER 2026 — IMPROVEMENT STAGES 1–2
 
-IMP-023 | 2026-10-19 | High | Implemented; release validation pending
+IMP-023 | 2026-10-19 | High | Implemented and verified; owner-private v51 published
 Problem: no GitHub CI directory; the current release pointer still selected v48
 although the native Site and dated audit-fix receipt selected v50. Chronological
 handover notes repeatedly called different older states current.
@@ -753,7 +753,7 @@ Completion: the complete gate passes on committed source; both remotes match and
 native private release/readback is recorded. Required branch rules are not claimed
 from workflow existence alone. See ops/stages-1-2-20261019/.
 
-IMP-021/022 follow-up | 2026-10-19 | Implemented; release validation pending
+IMP-021/022 follow-up | 2026-10-19 | Implemented and verified; owner-private v51 published
 Observed extension: old active-page permit notice used February2028, while later
 source/settings used February2029. Candidate defaults were independently hardcoded;
 later contact/sponsorship observations needed their own provenance.
@@ -764,3 +764,9 @@ and history controls are extended, not replaced. Original sources/documents rema
 unchanged. Completion: tests reject tampering, current reuse of stale facts and
 stale-profile results, while historical records and browser edits survive; native
 publication/readback passes. Bounded matching does not certify every old PDF.
+
+19 October completion: all92Node tests, Python/cohort/preservation and705field checks,
+three isolated browser journeys, audit and exact-commit package passed. GitHub
+Actions run39209391284 passed independently. Private v51 deployed exact source
+ffcb481cbebb2117909d647d6556eaef18be09d5;12changed hosted files matched.
+Receipt-only closeout changes no runtime. See ops/stages-1-2-20261019/RELEASE.json.

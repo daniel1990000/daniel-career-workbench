@@ -76,3 +76,16 @@ Current owner-browser history/SSO are not inspected. No application document was
 rewritten, application sent, employer contacted, live vacancy scan run, model API
 connected or schedule enabled. Cross-device storage and main-page loading
 optimisation remain later stages. Publication facts belong to RELEASE.json.
+
+PUBLICATION COMPLETE
+
+Owner-private v51 deployed exact tested source
+ffcb481cbebb2117909d647d6556eaef18be09d5 on both remotes. The complete release
+gate passed92Node tests, Python/cohort/preservation,705retained-field checks,
+three isolated Chromium journeys, zero dependency advisories,147active-page
+links and all5020archive Git blobs. Expanded tar266,690,560bytes, headroom
+1,744,896bytes under256MiB. GitHub Actions run39209391284 independently passed.
+Twelve changed hosted files matched the exact committed bytes. Access remains
+owner-only; schedules remain empty. RELEASE.json retains native deployment,
+source/check/package/readback receipts and the prior v50 rollback version.
+Final closeout changes only source documentation/receipts, with no dist changes.

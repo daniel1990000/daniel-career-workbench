@@ -2,7 +2,7 @@
 
 Read this before older NEXT.md or ops/handover notes. Those files retain prior tasks and observations.
 
-- **Current task:** implement stages 1–2 of the 19 October improvement plan: automated release checks/current handover, then consistent sourced candidate facts and missing-information controls. Report: `ops/stages-1-2-20261019/REPORT.txt`.
+- **Current result:** stages 1–2 are implemented and published privately as version 51. Scope was stages 1–2 of the 19 October improvement plan: automated release checks/current handover, then consistent sourced candidate facts and missing-information controls. Report: `ops/stages-1-2-20261019/REPORT.txt`.
 - **Source and Site:** `daniel1990000/daniel-career-workbench`; project `appgprj_6aa4df2a84fc819195baef27de76738c`. Preserve owner-private access. Read `ops/releases/latest.json` for the latest verified deployment, exact source and rollback receipt; source HEAD may have a later receipt-only commit.
 - **Current facts:** `authoring/candidate-profile/index.json` selects the immutable sourced version. Open permit, **February 2029 month only**, immediate start, annual CAD base **above 50,000**, with **55,000–65,000+ preferred**. Contact monitoring and the user-saved sponsorship answer have later 18 October sources. Exact permit day/printed conditions remain unresolved. Preserve newer browser edits and reconcile differences before reuse. Historical `authoring/current_preferences.md` contains superseded expiry guidance.
 - **Evidence rules:** read AGENTS.md and full v15 before application work. Academic/project/paid evidence remain distinct; excluded service employment cannot re-enter claims. Old PDFs and source bindings remain historical. New PDFs require independent factual and every-page visual review.

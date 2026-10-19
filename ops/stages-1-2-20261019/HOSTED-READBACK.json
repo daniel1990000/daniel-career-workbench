@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "commit": "ffcb481cbebb2117909d647d6556eaef18be09d5",
+  "allMatched": true,
+  "files": [
+    {
+      "path": "application-settings-core.js",
+      "status": 200,
+      "sha256": "4d5e0940b7a9f7b225c09ed20c5c0dc0bfd13eaea4254550aada64db1cf1359d",
+      "matchesCommitted": true
+    },
+    {
+      "path": "application-settings-data.js",
+      "status": 200,
+      "sha256": "91946fc5394697f6203bb050ee9bbd2166021b8d70e63fc7dc1eded35414b8af",
+      "matchesCommitted": true
+    },
+    {
+      "path": "application-settings.html",
+      "status": 200,
+      "sha256": "2647573e2780904e485132a01b97e8d2e9bc6a48de3645addf054e448658bc86",
+      "matchesCommitted": true
+    },
+    {
+      "path": "application-settings.js",
+      "status": 200,
+      "sha256": "5dd8e314c5d593cb608464b9af2c73967a657a9e92926ee9d4c952e1254074eb",
+      "matchesCommitted": true
+    },
+    {
+      "path": "candidate-profile-core.js",
+      "status": 200,
+      "sha256": "4f515da43ed61154ccc6a6899c13e8559553578427ef0535f55e60a9a7af387e",
+      "matchesCommitted": true
+    },
+    {
+      "path": "candidate-profile-data.js",
+      "status": 200,
+      "sha256": "c057da6e01df7e50666cdd5ec6ae375e64f962ead33adeffeff9437b9a563d7f",
+      "matchesCommitted": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "8faec0e1c65de2c5fe3828ffd7115eaee6d75e1c63b21a8d214fe96ebe35b32e",
+      "matchesCommitted": true
+    },
+    {
+      "path": "preparation-core.js",
+      "status": 200,
+      "sha256": "79ea25ad06d8695a624cd6c58f44c60a4575a8756f8d9c658d9168f27beb5dd4",
+      "matchesCommitted": true
+    },
+    {
+      "path": "prepare.html",
+      "status": 200,
+      "sha256": "da7f57a1ac0a21fdfb247a88711d86563ec837267a7a70fc84ea886245d645b4",
+      "matchesCommitted": true
+    },
+    {
+      "path": "readiness-core.js",
+      "status": 200,
+      "sha256": "fa019c91d8d0f5e85ca955a578efbccb27ace9fcf9d3c6108f9864c866c1d077",
+      "matchesCommitted": true
+    },
+    {
+      "path": "workbench-core.js",
+      "status": 200,
+      "sha256": "c9e53910447c625368a90963b43b84f9e8710e59264a061503cb56a8f0e95ab1",
+      "matchesCommitted": true
+    },
+    {
+      "path": "workbench.html",
+      "status": 200,
+      "sha256": "87a4858d75480b1ae0ef82058a5757b903c70c57d2b3e6af1f2e66708226e9d7",
+      "matchesCommitted": true
+    }
+  ],
+  "scope": "Authenticated static-file byte readback; no actual owner-browser history or SSO inspection."
+}

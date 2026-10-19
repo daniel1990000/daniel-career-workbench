@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "startedAt": "2026-10-19T06:19:58.859Z",
+  "source": {
+    "commit": "ffcb481cbebb2117909d647d6556eaef18be09d5",
+    "tree": "1fceb70d61a8f89b2ad8b91a521ecd337f6dd2c0",
+    "fingerprint": "5317dad759641a5c17b456104dcfb463cc9a8b251e7bda96d0e70fd1d19bddf5",
+    "trackedFiles": 15735
+  },
+  "checks": [
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-19T06:20:00.384Z",
+      "finishedAt": "2026-10-19T06:20:00.477Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/startup.log",
+      "logSHA256": "31a79ebb5a8aadb2e6a7f8b49f8c49e473f65f628f9bf7e06d64c12606a381da",
+      "retainedLog": "ops/stages-1-2-20261019/startup.txt"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-19T06:20:00.477Z",
+      "finishedAt": "2026-10-19T06:20:15.902Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/tests.log",
+      "logSHA256": "f02d57f6a84b5b3be67d93b3e3e8225a88f721b5ab0275a28eb993f1e63963c2",
+      "retainedLog": "ops/stages-1-2-20261019/tests.txt"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "npm",
+        "run",
+        "test:browser"
+      ],
+      "startedAt": "2026-10-19T06:20:15.903Z",
+      "finishedAt": "2026-10-19T06:20:24.201Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/browser.log",
+      "logSHA256": "179f316e63422e5d5c74ee062ebb7681c6ba297af45fba7841ce0ed9b12fc683",
+      "retainedLog": "ops/stages-1-2-20261019/browser.txt"
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-19T06:20:24.201Z",
+      "finishedAt": "2026-10-19T06:20:24.616Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/dependencies.log",
+      "logSHA256": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9",
+      "retainedLog": "ops/stages-1-2-20261019/dependencies.txt"
+    },
+    {
+      "name": "links",
+      "command": [
+        "node",
+        "authoring/workbench/site-links.mjs"
+      ],
+      "startedAt": "2026-10-19T06:20:24.616Z",
+      "finishedAt": "2026-10-19T06:20:24.644Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/links.log",
+      "logSHA256": "62e8baeb2691adc461d3946aed475e0f45668a3c9d7d8094cf0485cc3947cfd5",
+      "retainedLog": "ops/stages-1-2-20261019/links.txt"
+    },
+    {
+      "name": "package",
+      "command": [
+        "python",
+        "authoring/workbench/package-site.py",
+        "--out",
+        "/tmp/career-ffcb481cbebb2117909d647d6556eaef18be09d5.tar.gz"
+      ],
+      "startedAt": "2026-10-19T06:20:24.644Z",
+      "finishedAt": "2026-10-19T06:20:30.322Z",
+      "exitCode": 0,
+      "log": "/workspace/daniel-career-workbench/work/release-check/logs/package.log",
+      "logSHA256": "8d50bc26a180a4935dd8435205f09a0bf2a8197b91a2b39bd43166b7af007d06",
+      "retainedLog": "ops/stages-1-2-20261019/package.txt"
+    }
+  ],
+  "package": {
+    "commit": "ffcb481cbebb2117909d647d6556eaef18be09d5",
+    "archive": "/tmp/career-ffcb481cbebb2117909d647d6556eaef18be09d5.tar.gz",
+    "sha256": "99ffa826cc3d4f5de46651672960bc976cda110b5df065fa324d94c8318ca891",
+    "files": 5020,
+    "fileBytes": 262380403,
+    "expandedTarBytes": 266690560,
+    "compressedBytes": 239975531,
+    "limitBytes": 268435456,
+    "expandedHeadroomBytes": 1744896,
+    "allGitBlobsVerified": true
+  },
+  "finishedAt": "2026-10-19T06:20:31.030Z",
+  "githubActions": {
+    "id": 39209391284,
+    "url": "https://github.com/daniel1990000/daniel-career-workbench/actions/runs/39209391284",
+    "status": "completed",
+    "conclusion": "success",
+    "sourceCommit": "ffcb481cbebb2117909d647d6556eaef18be09d5"
+  },
+  "hostedReadback": "ops/stages-1-2-20261019/HOSTED-READBACK.json"
+}

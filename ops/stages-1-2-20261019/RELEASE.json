@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-19T06:25:31.424Z",
+  "status": "owner_private_deployed_all_changed_bytes_verified",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 51,
+  "sourceCommit": "ffcb481cbebb2117909d647d6556eaef18be09d5",
+  "savedVersion": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_10a2f07910d0819180b2f62519309607",
+  "deployment": {
+    "id": "appgdep_6ad5b7a3802481919cdc02d4349914e3",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_10a2f07910d0819180b2f62519309607",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-19T06:24:48.513954+00:00"
+  },
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "validation": "ops/stages-1-2-20261019/VALIDATION.json",
+  "browserReceipt": "ops/stages-1-2-20261019/BROWSER.json",
+  "packageReceipt": "ops/stages-1-2-20261019/PACKAGE.json",
+  "readbackReceipt": "ops/stages-1-2-20261019/HOSTED-READBACK.json",
+  "ci": {
+    "id": 39209391284,
+    "url": "https://github.com/daniel1990000/daniel-career-workbench/actions/runs/39209391284",
+    "status": "completed",
+    "conclusion": "success",
+    "sourceCommit": "ffcb481cbebb2117909d647d6556eaef18be09d5"
+  },
+  "rollback": {
+    "publishedVersion": 50,
+    "savedVersion": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_6a55987b73f08191875c4d3d12974906",
+    "receipt": "ops/test-audit-fixes-20261018/RELEASE.json"
+  },
+  "profileVersion": "2026-10-19.1",
+  "historicalDownloadsPreserved": true,
+  "ownerBrowserStorageReadOrWritten": false,
+  "messagesSent": 0,
+  "applicationsSubmitted": 0,
+  "liveScanPerformed": false,
+  "accessPolicyUnchanged": true,
+  "automationsUnchanged": true,
+  "limitations": [
+    "Profile impact matching covers declared obsolete text and structured dependencies; historical PDFs still need factual review before reuse.",
+    "Owner-browser data and actual SSO were not inspected.",
+    "Branch protection was not configured; the release gate and GitHub workflow provide the implemented checks.",
+    "Receipt-only closeout advances source without changing deployed static files."
+  ],
+  "hostedReadbackFiles": 12,
+  "allHostedBytesMatch": true
+}

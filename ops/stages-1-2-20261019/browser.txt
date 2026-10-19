@@ -1,0 +1,12 @@
+
+> daniel-career-workbench@1.0.1 test:browser
+> python authoring/workbench/browser-checks.py
+
+test_application_tracking_backup_restore_and_download (__main__.Journeys.test_application_tracking_backup_restore_and_download) ... ok
+test_preparation_request_result_stale_replay_and_backup (__main__.Journeys.test_preparation_request_result_stale_replay_and_backup) ... ok
+test_profile_conflicts_mobile_and_current_guidance (__main__.Journeys.test_profile_conflicts_mobile_and_current_guidance) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 8.137s
+
+OK

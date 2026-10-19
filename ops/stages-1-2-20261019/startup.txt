@@ -1,0 +1,22 @@
+
+> daniel-career-workbench@1.0.1 startup
+> node authoring/career-ops/startup.mjs
+
+{
+  "repository": "https://github.com/daniel1990000/daniel-career-workbench.git",
+  "checkout": "/workspace/daniel-career-workbench",
+  "head": "ffcb481cbebb2117909d647d6556eaef18be09d5",
+  "site": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "requiredReads": [
+    "CURRENT.md",
+    "authoring/candidate-profile/index.json",
+    "AGENTS.md",
+    "README.md",
+    "NEXT.md",
+    "ops/upstream-lock.json",
+    "ops/handover/HANDOVER.txt"
+  ],
+  "scope": "Career-only full-time employee roles; Toronto/GTA then Ontario-eligible Canada remote.",
+  "history": "Browser submissions unknown. Preserve existing UIDs, documents and holds.",
+  "next": "Read the listed files, fetch/reconcile origin and sites, then check upstream metadata before edits. This command changes nothing."
+}
