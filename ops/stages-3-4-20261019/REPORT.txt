@@ -94,3 +94,13 @@ checksums. R2-VERIFICATION.json binds the complete key set. The thin source reta
 all6,077original/generated asset paths and all original source downloads in Git.
 Bundled asset delivery drops from251,664,603to9,011,985bytes; Worker/archive
 measurements and completed publication follow in the release receipts.
+
+FINAL SYNC SAFEGUARD
+A fresh device has no sync base. If its old local override collides with an
+online tombstone, treating that tombstone as ordinary absence could silently
+restore deleted information. The merge now records known tombstones and requires
+an explicit choice for an unseen deletion. Normal known deletions still apply;
+an explicitly chosen local restoration remains allowed. A new unit regression
+and fresh-Worker browser journey verify the choice and original migration backup.
+The five storage/browser integration checks passed before final committed preflight.
+Active-page transfer instructions now describe private sync and recovery backups.

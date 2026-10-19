@@ -61,6 +61,20 @@ class Storage(unittest.TestCase):
    page.goto(self.origin+'/index.html');page.locator('#search').fill('research');page.wait_for_timeout(250);page.reload();expect(page.locator('#search')).to_have_value('research');self.assertEqual(errors,[])
    context.close();browser.close()
   RESULT.append({'test':'no eager details, deep-link failure/retry, lazy archive, retained filter','passed':True})
+ def test_old_device_reconciles_online_deletion(self):
+  user='fixture-tombstone';create={'schema':1,'operationId':str(uuid.uuid4()),'baseRevision':0,'changes':[{'kind':'application','id':self.uid,'data':{'notes':'online before deletion'}}]}
+  self.assertEqual(self.call(user=user,method='POST',value=create)[0],200)
+  self.assertEqual(self.call(user=user,method='POST',value={**create,'operationId':str(uuid.uuid4()),'baseRevision':1,'changes':[{'kind':'application','id':self.uid,'deleted':True}]})[0],200)
+  with sync_playwright() as p:
+   options={'headless':True,'args':['--no-sandbox']}
+   if os.environ.get('CAREER_BROWSER_EXECUTABLE'):options['executable_path']=os.environ['CAREER_BROWSER_EXECUTABLE']
+   browser=p.chromium.launch(**options);context=browser.new_context(extra_http_headers={'oai-authenticated-user-id':user})
+   context.add_init_script('localStorage.setItem("daniel-career-search-records-v1",'+json.dumps(json.dumps({self.uid:{'notes':'older device'}}))+');')
+   page=context.new_page();page.goto(self.origin+'/index.html');expect(page.locator('#career-sync-conflicts')).to_be_visible(timeout=30000);page.get_by_text('Compare saved versions',exact=True).click();expect(page.locator('#career-sync-conflicts pre').nth(0)).to_contain_text('older device');expect(page.locator('#career-sync-conflicts pre').nth(1)).to_contain_text('Record removed')
+   page.get_by_role('button',name='Use saved online',exact=True).click();expect(page.locator('#career-sync-text')).to_contain_text('Saved online',timeout=30000);self.assertNotIn(self.uid,page.evaluate('JSON.parse(localStorage.getItem("daniel-career-search-records-v1")||"{}")'));self.assertTrue(json.loads(self.call(user=user)[1])['records'][0]['deleted'])
+   self.assertIn('older device',page.evaluate('CareerPrivateSync.recovery()').get('migration',{}).get('raw',{}).get('daniel-career-search-records-v1',''))
+   context.close();browser.close()
+  RESULT.append({'test':'older device cannot silently resurrect an online deletion; original migration backup retained','passed':True})
  def test_verified_document_and_range_delivery(self):
   item=next(x for x in self.manifest['objects'] if x['path'].endswith('.pdf'));content=(ROOT/'dist'/item['path']).read_bytes();endpoint='/api/career/assets/'+item['sha256']
   self.assertEqual(self.call(endpoint,method='PUT',raw=b'wrong')[0],400);self.assertEqual(self.call(endpoint,method='PUT',raw=content)[0],200)
