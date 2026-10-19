@@ -59,7 +59,10 @@ conflicts at mobile width. These are isolated software fixtures, not owner data.
 An initial browser harness used a moving first-checkbox selector; list re-render
 caused it to select additional fixture jobs while checking. The test now selects
 one exact UID, clicks once and verifies saved state. No product defect was found.
-The failure and corrected run logs remain under work/ (ignored); no real user
+The first committed release-gate invocation found that Git's15,000+tracked-path
+listing exceeded Node's default1MiB child-output buffer. The inventory now uses
+an explicit16MiB bound; preflight failures also write a failed receipt.
+The failure and corrected run logs remain in the session scratch logs; no real user
 records or employer actions were involved. The corrected three journeys passed.
 
 Upstream checks: sales-workbench metadata check returned incomplete metadata;

@@ -10,7 +10,7 @@ const args=process.argv.slice(2),value=flag=>{const i=args.indexOf(flag);return 
 if(value('--verify')){console.log(JSON.stringify(verifyReport(JSON.parse(fs.readFileSync(value('--verify'))),root),null,2));}
 else{
  const output=path.resolve(value('--out')||'work/release-check/report.json'),logs=path.join(path.dirname(output),'logs');fs.mkdirSync(logs,{recursive:true});
- const report={schema:1,status:'running',startedAt:new Date().toISOString(),source:sourceState(root),checks:[]};
+ const report={schema:1,status:'running',startedAt:new Date().toISOString(),source:null,checks:[]};
  const run=(name,command)=>{
   console.log('Checking '+name+'…');const startedAt=new Date().toISOString(),result=spawnSync(command[0],command.slice(1),{cwd:root,encoding:'utf8',maxBuffer:20*1024*1024}),content=(result.stdout||'')+(result.stderr||'')+(result.error?String(result.error):''),log=path.join(logs,name+'.log');fs.writeFileSync(log,content);
   report.checks.push({name,command,startedAt,finishedAt:new Date().toISOString(),exitCode:result.status??1,log,logSHA256:hash(content)});
@@ -18,6 +18,7 @@ else{
   return result.stdout;
  };
  try{
+  report.source=sourceState(root);
   run('startup',['npm','run','startup']);
   run('tests',['npm','test']);
   run('browser',['npm','run','test:browser']);
@@ -28,5 +29,5 @@ else{
   const after=sourceState(root);if(after.commit!==report.source.commit||after.fingerprint!==report.source.fingerprint)throw Error('Source changed while checks were running.');
   report.status='passed';
  }catch(error){report.status='failed';report.error=error.message;process.exitCode=1;}
- report.finishedAt=new Date().toISOString();fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({status:report.status,commit:report.source.commit,report:output,...(report.error?{error:report.error}:{})}));
+ report.finishedAt=new Date().toISOString();fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({status:report.status,commit:report.source?.commit||null,report:output,...(report.error?{error:report.error}:{})}));
 }

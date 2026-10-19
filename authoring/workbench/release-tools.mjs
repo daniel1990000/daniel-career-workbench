@@ -6,7 +6,7 @@ export const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 export function sourceState(root){
  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
  if(git('status','--porcelain','--untracked-files=normal'))throw Error('Commit all source changes before release checks. Ignored work files may remain local.');
- const files=execFileSync('git',['ls-files','-z'],{cwd:root,encoding:'utf8'}).split('\0').filter(Boolean).sort();
+ const files=execFileSync('git',['ls-files','-z'],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024}).split('\0').filter(Boolean).sort();
  return {commit:git('rev-parse','HEAD'),tree:git('rev-parse','HEAD^{tree}'),fingerprint:hash(files.map(file=>file+'\0'+hash(fs.readFileSync(path.join(root,file)))).join('\n')),trackedFiles:files.length};
 }
 export function verifyReport(report,root){
