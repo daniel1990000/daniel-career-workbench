@@ -76,3 +76,21 @@ also includes the root source hosting manifest. Corrected the layout and added
 a guard for migration journal/source bytes. The same immutable migration is
 repackaged; no migration history or owner record is rewritten. Document migration
 was paused until hosted schema readiness succeeds. Local edits remain retained.
+
+Compatible v53 passed hosted schema readiness, owner-identity separation and17
+exact-byte checks including original download paths. The first bundled fallback
+range probe correctly returned a full200response; readback now permits that
+HTTP-compatible behavior until R2 delivery, where206and exact ranges are required.
+Metadata inventory checks use bounded parallel HEAD requests; upload concurrency
+keeps a16MiB in-flight byte budget, with one larger original ZIP allowed alone.
+The uploader uses a fair wait queue and reports completed transfers independently
+of source order, so a large archive cannot starve behind smaller documents.
+Conflicts include a readable comparison of the two saved versions before choice.
+
+R2 MIGRATION VERIFIED
+At2026-10-19T07:24:34Z all2,332unique objects/242,462,128bytes passed the
+complete stored size/SHA metadata inventory after exact-source uploads and R2
+checksums. R2-VERIFICATION.json binds the complete key set. The thin source retains
+all6,077original/generated asset paths and all original source downloads in Git.
+Bundled asset delivery drops from251,664,603to9,011,985bytes; Worker/archive
+measurements and completed publication follow in the release receipts.

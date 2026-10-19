@@ -2,7 +2,7 @@
 
 Read this before older NEXT.md or ops/handover notes. Those files retain prior tasks and observations.
 
-- **Current work:** stages 3–4 of the improvement plan: faster main dashboard and private D1/R2 sync/storage. Stages 1–2 were published as v51. See `ops/stages-3-4-20261019/REPORT.txt` and the release pointer for publication status.
+- **Current result:** stages 3–4 are implemented: faster main dashboard and private D1/R2 sync/storage. All 2,332 original document objects are uploaded and verified. See `ops/stages-3-4-20261019/REPORT.txt` and `ops/releases/latest.json` for exact publication status.
 - **Source and Site:** `daniel1990000/daniel-career-workbench`; project `appgprj_6aa4df2a84fc819195baef27de76738c`. Preserve owner-private access. Read `ops/releases/latest.json` for the latest verified deployment, exact source and rollback receipt; source HEAD may have a later receipt-only commit.
 - **Current facts:** `authoring/candidate-profile/index.json` selects the immutable sourced version. Open permit, **February 2029 month only**, immediate start, annual CAD base **above 50,000**, with **55,000–65,000+ preferred**. Contact monitoring and the user-saved sponsorship answer have later 18 October sources. Exact permit day/printed conditions remain unresolved. Preserve newer browser edits and reconcile differences before reuse. Historical `authoring/current_preferences.md` contains superseded expiry guidance.
 - **Evidence rules:** read AGENTS.md and full v15 before application work. Academic/project/paid evidence remain distinct; excluded service employment cannot re-enter claims. Old PDFs and source bindings remain historical. New PDFs require independent factual and every-page visual review.

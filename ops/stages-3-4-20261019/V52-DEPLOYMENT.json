@@ -1,0 +1,20 @@
+{
+  "deployment": {
+    "id": "appgdep_6ad5c2d1ebc881918ad79dfe14d52901",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_331b41a4a7a081918402183f40d7ba63",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-19T07:13:31.989808+00:00"
+  },
+  "hostedSchemaReady": false,
+  "documentCutover": false,
+  "repair": "Keep built migrations at dist/.openai/drizzle; no migration SQL was changed."
+}

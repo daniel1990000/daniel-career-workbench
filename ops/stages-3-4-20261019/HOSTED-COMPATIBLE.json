@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "commit": "2260fab65d99d544a6cbb3ed28d52575e5360db6",
+  "mode": "compatible",
+  "health": {
+    "runtime": true,
+    "storage": true,
+    "schemaReady": true,
+    "mode": "compatible",
+    "files": 6077,
+    "objects": 2332
+  },
+  "serviceWithoutOwnerIdentity": 401,
+  "allMatched": true,
+  "files": [
+    {
+      "path": "app.js",
+      "status": 200,
+      "sha256": "6413f4005e507545f1b7ce3e4e8f53be68f42f28ec9e19458d7976d985add0fe",
+      "matchesCommitted": true
+    },
+    {
+      "path": "application-settings.html",
+      "status": 200,
+      "sha256": "f172453ba4fe98604719b591eb31a9809ebbf2c779c930148a82bc4227edbc03",
+      "matchesCommitted": true
+    },
+    {
+      "path": "browse-index.js",
+      "status": 200,
+      "sha256": "b85939dadb99e8627ed0dd2bc01198c4a2cff580d7c5b76ca6a80d984461c9eb",
+      "matchesCommitted": true
+    },
+    {
+      "path": "browse-loader.js",
+      "status": 200,
+      "sha256": "139b9eadf3855902f390eeaa13878f03eaea448134f7dc5fa62c9a95e8bcee05",
+      "matchesCommitted": true
+    },
+    {
+      "path": "cloud-sync.css",
+      "status": 200,
+      "sha256": "300fc3a2a1c4173cc34fc7d6da013237d78b1fdb3dea264332f3463c0cb6aa36",
+      "matchesCommitted": true
+    },
+    {
+      "path": "cloud-sync.js",
+      "status": 200,
+      "sha256": "3eb0116d733daf4d43143c4b289e1826ba18d483543d7a05326161d5163a7f2a",
+      "matchesCommitted": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "895b2774603c419e75c2ec980d226df4b8c916542fcdcd12d0787028802668ca",
+      "matchesCommitted": true
+    },
+    {
+      "path": "pr.html",
+      "status": 200,
+      "sha256": "73ef3d12c5aebbbf8cb1cbf04ffa11aa7f9b82d292bdf06f2f9dea12ebb0e149",
+      "matchesCommitted": true
+    },
+    {
+      "path": "prepare.html",
+      "status": 200,
+      "sha256": "2ee94bb84d778c13298f014980f33b82cc4f941288f31eab4878a32549153fe6",
+      "matchesCommitted": true
+    },
+    {
+      "path": "sync-core.js",
+      "status": 200,
+      "sha256": "0adc0906882d1a8c6e6fd01e5c1eb3bc64f43ea478845a281a6abc93831989e2",
+      "matchesCommitted": true
+    },
+    {
+      "path": "workbench.html",
+      "status": 200,
+      "sha256": "415b4b8906d3c969ca3163c89f1422635f6630fe303dab01fd047eb9c6553f0b",
+      "matchesCommitted": true
+    },
+    {
+      "path": "browse-details/04ec547e46e0ff611bb81ddb.json",
+      "status": 200,
+      "sha256": "04ec547e46e0ff611bb81ddbff6b42fd75b0763effd7edbde21744b792943bf3",
+      "matchesCommitted": true
+    },
+    {
+      "path": "browse-details/lead-001455cad71e4dd53e7851b9.json",
+      "status": 200,
+      "sha256": "001455cad71e4dd53e7851b9c565b0187aead4d1b68a986613cb1f9ed74c6cb8",
+      "matchesCommitted": true
+    },
+    {
+      "path": "browse-details/lead-ffb125b56e0bf75415e4965e.json",
+      "status": 200,
+      "sha256": "ffb125b56e0bf75415e4965e85be4b1e280f43bb5e8b7ff12ebeea01842dab6e",
+      "matchesCommitted": true
+    },
+    {
+      "path": "batch_2026-10-16/O16-115/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "d7a664f6af38493ff679a0ca407f4d387bd4e0cae2d8d822a52f098384c77672",
+      "matchesCommitted": true,
+      "delivery": "bundled",
+      "rangeVerified": false
+    },
+    {
+      "path": "Daniel_Spurr_WSP_Referral_2026-10-16.zip",
+      "status": 200,
+      "sha256": "93c2d793360da348661b8a6c028ae4eadd74cee4ef0b199355658642359c803b",
+      "matchesCommitted": true,
+      "delivery": "bundled",
+      "rangeVerified": false
+    },
+    {
+      "path": "applications_2026-10-17/Stantec_1008329/Daniel_Spurr_Stantec_1008329_cover_letter.docx",
+      "status": 200,
+      "sha256": "7db66a7a7a26f78371b6f2a3a37a2878ed4770ab906824fbc9e6d17d99371c33",
+      "matchesCommitted": true,
+      "delivery": "bundled",
+      "rangeVerified": false
+    }
+  ],
+  "scope": "Authenticated deployed byte/schema/delivery checks. No actual owner-browser records read or modified."
+}

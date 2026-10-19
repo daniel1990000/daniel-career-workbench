@@ -8,7 +8,7 @@ ORIGIN='https://daniel-career-search-september-2026.ds69999.chatgpt.site'
 class NoRedirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs):raise RuntimeError('Unexpected redirect; authorization was not forwarded.')
 def run(out,verify_only=False):
- token=getpass.getpass('Private Site service token: ');manifest=json.loads((ROOT/'runtime/generated/assets.json').read_text());objects=manifest['objects'];opener=urllib.request.build_opener(NoRedirect());limit=16*1024*1024;condition=threading.Condition();active=[0]
+ token=getpass.getpass('Private Site service token: ');manifest=json.loads((ROOT/'runtime/generated/assets.json').read_text());objects=manifest['objects'];opener=urllib.request.build_opener(NoRedirect());limit=16*1024*1024;condition=threading.Condition();active=[0];waiting=[]
  def call(path,data,method='POST',mime='application/json'):
   for attempt in range(5):
    try:
@@ -22,14 +22,15 @@ def run(out,verify_only=False):
  def status():
   results=[]
   batches=[objects[i:i+32] for i in range(0,len(objects),32)]
-  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
    for result in pool.map(lambda batch:call('/api/career/assets/status',json.dumps({'keys':[o['sha256'] for o in batch]}).encode()),batches):results.extend(result['objects'])
   return {o['key']:o['present'] for o in results}
  present=status();missing=[o for o in objects if not present[o['sha256']]];print(json.dumps({'objects':len(objects),'alreadyVerified':len(objects)-len(missing),'toUpload':len(missing)}),flush=True)
  def upload(item):
   size=item['bytes']
+  ticket=object()
   with condition:
-   condition.wait_for(lambda:active[0]==0 or active[0]+size<=limit);active[0]+=size
+   waiting.append(ticket);condition.wait_for(lambda:waiting[0] is ticket and (active[0]==0 or active[0]+size<=limit));waiting.pop(0);active[0]+=size;condition.notify_all()
   try:
    data=(ROOT/'dist'/item['path']).read_bytes()
    if len(data)!=size or hashlib.sha256(data).hexdigest()!=item['sha256']:raise RuntimeError('Retained document differs from manifest.')
@@ -39,8 +40,10 @@ def run(out,verify_only=False):
   finally:
    with condition:active[0]-=size;condition.notify_all()
  if missing and not verify_only:
-  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-   for count,_ in enumerate(pool.map(upload,missing),1):
+  with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+   futures=[pool.submit(upload,item) for item in missing]
+   for count,future in enumerate(concurrent.futures.as_completed(futures),1):
+    future.result()
     if count%100==0 or count==len(missing):print(json.dumps({'uploaded':count,'totalMissing':len(missing)}),flush=True)
  verified=status();keys=sorted(o['sha256'] for o in objects);passed=len(verified)==len(objects) and all(verified.values())
  receipt={'schema':1,'siteProjectId':'appgprj_6aa4df2a84fc819195baef27de76738c','origin':ORIGIN,'verifiedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'passed':passed,'objects':len(objects),'bytes':sum(o['bytes'] for o in objects),'manifestObjectSetSHA256':hashlib.sha256('\n'.join(keys).encode()).hexdigest(),'verifiedKeys':sorted(k for k,v in verified.items() if v),'verification':'Local SHA256 + exact upload digest + R2 checksum + full HEAD size/custom SHA256 inventory. Existing source URLs retained.'}
