@@ -3,8 +3,8 @@ const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('ass
 const root=path.resolve(__dirname,'../../dist');
 const T=require(path.join(root,'tracking.js'));
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
-for(const name of ['search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js'])assert(html.includes(`src="${name}"`),name+' must load in the real page');
-assert(html.indexOf('search-october06-overlay.js')<html.indexOf('src="availability.js"'));
+assert(html.includes('src="browse-index.js"'),'The main page must use its generated compact index');
+assert(!html.includes('src="data.js"'),'Historical data must not load at startup');
 const ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]));
 const nodes=new Map(),listeners=new Map(),windowListeners=new Map();let stored='{}',prStored='{}',failSave=false;
 function node(){return {innerHTML:'',textContent:'',value:'',hidden:false,checked:false,disabled:false,open:false,tagName:'DIV',dataset:{},parentElement:{hidden:false},children:[],classList:{add(){},remove(){},toggle(){}},addEventListener(k,fn){this.events??={};this.events[k]=fn;},appendChild(n){this.children.push(n);},querySelectorAll(){return [];},querySelector(){return null;},contains(){return false;},setAttribute(){},removeAttribute(){},showModal(){this.open=true;},close(){this.open=false;},focus(){}};}
@@ -32,7 +32,7 @@ q.setView('applied');assert(q.filteredRows().some(j=>j.uid===fresh.uid));
 q.getUndo()();assert(!T.isApplied(fresh,q.getRecords()));
 q.changeClosed(fresh.uid);assert(T.isClosed(fresh,q.getRecords()));q.getUndo()();
 q.changeDone(fresh.uid);assert(T.isDone(fresh,q.getRecords()));q.getUndo()();
-for(const v of ['october17','skilled','scopehold','scopearchive','career16','income16','october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,v==='pending'?Math.min(100,q.filteredRows().length):q.filteredRows().length,v);}
+for(const v of ['october17','skilled','scopehold','scopearchive','career16','income16','october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,Math.min(40,q.filteredRows().length),v);}
 q.setView('october06');assert.equal(q.filteredRows().length,0,'Unreviewed earlier batch is outside the active scope');q.setView('skilled');
 assert(get('results').innerHTML.includes('Duty review:'));
 assert(get('results').innerHTML.includes('Check first:'));

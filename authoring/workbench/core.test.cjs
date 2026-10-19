@@ -65,7 +65,7 @@ test('handoffs preserve exact IDs, gaps and source limits without browser person
 test('real saved scope preserves WSP holds, historical data and browser storage keys',()=>{
   const window={},html=fs.readFileSync(path.join(root,'dist/workbench.html'),'utf8');
   for(const [,name] of html.matchAll(/<script defer src="([^"]+)"/g)){
-    if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js'].includes(name))continue;
+    if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js','cloud-sync.js'].includes(name))continue;
     vm.runInNewContext(fs.readFileSync(path.join(root,'dist',name),'utf8'),{window},{timeout:3000});
   }
   const before=JSON.stringify(window.CAREER_DATA),s=window.CAREER_SCOPE,jobs=W.rows(window.CAREER_DATA,s),p=W.plan(jobs,s,{},T,{asOf:'2026-10-17'});

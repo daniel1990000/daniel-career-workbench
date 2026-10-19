@@ -17,21 +17,26 @@ Private source: https://github.com/daniel1990000/daniel-career-workbench
 - `/prepare.html` covers evidence, document versions, answers and review.
 - `/career-ops.html` shows dated discovery/availability observations.
 
-The Site is static. Application records and settings save in the browser. Export
-and import complete backups to transfer records. Source publication does not read
-or replace browser history. Prepared documents, sent emails and employer-confirmed
+The private Worker saves application records, profile settings and preparation
+to D1; retained documents use R2 at their original URLs. Your first visit backs up
+existing browser records before syncing them. Offline edits stay on the device;
+conflicting edits require a choice. Download complete or sync recovery backups
+for independent recovery. Source publication never seeds current personal history. Prepared documents, sent emails and employer-confirmed
 submissions are distinct. Seven recorded sent emails must not be resent.
 
 ## Development and checks
 
 ```sh
 npm ci --ignore-scripts
+npm ci --prefix runtime --ignore-scripts
 python -m pip install -r authoring/workbench/requirements-checks.txt
 python -m playwright install chromium
 npm run startup
 npm run status
 npm test
 npm run test:browser
+npm run hosting:build
+npm run test:storage
 ```
 
 Use `CAREER_BROWSER_EXECUTABLE=/absolute/path/to/chromium` if a supported local
@@ -97,3 +102,24 @@ selective upstream review; never merge the sales application or candidate defaul
 Maintain `ops/improvements/WORKFLOW-IMPROVEMENTS.txt` during authorized work.
 Tests establish bounded software behaviour, not vacancy suitability, factual PDF
 approval, employer acceptance, immigration eligibility or hiring outcomes.
+
+## Storage and release operation
+
+The generated browse index keeps all 1,007 tracking identities and loads original
+role details/history on demand. Run `npm run runtime:build` after source changes.
+`npm run hosting:build` generates the exact asset manifest and a Vinext Worker.
+D1 migrations live in `runtime/drizzle`; keep DB/BUCKET bindings stable. No owner
+records are seeded by deployment. Server revisions, idempotent operations and
+history support recovery; the original four localStorage keys remain compatible.
+
+`runtime/storage-mode.json` selects compatible (bundled document fallback) or
+thin (verified R2 delivery). Before thin publication, populate and verify all
+retained objects with `python authoring/workbench/migrate-documents.py --out
+ops/stages-3-4-20261019/R2-VERIFICATION.json`. Its hidden prompt accepts the current
+Site service token; the token is not written to source or receipts. The package
+guard requires a matching complete inventory for thin mode. Original PDFs, ZIPs
+and DOCX files remain in Git. Restore them to R2 from exact hashes if needed.
+
+The runtime uses the Sites Vinext build integration. Its generic MIT-licensed
+`runtime/build/sites-vite-plugin.ts` was retained from the configured Workbench
+build integration with its LICENSE; no sales application data or logic was ported.

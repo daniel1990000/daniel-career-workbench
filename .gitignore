@@ -83,3 +83,12 @@ authoring/career-ops/runs/2026-10-18T00-43-29-548Z/*
 !authoring/career-ops/runs/2026-10-18T00-43-29-548Z/screening-decisions.json.gz
 !authoring/career-ops/runs/2026-10-18T00-43-29-548Z/result.json
 !authoring/career-ops/runs/2026-10-18T00-43-29-548Z/checkpoint.json
+
+# Framework output and local storage; original dist remains protected source.
+runtime/dist/
+runtime/public/
+runtime/.wrangler/
+runtime/.vinext/
+runtime/.sites-runtime/
+
+runtime/.next/

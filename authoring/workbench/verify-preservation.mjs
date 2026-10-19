@@ -9,7 +9,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const baseline=JSON.parse(fs.readFileSync(path.join(root,'ops/career-baseline.json')));
 const packedHistoricalFile='dist/search-october16-data.js';
 const packedHistoricalKey='OCTOBER16_BATCH';
-const allowed=new Set(['dist/index.html','dist/career-ops.html']);
+const allowed=new Set(['dist/index.html','dist/career-ops.html','dist/pr.html']);
 // The career discovery renderer is intentionally revised in the authorized
 // improvement pass. test-discovery.cjs covers filters, holds, escaping and fallback;
 // candidate/application datasets, browser stores and documents stay immutable.
@@ -35,5 +35,5 @@ for(const [name,digest]of Object.entries(baseline.files)){
 const savedScanVerification=scanChanges?verifySavedSnapshot(root):null;
 for(const name of ['dist/workbench.html','dist/workbench-core.js','dist/workbench.js','dist/workbench.css'])if(!fs.existsSync(path.join(root,name)))throw Error('Missing new application file: '+name);
 const hosting=JSON.parse(fs.readFileSync(path.join(root,'.openai/hosting.json')));
-if(hosting.project_id!==baseline.siteProjectId||hosting.static.directory!=='dist')throw Error('Existing Site identity or storage configuration changed.');
+if(hosting.project_id!==baseline.siteProjectId||!(hosting.static?.directory==='dist'||hosting.d1==='DB'&&hosting.r2==='BUCKET'))throw Error('Existing Site identity or storage configuration changed.');
 console.log(JSON.stringify({status:'passed',baselineVersion:baseline.siteVersion,unchangedOriginalFiles:unchanged,allowedNavigationChanges:changed,allowedSavedScanChanges:scanChanges,allowedDiscoveryUIChanges:uiChanges,losslessPackedHistoricalRuntimeChanges:packedHistoricalChanges,savedScanVerification,existingDataAndDocumentsUnchanged:true,browserHistory:'Not accessible from this source check; storage keys and browser behavior are covered by regression tests.'}));

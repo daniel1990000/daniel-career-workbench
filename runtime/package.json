@@ -1,0 +1,43 @@
+{
+  "name": "daniel-career-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vinext build",
+    "dev": "vinext dev --port 5183",
+    "start": "wrangler dev --config dist/server/wrangler.json --local --persist-to .wrangler/state --ip 127.0.0.1 --inspector-port 0",
+    "db:generate": "drizzle-kit generate",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "next": "16.3.8",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "drizzle-orm": "0.45.2"
+  },
+  "devDependencies": {
+    "vinext": "1.0.1",
+    "vite": "8.3.2",
+    "@cloudflare/vite-plugin": "1.49.0",
+    "@cloudflare/workers-types": "5.20261004.1",
+    "@vitejs/plugin-rsc": "0.5.35",
+    "react-server-dom-webpack": "19.2.8",
+    "wrangler": "4.116.0",
+    "drizzle-kit": "0.31.11",
+    "typescript": "5.9.3",
+    "braces": "file:vendor/braces"
+  },
+  "overrides": {
+    "miniflare": {
+      "sharp": "0.35.5",
+      "undici": "7.29.1",
+      "workerd": "1.20261004.1"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.28.2"
+    },
+    "braces": "$braces",
+    "fflate@^0.7.0": "0.7.5"
+  }
+}

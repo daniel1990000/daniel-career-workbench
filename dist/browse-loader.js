@@ -1,0 +1,4 @@
+(()=>{'use strict';const index=window.CAREER_BROWSE_INDEX,cache=new Map();
+ async function load(name){if(!/^browse-details\/(?:lead-)?[a-f0-9]{24}\.json$/.test(name||''))throw Error('Unknown saved detail resource.');if(!cache.has(name))cache.set(name,fetch(name).then(r=>{if(!r.ok)throw Error('Saved details could not load. Retry; your records are retained.');return r.json();}).catch(e=>{cache.delete(name);throw e;}));return cache.get(name);}
+ window.CareerBrowseRuntime={async archive(){return load(index.archiveFile);},async audits(){return load(index.auditFile);},async role(uid){const rows=await load(index.roles[uid]);if(rows[uid]?.uid!==uid)throw Error('Saved vacancy identity does not match.');return rows[uid];},async lead(key){const lead=await load(index.leads[key]);if(lead.key!==key)throw Error('Saved lead identity does not match.');return lead;}};
+})();

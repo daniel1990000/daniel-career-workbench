@@ -22,10 +22,11 @@ else{
   run('startup',['npm','run','startup']);
   run('tests',['npm','test']);
   run('browser',['npm','run','test:browser']);
+  if(fs.existsSync(path.join(root,'runtime/package.json'))){run('hosting-build',['npm','run','hosting:build']);run('storage',['npm','run','test:storage']);run('runtime-security',['npm','--prefix','runtime','test']);run('runtime-dependencies',['npm','audit','--prefix','runtime','--audit-level=high','--json']);}
   run('dependencies',['npm','audit','--audit-level=high','--json']);
   run('links',['node','authoring/workbench/site-links.mjs']);
   const archive=path.resolve(value('--archive')||path.join(os.tmpdir(),'career-'+report.source.commit+'.tar.gz'));
-  report.package=JSON.parse(run('package',['python','authoring/workbench/package-site.py','--out',archive]));
+  report.package=JSON.parse(run('package',['python',(JSON.parse(fs.readFileSync(path.join(root,'.openai/hosting.json'))).static?'authoring/workbench/package-site.py':'authoring/workbench/package-runtime.py'),'--out',archive]));
   const after=sourceState(root);if(after.commit!==report.source.commit||after.fingerprint!==report.source.fingerprint)throw Error('Source changed while checks were running.');
   report.status='passed';
  }catch(error){report.status='failed';report.error=error.message;process.exitCode=1;}

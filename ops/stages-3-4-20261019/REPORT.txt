@@ -1,0 +1,69 @@
+STAGES 3–4: MAIN DASHBOARD PERFORMANCE AND PRIVATE STORAGE
+19 October 2026. User instruction: “Ok do 3 and 4 now”.
+
+Stage 3: generated compact browse index preserves all 1,007 original tracking
+identities/default outcomes and all 1,019 reviewed leads. Original role records,
+source excerpts and history load only on request through hashed JSON. Initial
+render is 40 cards; historical/audit lists are bounded with more controls. Search
+is debounced; current filters, limit and scroll persist per tab. Detail failures
+can retry without changing records. Every original source script remains retained.
+
+Five paired alternating browser trials against bf3f68984891eb36a0c8b5625d6d9bfdff27185e:
+CPU throttle4,80ms latency,1.25MB/sec download,1440x1000,local uncompressed static
+servers. Cold contexts: median page ready11.249s before,7.171s after (36% lower).
+Warm reloads:5.080s before,4.515s after (11% lower). Initial decoded resources
+7,677,311bytes before,3,118,833bytes after (59% lower). Cards100before/40after.
+PAGE-PERFORMANCE.json retains all20trials and protocol. This measures local main
+page readiness, not hosted timing, overall application work, tokens or cost.
+
+Stage 4: private Sites Worker, D1 application/settings/preparation/request/operation
+records, R2 immutable document delivery. Original URL paths and source documents
+remain intact. Per-owner identity comes from Sites-authenticated user headers;
+service access without a user identity cannot read personal records. No arbitrary
+identity supplied by the client body is accepted. Owner-private audience unchanged.
+
+Existing localStorage keys remain compatible. On first real owner visit IndexedDB
+retains an exact pre-migration backup before reconciling current device data with
+server data. No stale source backup or default data is seeded as owner history.
+Three-way merges combine disjoint records; same-record edits need an explicit
+choice and both versions remain recoverable. Offline writes stay local. A durable
+outbox retries exact idempotent operations. D1 compare-and-swap revision batches
+save changes/history atomically; account keys isolate rows. Original independent
+backup export/import remains available, plus sync recovery download. D1 retains
+revision history and tombstones; this is recovery history, not an independently
+scheduled external backup. No new background schedule is configured.
+
+Migration release sequence: deploy compatible delivery with all originals bundled,
+populate immutable R2 objects from exact retained source bytes, verify the whole
+unique inventory, then publish thin delivery. The packaging guard rejects thin
+mode without a complete matching verification receipt. R2 verification checks
+source digest, upload digest/provider checksum, and stored size/hash metadata.
+Source Git still retains every old PDF, ZIP and DOCX for reconstruction. Keep
+DB/BUCKET logical bindings stable on later deployments. Receipt files record
+actual completed publication and hosted delivery checks; absence is incomplete.
+
+Implementation: separate runtime/ Vinext project with Sites build integration and
+schema-only Drizzle migrations. Only generic MIT build-plugin and braces security
+fork (with LICENSE/provenance) were ported from the configured Workbench checkout;
+no sales application source, data or candidate defaults were adopted. The braces
+fork bounds recursive glob parsing/walkers at128because no fixed upstream release
+exists for GHSA-vfj7-8cjw-p6xm. Targeted installed-consumer security tests verify
+this local mitigation; changing package identity does not establish upstream
+clearance. fflate0.7.5 resolves the build dependency's malformed-ZIP advisory.
+
+Validation includes original preservation/quality checks plus compact-index parity,
+exact lazy role data and status-dependent queue parity. Real local Worker tests use
+fresh D1/R2: atomic updates, idempotency, rejected partial writes, simultaneous
+updates, account separation, history, exact PDF and byte ranges. Isolated browsers
+exercise offline edits/conflicts/recovery, preparation sync across all five editing
+pages, no eager details, deep-link error/retry, lazy archive and saved search.
+The first local compatible build exposed a double-gzip response bug; manual encoded
+body delivery corrected it before publication. An initial recovery assertion
+incorrectly expected a remote-apply backup on the local-only device; corrected to
+check the receiving device. Logs remain in session scratch; no owner data affected.
+
+Limits: actual owner browser/SSO and current localStorage are not inspected. First
+owner visit is required to migrate that device's actual records. Software fixture
+checks do not certify employer submissions, source facts, PDFs or immigration
+eligibility. No application, employer message, vacancy scan or new application PDF
+was produced. Publication details and operational rollback belong to RELEASE.json.

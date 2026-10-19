@@ -1,4 +1,4 @@
-Current handover: read CURRENT.md first. The 19 October task is implementation of improvement stages 1–2. Current sourced candidate defaults come from authoring/candidate-profile/index.json; it supersedes conflicting earlier status/permit statements below. Original evidence/PDF bindings remain historical. Run npm run release:check on committed source and verify its receipt immediately before publication. Previous dated status notes follow; enduring authoring/evidence rules remain in force.
+Current handover: read CURRENT.md first. The current 19 October task is implementation of improvement stages 3–4. Current sourced candidate defaults come from authoring/candidate-profile/index.json; it supersedes conflicting earlier status/permit statements below. Original evidence/PDF bindings remain historical. Run npm run release:check on committed source and verify its receipt immediately before publication. Previous dated status notes follow; enduring authoring/evidence rules remain in force.
 
 Latest engineering fixes: ops/test-audit-fixes-20261018/REPORT.txt and VALIDATION.json; RELEASE.json records publication when present. Initial audit evidence remains in ops/test-audit-20261018/. Preserve all application holds and historical artifacts.
 
@@ -77,8 +77,9 @@ Verify current native source before publication and reconcile newer edits first.
 
 Run `npm test` for career changes. Existing historical source commits are used by
 preservation tests; retain native Git history when mirroring the repository.
-The live dashboard is static. Saved scans are dated snapshots. Browser application
-records remain in the existing storage keys; a checkout cannot read those records.
+The live dashboard uses a private Worker with D1 records and R2 documents. Saved
+scans are dated snapshots. Browser application records retain the original keys
+and sync after an owner visit; a checkout cannot read current owner records.
 Use the Today page's handoff for a queue that includes browser application status.
 CLI handoffs explicitly lack that browser history and must not imply no prior
 submission. Do not submit applications or contact employers without instructions.

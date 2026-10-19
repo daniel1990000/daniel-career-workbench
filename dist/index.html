@@ -10,36 +10,36 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pr.css">
   <link rel="stylesheet" href="expansion.css">
-  <script defer src="data.js"></script>
-  <script defer src="availability-data.js"></script>
-  <script defer src="search-october06-data.js"></script>
-  <script defer src="search-october06-overlay.js"></script>
-  <script defer src="search-october10-data.js"></script>
-  <script defer src="search-october10-overlay.js"></script>
-  <script defer src="search-october13-data.js"></script>
-  <script defer src="search-october13-overlay.js"></script>
-  <script defer src="search-october16-data.js"></script>
-  <script defer src="search-october16-overlay.js"></script>
-  <script defer src="career-scope-data.js"></script>
-  <script defer src="search-october17-data.js"></script>
-  <script defer src="search-october17-overlay.js"></script>
-  <script defer src="career-ops-data.js"></script>
-  <script defer src="career-ops-overlay.js"></script>
-  <script defer src="availability.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script defer src="browse-index.js"></script><script defer src="browse-loader.js"></script><script defer src="availability.js"></script>
   <script defer src="ranking.js"></script>
   <script defer src="tracking.js"></script>
   <script defer src="pr-tracking.js"></script>
   <script defer src="pair-zip.js"></script>
-  <script defer src="candidate-profile-data.js"></script><script defer src="candidate-profile-core.js"></script><script defer src="readiness-core.js"></script><script defer src="reviewed-leads-data.js"></script><script defer src="search-october18-overlay.js"></script><script defer src="workflow-data.js"></script><script defer src="career-loop-core.js"></script><script defer src="preparation-core.js"></script>
-  <script defer src="ranked-jobs-data.js"></script>
-  <script defer src="to-apply-matches.js"></script>
+  <script defer src="candidate-profile-data.js"></script><script defer src="candidate-profile-core.js"></script><script defer src="readiness-core.js"></script><script defer src="career-loop-core.js"></script><script defer src="preparation-core.js"></script>
+
+
   <script defer src="to-apply-core.js"></script>
-  <script defer src="application-activity-data.js"></script><script defer src="app.js"></script>
+  <script defer src="app.js"></script>
   <style>
 .jobs-view .intro,.jobs-view #stats{display:none}.jobs-view .workspace{margin-top:22px}.jobs-view #view-title{font-size:2.2rem}.primary-jobs-tab{font-size:1.2rem;font-weight:750;min-height:64px;border:1px solid #9abbb7!important;margin-bottom:8px}.more-tools{margin-top:18px}.more-tools summary{cursor:pointer;padding:12px 5px;color:#526267}.more-tools .nav-item{font-size:.85rem}.to-apply-row{grid-template-columns:66px minmax(0,1fr) 175px!important}.to-apply-row .queue-rank{font-size:1.15rem;font-weight:700;color:#1c575b}.to-apply-row h3{margin:5px 0;font-size:1.08rem}.to-apply-row details{margin-top:10px}.to-apply-row summary{cursor:pointer;color:#235d63}.to-apply-row .job-actions{align-items:flex-start;grid-row:auto}.to-apply-row blockquote{margin:12px 0;padding-left:12px;border-left:2px solid #b7d2cf}.queue-more{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}.intro{padding-bottom:16px}.job-main{min-width:0;overflow-wrap:anywhere}#stats:has(+.workspace){margin-bottom:12px}
 @media(max-width:700px){.sidebar .main-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:6px}.sidebar .main-nav>.nav-item{min-width:0;width:100%;margin:0;white-space:normal;align-self:start}.sidebar .primary-jobs-tab{grid-column:1/-1}.sidebar .more-tools{grid-column:1/-1}.sidebar .more-tools summary{color:#bdceca}.jobs-view .workspace{margin-top:12px}.jobs-view .topbar{min-height:48px}.to-apply-row{grid-template-columns:40px minmax(0,1fr)!important;gap:10px!important}.to-apply-row .job-actions{grid-column:2}.primary-jobs-tab{min-height:56px}.more-tools{margin-top:4px}}
   </style>
-</head>
+<link rel="stylesheet" href="cloud-sync.css"><script defer src="application-settings-core.js"></script><script defer src="sync-core.js"></script><script defer src="cloud-sync.js"></script></head>
 <body>
   <a class="skip" href="#main">Skip to jobs</a>
   <aside class="sidebar" aria-label="Career search navigation">
@@ -103,7 +103,7 @@
       <div class="results-line"><span id="result-count" aria-live="polite"></span><button id="clear" class="text-button">Clear filters</button></div>
       <details class="score-guide"><summary>How ranking and TEER checks work</summary><p>The 16 October cohort uses ordinal ranks after qualification checks, followed by evidence fit, stability, location, schedule and deadline. Earlier searches retain their dated scoring. Application priority in those earlier searches combines hiring fit (60%), career fit (25%) and practical fit (15%). ESG and sustainability get the highest career scores. Hiring fit is a judgement of your documented experience against the advert, not a percentage chance of an offer. Open the role for the evidence and biggest gap. Earlier, unchecked records retain their dated scores.</p><p>“Consider” means a closer evidence match. “Verify first” means an essential requirement, vacancy status or duty classification remains unclear. Salary filters use stated minimum base pay; full-time hourly equivalents assume 37.5 hours a week if hours are unstated and are not guaranteed annual earnings. Unknown pay sorts last.</p><p>NOC assessments follow the work duties. TEER 0–3 alone does not establish Canadian Experience Class eligibility. Freelance work, employer location and your permit conditions need separate checks. <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html" target="_blank" rel="noopener">Read IRCC’s requirements</a>.</p></details><div id="results" class="results"></div>
     </section>
-    <section class="notes-grid" aria-label="Application notes"><article><h3>Short letters. Specific evidence.</h3><p>New application packs use your Newsreader and Libre Franklin template. Letters focus on relevant experience in two or three brief paragraphs. Read the private preparation notes before submitting.</p></article><article><h3>Your application history stays intact.</h3><p>Mark Applied after submitting, Closed for an unavailable advert, or Done to set a job aside. Your ticks save in this browser. Export a backup to move them to another device.</p></article><article><h3>Check the conditions.</h3><p>Some adverts remain visible after hiring closes. A readable advert is not proof that its application form accepts submissions. Open the source and check the listed gaps before applying.</p><p><a href="career-cec-october16.html">Current career-only shortlist and CEC checks</a> · <a href="full-search-october16.html">Superseded broad-search report</a> · <a href="batch_2026-10-16/research_ledger.csv" download>1,192-record research ledger</a></p><p><a href="ai-search-october13.html">13 October: ranked AI-role index</a> · <a href="batch_2026-10-13/manifest.csv" download>20-pair application index</a></p><p><a href="full-search-october10.html">10 October search &amp; screening report</a> · <a href="batch_2026-10-10/manifest.csv" download>New application index</a></p><p><a href="full-search-october06.html">6 October full search &amp; screening report</a> · <a href="batch_2026-10-06/manifest.csv" download>Fresh-search index</a></p></article></section>
+    <section class="notes-grid" aria-label="Application notes"><article><h3>Short letters. Specific evidence.</h3><p>New application packs use your Newsreader and Libre Franklin template. Letters focus on relevant experience in two or three brief paragraphs. Read the private preparation notes before submitting.</p></article><article><h3>Your application history stays intact.</h3><p>Mark Applied after submitting, Closed for an unavailable advert, or Done to set a job aside. Your changes save on this device and sync privately when online. Check the save status above; keep a recovery backup.</p></article><article><h3>Check the conditions.</h3><p>Some adverts remain visible after hiring closes. A readable advert is not proof that its application form accepts submissions. Open the source and check the listed gaps before applying.</p><p><a href="career-cec-october16.html">Current career-only shortlist and CEC checks</a> · <a href="full-search-october16.html">Superseded broad-search report</a> · <a href="batch_2026-10-16/research_ledger.csv" download>1,192-record research ledger</a></p><p><a href="ai-search-october13.html">13 October: ranked AI-role index</a> · <a href="batch_2026-10-13/manifest.csv" download>20-pair application index</a></p><p><a href="full-search-october10.html">10 October search &amp; screening report</a> · <a href="batch_2026-10-10/manifest.csv" download>New application index</a></p><p><a href="full-search-october06.html">6 October full search &amp; screening report</a> · <a href="batch_2026-10-06/manifest.csv" download>Fresh-search index</a></p></article></section>
     <footer><span>Base audit: 5 October 2026 · <a href="career-ops.html">Latest API checks</a> · <a href="availability-audit.csv" download>Download all audit results</a></span><span>Toronto / Markham / eligible remote</span></footer>
   </main>
   <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>

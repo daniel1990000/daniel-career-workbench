@@ -10,7 +10,7 @@ const W=require(path.join(root,'dist/workbench-core.js')),T=require(path.join(ro
 const html=fs.readFileSync(path.join(root,'dist/workbench.html'),'utf8');
 const window={},sources=[];
 for(const [,name]of html.matchAll(/<script defer src="([^"]+)"/g)){
-  if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js'].includes(name))continue;
+  if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js','cloud-sync.js'].includes(name))continue;
   const bytes=fs.readFileSync(path.join(root,'dist',name));
   vm.runInNewContext(bytes.toString(),{window},{timeout:3000});
   sources.push({path:'dist/'+name,sha256:createHash('sha256').update(bytes).digest('hex')});

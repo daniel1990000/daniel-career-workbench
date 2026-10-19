@@ -1,0 +1,4098 @@
+{
+  "schema": 1,
+  "baselineCommit": "bf3f68984891eb36a0c8b5625d6d9bfdff27185e",
+  "candidateIndexSHA256": "b85939dadb99e8627ed0dd2bc01198c4a2cff580d7c5b76ca6a80d984461c9eb",
+  "protocol": {
+    "repeats": 5,
+    "order": "alternating paired arms",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "cpuThrottle": 4,
+    "latencyMs": 80,
+    "downloadBytesPerSecond": 1250000,
+    "host": "local static servers without compression; fresh contexts for cold, same-context reload for warm"
+  },
+  "summary": {
+    "baseline": {
+      "cold": {
+        "medianPageReadySeconds": 11.24937899699944,
+        "rangeSeconds": [
+          11.120044340999812,
+          11.722382216999904
+        ],
+        "medianDecodedResourceBytes": 7677311,
+        "cards": 100
+      },
+      "warm": {
+        "medianPageReadySeconds": 5.080010680000669,
+        "rangeSeconds": [
+          4.900724773999173,
+          5.254110126999876
+        ],
+        "medianDecodedResourceBytes": 7677539,
+        "cards": 100
+      }
+    },
+    "candidate": {
+      "cold": {
+        "medianPageReadySeconds": 7.1712355079998815,
+        "rangeSeconds": [
+          7.023504690000664,
+          7.286853663000329
+        ],
+        "medianDecodedResourceBytes": 3118833,
+        "cards": 40
+      },
+      "warm": {
+        "medianPageReadySeconds": 4.5153247069993085,
+        "rangeSeconds": [
+          4.355264976999933,
+          5.791236260000005
+        ],
+        "medianDecodedResourceBytes": 3119061,
+        "cards": 40
+      }
+    }
+  },
+  "records": [
+    {
+      "arm": "baseline",
+      "trial": 0,
+      "temperature": "cold",
+      "pageReadySeconds": 11.120044340999812,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 10750
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 539
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 16432
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 296242
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 5208429
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 519
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 82700
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 1615
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 719
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 58481
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 356047
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 56224
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 838
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 1335
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 353987
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 19751
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 19461
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 34193
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 646207
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 10958
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 6558
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 54508
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 0,
+      "temperature": "warm",
+      "pageReadySeconds": 4.989405442999669,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 0
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 0
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 0
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "candidate",
+      "trial": 0,
+      "temperature": "cold",
+      "pageReadySeconds": 7.286853663000329,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 2591740
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 1169
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 889
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 8403
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 57948
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 3548
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 9818
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 0,
+      "temperature": "warm",
+      "pageReadySeconds": 4.5153247069993085,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 0
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 0
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 1,
+      "temperature": "cold",
+      "pageReadySeconds": 7.1712355079998815,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 2591740
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 1169
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 889
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 8403
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 57948
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 3548
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 9818
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 1,
+      "temperature": "warm",
+      "pageReadySeconds": 4.48708582800009,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 0
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 0
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "baseline",
+      "trial": 1,
+      "temperature": "cold",
+      "pageReadySeconds": 11.460955155999727,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 10750
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 539
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 296242
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 5208429
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 519
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 16432
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 82700
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 1615
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 356047
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 719
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 838
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 58481
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 56224
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 1335
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 353987
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 19751
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 19461
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 34193
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 10958
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 646207
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 6558
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 54508
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 1,
+      "temperature": "warm",
+      "pageReadySeconds": 5.120141421999506,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 0
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 0
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 0
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 2,
+      "temperature": "cold",
+      "pageReadySeconds": 11.147759254999983,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 10750
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 539
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 296242
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 5208429
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 16432
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 519
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 1615
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 82700
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 356047
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 719
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 58481
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 838
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 56224
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 1335
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 353987
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 19751
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 19461
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 34193
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 10958
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 6558
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 646207
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 54508
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 2,
+      "temperature": "warm",
+      "pageReadySeconds": 4.900724773999173,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 0
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 0
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 0
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "candidate",
+      "trial": 2,
+      "temperature": "cold",
+      "pageReadySeconds": 7.235992511000404,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 1169
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 2591740
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 889
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 8403
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 3548
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 57948
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 9818
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 528
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 2,
+      "temperature": "warm",
+      "pageReadySeconds": 5.791236260000005,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 0
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 0
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 3,
+      "temperature": "cold",
+      "pageReadySeconds": 7.118509947000348,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 1169
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 2591740
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 889
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 57948
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 8403
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 3548
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 9818
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 3,
+      "temperature": "warm",
+      "pageReadySeconds": 4.355264976999933,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 0
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 0
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "baseline",
+      "trial": 3,
+      "temperature": "cold",
+      "pageReadySeconds": 11.722382216999904,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 5208429
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 10750
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 539
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 519
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 16432
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 296242
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 1615
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 82700
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 719
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 58481
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 356047
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 838
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 56224
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 353987
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 1335
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 19751
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 19461
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 34193
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 646207
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 10958
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 6558
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 54508
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 3,
+      "temperature": "warm",
+      "pageReadySeconds": 5.254110126999876,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 0
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 0
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 0
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 4,
+      "temperature": "cold",
+      "pageReadySeconds": 11.24937899699944,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 5208429
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 10750
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 539
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 296242
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 16432
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 519
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 1615
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 82700
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 719
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 838
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 58481
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 56224
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 356047
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 1335
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 353987
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 19751
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 19461
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 34193
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 10958
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 646207
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 6558
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 54508
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "baseline",
+      "trial": 4,
+      "temperature": "warm",
+      "pageReadySeconds": 5.080010680000669,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/data.js",
+          "decoded": 5208129,
+          "encoded": 5208129,
+          "transferred": 0
+        },
+        {
+          "name": "/availability-data.js",
+          "decoded": 295942,
+          "encoded": 295942,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-data.js",
+          "decoded": 10450,
+          "encoded": 10450,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october06-overlay.js",
+          "decoded": 239,
+          "encoded": 239,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-data.js",
+          "decoded": 16132,
+          "encoded": 16132,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october10-overlay.js",
+          "decoded": 219,
+          "encoded": 219,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-data.js",
+          "decoded": 82400,
+          "encoded": 82400,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october13-overlay.js",
+          "decoded": 1315,
+          "encoded": 1315,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-data.js",
+          "decoded": 355747,
+          "encoded": 355747,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october16-overlay.js",
+          "decoded": 419,
+          "encoded": 419,
+          "transferred": 0
+        },
+        {
+          "name": "/career-scope-data.js",
+          "decoded": 58181,
+          "encoded": 58181,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-data.js",
+          "decoded": 55924,
+          "encoded": 55924,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october17-overlay.js",
+          "decoded": 538,
+          "encoded": 538,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-data.js",
+          "decoded": 353687,
+          "encoded": 353687,
+          "transferred": 0
+        },
+        {
+          "name": "/career-ops-overlay.js",
+          "decoded": 1035,
+          "encoded": 1035,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/reviewed-leads-data.js",
+          "decoded": 19451,
+          "encoded": 19451,
+          "transferred": 0
+        },
+        {
+          "name": "/search-october18-overlay.js",
+          "decoded": 19161,
+          "encoded": 19161,
+          "transferred": 0
+        },
+        {
+          "name": "/workflow-data.js",
+          "decoded": 33893,
+          "encoded": 33893,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/ranked-jobs-data.js",
+          "decoded": 645907,
+          "encoded": 645907,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-matches.js",
+          "decoded": 10658,
+          "encoded": 10658,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/application-activity-data.js",
+          "decoded": 6258,
+          "encoded": 6258,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 54208,
+          "encoded": 54208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        }
+      ],
+      "cards": 100
+    },
+    {
+      "arm": "candidate",
+      "trial": 4,
+      "temperature": "cold",
+      "pageReadySeconds": 7.023504690000664,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 16791
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 4452
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 2355
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 2591740
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 1169
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 1074
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 2022
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 7080
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 5154
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 4305
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 11518
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 4294
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 4562
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 14221
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 4192
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 24542
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 889
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 8403
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 57948
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 3548
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 9818
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 118724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 113724
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 113508
+        }
+      ],
+      "cards": 40
+    },
+    {
+      "arm": "candidate",
+      "trial": 4,
+      "temperature": "warm",
+      "pageReadySeconds": 4.535382819000006,
+      "resources": [
+        {
+          "name": "/styles.css",
+          "decoded": 16491,
+          "encoded": 16491,
+          "transferred": 0
+        },
+        {
+          "name": "/pr.css",
+          "decoded": 4152,
+          "encoded": 4152,
+          "transferred": 0
+        },
+        {
+          "name": "/expansion.css",
+          "decoded": 2055,
+          "encoded": 2055,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-index.js",
+          "decoded": 2591440,
+          "encoded": 2591440,
+          "transferred": 0
+        },
+        {
+          "name": "/browse-loader.js",
+          "decoded": 869,
+          "encoded": 869,
+          "transferred": 0
+        },
+        {
+          "name": "/availability.js",
+          "decoded": 774,
+          "encoded": 774,
+          "transferred": 0
+        },
+        {
+          "name": "/ranking.js",
+          "decoded": 1722,
+          "encoded": 1722,
+          "transferred": 0
+        },
+        {
+          "name": "/tracking.js",
+          "decoded": 6780,
+          "encoded": 6780,
+          "transferred": 0
+        },
+        {
+          "name": "/pr-tracking.js",
+          "decoded": 4854,
+          "encoded": 4854,
+          "transferred": 0
+        },
+        {
+          "name": "/pair-zip.js",
+          "decoded": 4005,
+          "encoded": 4005,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-data.js",
+          "decoded": 11218,
+          "encoded": 11218,
+          "transferred": 0
+        },
+        {
+          "name": "/candidate-profile-core.js",
+          "decoded": 3994,
+          "encoded": 3994,
+          "transferred": 0
+        },
+        {
+          "name": "/readiness-core.js",
+          "decoded": 4262,
+          "encoded": 4262,
+          "transferred": 0
+        },
+        {
+          "name": "/career-loop-core.js",
+          "decoded": 13921,
+          "encoded": 13921,
+          "transferred": 0
+        },
+        {
+          "name": "/preparation-core.js",
+          "decoded": 24242,
+          "encoded": 24242,
+          "transferred": 0
+        },
+        {
+          "name": "/to-apply-core.js",
+          "decoded": 3892,
+          "encoded": 3892,
+          "transferred": 0
+        },
+        {
+          "name": "/app.js",
+          "decoded": 57648,
+          "encoded": 57648,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.css",
+          "decoded": 589,
+          "encoded": 589,
+          "transferred": 0
+        },
+        {
+          "name": "/application-settings-core.js",
+          "decoded": 8103,
+          "encoded": 8103,
+          "transferred": 0
+        },
+        {
+          "name": "/sync-core.js",
+          "decoded": 3248,
+          "encoded": 3248,
+          "transferred": 0
+        },
+        {
+          "name": "/cloud-sync.js",
+          "decoded": 9518,
+          "encoded": 9518,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin.ttf",
+          "decoded": 113424,
+          "encoded": 113424,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/LibreFranklin-Bold.ttf",
+          "decoded": 113208,
+          "encoded": 113208,
+          "transferred": 0
+        },
+        {
+          "name": "/assets/fonts/Newsreader.ttf",
+          "decoded": 118424,
+          "encoded": 118424,
+          "transferred": 0
+        },
+        {
+          "name": "/favicon.svg",
+          "decoded": 228,
+          "encoded": 228,
+          "transferred": 0
+        },
+        {
+          "name": "/api/career/sync",
+          "decoded": 335,
+          "encoded": 335,
+          "transferred": 635
+        }
+      ],
+      "cards": 40
+    }
+  ],
+  "limits": [
+    "Measures local page loading only; hosted compression and D1 sync are not measured.",
+    "Unchanged historical details load on demand and are excluded from initial page loading.",
+    "No overall application-preparation, token, cost or hiring improvement is established."
+  ]
+}

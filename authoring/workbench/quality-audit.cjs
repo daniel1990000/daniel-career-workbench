@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'../..'),W=require('../../dist/workbench-core.
 const at=process.argv.indexOf('--out'),out=path.resolve(at<0?'ops/benchmark-20261017/quality.json':process.argv[at+1]);
 const window={},html=fs.readFileSync(root+'/dist/workbench.html','utf8'),sources=[];
 for(const [,name]of html.matchAll(/<script defer src="([^"]+)"/g)){
- if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js'].includes(name))continue;
+ if(['tracking.js','pr-tracking.js','workbench-core.js','workbench.js','cloud-sync.js'].includes(name))continue;
  const bytes=fs.readFileSync(root+'/dist/'+name);sources.push({path:'dist/'+name,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});vm.runInNewContext(bytes.toString(),{window},{timeout:3000});
 }
 const jobs=W.rows(window.CAREER_DATA,window.CAREER_SCOPE),scope=window.CAREER_SCOPE,ids=new Set([...scope.active_uids,...scope.hold_uids]);

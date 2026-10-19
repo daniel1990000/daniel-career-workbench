@@ -27,6 +27,7 @@ jobs:
           cache: pip
           cache-dependency-path: authoring/workbench/requirements-checks.txt
       - run: npm ci --ignore-scripts
+      - run: npm ci --prefix runtime --ignore-scripts
       - run: python -m pip install -r authoring/workbench/requirements-checks.txt
       - run: python -m playwright install --with-deps chromium
       - name: Validate the exact committed source
@@ -38,5 +39,6 @@ jobs:
           path: |
             work/ci/
             work/qa/browser.json
+            work/qa/storage.json
           if-no-files-found: warn
           retention-days: 14
