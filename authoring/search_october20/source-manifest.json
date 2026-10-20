@@ -1,0 +1,152 @@
+[
+  {
+    "id": "advanis",
+    "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting-2026.pdf",
+    "checkedAt": "2026-10-20T09:56:08.848920+00:00",
+    "status": 200,
+    "finalUrl": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting-2026.pdf",
+    "file": "authoring/search_october20/sources/advanis.pdf",
+    "sha256": "f14bff4d5ce7c74cc2b461a84a3487d712db4ba55f3a1c5047b002a19acba430"
+  },
+  {
+    "id": "advanis-careers",
+    "url": "https://www.advanis.net/careers/",
+    "checkedAt": "2026-10-20T09:56:08.851024+00:00",
+    "status": 200,
+    "finalUrl": "https://advanis.net/careers/",
+    "file": "authoring/search_october20/sources/advanis-careers.html",
+    "sha256": "f35467a4e8d1fa1ae49e7b524581d952a4d5b4e0a653e051f0c47be55901ab4e"
+  },
+  {
+    "id": "datasciences",
+    "url": "https://datasciences.ca/jobs/research-analyst/",
+    "checkedAt": "2026-10-20T09:56:08.852358+00:00",
+    "status": 200,
+    "finalUrl": "https://datasciences.ca/jobs/research-analyst/",
+    "file": "authoring/search_october20/sources/datasciences.html",
+    "sha256": "e3494508e7b52f76e2161d95399f06806bd639779096491de4d90467296a5a38"
+  },
+  {
+    "id": "utoronto50550",
+    "url": "https://jobs.utoronto.ca/job/Toronto-Lab-Coordinator-(term)-ON/607060717/",
+    "checkedAt": "2026-10-20T09:56:08.853407+00:00",
+    "error": "HTTPSConnectionPool(host='jobs.utoronto.ca', port=443): Max retries exceeded with url: /job/Toronto-Lab-Coordinator-(term)-ON/607060717/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+  },
+  {
+    "id": "ltri2193",
+    "url": "https://contact2.mshri.on.ca/hr/DEFAULT.ASP?job=2193&page=jobDetail",
+    "checkedAt": "2026-10-20T09:56:08.860852+00:00",
+    "status": 200,
+    "finalUrl": "https://contact2.mshri.on.ca/hr/DEFAULT.ASP?job=2193&page=jobDetail",
+    "file": "authoring/search_october20/sources/ltri2193.html",
+    "sha256": "b9e7a603307f5bef4a7ce7d26caf573c1bced7cf1db990413da4b1b76eb9d3af"
+  },
+  {
+    "id": "Klick1-744000155995530",
+    "url": "https://api.smartrecruiters.com/v1/companies/Klick1/postings/744000155995530",
+    "checkedAt": "2026-10-20T09:56:09.300998+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/Klick1/postings/744000155995530",
+    "file": "authoring/search_october20/sources/Klick1-744000155995530.json",
+    "sha256": "6931cedcdd28e488712a02d33c2a0033587ab619c955bee7ac63108db473c9a2"
+  },
+  {
+    "id": "Klick1-744000155833978",
+    "url": "https://api.smartrecruiters.com/v1/companies/Klick1/postings/744000155833978",
+    "checkedAt": "2026-10-20T09:56:09.703602+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/Klick1/postings/744000155833978",
+    "file": "authoring/search_october20/sources/Klick1-744000155833978.json",
+    "sha256": "da89a48f67facb71d635c2cf2c2f1d149f28d9db45a9346c58de9d00a174f70b"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000155833486",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000155833486",
+    "checkedAt": "2026-10-20T09:56:09.875380+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000155833486",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000155833486.json",
+    "sha256": "165b0384ffe2aa469d2bbf8faf76ea98d587674c8246900636d5944e3bbd18e0"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000155795589",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000155795589",
+    "checkedAt": "2026-10-20T09:56:09.938639+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000155795589",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000155795589.json",
+    "sha256": "df73adf4e260e21c04194e046a2163510b2f2e48c92ff006cacb98e09f99071a"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000154485139",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000154485139",
+    "checkedAt": "2026-10-20T09:56:10.002008+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000154485139",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000154485139.json",
+    "sha256": "cd6dd11270514f2490c09fa070077785ecd059bbc0ec09503194d838981816ee"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000154462139",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000154462139",
+    "checkedAt": "2026-10-20T09:56:10.398353+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000154462139",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000154462139.json",
+    "sha256": "959fbad35fb6b0ebd6c4a98e601a87b67f37808e8ac070145ba64d875e85574e"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000153816606",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000153816606",
+    "checkedAt": "2026-10-20T09:56:10.441005+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000153816606",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000153816606.json",
+    "sha256": "c221fb682a3fd8d3aae02dbb0b5ad72316e5f964e5122f4dae97797a60082ed5"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000151706509",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000151706509",
+    "checkedAt": "2026-10-20T09:56:10.583478+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000151706509",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000151706509.json",
+    "sha256": "1d3941485ac9657f7b3baa6ea0eef9f9c6f5f75bef7d4cd844235ebf2c2aa516"
+  },
+  {
+    "id": "UniversityHealthNetwork-744000145586588",
+    "url": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000145586588",
+    "checkedAt": "2026-10-20T09:56:10.652887+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/UniversityHealthNetwork/postings/744000145586588",
+    "file": "authoring/search_october20/sources/UniversityHealthNetwork-744000145586588.json",
+    "sha256": "d7b5ff6f8a811ece00d08c50bb08b6fa96ea8b87161b5ca68b5e11c8b337551b"
+  },
+  {
+    "id": "Torstar-744000144782150",
+    "url": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000144782150",
+    "checkedAt": "2026-10-20T09:56:10.963140+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/Torstar/postings/744000144782150",
+    "file": "authoring/search_october20/sources/Torstar-744000144782150.json",
+    "sha256": "dc8f8750299fc764af9143bfc4d7c67abbba8dc2aaa547b7a4d24c8a755e0fa5"
+  },
+  {
+    "id": "TurnerTownsend-744000155547329",
+    "url": "https://api.smartrecruiters.com/v1/companies/TurnerTownsend/postings/744000155547329",
+    "checkedAt": "2026-10-20T09:56:11.116258+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/TurnerTownsend/postings/744000155547329",
+    "file": "authoring/search_october20/sources/TurnerTownsend-744000155547329.json",
+    "sha256": "a77b3195470dc2f4f60fb3682d48927bdb87927603fcc3557f18b7ff82abd781"
+  },
+  {
+    "id": "AECOM2-744000148319219",
+    "url": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000148319219",
+    "checkedAt": "2026-10-20T09:56:11.207471+00:00",
+    "status": 200,
+    "finalUrl": "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000148319219",
+    "file": "authoring/search_october20/sources/AECOM2-744000148319219.json",
+    "sha256": "1011da63c2dab5cd6e5b79a8ad4031460e6b5bc168b60f9efb673aa56c423936"
+  }
+]

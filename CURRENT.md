@@ -2,6 +2,8 @@
 
 Read this before older NEXT.md or ops/handover notes. Those files retain prior tasks and observations.
 
+- **20 October search:** `authoring/search_october20/` retains a fresh 77-source scan, 20 complete-advert reviews and direct-source expansion. The subsequent scan configuration includes the verified Ontario Energy Board feed. Advanis was promoted with holds; MD Analytics resolves to two earlier records requiring alias reconciliation and was not promoted again. No new suitable vacancy cleared all checks and no employer action occurred. Publication status belongs in the dated release receipt.
+
 - **Latest authoring refinement (20 October):** [Official Project Instructions v15](PROJECT_INSTRUCTIONS_V15.md) and [four revised editable application pairs](authoring/audit-refinements-20261020/README.md) are the current GitHub refinement sources. The dated working revision includes the two-lane experiment, evidence ordering, cover-letter changes and completion tracking. Original instructions remain frozen for historical hash bindings; sent documents remain unchanged. This source-only update does not change the live dashboard or claim new PDF review.
 - **Current result:** stages 3–4 are implemented and published privately as version 55: faster main dashboard and private D1/R2 sync/storage. All 2,332 original document objects are uploaded and verified. See `ops/stages-3-4-20261019/REPORT.txt` and `ops/releases/latest.json` for exact publication receipts.
 - **Source and Site:** `daniel1990000/daniel-career-workbench`; project `appgprj_6aa4df2a84fc819195baef27de76738c`. Preserve owner-private access. Read `ops/releases/latest.json` for the latest verified deployment, exact source and rollback receipt; source HEAD may have a later receipt-only commit.

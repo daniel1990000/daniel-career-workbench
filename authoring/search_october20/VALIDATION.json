@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-10-20T10:09:05.979148+00:00",
+  "npmTest": "passed",
+  "sourceBindings": "20 unique review/source/candidate bindings verified",
+  "reportBrowser": [
+    {
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "reviewCards": 20
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "reviewCards": 20
+    }
+  ],
+  "visualInspection": "Inspected full mobile report image and mobile top viewport; layout readable, no observed clipping.",
+  "publication": "pending release preflight",
+  "newApplicationPDFs": 0,
+  "newApplicationsSent": 0
+}

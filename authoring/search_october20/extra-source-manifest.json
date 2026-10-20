@@ -1,0 +1,45 @@
+[
+  {
+    "id": "advanis-current",
+    "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting.pdf",
+    "checkedAt": "2026-10-20T09:58:38.026398+00:00",
+    "status": 200,
+    "finalUrl": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting.pdf",
+    "file": "authoring/search_october20/sources/advanis-current.pdf",
+    "sha256": "37d0d493509292ebc273ec60faf5898d610fb5d42706438cdcbfaf49c315a3d3"
+  },
+  {
+    "id": "advanis-form",
+    "url": "https://surveys.advanis.ca/mrapplication",
+    "checkedAt": "2026-10-20T09:58:38.026726+00:00",
+    "status": 200,
+    "finalUrl": "https://surveys.advanis.ca/mrapplication",
+    "file": "authoring/search_october20/sources/advanis-form.html",
+    "sha256": "1c09681f39f751c1b78b8e18f52acc374b0b2ad56a9bbfd1b0a2964683387a86"
+  },
+  {
+    "id": "urban-minds",
+    "url": "https://www.urbanminds.co/careers",
+    "checkedAt": "2026-10-20T09:58:38.026957+00:00",
+    "status": 404,
+    "finalUrl": "https://urbanminds.co/careers"
+  },
+  {
+    "id": "trca10565",
+    "url": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/10565",
+    "checkedAt": "2026-10-20T09:58:38.028840+00:00",
+    "status": 200,
+    "finalUrl": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/10565",
+    "file": "authoring/search_october20/sources/trca10565.html",
+    "sha256": "e5d5fede4d5cf748e17b519223ef7dbf77a1fbb7ca965059bf6752e4a7c3f0c5"
+  },
+  {
+    "id": "clean-energy-list",
+    "url": "https://cleanenergycanada.org/category/careers/",
+    "checkedAt": "2026-10-20T09:58:38.524570+00:00",
+    "status": 200,
+    "finalUrl": "https://cleanenergycanada.org/category/careers/",
+    "file": "authoring/search_october20/sources/clean-energy-list.html",
+    "sha256": "a9a080a3ddbf7d06f9b7656bbd509eaf1a3dd95e2b73a61784eace46b0568812"
+  }
+]

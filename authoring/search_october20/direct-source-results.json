@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "name": "Ontario Public Service",
+      "url": "https://www.gojobs.gov.on.ca/Search.aspx",
+      "provider": "public search",
+      "history": "Previously covered in October18 OPS research; direct-route refresh",
+      "checkedAt": "2026-10-20T09:57:32.194552+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gojobs.gov.on.ca/Search.aspx",
+      "state": "public_page_returned",
+      "sha256": "40ef78ba92494a7f550be5b27e1a06ee83c2354c0038a8216eac715733953f58",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/731cb8d84bc9a050.html.gz",
+      "text": "Ontario Public Service Careers - Search for Jobs Ontario Public Service Careers Search job openings Ontario Public Service Search job openings Menu You must enable JavaScript in your browser to access full functionality on the OPS Careers website. To have a better experience, you need to: Go to your browser's settings Enable JavaScript Loading Search Active Postings The jobs posted on this website are within the approved employment cap for the Ontario Public Service. All Ontario Public Service external job advertisements are posted in English and French. To confirm the language requirements of a job, check the \u201clanguage of position\u201d information at the top of each job ad. For all positions, candidates will be assessed in English, the business language of the Ontario Public Service. For English/French designated bilingual positions, candidates will also be assessed through French-language proficiency testing. To learn more about what areas are covered by each region review the sample list of cities corresponding to the various regions. Region (required) Please Specify Filter options for ucRegion City (required) Please Specify Filter options for ucCity Job category (required) Please Specify Filter options for ucCategory Minimum salary All salaries $40,000 $50,000 $70,000 $80,000 $90,000 $100,000 $110,000 $120,000 $130,000 $140,000 $150,000 $160,000 $170,000 Career level (required) Please Specify Filter options for ucCareers Language of position All (English and bilingual positions) French (bilingual positions only) To check the competition status or view a specific job advertisement (if available), enter the numeric job ID into the Job ID field and click Search. Job id Top",
+      "links": [
+        {
+          "label": "FRAN\u00c7AIS",
+          "url": "https://www.gojobs.gov.on.ca/Search.aspx?Language=French"
+        },
+        {
+          "label": "Ontario Public Service Careers",
+          "url": "https://www.gojobs.gov.on.ca/search.aspx"
+        },
+        {
+          "label": "Search job openings",
+          "url": "https://www.gojobs.gov.on.ca/Search.aspx"
+        },
+        {
+          "label": "Ontario Public Service",
+          "url": "https://www.ontario.ca/page/careers-ontario-public-service"
+        },
+        {
+          "label": "Hiring process",
+          "url": "https://www.ontario.ca/page/careers-hiring-process"
+        },
+        {
+          "label": "Ontario public service leadership",
+          "url": "https://www.ontario.ca/page/careers-ontario-public-service-leadership"
+        },
+        {
+          "label": "Student and new professionals",
+          "url": "https://www.ontario.ca/page/careers-student-and-new-professionals"
+        },
+        {
+          "label": "Veterans",
+          "url": "https://www.ontario.ca/page/careers-ontario-public-service#section-4"
+        },
+        {
+          "label": "Job alert",
+          "url": "https://www.gojobs.gov.on.ca/JobsAlert.aspx"
+        },
+        {
+          "label": "sample list of cities",
+          "url": "https://www.gojobs.gov.on.ca/Regions.aspx"
+        },
+        {
+          "label": "Contact us",
+          "url": "https://www.gojobs.gov.on.ca/ContactUs.aspx"
+        },
+        {
+          "label": "Site map",
+          "url": "https://www.gojobs.gov.on.ca/SiteMap.aspx"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Conservation Ontario",
+      "url": "https://conservationontario.ca/careers/",
+      "provider": "sector directory",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:32.194910+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://conservationontario.ca/careers/",
+      "state": "public_page_returned",
+      "sha256": "371929f68500c91964dc1aef9763fc2b83dd2ffbb6850ded07d0e2573e38b633",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/1beb34a08a457e1c.html.gz",
+      "text": "Careers // Conservation Ontario If you have questions about our job postings, please email hr@conservationontario.ca Careers Please browse our list of current employment opportunities. Date Posted Position Title Number of Positions Organization Job Type City Deadline 2026-10-06 Grey County Forest and Bylaw Officer 1 Grey Sauble Conservation Authority Contract Owen Sound 2026-10-23 2026-10-06 Agricultural Outreach and Communications Technician 1 Lower Thames Valley Conservation Authority Contract Chatham 2026-10-26 2026-10-06 Environmental Education Associate 2 Nottawasaga Valley Conservation Authority Part-Time Utopia 2026-10-30 2026-10-06 Education Interpreter & Site Representative 1 Toronto and Region Conservation Authority Contract Toronto 2026-10-21 2026-10-07 Systems/SCADA Integration Specialist 1 Grand River Conservation Authority Full-Time Cambridge 2026-10-22 2026-10-09 Planning Ecologist 1 Lower Trent Conservation Full-Time Trenton 2026-10-30 2026-10-09 Education and Communication Technician 1 St. Clair Region Conservation Authority Contract Petrolia 2026-10-23 2026-10-09 Technologist, Environmental (Tree Planting) 1 Toronto and Region Conservation Authority Contract Toronto 2026-10-23 2026-10-14 Law Clerk 1 Toronto and Region Conservation Authority Full-Time Toronto 2026-10-27 2026-10-15 Senior Project Manager (Forestry Services) 1 Toronto and Region Conservation Authority Full-Time Toronto 2026-10-30 Conservation Ontario is an Equal Opportunity Employer. In accordance with Accessibility for Ontarians with Disabilities Act, 2005, Conservation Ontario will provide accommodations throughout the recruitment, selection and/or assessment process to applicants with disabilities.",
+      "links": [
+        {
+          "label": "Careers",
+          "url": "https://conservationontario.ca/careers"
+        },
+        {
+          "label": "Agricultural Outreach and Communications Technician",
+          "url": "https://lowerthames-conservation.on.ca/about-us/get-involved/employment/"
+        },
+        {
+          "label": "Environmental Education Associate",
+          "url": "https://www.nvca.on.ca/about/careers-volunteers/"
+        },
+        {
+          "label": "Education Interpreter & Site Representative",
+          "url": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/10547"
+        },
+        {
+          "label": "Technologist, Environmental (Tree Planting)",
+          "url": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/10565"
+        },
+        {
+          "label": "Law Clerk",
+          "url": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/10400"
+        },
+        {
+          "label": "Senior Project Manager (Forestry Services)",
+          "url": "https://jobs.dayforcehcm.com/en-US/trca/CANDIDATEPORTAL/jobs/5731"
+        },
+        {
+          "label": "",
+          "url": "https://conservationontario.ca/careers/"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "WWF Canada",
+      "url": "https://wwf.ca/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:32.198136+00:00",
+      "httpStatus": 403,
+      "finalUrl": "https://wwf.ca/careers/",
+      "state": "unresolved",
+      "links": []
+    },
+    {
+      "name": "Ombudsman Ontario",
+      "url": "https://www.ombudsman.on.ca/en/careers",
+      "provider": "ADP linked portal",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:32.201427+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ombudsman.on.ca/en/careers",
+      "state": "public_page_returned",
+      "sha256": "5041d9275a5f5392a0472a52ba594e14fc50601d9b0255a30883ce9d04c4a7f5",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/9e326f10e8f89c6a.html.gz",
+      "text": "Careers | Ombudsman Ontario Skip to main content Search Search Careers At Ombudsman Ontario, we are committed to fairness, accountability and service excellence. Our work has a tangible impact on the lives of Ontarians: We promote transparency and ensure that government organizations serve the public effectively. Join our team at Ombudsman Ontario We are looking for dedicated professionals who: Share our passion for public service Are eager to contribute to meaningful change Life at Ombudsman Ontario When you join Ombudsman Ontario, you become part of a team that values integrity, accountability and service. We offer: Competitive compensation and benefits : Comprehensive health and dental plans, pension contributions, paid time off and more. Professional growth opportunities : Access to training, mentorship and career development programs. Work-life balance : Flexible work arrangements, including hybrid options. A chance to make a difference : Work that contributes to fairness and accountability in Ontario\u2019s public sector. A supportive and inclusive environment : A place where your contributions are valued and your well-being is a priority. \u201cAt the Ontario Ombudsman\u2019s Office, we believe in recognizing and valuing the people who make our work possible. We offer fair pay, strong benefits and a workplace where everyone can grow and succeed. Our team is built on fairness, respect and inclusion \u2013 because when people feel supported, they do their best work. If you\u2019re looking for a meaningful career where you can make a real impact, we welcome you to join us.\u201d Richard Mendonca, MSc, Executive Director, People and Culture Want to be part of our team? Current opportunities: People & Culture Specialist Microsoft 365 & Cloud Systems Analyst Explore Careers Our mission in action: Employee perspectives \u201cLanguage is at the heart of access to rights. Being able to work and speak and be understood in French builds trust and makes us more effective at early, informal resolution. The most meaningful moments of my time at the Ombudsman\u2019s Office have been when I\u2019ve helped Francophones reach concrete resolutions when their language rights weren\u2019t respected.\u201d Aziza, Early Resolution Officer, French Language Services Unit \u201cOur Office provides a critical service for the people of Ontario. The Children and Youth Unit has a special role to play, because we take and resolve complaints from young people in care. We want them to know that they have the right to contact our Office, and that we\u2019ll help them and give them an opportunity to be heard.\u201d Maxim, Early Resolution Officer, Children and Youth Unit \u201cMy job is to ensure people are treated the same as everybody else, and with procedural fairness. Maybe they\u2019ve exhausted everything else, or they don\u2019t know that there are additional steps they can take to solve their problems, and I\u2019m able to help them. The government can be a black box to people \u2013 I can help by shining a light.\u201d Victor, Early Resolution Officer, Generalist Unit Building community at the Ombudsman\u2019s Office At Ombudsman Ontario, we believe in fostering a workplace where everyone feels valued, supported and connected. Our Employee Resource Groups (ERGs) bring people together to share experiences, learn from each other and drive positive change. ERGs help build a stronger, more inclusive workplace by: Raising awareness within the organization Creating opportunities for discussion among staff Acting as a resource for employees and the organization As an ERG member, you can connect with colleagues who share similar experiences or interests, contribute ideas and help shape a workplace where everyone belongs. Many of our team members, including leaders, actively participate in ERGs, making them an essential part of our culture. Employee Resource Groups Our active ERGs support connection, community and cultural awareness across the organization. They include: DiversAbility: Promotes a culture of accessibility and disability inclusion 2SLGBTQIA+ Pride Action Alliance: Celebrates and supports 2SLGBTQIA+ inclusion and visibility Black Cultural Committee: Honours Black heritage, advances equity and amplifies diverse voices These groups are led by employees, for employees \u2013 creating space for shared experiences, allyship and learning. Opportunities for growth We believe that service to the public thrives when our people thrive. That\u2019s why we\u2019re deeply committed to supporting the professional growth and development of every team member. Whether you\u2019re just starting out or building on years of experience, we offer: Leadership development programs Coaching and mentorship opportunities Job-specific and cross-functional training Skill-building experiences tailored to your goals We empower our employees to grow, take on new challenges and explore different career paths \u2013 all within a supportive environment grounded in integrity, fairness and service to Ontarians. Our recruitment process at Ombudsman Ontario At Ombudsman Ontario, we are committed to a recruitment process that is fair, inclusive and transparent \u2013 reflecting the principles of merit, equity and respect. We aim to ensure that every candidate has a positive experience and a clear understanding of what to expect at each stage of the process. Application review Our People and Culture team, in collaboration with the hiring manager, carefully reviews all applications. We assess each candidate\u2019s qualifications, experience and alignment with the position requirements and our Office\u2019s values. Pre-screening We contact shortlisted candidates selected for further consideration for a brief telephone or virtual pre-screen. This step helps us confirm your interest, clarify aspects of your application and provide details about the role and our work environment. Assessment Depending on the role, we may ask you to complete one or more assessments. These could include: Written exercises Case studies or role-specific tasks Language assessments (for English/French bilingual roles) Listening comprehension exercises (for bilingual positions) We design our assessments to evaluate the core competencies you need to succeed in the position. We apply these consistently across candidates to ensure fairness. Interviews If you are selected for an interview, you can expect: A panel interview with two or more members of our team Questions to help us understand how you\u2019ve dealt with real-life situations and how you approach challenges at work We encourage you to share examples from your work, volunteer, or academic experiences Opportunities for you to ask questions and learn more about our culture In some cases, we may hold a second-round interview with finalist candidates. References and background checks We ask finalist candidates to provide professional references. We conduct a background check for all roles, and depending on the role, we may do extra background screening (such as a vulnerable sector check). Employment offer If you\u2019re selected for a role, you will receive a formal offer of employment. Our People and Culture team will support you to ensure a smooth onboarding process. This includes introducing you to your new team, providing an orientation and giving you access to our work systems. Accessibility Ombudsman Ontario is committed to creating an accessible and inclusive workplace. We are dedicated to ensuring equal access and opportunities for all applicants, including those with disabilities. If you require an accommodation at any stage of the recruitment process, please contact us at [email\u00a0protected] . We will work with you to meet your needs in a timely and respectful manner. Please note: This email address is for requests for accessibility accommodation only. We cannot respond to inquiries about your application status.",
+      "links": [
+        {
+          "label": "Skip to main content",
+          "url": "https://www.ombudsman.on.ca/en/careers#main-content"
+        },
+        {
+          "label": "Careers",
+          "url": "https://www.ombudsman.on.ca/en/careers"
+        },
+        {
+          "label": "Explore Careers",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f23b8f66-e35c-4068-bdc7-4cfcbe82b9fa&ccId=19000101_000001&source=CC2&lang=en_CA&selectedMenuKey=CareerCenter&langChange"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Toronto Public Library",
+      "url": "https://tpl.ca/about-the-library/jobs/",
+      "provider": "Njoyn linked portals",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:32.602781+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://tpl.ca/about-the-library/jobs/",
+      "state": "public_page_returned",
+      "sha256": "d197d4c4456274a9eb320b995920f003feac3721a7c37410a1bd664114eda35b",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/d56225929a5b080a.html.gz",
+      "text": "Jobs at the Library | Toronto Public Library Skip to main navigation Skip to main navigation Skip to search Skip to search Skip to content Jobs at the Library View and apply for current opportunities Join our team at the busiest urban public library system in the world and help us advance our mission to inform and inspire Toronto and its communities, making us all more resilient, knowledgeable, connected, and successful. We have many exciting opportunities, including entry-level Page roles, Librarian and other library public service positions, and roles in areas such as IT, Marketing and Communications, Facilities, Finance and HR. Before you can apply for job opportunities, you must create a candidate profile. Check below for current postings. Current Opportunities Internal Applicants External Applicants Stay connected Join our talent network and set up job alerts to stay informed about opportunities at the library. Equity, Inclusion and Reconciliation Statement TPL invites applications from all qualified individuals. The Library is committed to equal opportunity, diversity in the workplace, equity and reconciliation, and welcomes applications from Indigenous people, Black and racialized groups, people with disabilities, 2SLGBTQ+ people and women. Accessibility and Accommodations Statement TPL is committed to providing an open, accessible and equitable environment through its recruitment and hiring practices, including the provision of accessible formats and communication supports upon request for candidates with disabilities throughout the entire hiring process. To make a request for an accessibility accommodation, please contact recruitment@tpl.ca . A member of TPL\u2019s recruitment team will follow up with further information upon receiving your request. Support For questions about job postings, please email recruitment@tpl.ca . For technical support, please contact NJOYN by email at candidate.njoynhelp@cgi.com or by phone between 8am and 8pm, EST at 1-877-427-7717 . Frequently Asked Questions How do I apply for jobs at TPL? To apply for a job at TPL, select the External or Internal Job Board, and select the role you are interested in. After reviewing the job details and requirements you can select \"I'm Interested\" at the bottom of the page. You will be prompted to log in to your candidate profile. If you don\u2019t already have an existing candidate profile you will need to follow the outlined steps to create a profile. Once you have logged in please fill out the required fields (for example, answering pre-qualification questions) and attach a formatted cover letter and resume. Select Submit. You can review all your applications at any time in the \u201cMy Jobs\u201d section. Do I need to create a candidate profile to apply for jobs? Yes, you are required to create a profile in NJOYN to apply to any TPL position. Will TPL contact me about my application? TPL Recruitment will inform candidates selected for interview of the next stages in the hiring process. We will inform all candidates once the role they have applied to is no longer available. What is the best format to submit my application? We suggest uploading a pdf version of your resume and cover letter. How do I request an accommodation during the hiring process? Requests for accommodation can be made at any stage of the recruitment process by contacting recruitment@tpl.ca . How often does TPL post jobs? TPL typically posts roles on Thursdays every week. Bargaining unit positions are posted for a period of seven days; non-union/exempt positions may be posted for longer. Can I submit a general application to learn about future roles at TPL? Yes, we welcome all applications. If you don\u2019t see a posting that meets your qualifications at this time, please register and create a profile on our recruitment site under the \u201cMy Profile\u201d section and indicate the job categories you desire. You can also create Job Alerts. Will my information be kept confidential? Yes, all information is kept confidential and is only used for employment purposes. The information related to your job application(s), offer(s) and/or onboarding is collected under the authority of sections 20 (a) and (d) of the Public Libraries Act. The Toronto Public Library collects personal information for the purpose of facilitating the recruitment process and managing human resource functions. This includes information like your contact details, employment and education history, other information you have provided or will provide to the Toronto Public Library. Questions related to the collection of this information should be directed to the Manager of Human Resources at Toronto Public Library, 789 Yonge St, Toronto, ON, M4W 2G8, or by telephone: 416-395-5884 , or by email: recruitment@tpl.ca . Whom do I contact if I\u2019m having technical issues? For technical help, please contact the NJOYN help desk by email or phone, and include the brand and version number of your browser, as well as the version of your operating system. Email address: candidate.njoynhelp@cgi.com Phone number: 1-877-427-7717 Hours of operation: Monday to Friday 8 am to 8 pm, EST (except statutory holidays) We have become aware of recruitment fraud involving false job opportunities at Toronto Public Library. Please note: We never ask for a credit card, banking information, or social insurance numbers during the recruitment process. Do not click on any links or respond to emails about jobs at TPL that aren\u2019t sent from tpl.ca, cgi.com or njoyn.com addresses. If you have been the victim of recruitment fraud, please inform your local police department. Back to top",
+      "links": [
+        {
+          "label": "Skip to main navigation",
+          "url": "https://tpl.ca/about-the-library/jobs/#header_main_nav"
+        },
+        {
+          "label": "Skip to search",
+          "url": "https://tpl.ca/about-the-library/jobs/#desktop_search_form"
+        },
+        {
+          "label": "Skip to search",
+          "url": "https://tpl.ca/about-the-library/jobs/#mobile_search_form"
+        },
+        {
+          "label": "Skip to content",
+          "url": "https://tpl.ca/about-the-library/jobs/#content-start"
+        },
+        {
+          "label": "Hours & Locations Hours & Locations",
+          "url": "https://tpl.ca/about-the-library/jobs/"
+        },
+        {
+          "label": "Career & Job Search",
+          "url": "https://tpl.bibliocommons.com/v2/events?types=68b050d1023ff32800756704"
+        },
+        {
+          "label": "Job & Career Help",
+          "url": "https://tpl.ca/using-the-library/services/job-career-help/"
+        },
+        {
+          "label": "Internal Applicants",
+          "url": "https://tpl.njoyn.com/CL/xweb/xweb.asp?page=joblisting&CLID=124703"
+        },
+        {
+          "label": "External Applicants",
+          "url": "https://tpl.njoyn.com/CL/xweb/xweb.asp?page=joblisting&CLID=124455"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Canada Energy Regulator",
+      "url": "https://www.cer-rec.gc.ca/en/about/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:32.684872+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cer-rec.gc.ca/en/about/careers/",
+      "state": "public_page_returned",
+      "sha256": "ab091d26235509476d5c333547fda56a8bc2271ab95e0708baf64b7f38616b7a",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/4301e775ca5bd0eb.html.gz",
+      "text": "CER \u2013 Careers Skip to main content Skip to \"About this site\" Careers Follow: Twitter Facebook YouTube LinkedIn RSS feed Email subscription Join our team! We\u2019re looking for people who want meaningful and  challenging work that makes a difference for Canadians. At the CER, our job is to help energy move safely and  efficiently across the country. We review energy projects and share information  about energy, always making safety and the environment our top priorities. We\u2019re committed to building respectful partnerships with  Indigenous Peoples. We\u2019re working to include Indigenous knowledge in our  decisions and train our team to better understand Indigenous history, culture,  and current issues. The CER is dedicated to creating a workplace where everyone feels welcome and supported. We make sure our buildings, programs, and services are accessible to all. Diversity and accessibility help us succeed and make our team stronger. Check out our current postings on the GC  Jobs board and join us to help shape Canada\u2019s  energy future. Features Career opportunities Check out current job opportunities with the CER in a number of fields and specialties. How do I apply? Let us take you through the steps of how to apply for a job with the CER. Assessment tips How do I prepare for the assessment? Our dynamic work environment Learn what the Canada Energy Regulator offers its employees. Compensation and benefits Explore the benefits and compensation that help our employees thrive. Student hiring Learn why the CER values what students can bring to our organization and how we integrate students into the workplace. We are proud to be the recipient of these awards for 2025! Top of Page Date modified: 2026-01-21 Please help us by completing this survey .",
+      "links": [
+        {
+          "label": "Skip to main content",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/#wb-cont"
+        },
+        {
+          "label": "Skip to \"About this site\"",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/#wb-info"
+        },
+        {
+          "label": "Menu",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/#mb-pnl"
+        },
+        {
+          "label": "GC  Jobs board",
+          "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true&toggleLanguage=en"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/career-opportunities/"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/how-do-i-apply/"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/assessment-tips/"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/dynamic-work-environment/index.html"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/compensation-benefits/"
+        },
+        {
+          "label": "",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/student-hiring/"
+        },
+        {
+          "label": "Top of Page",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/#wb-tphp"
+        },
+        {
+          "label": "Careers",
+          "url": "https://www.cer-rec.gc.ca/en/about/careers/index.html"
+        },
+        {
+          "label": "Service Canada",
+          "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/service-canada.html"
+        },
+        {
+          "label": "Jobs",
+          "url": "https://www.canada.ca/en/services/jobs/opportunities/government.html"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Ontario Energy Board",
+      "url": "https://www.oeb.ca/about-us/careers",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:33.004397+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.oeb.ca/about-us/careers",
+      "state": "public_page_returned",
+      "sha256": "ad34fc44a3be16d4a5a55f0f90853b1511bf08cde0fc0a2e65b302e88cf7fed7",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/6783084dfd637662.html.gz",
+      "text": "Careers | Ontario Energy Board Skip to main content Menu Careers COME AND WORK WITH ONE OF GREATER TORONTO\u2019S TOP EMPLOYERS The OEB is proud to be named one of Greater Toronto\u2019s Top Employers for 2026 \u2013 four years strong! Our success resides with our people. We take great pride in fostering a workplace culture that attracts top-tier professionals passionate about shaping Ontario\u2019s energy future. Our reputation as a preferred employer reflects our commitment to helping deliver clean, reliable, affordable and secure energy that enables economic growth across the province. Our One OEB culture promotes a values-driven, collaborative workplace where diverse perspectives come together to deliver regulatory excellence, and where we encourage curiosity and agility in an environment that is grounded in mental health, wellbeing and a foundational commitment to Diversity, Equity and Inclusion. Read our Corporate Statement on Diversity, Equity and Inclusion We are the ONTARIO ENERGY BOARD. Career opportunities Thank you for your interest in career opportunities at the OEB. Please click on the link below to be redirected to an external portal. View Opportunities Accessibility Pursuant to the Accessibility for Ontarians with Disabilities Act , the Ontario Energy Board will make reasonable efforts to provide accommodation to candidates with disabilities in the course of the recruitment process upon written request. We request that candidates seeking accommodation identify their particular accommodation needs as soon as possible in the job selection process. Questions concerning the availability of accommodation in the recruitment process may be forwarded by email to hr@oeb.ca . Note: Applications submitted before June 3, 2023 can be accessed in our legacy recruitment system (iCIMS) .",
+      "links": [
+        {
+          "label": "Skip to main content",
+          "url": "https://www.oeb.ca/about-us/careers#main-content"
+        },
+        {
+          "label": "Careers",
+          "url": "https://www.oeb.ca/about-oeb/careers"
+        },
+        {
+          "label": "OEB Corporate Statement on Diversity, Equity and Inclusion",
+          "url": "https://www.oeb.ca/about-oeb/careers/oeb-corporate-statement-diversity-equity-and-inclusion"
+        },
+        {
+          "label": "View Opportunities",
+          "url": "https://careers.oeb.ca/"
+        },
+        {
+          "label": "legacy recruitment system (iCIMS)",
+          "url": "https://careers-oeb.icims.com/"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Clean Energy Canada",
+      "url": "https://cleanenergycanada.org/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:33.016048+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://cleanenergycanada.org/careers/",
+      "state": "public_page_returned",
+      "sha256": "ec14c92a7e749952f33578d0b64f9bc745a8e9a232195f47cba0952701e5aa74",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/2c22e18127d74202.html.gz",
+      "text": "Careers - Clean Energy Canada Media Careers Kim Old | November 21, 2022 - Sign up for The Clean Energy Review Get the week\u2019s top clean energy news and analysis delivered to your inbox every Monday. Sign up below! Subscribe - Clean Energy Review (Sticky Footer) First Name * Last Name * Email * If you are human, leave this field blank. Sign Up We respect your inbox and your privacy. Clean Energy Canada will not lend, trade or release your contact information to any third party. We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies. Okay",
+      "links": [
+        {
+          "label": "Media",
+          "url": "https://cleanenergycanada.org/careers/"
+        },
+        {
+          "label": "",
+          "url": "https://cleanenergycanada.org/wp-content/uploads/2022/11/Careers-scaled.jpg"
+        },
+        {
+          "label": "Careers",
+          "url": "https://cleanenergycanada.org/category/careers/"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Advanis",
+      "url": "https://www.advanis.net/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:33.059581+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://advanis.net/careers/",
+      "state": "public_page_returned",
+      "sha256": "f35467a4e8d1fa1ae49e7b524581d952a4d5b4e0a653e051f0c47be55901ab4e",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/d7edb9eb6cd86554.html.gz",
+      "text": "Careers - Advanis.net Skip to content JUMP ONBOARD WHY ADVANIS . Our Team Advanis market researchers are given the opportunity to train on all aspects of research \u2013 survey design and implementation, project and data collection management, and reporting. Our IT team is keenly focused on development of new tools to support research. Our Clients Our private sector client partners are Fortune 100 companies focused primarily in the industries of financial services, software, technology, healthcare, and professional services. Our social research team works with public sector organizations such as federal, provincial and local governments, universities, school boards, workers\u2019 compensation boards, and health care organizations. We Believe in Work-Life Balance At Advanis we encourage a healthy balance between work and personal responsibilities, with hours that are structured yet flexible, personal office space with state of the art equipment, and work from home options. Advanis staff are committed and focused on their jobs but equally to their lives outside of work. We Believe in the Individual At Advanis, development and recognition of individuals is valued highly. We invest in training from day one, and work to develop staff to their highest potential. When you are ready for more challenges, we\u2019ll give them to you. We Value Diversity Advanis is proud to foster an inclusive culture that embraces diversity. We have an Equity, Diversity, and Inclusion and Anti-Discrimination framework and unconscious bias and anti-discrimination training. We are committed to fair employment practices, and all qualified applicants will receive consideration for employment. WE ARE SEARCHING POSITIONS . As a growing company, Advanis is always interested in hearing from highly analytical, self-directed individuals. We are headquartered in Edmonton, Alberta. We also have offices in Waterloo, Ontario and Montr\u00e9al, Qu\u00e9bec. Are one of the following positions right for you? We invite you to apply to Advanis, following the instructions below. If you have any questions, you may contact HR@advanis.net . Please do not apply for more than one position. We\u2019ll let you know if we feel that you are better suited for another position. Co-op students : Apply below under the \u201cAssociate Analyst\u201d link. Our Commitment While laws may vary in the communities that Advanis operates, we are committed to\u00a0providing our services in a way that respects the dignity and independence of people with disabilities. View our Accessibility Policy View our Multi-Year Accessibility Plan Call Center Telephone Research Interviewer WORK @ HOME Advanis is a Market and Policy Research company that has been doing surveys since 1997 and we are looking for telephone interviewers. We offer fully paid training and a set wage. We are also a proud supporter of the Military Spousal Employment Network (MSEN). Read More Apply Online Market and Social Research Associate Analyst (co-op/intern students Fall 2026/Winter 2027) HYBRID: EDMONTON (ALBERTA), WATERLOO (ONTARIO), MONTREAL (QUEBEC) & WORK FROM HOME Advanis is hiring an Associate Analyst\u2014open to co-op students and students looking for internships\u2014to help our team deliver excellent market and social research to our private and public sector clients. Read More Apply Online Market and Social Research Analyst HYBRID: EDMONTON (ALBERTA) OR WATERLOO (ONTARIO) & WORK FROM HOME Advanis is hiring an Analyst to help our team deliver excellent market and social research to our private and public sector clients. Read More Apply Online Market and Social Research Senior Analyst HYBRID: EDMONTON (ALBERTA) OR WATERLOO (ONTARIO) & WORK FROM HOME Advanis is hiring a Senior Analyst to help our team deliver excellent market and social research to our private and public sector clients. Read More Apply Online Computer Science Intermediate Programmer Analyst EDMONTON (ALBERTA) Advanis is seeking programming candidates who are extremely intelligent, love to be fully focused on problem solving, and are confident in their ability to learn quickly. Read More Apply Online Computer Science Junior Programmer Analyst EDMONTON (ALBERTA) OR WATERLOO (ONTARIO) Advanis is seeking programming candidates who are extremely intelligent, love to be fully focused on problem solving, and are confident in their ability to learn quickly. Read More Apply Online English Fran\u00e7ais ( French )",
+      "links": [
+        {
+          "label": "Skip to content",
+          "url": "https://advanis.net/careers/#content"
+        },
+        {
+          "label": "CAREERS",
+          "url": "https://advanis.net/careers/"
+        },
+        {
+          "label": "Read More",
+          "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting.pdf"
+        },
+        {
+          "label": "Read More",
+          "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Senior-Analyst-Job-Posting-2026.pdf"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    },
+    {
+      "name": "Data Sciences",
+      "url": "https://datasciences.ca/jobs/research-analyst/",
+      "provider": "employer advert",
+      "history": "Additional direct listing integration",
+      "checkedAt": "2026-10-20T09:57:33.438819+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://datasciences.ca/jobs/research-analyst/",
+      "state": "public_page_returned",
+      "sha256": "8aa715743070b8183f82c476feffec9f95c5f85c91efa2e7ed003829d815334c",
+      "file": "/workspace/daniel-career-workbench/authoring/search_october20/sources/a5d6b59d0f2a0306.html.gz",
+      "text": "Research Analyst \u2013 Data Sciences Skip to content Back to job listing Research Analyst Location: Montreal, QC Department: Research Published on: September 25, 2026 Apply via LinkedIn Summary Data Sciences is looking for a research analyst to assist in the development and execution of market research studies, online experiments and other research projects. This is an entry-level position for someone who has experience in R. The right fit is someone who is a highly motivated self-learner looking to grow and take on a challenging role at a fast-growing company. Key Responsibilities To perform this job successfully, an individual must be able to perform the following satisfactorily: Analyzing and visualizing data to identify meaningful patterns and communicate findings through clear, accurate, and visually polished charts, tables, and other deliverables. Online survey programming and fielding, including survey setup, testing, quotas, vendor coordination, quality checks, and troubleshooting. Establishing research strategies and writing survey questionnaires that align with client objectives and support a clear analytical story, with attention to survey length and respondent experience. Drafting and presenting research reports and memos that synthesize findings into clear, accurate, and actionable insights. Identify opportunities to streamline workflows, strengthen QA, and solve problems through automation, AI tools, and API integrations. Carry out other special projects as required. Candidate Qualifications Bachelor\u2019s degree in a relevant field with experience in quantitative methods. R programming capabilities: 2+ years intermediate experience, with practical experience using the tidyverse (especially dplyr and purrr), writing reusable and modular code, and developing or maintaining R packages. Knowledge of version control systems (e.g. git). Excellent analytical, communication and writing skills. Ability to design clear, compelling, and visually polished data visualizations for technical and non-technical audiences. Ability to work with code and follow coding best practices. Understanding of statistical principles, particularly with respect to survey design and interpretation. Exceptionally strong organizational skills: detail-oriented, ability to manage several tasks at once and stick to deadlines, good at identifying priorities and managing expectations. Flexibility: you don\u2019t get flustered when new challenges are thrown your way. Ability to work in a fast-paced environment and pivot/react quickly when needed. Assets Experience in market and/or public opinion research. Knowledge of other programming languages and tools (e.g., SQL, Python, JavaScript, Google Apps Script), additional analytics related software development experience is a plus. Experience programming, launching, and monitoring surveys programmed in Qualtrics and/or similar survey platforms. Familiarity with AWS-based data workflows, including storing, querying, transforming, and automating data using tools such as S3, Redshift, DynamoDB, and Lambda. Experience safely leveraging LLMs into workflows, especially code assist tools (e.g., Claude Code, Codex, Gemini CLI), and willingness to integrate new technologies into your work. Experience with web development tools like React, Next.js, and modern CSS. Experience related to politics or campaigning. Experience with public speaking and presenting research to diverse audiences. Bilingual in English and French. We work globally! Knowledge of other languages is appreciated. Knowledge of English is required for this position as the incumbent will be required to interact daily with a predominantly English-speaking clientele located outside of Quebec. We are committed to providing an inclusive workplace and equal opportunities for everyone. If you require any special accommodation during the selection process, please let us know. Apply via LinkedIn We encourage applications from all qualified candidates and are committed to equal employment opportunities. If you have a disability or special need that requires accommodation, please let us know during the recruitment process or by emailing [email\u00a0protected] . Location: Montreal, QC Department: Research Published on: September 25, 2026 Apply via LinkedIn",
+      "links": [
+        {
+          "label": "Skip to content",
+          "url": "https://datasciences.ca/jobs/research-analyst/#content"
+        },
+        {
+          "label": "Working at DS",
+          "url": "https://datasciences.ca/careers/"
+        },
+        {
+          "label": "Open Positions",
+          "url": "https://datasciences.ca/careers/open-positions/"
+        },
+        {
+          "label": "FR",
+          "url": "https://datasciences.ca/fr/jobs/analyste-de-recherche/"
+        },
+        {
+          "label": "Menu",
+          "url": "https://datasciences.ca/jobs/research-analyst/#0"
+        },
+        {
+          "label": "Apply via LinkedIn",
+          "url": "https://www.linkedin.com/jobs/view/4420728415/?alternateChannel=search&trk=d_flagship3_company&refId=NotAvailable"
+        }
+      ],
+      "limits": "Public page capture only; forms, dynamic listings and role qualifications need separate checks."
+    }
+  ]
+}

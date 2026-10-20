@@ -809,3 +809,19 @@ remain intact. No new PDF, live dashboard deployment, employer action or schedul
 Evidence: authoring/audit-refinements-20261020/ and its validation/review records.
 Later work: reconcile current owner outcomes and completion evidence, then use
 the editable sources for a checked new vacancy with exact-byte PDF review.
+
+IMP-034 | 2026-10-20 | High | Fresh search source and requirement review
+Observed: search-indexed Advanis PDF differs from the file linked on its current
+careers page in pay, visualization requirements and work arrangement. Torstar's
+PR API returns an advert with an October2 deadline; UHN metadata says full-time
+where its advert says22.5hours/part-time. Existing leads dominate fresh results.
+Change: retain both Advanis originals; use employer-linked evidence with explicit
+conflict holds. Record20 full-advert decisions with canonical retained-history
+checks. Add a verified Ontario Energy Board SuccessFactors source and a direct
+source registry/foreground capture for10 public employer or sector pages.
+Completion: exact source bindings, existing-record deduplication, generated
+runtime, full release preflight and private readback. Source page success is not
+job suitability; unknown salaries/forms remain holds. No whole-task speed/cost
+improvement or20new suitable vacancies claimed. No unattended monitoring.
+Evidence: authoring/search_october20/. OEB returned5senior/specialist titles in
+2requests; these are title triage only and excluded from the suitable batch.

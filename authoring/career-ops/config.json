@@ -438,7 +438,7 @@
       "careers_url": "https://jobs.ashbyhq.com/klue"
     },
     {
-      "name": "Job Bank Canada \u00b7 broad role search",
+      "name": "Job Bank Canada · broad role search",
       "careers_url": "https://www.jobbank.gc.ca/jobsearch/",
       "provider": "jobbankca",
       "jobbankca": {
@@ -456,6 +456,12 @@
         ]
       },
       "max_pages": 5
+    },
+    {
+      "name": "Ontario Energy Board",
+      "careers_url": "https://careers.oeb.ca/",
+      "provider": "successfactors",
+      "source_url": "https://www.oeb.ca/about-us/careers"
     }
   ],
   "title_filter": {

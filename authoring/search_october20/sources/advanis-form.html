@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en"  xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>  : 0</title>
+<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Cache-Control" content="No-Cache">
+<meta http-equiv="Pragma" content="No-Cache">
+<meta name="Robots" content="None">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="//ajax.googleapis.com/ajax/libs/jquerymobile/1.4.5/jquery.mobile.min.css"/>
+
+<link href="/css/mrv5/default.css" rel="stylesheet">
+
+<link href="/css/mrv5/responsive.css" rel="stylesheet">
+
+<link rel="stylesheet" href="/css/mrv5/themes/default.css"/>
+<style>
+#return_later {
+    margin: 1em;
+    font-size: x-small;
+    text-align: center;
+}
+div.header_container img { float:left;}
+.italic { font-style: italic; }
+.color-red { color: red; }
+.color-blue { color: blue; }
+.dz-success-mark,.dz-error-mark { display:none; }
+#resume_upload,#transcript_upload {
+    width: 50%;
+    margin: 1.5em auto;
+    text-align: center;
+    border: 2px dashed #0087F7;
+    border-radius: 5px;
+    background: white;
+    min-height: 150px;
+    cursor: pointer;
+    padding: 54px 54px;
+    align-items: center;
+	display: flex;
+    font-weight: 400;
+}
+#upload_message {
+    margin: 2em;
+    font-weight: 400;
+}
+</style>
+<script type="text/javascript" src="/js/mrv5/modernizr.custom.js"></script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+
+
+
+<script type="text/javascript">
+  $(document).on('mobileinit', function(){
+    $.event.special.swipe.horizontalDistanceThreshold = 90;
+    $.event.special.swipe.verticalDistanceThreshold = 50;
+  });
+</script>
+<script type="text/javascript" src="//static.advanis.ca/advanis/spu/web/mrv5/jquery.mobile-adv.js"></script>
+
+<script type="text/javascript" src="/js/mrv5/advanis.js"></script>
+<script type="text/javascript" src="/js/mrv5/translations.en.js"></script>
+<script type="text/javascript" src="/js/mrv5/MobileRenderer.js"></script>
+
+
+<script type="text/javascript">
+(function($, document, window, undefined){
+  $.extend(true, $.adv.trans, {start : $('html').attr('lang') == 'en' ? 'Start' : 'Commencer'});
+})(jQuery, document, window);
+function add_logo() {
+    $('div.header_container').prepend(
+       $('<img src="https://surveys.advanis.ca/media/mrapplication/advanis_web_large.png" alt="Advanis" width="125" height="30">')
+    );
+} 
+function configure_resume_upload() {
+    $("#resume_upload").dropzone({
+        url: "processUpload",
+        paramName: "theFile",
+        maxFilesize: 1,
+        acceptedFiles: ".pdf,.doc,.txt,.rtf",
+        params: {'userId':'None','menu':'14201', 'portal':'9086_advanis_mrapplication_portal'},
+    });
+}
+function configure_transcript_upload() {
+    $("#transcript_upload").dropzone({
+        url: "processUpload",
+        paramName: "theFile",
+        maxFilesize: 1,
+        acceptedFiles: ".pdf,.doc,.txt,.rtf",
+        params: {'userId':'None','menu':'14203', 'portal':'9086_advanis_mrapplication_portal'},
+    });
+}
+$(document).ready(function () {
+    var page = $('input[name="page"]').val();
+    
+    if (page.match(/(^Login$)/gi)) {
+        $('#username').attr('placeholder', "Application ID").parent().parent().show();
+        add_logo();
+    } else {
+        $('div.language_container').hide();
+    } 
+    
+    if (page.match(/Q6/gi)) {
+        setTimeout(configure_resume_upload, 1000);
+    } else if (page.match(/Q7/gi)) {
+        setTimeout(configure_transcript_upload, 1000);
+    } 
+    
+    if (page.match(/(Q1|Q2|Q2a|Q3|Q4|Q5|Q6|Q7|C1|C2|C3|C4|P1|P1a|P2)/gi)) {
+        $('#content').after($('<div id="return_later"><span class="color-blue">Want to finish this application later?</span><br>Just return to this site with your Application ID: -7</div>'));
+    }
+    if (page.match(/(Q6|Q7)/gi)) {
+    	$('.question_text').off('click');
+    }
+});
+</script>
+
+
+
+<script type="text/javascript">
+    $(window).on("load", function(){
+    $.adv.util.configureHistory();
+    $.adv.util.setTZOffset();
+    $.adv.util.setBrowserReceived();
+    $.adv.util.startTimeoutTimer();
+    $('form').on("submit", function(){$.adv.util.setBrowserSent();});
+  });
+
+
+  let questionData = JSON.parse(window.atob("eyJzdXJ2ZXkiOiB7InRpdGxlIjogIiAgIiwgImxhbmd1YWdlQ2hhbmdlIjogeyJzZWxlY3RlZCI6ICJlbiIsICJsYW5ndWFnZXMiOiBbeyJjb2RlIjogImVuIiwgInRleHQiOiAiRW5nbGlzaCJ9LCB7ImNvZGUiOiAiZnIiLCAidGV4dCI6ICJGcmFuXHUwMGU3YWlzIn1dfSwgImlzQWxsb3dCYWNrQnV0dG9ucyI6IHRydWUsICJpc0ZpcnN0UGFnZSI6IGZhbHNlLCAiaXNEZXZlbE1vZGUiOiBmYWxzZX0sICJxdWVzdGlvbiI6IHsibmFtZSI6ICJsb2dpbiIsICJ0ZXh0IjogbnVsbCwgImluc3RydWN0aW9ucyI6IG51bGwsICJpc1Jlc3BvbnNlUmVxdWlyZWQiOiBmYWxzZSwgImNvbGxhcHNlUmVzcG9uc2VzIjogZmFsc2UsICJkaXNwbGF5U3R5bGUiOiBudWxsLCAiYWxsb3dBdXRvQWR2YW5jZSI6IHRydWUsICJtaW5pbXVtVGltZSI6IG51bGwsICJkb05vdFJlcXVpcmVTcGVjaWZ5U3VicXVlc3Rpb25zIjogZmFsc2V9LCAibG9naW4iOiB7ImVycm9yIjogbnVsbCwgInRvcCI6ICJJZiB5b3UgYXJlIHJldHVybmluZyB0byBjb21wbGV0ZSBhIHByZXZpb3VzIGpvYiBhcHBsaWNhdGlvbiB3aXRoIEFkdmFuaXMsIHBsZWFzZSBlbnRlciB5b3VyIEFwcGxpY2F0aW9uIElEIHRvIHJlc3VtZS4gKE90aGVyd2lzZSwgcGxlYXNlIHJlYWQgYmVsb3cuKSAiLCAibWlkZGxlIjogIkFkdmFuaXMgaXMgY29uc3RhbnRseSBsb29raW5nIGZvciBzdHJhdGVnaWMgYW5kIHByYWN0aWNhbCB0aGlua2VycyByZWFkeSB0byBhcHBseSB0aGVpciBza2lsbHMgdG8gcm9sZXMgaW4gbWFya2V0IHJlc2VhcmNoIGFuZCBwcm9qZWN0IG1hbmFnZW1lbnQuIE91ciBjb21wYW55IGJlbGlldmVzIGluIGxlYXJuaW5nIGJ5IGRvaW5nLCBhbmQgb3VyIGhpcmluZyBwcm9jZXNzIGlzIHZlcnkgaGFuZHMgb24uIDxici8+PGJyLz5UaGlzIGFwcGxpY2F0aW9uIHN1cnZleSBjb25zaXN0IGluIGEgZmV3IHF1ZXN0aW9ucyBhYm91dCB5b3VyIGFwcGxpY2F0aW9uIGFuZCBpcyB0aGUgZmlyc3Qgc3RhZ2UgaW4gdGhlIGhpcmluZyBwcm9jZXNzLiBZb3UgbXVzdCBjb21wbGV0ZSB0aGlzIGVudGlyZSBhcHBsaWNhdGlvbiwgdG8gYmUgZWxpZ2libGUgdG8gY29udGludWUgdGhlIHJlY3J1aXRpbmcgcHJvY2Vzcy4gIiwgImJvdHRvbSI6ICI8YnI+PHNtYWxsPkZvciBhc3Npc3RhbmNlLCBwbGVhc2UgZW1haWwgaHJAYWR2YW5pcy5uZXQuPGJyLz48YnIvPlBlcnNvbmFsIGluZm9ybWF0aW9uIHByb3ZpZGVkIHRvIEFkdmFuaXMgaW4gdGhpcyBhcHBsaWNhdGlvbiBpcyByZWxheWVkIHRvIGEgc2VjdXJlIHNlcnZlciB2aWEgZW5jcnlwdGVkIHRyYW5zbWlzc2lvbnMuIEFkdmFuaXMgdXNlcyAxMjggYml0IGVuY3J5cHRpb24gdG8gZW5zdXJlIHRoYXQgeW91ciBwZXJzb25hbCBpbmZvcm1hdGlvbiBpcyByZWFzb25hYmx5IHByb3RlY3RlZCBhZ2FpbnN0IGludGVyY2VwdGlvbi4gSWYgeW91IGhhdmUgYW55IHF1ZXN0aW9ucyBvciBjb25jZXJucyBhYm91dCBwcml2YWN5LCBwbGVhc2UgY29udGFjdCBvdXIgcHJpdmFjeSBjb21taXNzaW9uZXIgYXQgcHJpdmFjeUBhZHZhbmlzLmNhLjwvc21hbGw+ICIsICJzaG93TG9naW4iOiB0cnVlLCAic2hvd1VzZXJuYW1lIjogZmFsc2UsICJzaG93UGFzc3dvcmQiOiBmYWxzZSwgInByb3ZpZGVkVXNlcm5hbWUiOiAiIiwgInByb3ZpZGVkUGFzc3dvcmQiOiAiIiwgImhyZWZQcml2YWN5IjogImh0dHBzOi8vYWR2YW5pcy5uZXQvcHJpdmFjeS1wb2xpY3kvZW5nbGlzaC8iLCAiaHJlZkhlbHAiOiBudWxsfX0="));
+  let questionWidgetName = "loginquestion";
+  $.adv.page.initialize('#initial', '#page', questionWidgetName, questionData);
+</script>
+<noscript>
+  <style> body { visibility: hidden; } div.visible { visibility: visible; } </style>
+  <div class="visible">Javascript is not enabled on your browser. Please enable Javascript and retry the link to complete the survey.</div>
+</noscript>
+</head>
+<body>
+<form name="question" method="post" action="posthandler" data-ajax="false" novalidate>
+<div data-role="page" id="initial"></div>
+<div id="page"></div>
+<input type="hidden" name="browser_received" value="1792490318.5299702" />
+<input type="hidden" name="browser_sent" value="1792490318.5299878" />
+<input type="hidden" name="server_sent" value="1792490318.525526" />
+<input type="hidden" name="spu" value="ccd91c62f68cdf845e89a125bb2b405815b2e7a8a7155ddd8acacd4cc671e811" />
+<input type="hidden" name="user_id" value="270dc80c-f18f-48ea-a76c-54ef426ec5bc" />
+<input type="hidden" name="spu_token" value="61bdf7b273a1777f6e63031ecbb259059703a0ddd89f6b144e55bb2f3590b32c" />
+<input type="hidden" name="page" value="Login" />
+<input type="hidden" name="devel_mode" value="False" />
+<input type="hidden" name="is_mobile" value="False" />
+<input type="hidden" name="device" value="" />
+<input type="hidden" name="tz_offset" value="0" />
+<input type="hidden" name="_bfbtns" value="1" />
+</form>
+<script type="text/javascript">
+  $.adv.pageChanges.onasyncimgload('page', $.adv.page.fill);
+</script>
+
+
+</body>
+</html>

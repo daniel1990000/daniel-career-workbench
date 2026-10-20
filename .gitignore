@@ -92,3 +92,10 @@ runtime/.vinext/
 runtime/.sites-runtime/
 
 runtime/.next/
+
+# Completed 20 October scan; normalized evidence retained, request mirrors local.
+authoring/career-ops/runs/2026-10-20T09-53-34-023Z/*
+!authoring/career-ops/runs/2026-10-20T09-53-34-023Z/boards.json.gz
+!authoring/career-ops/runs/2026-10-20T09-53-34-023Z/screening-decisions.json.gz
+!authoring/career-ops/runs/2026-10-20T09-53-34-023Z/result.json
+!authoring/career-ops/runs/2026-10-20T09-53-34-023Z/checkpoint.json

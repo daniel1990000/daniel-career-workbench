@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "purpose": "Manual foreground source coverage; directory access is not vacancy or eligibility verification. Cross-postings can overlap older feeds.",
+  "sources": [
+    {
+      "name": "Ontario Public Service",
+      "url": "https://www.gojobs.gov.on.ca/Search.aspx",
+      "provider": "public search",
+      "history": "Previously covered in October18 OPS research; direct-route refresh"
+    },
+    {
+      "name": "Conservation Ontario",
+      "url": "https://conservationontario.ca/careers/",
+      "provider": "sector directory",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "WWF Canada",
+      "url": "https://wwf.ca/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Ombudsman Ontario",
+      "url": "https://www.ombudsman.on.ca/en/careers",
+      "provider": "ADP linked portal",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Toronto Public Library",
+      "url": "https://tpl.ca/about-the-library/jobs/",
+      "provider": "Njoyn linked portals",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Canada Energy Regulator",
+      "url": "https://www.cer-rec.gc.ca/en/about/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Ontario Energy Board",
+      "url": "https://www.oeb.ca/about-us/careers",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Clean Energy Canada",
+      "url": "https://cleanenergycanada.org/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Advanis",
+      "url": "https://www.advanis.net/careers/",
+      "provider": "employer listing",
+      "history": "Additional direct listing integration"
+    },
+    {
+      "name": "Data Sciences",
+      "url": "https://datasciences.ca/jobs/research-analyst/",
+      "provider": "employer advert",
+      "history": "Additional direct listing integration"
+    }
+  ]
+}
