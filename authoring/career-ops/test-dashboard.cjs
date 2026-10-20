@@ -11,7 +11,7 @@ function node(){return {innerHTML:'',textContent:'',value:'',hidden:false,checke
 function get(id){if(id.startsWith('nav-')&&!ids.has(id))return null;assert(ids.has(id)||['close-detail','detail-title'].includes(id),'Missing HTML element '+id);if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);}
 const document={getElementById:get,querySelectorAll(){return [];},addEventListener(k,fn){listeners.set(k,fn);},createElement:node,activeElement:node()};
 const context={window:{CareerTracker:T,PRTracker:require(root+'/pr-tracking.js'),CareerRanking:require(root+'/ranking.js'),location:{search:'',href:'https://example.com/'},history:{replaceState(_state,_title,url){context.window.location.href=url.href;}},addEventListener(k,fn){windowListeners.set(k,fn);},matchMedia(){return {matches:false};}},document,URL,URLSearchParams,Intl,Date,Blob,console,setTimeout(){},clearTimeout(){},localStorage:{getItem(key){return key===T.KEY?stored:prStored;},setItem(key,value){if(failSave)throw Error('Quota exceeded');assert.equal(key,T.KEY);stored=value;}}};
-vm.createContext(context);for(const f of ['data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js','career-ops-data.js','career-ops-overlay.js','availability.js','career-scope-data.js','search-october17-overlay.js','ranked-jobs-data.js','to-apply-matches.js','to-apply-core.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context);
+vm.createContext(context);for(const f of ['data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js','career-ops-data.js','career-ops-overlay.js','availability.js','career-scope-data.js','search-october17-overlay.js','ranked-jobs-data.js','to-apply-matches.js','to-apply-core.js','priority-scores-data.js','priority-score-core.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context);
 let script=fs.readFileSync(path.join(root,'app.js'),'utf8');
 assert(!/<form\b|record-form|formInput|cohort-from|mature-only|name="submitted_date"/.test(html+script));
 script=script.replace(/\}\)\(\);\s*$/,'window.QA={state,setView,filteredRows,changeApplied,changeClosed,changeDone,openDetail,byUID,getRecords:()=>records,getUndo:()=>undoAction};})();');
@@ -21,6 +21,7 @@ vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREE
 
 
 assert.equal(q.state.view,'pending');
+assert(get('results').innerHTML.includes('class="priority-score"'),'Each default row displays its score');
 assert(q.filteredRows().length>1000,'To apply must expose the combined older and new leads');
 assert(get('results').innerHTML.includes('data-job-more="all"'),'Every job remains reachable in the same list');
 const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length+(D.reviewed||[]).length);

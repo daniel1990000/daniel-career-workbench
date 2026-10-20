@@ -34,3 +34,8 @@ remain distinct. The original hash-bound vacancy review was not rewritten.
 
 Overall session time, model tokens and provider cost were not instrumented and
 remain unknown. No measured speed or hiring improvement is claimed.
+
+Initial release gate: the fixed-script dashboard VM fixture omitted the new
+scoring modules. Added them to its explicit script list and asserted visible
+score markup. Its existing state/undo, cohorts and application-history checks
+then passed. Original failure receipt/logs are retained; full gate rerun follows.
