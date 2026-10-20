@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-10-20",
+  "scope": "Source-only GitHub authoring refinements; no live deployment or regenerated PDFs.",
+  "checks": {
+    "startup": "passed after full history fetch",
+    "npmTest": "passed, 96 Node tests plus Python, runtime derivation, preservation and quality checks",
+    "handoff": "passed, five cases; current browser history remains unknown",
+    "content": "content-checks.json",
+    "gitDiffCheck": "passed",
+    "historicalSourcesAndRuntime": "unchanged"
+  },
+  "upstreamCheck": {
+    "status": "unknown",
+    "reason": "Latest upstream release metadata is incomplete. No upstream code was imported and the adopted version is unchanged."
+  },
+  "testLogSha256": "adc1354ef27fc2ced4b7586aed6649123baf438a74b00a30bf90ef9cf515325f",
+  "limits": [
+    "No claim of review of all historical application documents.",
+    "No PDF generation or visual review in this source refinement.",
+    "No owner browser/D1 record reconciliation, recruiter contact, application submission or schedule.",
+    "Original instruction/profile/source hashes and actual sent files are preserved."
+  ]
+}

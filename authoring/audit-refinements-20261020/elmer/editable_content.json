@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "revision": "2026-10-20",
+  "status": "editable reference revision; not submitted",
+  "uid": "5a15c08bac83e7872bf4",
+  "requisition": "Editorial Assistant; Copyeditor",
+  "employer": "Elmer Press",
+  "title": "Editorial Assistant / Copyeditor",
+  "instructions": "PROJECT_INSTRUCTIONS_V15.md",
+  "source": {
+    "path": "authoring/email-applications-20261018/elmer/content.json",
+    "sha256": "1ddefb5ea23f2d357240d02e5f9540518d92d17efe5e640740096ccc385e53bf"
+  },
+  "candidateProfile": "authoring/candidate-profile/versions/2026-10-19.1.json",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "4374321860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "resume": {
+    "subtitle": "Scientific Content Review & Editorial Research",
+    "summary": "Reviewed scientific AI outputs for citation errors and unsupported claims, then documented corrections for project leads. Publishes source-led research through Sahel Futures, an independent WordPress project with AI assistance and editorial review. MSc research included stakeholder interviews and policy-document analysis.",
+    "sections": [
+      {
+        "heading": "Relevant Experience",
+        "entries": [
+          {
+            "org": "Outlier.AI",
+            "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+            "date": "November 2024 - September 2026",
+            "bullets": [
+              "Evaluated scientific and policy AI outputs against source evidence and project criteria; checked factual accuracy, data consistency and citation support.",
+              "Documented errors and explained corrections to project leads across concurrent assignments with different specifications and deadlines."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Independent Work",
+        "entries": [
+          {
+            "org": "Sahel Futures",
+            "role": "Founder and Editor | Independent research project | sahelfutures.org",
+            "date": "2026 - present",
+            "bullets": [
+              "Publish source-led research on resource politics and governance in West Africa through an independent WordPress project, with AI assistance and editorial review."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Selected Research",
+        "entries": [
+          {
+            "org": "Blue Belt governance in St Helena",
+            "role": "MSc dissertation | King's College London",
+            "date": "2024",
+            "bullets": [
+              "Investigated marine conservation governance through stakeholder interviews and comparison with policy documents.",
+              "Generated initial codes in NVivo and wrote a 9,850-word MSc dissertation."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Additional Experience",
+        "entries": [
+          {
+            "org": "DataAnnotation",
+            "role": "Freelance AI response evaluation and text revision",
+            "date": "March 2026 - present",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "org": "King's College London",
+        "date": "Awarded January 2025",
+        "degree": "MSc Climate Change: Environment, Science & Policy",
+        "grade": "Merit"
+      },
+      {
+        "org": "University of Greenwich",
+        "date": "2023",
+        "degree": "BA (Hons) Marketing Management",
+        "grade": "2:1",
+        "detail": "Study abroad at Hochschule München."
+      }
+    ],
+    "skills": [
+      [
+        "Editorial",
+        "Source verification, citation checking, factual review and text revision."
+      ],
+      [
+        "Research",
+        "Academic stakeholder interviews, NVivo coding and policy-document analysis."
+      ],
+      [
+        "Tools",
+        "WordPress; Excel PivotTables and VLOOKUP; PowerPoint; basic Outlook."
+      ]
+    ]
+  },
+  "letter": {
+    "greeting": "Hi Elmer Press team,",
+    "paragraphs": [
+      "I'm applying for your Editorial Assistant opening and would also like to be considered for Copyeditor. At Outlier, I checked scientific and policy AI outputs against their sources, identified citation errors and unsupported claims, and explained corrections to project leads.",
+      "That work required me to follow different project specifications across concurrent assignments. I also publish research on resource politics and governance in West Africa through Sahel Futures, my independent WordPress project, with AI assistance and editorial review. My MSc dissertation involved stakeholder interviews and comparison with policy documents.",
+      "I would bring those source checks and text-review practices to manuscript screening, proofreading and editorial support. My current freelance work at DataAnnotation also involves evaluating AI responses and revising text."
+    ],
+    "closing": "Thanks for your time.",
+    "signature": "Daniel Spurr"
+  },
+  "privateReview": {
+    "limits": "One historical email covered two roles. No medical publishing, journal peer-review employment or verified publication credit implied. No new current article counts or sample-quality claims.",
+    "originalPrivateNotes": "One email application for two advertised roles at same employer; do not count two confirmed submissions. Preferred life sciences degree is not mandatory. No scholarly publishing systems or medical employment claimed. Employer Markham address verified. Salary/employee hours unresolved; application email explicitly asks full-time employee terms and annual base above CAD50000. No offer acceptance. Gmail no prior Elmer correspondence found.",
+    "availabilityRechecked": false,
+    "pdfReview": "No PDFs generated in this source-refinement task."
+  }
+}

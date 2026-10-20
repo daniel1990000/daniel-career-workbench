@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "reviewedOn": "2026-10-20",
+  "reviewer": "independent agent /root/review_career_edits",
+  "author": "parent agent /root",
+  "scope": "Independent source-only factual review of official v15 working instructions, four editable reference application pairs, and related operating and reconciliation documentation.",
+  "result": "No blocking factual findings for source-only GitHub refinement.",
+  "findings": [
+    {
+      "id": "official-authority",
+      "status": "resolved",
+      "detail": "Root AGENTS, CURRENT, README and preparation README now select official root PROJECT_INSTRUCTIONS_V15.md while preserving the historical v15 evidence file."
+    },
+    {
+      "id": "kci-historical-status",
+      "status": "resolved",
+      "detail": "KCI original private notes are explicitly historical pre-send notes, with later sent-record references and no resend instruction."
+    },
+    {
+      "id": "manifest-readme-description",
+      "status": "resolved",
+      "detail": "Manifest now includes each exact requisition from the corresponding editable_content.json, matching the README description."
+    }
+  ],
+  "checks": [
+    "Compared revised claims with retained original application JSON, original v15 evidence bank, and current candidate profile.",
+    "Paid, academic and independent work remain distinct; employment dates are preserved; no invented metrics, qualifications or excluded service employment found.",
+    "Carbonzero technical experience and EnvironFocus consulting gaps remain explicit.",
+    "Operating targets are a four-week experiment, with distinct application events and mature cohort denominators; no unsupported conversion-rate claim.",
+    "Reconciliation notes retain unknown completion states and separate historical message observations from current owner records."
+  ],
+  "limits": [
+    "No PDFs generated, rendered or visually reviewed. This receipt does not approve an application-ready PDF packet.",
+    "No current job availability, full advert/form requirements, or permission to resend reviewed.",
+    "No current owner D1/browser records or live mailbox accessed by this reviewer; reconciliation observations checked against supplied audit/thread context, not independently re-fetched.",
+    "No live site, submission, email, selected sent-document replacement, or authoritative ledger mutation approved.",
+    "Validation and content-check report execution is outside this independent source-review scope."
+  ],
+  "reviewedFiles": [
+    {
+      "path": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "2b6958358a1d3acbe67af9e05dadb0afc066a4545d01584e6c72979101edc9c6"
+    },
+    {
+      "path": "CURRENT.md",
+      "sha256": "4d18d0a40909c0c8e5b1d99dcc65496c939fa365e7bb058d82a70e052b898be0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d686134645c0ea3bbadbb79d1883a92acf69541cc2b4438a1f310186ffbc10f7"
+    },
+    {
+      "path": "authoring/workbench/README-preparation.md",
+      "sha256": "b13f80b4be7a63fa96a68c088c04fcf2315cd38314919bda0dd6bce58824ae92"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/README.md",
+      "sha256": "4933710d2b0e8b9899799c902a1538a0a010e965aef3303c1ddf2dd0a1adf1ab"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/operating-checklist.md",
+      "sha256": "9146f0059fe74188127b9a01b18c438edf67c29a0a1e13af5a921c01e8e16e71"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/reconciliation-notes.json",
+      "sha256": "3617b0a952d213e254508c300780fcb09572795e6665273518d97e1b6b476075"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/manifest.json",
+      "sha256": "83703c7d041215a04c51281f71833ecb2a3598bd94b7d5cdaef61bc9509afbd7"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/kci/cover_letter.md",
+      "sha256": "db01f8ac1caeca5b40d0d927e9f4991d21c190b28b1b3401ec26a309cccd8cd7"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/kci/editable_content.json",
+      "sha256": "406efaa9d6b43c951b330f5ec571a4309cf3cc7a4ba71cc628b0365a1a82f67e"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/kci/resume.md",
+      "sha256": "1919ae5e1957678f5198931baf25ce7a27bc7c7dc7af3b3a6590a0046d342ed8"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/elmer/cover_letter.md",
+      "sha256": "aa4178c142959a4eca3a07420beea9eb8655b25af33fb41c232a0c22c478e0de"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/elmer/editable_content.json",
+      "sha256": "091a4c0861035b40991db4cc38a4fbbff996fd3b176ee99b2c62ca95ad525c46"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/elmer/resume.md",
+      "sha256": "a4eebbf22787e5a5ded8e226f856ec5e81c168bc3972ad5a8e2b1012564e6367"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/carbonzero/cover_letter.md",
+      "sha256": "542b51cccf857cac9137a5e4a4b19b441f6b789d5e7a9b8473ff444916e516d9"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/carbonzero/editable_content.json",
+      "sha256": "c105e7d83c48fe27913173663d4c13389c21530546dd1724ad669f26150474d8"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/carbonzero/resume.md",
+      "sha256": "82e848271504eaa58a31deed6ee219b484a9b71a96e704013e2fad1fc39a8a16"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/environfocus/cover_letter.md",
+      "sha256": "ac6503fb71180fca2c0cb7fd5043eb86c9f3de32d67e9d2c7430c2afde65c961"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/environfocus/editable_content.json",
+      "sha256": "190d83287f1c35330eb2d8a51e2344f8ccfc19582ae9f914f018840546f03ae2"
+    },
+    {
+      "path": "authoring/audit-refinements-20261020/environfocus/resume.md",
+      "sha256": "767464b4819f9545c3afc87f7108c7a1ad6a5773ffaeb7b2796616e0f5a17824"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "path": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "path": "authoring/candidate-profile/index.json",
+      "sha256": "bbf705b62a61d145707a9df12a5d026a3c8b1d08584873c9ac42128ce260d15d"
+    },
+    {
+      "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "path": "authoring/search_october18/all-review/content.json",
+      "sha256": "97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c"
+    },
+    {
+      "path": "authoring/email-applications-20261018/elmer/content.json",
+      "sha256": "1ddefb5ea23f2d357240d02e5f9540518d92d17efe5e640740096ccc385e53bf"
+    },
+    {
+      "path": "authoring/email-applications-20261018/carbonzero/content.json",
+      "sha256": "bf25eebd1c020c034eed9a40755d211166760eae74dd8310aa63e8b12883f298"
+    },
+    {
+      "path": "authoring/email-applications-20261018/environfocus/content.json",
+      "sha256": "ccb366880670d94c7898b4f8efa3fe8dcb34819cdfd3b93d83c4f086b1f74ab0"
+    }
+  ]
+}

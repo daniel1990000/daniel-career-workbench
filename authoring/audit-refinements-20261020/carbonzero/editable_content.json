@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "revision": "2026-10-20",
+  "status": "editable reference revision; not submitted",
+  "uid": "173be9a1ea2496f2c70f",
+  "requisition": "GoodWork 76815",
+  "employer": "Carbonzero",
+  "title": "Greenhouse Gas (GHG) Analyst",
+  "instructions": "PROJECT_INSTRUCTIONS_V15.md",
+  "source": {
+    "path": "authoring/email-applications-20261018/carbonzero/content.json",
+    "sha256": "bf25eebd1c020c034eed9a40755d211166760eae74dd8310aa63e8b12883f298"
+  },
+  "candidateProfile": "authoring/candidate-profile/versions/2026-10-19.1.json",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "4374321860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "resume": {
+    "subtitle": "Climate Research & Scientific Data Review",
+    "summary": "Climate change MSc graduate who analysed survey data in SPSS and investigated Blue Belt governance through stakeholder interviews. Paid scientific AI review work included checks of data consistency and citation support. Uses Excel PivotTables and VLOOKUP.",
+    "sections": [
+      {
+        "heading": "Selected Research",
+        "entries": [
+          {
+            "org": "Survey analysis",
+            "role": "Academic MSc coursework | King's College London",
+            "date": "2024",
+            "bullets": [
+              "Analysed climate-attitudes survey data in SPSS using cross-tabulations and chi-square tests; produced charts and assessed sampling and interpretation limits."
+            ]
+          },
+          {
+            "org": "Blue Belt governance in St Helena",
+            "role": "MSc dissertation | King's College London",
+            "date": "2024",
+            "bullets": [
+              "Investigated marine conservation governance through stakeholder interviews and comparison with policy documents.",
+              "Generated initial codes in NVivo and wrote a 9,850-word MSc dissertation."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Relevant Experience",
+        "entries": [
+          {
+            "org": "Outlier.AI",
+            "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+            "date": "November 2024 - September 2026",
+            "bullets": [
+              "Evaluated scientific and policy AI outputs against source evidence and project criteria; checked factual accuracy, data consistency and citation support.",
+              "Documented errors and explained corrections to project leads across concurrent assignments with different specifications and deadlines."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Additional Experience",
+        "entries": [
+          {
+            "org": "DataAnnotation",
+            "role": "Freelance AI response evaluation and text revision",
+            "date": "March 2026 - present",
+            "bullets": []
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "org": "King's College London",
+        "date": "Awarded January 2025",
+        "degree": "MSc Climate Change: Environment, Science & Policy",
+        "grade": "Merit"
+      },
+      {
+        "org": "University of Greenwich",
+        "date": "2023",
+        "degree": "BA (Hons) Marketing Management",
+        "grade": "2:1",
+        "detail": "Study abroad at Hochschule München."
+      }
+    ],
+    "skills": [
+      [
+        "Analysis",
+        "Excel PivotTables and VLOOKUP; academic SPSS cross-tabulations and chi-square tests."
+      ],
+      [
+        "Research",
+        "Source verification, data consistency checks, stakeholder interviews and NVivo coding."
+      ],
+      [
+        "Communication",
+        "Scientific review notes, policy-document analysis and client briefs; PowerPoint."
+      ]
+    ]
+  },
+  "letter": {
+    "greeting": "Hi Carbonzero team,",
+    "paragraphs": [
+      "I'm applying for the GHG Analyst role at Carbonzero. My MSc work included analysing climate-attitudes survey data in SPSS: I used cross-tabulations and chi-square tests, produced charts and assessed the limits of the survey design.",
+      "At Outlier, I checked scientific and policy AI outputs for data consistency and citation support, then documented errors and explained corrections to project leads. I also conducted stakeholder interviews and policy-document analysis for my dissertation on Blue Belt governance in St Helena.",
+      "I can contribute research, source checking and clear review notes, with Excel skills including PivotTables and VLOOKUP. I have not yet applied GHG Protocol, SBTi or CDP in practice; this application is for consideration where training in those workflows is available."
+    ],
+    "closing": "Thanks for your time.",
+    "signature": "Daniel Spurr"
+  },
+  "privateReview": {
+    "limits": "Keep as a selective stretch. Technical carbon-accounting requirements remain unmet by the retained evidence. This wording does not assert that the employer offers training or waive its requirements.",
+    "originalPrivateNotes": "Truthful stretch application expressly authorized by user broad email request. Does not establish required GHG Protocol/SBTi/CDP familiarity or advanced Excel proficiency; no such claims made. Years experience is waivable in ad but technical requirements remain requirements. No questions in email; simple application per latest user correction.",
+    "availabilityRechecked": false,
+    "pdfReview": "No PDFs generated in this source-refinement task."
+  }
+}

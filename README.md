@@ -8,6 +8,14 @@ instructions are retained in Git; they do not supersede the current handover.
 Live Site: https://daniel-career-search-september-2026.ds69999.chatgpt.site
 Private source: https://github.com/daniel1990000/daniel-career-workbench
 
+## Official authoring instructions
+
+Read [Project Instructions v15](PROJECT_INSTRUCTIONS_V15.md) for current writing
+and application-workflow rules. The full October 20 revision preserves the
+experience bank and adds the audit improvements. See [editable revisions and
+refinement checklist](authoring/audit-refinements-20261020/README.md). The older
+October 13 instruction file stays unchanged for original evidence hashes.
+
 ## Daily use
 
 - `/` opens To apply: saved jobs and reviewed leads, highest ranked first.

@@ -1,3 +1,5 @@
+Current authoring reference: [official working v15](../../PROJECT_INSTRUCTIONS_V15.md). Read it before new preparation. The October 13 v15 path remains an original evidence source; preserve its hashes. The October 20 editable reference revisions and operating checklist are in [audit refinements](../audit-refinements-20261020/README.md).
+
 # Preparation workflow
 
 Today and Prepare now load the compact daily index. Historical-role selection

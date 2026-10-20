@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-10-20",
+  "purpose": "Dated observations from the prior chat audit for reconciliation with existing private application records. Not an application-history import.",
+  "coverage": "Partial Gmail searches and selected thread reads. At least 50 role submissions was a preliminary lower-bound assessment, not a complete ledger or count of fully completed applications.",
+  "currentOwnerRecordsRead": false,
+  "actions": [
+    {
+      "employer": "Veeva",
+      "role": "Associate Product Manager - Network MDM",
+      "messageId": "1a137fda7409b30f",
+      "observedRequestDate": "2026-10-14",
+      "observation": "Requested a Rembrandt assessment within three business days.",
+      "currentCompletion": "unknown",
+      "nextAction": "Check current completion evidence and portal status before treating as outstanding or contacting the employer. Do not infer a precise deadline timezone."
+    },
+    {
+      "employer": "Definity",
+      "messageId": "1a0bc25393d4acb5",
+      "observedRequestDate": "2026-09-20",
+      "observation": "Reminder said application could not progress until assessment completion.",
+      "currentCompletion": "unknown",
+      "nextAction": "Reconcile any later completion or withdrawal; do not record non-completion from the old reminder alone."
+    },
+    {
+      "employer": "Vosyn",
+      "role": "ESG & CSR Content Writer - Masters-Level Internship",
+      "messageId": "1a0d7302c4b1972f",
+      "observedRequestDate": "2026-09-25",
+      "observation": "Reminder said first written questionnaire had not been received.",
+      "currentCompletion": "unknown",
+      "nextAction": "Reconcile later activity and current employee/pay fit before spending more time. Do not automatically reactivate an internship."
+    },
+    {
+      "employer": "Mentimeter",
+      "messageId": "1a0add1e6d682ff2",
+      "observedRequestDate": "2026-09-17",
+      "observation": "Assessment completion reminder.",
+      "currentCompletion": "unknown",
+      "nextAction": "Reconcile as historical activity. Current no-SDR/cold-calling preference remains in force."
+    },
+    {
+      "employer": "McLean & Company",
+      "role": "Business Development Representative",
+      "messageIds": ["1a0a16cb72f1cbf2", "1a0c443468336720", "1a0cb513491c1f30"],
+      "observation": "Screen invitation and scheduling difficulty were followed by a September 22 Teams invitation.",
+      "currentOutcome": "unknown",
+      "nextAction": "Preserve positive scheduling progression. Attendance and final outcome need evidence; do not call this a missed interview or restart SDR applications."
+    },
+    {
+      "employer": "Range",
+      "role": "Social Impact Coordinator",
+      "messageIds": ["1a0fa57a26baedfd", "1a135fe696193bcd"],
+      "observation": "Interview invitation followed by October 13 rejection referring to the interview process.",
+      "nextAction": "Reconcile interview and rejection dates with the existing vacancy; preserve stage history after rejection."
+    },
+    {
+      "employer": "Carbonzero",
+      "role": "GHG Analyst",
+      "messageId": "1a14d89a2e3dd305",
+      "observation": "October 18 automated reply acknowledged receipt of the submission.",
+      "nextAction": "Use a source-backed amendment if the existing private record still says acknowledgement unknown. Acknowledgement does not establish screening or current vacancy availability. Do not resend."
+    },
+    {
+      "employers": ["Watson Advisors", "Wildlife Conservation Society Canada", "MD Analytics"],
+      "observation": "Repeated receipts for the same named roles appeared in the email search.",
+      "nextAction": "Compare exact requisitions and existing aliases before counting unique opportunities. Retain distinct submission events without assuming distinct vacancies."
+    }
+  ]
+}

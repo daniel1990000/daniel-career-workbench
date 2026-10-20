@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "scope": "Four October application pairs inspected in the audit; editable reference revisions only. Historical submitted files are unchanged.",
+  "pairs": [
+    {
+      "slug": "kci",
+      "uid": "7ccc437b8e5c291eab50",
+      "employer": "Ketchum Canada Inc. - KCI Philanthropy",
+      "source": {
+        "path": "authoring/search_october18/all-review/content.json",
+        "sha256": "97d7ff9a74a13b888574112f32cc9d172882a59cc458e6682c943f3ea32e623c"
+      },
+      "status": "editable reference revision; not submitted",
+      "files": [
+        "authoring/audit-refinements-20261020/kci/cover_letter.md",
+        "authoring/audit-refinements-20261020/kci/editable_content.json",
+        "authoring/audit-refinements-20261020/kci/resume.md"
+      ],
+      "requisition": "project-coordinator-search-talent-340953"
+    },
+    {
+      "slug": "elmer",
+      "uid": "5a15c08bac83e7872bf4",
+      "employer": "Elmer Press",
+      "source": {
+        "path": "authoring/email-applications-20261018/elmer/content.json",
+        "sha256": "1ddefb5ea23f2d357240d02e5f9540518d92d17efe5e640740096ccc385e53bf"
+      },
+      "status": "editable reference revision; not submitted",
+      "files": [
+        "authoring/audit-refinements-20261020/elmer/cover_letter.md",
+        "authoring/audit-refinements-20261020/elmer/editable_content.json",
+        "authoring/audit-refinements-20261020/elmer/resume.md"
+      ],
+      "requisition": "Editorial Assistant; Copyeditor"
+    },
+    {
+      "slug": "carbonzero",
+      "uid": "173be9a1ea2496f2c70f",
+      "employer": "Carbonzero",
+      "source": {
+        "path": "authoring/email-applications-20261018/carbonzero/content.json",
+        "sha256": "bf25eebd1c020c034eed9a40755d211166760eae74dd8310aa63e8b12883f298"
+      },
+      "status": "editable reference revision; not submitted",
+      "files": [
+        "authoring/audit-refinements-20261020/carbonzero/cover_letter.md",
+        "authoring/audit-refinements-20261020/carbonzero/editable_content.json",
+        "authoring/audit-refinements-20261020/carbonzero/resume.md"
+      ],
+      "requisition": "GoodWork 76815"
+    },
+    {
+      "slug": "environfocus",
+      "uid": "59062c030d62f0080dc5",
+      "employer": "EnvironFocus Incorporated",
+      "source": {
+        "path": "authoring/email-applications-20261018/environfocus/content.json",
+        "sha256": "ccb366880670d94c7898b4f8efa3fe8dcb34819cdfd3b93d83c4f086b1f74ab0"
+      },
+      "status": "editable reference revision; not submitted",
+      "files": [
+        "authoring/audit-refinements-20261020/environfocus/cover_letter.md",
+        "authoring/audit-refinements-20261020/environfocus/editable_content.json",
+        "authoring/audit-refinements-20261020/environfocus/resume.md"
+      ],
+      "requisition": "76653"
+    }
+  ]
+}
