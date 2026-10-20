@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "publishedVersion": 57,
+  "deployedSourceCommit": "a70db534a0448e0014c3b199204796937c854d3c",
+  "deployment": {
+    "id": "appgdep_6ad7d896c5e881919cf58ab5444df319",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_3dc1fe57504c81919845df785b2d8e7c",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-20T21:09:54.325962+00:00"
+  },
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "checks": "RELEASE-CHECK.json",
+  "readback": "OWNER-READBACK.json",
+  "scope": "Visible scores only; no applications or new source scan."
+}

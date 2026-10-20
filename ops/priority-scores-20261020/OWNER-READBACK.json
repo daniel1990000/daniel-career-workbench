@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-10-20T21:10:07.273460+00:00",
+  "version": 57,
+  "allHostedBytesMatch": true,
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "85319633d4981f78f406c361ccab554ba6a3cb08949ca5f81a9ee92611024c57",
+      "matchesSource": true
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "sha256": "e3c305a963f1837096f8526c04c12677117c73bbe52407398e55e3dcfaabae1e",
+      "matchesSource": true
+    },
+    {
+      "path": "to-apply-core.js",
+      "status": 200,
+      "sha256": "f05e7598f400694b03bd8d8f9e812f286065780c9cc745cd89f53de330475af1",
+      "matchesSource": true
+    },
+    {
+      "path": "priority-score-core.js",
+      "status": 200,
+      "sha256": "10269b4d800e36846785883a1542b49010ef09fbed73b2ef67fa373c2daf3085",
+      "matchesSource": true
+    },
+    {
+      "path": "priority-scores-data.js",
+      "status": 200,
+      "sha256": "00f6f975277028f7abc942193b566660a9ef740e2b3f582f41f38e4ce93b07ab",
+      "matchesSource": true
+    },
+    {
+      "path": "search-october20.html",
+      "status": 200,
+      "sha256": "c0bba20350d146aec07b67189875e7a632002d4ace824b5b17428ba8500a5b21",
+      "matchesSource": true
+    },
+    {
+      "path": "search-october20.csv",
+      "status": 200,
+      "sha256": "9ee31e067ee234450eaa2ae483c6ad0969a20d8367422a11916c41bdc3ce392e",
+      "matchesSource": true
+    }
+  ],
+  "ownerOnly": true,
+  "unauthenticatedStatus": 401,
+  "ownerBrowserRecords": "Not inspected or changed by this publication."
+}
