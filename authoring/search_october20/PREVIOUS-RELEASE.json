@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-10-19T07:33:48.472797+00:00",
+  "state": "published_owner_private_github_mirrored",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "publishedVersion": 55,
+  "deployedSourceCommit": "07c11b871ce097e635b8f49f1cc47fd482d2c5a9",
+  "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "validation": {
+    "receipt": "ops/stages-3-4-20261019/VALIDATION.json",
+    "nodeTests": 96,
+    "runtimeSecurityTests": 17,
+    "browserJourneys": 3,
+    "workerStorageJourneys": 5,
+    "githubActions": "https://github.com/daniel1990000/daniel-career-workbench/actions/runs/39216616009",
+    "githubActionsConclusion": "success",
+    "hostedReadbackFiles": 17,
+    "allHostedBytesMatch": true,
+    "hostedSchemaReady": true,
+    "serviceCallerWithoutOwnerIdentity": 401
+  },
+  "packageReceipt": "ops/stages-3-4-20261019/PACKAGE.json",
+  "previousRelease": {
+    "publishedVersion": 54,
+    "receipt": "ops/stages-3-4-20261019/V54-DEPLOYMENT.json"
+  },
+  "candidateProfileVersion": "2026-10-19.1",
+  "releaseReceipt": "ops/stages-3-4-20261019/RELEASE.json",
+  "documentObjects": 2332,
+  "personalRecordMigration": "Automatic first-owner-visit migration with a retained device backup; owner browser not inspected."
+}

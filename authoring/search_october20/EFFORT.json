@@ -5,5 +5,13 @@
   "limits": "Recovery and initial research preceded this ledger. Complete session elapsed, provider usage and cost are unknown. No speed improvement claimed.",
   "corrections": [
     "First review integration wrote absolute evidence paths. Promotion failed before any promotion. Removed only this task\u2019s unpublished ledger additions, normalized paths and rebuilt."
-  ]
+  ],
+  "releaseCompletion": {
+    "finishedAt": "2026-10-20T10:13:48.372792+00:00",
+    "initialGate": "Failed packaging because generated runtime manifests were not in the source commit; original receipt retained.",
+    "correction": "Committed refreshed manifests, reran all mandatory release checks successfully.",
+    "publication": "Version 56, five hosted file hashes match; unauthenticated access 401.",
+    "credentialRetry": "Expired native Git credential refreshed; push then succeeded.",
+    "overallModelTokensAndCost": "Unknown; no measured speed-saving claim."
+  }
 }

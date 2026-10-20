@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-10-20T10:13:24.652892+00:00",
+  "files": [
+    {
+      "path": "search-october20.html",
+      "status": 200,
+      "sha256": "ab39d6656c2e7fb496c77a01b1b8069b4a2145caf59e95808687548f9413048e",
+      "matches": true
+    },
+    {
+      "path": "search-october20.csv",
+      "status": 200,
+      "sha256": "07b6701b275c285f98dc5de7e9ab433e5d995d9a6ee303ecd8d6f17a3854cdd2",
+      "matches": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "9f3cf29086ab68dddb70d6cd7508b11c54f381834e7bc5ff8a90c8a73e3a6170",
+      "matches": true
+    },
+    {
+      "path": "career-ops.html",
+      "status": 200,
+      "sha256": "254ea59fd267ffc7cfb9312ccdedd35977079784ff859840e88649d3b99abd6c",
+      "matches": true
+    },
+    {
+      "path": "career-ops-report.json",
+      "status": 200,
+      "sha256": "21fe246f16351d15ae092a1472d9eac17c608c69e62e597b02a9e25faba463de",
+      "matches": true
+    }
+  ],
+  "allHostedBytesMatch": true,
+  "unauthenticatedStatus": 401,
+  "browserApplicationRecords": "Not inspected; source publication preserves existing owner records."
+}
