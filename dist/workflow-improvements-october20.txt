@@ -825,3 +825,16 @@ job suitability; unknown salaries/forms remain holds. No whole-task speed/cost
 improvement or20new suitable vacancies claimed. No unattended monitoring.
 Evidence: authoring/search_october20/. OEB returned5senior/specialist titles in
 2requests; these are title triage only and excluded from the suitable batch.
+
+IMP-035 | 2026-10-20 | High | Visible priority scores
+Observed: Daniel could not see scores out of 100. The default To apply list
+showed ordinal positions; the October20 report showed decisions without scores.
+Change: show a score on every job row, with a labelled basis and expandable
+breakdown. Bind twenty individual scores to their original advert review; retain
+older dated scores. Other rows use an explicit coarse triage estimate from their
+saved decision, review depth and recorded reason/gap. Do not present estimates
+as fresh individual reviews or hiring probabilities. Keep eligibility separate.
+Completion: 1,033 queue rows and20 report jobs show scores at1440px and390px;
+score CSV exports, no overflow or script errors. Exact source identity, totals,
+source hash binding and nonmutation of holds/outcomes verified. Mandatory release
+gate and owner-private publication receipts belong in ops/priority-scores-20261020/.

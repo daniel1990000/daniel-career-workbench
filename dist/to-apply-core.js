@@ -18,7 +18,7 @@ function reconcileEmails(jobs,records,tracker){
  }
  return next;
 }
-function compare(a,b){return (groups[a.browseDecision]??2)-(groups[b.browseDecision]??2)||(a.browsePriority??9999)-(b.browsePriority??9999)||(a.hunt_lead?1:0)-(b.hunt_lead?1:0)||a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title);}
+function compare(a,b){return (groups[a.browseDecision]??2)-(groups[b.browseDecision]??2)||((b.browseScore?.total??-1)-(a.browseScore?.total??-1))||(a.browsePriority??9999)-(b.browsePriority??9999)||(a.hunt_lead?1:0)-(b.hunt_lead?1:0)||a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title);}
 function queue(jobs,hunt,scope,matches,handled,activity){
  const selected=new Set([...(scope.active_uids||[]),...(scope.hold_uids||[]),...Object.keys(matches.rankings||{})]),byUID=new Map(jobs.map(j=>[j.uid,j])),rows=new Map();
  function tracked(j,lead){const rank=matches.rankings?.[j.uid]||j.priority_review;return {...j,hunt_review:lead?.review,browseDecision:rank?.decision||lead?.review?.decision||j.priority||'Verify first',browsePriority:rank?.fitRank||lead?.review?.priority||j.scope_rank||9999,browseReason:rank?.reason||lead?.review?.reason||j.reason||j.summary,browseGap:rank?.gap||lead?.review?.biggestGap||j.gap,browseKey:j.uid};}

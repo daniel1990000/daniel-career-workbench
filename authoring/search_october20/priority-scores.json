@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "createdAt": "2026-10-20T21:04:43.380984+00:00",
+  "source": {
+    "reference": "authoring/search_october20/review.json",
+    "sha256": "b99b939990119ff520155258d8be07559d0fe83a66182014bc69ec888fd55ce4"
+  },
+  "method": "Subjective application priority. Evidence fit 60, career-lane fit 25, practical terms/location/pay 15. Closed adverts have zero current priority. A score does not clear a requirement or hold and is not a hiring probability.",
+  "anchors": {
+    "evidence": "0\u201319: unsupported central requirements; 20\u201334: relevant transferable work with major professional/degree gates; 35\u201344: several documented examples with material gaps; 45\u201354: strong entry-route evidence with some checks; 55\u201360: central requirements directly established.",
+    "career": "20\u201325: current research/project, editorial/communications or market-research lanes; lower scores reflect less alignment.",
+    "practical": "0: known location, schedule or pay exclusion; 1\u20137: several unresolved or difficult terms; 8\u201311: some terms known with material pay/route uncertainty; 12\u201315: advertised Toronto/full-time/pay alignment with fewer practical unknowns. Other holds remain separate."
+  },
+  "records": [
+    {
+      "id": "Klick1-744000155833978",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000155833978-project-specialist-communications",
+      "uids": [
+        "575bebd43b7781b6462e"
+      ],
+      "decision": "Consider",
+      "total": 84,
+      "components": {
+        "Evidence fit / 60": 46,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 14
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:09.703602+00:00",
+      "reason": "Freelance website briefs, revisions and delivery provide project examples; Sahel Futures supplies writing evidence.",
+      "gap": "Must substantiate professional coordination across simultaneous deliverables. Existing prepared record and human-verification hold require reconciliation; do not treat it as new.",
+      "override": null
+    },
+    {
+      "id": "mdanalytics87-detail",
+      "url": "https://mdanalytics.bamboohr.com/careers/87",
+      "uids": [],
+      "decision": "Verify first",
+      "total": 79,
+      "components": {
+        "Evidence fit / 60": 48,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 8
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T10:00:23.851026+00:00",
+      "reason": "Marketing degree, SPSS coursework, interviews and source-quality review match an explicit entry-level route.",
+      "gap": "Salary is undisclosed; strong Word proficiency needs evidence. Already found in the October18 review, so not a new vacancy.",
+      "override": null
+    },
+    {
+      "id": "advanis",
+      "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting.pdf",
+      "uids": [
+        "ee076f51a52ca6740c2a"
+      ],
+      "decision": "Verify first",
+      "total": 70,
+      "components": {
+        "Evidence fit / 60": 40,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 7
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:58:38.026398+00:00",
+      "reason": "Marketing BA and SPSS survey coursework match the accepted academic-analysis route.",
+      "gap": "Current careers-linked PDF requires stronger visualization skills and conflicts with the indexed PDF on salary and working arrangement. Confirm Ontario home working, hours and required software depth.",
+      "override": null
+    },
+    {
+      "id": "Klick1-744000149408370",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator",
+      "uids": [
+        "f70c2038fdb13138a91a"
+      ],
+      "decision": "Verify first",
+      "total": 70,
+      "components": {
+        "Evidence fit / 60": 43,
+        "Career fit / 25": 19,
+        "Practical fit / 15": 8
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:59:40.836007+00:00",
+      "reason": "Marketing coursework, client PPC/CPA work and confirmed Excel provide relevant evidence for an entry route.",
+      "gap": "Financial tracking and shared-deliverable examples need substantiation; C$46,500\u201360,000 does not guarantee salary above the minimum. Check existing history.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000145586588",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000145586588-marketing-communications-associate",
+      "uids": [
+        "8ca1858c502233791db1"
+      ],
+      "decision": "Verify first",
+      "total": 67,
+      "components": {
+        "Evidence fit / 60": 36,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 8
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.652887+00:00",
+      "reason": "Marketing BA, client website work and scientific-content review support the duties.",
+      "gap": "One to two years of marketing communications needs dated evidence; C$45,000\u201365,000 range does not guarantee the minimum. Prior record exists. Employer is Traferox Technologies, despite UHN hosting the advert.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000155833486",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000155833486-clinical-research-assistant-i",
+      "uids": [
+        "8ecad8c91db26b95c095"
+      ],
+      "decision": "Verify first",
+      "total": 65,
+      "components": {
+        "Evidence fit / 60": 35,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 6
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:09.875380+00:00",
+      "reason": "The advert accepts a relevant degree or equivalent route, with clinical experience preferred. Dissertation interviews and survey work support closer review.",
+      "gap": "Related-experience duration and relevant-degree interpretation need checking; patient/specimen duties require printed permit-condition review. Shifts extend to midnight, temporary role has no benefits.",
+      "override": null
+    },
+    {
+      "id": "WildBrain-3743990014546296",
+      "url": "https://jobs.smartrecruiters.com/WildBrain/3743990014546296-digital-asset-coordinator",
+      "uids": [
+        "d1397f630959ac4d5296"
+      ],
+      "decision": "Verify first",
+      "total": 65,
+      "components": {
+        "Evidence fit / 60": 37,
+        "Career fit / 25": 22,
+        "Practical fit / 15": 6
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:59:40.833352+00:00",
+      "reason": "WordPress publishing and content quality checks overlap with metadata and content operations.",
+      "gap": "Digital-asset operations experience needs specific examples; C$45,000\u201352,000 leaves only a narrow range above the minimum. Existing prior records require reconciliation.",
+      "override": null
+    },
+    {
+      "id": "AECOM2-744000148319219",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000148319219-project-coordinator",
+      "uids": [],
+      "decision": "Verify first",
+      "total": 58,
+      "components": {
+        "Evidence fit / 60": 31,
+        "Career fit / 25": 22,
+        "Practical fit / 15": 5
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:11.207471+00:00",
+      "reason": "Employer permits equivalent education/experience and treats academic project coordination as a preferred route.",
+      "gap": "Engineering/architecture/project-management degree equivalency is uncertain; pay unadvertised; expected start January or May 2027. Pickering commute needs assessment.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000154462139",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154462139-research-analyst-i",
+      "uids": [],
+      "decision": "Verify first",
+      "total": 63,
+      "components": {
+        "Evidence fit / 60": 30,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 9
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.398353+00:00",
+      "reason": "Research synthesis, interviews, analysis and web dissemination match academic and independent-project examples.",
+      "gap": "Health-related qualification, one year of related experience and reference-management proficiency need evidence. Academic research does not automatically meet the health-research gate.",
+      "override": null
+    },
+    {
+      "id": "Klick1-744000155995530",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000155995530-medical-editor",
+      "uids": [],
+      "decision": "Verify first",
+      "total": 64,
+      "components": {
+        "Evidence fit / 60": 28,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 12
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:09.300998+00:00",
+      "reason": "Outlier scientific source checking and editorial revision overlap with the central review duties.",
+      "gap": "Employer requires a life-sciences degree plus scientific editing experience; climate/earth-science degree equivalency is unconfirmed. No medical regulatory review experience claimed.",
+      "override": null
+    },
+    {
+      "id": "datasciences",
+      "url": "https://datasciences.ca/jobs/research-analyst/",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 41,
+      "components": {
+        "Evidence fit / 60": 18,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 0
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:08.852358+00:00",
+      "reason": "Survey analysis and reporting overlap with academic evidence.",
+      "gap": "Montreal location and mandatory intermediate R experience of two or more years are unsupported.",
+      "override": null
+    },
+    {
+      "id": "ltri2193",
+      "url": "https://contact2.mshri.on.ca/hr/DEFAULT.ASP?job=2193&page=jobDetail",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 56,
+      "components": {
+        "Evidence fit / 60": 22,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 10
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:08.860852+00:00",
+      "reason": "Interviews, qualitative analysis and literature synthesis overlap with the dissertation.",
+      "gap": "Health-related degree and two years of research coordination are required; current evidence does not establish either route.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000155795589",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000155795589-research-analyst",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 58,
+      "components": {
+        "Evidence fit / 60": 24,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 10
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:09.938639+00:00",
+      "reason": "Interviewing and survey data collection overlap with academic methods.",
+      "gap": "At least one year of community-based research or service delivery and a health-related qualification are not established.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000154485139",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154485139-clinical-research-study-assistant",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 53,
+      "components": {
+        "Evidence fit / 60": 20,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 9
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.002008+00:00",
+      "reason": "Interviewing, NVivo and research documentation overlap with the duties.",
+      "gap": "EPIC or other electronic medical record experience is listed without an asset qualifier and is unsupported; health-related degree equivalency and patient-facing permit conditions remain open.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000153816606",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000153816606-clinical-research-study-assistant",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 47,
+      "components": {
+        "Evidence fit / 60": 16,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 7
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.441005+00:00",
+      "reason": "Research documentation and participant coordination offer some overlap.",
+      "gap": "Advert calls for patient-facing clinical experience, medical terminology, IATA shipping knowledge and laboratory procedures; these are unsupported.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000151706509",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000151706509-research-analyst-i",
+      "uids": [],
+      "decision": "Optional",
+      "total": 30,
+      "components": {
+        "Evidence fit / 60": 12,
+        "Career fit / 25": 18,
+        "Practical fit / 15": 0
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.583478+00:00",
+      "reason": "Data-quality work overlaps in general terms.",
+      "gap": "Body states temporary part-time, 22.5 hours/week, despite full-time API metadata. Oracle/SQL and REDCap development are unsupported.",
+      "override": null
+    },
+    {
+      "id": "Torstar-744000144782150",
+      "url": "https://jobs.smartrecruiters.com/Torstar/744000144782150-student-journalists-editorial-trainee-temp-full-time-",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 40,
+      "components": {
+        "Evidence fit / 60": 17,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 0
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:10.963140+00:00",
+      "reason": "Independent publishing supplies a possible writing sample.",
+      "gap": "Current post-secondary enrolment is mandatory and unsupported; C$21.12/hour is below the annual target at ordinary full-time hours. Advert also mixes future-pool and existing-vacancy wording.",
+      "override": null
+    },
+    {
+      "id": "TurnerTownsend-744000155547329",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000155547329-project-coordinator-retail-workplace-projects",
+      "uids": [],
+      "decision": "Deprioritize",
+      "total": 53,
+      "components": {
+        "Evidence fit / 60": 18,
+        "Career fit / 25": 22,
+        "Practical fit / 15": 13
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:56:11.116258+00:00",
+      "reason": "Business degree and freelance client delivery relate to project administration.",
+      "gap": "Minimum three years of professional project controls/administration and expert Office/Google Suite are not established.",
+      "override": null
+    },
+    {
+      "id": "UniversityHealthNetwork-744000154688959",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154688959-junior-coordinator-mass-marketing",
+      "uids": [
+        "c9be4830ebdf85da0135"
+      ],
+      "decision": "Optional",
+      "total": 61,
+      "components": {
+        "Evidence fit / 60": 38,
+        "Career fit / 25": 23,
+        "Practical fit / 15": 0
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:59:40.831948+00:00",
+      "reason": "Marketing degree, freelance work and research support match several duties.",
+      "gap": "C$22.50/hour at 35 hours/week annualizes to C$40,950 over 52 weeks, below the required base; actual contract lasts eight months.",
+      "override": null
+    },
+    {
+      "id": "Torstar-744000151470989",
+      "url": "https://jobs.smartrecruiters.com/Torstar/744000151470989-public-relations-coordinator",
+      "uids": [
+        "b3d93b638549734778fb"
+      ],
+      "decision": "Archive",
+      "total": 0,
+      "components": {
+        "Evidence fit / 60": 35,
+        "Career fit / 25": 24,
+        "Practical fit / 15": 0
+      },
+      "label": "20 Oct review",
+      "checkedAt": "2026-10-20T09:59:40.834738+00:00",
+      "reason": "Writing and briefing tasks are relevant to the career lane.",
+      "gap": "Explicit October 2 deadline has elapsed although the public API still returns the advert.",
+      "override": "Past deadline: current application priority is zero; evidence components retained for reference."
+    }
+  ]
+}

@@ -25,7 +25,7 @@
     "review:refresh": "node authoring/career-ops/review.mjs && npm run runtime:build",
     "test:review": "node --test authoring/career-ops/review.test.mjs",
     "runtime:build": "node authoring/workbench/build-runtime.mjs && node authoring/workbench/build-browse.mjs",
-    "runtime:check": "npm run profile:check && node authoring/workbench/build-runtime.mjs --check && node authoring/workbench/write-to-apply.mjs --check && node authoring/workbench/write-application-settings.mjs --check && node authoring/workbench/build-browse.mjs --check",
+    "runtime:check": "npm run profile:check && node authoring/workbench/build-runtime.mjs --check && node authoring/workbench/write-to-apply.mjs --check && node authoring/workbench/write-application-settings.mjs --check && node authoring/workbench/build-browse.mjs --check && node authoring/search_october20/build-scores.mjs --check",
     "lead:promote": "node authoring/workbench/promote.mjs",
     "profile:build": "node authoring/workbench/candidate-profile.mjs && node authoring/workbench/write-application-settings.mjs",
     "profile:check": "node authoring/workbench/candidate-profile.mjs --check",

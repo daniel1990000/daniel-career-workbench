@@ -1,0 +1,36 @@
+Scores out of 100 — 20 October 2026
+
+Request: Daniel could not see a ranking out of100 for each job.
+
+The default To apply rows now show priority/100, score basis and rank. Details
+expose the components. The main CSV and October20 report CSV contain scores.
+Other job views show the score beside their existing dated labels; full record
+details include the breakdown.
+
+Twenty individual judgements are in authoring/search_october20/priority-scores.json,
+bound to the unchanged original review hash. Components are documented evidence
+fit/60, career fit/25 and practical fit/15. Closed adverts have zero current
+application priority. No eligibility, current owner history or final employer-form
+clearance follows from a score. No new source scan or application took place.
+
+Older rows retain original numeric scores where available; scoreless rows use
+clearly labelled coarse Triage estimates derived from existing qualitative reviews.
+This is not a fresh individual fit review of all1,033 queue rows. The methods
+are subjective, are not calibrated against each other and are not hiring odds.
+Decision groups remain primary; scores order jobs within each group and the
+existing saved review order resolves ties. No personal storage writes were added.
+
+Checks: three new meaningful regression tests cover exact requisition identity,
+canonical advert URLs, score totals, legacy/estimated distinctions, independent
+holds/outcomes and sorting. Browser readback covered all1,033 default queue rows,
+20 report jobs, CSV exports and expanded explanations at1440px/390px; no overflow
+or script errors. Mobile dashboard/report screenshots were visually inspected.
+Required release gate and publication evidence are retained separately here.
+
+An initial unit check caught BambooHR URL-key disagreement between source generator
+and browser lookup. The generator now uses the same key function as the runtime;
+MD Analytics detail URLs resolve to the intended requisition and unrelated IDs
+remain distinct. The original hash-bound vacancy review was not rewritten.
+
+Overall session time, model tokens and provider cost were not instrumented and
+remain unknown. No measured speed or hiring improvement is claimed.
