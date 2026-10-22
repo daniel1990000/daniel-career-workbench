@@ -1,30 +1,32 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-20T21:09:54.325962+00:00",
+  "publishedAt": "2026-10-22T08:06:10.756066+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 57,
-  "deployedSourceCommit": "a70db534a0448e0014c3b199204796937c854d3c",
+  "publishedVersion": 58,
+  "deployedSourceCommit": "1aae7c3493ad6708b06badd63a4068872c733bc1",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/priority-scores-20261020/RELEASE.json",
+  "releaseReceipt": "ops/search-20261022/RELEASE.json",
   "validation": {
-    "receipt": "ops/priority-scores-20261020/RELEASE-CHECK.json",
+    "receipt": "ops/search-20261022/RELEASE-CHECK.json",
     "status": "passed",
-    "browserQueueRowsScored": 1033,
-    "latestReportReviewsScored": 20,
-    "hostedReadbackFiles": 7,
-    "readback": "ops/priority-scores-20261020/OWNER-READBACK.json"
+    "reviewedPDFs": 29,
+    "inspectedPages": 30,
+    "hostedReadbackFiles": 48,
+    "readback": "ops/search-20261022/OWNER-READBACK.json",
+    "syncedOwnerRecordsUnchanged": 7
   },
   "previousRelease": {
-    "publishedVersion": 56,
-    "receipt": "ops/priority-scores-20261020/PREVIOUS-RELEASE.json"
+    "publishedVersion": 57,
+    "receipt": "ops/search-20261022/PREVIOUS-RELEASE.json"
   },
   "candidateProfileVersion": "2026-10-19.1",
   "documentObjects": 2332,
-  "personalRecordMigration": "Automatic first-owner-visit migration with a retained device backup; owner browser not inspected."
+  "bundledNewBinaryAssets": 44,
+  "personalRecordMigration": "Existing7owner-server records preserved; browser-only state not inferred or changed."
 }

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "publishedVersion": 58,
+  "deployedSourceCommit": "1aae7c3493ad6708b06badd63a4068872c733bc1",
+  "deployment": {
+    "id": "appgdep_6ad9c3e48b7c819196560bb15d3d35f4",
+    "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+    "title": "Daniel's Career Search",
+    "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_b582035131488191b27b7f5971c4f982",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-10-22T08:06:10.756066+00:00"
+  },
+  "ownerOnly": true,
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "checks": "RELEASE-CHECK.json",
+  "readback": "OWNER-READBACK.json",
+  "ownerRecords": {
+    "rows": 7,
+    "unchanged": true,
+    "hasMore": false
+  },
+  "scope": "78-source career search, 14 reviewed document pairs, 247-record backlog accounting and 99 discovery-lead audit. No applications or employer messages sent."
+}
