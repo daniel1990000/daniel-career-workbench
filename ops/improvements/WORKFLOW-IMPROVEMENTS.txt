@@ -865,3 +865,6 @@ No speed, cost, interview-rate or immigration-outcome improvement claimed.
 Delivery refinement:live manifest correctly rejected unknown new object hashes.
 The44small new PDF/ZIP assets are bundled in the exact Worker archive; existing
 2,332R2objects reverified. No endpoint bypass or temporary broken downloads.
+Release gate found Vite8.3.2 affected by current advisories; patched build-only
+dependency to8.3.5 and reran exact-commit release checks. Candidate documents
+and prior submission bytes remain unchanged.

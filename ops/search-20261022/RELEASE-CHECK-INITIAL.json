@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "status": "failed",
+  "startedAt": "2026-10-22T08:00:53.271Z",
+  "source": {
+    "commit": "4fdaae1a10879fe3ab909251e6fe4a83015d1af8",
+    "tree": "c6f6db5f913916bd76776e80643875a1ef3e2b35",
+    "fingerprint": "e993b87f960497c74f4be930112451162811aa245a516607326f02a6de9855c8",
+    "trackedFiles": 17913
+  },
+  "checks": [
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-22T08:00:55.510Z",
+      "finishedAt": "2026-10-22T08:00:55.659Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/startup.log",
+      "logSHA256": "5d53e916ac4bc56c6d028ad25ea9faf130748d86d48fd374e126fef49d098339"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-22T08:00:55.659Z",
+      "finishedAt": "2026-10-22T08:01:24.542Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/tests.log",
+      "logSHA256": "015ecaa76d0657d7f6cc5b434fb36ec8d577e61617a967d337120afc54308b60"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "npm",
+        "run",
+        "test:browser"
+      ],
+      "startedAt": "2026-10-22T08:01:24.542Z",
+      "finishedAt": "2026-10-22T08:01:35.710Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/browser.log",
+      "logSHA256": "e1aa0d71aff28722fe6b73a103558282f06c361f3de5c06591c31b278623243c"
+    },
+    {
+      "name": "hosting-build",
+      "command": [
+        "npm",
+        "run",
+        "hosting:build"
+      ],
+      "startedAt": "2026-10-22T08:01:35.710Z",
+      "finishedAt": "2026-10-22T08:01:42.034Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/hosting-build.log",
+      "logSHA256": "b085082454a19dfc2e5d4e516ef426cd08185ba93d7d6e54b76b6b34f058c419"
+    },
+    {
+      "name": "storage",
+      "command": [
+        "npm",
+        "run",
+        "test:storage"
+      ],
+      "startedAt": "2026-10-22T08:01:42.034Z",
+      "finishedAt": "2026-10-22T08:02:17.981Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/storage.log",
+      "logSHA256": "f368e1c09be26e6ab34e155444c19339ae6980840534b983ca08d6dd5fe3d8c0"
+    },
+    {
+      "name": "runtime-security",
+      "command": [
+        "npm",
+        "--prefix",
+        "runtime",
+        "test"
+      ],
+      "startedAt": "2026-10-22T08:02:17.982Z",
+      "finishedAt": "2026-10-22T08:02:18.341Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/runtime-security.log",
+      "logSHA256": "1527faeeaffe8ec7ed0adbd630e72437e96dd2db106fcb7bf2c293075dabd5d2"
+    },
+    {
+      "name": "runtime-dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--prefix",
+        "runtime",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-22T08:02:18.341Z",
+      "finishedAt": "2026-10-22T08:02:19.608Z",
+      "exitCode": 1,
+      "log": "/workspace/career-search-2026-10-22/site/work/release-check-o22/logs/runtime-dependencies.log",
+      "logSHA256": "60512f134b782c54aa3ed734cf85e0b7a38d071570819db4f1b5a06d891f6bbe"
+    }
+  ],
+  "error": "runtime-dependencies failed; see /workspace/career-search-2026-10-22/site/work/release-check-o22/logs/runtime-dependencies.log",
+  "finishedAt": "2026-10-22T08:02:19.609Z"
+}
