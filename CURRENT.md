@@ -2,7 +2,9 @@
 
 Read this before older NEXT.md or ops/handover notes. Those files retain prior tasks and observations.
 
-- **Visible scores:** every job row shows priority out of 100 with its labelled basis. The 20 latest reviews have individual evidence/career/practical components; other rows retain dated scores or a coarse triage estimate. See `ops/priority-scores-20261020/`. No score clears eligibility holds or establishes hiring odds.
+- **22 October search and completion:** `authoring/search_october22/` retains 14 independently reviewed résumé/cover-letter pairs (29 PDFs, 30 pages), four completed current backlog pairs, ten newly tracked current listings, the 247-record missing-pair audit and 99-lead discovery audit. HRAI's new listing remains a possible repost; its old done/closed record is preserved. The fresh 78-source scan returned 20,568 posting occurrences and 345 screened title/location leads. Sources and qualification/terms holds remain explicit. No employer messages or completed applications were sent. Publication receipt: `ops/search-20261022/` and `ops/releases/latest.json`.
+
+- **Visible scores:** every job row shows priority out of 100 with its labelled basis. The 22 October packet reviews and retained 20 October reviews have individual evidence/career/practical components; other rows retain dated scores or a coarse triage estimate. See `ops/priority-scores-20261020/`. No score clears eligibility holds or establishes hiring odds.
 
 - **20 October search:** `authoring/search_october20/` retains a fresh 77-source scan, 20 complete-advert reviews and direct-source expansion. The subsequent scan configuration includes the verified Ontario Energy Board feed. Advanis was promoted with holds; MD Analytics resolves to two earlier records requiring alias reconciliation and was not promoted again. No new suitable vacancy cleared all checks and no employer action occurred. Publication status belongs in the dated release receipt.
 

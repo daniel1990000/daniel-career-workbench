@@ -1,0 +1,46 @@
+Research/nonprofit search — 2026-10-22
+Scope: Toronto/GTA or Canada-remote, paid full-time employee roles; climate/environment/research/project/policy/communications priorities.
+22 unique search queries attempted with Tinyfish; some first-batch requests were rate limited. Successful follow-ups and direct official/board reads supplied evidence.
+Primary-source expansion included York Research Jobs, U of T Climate Health, U of T central careers, ICLEI Canada, Canadian Climate Institute, Environmental Defence ATS, Toronto Environmental Alliance, Toronto Metropolitan University, Nature Canada, SHARE and CNCA.
+Board expansion included GoodWork Toronto, remote and nonprofit lists, CharityVillage research pages 1 and 2, ECOWorks and employer LinkedIn.
+
+Queries:
+1. Canada environmental nonprofit research coordinator careers remote October 2026
+2. Toronto climate research project coordinator jobs October 2026 NGO
+3. Canada sustainability engagement coordinator environmental NGO careers
+4. site.charityvillage.com climate sustainability coordinator Toronto
+5. site.goodwork.ca jobs climate research coordinator Ontario
+6. site.jobs.utoronto.ca sustainability research coordinator
+7. site.yorku.ca jobs sustainability research coordinator
+8. WWF Canada Environmental Defence Nature Canada coordinator careers
+9. site:charityvillage.com "climate" "coordinator" "2026"
+10. site:jobs.utoronto.ca "Research" "Coordinator" "10/2026"
+11. Toronto sustainability nonprofit "coordinator" "October" "2026" job
+12. site:jobs.utoronto.ca "research" "Date Posted" "2026" "Closing Date" coordinator
+13. "Toronto" "climate" "coordinator" jobs -site:indeed.com -site:ziprecruiter.com -site:expertini.com -volunteer (after 2026-09-01)
+14. "Canada" "remote" "research associate" sustainability job 2026
+15. PowerON "Strategic Programs Coordinator" careers
+16. Canada climate nonprofit "coordinator" "hiring" "October 2026"
+17. Toronto environmental university "Research Assistant" "2026" hiring
+18. Canada remote nonprofit "research" "analyst" climate jobs 2026
+19. Toronto climate "engagement" "careers" "coordinator"
+20. site:charityvillage.com/job "environmental" "2026-10"
+
+Results: 16 individual paid vacancies/RFPs screened in research_nonprofit.json. This is an evidence inventory, not 16 qualified recommendations. Six need further experience/employee/pay review (U of T Climate Health, York PINA, COKO Practice Coordinator, WCS Advancement [previously found past_234], York YSpace, PowerON).
+Applied latest sourced constraints after parent supplied CURRENT.md: no full driving licence, beginner French, full-time employee preference above CAD 50,000. Ontario Nature requires Class G: skip; CNCA bilingual fluency: skip; N4J Canadian contractor terms: skip; LEAF RFP: skip.
+Deduplication against existing-jobs.json exact URL and employer/title similarity found WCS Advancement Coordinator as past_234. Remaining potential aliases require main integration review.
+
+Excluded/closed/uncertain:
+York Connected Minds Research Associate – AI, Public Health Information & Misinformation: primary DOCX closes 2026-10-21. Expired as of Oct 22. Do not prepare live application. Evidence raw/phac.raw.
+Planeterra Climate & Biodiversity Coordinator: surfaced third-party deadline Oct 11. Not promoted.
+Change Climate Change/Planet Watch Outreach and Campaign Coordinator: fetched CharityVillage 350771, active but unpaid volunteer. Excluded.
+Environmental Defence: official ATS https://edc-careers.applytojobs.ca/ says no current job openings; older community outreach and digital communications snippets not promoted.
+Canadian Climate Institute careers page: no current specific openings in fetched content. Old sustainable-finance research-associate aggregator duplicates not promoted.
+Toronto Environmental Alliance currently advertises Executive Director; outside suitable seniority.
+TMU research page: recent early-childhood Research Assistant closed Oct 4; other jobs postdoctoral or horticultural specialist, excluded.
+Learning Director ClearWater Futures: CharityVillage detail 404, not promoted.
+
+Source limitations: some direct employer hosts returned 403 or proxy denial. Used supported Tinyfish fetch for public content where available. WCS employer ATS remained inaccessible; live GoodWork advert explicitly open, until filled. Some roles are current on a trusted board only, labelled accordingly. Never converted undated listing into proven official hiring status.
+Nature For Justice has conflicting pay figures in its live advert; preserved conflict rather than selecting attractive amount.
+No application submitted and no employer contacted.
+Raw snapshots: research/raw/nonprofit-*; named .txt/.raw files; fresh2/3/4-nonprofit.json. Main evidence inventory retains source URL, verification date, gaps and decision.

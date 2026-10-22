@@ -4,7 +4,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),ha
 export function buildBrowse(base=root){
  const {window:w}=originalRuntime(base),daily=buildRuntime(base),sources={};
  for(const name of ['ranked-jobs-data.js','to-apply-matches.js','application-activity-data.js']){const bytes=fs.readFileSync(path.join(base,'dist',name));sources[name]=hash(bytes);vm.runInNewContext(bytes.toString(),{window:w});}
- const groups=['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed'],full=new Map();
+ const groups=['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed','october22'],full=new Map();
  for(const group of groups)for(const j of w.CAREER_DATA[group]||[])full.set(j.uid,{...j,...w.CAREER_SCOPE.annotations?.[j.uid],...(daily.workflow[j.uid]?{workflow:daily.workflow[j.uid]}:{})});
  const omitted=new Set(['resume','letter','raw_research','requirements','duties','evidence','score_reason','form_note','application_note','document_note','source_urls','teer_note','notes_path','api_check']);
  const compact=j=>{const value=Object.fromEntries(Object.entries(j).filter(([key])=>!omitted.has(key)));value.browseSearch=[j.employer,j.title,j.location,j.lane,j.requirements,j.duties,j.gap,j.reason,j.pay,j.requisition,j.id,j.prior_id,j.ref,j.claude_ref,j.decision,j.existing_record,j.packet_number,j.cohort].filter(Boolean).join(' ').toLowerCase();if(j.raw_research?._sector)value.raw_research={_sector:j.raw_research._sector};return value;};

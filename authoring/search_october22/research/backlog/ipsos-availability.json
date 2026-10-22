@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-10-22T07:33:25.888505+00:00",
+  "method": "read-only public Oracle HTTP GET through inherited proxy",
+  "primary_detail_url": "https://ecqf.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?onlyData=true&finder=ById;Id=9576",
+  "primary_detail_http_status": 200,
+  "primary_detail_id": "9576",
+  "apply_when_not_posted_flag": true,
+  "posting_start": null,
+  "posting_end": null,
+  "search_url": "https://ecqf.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_2001,keyword=Associate+Consultant,limit=100",
+  "search_http_status": 200,
+  "search_total": 4,
+  "exact_role_present": false,
+  "conclusion": "Full historic/current detail retrievable, but exact vacancy absent from current employer search; no confirmed current posted opening or tested form. Retain source-unresolved disposition. Do not equate an API detail response with live hiring."
+}

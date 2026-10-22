@@ -1,0 +1,43 @@
+Policy job search, 2026-10-22
+Scope: Toronto/GTA and Canada remote. Sources searched: Tinyfish public search, Indeed, GoodWork, official career pages, EconLaunch. Direct HTTP retrieval used after shared Tinyfish rate limit; no authentication bypasses.
+Initial search 8 successes. Next 8 requests rate-limited, selectively retried. Subsequent 4-query batches successful. Two Indeed searches returned 10 roles each; latest full result saved in policy-evidence/indeed-policy.json. Jobs may change between Indeed requests. Evidence files preserve full text and links.
+Queries:
+1. "policy analyst" climate Toronto jobs October 2026
+2. "policy" "coordinator" environmental Ontario careers 2026
+3. "research analyst" "climate" Canada remote careers
+4. "policy analyst" "Toronto" "October" "2026" jobs
+5. "environmental policy" "jobs" "Ontario" October
+6. "public affairs" "coordinator" "Toronto" sustainability job
+7. "policy analyst" "clean energy" Canada careers
+8. "program analyst" environment Toronto careers
+9. "Environmental Policy Analyst" "October 27, 2026"
+10. site.goodwork.ca "Policy" "Toronto" "2026"
+11. site.goodwork.ca "policy" "remote" jobs
+12. "policy analyst" "Toronto" -site:indeed.com -site:glassdoor.ca -site:ziprecruiter.com -site:linkedin.com
+13. site:chiefs-of-ontario.org "environment" "policy analyst"
+14. site:environmentaldefence.ca/job
+15. site:climateinstitute.ca "careers"
+16. site:pembina.org "jobs" "analyst"
+17. "Environmental Policy Analyst" "October 27, 2026"
+18. "policy analyst" "Toronto" -site:indeed.com -site:glassdoor.ca -site:ziprecruiter.com -site:linkedin.com
+19. site:chiefs-of-ontario.org "environment" "policy analyst"
+20. site:environmentaldefence.ca/job
+21. site:climateinstitute.ca careers jobs
+22. site:pembina.org careers analyst
+23. "policy analyst" "Toronto" "2026" "October" -site:indeed.com -site:ziprecruiter.com -site:glassdoor.ca -site:glassdoor.com
+24. "policy" "Ontario" "hiring" "October 2026" climate
+25. "regulatory analyst" "Toronto" "2026" jobs
+26. "policy" "coordinator" "Toronto" "climate" jobs
+27. "policy analyst" "remote" "Canada" "hiring" -site:indeed.com -site:ziprecruiter.com -site:glassdoor.ca
+28. "research" "policy" "careers" "Clean Prosperity"
+29. "policy analyst" "Ontario Energy Board" careers
+30. "policy analyst" "Toronto" "hiring" after:2026-09-01 -site:indeed.com -site:glassdoor.ca -site:glassdoor.com -site:ziprecruiter.com
+31. "policy" "careers" "Canadian Renewable Energy Association"
+32. "environment" "policy" "Toronto" "November" "2026" job
+33. "Gattuso" "Research Analyst" "October 23, 2026"
+34. "RESEARCH ANALYST 1" "66085"
+35. "Advisor, Engagement" "Ontario Energy Board" "2026"
+36. "Policy Analyst" "College of Immigration" "2026"
+
+Completion: 36 Tinyfish query attempts including eight rate-limited requests, four Indeed requests (one exact-phrase search had zero and was broadened successfully), 36 source URL retrieval attempts. Eight substantive role assessments retained in policy.json, 15 exclusions in policy-exclusions.json. No claim of 15 suitable new roles: only Dunsky closely matches but is previously found, Clean Prosperity is an electricity-domain stretch, and UHN has health-research eligibility gaps. All other retained roles have explicit core-experience/language/verification holds.
+Current profile reconciled from CURRENT.md: no driver licence, beginner French, full-time employee role, annual CAD base above50k; do not infer current Outlier employment from old initial resume.

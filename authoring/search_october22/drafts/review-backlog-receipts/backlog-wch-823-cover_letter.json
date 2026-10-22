@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "receiptId": "review-20261022-backlog-backlog-wch-823-cover_letter",
+  "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+  "uid": "f6a232c2ec20cfdc8eda",
+  "roleId": "backlog-wch-823",
+  "kind": "cover_letter",
+  "path": "dist/search-october22/backlog-wch-823/Daniel_Spurr_cover_letter.pdf",
+  "sha256": "6677ee906a8c7284793823a7e5c96e59b393fa79cbca67193b56a102df90b0b2",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "reviewer": "/root/review_pdf_backlog",
+  "author": "/root/draft_backlog_core",
+  "parentEditor": "/root",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+  "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch1-01.md",
+  "candidateEvidence": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    }
+  ],
+  "vacancyEvidence": [
+    {
+      "reference": "authoring/search_october22/research/backlog/fetch1-01.md",
+      "sha256": "4ad77e3cdb444a3d6d7aaafc46e4b9f201b7c4f9d70e92666ad29332f3027df1"
+    }
+  ],
+  "editableSourceRef": "authoring/search_october22/content.json",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+  "pageInspections": [
+    {
+      "page": 1,
+      "render": "work/search-october22/pdf-pages/backlog-wch-823-cover_letter-page-1.png",
+      "renderSha256": "6fc097b63c39d6850b27432e6f50754b3fb5a63edeae0086863355d7f08cee83",
+      "status": "passed",
+      "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+    "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+  ],
+  "outstandingRoleNotes": [
+    "Priority: prepare now for advertised closing Friday October 23, 2026 at 11:59 PM. Current rendered advert does not name a timezone; do not invent one.",
+    "Prepared, held for application review. Do not treat a document pair as evidence of submission or clearance of all mandatory form questions.",
+    "Related undergraduate/graduate degree OR one to three years equivalent experience is the qualification route; health-research experience is preferred, not mandatory. Climate-policy/social-research MSc is a plausible related-degree argument, not employer-confirmed equivalence.",
+    "Temporary full-time up to one year. Pay C$31.01-38.12/hour. Weekly hours and exact term are unstated; annual base above C$50,000 remains to be verified from actual paid hours, not an assumed schedule.",
+    "Hospital research, clinical participant recruitment/consent, research ethics applications, Access, invoicing and expense reconciliation are not established candidate experience and are not claimed.",
+    "Current application form was not completed. Retained October 17 guest-form observation saw contact, upload, education and work history; later questionnaire remained unobserved. Review exact questions before answering, including any printed permit-condition issue.",
+    "Health review, vaccination/immunity verification and credential checks are hiring conditions in the advert. No claim that these have been completed."
+  ]
+}

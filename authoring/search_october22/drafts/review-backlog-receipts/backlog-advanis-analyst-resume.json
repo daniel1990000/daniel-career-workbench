@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "receiptId": "review-20261022-backlog-backlog-advanis-analyst-resume",
+  "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+  "uid": "ee076f51a52ca6740c2a",
+  "roleId": "backlog-advanis-analyst",
+  "kind": "resume",
+  "path": "dist/search-october22/backlog-advanis-analyst/Daniel_Spurr_resume.pdf",
+  "sha256": "68510eda3c202045353109370e7b40ab58db5dc388032d3cbaf54f412dedcf67",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "reviewer": "/root/review_pdf_backlog",
+  "author": "/root/draft_backlog_core",
+  "parentEditor": "/root",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+  "vacancyEvidenceRef": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+  "candidateEvidence": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    }
+  ],
+  "vacancyEvidence": [
+    {
+      "reference": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+      "sha256": "5c8614620491130b217890a81a92c1bdb27184af4243c548eda6ad6a0a6bc039"
+    }
+  ],
+  "editableSourceRef": "authoring/search_october22/content.json",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+  "pageInspections": [
+    {
+      "page": 1,
+      "render": "work/search-october22/pdf-pages/backlog-advanis-analyst-resume-page-1.png",
+      "renderSha256": "c4273f1cd7f83989909b89cd2db2a7f92f8cbd4b39623fe98d2c3c67176e1016",
+      "status": "passed",
+      "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+    "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+  ],
+  "outstandingRoleNotes": [
+    "Prepared, held. Current careers page still links this Analyst PDF and the mrapplication form. PDF retrieved October 22, 2026 is identical to the October 20 source and says immediate vacancy, open until suitable candidates found.",
+    "The PDF states C$52,000-63,000 and employee-choice home/office/hybrid work. Offices are Edmonton, Waterloo and Montréal. Periodic office attendance is a preference, explicitly not a requirement. Work from Ontario is plausible because Waterloo is an office and home work is offered, but exact remote contract terms remain to confirm.",
+    "Full-time weekly hours and employment duration are not stated in the PDF. Confirm full-time employee terms before advancing an application.",
+    "Strong data visualization is required and the advert lists Tableau, Visual BI, SQL, Power BI and Excel as examples. Supported evidence is academic SPSS charts plus Excel PivotTables/VLOOKUP. Do not claim Tableau, SQL, Power BI, advanced BI or enterprise dashboard proficiency.",
+    "Prior data analysis from class projects is explicitly accepted; business/commerce/marketing is an accepted degree route. These are supported.",
+    "Training covers proprietary survey, statistical and reporting software; it does not remove the stated strong visualization expectation.",
+    "Exact freelance website dates are not established. Project-based is a context label, not a date claim; do not invent a timeline or insert unrelated excluded service jobs.",
+    "Public application survey requires completion for eligibility and includes later screening stages; do not infer clearance from an accessible introduction. Any applicant assessment is for Daniel.",
+    "Inspection deviation, October 22: despite read-only instructions, Tinyfish clicked Start and selected a position, creating an anonymous survey session before stopping at the referral-source page. No candidate contact details, files or completed application were reported. Initial screening remains incomplete; this must not be recorded as an application submission. See research/backlog-core/advanis-form-inspection-deviation-20261022.json. Do not advance this session without appropriate application authorization and reviewed answers."
+  ]
+}

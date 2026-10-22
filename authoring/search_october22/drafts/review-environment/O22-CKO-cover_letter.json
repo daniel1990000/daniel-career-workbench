@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "receiptId": "O22-independent-environment-O22-CKO-cover_letter-5d3f28500e2c",
+  "uid": "75c92fa2ef5e9bc495be",
+  "id": "O22-CKO",
+  "employer": "College of Kinesiologists of Ontario",
+  "title": "Practice Coordinator",
+  "kind": "cover_letter",
+  "path": "dist/search-october22/O22-CKO/Daniel_Spurr_cover_letter.pdf",
+  "sha256": "5d3f28500e2c5b6a27c496bffda28e91776541309ea89bce59657eeafd4096ef",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "author": "draft_research",
+  "parentEditor": "/root",
+  "reviewer": "/root/review_pdf_environment",
+  "independent": true,
+  "reviewedAt": "2026-10-22T07:38:03.895745+00:00",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-10-19.1.json",
+  "vacancyEvidenceRef": "authoring/search_october22/research/raw/fresh4-nonprofit.json",
+  "candidateEvidence": [
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    }
+  ],
+  "vacancyEvidence": {
+    "reference": "authoring/search_october22/research/raw/fresh4-nonprofit.json",
+    "sha256": "f5ffa9ecfbae89d755829590f5dabd2dba6f50aa0b9d1f5f46ff6641dd1fb1cd",
+    "jsonPath": [
+      "content",
+      0,
+      "text",
+      "$json",
+      "results",
+      0
+    ],
+    "url": "https://www.charityvillage.com/job/practice-coordinator-354371"
+  },
+  "editableSourceRef": "dist/search-october22/O22-CKO/editable_content.json",
+  "editableSourceSha256": "295bdfe95e8b961b1bb7ac08bba5703128aa64fccfbbf3e71740bce2894153b1",
+  "pageInspections": [
+    {
+      "page": 1,
+      "renderRef": "work/search-october22/pdf-pages/O22-CKO-cover_letter-page-1.png",
+      "renderSha256": "fb3ad961d990d011fa1ced7f8383a8037cfc70aac461b37c0dd146c3c552305a",
+      "inspected": true,
+      "status": "passed",
+      "notes": "Viewed actual full-page render with view_image after final PDF freeze; name/contact spacing, section labels, body, margins and page ending are readable and unclipped."
+    }
+  ],
+  "factualNotes": [
+    "Checked employer/title and requested application format against full retained advert.",
+    "Checked current DataAnnotation and past Outlier dates, title boundaries, degrees, contact facts, academic methods, independent AI-assisted work and two-client website evidence against retained candidate sources.",
+    "Academic research is labelled academic; no professional clinical, GHG/accounting, investment, regulatory-delivery, staff-management or excluded service-work claim introduced.",
+    "Dissertation original pp18 and21 directly supports Teams interviews, interview guide, consent, pseudonymisation and university data-protection practices where used."
+  ],
+  "automatedBindingChecks": {
+    "sha256": "passed",
+    "pageCount": "passed",
+    "renderPixelsMatchActualPdf": "passed",
+    "textExtraction": "passed",
+    "contactAndLinkAnnotations": "passed",
+    "bounds": "passed",
+    "excludedHistory": "passed"
+  },
+  "applicationClearance": false,
+  "applicationHold": "Salary and full professional Microsoft 365/operational duties remain to check. Health regulatory experience is an asset. Combined employer-required file reviewed separately.",
+  "reviewLimit": "Independent AI document review against retained evidence and actual rendered pages. It does not verify employment externally, clear eligibility, inspect final employer forms or establish a submission.",
+  "bindingValidation": {
+    "status": "passed",
+    "sha256": "5d3f28500e2c5b6a27c496bffda28e91776541309ea89bce59657eeafd4096ef",
+    "pageCount": 1,
+    "receiptId": "O22-independent-environment-O22-CKO-cover_letter-5d3f28500e2c",
+    "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+  }
+}

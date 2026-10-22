@@ -5,7 +5,7 @@
   else root.CareerWorkbench=api;
 })(typeof window!=='undefined'?window:this,function(Readiness){
   'use strict';
-  const GROUPS=['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed'];
+  const GROUPS=['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed','october22'];
   const day=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&Number.isFinite(Date.parse(value+'T12:00:00Z'))&&new Date(value+'T12:00:00Z').toISOString().slice(0,10)===value?value:null;
   function today(now=new Date()){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);}
   function daysBetween(a,b){return (Date.parse(b+'T12:00:00Z')-Date.parse(a+'T12:00:00Z'))/86400000;}

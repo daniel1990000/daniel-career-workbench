@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "receiptId": "review-20261022-backlog-O22-POSTMEDIA-resume",
+  "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+  "uid": "e91c3db6c3d9b4b16f48",
+  "roleId": "O22-POSTMEDIA",
+  "kind": "resume",
+  "path": "dist/search-october22/O22-POSTMEDIA/Daniel_Spurr_resume.pdf",
+  "sha256": "c8c81a0c9fb398013bb951ddb137b33c526674a1e271fa03c0367938f579c15c",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "reviewer": "/root/review_pdf_backlog",
+  "author": "/root/draft_editorial_stretch",
+  "parentEditor": "/root",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+  "vacancyEvidenceRef": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+  "candidateEvidence": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    }
+  ],
+  "vacancyEvidence": [
+    {
+      "reference": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+      "sha256": "5c307b99fb9c0e7d2520ff551a975d388e119ba451a886cde0c8079bac030a85"
+    }
+  ],
+  "editableSourceRef": "authoring/search_october22/content.json",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against retained source/candidate evidence and verified exact PDF bytes/page count.",
+  "pageInspections": [
+    {
+      "page": 1,
+      "render": "work/search-october22/pdf-pages/O22-POSTMEDIA-resume-page-1.png",
+      "renderSha256": "5629459ee19b3d4b0b3f0f8b6cf6de0322707ea89b7fc43d704619b900f2fefd",
+      "status": "passed",
+      "observations": "Legible Newsreader/Libre Franklin text; clear header and margins; no overlap, clipped lines or malformed glyphs. Sahel Futures is explicitly independent and AI-assisted, and Outlier is past freelance work. No newsroom employment or staff-management claim."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+    "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+  ],
+  "outstandingRoleNotes": "Conditional editorial stretch only. Official employer advert reviewed 22 October 2026: Req1253, posted25September, permanent full-time, Virtual / London, ON (Remote), union start C$1,514.94/week (C$78,776.88 at52weeks, an annualised calculation rather than an advertised annual figure). Advert allows daily digital-journalism experience OR demonstrated ability to quickly learn. Its central newsroom leadership, London-audience knowledge, digital/social fluency, SEO/headline strategy and industry style/legal standards including Canadian libel and defamation remain unestablished. Independent Sahel research and paid AI-content review do not establish newsroom employment, news-desk supervision or live breaking-news experience. No such claims enter the documents. Confirm that the London-remote arrangement accepts work from Toronto, shifts beginning11a.m./1p.m. and occasional weekend availability. Final application form and questions were not inspected, and no submission or employer contact occurred. No AI restriction appears in the retained advert; later questions remain unchecked. No application deadline is stated; employer says apply without delay. Prior discovery source exists at https://himalayas.app/companies/postmedia-network-inc/jobs/multimedia-editor, but no exact tracked vacancy/PDF pair found in existing-jobs.json. Preserve unknown prior browser submission history. Independent factual and visual PDF review remains pending; this source pair does not clear role-specific holds."
+}

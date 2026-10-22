@@ -1,0 +1,1 @@
+Final actual-page images corresponding to the independent receipts. Original receipt work/search-october22/pdf-pages references map by unchanged basename to this retained directory. SHA-256 remains unchanged.

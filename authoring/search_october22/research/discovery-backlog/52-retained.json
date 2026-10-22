@@ -1,0 +1,36 @@
+[
+  {
+    "index": 264,
+    "identity": "https://govjobsgta.com/jobs/4866/coordinator-administrative-services",
+    "title": "Coordinator, Administrative Services",
+    "employer": "Region of Durham",
+    "location": "Region of Durham",
+    "resolvedEmployer": "Region of Durham",
+    "resolvedLocation": "Region of Durham",
+    "url": "https://govjobsgta.com/jobs/4866/coordinator-administrative-services",
+    "dashboardSource": "GovJobs GTA",
+    "checkedAt": "2026-10-18T01:08:52.063Z",
+    "fullText": "Coordinator, Administrative Services",
+    "captureDepth": "limited_GovJobs_detail_title_or_listing_only",
+    "sourceRef": "work/all-review-o18/retrieval/govjobsgta/0264.json",
+    "sourceType": "fetched_public_govjobsgta",
+    "sha256": "19ea8bf7d5e8dac13f30167fa5423cb69e85d5df329f028b85829329c7a6c37e",
+    "sourceCaptureSha256": "e7ca739d4b4bf64f89d327468d519c4acbeb346bbc915ff0fd3429b777dea9cc",
+    "retrievedAt": "2026-10-18T01:29:01.994Z",
+    "retrievalStatus": "limited_source",
+    "retrievalError": "Primary employer source attempt returned HTTP 403 after redirect to login-gated page at https://recruitregion.durham.ca/psc/recruit_rmd/?cmd=login&errorPg=ckreq&languageCd=ENG (checked 2026-10-18T01:43:34Z); no bypass attempted. Capture: authoring/search_october18/all-review/source-captures/durham/body.html (SHA-256 1f2e1251b1d5fab2f47bbfe3e09b149064e61571f98a5e02c6ace5f86bacb1d5).",
+    "htmlNavigationIncluded": false,
+    "bodyChars": 36,
+    "dashboardUnreviewed": true,
+    "primarySourceAttempt": {
+      "checkedAt": "2026-10-18T01:47:00Z",
+      "source": "https://recruitregion.durham.ca/psc/recruit_rmd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL",
+      "httpStatus": 200,
+      "finalUrl": "https://recruitregion.durham.ca/psc/recruit_rmd/?cmd=login&errorPg=ckreq&languageCd=ENG",
+      "bodyPath": "authoring/search_october18/all-review/source-captures/durham/body.html",
+      "bodySha256": "1f2e1251b1d5fab2f47bbfe3e09b149064e61571f98a5e02c6ace5f86bacb1d5",
+      "note": "Public source request redirects to login-gated generic search page; no bypass attempted."
+    },
+    "_corpus": "/workspace/career-search-2026-10-22/site/authoring/search_october18/all-review/corpus.ndjson"
+  }
+]

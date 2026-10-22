@@ -5,11 +5,11 @@ import { buildTitleFilter } from './vendor/title-keywords.mjs';
 
 export function readDashboard(dist) {
   const window = {};
-  for (const name of ['data.js', 'pr-data.js', 'availability-data.js', 'search-october06-data.js', 'search-october06-overlay.js', 'search-october10-data.js', 'search-october10-overlay.js', 'search-october13-data.js', 'search-october13-overlay.js', 'search-october16-data.js', 'search-october16-overlay.js', 'search-october17-data.js', 'search-october17-overlay.js','career-scope-data.js','reviewed-leads-data.js','search-october18-overlay.js']) {
-    if(['reviewed-leads-data.js','career-scope-data.js'].includes(name)&&!fs.existsSync(`${dist}/${name}`))continue;
+  for (const name of ['data.js', 'pr-data.js', 'availability-data.js', 'search-october06-data.js', 'search-october06-overlay.js', 'search-october10-data.js', 'search-october10-overlay.js', 'search-october13-data.js', 'search-october13-overlay.js', 'search-october16-data.js', 'search-october16-overlay.js', 'search-october17-data.js', 'search-october17-overlay.js','career-scope-data.js','reviewed-leads-data.js','search-october18-overlay.js','search-october22-data.js']) {
+    if(['reviewed-leads-data.js','career-scope-data.js','search-october22-data.js'].includes(name)&&!fs.existsSync(`${dist}/${name}`))continue;
     vm.runInNewContext(fs.readFileSync(`${dist}/${name}`, 'utf8'), { window }, { timeout: 3000 });
   }
-  const names = ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed'];
+  const names = ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16','october17','reviewed','october22'];
   const records = new Map();
   for (const name of names) for (const row of window.CAREER_DATA[name] || []) records.set(row.uid, { ...row, page: 'career' });
   for (const row of window.PR_DATA.jobs) {

@@ -1,0 +1,986 @@
+{
+  "schema": 1,
+  "reviewer": "/root/review_pdf_backlog",
+  "reviewedAt": "2026-10-22T07:46:31.827075+00:00",
+  "roles": 6,
+  "documents": 12,
+  "actualPagesInspected": 12,
+  "status": "passed",
+  "receipts": [
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-backlog-wch-823-resume",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "f6a232c2ec20cfdc8eda",
+      "roleId": "backlog-wch-823",
+      "kind": "resume",
+      "path": "dist/search-october22/backlog-wch-823/Daniel_Spurr_resume.pdf",
+      "sha256": "5bf9f947008e42353427b94fd1eb3ea4073c95f4e86e7d55f80eecc94c74e9ad",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch1-01.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch1-01.md",
+          "sha256": "4ad77e3cdb444a3d6d7aaafc46e4b9f201b7c4f9d70e92666ad29332f3027df1"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/backlog-wch-823-resume-page-1.png",
+          "renderSha256": "d62eb7408aa834c4135007d271f56ac872eaf532d9749c380e5a8d61c997875f",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": [
+        "Priority: prepare now for advertised closing Friday October 23, 2026 at 11:59 PM. Current rendered advert does not name a timezone; do not invent one.",
+        "Prepared, held for application review. Do not treat a document pair as evidence of submission or clearance of all mandatory form questions.",
+        "Related undergraduate/graduate degree OR one to three years equivalent experience is the qualification route; health-research experience is preferred, not mandatory. Climate-policy/social-research MSc is a plausible related-degree argument, not employer-confirmed equivalence.",
+        "Temporary full-time up to one year. Pay C$31.01-38.12/hour. Weekly hours and exact term are unstated; annual base above C$50,000 remains to be verified from actual paid hours, not an assumed schedule.",
+        "Hospital research, clinical participant recruitment/consent, research ethics applications, Access, invoicing and expense reconciliation are not established candidate experience and are not claimed.",
+        "Current application form was not completed. Retained October 17 guest-form observation saw contact, upload, education and work history; later questionnaire remained unobserved. Review exact questions before answering, including any printed permit-condition issue.",
+        "Health review, vaccination/immunity verification and credential checks are hiring conditions in the advert. No claim that these have been completed."
+      ]
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-backlog-wch-823-cover_letter",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "f6a232c2ec20cfdc8eda",
+      "roleId": "backlog-wch-823",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/backlog-wch-823/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "6677ee906a8c7284793823a7e5c96e59b393fa79cbca67193b56a102df90b0b2",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch1-01.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch1-01.md",
+          "sha256": "4ad77e3cdb444a3d6d7aaafc46e4b9f201b7c4f9d70e92666ad29332f3027df1"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/backlog-wch-823-cover_letter-page-1.png",
+          "renderSha256": "6fc097b63c39d6850b27432e6f50754b3fb5a63edeae0086863355d7f08cee83",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": [
+        "Priority: prepare now for advertised closing Friday October 23, 2026 at 11:59 PM. Current rendered advert does not name a timezone; do not invent one.",
+        "Prepared, held for application review. Do not treat a document pair as evidence of submission or clearance of all mandatory form questions.",
+        "Related undergraduate/graduate degree OR one to three years equivalent experience is the qualification route; health-research experience is preferred, not mandatory. Climate-policy/social-research MSc is a plausible related-degree argument, not employer-confirmed equivalence.",
+        "Temporary full-time up to one year. Pay C$31.01-38.12/hour. Weekly hours and exact term are unstated; annual base above C$50,000 remains to be verified from actual paid hours, not an assumed schedule.",
+        "Hospital research, clinical participant recruitment/consent, research ethics applications, Access, invoicing and expense reconciliation are not established candidate experience and are not claimed.",
+        "Current application form was not completed. Retained October 17 guest-form observation saw contact, upload, education and work history; later questionnaire remained unobserved. Review exact questions before answering, including any printed permit-condition issue.",
+        "Health review, vaccination/immunity verification and credential checks are hiring conditions in the advert. No claim that these have been completed."
+      ]
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-backlog-advanis-analyst-resume",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "ee076f51a52ca6740c2a",
+      "roleId": "backlog-advanis-analyst",
+      "kind": "resume",
+      "path": "dist/search-october22/backlog-advanis-analyst/Daniel_Spurr_resume.pdf",
+      "sha256": "68510eda3c202045353109370e7b40ab58db5dc388032d3cbaf54f412dedcf67",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+          "sha256": "5c8614620491130b217890a81a92c1bdb27184af4243c548eda6ad6a0a6bc039"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/backlog-advanis-analyst-resume-page-1.png",
+          "renderSha256": "c4273f1cd7f83989909b89cd2db2a7f92f8cbd4b39623fe98d2c3c67176e1016",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": [
+        "Prepared, held. Current careers page still links this Analyst PDF and the mrapplication form. PDF retrieved October 22, 2026 is identical to the October 20 source and says immediate vacancy, open until suitable candidates found.",
+        "The PDF states C$52,000-63,000 and employee-choice home/office/hybrid work. Offices are Edmonton, Waterloo and Montréal. Periodic office attendance is a preference, explicitly not a requirement. Work from Ontario is plausible because Waterloo is an office and home work is offered, but exact remote contract terms remain to confirm.",
+        "Full-time weekly hours and employment duration are not stated in the PDF. Confirm full-time employee terms before advancing an application.",
+        "Strong data visualization is required and the advert lists Tableau, Visual BI, SQL, Power BI and Excel as examples. Supported evidence is academic SPSS charts plus Excel PivotTables/VLOOKUP. Do not claim Tableau, SQL, Power BI, advanced BI or enterprise dashboard proficiency.",
+        "Prior data analysis from class projects is explicitly accepted; business/commerce/marketing is an accepted degree route. These are supported.",
+        "Training covers proprietary survey, statistical and reporting software; it does not remove the stated strong visualization expectation.",
+        "Exact freelance website dates are not established. Project-based is a context label, not a date claim; do not invent a timeline or insert unrelated excluded service jobs.",
+        "Public application survey requires completion for eligibility and includes later screening stages; do not infer clearance from an accessible introduction. Any applicant assessment is for Daniel.",
+        "Inspection deviation, October 22: despite read-only instructions, Tinyfish clicked Start and selected a position, creating an anonymous survey session before stopping at the referral-source page. No candidate contact details, files or completed application were reported. Initial screening remains incomplete; this must not be recorded as an application submission. See research/backlog-core/advanis-form-inspection-deviation-20261022.json. Do not advance this session without appropriate application authorization and reviewed answers."
+      ]
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-backlog-advanis-analyst-cover_letter",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "ee076f51a52ca6740c2a",
+      "roleId": "backlog-advanis-analyst",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/backlog-advanis-analyst/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "64057ce80c9d11e1b28288ec362097e6e197e7656e57943151c4741781d21a29",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog-core/advanis-current.txt",
+          "sha256": "5c8614620491130b217890a81a92c1bdb27184af4243c548eda6ad6a0a6bc039"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/backlog-advanis-analyst-cover_letter-page-1.png",
+          "renderSha256": "9e30926e64057c12d58b54686920636b58c9fb98ff17346ad11920989baa2b3d",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": [
+        "Prepared, held. Current careers page still links this Analyst PDF and the mrapplication form. PDF retrieved October 22, 2026 is identical to the October 20 source and says immediate vacancy, open until suitable candidates found.",
+        "The PDF states C$52,000-63,000 and employee-choice home/office/hybrid work. Offices are Edmonton, Waterloo and Montréal. Periodic office attendance is a preference, explicitly not a requirement. Work from Ontario is plausible because Waterloo is an office and home work is offered, but exact remote contract terms remain to confirm.",
+        "Full-time weekly hours and employment duration are not stated in the PDF. Confirm full-time employee terms before advancing an application.",
+        "Strong data visualization is required and the advert lists Tableau, Visual BI, SQL, Power BI and Excel as examples. Supported evidence is academic SPSS charts plus Excel PivotTables/VLOOKUP. Do not claim Tableau, SQL, Power BI, advanced BI or enterprise dashboard proficiency.",
+        "Prior data analysis from class projects is explicitly accepted; business/commerce/marketing is an accepted degree route. These are supported.",
+        "Training covers proprietary survey, statistical and reporting software; it does not remove the stated strong visualization expectation.",
+        "Exact freelance website dates are not established. Project-based is a context label, not a date claim; do not invent a timeline or insert unrelated excluded service jobs.",
+        "Public application survey requires completion for eligibility and includes later screening stages; do not infer clearance from an accessible introduction. Any applicant assessment is for Daniel.",
+        "Inspection deviation, October 22: despite read-only instructions, Tinyfish clicked Start and selected a position, creating an anonymous survey session before stopping at the referral-source page. No candidate contact details, files or completed application were reported. Initial screening remains incomplete; this must not be recorded as an application submission. See research/backlog-core/advanis-form-inspection-deviation-20261022.json. Do not advance this session without appropriate application authorization and reviewed answers."
+      ]
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-CTC-resume",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "9bb809ee2c78f11ad47b",
+      "roleId": "O22-CTC",
+      "kind": "resume",
+      "path": "dist/search-october22/O22-CTC/Daniel_Spurr_resume.pdf",
+      "sha256": "bc40d5f78934ac2c2d495adf5745c2a55b01571ad0df50b64e099f97529d12e6",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_analyst_backlog",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch2-04.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch2-04.md",
+          "sha256": "5fbc2b111159cf3d732b4b0ef50d95546f2370ad74b44cb31dc7acdb0fcadd0b"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-CTC-resume-page-1.png",
+          "renderSha256": "48eeebb7ab9722108ab4d650f1039bf6ac639b1fa0211eb1a4475d4a3a9b8929",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Current employer advert reviewed 22 October 2026. It explicitly represents an existing vacancy while accepting applications for current and future hiring opportunities. Toronto; typical hiring range C$53,000–70,000, broadband C$53,000–88,000. Undergraduate business degree matches; forecasting/merchandising/marketing experience is an asset rather than a stated mandatory tenure. Confirmed Excel PivotTables/VLOOKUP supplies concrete evidence for intermediate Excel, but does not establish advanced Excel or forecasting models. No JDA experience claimed. Full-time hours, employment term, work arrangement and current application questions are not established by the retrieved body and remain checks before applying. No new application or submission-ready claim; preserve current browser history and complete independent PDF review."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-CTC-cover_letter",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "9bb809ee2c78f11ad47b",
+      "roleId": "O22-CTC",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/O22-CTC/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "34a7eef00b29c4cd1dc5589709aa974e5b2683ef185fa44f77ca858f4548eca9",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_analyst_backlog",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch2-04.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch2-04.md",
+          "sha256": "5fbc2b111159cf3d732b4b0ef50d95546f2370ad74b44cb31dc7acdb0fcadd0b"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-CTC-cover_letter-page-1.png",
+          "renderSha256": "6dc05a8172fd4b819d1e0d4d548793de08737100bcf2eeb24bd5dde68b037fb8",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Current employer advert reviewed 22 October 2026. It explicitly represents an existing vacancy while accepting applications for current and future hiring opportunities. Toronto; typical hiring range C$53,000–70,000, broadband C$53,000–88,000. Undergraduate business degree matches; forecasting/merchandising/marketing experience is an asset rather than a stated mandatory tenure. Confirmed Excel PivotTables/VLOOKUP supplies concrete evidence for intermediate Excel, but does not establish advanced Excel or forecasting models. No JDA experience claimed. Full-time hours, employment term, work arrangement and current application questions are not established by the retrieved body and remain checks before applying. No new application or submission-ready claim; preserve current browser history and complete independent PDF review."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-MANULIFE-resume",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "ced91336bdedd22d7604",
+      "roleId": "O22-MANULIFE",
+      "kind": "resume",
+      "path": "dist/search-october22/O22-MANULIFE/Daniel_Spurr_resume.pdf",
+      "sha256": "00926ca6a473fd5fe520ad45c1e0ccf33f6d6e5b7b431005ea38ba2de592323c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_analyst_backlog",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch2-08.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch2-08.md",
+          "sha256": "9fee73e623be2200befcc69924a18737b1b74242eee69774aa9ab25a6e8aa3e2"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-MANULIFE-resume-page-1.png",
+          "renderSha256": "3a3e073c9494ec0316b5e8c43eb1eaeeac1536eef26216e32d0d813f0ef0fc49",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Selective-stretch preparation only. Current employer advert reviewed 22 October; existing full-time hybrid vacancy, Toronto among four locations; closes 26 October 2026, no closing time/timezone observed. Required technical-role experience remains an equivalency gap: WordPress client projects and AI-output review do not prove large-file manipulation, benefits-system implementation or administrative-system expertise. Large-file review/manipulation is preferred within the technical-role clause. Confirmed PivotTables/VLOOKUP provides bounded Excel evidence, not a blanket advanced Office claim. Client communication comes only from supported business website projects. Advert lists C$52,650–87,750 for Montreal and explicitly directs other locations to obtain their local range; Toronto base must exceed C$50,000. Current English body has no French requirement despite the bilingual French URL slug; preserve the mismatch and verify any language screening. Group Benefits experience is an asset. Final form, current application history and independent PDF review remain unresolved; no application submitted."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-MANULIFE-cover_letter",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "ced91336bdedd22d7604",
+      "roleId": "O22-MANULIFE",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/O22-MANULIFE/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a2ca64a4c4f98b59b17b2cf864afd6b34d95e26e881862675096b6b8ddce25f7",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_analyst_backlog",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch2-08.md",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/backlog/fetch2-08.md",
+          "sha256": "9fee73e623be2200befcc69924a18737b1b74242eee69774aa9ab25a6e8aa3e2"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-MANULIFE-cover_letter-page-1.png",
+          "renderSha256": "7f8a27b9db628ca7f1d52c71b3080cd73f970bc3074065758e75c6d6e9b1fb2a",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Selective-stretch preparation only. Current employer advert reviewed 22 October; existing full-time hybrid vacancy, Toronto among four locations; closes 26 October 2026, no closing time/timezone observed. Required technical-role experience remains an equivalency gap: WordPress client projects and AI-output review do not prove large-file manipulation, benefits-system implementation or administrative-system expertise. Large-file review/manipulation is preferred within the technical-role clause. Confirmed PivotTables/VLOOKUP provides bounded Excel evidence, not a blanket advanced Office claim. Client communication comes only from supported business website projects. Advert lists C$52,650–87,750 for Montreal and explicitly directs other locations to obtain their local range; Toronto base must exceed C$50,000. Current English body has no French requirement despite the bilingual French URL slug; preserve the mismatch and verify any language screening. Group Benefits experience is an asset. Final form, current application history and independent PDF review remain unresolved; no application submitted."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-POSTMEDIA-resume",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "e91c3db6c3d9b4b16f48",
+      "roleId": "O22-POSTMEDIA",
+      "kind": "resume",
+      "path": "dist/search-october22/O22-POSTMEDIA/Daniel_Spurr_resume.pdf",
+      "sha256": "c8c81a0c9fb398013bb951ddb137b33c526674a1e271fa03c0367938f579c15c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_editorial_stretch",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+          "sha256": "5c307b99fb9c0e7d2520ff551a975d388e119ba451a886cde0c8079bac030a85"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against retained source/candidate evidence and verified exact PDF bytes/page count.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-POSTMEDIA-resume-page-1.png",
+          "renderSha256": "5629459ee19b3d4b0b3f0f8b6cf6de0322707ea89b7fc43d704619b900f2fefd",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear header and margins; no overlap, clipped lines or malformed glyphs. Sahel Futures is explicitly independent and AI-assisted, and Outlier is past freelance work. No newsroom employment or staff-management claim."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Conditional editorial stretch only. Official employer advert reviewed 22 October 2026: Req1253, posted25September, permanent full-time, Virtual / London, ON (Remote), union start C$1,514.94/week (C$78,776.88 at52weeks, an annualised calculation rather than an advertised annual figure). Advert allows daily digital-journalism experience OR demonstrated ability to quickly learn. Its central newsroom leadership, London-audience knowledge, digital/social fluency, SEO/headline strategy and industry style/legal standards including Canadian libel and defamation remain unestablished. Independent Sahel research and paid AI-content review do not establish newsroom employment, news-desk supervision or live breaking-news experience. No such claims enter the documents. Confirm that the London-remote arrangement accepts work from Toronto, shifts beginning11a.m./1p.m. and occasional weekend availability. Final application form and questions were not inspected, and no submission or employer contact occurred. No AI restriction appears in the retained advert; later questions remain unchecked. No application deadline is stated; employer says apply without delay. Prior discovery source exists at https://himalayas.app/companies/postmedia-network-inc/jobs/multimedia-editor, but no exact tracked vacancy/PDF pair found in existing-jobs.json. Preserve unknown prior browser submission history. Independent factual and visual PDF review remains pending; this source pair does not clear role-specific holds."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-POSTMEDIA-cover_letter",
+      "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+      "uid": "e91c3db6c3d9b4b16f48",
+      "roleId": "O22-POSTMEDIA",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/O22-POSTMEDIA/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "2eacd2d3b46280209b5908573b2494c8f3dd4bf36d10650a13ec5cf45a27403c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_editorial_stretch",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "vacancyEvidenceRef": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/discovery-backlog/postmedia-primary-20261022.txt",
+          "sha256": "5c307b99fb9c0e7d2520ff551a975d388e119ba451a886cde0c8079bac030a85"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against retained source/candidate evidence and verified exact PDF bytes/page count.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-POSTMEDIA-cover_letter-page-1.png",
+          "renderSha256": "29abe083b0cbac6224e96bb5bc56bec8d04c4e6be1995bc37bce3a7e88d54fb5",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear header and margins; no overlap, clipped lines or malformed glyphs. Sahel Futures is explicitly independent and AI-assisted, and Outlier is past freelance work. No newsroom employment or staff-management claim."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Conditional editorial stretch only. Official employer advert reviewed 22 October 2026: Req1253, posted25September, permanent full-time, Virtual / London, ON (Remote), union start C$1,514.94/week (C$78,776.88 at52weeks, an annualised calculation rather than an advertised annual figure). Advert allows daily digital-journalism experience OR demonstrated ability to quickly learn. Its central newsroom leadership, London-audience knowledge, digital/social fluency, SEO/headline strategy and industry style/legal standards including Canadian libel and defamation remain unestablished. Independent Sahel research and paid AI-content review do not establish newsroom employment, news-desk supervision or live breaking-news experience. No such claims enter the documents. Confirm that the London-remote arrangement accepts work from Toronto, shifts beginning11a.m./1p.m. and occasional weekend availability. Final application form and questions were not inspected, and no submission or employer contact occurred. No AI restriction appears in the retained advert; later questions remain unchecked. No application deadline is stated; employer says apply without delay. Prior discovery source exists at https://himalayas.app/companies/postmedia-network-inc/jobs/multimedia-editor, but no exact tracked vacancy/PDF pair found in existing-jobs.json. Preserve unknown prior browser submission history. Independent factual and visual PDF review remains pending; this source pair does not clear role-specific holds."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-UHN-ABODE-resume",
+      "reviewedAt": "2026-10-22T07:46:31.827075+00:00",
+      "uid": "6195a616299e342b1313",
+      "roleId": "O22-UHN-ABODE",
+      "kind": "resume",
+      "path": "dist/search-october22/O22-UHN-ABODE/Daniel_Spurr_resume.pdf",
+      "sha256": "0dbee72c406ef2217d2665c3cd1f5616e01ab2b40473479c394d9f736b74be8b",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "vacancyEvidenceRef": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        },
+        {
+          "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+          "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+          "pagesRead": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "supports": "Semi-structured stakeholder interviews; signed consent forms and participant information sheets; university data-protection procedures; initial NVivo coding and documentary analysis. Academic social research, not clinical informed-consent delivery."
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+          "sha256": "63e0dd09aac1ca7c8352b35b528d6f5dc202c68016083846322b9187df74044f"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against original dissertation pp18–21, retained current vacancy and candidate evidence, and verified exact PDF bytes/page count.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-UHN-ABODE-resume-page-1.png",
+          "renderSha256": "20e30b6e5c7f79a1e810c3ba4e17002ea12a09278b106ce84630dcdaf3864ab8",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear header, section labels and margins; no overlap, clipping, broken glyphs or spillover. Academic research is labelled and no clinical or GCP competence is claimed. Current DataAnnotation and past Outlier dates are distinct."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Conditional prepared draft only; screening is incomplete and it is not cleared for submission. Current UHN advert reviewed October 22, 2026: Toronto General Hospital; temporary full-time approximately 18 months; 37.5 hours/week; C$28.18–35.23/hour; advertised annual C$54,951–68,699; closing November 4, 2026 with no cutoff time given. Mandatory health-related diploma or equivalent remains an employer-equivalence question for the climate-policy MSc. Required 3–6 months related experience may potentially draw on academic research, but precise duration and employer acceptance are not established. Clinical/research setting training/experience is strongly preferred; clinical research specifically is preferred. Knowledge of GCP and research ethics is required; academic interview ethics is evidenced, but GCP knowledge/training is not established and cannot be assumed satisfied by later UHN study training. Academic interview consent and data protection must not be presented as clinical informed-consent delivery, patient recruitment, REB submission, chart review, adverse-event monitoring or clinical study-data proficiency. REDCap preferred and EPIC asset are unestablished; no such claims made. Actual printed work-permit conditions remain unknown and matter because this role performs participant-facing healthcare research duties; month-only open work permit expiry February 2029 does not establish clearance of any healthcare restriction. Exact form questions, study eligibility and patient-facing permit conditions remain holds. No form interaction, application, message or employer action performed. PDF rendering and independent review remain with primary agent."
+    },
+    {
+      "schema": 1,
+      "receiptId": "review-20261022-backlog-O22-UHN-ABODE-cover_letter",
+      "reviewedAt": "2026-10-22T07:46:31.827075+00:00",
+      "uid": "6195a616299e342b1313",
+      "roleId": "O22-UHN-ABODE",
+      "kind": "cover_letter",
+      "path": "dist/search-october22/O22-UHN-ABODE/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "21a80ca232d18b019a8d75ef513b1c35891bfc11e8e4a0d4c29e83db3659df19",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "reviewer": "/root/review_pdf_backlog",
+      "author": "/root/draft_backlog_core",
+      "parentEditor": "/root",
+      "candidateEvidenceRef": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "vacancyEvidenceRef": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+      "candidateEvidence": [
+        {
+          "reference": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+        },
+        {
+          "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+          "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+        },
+        {
+          "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+        },
+        {
+          "reference": "authoring/current_preferences.md",
+          "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+          "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+        },
+        {
+          "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+          "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+        },
+        {
+          "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+          "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+        },
+        {
+          "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+          "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+          "pagesRead": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "supports": "Semi-structured stakeholder interviews; signed consent forms and participant information sheets; university data-protection procedures; initial NVivo coding and documentary analysis. Academic social research, not clinical informed-consent delivery."
+        }
+      ],
+      "vacancyEvidence": [
+        {
+          "reference": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+          "sha256": "63e0dd09aac1ca7c8352b35b528d6f5dc202c68016083846322b9187df74044f"
+        }
+      ],
+      "editableSourceRef": "authoring/search_october22/content.json",
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against original dissertation pp18–21, retained current vacancy and candidate evidence, and verified exact PDF bytes/page count.",
+      "pageInspections": [
+        {
+          "page": 1,
+          "render": "work/search-october22/pdf-pages/O22-UHN-ABODE-cover_letter-page-1.png",
+          "renderSha256": "1edb59c5605bf6f30c88d76ac86d4c41e14e2610e1d79cc5e92a416545f1bdc8",
+          "status": "passed",
+          "observations": "Legible Newsreader/Libre Franklin text; clear header, section labels and margins; no overlap, clipping, broken glyphs or spillover. Academic research is labelled and no clinical or GCP competence is claimed. Current DataAnnotation and past Outlier dates are distinct."
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+        "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+      ],
+      "outstandingRoleNotes": "Conditional prepared draft only; screening is incomplete and it is not cleared for submission. Current UHN advert reviewed October 22, 2026: Toronto General Hospital; temporary full-time approximately 18 months; 37.5 hours/week; C$28.18–35.23/hour; advertised annual C$54,951–68,699; closing November 4, 2026 with no cutoff time given. Mandatory health-related diploma or equivalent remains an employer-equivalence question for the climate-policy MSc. Required 3–6 months related experience may potentially draw on academic research, but precise duration and employer acceptance are not established. Clinical/research setting training/experience is strongly preferred; clinical research specifically is preferred. Knowledge of GCP and research ethics is required; academic interview ethics is evidenced, but GCP knowledge/training is not established and cannot be assumed satisfied by later UHN study training. Academic interview consent and data protection must not be presented as clinical informed-consent delivery, patient recruitment, REB submission, chart review, adverse-event monitoring or clinical study-data proficiency. REDCap preferred and EPIC asset are unestablished; no such claims made. Actual printed work-permit conditions remain unknown and matter because this role performs participant-facing healthcare research duties; month-only open work permit expiry February 2029 does not establish clearance of any healthcare restriction. Exact form questions, study eligibility and patient-facing permit conditions remain holds. No form interaction, application, message or employer action performed. PDF rendering and independent review remain with primary agent."
+    }
+  ],
+  "resolvedFindings": [
+    {
+      "roles": [
+        "backlog-wch-823",
+        "backlog-advanis-analyst"
+      ],
+      "kind": "cover_letter",
+      "issue": "Original closing field included Daniel Spurr, which duplicated the renderer signature.",
+      "resolution": "Parent changed closing to Best, and rerendered; both revised actual pages were viewed and the duplicate name was absent.",
+      "oldHashes": [
+        "585b659049fb3f5a5109cc753f33e02714283573583a6ed083875f0ea380b078",
+        "24af60546bff6619f8b32f12e9d2ea913ae36992ca946228eb3901caf1ce118e"
+      ]
+    }
+  ],
+  "unresolvedFindings": [],
+  "applicationClearance": false
+}

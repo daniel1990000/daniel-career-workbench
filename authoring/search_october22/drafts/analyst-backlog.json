@@ -1,0 +1,345 @@
+{
+  "author": "/root/draft_analyst_backlog",
+  "prepared_at": "2026-10-22",
+  "scope": "Two current tracked roles; tailored draft pairs with practical and qualification holds preserved. No applications.",
+  "roles": [
+    {
+      "id": "O22-CTC",
+      "uid": "9bb809ee2c78f11ad47b",
+      "employer": "Canadian Tire Corporation",
+      "title": "Forecasting Analyst",
+      "requisition": "JR132785",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/Toronto-ON/Forecasting-Analyst--Evergreen-_JR132785",
+      "subtitle": "Business Research & Data Analysis",
+      "summary": "Marketing Management graduate with paid numerical and source-review experience, Excel PivotTables and VLOOKUP, and academic SPSS survey analysis. Seeking to support Canadian Tire’s forecasting team with data checks, analysis and clear explanations of discrepancies.",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence; checked numerical consistency and citations, documented errors and explained corrections to project leads."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance AI response evaluation and text revision",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text for freelance assignments."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "org": "Climate-attitudes survey analysis",
+          "role": "Academic coursework | King's College London",
+          "date": "2024",
+          "bullets": [
+            "Analysed survey responses in SPSS using cross-tabulations and Pearson chi-square tests; produced demographic tables and charts, and assessed sampling limits."
+          ]
+        },
+        {
+          "org": "Business website projects",
+          "role": "Freelance client experience",
+          "date": "",
+          "bullets": [
+            "Built WordPress websites for two businesses, working from client briefs through content revisions and launch; discussed requirements and changes with clients."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "University of Greenwich",
+          "date": "2023",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "detail": "Study abroad at Hochschule München."
+        },
+        {
+          "org": "King's College London",
+          "date": "Awarded January 2025",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit"
+        }
+      ],
+      "skills": [
+        [
+          "Analysis",
+          "Excel PivotTables and VLOOKUP; academic SPSS survey analysis; numerical and source checks."
+        ],
+        [
+          "Communication",
+          "PowerPoint presentations; client briefs and revisions; WordPress; basic Outlook email and calendar."
+        ]
+      ],
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "projects_label": "Selected Projects",
+      "greeting": "Hi Canadian Tire team,",
+      "cover_paragraphs": [
+        "I’m applying for Forecasting Analyst at Canadian Tire. I bring a Marketing Management BA, Excel PivotTables and VLOOKUP, and experience checking data and explaining discrepancies.",
+        "During my MSc, I analysed climate-attitudes survey responses in SPSS. I created demographic tables and charts, ran cross-tabulations and Pearson chi-square tests, and assessed sampling limits. At Outlier, I checked numerical consistency and citation support in scientific AI outputs, then documented errors for project leads. I would use those analytical habits when investigating demand variances and discussing forecast changes with your category teams.",
+        "I also built WordPress websites for two business clients, working through their briefs and revisions to launch. My work has involved explaining findings and changes to people with different requirements, alongside managing assignments with separate specifications and deadlines."
+      ],
+      "closing": "Thanks for your time.",
+      "private_notes": "Current employer advert reviewed 22 October 2026. It explicitly represents an existing vacancy while accepting applications for current and future hiring opportunities. Toronto; typical hiring range C$53,000–70,000, broadband C$53,000–88,000. Undergraduate business degree matches; forecasting/merchandising/marketing experience is an asset rather than a stated mandatory tenure. Confirmed Excel PivotTables/VLOOKUP supplies concrete evidence for intermediate Excel, but does not establish advanced Excel or forecasting models. No JDA experience claimed. Full-time hours, employment term, work arrangement and current application questions are not established by the retrieved body and remain checks before applying. No new application or submission-ready claim; preserve current browser history and complete independent PDF review.",
+      "source_paths": [
+        "site/PROJECT_INSTRUCTIONS_V15.md",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json",
+        "site/authoring/current_preferences.md",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json",
+        "research/backlog/fetch2-04.md"
+      ],
+      "source_hashes": {
+        "site/PROJECT_INSTRUCTIONS_V15.md": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+        "site/authoring/current_preferences.md": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+        "research/backlog/fetch2-04.md": "5fbc2b111159cf3d732b4b0ef50d95546f2370ad74b44cb31dc7acdb0fcadd0b"
+      },
+      "requirements_map": [
+        {
+          "requirement": "Undergraduate degree, preferably Business or related",
+          "evidence": "BA (Hons) Marketing Management, 2:1",
+          "status": "supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Intermediate or advanced Excel using analytics to turn data into recommendations",
+          "evidence": "Confirmed Excel PivotTables/VLOOKUP; academic SPSS analysis supports analytical reasoning. No advanced blanket claim.",
+          "status": "supported_with_limits",
+          "source": "site/authoring/current_preferences.md"
+        },
+        {
+          "requirement": "Forecasting, merchandising, marketing or retail experience is an asset",
+          "evidence": "Marketing education and freelance business websites; no commercial demand-forecasting delivery claimed.",
+          "status": "asset_partially_supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Cross-functional stakeholder work and written/verbal communication",
+          "evidence": "Two business-client website projects and paid explanations of review findings. Enterprise category-team work unestablished.",
+          "status": "partially_supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Construct forecasts in JDA and monitor demand variances",
+          "evidence": "Adjacent quantitative analysis and review; no JDA or demand-forecasting experience established.",
+          "status": "learning_requirement",
+          "source": "research/backlog/fetch2-04.md"
+        },
+        {
+          "requirement": "Full-time employee scope and Toronto schedule",
+          "evidence": "Toronto and salary meet geographical/pay scope; exact hours, employee term and work arrangement unconfirmed.",
+          "status": "unresolved",
+          "source": "research/backlog/fetch2-04.md"
+        }
+      ],
+      "contact": {
+        "name": "Daniel Spurr",
+        "location": "Toronto, ON",
+        "phone": "(437) 432-1860",
+        "email": "danielspurr60@gmail.com",
+        "website": "sciencedaniel.ca"
+      },
+      "author": "/root/draft_analyst_backlog",
+      "prepared_at": "2026-10-22",
+      "document_state": "Draft for independent review; role-specific holds remain",
+      "cover_word_count": 126,
+      "summary_word_count": 34,
+      "checks": {
+        "source_read": true,
+        "prior_dashboard_match": true,
+        "no_excluded_history": true,
+        "employment_dates_checked": true,
+        "cover_words": 126,
+        "pdf_review": "not rendered by author",
+        "form_check": "not inspected; screening requirements unresolved",
+        "stop_slop_self_review": {
+          "directness": 9,
+          "rhythm": 8,
+          "trust": 9,
+          "authenticity": 8,
+          "density": 9
+        }
+      }
+    },
+    {
+      "id": "O22-MANULIFE",
+      "uid": "ced91336bdedd22d7604",
+      "employer": "Manulife",
+      "title": "Member Setup Specialist",
+      "requisition": "JR26090400",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Spcialiste-bilingue-de-la-mise-en-place-des-participants_JR26090400-1",
+      "subtitle": "Data Review & Client Project Support",
+      "summary": "Marketing Management graduate with paid experience reviewing numerical consistency and documenting corrections. Uses Excel PivotTables and VLOOKUP, with freelance WordPress client projects and academic survey analysis. Seeking to support Manulife’s member-data checks and client implementation work.",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence; checked numerical consistency and citations, documented errors and explained corrections to project leads."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance AI response evaluation and text revision",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text for freelance assignments."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "org": "Business website projects",
+          "role": "Freelance client experience",
+          "date": "",
+          "bullets": [
+            "Built WordPress websites for two businesses, working from client briefs through content revisions and launch; discussed requirements and changes with clients."
+          ]
+        },
+        {
+          "org": "Climate-attitudes survey analysis",
+          "role": "Academic coursework | King's College London",
+          "date": "2024",
+          "bullets": [
+            "Analysed survey responses in SPSS using cross-tabulations and Pearson chi-square tests; produced demographic tables and charts, and assessed sampling limits."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "University of Greenwich",
+          "date": "2023",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "detail": "Study abroad at Hochschule München."
+        },
+        {
+          "org": "King's College London",
+          "date": "Awarded January 2025",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit"
+        }
+      ],
+      "skills": [
+        [
+          "Analysis",
+          "Excel PivotTables and VLOOKUP; academic SPSS survey analysis; numerical and source checks."
+        ],
+        [
+          "Communication",
+          "PowerPoint presentations; client briefs and revisions; WordPress; basic Outlook email and calendar."
+        ]
+      ],
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "projects_label": "Selected Projects",
+      "greeting": "Hi Manulife team,",
+      "cover_paragraphs": [
+        "I’m applying for Member Setup Specialist at Manulife, with paid data-review experience and freelance work taking business websites from client brief through revisions and launch.",
+        "At Outlier, I reviewed scientific AI outputs for factual accuracy and numerical consistency. I documented discrepancies and explained corrections to project leads while handling assignments with different specifications and deadlines. I use Excel PivotTables and VLOOKUP, and analysed survey responses in SPSS during my MSc. I could contribute careful checks and clear issue notes when your team compares client eligibility data or investigates a file discrepancy.",
+        "My client work has involved discussing requirements and changes for two business websites. Group-benefits administration would be a new area for me, and I would need to learn your file specifications and administrative systems. I can bring experience working through client revisions and explaining the changes I make."
+      ],
+      "closing": "Thanks for your time.",
+      "private_notes": "Selective-stretch preparation only. Current employer advert reviewed 22 October; existing full-time hybrid vacancy, Toronto among four locations; closes 26 October 2026, no closing time/timezone observed. Required technical-role experience remains an equivalency gap: WordPress client projects and AI-output review do not prove large-file manipulation, benefits-system implementation or administrative-system expertise. Large-file review/manipulation is preferred within the technical-role clause. Confirmed PivotTables/VLOOKUP provides bounded Excel evidence, not a blanket advanced Office claim. Client communication comes only from supported business website projects. Advert lists C$52,650–87,750 for Montreal and explicitly directs other locations to obtain their local range; Toronto base must exceed C$50,000. Current English body has no French requirement despite the bilingual French URL slug; preserve the mismatch and verify any language screening. Group Benefits experience is an asset. Final form, current application history and independent PDF review remain unresolved; no application submitted.",
+      "source_paths": [
+        "site/PROJECT_INSTRUCTIONS_V15.md",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json",
+        "site/authoring/current_preferences.md",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json",
+        "research/backlog/fetch2-08.md"
+      ],
+      "source_hashes": {
+        "site/PROJECT_INSTRUCTIONS_V15.md": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+        "site/authoring/current_preferences.md": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962",
+        "research/backlog/fetch2-08.md": "9fee73e623be2200befcc69924a18737b1b74242eee69774aa9ab25a6e8aa3e2"
+      },
+      "requirements_map": [
+        {
+          "requirement": "Experience in a technical role, preferably review/manipulation of large data files",
+          "evidence": "Freelance WordPress delivery and paid AI-output review are adjacent. Formal technical-role equivalence and large-file manipulation are not established.",
+          "status": "unresolved",
+          "source": "research/backlog/fetch2-08.md"
+        },
+        {
+          "requirement": "MS Office with intermediate to advanced Excel",
+          "evidence": "Excel PivotTables/VLOOKUP and PowerPoint confirmed; basic Outlook. Advanced Excel or broad advanced Office not established.",
+          "status": "supported_with_limits",
+          "source": "site/authoring/candidate-profile/versions/2026-10-19.1.json"
+        },
+        {
+          "requirement": "Analytical, investigative and problem-solving skill",
+          "evidence": "Paid source/numerical checks and documented corrections; academic survey analysis.",
+          "status": "supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Client relationship building and customer service",
+          "evidence": "Two freelance business website projects, client briefs and revisions; no excluded service employment used.",
+          "status": "partially_supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Post-secondary degree or equivalent",
+          "evidence": "Marketing Management BA and climate-policy MSc.",
+          "status": "supported",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Group Benefits knowledge, member-data systems, file specifications and uploads",
+          "evidence": "No established benefits-administration or member-system experience. Group Benefits knowledge is an asset; systems learning remains necessary.",
+          "status": "learning_requirement",
+          "source": "research/backlog/fetch2-08.md"
+        },
+        {
+          "requirement": "Toronto employment, pay and language",
+          "evidence": "Full-time Toronto hybrid option; pay range references Montreal; English body has no French clause despite URL wording.",
+          "status": "partially_supported",
+          "source": "research/backlog/fetch2-08.md"
+        }
+      ],
+      "contact": {
+        "name": "Daniel Spurr",
+        "location": "Toronto, ON",
+        "phone": "(437) 432-1860",
+        "email": "danielspurr60@gmail.com",
+        "website": "sciencedaniel.ca"
+      },
+      "author": "/root/draft_analyst_backlog",
+      "prepared_at": "2026-10-22",
+      "document_state": "Draft for independent review; role-specific holds remain",
+      "cover_word_count": 139,
+      "summary_word_count": 36,
+      "checks": {
+        "source_read": true,
+        "prior_dashboard_match": true,
+        "no_excluded_history": true,
+        "employment_dates_checked": true,
+        "cover_words": 139,
+        "pdf_review": "not rendered by author",
+        "form_check": "not inspected; screening requirements unresolved",
+        "stop_slop_self_review": {
+          "directness": 9,
+          "rhythm": 8,
+          "trust": 9,
+          "authenticity": 8,
+          "density": 9
+        }
+      }
+    }
+  ]
+}

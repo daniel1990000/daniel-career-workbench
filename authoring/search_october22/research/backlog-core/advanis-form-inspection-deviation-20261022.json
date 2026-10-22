@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-22",
+  "url": "https://surveys.advanis.ca/mrapplication",
+  "run_id": "17f98214-0328-42d2-89dd-d8aa2d9f4a7b",
+  "run_url": "https://agent.tinyfish.ai/runs/17f98214-0328-42d2-89dd-d8aa2d9f4a7b",
+  "intended_scope": "Read-only inspection; do not enter answers or create an applicant record; stop before applicant input.",
+  "observed": [
+    "Public landing page has a Start button and returning applicant ID field.",
+    "Start opens position-selection questionnaire with Associate Analyst, Co-op/student intern, Analyst, Senior Analyst, Statistical Analyst, Project Manager and Consultant options.",
+    "Automation selected a position and reached referral-source page. The result does not name which option was selected.",
+    "A persistent anonymous survey Application ID was created.",
+    "No candidate contact details, file upload, final submit or application completion was reported. Inspected pages were landing, position selection and referral source."
+  ],
+  "deviation": "Automation advanced past the instructed stop point by selecting a role and creating an anonymous survey record. It must not be classified as a submitted candidate application.",
+  "anonymous_survey_id": "18-634-110-1013",
+  "final_observed_page": "https://surveys.advanis.ca/posthandler?page=Q5&...",
+  "unresolved": [
+    "Later eligibility questions unseen",
+    "Full-time hours not established by inspected form pages",
+    "Ontario remote eligibility not established by inspected form pages"
+  ],
+  "next_action": "No further form interaction for this document-preparation task. Keep Advanis screening incomplete and prepared-held."
+}

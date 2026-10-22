@@ -1,0 +1,111 @@
+{
+  "id": "backlog-advanis-analyst",
+  "uid": "ee076f51a52ca6740c2a",
+  "employer": "Advanis",
+  "title": "Market and Social Research: Analyst",
+  "requisition": "",
+  "url": "https://advanis.net/wp-content/uploads/2022/10/Advanis-Analyst-Job-Posting.pdf",
+  "subtitle": "Market and social research | SPSS survey analysis and reporting",
+  "summary": "Marketing graduate with a climate-policy MSc, academic SPSS survey analysis and stakeholder-interview research. Paid AI review work adds source verification and written feedback. Client website projects bring experience translating business briefs into content and communicating through revisions.",
+  "experience": [
+    {
+      "org": "DataAnnotation",
+      "role": "Freelance AI Response Evaluation & Text Revision",
+      "date": "March 2026 - present",
+      "bullets": [
+        "Evaluate AI responses and revise text in ongoing freelance assignments."
+      ]
+    },
+    {
+      "org": "Outlier.AI",
+      "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+      "date": "November 2024 - September 2026",
+      "bullets": [
+        "Reviewed AI-generated scientific, environmental, policy and humanities content against source evidence and project criteria."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "org": "King's College London",
+      "role": "SPSS survey analysis | Practising Social Research coursework",
+      "date": "MSc coursework",
+      "bullets": [
+        "Analysed a UK climate-attitudes survey in IBM SPSS, tabulating demographics by age and region and creating stacked bar charts.",
+        "Used cross-tabulations and Pearson chi-square tests to examine education and climate opinions; assessed sampling decisions and survey-design limitations."
+      ]
+    },
+    {
+      "org": "King's College London",
+      "role": "MSc dissertation: Blue Belt governance in St Helena",
+      "date": "2024",
+      "bullets": [
+        "Combined semi-structured stakeholder interviews with policy-document analysis to examine governance of St Helena's UK Blue Belt Programme.",
+        "Used NVivo for initial coding and synthesized the interview and documentary evidence in a 9,850-word dissertation, explaining the methods and findings."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "org": "King's College London",
+      "date": "Awarded January 2025",
+      "degree": "MSc Climate Change: Environment, Science & Policy",
+      "grade": "Merit"
+    },
+    {
+      "org": "University of Greenwich",
+      "date": "2023",
+      "degree": "BA (Hons) Marketing Management",
+      "grade": "2:1"
+    }
+  ],
+  "skills": [
+    [
+      "Analysis",
+      "Academic SPSS and NVivo; Excel PivotTables and VLOOKUP"
+    ],
+    [
+      "Communication",
+      "Survey charts; PowerPoint presentations; research writing; client briefs and revisions"
+    ]
+  ],
+  "section_order": [
+    "projects",
+    "experience",
+    "education",
+    "skills"
+  ],
+  "projects_label": "Projects",
+  "greeting": "Hi Advanis team,",
+  "cover_paragraphs": [
+    "I'm applying for the Analyst role because it combines survey work with research on how people make decisions. My Marketing Management BA and climate-policy MSc led me to both commercial questions and public-policy research.",
+    "In SPSS coursework, I analysed a UK climate-attitudes survey, built demographic tables and stacked bar charts, and used cross-tabulations and Pearson chi-square tests to examine associations. I also assessed sampling decisions and limits in the survey design. For my MSc dissertation, I combined stakeholder interviews, NVivo coding and policy documents in a 9,850-word study of Blue Belt governance in St Helena.",
+    "My paid work at Outlier involved checking AI-generated claims, citations and data consistency and explaining corrections. I have also built two business WordPress sites, working with clients from brief to launch. I would bring those examples of analysis, research writing and client communication to your project teams."
+  ],
+  "closing": "Best,",
+  "source_paths": [
+    "research/backlog-core/live-fetch-20261022.json",
+    "research/backlog-core/advanis-current.pdf",
+    "research/backlog-core/advanis-current.txt",
+    "research/backlog-core/advanis-current.metadata.json",
+    "site/authoring/search_october20/evidence/advanis.json",
+    "site/authoring/Daniel_Spurr_Project_Instructions_v15.md",
+    "site/authoring/candidate-profile/versions/2026-10-19.1.json",
+    "research/backlog-core/advanis-form-inspection-deviation-20261022.json"
+  ],
+  "editorial_checks": {
+    "resume_words_excluding_common_header": 265,
+    "summary_words": 37,
+    "cover_words_excluding_greeting_closing": 142,
+    "maximum_projects": 2,
+    "experience_entries": 2
+  },
+  "author": "/root/draft_backlog_core",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  }
+}

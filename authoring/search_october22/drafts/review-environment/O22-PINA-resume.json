@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "receiptId": "O22-independent-environment-O22-PINA-resume-51fe9d0f1a69",
+  "uid": "4812b208f4b23bb10bb8",
+  "id": "O22-PINA",
+  "employer": "York University, Connected Minds",
+  "title": "Project Coordinator, Policy Impact Network Accelerator",
+  "kind": "resume",
+  "path": "dist/search-october22/O22-PINA/Daniel_Spurr_resume.pdf",
+  "sha256": "51fe9d0f1a69e793cc548e26eb783d2ad37485b704acc6ab7346e86191c454f6",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "author": "draft_research",
+  "parentEditor": "/root",
+  "reviewer": "/root/review_pdf_environment",
+  "independent": true,
+  "reviewedAt": "2026-10-22T07:38:03.895745+00:00",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-10-19.1.json",
+  "vacancyEvidenceRef": "authoring/search_october22/research/raw/pina.raw",
+  "candidateEvidence": [
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    }
+  ],
+  "vacancyEvidence": {
+    "reference": "authoring/search_october22/research/raw/pina.raw",
+    "sha256": "90987712b371964db3266003a5f00c68d0df26c1803f0a313ab3ffec25f2357d",
+    "jsonPath": null,
+    "url": "https://www.yorku.ca/research/wp-content/uploads/sites/848/2026/10/CM-PINA-Project-Coordinator-Job-Description.pdf"
+  },
+  "editableSourceRef": "dist/search-october22/O22-PINA/editable_content.json",
+  "editableSourceSha256": "7ef8b6a423354fa6a2c2e9efe9b88a486c151e1758449746a4298c27215f4f1e",
+  "pageInspections": [
+    {
+      "page": 1,
+      "renderRef": "work/search-october22/pdf-pages/O22-PINA-resume-page-1.png",
+      "renderSha256": "23211b3c248e281dc6ad012d3b12198ecf10374cd1380a00b769281e8a0199e4",
+      "inspected": true,
+      "status": "passed",
+      "notes": "Viewed actual full-page render with view_image after final PDF freeze; name/contact spacing, section labels, body, margins and page ending are readable and unclipped."
+    }
+  ],
+  "factualNotes": [
+    "Checked employer/title and requested application format against full retained advert.",
+    "Checked current DataAnnotation and past Outlier dates, title boundaries, degrees, contact facts, academic methods, independent AI-assisted work and two-client website evidence against retained candidate sources.",
+    "Academic research is labelled academic; no professional clinical, GHG/accounting, investment, regulatory-delivery, staff-management or excluded service-work claim introduced.",
+    "Dissertation original pp18 and21 directly supports Teams interviews, interview guide, consent, pseudonymisation and university data-protection practices where used."
+  ],
+  "automatedBindingChecks": {
+    "sha256": "passed",
+    "pageCount": "passed",
+    "renderPixelsMatchActualPdf": "passed",
+    "textExtraction": "passed",
+    "contactAndLinkAnnotations": "passed",
+    "bounds": "passed",
+    "excludedHistory": "passed"
+  },
+  "applicationClearance": false,
+  "applicationHold": "Three-year coordination tenure and event/administrative delivery remain unestablished. No clearance.",
+  "reviewLimit": "Independent AI document review against retained evidence and actual rendered pages. It does not verify employment externally, clear eligibility, inspect final employer forms or establish a submission.",
+  "bindingValidation": {
+    "status": "passed",
+    "sha256": "51fe9d0f1a69e793cc548e26eb783d2ad37485b704acc6ab7346e86191c454f6",
+    "pageCount": 1,
+    "receiptId": "O22-independent-environment-O22-PINA-resume-51fe9d0f1a69",
+    "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "receiptId": "review-20261022-backlog-O22-UHN-ABODE-resume",
+  "reviewedAt": "2026-10-22T07:46:31.827075+00:00",
+  "uid": "6195a616299e342b1313",
+  "roleId": "O22-UHN-ABODE",
+  "kind": "resume",
+  "path": "dist/search-october22/O22-UHN-ABODE/Daniel_Spurr_resume.pdf",
+  "sha256": "0dbee72c406ef2217d2665c3cd1f5616e01ab2b40473479c394d9f736b74be8b",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "reviewer": "/root/review_pdf_backlog",
+  "author": "/root/draft_backlog_core",
+  "parentEditor": "/root",
+  "candidateEvidenceRef": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+  "candidateEvidence": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "pagesRead": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "supports": "Semi-structured stakeholder interviews; signed consent forms and participant information sheets; university data-protection procedures; initial NVivo coding and documentary analysis. Academic social research, not clinical informed-consent delivery."
+    }
+  ],
+  "vacancyEvidence": [
+    {
+      "reference": "authoring/search_october22/research/fresh-secondary-evidence/130-current.txt",
+      "sha256": "63e0dd09aac1ca7c8352b35b528d6f5dc202c68016083846322b9187df74044f"
+    }
+  ],
+  "editableSourceRef": "authoring/search_october22/content.json",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "inspectionMethod": "Viewed actual rendered page 1 through view_image, checked extracted PDF text against original dissertation pp18–21, retained current vacancy and candidate evidence, and verified exact PDF bytes/page count.",
+  "pageInspections": [
+    {
+      "page": 1,
+      "render": "work/search-october22/pdf-pages/O22-UHN-ABODE-resume-page-1.png",
+      "renderSha256": "20e30b6e5c7f79a1e810c3ba4e17002ea12a09278b106ce84630dcdaf3864ab8",
+      "status": "passed",
+      "observations": "Legible Newsreader/Libre Franklin text; clear header, section labels and margins; no overlap, clipping, broken glyphs or spillover. Academic research is labelled and no clinical or GCP competence is claimed. Current DataAnnotation and past Outlier dates are distinct."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+    "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+  ],
+  "outstandingRoleNotes": "Conditional prepared draft only; screening is incomplete and it is not cleared for submission. Current UHN advert reviewed October 22, 2026: Toronto General Hospital; temporary full-time approximately 18 months; 37.5 hours/week; C$28.18–35.23/hour; advertised annual C$54,951–68,699; closing November 4, 2026 with no cutoff time given. Mandatory health-related diploma or equivalent remains an employer-equivalence question for the climate-policy MSc. Required 3–6 months related experience may potentially draw on academic research, but precise duration and employer acceptance are not established. Clinical/research setting training/experience is strongly preferred; clinical research specifically is preferred. Knowledge of GCP and research ethics is required; academic interview ethics is evidenced, but GCP knowledge/training is not established and cannot be assumed satisfied by later UHN study training. Academic interview consent and data protection must not be presented as clinical informed-consent delivery, patient recruitment, REB submission, chart review, adverse-event monitoring or clinical study-data proficiency. REDCap preferred and EPIC asset are unestablished; no such claims made. Actual printed work-permit conditions remain unknown and matter because this role performs participant-facing healthcare research duties; month-only open work permit expiry February 2029 does not establish clearance of any healthcare restriction. Exact form questions, study eligibility and patient-facing permit conditions remain holds. No form interaction, application, message or employer action performed. PDF rendering and independent review remain with primary agent."
+}

@@ -1,0 +1,189 @@
+{
+  "author": "/root/draft_backlog_core",
+  "prepared_at": "2026-10-22",
+  "scope": "One conditional UHN ABODE pair from retained current advert; no application or form interaction.",
+  "roles": [
+    {
+      "id": "O22-UHN-ABODE",
+      "uid": null,
+      "employer": "University Health Network",
+      "title": "Clinical Research Study Assistant",
+      "requisition": "744000156650429",
+      "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000156650429-clinical-research-study-assistant",
+      "subtitle": "Research Support | Interviews, Survey Analysis and Evidence Review",
+      "summary": "Climate policy MSc graduate with academic interview research and evidence synthesis on St Helena governance, plus SPSS survey coursework. Paid AI review work includes source checks and documented corrections. Academic research includes interview consent and university data-protection procedures.",
+      "experience": [
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance AI response evaluation and text revision",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text in current freelance work."
+          ]
+        },
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Checked scientific and policy AI outputs against source evidence; reviewed data consistency and citations, documented corrections and handled concurrent project requirements."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "org": "King's College London",
+          "role": "MSc dissertation: Blue Belt governance in St Helena",
+          "date": "2024",
+          "bullets": [
+            "Conducted semi-structured stakeholder interviews using participant information sheets, signed interview-consent forms and university data-protection procedures.",
+            "Used NVivo for initial coding and combined interview findings with policy documents in a 9,850-word dissertation."
+          ]
+        },
+        {
+          "org": "King's College London",
+          "role": "SPSS survey analysis | Academic coursework",
+          "date": "MSc coursework",
+          "bullets": [
+            "Analysed climate-attitudes survey data using demographic tables, charts, cross-tabulations and Pearson chi-square tests; assessed sampling and methodological limitations."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "date": "Awarded January 2025",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit"
+        },
+        {
+          "org": "University of Greenwich",
+          "date": "2023",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "detail": "Study abroad at Hochschule München."
+        }
+      ],
+      "skills": [
+        [
+          "Research",
+          "Academic NVivo and SPSS; interviews; evidence synthesis"
+        ],
+        [
+          "Office",
+          "Excel PivotTables/VLOOKUP; PowerPoint; basic Outlook calendars and email"
+        ]
+      ],
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "projects_label": "Selected Academic Research",
+      "greeting": "Hi Breast Surgical Oncology team,",
+      "cover_paragraphs": [
+        "I'm applying for the Clinical Research Study Assistant position supporting the ABODE study portfolio. During my MSc at King's College London, I conducted semi-structured stakeholder interviews for research on St Helena's Blue Belt Programme. The academic project used participant information sheets, signed interview-consent forms and university data-protection procedures.",
+        "I used NVivo for initial interview coding and combined the findings with policy documents in a 9,850-word dissertation. Separate SPSS coursework involved survey-data tables, charts, cross-tabulations and chi-square tests. At Outlier, I checked evidence and citations in AI-generated content and documented corrections against project requirements.",
+        "I would bring those research and review methods to the team's study records, data checks and participant communications, working within UHN's protocols and study-specific training requirements."
+      ],
+      "closing": "Thanks for your time.",
+      "private_notes": "Conditional prepared draft only; screening is incomplete and it is not cleared for submission. Current UHN advert reviewed October 22, 2026: Toronto General Hospital; temporary full-time approximately 18 months; 37.5 hours/week; C$28.18–35.23/hour; advertised annual C$54,951–68,699; closing November 4, 2026 with no cutoff time given. Mandatory health-related diploma or equivalent remains an employer-equivalence question for the climate-policy MSc. Required 3–6 months related experience may potentially draw on academic research, but precise duration and employer acceptance are not established. Clinical/research setting training/experience is strongly preferred; clinical research specifically is preferred. Knowledge of GCP and research ethics is required; academic interview ethics is evidenced, but GCP knowledge/training is not established and cannot be assumed satisfied by later UHN study training. Academic interview consent and data protection must not be presented as clinical informed-consent delivery, patient recruitment, REB submission, chart review, adverse-event monitoring or clinical study-data proficiency. REDCap preferred and EPIC asset are unestablished; no such claims made. Actual printed work-permit conditions remain unknown and matter because this role performs participant-facing healthcare research duties; month-only open work permit expiry February 2029 does not establish clearance of any healthcare restriction. Exact form questions, study eligibility and patient-facing permit conditions remain holds. No form interaction, application, message or employer action performed. PDF rendering and independent review remain with primary agent.",
+      "source_paths": [
+        "research/fresh-secondary-evidence/130-current.txt",
+        "research/fresh-secondary-evidence/fetch1.json",
+        "site/authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+        "research/uhn-dissertation-text.txt",
+        "site/PROJECT_INSTRUCTIONS_V15.md",
+        "site/authoring/Daniel_Spurr_Project_Instructions_v15.md",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json"
+      ],
+      "requirements_map": [
+        {
+          "requirement": "Health-related community college diploma or equivalent",
+          "status": "unresolved_equivalence",
+          "evidence": "MSc Climate Change: Environment, Science & Policy and Marketing BA; no health qualification established. Employer must accept the academic route as equivalent.",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "3–6 months related experience; clinical research preferred",
+          "status": "conditional_academic_evidence",
+          "evidence": "Dissertation stakeholder interviews, consent and qualitative analysis; SPSS survey coursework. Exact relevant months and employer interpretation remain unconfirmed. No clinical employment claimed.",
+          "source": "site/authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf"
+        },
+        {
+          "requirement": "Processing, handling and storage of study data",
+          "status": "supported_academically_with_limits",
+          "evidence": "Dissertation methods pp 18–21 describe recorded interviews, transcripts, initial NVivo coding, signed consent, pseudonymisation in report and storage under university data-protection policies. This is academic social research, not clinical study-data or chart-review experience.",
+          "source": "research/uhn-dissertation-text.txt"
+        },
+        {
+          "requirement": "Knowledge of GCP and research ethics",
+          "status": "gcp_knowledge_hold",
+          "evidence": "Dissertation documents academic research ethics approval and participant information/consent. No GCP course, certification or applied knowledge established. UHN required training does not remove this baseline qualification.",
+          "source": "research/fresh-secondary-evidence/130-current.txt"
+        },
+        {
+          "requirement": "Professional participant communication and protocol adherence",
+          "status": "transferable_with_limits",
+          "evidence": "Academic stakeholder interviews and paid review against project specifications; no patient-facing or clinical protocol experience claimed.",
+          "source": "site/PROJECT_INSTRUCTIONS_V15.md"
+        },
+        {
+          "requirement": "Microsoft Office; REDCap preferred; EPIC asset",
+          "status": "partial_supported",
+          "evidence": "Confirmed Excel PivotTables/VLOOKUP, PowerPoint and basic Outlook. No blanket Office proficiency, REDCap or EPIC claim.",
+          "source": "site/authoring/candidate-evidence/outlook-confirmation-20261017.json"
+        },
+        {
+          "requirement": "Full-time employee, Toronto, annual base above C$50,000",
+          "status": "supported",
+          "evidence": "Toronto General Hospital; temporary full-time approximately 18 months; 37.5 hours/week; C$28.18–35.23/hour and annual C$54,951–68,699 stated.",
+          "source": "research/fresh-secondary-evidence/130-current.txt"
+        },
+        {
+          "requirement": "Work authorization suitable for patient-facing healthcare research",
+          "status": "permit_conditions_hold",
+          "evidence": "Open permit through February 2029 month only is confirmed. Printed conditions and clearance for healthcare-related duties are unknown. Exact employer question/form remains uninspected.",
+          "source": "site/authoring/candidate-profile/versions/2026-10-19.1.json"
+        }
+      ],
+      "contact": {
+        "name": "Daniel Spurr",
+        "location": "Toronto, ON",
+        "phone": "(437) 432-1860",
+        "email": "danielspurr60@gmail.com",
+        "website": "sciencedaniel.ca"
+      },
+      "author": "/root/draft_backlog_core",
+      "prepared_at": "2026-10-22",
+      "document_state": "Conditional draft for independent review; unresolved mandatory gates remain",
+      "checks": {
+        "source_read": true,
+        "prior_dashboard_match": "new role; uid null as assigned by primary agent",
+        "no_excluded_history": true,
+        "employment_dates_checked": true,
+        "pdf_review": "not rendered by author",
+        "form_check": "not interacted with; exact screening questions unresolved",
+        "academic_consent_source": "Dissertation methods and ethical considerations pp18–21 plus participant information appendix; not clinical consent experience",
+        "resume_words": 223,
+        "cover_words": 119,
+        "summary_words": 38
+      },
+      "summary_word_count": 38,
+      "resume_word_count": 223,
+      "cover_word_count": 119,
+      "source_hashes": {
+        "research/fresh-secondary-evidence/130-current.txt": "63e0dd09aac1ca7c8352b35b528d6f5dc202c68016083846322b9187df74044f",
+        "research/fresh-secondary-evidence/fetch1.json": "97e4534e67dfa16ee26f448a4f9b10d0b21f11a6dc139d2e59f73de82e2d51cf",
+        "site/authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+        "research/uhn-dissertation-text.txt": "4e08e7be94a174ccc69bbf504486bddace2d9f31568c423f3bcedd6cc4f2b395",
+        "site/PROJECT_INSTRUCTIONS_V15.md": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+        "site/authoring/Daniel_Spurr_Project_Instructions_v15.md": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+        "site/authoring/candidate-profile/versions/2026-10-19.1.json": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+        "site/authoring/candidate-evidence/outlook-confirmation-20261017.json": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+      }
+    }
+  ]
+}

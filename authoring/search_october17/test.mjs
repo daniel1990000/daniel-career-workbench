@@ -13,9 +13,11 @@ const files=['data.js','pr-data.js','availability-data.js','search-october06-dat
 for(const f of files)vm.runInContext(execFileSync('git',['show','6c924749409835120f673c5277e4cfb9eca12a03:dist/'+f],{encoding:'utf8',maxBuffer:12e6}),before);
 const oldMap=new Map();for(const name of ['jobs','history','held','completed','imports','additions','weekend','blue','expansion','september26','october05','october06','october10','october13','october16'])for(const r of before.window.CAREER_DATA[name]||[])oldMap.set(r.uid,r);for(const r of before.window.PR_DATA.jobs){const uid=r.career_uid||r.uid||r.id;if(!oldMap.has(uid))oldMap.set(uid,{...r,uid});}const old=[...oldMap.values()];
 const current=readDashboard('dist').rows;
+const october22Fills=new Set(fs.existsSync('authoring/search_october22/backlog-completion.json')?JSON.parse(fs.readFileSync('authoring/search_october22/backlog-completion.json')).items.filter(r=>r.disposition==='prepared_current_with_checks').map(r=>r.uid):[]);
 for(const r of old){const found=current.find(j=>j.uid===(r.uid||r.career_uid));assert(found);for(const k of ['id','title','employer','resume_path','letter_path','done_marked_at','applied','submitted_date','initial_stage']){
  const historicalKey={resume_path:'resume',letter_path:'letter'}[k];
- if(historicalKey&&found.current_pair_files&&found[k]!==r[k]){assert.equal(found.historical_document_paths?.[historicalKey],r[k],`${r.uid}: original ${k}`);assert(fs.existsSync('dist/'+r[k]));}
+ if(historicalKey&&!r[k]&&october22Fills.has(r.uid)){assert(found[k].startsWith('search-october22/'));assert(fs.existsSync('dist/'+found[k]));}
+ else if(historicalKey&&found.current_pair_files&&found[k]!==r[k]){assert.equal(found.historical_document_paths?.[historicalKey],r[k],`${r.uid}: original ${k}`);assert(fs.existsSync('dist/'+r[k]));}
  else assert.equal(found[k],r[k],`${r.uid}: ${k}`);
 }}
 const oldUIDs=new Set(old.map(r=>r.uid||r.career_uid)),oldKeys=new Set(old.flatMap(r=>[r.url,r.application_url].filter(Boolean).map(identity)));

@@ -1,0 +1,60 @@
+from pathlib import Path
+import json,hashlib,re,datetime,collections
+B=Path(__file__).resolve().parents[2]
+S=B/'site/authoring/career-ops/runs/2026-10-22T07-20-17-830Z'
+OUT=Path(__file__).parent
+leads=json.loads((S/'result.json').read_text())['leads']
+history=json.loads((OUT/'history-matches.json').read_text())
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+# Decisions follow the complete retained text; missing qualifications are never inferred from titles.
+decisions={
+87:('deprioritize_experience','Minimum degree plus six years relevant environment/energy/sustainable-design experience; infrastructure decarbonization and corporate frameworks also required. MSc subject overlap does not establish this tenure.'),
+130:('conditional_new_candidate','New full-time 18-month breast surgical oncology research assistant accepts health-related diploma or equivalent and 3–6 months related experience. Academic stakeholder interviews, data handling and consent provide transferable evidence. Health-degree equivalence, GCP/clinical research knowledge, Office breadth, printed permit conditions and the employer form remain unresolved.'),
+149:('deprioritize_experience','Minimum one year community-based research or service delivery is not established; relevant health-related diploma also remains an equivalence question. Work with homelessness is a strong asset, not incorrectly labelled mandatory.'),
+164:('blocked_evidence','Equivalent health education and 3–6 months related experience are possible routes, but the full advert lists EPIC or another electronic medical record system experience without an asset qualifier. This is not established. Patient-facing and palliative-care work carry additional practical checks.'),
+165:('held_existing_discovery','Previously saved TBI Research Analyst I, distinct requisition 744000154462139. Research methods overlap, but health-related degree equivalence, minimum one year related experience, reference-management software and broader Office proficiency remain unestablished. No new vacancy or duplicate packet claim.'),
+176:('outside_fulltime_scope','Body explicitly states temporary part-time,22.5 hours/week. Oracle/REDCap database development and SQL are also unsupported. Preserve body over older metadata.'),
+298:('blocked_experience_and_licence','SLR requires6–12 years preparing human-health/ecological risk assessments, professional membership eligibility and a valid driver licence. Neither professional tenure nor licence is established.'),
+299:('blocked_experience_and_licence','Minimum10 years environmental planning/compliance/execution on linear infrastructure; valid driver licence and independent travel required. Ontario remote label does not remove these gates.'),
+300:('blocked_experience','Environmental Planner requires10+ years of experience. A related environmental/policy degree does not establish the mandatory professional tenure.'),
+302:('deprioritize_experience','New permanent municipal role accepts social-science/ecology Masters, but requires considerable public-service evaluation/research and mixed-methods practice. One academic dissertation and SPSS coursework do not establish substantial programme-evaluation delivery or leadership.'),
+303:('blocked_credential','New Health Promotion Specialist requires licensed Registered Nurse status in good standing with the College of Nurses of Ontario, plus considerable harm-reduction/addiction/outreach experience. Candidate has no supported nursing qualification.'),
+309:('blocked_specialist_methods','New Behavioural Scientist requires experimental/quasi-experimental evaluation experience including randomized trials, difference evaluation and propensity-score matching, plus behavioural-science technical depth. SPSS cross-tabulations do not establish those methods.'),
+311:('deprioritize_experience','Considerable program evaluation/QA, complex-project leadership, staff supervision and crisis-response/health/community services experience required. AI-output quality review is a different type and scale of work.'),
+313:('deprioritize_experience','New Housing Consultant requires considerable housing/benefits/nonprofit-grant program delivery and staff management/performance appraisal experience. Current academic/freelance evidence does not establish these.'),
+315:('blocked_unestablished_requirements','Advert requires considerable public-program development, Indigenous-focused delivery, budget/supplier coordination and lived experience as a member of a First Nation, Inuit or Metis community. These are not supplied in candidate evidence; no identity is inferred.'),
+317:('blocked_experience_and_designation','Requires extensive parks/open-space/recreation/land-use planning and eligibility for OALA/RPP/MCIP. Academic GIS and environmental degree do not establish professional planning delivery or designation eligibility.'),
+322:('deprioritize_procurement_requirements','Research Analyst1 is a procurement role requiring considerable RFQ/RFP/NCP drafting, contract/cost analysis and SAP/Ariba systems. Policy research does not establish these competencies. Already covered by policy search.'),
+323:('blocked_technical_requirements','Requires enterprise Esri/ArcGIS, Python/Arcade automation, spatial SQL and ETL tools. Academic QGIS/GEE work does not establish these technologies or professional delivery.'),
+324:('blocked_licence_and_operations','Explicit valid Ontario ClassG licence required; Daniel has no full licence. Wastewater analytical/industrial-process knowledge, environmental inspection/enforcement and sampling are also unestablished.'),
+325:('deprioritize_experience','Considerable complex multi-stakeholder program coordination, senior-management advisory support and executive reporting required. Freelance websites and academic interviews provide partial examples, not the stated breadth.'),
+128:('deprioritize_experience','UHN Project Planner requires minimum3 years architectural/engineering/project-management experience in health or public sector and a relevant specialized degree. Current evidence does not establish this.'),
+157:('blocked_seniority','Program Development Lead requires minimum6 years practical experience,5 years health-services research/knowledge translation,2–4 years grant/scientific writing and successful publications/grants. This exceeds supported experience.'),
+166:('blocked_specialist_experience','Research Agreement Specialist requires3 years practical related experience plus1 year on-the-job training and strong contract-law knowledge. Clinical-trial agreement experience is preferred, but general contractual expertise is required and unsupported.'),
+48:('blocked_technical_research','Complete retained Cohere advert prefers current PhD study but allows exceptional non-PhD candidates; no blanket student exclusion. It nonetheless requires ML model/distributed-training/programming/framework experience not established by AI-response evaluation.'),
+}
+limited={
+9:('scope_limited_internship','UX Research Internship; current-student/technical requirements not fully reviewed in this environmental subset. Full excerpt ends at4000 characters; no qualification conclusion.'),
+25:('existing_discovery_audit','Exact Range5255577007 is already in the99-lead audit; differs from prepared5184178007. Use that audit rather than collapse different requisitions or infer submission.'),
+111:('specialist_laboratory_title','LCMS laboratory research title; not selected for primary environmental/policy preparation. Full qualifications were not recovered in this subset.'),
+131:('specialist_laboratory_title','Eye-institute Research TechnicianIII; laboratory role, full qualifications not individually reviewed in this subset.'),
+138:('specialist_ip_title','Intellectual Property Associate; title selected then deferred to specialist/secondary screening. No eligibility claim from title alone.'),
+140:('specialist_health_economics_title','Scientific AssociateII Health Economics; specialist scientific title. Full advert not individually reviewed in this subset; no inferred degree requirement.'),
+177:('specialist_clinical_title','Clinical Research CoordinatorIII leukemia/BMT; advanced clinical coordination title. Full advert not individually reviewed here; no exact experience claim.'),
+227:('financial_research_title','Equity Research Associate metals/mining is financial research rather than environmental-policy research. Secondary screening may inspect; no exact qualification assertion from title alone.'),
+}
+details=[]
+for i,(decision,reason) in sorted({**decisions,**limited}.items()):
+ j=leads[i];e=[]
+ for suffix in ['-primary.json','.txt']:
+  p=OUT/f'{i:03}{suffix}'
+  if p.exists() and p.stat().st_size:e.append({'reference':str(p.relative_to(B)),'sha256':sha(p)})
+ h=history[i]
+ item={'scanIndex':i,'key':h['key'],'title':j['title'],'company':j['company'],'location':j['location'],'url':j['url'],'decision':decision,'reason':reason,'reviewDepth':'complete_advert'if i in decisions else'title_or_partial_source','sourceEvidence':e,'history':h,'newToBoundedComparison':not(h['existingUIDs']or h['priorDiscovery']or h['sameSessionSixSearch']),'applicationSubmitted':False,'formVerified':False,'eligibilityCleared':False}
+ if i==130:item.update(requisition='744000156650429',salary='C$28.18–35.23/hour; official annual display C$54,951–68,699',hours=37.5,employment='Temporary full-time, approximately18 months',deadlineDay='2026-11-04',deadlineTimeZone='Not specified',fitScore=70,scoreBasis='Subjective transferable evidence38/60, research-lane23/25, practical9/15; not hiring probability or clearance.',nextAction='Parent decision on a conditional packet; preserve health-degree/GCP/permit/form holds and do not duplicate the secondary agent flag.')
+ details.append(item)
+byIndex={x['scanIndex']:x for x in details}
+allTriage=[{'scanIndex':i,'key':history[i]['key'],'company':j['company'],'title':j['title'],'url':j['url'],'scopeDisposition':byIndex[i]['decision']if i in byIndex else'not_selected_for_primary_lane_review','reviewDepth':byIndex[i]['reviewDepth']if i in byIndex else'title_triage_only'}for i,j in enumerate(leads)]
+report={'schema':1,'reviewer':'/root/triage_fresh_environment','reviewedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'All345 fresh scan titles screened for environment, sustainability, climate, ESG, policy and research relevance.32 selected records received bounded review;24 complete adverts read, comprising20fresh primary fetches,3 full retained Workday source captures and1 full retained Ashby body. Other titles remain within the parent secondary-lane workstream, not blanket rejections.','sourceScan':{'reference':str((S/'result.json').relative_to(B)),'sha256':sha(S/'result.json')},'candidateProfile':{'reference':'site/authoring/candidate-profile/versions/2026-10-19.1.json','sha256':sha(B/'site/authoring/candidate-profile/versions/2026-10-19.1.json')},'summary':{'totalScanLeads':len(leads),'selectedRecords':len(details),'completeAdvertsReviewed':len(decisions),'limitedSelectedRecords':len(limited),'newConditionalCandidates':1,'eligibilityCleared':0,'newApplications':0,'decisions':dict(collections.Counter(x['decision']for x in details))},'candidates':[x for x in details if x['decision']=='conditional_new_candidate'],'detailedReviews':details,'allConsideredIdentities':allTriage,'limits':['Exact URLs/requisition identities compared to existing-jobs snapshot and committed prior dashboard leads. No match is bounded novelty, not proof of no past application.','Original provider board descriptions are often blank or truncated; only marked complete_advert records received a complete body review.','No application forms, login, employer contact or submission occurred. Clinical printed-permit conditions and qualification interpretations remain unresolved.','The new UHN candidate was independently flagged by the secondary triage agent; count it once.']}
+(B/'research/fresh-scan-environment.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps(report['summary']))

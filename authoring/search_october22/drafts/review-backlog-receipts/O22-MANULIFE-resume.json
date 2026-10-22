@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "receiptId": "review-20261022-backlog-O22-MANULIFE-resume",
+  "reviewedAt": "2026-10-22T07:35:50.636647+00:00",
+  "uid": "ced91336bdedd22d7604",
+  "roleId": "O22-MANULIFE",
+  "kind": "resume",
+  "path": "dist/search-october22/O22-MANULIFE/Daniel_Spurr_resume.pdf",
+  "sha256": "00926ca6a473fd5fe520ad45c1e0ccf33f6d6e5b7b431005ea38ba2de592323c",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "reviewer": "/root/review_pdf_backlog",
+  "author": "/root/draft_analyst_backlog",
+  "parentEditor": "/root",
+  "candidateEvidenceRef": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+  "vacancyEvidenceRef": "authoring/search_october22/research/backlog/fetch2-08.md",
+  "candidateEvidence": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    }
+  ],
+  "vacancyEvidence": [
+    {
+      "reference": "authoring/search_october22/research/backlog/fetch2-08.md",
+      "sha256": "9fee73e623be2200befcc69924a18737b1b74242eee69774aa9ab25a6e8aa3e2"
+    }
+  ],
+  "editableSourceRef": "authoring/search_october22/content.json",
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "inspectionMethod": "Viewed the current actual rendered page through view_image after the final batch render, read extracted PDF text, and verified exact PDF bytes/page count. WCH and Advanis signature correction was re-inspected.",
+  "pageInspections": [
+    {
+      "page": 1,
+      "render": "work/search-october22/pdf-pages/O22-MANULIFE-resume-page-1.png",
+      "renderSha256": "3a3e073c9494ec0316b5e8c43eb1eaeeac1536eef26216e32d0d813f0ef0fc49",
+      "status": "passed",
+      "observations": "Legible Newsreader/Libre Franklin text; clear name and contact details; no header or sidebar collision, clipping, malformed glyphs or spillover. One-page format with adequate margins. Evidence and degree labels distinguish academic work from paid freelance review."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "This receipt approves factual wording and visual presentation of the exact document bytes only. It does not clear application, eligibility, experience, pay, employee-term, immigration, history or form holds.",
+    "Candidate facts were checked against the retained user-sourced evidence and current profile; independent verification of employment or degrees was not performed."
+  ],
+  "outstandingRoleNotes": "Selective-stretch preparation only. Current employer advert reviewed 22 October; existing full-time hybrid vacancy, Toronto among four locations; closes 26 October 2026, no closing time/timezone observed. Required technical-role experience remains an equivalency gap: WordPress client projects and AI-output review do not prove large-file manipulation, benefits-system implementation or administrative-system expertise. Large-file review/manipulation is preferred within the technical-role clause. Confirmed PivotTables/VLOOKUP provides bounded Excel evidence, not a blanket advanced Office claim. Client communication comes only from supported business website projects. Advert lists C$52,650–87,750 for Montreal and explicitly directs other locations to obtain their local range; Toronto base must exceed C$50,000. Current English body has no French requirement despite the bilingual French URL slug; preserve the mismatch and verify any language screening. Group Benefits experience is an asset. Final form, current application history and independent PDF review remain unresolved; no application submitted."
+}
