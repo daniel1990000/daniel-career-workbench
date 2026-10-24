@@ -871,3 +871,5 @@ and prior submission bytes remain unchanged.
 
 24October2026 | Open | Priority2 | Overlooked-occupation search repeatedly surfaced inventory/insurance-clerk TEER4 duties under coordinator/associate titles. Keep an explicit duty-based TEER risk field before preparation. Completion check: next search contrasts actual lead statement/main duties against official NOC, with no title-only promotion.
 24October2026 | Open | Priority2 | Dayforce RFRK full advert inaccessible through portal/API403; mirrors carry detailed ad. Keep source hold; resolve through ordinary employer UI or user-supplied advert, not a mirror-only live claim.
+
+24 October 2026 release audit: existing Next.js 16.3.8 and Miniflare's pinned Undici 7.29.1 failed the high-severity dependency gate. Updated to registry-available Next.js 16.4.3 and Undici 7.30.1; retained the release audit threshold and require a fresh committed-source gate. Wrangler local validation uses XDG_CONFIG_HOME=/tmp/career-xdg because this saved environment cannot write /home/agent/.config. No production data migration or application action.
