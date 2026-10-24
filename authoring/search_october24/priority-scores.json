@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "createdAt": "2026-10-24T02:41:35.139697+00:00",
+  "createdAt": "2026-10-24T03:08:34.328110+00:00",
   "source": {
     "reference": "authoring/search_october24/review.json",
-    "sha256": "70247cd5f74bd76d5eb4465427605f9a000181d63b111375ecb97d437ca24ef3"
+    "sha256": "832f882fd985337f60896283b33fd97008eada03e5bc6b6360550d35f26bc6c4"
   },
-  "method": "Manual duty and qualification review; scores prioritize supported candidate evidence, employment terms and access. All five pairs remain held; no cleared immigration-eligible roles.",
+  "method": "Manual duty and qualification review. Six conditional preparations; no cleared roles. Continuation distinguishes employer-only questions from unsupported mandatory qualifications. Scores are prioritization, not hiring odds.",
   "records": [
     {
       "id": "O24-GD",
@@ -21,9 +21,9 @@
         "access": 10
       },
       "label": "24 Oct review",
-      "checkedAt": "2026-10-24T02:41:35.139697+00:00",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
       "reason": "Personal supplier sourcing and business education offer a credible entry route. Preferred experience is not mandatory.",
-      "gap": "Pay above50k, SAP learning, exact site/travel and duty split. Confirm employment type and paid weekly hours; original extraction asserted40hours without support in the retained primary advert.",
+      "gap": "Employer-only: base above50k, full-time paid hours, actual site and travel. SAP and2–4years are preferred, not automatic exclusions; substantial procurement understanding still needs demonstrating. NOC12102 versus14403 depends on actual sourcing duties.",
       "override": null
     },
     {
@@ -33,16 +33,35 @@
         "4f238d1916f5068483e8"
       ],
       "decision": "Verify first",
-      "total": 65,
+      "total": 69,
       "components": {
-        "candidate": 40,
+        "candidate": 46,
         "terms": 15,
-        "access": 10
+        "access": 8
       },
       "label": "24 Oct review",
-      "checkedAt": "2026-10-24T02:41:35.139697+00:00",
-      "reason": "Graduate entry role; client websites and paid checklist-based review align with setup quality work.",
-      "gap": "Offer above50k, Ontario payroll entity, dealer visits and occupation classification.",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
+      "reason": "Strongest original entry route: university graduates are eligible without the alternative college-plus-experience requirement. HR interest is accepted; French is an asset. Client websites and paid review are relevant.",
+      "gap": "Employer-only questions: base above50k, Ontario employment arrangements, dealer-immersion travel and variable hours. Predominant duties remain insufficient for a firm NOC conclusion. No mandatory HR tenure or Jira expertise stated.",
+      "override": null
+    },
+    {
+      "id": "O24-WONDER",
+      "url": "https://vizi.vizirecruiter.com/Wonderbrands-4624/420869/index.html",
+      "uids": [
+        "efb588dd952e6db3d57"
+      ],
+      "decision": "Verify first",
+      "total": 61,
+      "components": {
+        "candidate": 43,
+        "terms": 10,
+        "access": 8
+      },
+      "label": "24 Oct review",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
+      "reason": "Graduate role with no mandatory HR employment tenure. Business education, client content, paid review and AI workflow experience are relevant.",
+      "gap": "Employer-only: base above50k, exact site/schedule and travel. Duty mix may beTEER3 administration orTEER4 personnel records; no classification cleared.",
       "override": null
     },
     {
@@ -51,7 +70,7 @@
       "uids": [
         "fc70fa97383a148fb181"
       ],
-      "decision": "Verify first",
+      "decision": "Experience stretch",
       "total": 57,
       "components": {
         "candidate": 32,
@@ -59,9 +78,9 @@
         "access": 10
       },
       "label": "24 Oct review",
-      "checkedAt": "2026-10-24T02:41:35.139697+00:00",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
       "reason": "Client project communication and information review transfer to workplace requests, with a facilities experience gap.",
-      "gap": "1–3years related experience not established; exact site and afterhours; base above50k.",
+      "gap": "Requested1–3years related facilities/office/admin experience is not established. This is a candidate evidence gap, separate from employer-only questions about exact Toronto client site, afterhours and offer above50k.",
       "override": null
     },
     {
@@ -70,17 +89,17 @@
       "uids": [
         "497b7b3569ba2857ae84"
       ],
-      "decision": "Deprioritize",
-      "total": 43,
+      "decision": "Deprioritize: required experience",
+      "total": 39,
       "components": {
-        "candidate": 18,
-        "terms": 15,
-        "access": 10
+        "candidate": 14,
+        "terms": 20,
+        "access": 5
       },
       "label": "24 Oct review",
-      "checkedAt": "2026-10-24T02:41:35.139697+00:00",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
       "reason": "Accessible downtown office and good pay, but required related experience is not supported.",
-      "gap": "At least2years related facilities/admin experience; reception/mail share and exact hours.",
+      "gap": "At least2years related facilities/admin experience required and not established. Do not treat this as a routine employer clarification or substitute excluded service work.",
       "override": null
     },
     {
@@ -89,17 +108,17 @@
       "uids": [
         "fb61964f64a0eb42e130"
       ],
-      "decision": "Verify first",
-      "total": 39,
+      "decision": "Deprioritize: ERP and travel",
+      "total": 30,
       "components": {
-        "candidate": 14,
-        "terms": 15,
-        "access": 10
+        "candidate": 23,
+        "terms": 4,
+        "access": 3
       },
       "label": "24 Oct review",
-      "checkedAt": "2026-10-24T02:41:35.139697+00:00",
+      "checkedAt": "2026-10-24T03:08:34.328110+00:00",
       "reason": "Supplier discussions, business degree and spreadsheets align; ERP and produce-market experience are gaps.",
-      "gap": "Pay unknown; required prior ERP use unsupported; stale1year advert age and intersite travel.",
+      "gap": "Required ERP experience is unsupported. Salary and active recruitment are unconfirmed; regular travel between165TheQueensway and302DwightAve adds a material no-car constraint.",
       "override": null
     }
   ]

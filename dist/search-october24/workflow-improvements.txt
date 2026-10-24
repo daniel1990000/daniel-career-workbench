@@ -1,0 +1,877 @@
+CAREER WORKBENCH: CONTINUING WORKFLOW IMPROVEMENTS
+Started 17 October 2026 at Daniel's request. Maintain during authorized sessions.
+
+Purpose: retain observed problems and actionable updates/refinements while
+continuing the current task. This file does not schedule monitoring or authorize
+automation, application submission, employer contact or a software redesign.
+Record evidence before proposing a fix. Keep completed and rejected entries.
+
+Entry fields: stable ID; observed date; priority; status; evidence/problem;
+proposed change; completion check; outcome/limits. Add observations at the point
+of discovery, deduplicate existing entries, and review at the session handover.
+Measure actual effort where available; unknown tokens/cost remain unknown.
+
+IMP-001 | 2026-10-17 | High | Implemented; evidence limits retained
+Problem: startup initially found /workspace/daniel-workbench, a separate project.
+The career handover names a checkout that is absent in this environment. A full
+history clone of the career repository was needed before local tools could run.
+Evidence: ops/handover/HANDOVER.txt; career origin is
+https://github.com/daniel1990000/daniel-career-workbench, HEAD a23176e6 at startup.
+Proposal: keep repository identity, current checkout discovery and required reads
+in a compact startup checklist; verify origin before applying project rules.
+Completion: a fresh environment identifies the career repository and obtains
+the current scope without treating the sales workbench as career source.
+
+IMP-002 | 2026-10-17 | High | Implemented; evidence limits retained
+Problem: manual discovery resurfaced MD Analytics Research Associate via its
+official careers page. The dashboard already retains two records, 066
+(6fe26d0ebb7f5b5695ff) and S22-067 (5ad7f215384453239cb6), under different URLs.
+Proposal: retain both UIDs and outcomes; link these employer/title/location/ATS
+aliases for review before labelling a discovery new. A changed requisition still
+needs a possible-repost check. Browser submission history remains unknown.
+Completion: an official /careers/87 lead is labelled already known or unresolved
+repost; both historical UIDs and downloads survive unchanged.
+
+IMP-003 | 2026-10-17 | Medium | Implemented; evidence limits retained
+Problem: search results displayed circulating adverts with elapsed deadlines
+(e.g. BMO R260026600, 11 October; MaRS health market-intelligence role, 21 August).
+Canacre H4bXVt5UBR says entry level but requires one year of professional GIS.
+Proposal: check real deadline and mandatory requirements before full fit writing;
+retain expired roles as historical evidence and distinguish required from asset.
+Completion: none of these appears as a qualified new live recommendation without
+current employer evidence resolving the specific deadline/requirement.
+
+IMP-004 | 2026-10-17 | Medium | Implemented; evidence limits retained
+Problem: some source JSON/JS files use one long line. A text search of dist/data.js
+reported an original output size over a million tokens before tool truncation,
+despite only a few target employers.
+Proposal: parse structured records with the existing readDashboard helper and
+print selected fields; use bounded excerpts for full source reads.
+Completion: source-history checks retain exact UID/requisition and gap fields
+without dumping unrelated records. This practice was used for the next check;
+no measured token, cost or overall time saving is claimed.
+
+IMP-005 | 2026-10-17 | Medium | Implemented; evidence limits retained
+Problem: MD Analytics' official careers page lists Toronto BambooHR vacancy 87;
+the web parser returns no advert content and a direct /87/detail request returned
+HTTP 403. A listing link alone cannot verify full requirements or final questions.
+Proposal: record advert and form accessibility separately; reuse dated complete
+captures as history and retain a hold until a current permitted source supplies
+the missing text. Do not bypass a source restriction or infer requirements.
+Completion: shortlist labels disclose exact capture date, primary-source limit
+and remaining form checks; an empty parser result never becomes a passed form.
+
+IMP-006 | 2026-10-17 | High | Implemented; evidence limits retained
+Problem: Torstar 744000151470989 returns active=true from SmartRecruiters, while
+its full advert gives an elapsed 2 October deadline. UHN 744000155795589 has a
+generic API employment id of permanent but its advert says temporary, one year.
+Proposal: keep availability, explicit deadline, stated term, and final-form access
+as separate observations. Use advert wording for duration; flag contradictions.
+Completion: an API-active result never clears a deadline or employment-term hold.
+Retain both source fields and their dates rather than overwriting either.
+
+IMP-007 | 2026-10-17 | Medium | Implemented; form remains unverified
+Problem: the web parser returned only a sign-in shell for WCH posting 3826.
+The ordinary public page returned HTTP 200 and embedded complete vacancy jobData
+in __NEXT_DATA__. This supplied the full advert without signing in or submitting.
+Proposal: when permitted, inspect embedded public structured vacancy data before
+treating a parser's empty result as a missing advert. Keep source URL, date, raw
+response hash and retained vacancy fields; exclude anonymous session/apply flags.
+Completion: full-ad review uses primary text while final application questions
+remain unverified. Applied here for WCH requisition 823; reusable tooling was added in the authorized improvement pass below. Do not bypass a 403 or another source's restrictions.
+
+IMP-008 | 2026-10-17 | Medium | Implemented; evidence limits retained
+Problem: Range Social Impact Coordinator 5255577007 is already in earlier source
+captures, while the dashboard retains coordinator 5184178007 and specialist
+5255032007. Same employer/title does not prove a new hiring seat or same vacancy.
+Proposal: show known source history and possible reposts as separate states,
+preserve all requisitions/UIDs, and retain the prior-application/interview check.
+Completion: no extra opportunity count or repeat application recommendation
+without resolving the identity and checking available submission evidence.
+
+IMP-009 | 2026-10-17 | Medium | Implemented; evidence limits retained
+Problem: the configured discovery title filters retain historical income terms
+such as pharmacy, operator and support. The fresh source batch includes frontline
+health/shipping roles outside Daniel's current career-only request. Broad source
+collection can also return wrong-country remote matches during manual triage.
+Proposal: review a career-only presentation/filter profile in a scoped change. Preserve broad source evidence, history and holds; do not treat a filter
+match as a qualified vacancy. In this session, screen the ranked report by the
+current career-only instruction and report the actual shortfall.
+Completion: a career view separates qualifying employee career leads from
+historical income routes, without changing source restrictions or stored outcomes.
+
+IMP-010 | 2026-10-17 | High | Implemented; evidence limits retained
+Problem: WildBrain Digital Asset Coordinator combines metadata entry/checking
+with access and system work. Its professional title alone cannot resolve a
+12112 records-management (TEER 2) versus 14111 data-entry (TEER 4) boundary.
+Proposal: retain a separate occupation hold and record a duty comparison against
+current official NOC lead statements/main duties, independent of hiring fit.
+Completion: no CEC-route promotion from title/degree/API data alone; unresolved
+classifications remain held. This session moved WildBrain to the held list.
+
+IMP-011 | 2026-10-17 | High | Implemented and checked
+Problem: npm test froze the replaceable saved scan to an October 16 snapshot in
+the October 17 cohort test; the general preservation guard also treated these
+two generated scan files as immutable. An authorized fresh refresh could not
+pass release checks. Initial failure retained under ops/job-discovery-20261017/.
+Change: preserve the historical application/document/CSV assertions; validate
+the two saved scan formats against the retained completed run, checkpoint output
+hash and latest-run metadata. No scanner, application data or browser logic changed.
+Completion: full suite passes; mismatched script/report/run or incomplete
+checkpoint fails the guard; original application/document checks still pass.
+
+IMP-011 outcome: full npm suite passed after the fix. Focused offline checks
+reject changed published formats, metadata, retained result and an incomplete
+checkpoint, and accept the restored completed run. Hash binding detects changed
+bytes; it does not authenticate provider facts or establish vacancy suitability.
+
+17 OCTOBER IMPLEMENTATION FOLLOW-UP
+Daniel explicitly requested: "Any improvements you can make do them now".
+The earlier proposals remain above as the observation history. The outcomes below
+record implementation, not resolution of missing employer/candidate evidence.
+
+IMP-001 outcome: npm run startup now refuses the separate sales repository,
+checks the exact Career Site, full Git history and required files, and prints
+bounded scope/required reads. README documents locate/full-history clone recovery.
+The wrong-origin regression uses a disposable Git repository, not a fixed machine
+path. It makes no network request and writes no repository state.
+
+IMP-002 outcome: the separate hash-bound review ledger links MD Analytics vacancy
+87 to both existing UIDs. Duplicate review cards link both records; no merge,
+replacement UID, new document or changed outcome. Current full advert/form remain
+unavailable. Exact URL identity and confirmed aliases remain distinct from title
+similarity. Browser submission history is still unknown.
+
+IMP-003 outcome: reviewed-lead cards keep explicit deadline and requirements
+states ahead of preparation. Torstar/BMO elapsed deadlines and Canacre's missing
+professional GIS year remain holds; MaRS remains excluded in the retained full
+review. Timed deadlines require ISO timestamps with a timezone. Day-only values
+remain day-only observations, without an invented cutoff. Unreviewed postings
+still need complete adverts; no title match is labelled qualified.
+
+IMP-004 outcome: npm run records supports query, UID, exact URL identity, bounded
+record count (1..50), bounded gap excerpts (0..1000) and optional source history.
+The MD check retains exact UIDs/requisition and named gaps without reading a
+monolithic script into chat. Tests reject an excessive output limit. No token,
+cost or overall time saving is claimed.
+
+IMP-005 outcome: advert access and final-form states are separate in the reviewed
+leads/holds view. MD is catalog-only/detail-403 with unverified form/requirements.
+Source date, evidence path/hash and original explanation remain retained. The
+public extractor refuses 403/error captures and missing complete advert fields.
+No source restriction was bypassed; no empty parser result clears a hold.
+
+IMP-006 outcome: API observation, explicit deadline, employee term, requirements
+and final form are independent fields. Torstar stays deadline-held despite active;
+UHN retains temporary-one-year advert wording alongside permanent API enum. The
+checks tab also displays matching manual holds, without rewriting the original
+saved API evidence. Regressions enforce those independent states.
+
+IMP-007 outcome: embedded-advert.mjs reads permitted saved HTTP 200 public HTML,
+parses __NEXT_DATA__ without executing it, retains source URL/time/raw SHA and an
+allowlist of vacancy fields, and drops session/hasApplied/canApplyAgain data.
+Offline tests wrap the retained WCH vacancy payload in a synthetic HTML fixture;
+this is not a fresh employer check or a reconstruction of original raw bytes.
+Malformed/incomplete/403 captures fail. Final application questions stay unknown.
+
+IMP-008 outcome: the derived review indexes dashboard identities and earlier
+retained scanner results/normalized boards. States distinguish known dashboard,
+known source, linked alias, possible repost and no retained match. Range's older
+capture and separate historical requisitions stay visible with prior-application
+checks. A no-match result does not assert a new seat or no earlier application.
+Coverage is limited to retained indexed sources; it is not universal history.
+
+IMP-009 outcome: career-review candidates are the default discovery view, with
+separate scope-unknown, outside-scope and all-broad-match options. Raw broad scan,
+source evidence and old income/application records are unchanged. Frontline
+pharmacy/shipping routes are separated; professional retail marketing titles are
+not excluded just for mentioning an industry. The view is title/location triage,
+not an employee-terms, experience or NOC assessment. Stale/missing annotations
+fall back to explicit manual scope review rather than a cleared career list.
+
+IMP-010 outcome: WildBrain has a distinct NOC 12112-versus-14111 occupation hold,
+independent of API availability, full-ad access and hiring evidence. The retained
+official NOC comparisons and need for actual duty proportions remain in the full
+review. No automatic title classification or CEC-route promotion is made.
+
+IMP-012 | 2026-10-17 | High | Implemented
+Problem: v38's expanded tar was 267,560,960 bytes, close to 268,435,456 (256 MiB).
+A small future runtime addition could fail publication despite compressed size
+looking acceptable. Historical PDFs/downloads must not be removed to make room.
+Change: package-site.py archives exact committed dist/hosting assets, validates
+every regular-file Git blob, retains all files and checks both compressed and
+expanded tar limits. It reports actual headroom and archive SHA before publishing.
+Completion: release receipt contains passing size/blob checks for the exact pushed
+source. Source credentials and owner readback tokens are never placed in archives.
+
+IMP-013 | 2026-10-17 | Medium | Implemented and checked
+Problem: upstream review found numeric quantity ranges could trigger date warnings;
+the local wrapper also used a broad four-digit range regex. A 2000-5000 throughput
+range is not an employment-date defect.
+Change: selectively update the pinned MIT verify_pdf.py to upstream commit
+5d9e0977f01465166f25abf0826bd61e7c8cac25 and use its raw-date parser for advisory
+warnings. Retain original adoption provenance and per-file SHA; record all 26
+changed-file dispositions in UPSTREAM-REVIEW.json. Metadata now distinguishes the
+original adoption base from the latest reviewed commit.
+Completion: quantity ranges pass while year/year, month/year and Present date
+ranges remain detected. The v15 layout, PDF bytes and independent review rules
+remain unchanged. Automatic unreachable-to-expired aging was not adopted.
+
+Validation follow-up: the first full suite found the isolated scanner recovery
+fixture did not copy the newly imported review module. That failed run is retained
+in ops/workflow-refinements-20261017/npm-test-first.log. The fixture now includes
+the exact working review module, ledger and hash-bound evidence. Recovery still
+uses offline API fixtures, preserves actual dates and rejects tampered completed
+results. The new history/index cost is not a measured overall speed improvement.
+
+Release limits: no new source scan, application, employer contact, model API call,
+schedule or application PDF. Current browser submission history, inaccessible
+forms and evidence/NOC holds remain unresolved. Actual browser rendering/mobile/
+keyboard QA is unavailable in this environment; DOM and regression checks do not
+claim visual inspection. See the implementation report and release receipts in
+ops/workflow-refinements-20261017/ for exact validation/publication facts.
+
+17 OCTOBER WHOLE-WORKFLOW AUDIT AND PLAN
+Daniel requested a researched review and /plan. The proposals below remain open;
+no product/runtime change or publication is claimed. Full plan and bounded
+validation: ops/workflow-audit-20261017/PLAN.txt and VALIDATION.json. This later
+environment has Chromium/Playwright; the earlier release's QA limitation remains
+part of its history. Local browser checks are not a live-record inspection.
+
+IMP-014 | 2026-10-17 | High / P0 | Proposed, not implemented
+Problem: Today and retained preparation disagree on work needed. Dentsu R1131685
+and R1130852 appear under Review application although the retained cohort is
+held. Today shows gap caveats, but reads neither review ledger nor preparation
+state. Its fresh-profile queue is 17 review / 21 verify; that is not Daniel's
+current browser queue. Evidence: dist/workbench-core.js:20-45; workbench.html;
+ops/ai-job-search-integration/cohort/cases.json; new audit browser observations.
+Proposal: one derived readiness assessment across Today, Prepare, details and
+handoffs; retain independent dates, terms, qualifications, forms and PDF review.
+Completion: same exact-identity hold/reason on each surface; stale annotations
+cannot clear holds; historical outcomes and user-selected stretches survive.
+
+IMP-015 | 2026-10-17 | High / P0 | Proposed, not implemented
+Problem: WCH requisition 823 / posting 3826 exists in retained reviewed leads but
+has no matching row among Prepare's 1,001 loaded records. Prepare takes existing
+UIDs, leaving a manual gap between discovery review and connected preparation.
+Proposal: explicit reviewed-lead promotion with original advert/hash, canonical
+identity, alias/repost reconciliation and retained unresolved gates.
+Completion: one stable tracked identity enters Prepare; repeat promotion is
+idempotent; existing aliases/UIDs/outcomes remain intact. Recheck availability
+before recommending the retained vacancy. Promotion does not establish fit.
+
+IMP-016 | 2026-10-17 | High / P0 | Proposed; browser-reproduced
+Problem: an explicit due task displays in Today but next-5 export omits it.
+The handler exports review+verify only and disables on a due-only queue. Search
+can display two Dentsu actions while exporting five unfiltered items.
+Evidence: dist/workbench.js:30-35; isolated real-browser interaction receipt.
+Proposal: one labelled action/export selection including due tasks, with clear
+filtered versus global scope and explicit urgency ordering.
+Completion: due-only exports work, exact dated tasks appear once, export matches
+its label, terminal outcomes and personal-note exclusion remain protected.
+
+IMP-017 | 2026-10-17 | Medium / P1 | Proposed; visually inspected
+Problem: employer-coverage company prose extends to 476 CSS pixels at 320/390
+viewports. Today/Prepare's brand foreground and header background are both
+rgb(255,255,255), hiding the name; subtitle contrast is also weak.
+Evidence: real Chromium screenshots and computed style in the audit.
+Proposal: fix generated-page and generator reflow, plus scoped light-header
+brand colors; preserve intentional horizontal nav and dark-sidebar styling.
+Completion: ordinary company text fits 320/390, no needless document overflow,
+readable contrast and visible keyboard focus in inspected browser screenshots.
+
+IMP-018 | 2026-10-17 | Medium / P1 | Proposed; baseline measured
+Problem: initial Today/Prepare decoded resources total 8,155,365 / 8,190,838
+bytes. Default Discovery is 52,958 CSS pixels tall desktop, 72,919 at 320.
+These are local decoded-resource/geometry observations, not transfer sizes or
+total job-search speed. Proposal: bounded cards, accessible Show more/pagination,
+and demand-loaded historical/detail data while preserving every UID/deep link.
+Completion: all results remain findable; record before/after cold/warm transfer,
+decode and interaction under matched conditions; no unsupported savings claim.
+
+IMP-019 | 2026-10-17 | High / P0 | Held for a real application session
+Problem: software round trips pass, but no accepted new application PDF or full-
+effort operational pilot establishes delivery quality/efficiency. The earlier
+three-role preparation cohort stays held. New browser test used synthetic text
+and no candidate claim, PDF or employer request.
+Proposal: prepare one current suitable role through actual form checks, exact
+artifacts and independent factual/every-page visual review, recording full effort.
+Completion: accepted package and exact-file receipts; unresolved material facts
+stay held; no submission without instruction. Unknown usage/cost stays unknown.
+
+IMP-020 | 2026-10-17 | Medium / P1 | Proposed, process first
+Problem: broad coverage counts do not measure distinct suitable-role yield or
+source-review effort. The known WSP referral has no confirmed team/office/status;
+no small integrated target-employer/contact work list exists in Prepare.
+Proposal: measure source yield/limits, focus on evidenced career routes and use
+existing contact_route/next_action/next_due for manual referrals before adding
+infrastructure. Completion: distinct-role denominators, documented failures and
+a factual referral next action; no automated sourcing/contact or cleared WSP gap.
+
+IMP-021 | 2026-10-17 | Medium / P1 | Proposed; evidence dependent
+Problem: Outlook/project-duration questions recur across roles; candidate facts
+are split across v15/preferences and role records. New browser prep starts empty.
+Proposal: a checked claim/source index and explicit retained-record import,
+plus one focused material-unknown queue; preserve browser revision conflicts.
+Completion: supported facts reuse exact references/limits; no guessed history,
+proficiency, dates or excluded employment. Confirm contact details at submission
+time; preserve month-only permit expiry and unresolved conditions/language facts.
+
+IMP-022 | 2026-10-17 | Medium / P1 | Proposed extension of existing workflow
+Problem: progress/interview/learning structures exist, but no verified operational
+cycle connects accepted packages, actual submitted versions, interview feedback
+and written-offer review. Actual user outcomes remain unavailable in this audit.
+Proposal: use existing stores for exact submission versions, factual STAR practice,
+small learning exercises, manual cohort review and written-offer terms checks.
+Completion: interview packets bind actual versions or label them missing;
+rates retain denominators/unknowns, and learning never becomes experience or
+clears eligibility. No cause of rejection or PR outcome is inferred.
+
+IMP-012 audit follow-up: existing archive guard passes as part of the retained
+release history; native v39 reports 1,110,016 bytes headroom. Keep this existing
+capacity issue, rather than opening a duplicate. Re-run exact-commit packaging
+for the next runtime release and preserve historical download URLs.
+
+Audit validation: complete npm test passes (Node 38/38; quality 615/615), both
+upstreams current, 2,263 application asset references and 1,415 local HTML
+references resolve. Chromium visited five pages at three widths; request/local
+validation/import, stale-result rejection, backup/explicit corrupt recovery,
+application tick propagation and selected keyboard controls passed. An initial
+checkbox harness timed out after click; the final harness uses click plus actual
+storage and cross-page assertions. Initial output is retained. No runtime fix
+was needed for that harness change. Browser/script success does not certify
+historical PDFs, inaccessible employer forms, factual fit or hiring outcomes.
+
+AUTHORIZED IMPLEMENTATION FOLLOW-UP
+Daniel requested implementation and substantial time/efficiency improvements,
+including rework where useful. See ops/workflow-optimization-20261017/REPORT.txt,
+PROTOCOL.txt, VALIDATION.json and RELEASE.json for measured/release facts. Earlier
+proposals and failures remain above; the outcomes below supersede their status.
+
+IMP-014 outcome: implemented shared Readiness assessment and a derived workflow
+layer. Today, Prepare and role details retain exact source/cohort holds. Browser
+preparation adds current local holds; a newly inherited hold does not make an
+older record unreadable or erase its recorded review. New ready results must
+satisfy current checks. Timed source deadlines and unknown forms stay separate.
+
+IMP-015 outcome: implemented explicit, idempotent retained-review promotion.
+WCH 823 / Dayforce 3826 is tracked as UID f6a232c2ec20cfdc8eda, held, with the
+original source hash/date, related-degree/form/history/terms/NOC checks and no
+documents. Repeat promotion returns the existing identity. Inaccessible full
+adverts cannot be promoted as new. Discovery links the tracked review to Prepare.
+No new availability observation, application or qualification is implied.
+
+IMP-016 outcome: implemented due-task-first action exports, due-only export and
+explicit overall-queue versus filtered-results selection. Real browser tests
+confirm the saved due task appears in the export and filtered Dentsu results
+stay filtered. Preparation tasks do not record an employer contact as sent.
+
+IMP-017 outcome: fixed generator and employer-coverage prose/grid wrapping at
+320/390 widths. Scoped light-header colors make Today/Prepare names readable.
+Real screenshots and keyboard checks cover representative desktop/mobile pages;
+this is not a complete accessibility certification or a real-phone/Safari test.
+
+IMP-018 outcome: implemented a deterministic compact daily index, lazy original
+archive loading, four initial actions per Today group, 20 Discovery rows with
+Show more, and precomputed discovery search text. All historical UIDs and files
+remain available. All applications keeps its historical runtime. Five alternating
+cold trials per arm/page measure local page-ready time under fixed conditions;
+exact values, ranges, source hashes and limits are in the release report.
+
+IMP-019 outcome: real browser request -> local result validation -> import,
+stale replay, complete restore, corrupt recovery, submission-tick propagation,
+retained assessment, evidence reuse, task/timer and historical loading pass.
+These are isolated synthetic software fixtures. A real newly accepted application
+PDF/full-effort pilot remains held on current role/candidate/form facts and actual
+independent artifact review. No review receipt or hiring result was invented.
+
+IMP-020 outcome: added a private contact/referral next-step editor using the
+existing application store fields, with optional explicit due dates. It preserves
+submission state and sends nothing. Existing source coverage/error/cap reporting
+remains intact; useful-lead yield and contact outcomes still need real manual
+records. No new feed, paid provider, unattended scan or schedule was introduced.
+
+IMP-021 outcome: added explicit loading of three hash-checked retained assessment
+records and a deduplicated bank of supported candidate claims from those sources.
+User-selected reuse keeps category, proficiency level, capture date and source
+hash, advances revision, and clears no requirement or hold. Local work/pending
+requests cannot be overwritten by a seed. Outlook, project dates, contact details,
+permit conditions and other material unknowns remain evidence-dependent.
+
+IMP-022 outcome: existing submitted-version, interview, learning and progress
+tools are preserved. The preparation guide and task/phase controls support the
+operating loop; a timer measures only explicitly recorded intervals. Actual
+submission versions, interview feedback and written-offer checks still require
+real events/evidence. No cause of rejection, total-time saving or PR outcome is
+claimed. Unknown provider usage and cost remain unknown.
+
+Validation history: initial pagination checks assumed all cards rendered at once;
+revised checks require bounded rendering and access to every result via Show more.
+The additive held UID required updating exact total-count checks while retaining
+all historical field comparisons. Derived review was regenerated after that UID
+entered history. Offline recovery found a missing optional scope fixture and then
+a root-argument issue in daily-index synchronization; both were corrected and
+the original failures retained locally. The scanner now uses the same atomic
+runtime writer as manual regeneration. Preserved original data/documents and
+saved-scan integrity checks remain active. The paired UI report distinguishes
+these engineering/QA efforts from measured page-loading time.
+
+THREE-STAGE FOLLOW-UP, 17 OCTOBER 2026
+User authorized implementing the attached audit in full, in stages as needed.
+Current detailed outcomes: ops/workflow-stages-20261017/REPORT.txt.
+
+IMP-014 follow-up: ten independent readiness checks now have explicit statuses.
+Fixed local readiness missing from handoffs and delayed exports mixing old tasks
+with newer history. Missing availability dates and elapsed date-only deadlines
+stay unresolved/held. Historical records remain readable after source changes.
+
+IMP-015 follow-up: existing idempotent promotion/alias tests pass; WCH retains its
+stable 823/3826 identity. Its newer public advert/form captures are additive; no
+old source observation, UID, outcome or download was replaced.
+
+IMP-016 follow-up: due tasks on active unsubmitted leads now enter Today once.
+Archived/out-of-scope tasks remain outside the career-only queue. Dated contact
+next steps can use the existing task fields without overwriting a prior dated
+obligation. Exports use a fresh post-load plan and preserve current local holds.
+
+IMP-017 follow-up: existing reflow/header fixes retained. New readiness/source/
+offer tables stack at narrow widths; representative focus and screenshots checked.
+
+IMP-018 follow-up: v40 bounded lists/compact loading retained. New source review
+loads on demand and starts at twelve entries; matched cold/warm load, transfer,
+decode and scripting observations/budgets are in PERFORMANCE.json. No total-task
+or provider saving is inferred. Earlier overlapped timing exploration is excluded.
+
+IMP-020 follow-up: derived saved-source yield now exposes denominators, unique
+new post-deduplication leads, known-posting exclusions, full-review overlap, manual
+reviews and unresolved/coverage reasons. Failed success dates and unmeasured time
+stay unknown. Manual source effort and relationship/team/office/status records
+are available. WSP's real relationship details and experience hold remain open.
+
+IMP-021 follow-up: retained Daniel's original basic Outlook confirmation without
+inferring advanced proficiency. Both Dentsu Office criteria stay partially
+supported. Exact material-fact changes hold dependent requirements, PDFs, answers
+and examples. Old signatures cannot re-enter supported evidence through reuse,
+seeds, imports or backups. Source/claim versions append; originals remain bound.
+
+IMP-022 follow-up: added actual-event receipt recording, append-only amendments,
+exact submitted-file selection consistency, debriefs with labelled feedback,
+matching-backup interview packets, manual learning progress and source-typed
+written-offer comparison. Weekly cohort exports retain counts/unknowns/conflicts
+and separate tests from screens. Actual events and written offers still need
+Daniel's real evidence; synthetic QA is not a hiring outcome.
+
+IMP-019 follow-up: current WCH public advert returned 200 with exact 823/3826;
+public guest Candidate Info inspected without personal data, uploads or Next/
+Submit. Twelve criteria mapped into an explicitly loadable held assessment.
+Later questionnaire, degree interpretation, material examples, history/contact/
+permit/NOC checks and an accepted independently reviewed new PDF remain held.
+Full session effort/tokens/cost are unknown; failed request setup is retained.
+
+IMP-012 follow-up: exact archive size/Git-blob guards remain release gates. No
+historical file was removed to fit. Read PACKAGE.json for this commit's headroom.
+Future substantial files still require a compatible private asset-delivery design.
+
+Independent review found and corrected receipt drift, disputed-fact reintroduction,
+missing dependent answer/example IDs, ambiguous source denominators, scope/date
+labels, route/offer conflation, delayed export and rollback recovery cases.
+Final bounded reviewer verdict: no remaining reproducible defects in scope.
+Validation receipts distinguish local software checks from real application
+acceptance, every-page PDF review and actual user browser records.
+
+IMP-019 handover follow-up, 17 October 2026: Daniel requested an extensive real
+application pilot in the next chat. Current handover and paste prompt now replace
+old v40/discovery-first guidance with verified v41 state, WCH evidence/gates,
+browser request/backup handling, start-before-setup effort recording, exact-file
+independent review, capacity constraints and accepted-package completion checks.
+The next pilot has not started. No real PDF, form completion, submission, contact
+or deployment resulted from preparing this documentation. Prior handover text
+remains in Git at 277de893c65da67728d3d5f179d58e134dbbd822.
+
+
+IMP-019 real pilot follow-up | 17 October 2026
+Dentsu Coordinator Planning R1131685 / UID1258009d35e4143b03f4 received a new
+resume, brief letter and combined PDF. Independent factual and every-page visual
+review passed for exact v2/v1/v2 files after one correction: initial codes were
+generated in NVivo. Exact receipts and originals: authoring/application-pilot-20261017/.
+WCH823 remains held on the unknown printed health-services permit condition;
+related-degree interpretation is plausible, health research is preferred and
+Office is an asset. No clinical/REB experience or employer acceptance was inferred.
+Document delivery acceptance and application readiness remain separate. Dentsu
+still has Office breadth, cross-functional/Canadian-media evidence, form/history,
+contact, permit, attendance/employee and actual-duty NOC/CEC checks. No actual
+browser request or backup was supplied. No upload, account, submission or contact.
+The stopwatch began before recovery/setup but after the initial handover read;
+that initial interval and provider usage/cost remain unknown. Phase intervals and
+retry/failure records are retained; no complete-session savings claim is made.
+
+IMP-012 capacity follow-up | 17 October 2026
+New reviewed files/ZIP retain all historical bytes and URLs. Conservative native
+padding estimate leaves about12KiB before final package/native validation.
+No DOCX was required by the accessible sources. Further growth still requires a
+compatible private delivery strategy. Do not remove old files or weaken guards.
+
+IMP-023 | 2026-10-17 | High | Fixed and independently reviewed
+Observed pilot defect: buildRuntime reapplied an already-incorporated Outlook
+confirmation, advanced revision2 to3, regressed updatedAt23:46 to22:10 and replaced
+the current next action without adding a fact. Before/after evidence and technical
+review are retained under authoring/application-pilot-20261017/.
+Change: mutate revision/date/action only when a source/evidence/mapping is actually
+added; retain the latest existing/confirmation timestamp. The existing candidate
+source and exact basic-use limits remain unchanged. Added one invariant regression.
+Completion check: generated seed equals retained record when the confirmation is
+already incorporated; focused test and independent deep-field comparison passed.
+Full integrated release checks and publication receipts belong to the pilot record.
+
+IMP-012 publication capacity evidence | 17 October 2026
+The native service rejected the first new archive at the expanded256MiB limit,
+despite the conservative estimate showing about12KiB remaining. Keep that failure.
+Compatible private delivery: the new, never-deployed pilot ZIP remains in private
+source under authoring/application-pilot-20261017/delivery and is delivered as a
+ChatGPT Library file. All reviewed individual files stay on the existing private
+Site. Every historical runtime URL/byte stays intact. No required output was
+removed from delivery, and no PDF/review receipt changed. Native normalization,
+not a local estimate, remains the final capacity authority.
+
+IMP-024 | 2026-10-18 | High | Implemented; release checks recorded in search_october18
+Observed: Today placed imminent deadlines ahead of the saved fit rank and mixed
+urgent held actions ahead of reviewable applications. The resumed ranking uses
+explicit source-bound fit order within its groups, keeps recorded due tasks
+first, and keeps holds separate. New review ranks show their reason and main gap;
+no hiring probability is assigned. Unique UID/order, source path/hash and vacancy
+identity guards reject ambiguous ranking registers. The precedence/hold regression
+and generalized source-promotion fixture passed. WSP selected stretches stay held.
+
+IMP-012 capacity follow-up | 18 October 2026
+The prior native archive had126976bytes headroom. Generated daily and review data
+now use lossless self-contained packing, with source/identity and decoded-field
+checks. The JSON scan download is compacted without changing its parsed content.
+Current pair/batch ZIPs assemble exact same-origin reviewed files in the browser,
+so new ZIP copies consume no hosting space. Historical assets and URLs remain
+byte-identical; current links retain historical document references. The actual
+48-file browser download matched the retained files byte-for-byte. Native archive
+size remains the final release gate; no provider/token/cost saving is claimed.
+
+IMP-025 | 2026-10-18 | High | Corrected source-depth labels
+Observed: expanded collection initially labelled4000-character normalized excerpts
+as full adverts and used fullAdvertRead for automated acquisition. Original raw
+payloads recovered complete bodies; final metadata separates completeBodyCaptured,
+excerptOnly, listingOnly and unperformed candidate-fit review. GovJobs catalog
+rows with missing employer/location stay scope-unresolved. Bounded dashboard/
+Oct16 comparisons do not establish all-time novelty or no prior submission.
+Completion check:106complete bodies and177listing-only rows among283canonical URLs,
+with raw selected originals bundled and source dates/hashes retained. These are
+capture counts, not106approved vacancies. Source restrictions remain errors/holds.
+
+IMP-026 | 2026-10-18 | Medium | Corrected and independently checked
+Observed: in-process PyMuPDF previews after font subsetting omitted some header
+content although the final PDF bytes/text were correct. Separate pdftoppm renders
+of all12exact PDFs recovered the headers. Canonical renders now bind their own
+SHA-256 and source-PDF SHA-256; an independent reviewer viewed all12actual pages.
+The renderer uses separate Poppler subprocesses. No PDF changed to repair a
+preview-only fault. Rendering itself remains distinct from actual page review.
+
+IMP-019 batch follow-up | 18 October 2026
+Six role-specific resume/letter pairs passed independent factual and every-page
+review: Klick Media Planning, Klick Communications, Dentsu Buying, Limina, Storm
+Ideas and Chatbase. Five existing records received new versions; Buying was
+previously found and is newly tracked, not a brand-new discovery. Exact receipts,
+editable sources, criteria maps and held preparation records are retained in
+authoring/search_october18/. Required experience, Office breadth, samples, commute/
+Pacific hours, final forms, contact monitoring, printed permit conditions, history
+and NOC/employee checks remain role-specific holds. No application, employer
+message, account or upload was made. No actual browser request/backup was supplied.
+
+IMP-027 | 2026-10-18 | High | Implemented and locally validated; publication receipt follows
+Observed: the initial hunt delivered283 additional saved links with incomplete
+individual fit review. The user explicitly asked to review all. Every one of the
+679 saved lead URLs now binds an individual decision, candidate evidence, source
+quote or explicit source limit, biggest gap and next action. Full-text captures
+are retained separately from approval;627 complete-advert and52 source-limited
+reviews are distinguished. JobBank restrictions, incomplete qualification text,
+closed adverts and confirmed cross-board aliases remain explicit.
+Corrections: negative application gates must retain their surrounding meaning;
+preferred criteria cannot become mandatory requirements. Rockstar's actual five-
+year IT/Security intake gate replaces a generic research-overlap judgment. MSF's
+expired employer page overrides a stale board deadline. Possible reposts keep
+separate identities until evidence proves an alias. All679 review records must
+bind exact normalized quotations before the dashboard writer accepts them.
+Completion check:679 unique input identities =679 reviews, zero unreviewed rows;
+review filters and full CSV expose reasons/gaps/source limits. Four further held
+pairs require exact independent factual and actual-page receipts. Publication,
+archive capacity and live readback remain the final gates.
+
+IMP-028 | 2026-10-18 | High | Implemented; exact publication/readback receipts retained with more-jobs
+Observed: public remote-feed country/full-time labels contradicted actual advert
+terms. Stanley's employer posting is Mississauga with no stated remote schedule;
+dentsu explicitly says there is no existing vacancy. Other bodies require US,
+Europe, Latin America or eastern-Quebec residence, or offer service contracts.
+Completion check: 507 distinct retained candidate URLs have individual screening
+dispositions; 340 additional leads reach the ranked view and 167 are excluded.
+Every included lead binds a source quote, source/candidate hashes, evidence gap
+and next action. Six complete-advert reviews are distinguished from 334 targeted
+source screens. Missing Ontario terms alone is a hold, not evidence of exclusion.
+The latest-batch filter and 1,019-row CSV were exercised in a real local browser.
+No source restriction was bypassed; no schedule or application was started.
+
+IMP-012 lossless capacity follow-up | 18 October 2026
+The historical October16 runtime now uses the existing canonical packed wrapper.
+Preservation permits this one path only when its decoded object equals the exact
+protected baseline Git object and its wrapper is canonical. Extra keys, modified
+values and executable wrapper changes are rejected. The build emits the same
+packed bytes. This recovers 815,962 file bytes while all historical downloads,
+identities and parsed data remain intact. Native archive size is still checked
+at release. No cost, model-token or whole-session speed saving is claimed.
+
+IMP-029 | 2026-10-18 | High | Implemented; publication receipts in ops/to-apply-20261018
+Observed: the growing dashboard split jobs between Today, the old career-only
+pending view, a newest-batch filter and a separate ranked-research page. The user
+could not find one familiar To apply list. Main index now opens To apply, with a
+prominent first tab and one rank-ordered list combining saved career records and
+all non-archived reviewed leads. Held leads stay visible with checks. Applied,
+Closed and Done remain separate; research/preparation tools are secondary.
+Exact canonical source matches retain original UIDs, documents and handled
+states. Unmatched source leads remain unpromoted/read-only, with history and
+source limitations explicit; no new application status is inferred. The initial
+100 rows expand to all saved entries. Export includes the full filtered list.
+Completion check:74 Node tests and the full suite pass;24 actual Chromium
+page/viewport checks, all1,033 locally eligible entries, rank/identity checks,
+search, Applied/Undo and reload pass. Counts vary with real browser history.
+The first test attempt exposed an outdated fixture/default and missing optional
+fallback; corrected fixtures now load the real new modules, while the fallback
+still renders the earlier list if the new data cannot load. Historical data,
+PDFs, browser storage keys and all original download links are retained.
+
+IMP-030 | 2026-10-18 | High | Application setup implemented; browser connection remains external
+Observed: the user requested applications on their behalf, but the static Site
+and current tools cannot operate signed-in employer sessions. Plugin discovery
+found TinyFish with advertised browser/profile/form capabilities; installation
+and actual executable tools remain unverified, so the UI truthfully shows not
+connected. No fake Apply all button, background worker or submission receipt.
+The user then corrected permit expiry from February2028 to February2029, confirmed
+an open permit and immediate start, and set annual CAD base above50,000 with
+55,000–65,000+ preferred. An appended original confirmation preserves those exact
+replies and supersedes the old month without altering historical source/PDF
+bindings. The shared bank appends a month-only claim without clearing any gate.
+Application settings, first10 instructions and per-role holds are now available;
+source/tailoring/history/form checks remain required. Saving settings never
+changes application outcomes. Complete backups include the new profile key;
+old backups retain current settings and conflicting settings fail before writes.
+Completion check:76 Node tests plus required checks pass;12 real local browser
+page/viewport checks, actual next10 export, four-store backup/restore and a
+conflicting-profile backup test pass. Current contact monitoring, exact permit
+day/other printed conditions and future sponsorship remain unconfirmed. Actual
+submission requires the installed/connected browser tool and current role checks.
+
+IMP-030 connection follow-up | 2026-10-18 | Partially verified
+TinyFish now exposes callable automation/profile tools. Default profile readback
+has no signed-in sites. Initial Klick application-page inspection completed
+without personal data or upload; later questions and remote file transfer remain
+unverified. Sign-in does not transfer the original browser localStorage. The
+complete-backup export already carries all four stores; requested that existing
+export once rather than guessing contacts/history. Site v47 static connection
+text predates this tool verification. No application or schedule created.
+Evidence: ops/application-connection-20261018/CONNECTION.json and KLICK-FORM-CHECK.json.
+Next completion check: reconcile a genuine current backup, verify the exact
+remote upload and final screening route, then record employer confirmation for
+each actual submission. Do not treat the initial Next button as proof there are
+no later screening questions.
+
+IMP-030 execution follow-up | 2026-10-18 | Connected; employer verification gates observed
+The genuine four-store backup arrived and the user confirmed monitored contacts,
+with4374321860 as the form phone. The matching connected Gmail identity is60.
+KCI application email was sent with two exact reviewed files and checked inSent;
+no employer acknowledgement yet. Klick blocked at a human slider; Sterling and
+Limina accepted exact uploads but their single submission attempts lack receipts.
+Dentsu requires employer sign-in before later questions. NoConfirmedSubmitted flag.
+Added five dated activity outcomes/do-not-repeat instructions to setup and queue
+exports. A later original contact confirmation can reconcile the same older
+profile once, preserving newer edits and other stores byte-for-byte. New Sterling
+primary-source identity retains the existing discovery alias and held review.
+Completion:77 Node tests, Python/preservation/quality checks, real backup
+reconciliation, actual first10 export and desktop/mobile views passed. Independent
+factual/every-page PDF review passed for the new Sterling pair. Human verification
+and remote TinyFish exact-file transfer remain external holds; no scheduler.
+Evidence: ops/application-batch-20261018/REPORT.txt and BROWSER.json.
+
+IMP-031 | 2026-10-18 | Email application routes executed
+Scanned retained collections and ratified email instructions against full adverts.
+Raw regex contact counts included accommodation, process-only and portal metadata;
+they are discovery hits, not approved routes. Verify purpose and current status.
+Three new sends with exact independent PDF review and Gmail Sent readbacks.
+Keep ordinary short email wording, resume spelling and digits-only phone.
+After user correction do not add salary/arrangement questions to application emails.
+Do not count roles in one email as separate submissions or Sent as employer acknowledgement.
+Evidence: authoring/email-applications-20261018/REPORT.txt and sent-ledger.json.
+
+IMP-031 completion follow-up | 2026-10-18 | Three additional sends; external source holds remain
+Previous text-only scan missed Apply mailto anchors (FUSE) and script-obfuscated
+public email instructions (WorkInNonProfits). Include both when reviewing routes.
+Recover standard public ATS job data when HTML only contains an app shell.
+Inventory coverage is not vacancy review: persist an outcome for every URL and
+keep maintenance, rate-limit, thin-shell, historical-only and unavailable distinct.
+Do not call an incomplete source sweep all possible applications. Of1110 prior
+missing-body URLs,593 now have body/closure/not-found outcomes;517remain unresolved.
+Three additional sends verified with independently reviewed exact PDFs.
+Completion evidence: authoring/email-completion-20261018/REPORT.txt and coverage.json.
+
+18 October — IMPLEMENTED: reconcile verified email sends into the main application list. Earlier send receipts were retained privately but not ticked on the published dashboard. Seven explicit sent facts now supply Applied ticks and Email sent labels; exact source aliases leave To apply. Preserve newer browser edits, notes and outcomes. Completion check: seven sent records, duplicate-role URL suppression, four portal holds unchanged, full suite and private deployment. No new sends.
+
+IMP-032 | 2026-10-18 | High | Test-audit fixes implemented locally; publication not performed
+Observed: sent-email alias matching discarded query requisitions, fragments and
+ports; missing UIDs also compared equal. Distinct or malformed vacancies could
+inherit a sent status and disappear from To apply. Match only explicit nonempty
+UIDs or valid HTTP(S) aliases preserving vacancy-bearing URL fields. Keep older
+browser edits and the seven verified sent facts authoritative.
+Discovery also consumed an identity before title/location eligibility, suppressing
+a later usable capture after an incomplete one. Accept an identity only after
+those gates; reject US Toronto/Markham locations, including state-only forms,
+while retaining explicit Ontario multi-location adverts and review holds.
+Tests reproduced the defects before fixing them. Current test discovery includes
+all Career Ops *.test.mjs files. The supported js-yaml 4.x lock update removes
+the reported parser advisories. No historic executable suite or runtime file
+proved obsolete: published HTML loads all 45 top-level JavaScript modules;
+archive, scanner, download and upstream-preservation consumers remain active.
+Completion check: full npm test, exact runtime derivation, historical preservation,
+705 retained-field checks, recovery/tamper checks, local desktop/mobile queue
+checks, and dependency audit. Evidence and remaining limits are recorded in
+ops/test-audit-20261018/REPORT.txt and VALIDATION.json. No application, source
+scan, browser-history import or employer action belongs to this audit.
+
+IMP032 follow-up,18 October: full revalidation passed85Node/fourPython tests,705fields and4873original-file preservation; npm audit0. Exact private release follows in ops/test-audit-fixes-20261018/RELEASE.json. Initial local-only audit remains historical. No further runtime defect found; existing employer/source holds unchanged.
+
+19 OCTOBER 2026 — IMPROVEMENT STAGES 1–2
+
+IMP-023 | 2026-10-19 | High | Implemented and verified; owner-private v51 published
+Problem: no GitHub CI directory; the current release pointer still selected v48
+although the native Site and dated audit-fix receipt selected v50. Chronological
+handover notes repeatedly called different older states current.
+Change: full-history GitHub Actions, a clean-source test/browser/audit/link/archive
+release gate with stale-receipt rejection, CURRENT.md/status and corrected release
+pointer. Exact baseline/source/storage-key inventory retained.
+Completion: the complete gate passes on committed source; both remotes match and
+native private release/readback is recorded. Required branch rules are not claimed
+from workflow existence alone. See ops/stages-1-2-20261019/.
+
+IMP-021/022 follow-up | 2026-10-19 | Implemented and verified; owner-private v51 published
+Observed extension: old active-page permit notice used February2028, while later
+source/settings used February2029. Candidate defaults were independently hardcoded;
+later contact/sponsorship observations needed their own provenance.
+Change: immutable source-bound current profile, generated defaults/current guidance,
+conditional missing-details list, visible browser conflicts and structured impacts
+across evidence/requirements/documents/answers/examples. Existing material-change
+and history controls are extended, not replaced. Original sources/documents remain
+unchanged. Completion: tests reject tampering, current reuse of stale facts and
+stale-profile results, while historical records and browser edits survive; native
+publication/readback passes. Bounded matching does not certify every old PDF.
+
+19 October completion: all92Node tests, Python/cohort/preservation and705field checks,
+three isolated browser journeys, audit and exact-commit package passed. GitHub
+Actions run39209391284 passed independently. Private v51 deployed exact source
+ffcb481cbebb2117909d647d6556eaef18be09d5;12changed hosted files matched.
+Receipt-only closeout changes no runtime. See ops/stages-1-2-20261019/RELEASE.json.
+
+19 OCTOBER STAGES 3–4 FOLLOW-UP
+User explicitly requested stages3–4. See ops/stages-3-4-20261019/REPORT.txt.
+Main dashboard compact/lazy loading preserves identities and original details;
+initial data59%lower and paired local cold page readiness36%lower. These are local
+browser metrics, not whole-task/cost savings. D1 private records plus exact R2
+object delivery retain old URLs/source bytes. Offline outbox, explicit conflicts,
+first-visit migration backup, remote-apply backup and server revision history are
+implemented; current owner browser migration remains pending its first visit.
+Compatible fallback must stay live until all immutable objects are verified;
+thin packaging rejects incomplete verification. No schedule or employer action.
+
+Stages3–4 completion: private v55, exact-source preflight and GitHub Actions passed.
+All2,332original document objects verified after cutover; all old URLs/source files
+retained. Added explicit reconciliation when a previously unseen online tombstone
+meets an older device's local record. Tests retain the pre-migration backup and
+verify both ordinary deletion and explicit restoration paths. No owner-browser
+record read/seed, employer action, application PDF or unattended schedule.
+
+20 OCTOBER AUDIT REFINEMENTS
+
+IMP-033 | 2026-10-20 | High | Authoring edits implemented for GitHub refinement
+Observed: four October packets repeated a short DataAnnotation duty near the top;
+research/client deliverables received less prominence. Some letters repeated
+career-transition explanations. Partial inbox counts mixed receipt aliases,
+assessments and interview progression; current owner records were unavailable.
+Change: full official working v15 at PROJECT_INSTRUCTIONS_V15.md; four separate
+editable reference pairs with duty-specific section order and concrete evidence.
+Research/project support and editorial/communications support form a four-week
+12–15 suitable-completion experiment. Existing tasks/Follow through/cohort views
+remain the tracker; reconciliation notes keep old reminders and unknown outcomes
+separate. No new metrics, skills, required-gate waiver or conversion rate inferred.
+Completion check: independently review draft source claims, verify JSON/identity
+and original-source hashes, run the existing suite and handoff, and push GitHub.
+Historical instructions, profile bindings, submitted PDFs/ZIPs and owner records
+remain intact. No new PDF, live dashboard deployment, employer action or schedule.
+Evidence: authoring/audit-refinements-20261020/ and its validation/review records.
+Later work: reconcile current owner outcomes and completion evidence, then use
+the editable sources for a checked new vacancy with exact-byte PDF review.
+
+IMP-034 | 2026-10-20 | High | Fresh search source and requirement review
+Observed: search-indexed Advanis PDF differs from the file linked on its current
+careers page in pay, visualization requirements and work arrangement. Torstar's
+PR API returns an advert with an October2 deadline; UHN metadata says full-time
+where its advert says22.5hours/part-time. Existing leads dominate fresh results.
+Change: retain both Advanis originals; use employer-linked evidence with explicit
+conflict holds. Record20 full-advert decisions with canonical retained-history
+checks. Add a verified Ontario Energy Board SuccessFactors source and a direct
+source registry/foreground capture for10 public employer or sector pages.
+Completion: exact source bindings, existing-record deduplication, generated
+runtime, full release preflight and private readback. Source page success is not
+job suitability; unknown salaries/forms remain holds. No whole-task speed/cost
+improvement or20new suitable vacancies claimed. No unattended monitoring.
+Evidence: authoring/search_october20/. OEB returned5senior/specialist titles in
+2requests; these are title triage only and excluded from the suitable batch.
+
+IMP-035 | 2026-10-20 | High | Visible priority scores
+Observed: Daniel could not see scores out of 100. The default To apply list
+showed ordinal positions; the October20 report showed decisions without scores.
+Change: show a score on every job row, with a labelled basis and expandable
+breakdown. Bind twenty individual scores to their original advert review; retain
+older dated scores. Other rows use an explicit coarse triage estimate from their
+saved decision, review depth and recorded reason/gap. Do not present estimates
+as fresh individual reviews or hiring probabilities. Keep eligibility separate.
+Completion: 1,033 queue rows and20 report jobs show scores at1440px and390px;
+score CSV exports, no overflow or script errors. Exact source identity, totals,
+source hash binding and nonmutation of holds/outcomes verified. Mandatory release
+gate and owner-private publication receipts belong in ops/priority-scores-20261020/.
+
+IMP-036 | 2026-10-22 | High | Current-role completion and broad search
+Observed:247 tracked records lacked complete document pairs, predominantly
+historical/blocked records.99 saved Consider/Verify-first leads also needed
+reconciliation. User chose current viable roles with archives/blocks separate.
+Change:14 tailored pairs, including4 missing current pairs and10 current lead
+records; preserve HRAI historical done/closed identity as a possible repost.
+78-source scan:20,568 posting occurrences,345 title/location leads; all345
+screened,55 absent from bounded prior tracked/discovery comparison. Six sector
+searches retained93 overlapping records. Original adverts and per-role gates
+remain explicit. No employer messages or completed applications sent.
+Verification:29PDFs/30actualpages independently fact-checked and visually
+inspected; source hashes, exact bytes, aliases, historical outcomes and URLs
+checked. Sidebar collisions and duplicate signatures corrected before review.
+Advanis inspection deviation:anonymous survey session created after role
+selection; no candidate details, uploads or final application. No further form
+interaction. Final screening remains held.
+Infrastructure:cloud proxy required CAREER_OPS_TRUST_PROXY_EGRESS=1; first
+blocked attempt is retained separately and never counted as coverage. New
+cohort added to each retained-data loader so documents appear in the main UI,
+preparation flow and sync identity list. Latest individual scores are layered
+over dated reviews without rewriting old scores or clearing requirements.
+Evidence:authoring/search_october22/. Release receipts:ops/search-20261022/.
+No speed, cost, interview-rate or immigration-outcome improvement claimed.
+Delivery refinement:live manifest correctly rejected unknown new object hashes.
+The44small new PDF/ZIP assets are bundled in the exact Worker archive; existing
+2,332R2objects reverified. No endpoint bypass or temporary broken downloads.
+Release gate found Vite8.3.2 affected by current advisories; patched build-only
+dependency to8.3.5 and reran exact-commit release checks. Candidate documents
+and prior submission bytes remain unchanged.
+
+24October2026 | Open | Priority2 | Overlooked-occupation search repeatedly surfaced inventory/insurance-clerk TEER4 duties under coordinator/associate titles. Keep an explicit duty-based TEER risk field before preparation. Completion check: next search contrasts actual lead statement/main duties against official NOC, with no title-only promotion.
+24October2026 | Open | Priority2 | Dayforce RFRK full advert inaccessible through portal/API403; mirrors carry detailed ad. Keep source hold; resolve through ordinary employer UI or user-supplied advert, not a mirror-only live claim.
+
+24 October 2026 release audit: existing Next.js 16.3.8 and Miniflare's pinned Undici 7.29.1 failed the high-severity dependency gate. Updated to registry-available Next.js 16.4.3 and Undici 7.30.1; retained the release audit threshold and require a fresh committed-source gate. Wrangler local validation uses XDG_CONFIG_HOME=/tmp/career-xdg because this saved environment cannot write /home/agent/.config. No production data migration or application action.
+
+24October continuation | Open | Search precision: entry-level/new-graduate labels repeatedly conceal mandatory niche experience; salary mirrors and corporate footer addresses also mislead. Evidence: search_october24/continuation/audit.json (Cluep, Publicis, Wonderbrands planner, SPG). Completion check: record mandatory vs preferred requirements, actual vacancy location, employer pay and current-vacancy statement before promotion. Applied in this continuation; broader scanner enhancement remains unimplemented.

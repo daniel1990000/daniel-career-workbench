@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+
+        <script>if(typeof module === 'object') {window.module = module; module = undefined;}</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2, user-scalable=yes" />
+    <meta name="robots" content="noarchive">
+
+    <link rel="stylesheet" type="text/css" href="/assets/a429b518/css/bootstrap.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7047adbb/main-55f3493a.css" />
+<link rel="stylesheet" type="text/css" href="/css/mini-event-calendar.css" />
+<link rel="stylesheet" type="text/css" href="/css/minery.css" />
+<link rel="stylesheet" type="text/css" href="/fontawesome-pro-5.13.0-web/css/all.css" />
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" />
+<link rel="stylesheet" type="text/css" href="/assets/7047adbb/customSelector-b73f2db7.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7047adbb/careers-4117c625.css" />
+<script type="text/javascript" src="/js/min/jquery-3.7.1.min.js"></script>
+<script type="text/javascript" src="/js/min/hr4.js"></script>
+<script type="text/javascript" src="/js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/js/jquery.placeholder.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/fingerprintjs2/1.5.1/fingerprint2.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ClientJS/0.1.11/client.min.js"></script>
+<script type="text/javascript" src="/js/min/customSelector.js"></script>
+<script type="text/javascript" src="/assets/3da789a8/js/refer.js"></script>
+<script type="text/javascript" src="/assets/3da789a8/js/careers.js"></script>
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=UA-79174335-4" async="async"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+var global_vars = JSON.parse('{"csrf":"V2FQQ0trWlplVEJZUG5HcHhBa3FETWphb3JIMjZha1nESfzV5lIFG-Gb--0hRK67M2Kt4tkT6t5Rf9J-E2kZSw==","absolute_url":"https:\/\/theminery.hr4.ca","is_translation_active":1,"install":"theminery"}');
+var logo_data = JSON.parse('{"custom_logo_delay":3}');
+
+			function getHR4Helper() {
+				return hr4;
+			}
+			
+			$(document).ready(function() {
+				if(typeof logo_data !== "undefined") {
+					if(logo_data.custom_logo_delay == 0) {
+						logo_data.custom_logo_delay = 1;
+					}
+					
+					window.interval = setInterval(function() {
+						changeLogo(":not(.mobile)");
+						changeLogo(".mobile");
+					}, (logo_data.custom_logo_delay * 1000));
+				}
+			});
+
+			function changeLogo(filter) {
+				var logo_images = $(".site-header-logo"+ filter),
+					active_logo = logo_images.filter(":not(.hide)"),
+					next_logo = active_logo.nextAll(".site-header-logo"+ filter).first();
+			
+				if(!next_logo.length) {
+					next_logo = logo_images.first();
+				}
+			
+				active_logo.addClass("hide");
+				next_logo.removeClass("hide");
+			}
+		
+
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'UA-79174335-4');
+			
+		
+
+				$(document).ready(function() {
+					
+					$(document).on('change', '#language-selector', function() {	
+						var lang = $(this).val();
+						hr4.post(
+							'/site/setlanguage',
+							{
+								lang: lang 
+							},
+							{
+								success: function(response) {
+									window.location.reload(true);
+								}
+							}
+						);
+					});
+					
+					$(document).on('click', '.language-selector-top', function() {
+		                var lang = $(this).attr('data-lang');
+		
+                        hr4.post(
+                            '/site/setlanguage',
+                            {
+                                lang: lang
+                            },
+                            {
+                                success: function(response) {
+                                    window.location.reload(true);
+                                }
+                            }
+                        );
+                    });
+                    
+                    $(document).on('click touchstart', '.language-selector-top-mobile', function() {
+		                var lang = $('input[name=lang-radio-btns]:checked').attr('data-lang');
+		                		
+                        hr4.post(
+                            '/site/setlanguage',
+                            {
+                                lang: lang
+                            },
+                            {
+                                success: function(response) {
+                                    window.location.reload(true);
+                                }
+                            }
+                        );
+                    });
+                    
+				});
+			
+/*]]>*/
+</script>
+<title>Available Positions</title>
+
+        <script>if(window.module) module = window.module;</script>
+
+        
+
+    <link rel="stylesheet" type="text/css" href="/assets/1a5f1518/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/1d4a3686/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/1d8c4aa5/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/1e4738d0/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/2238304e/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/23df6585/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/25e0bbd4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/2676e91f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/26ea4770/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/2821ac33/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/2c79b358/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/2edc6b3a/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/30106515/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/349ac520/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/353b0d84/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/39f9473c/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/3b4d79d9/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/3ceb4768/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/3ff54e8e/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/40aff329/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/44d83f3f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/467f3dac/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/494afb5a/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/4b0ddcfa/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/4c9c7f5b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/557f68cf/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/559a8011/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/585347d4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/5dd627c7/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/6252c577/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/64a87d39/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/68376cab/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/6881215b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/69441b9f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/6b392cdd/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/6d778bb7/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/6d899532/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/72f968f2/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7338ef5c/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7373df6f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/75b59203/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/79227d9b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/79dc10f4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7b438919/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7baaae62/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7c990e2b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7d14500a/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/808f5f60/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/84f22b07/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/8750a7f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/87a55ed1/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/8a67926b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/8f4a0fb4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/8f4e857/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/9854c36b/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/991b89f5/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/99f6d7fd/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/a121b7c3/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/a429b518/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/a617288f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/a9915e75/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/aace3440/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/abca43c4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/ad3a1e3f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/ad8a8d0e/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/b2485df3/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/b384e05c/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/ba39c43d/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/bbabedb3/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/c18941b2/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/c333d0d6/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/c58f5c3d/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/c85b58e4/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/d14c8d7f/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/d36bae68/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/d7fa2147/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/d8c6f237/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/da145ffe/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/de34db59/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/de441fec/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/e9af42a5/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/eb6f30ce/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/ed1e4b3a/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/f0a67d9e/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/f19ebad5/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/f5f86ceb/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/f7140f11/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/f83a40ff/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/ffe4a838/css/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/7047adbb/main-55f3493a.css" />
+
+    <link rel="stylesheet" type="text/css" href="https://theminery.hr4.ca/fontawesome-pro-5.13.0-web/css/all.css" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" />
+
+    <script>
+    $(document).ready(function() {
+        // Send height to parent iframe
+        function sendHeightToParent() {
+            const height = Math.max(
+                document.body.scrollHeight,
+                document.body.offsetHeight,
+                document.documentElement.clientHeight,
+                document.documentElement.scrollHeight,
+                document.documentElement.offsetHeight
+            );
+            
+            window.parent.postMessage({
+                type: 'resize',
+                height: height
+            }, '*');
+        }
+        
+        // Send initial height
+        sendHeightToParent();
+        
+        // Send height on window resize
+        $(window).on('resize', sendHeightToParent);
+        
+        // Send height when content changes (like after filtering)
+        setTimeout(sendHeightToParent, 100);
+    });
+    </script>
+    
+</head>
+<body style="background: transparent;">
+
+    <div class="card careers-posting-listing">
+        <div class="card-header">
+            <h1 class="aria-h2" role="heading">Available Positions</h1>
+        </div>
+        
+        <div class="card-content">
+            
+                            <div id="careers-list-filter" class="clearfix margin-top-10 margin-bottom-15">
+                        
+                                            <div class="col-xs-12 col-sm-6 no-padding">
+                            <div class="padding-10">
+                                <div class="careers-label black-color bold">
+                                    Sort                                </div>
+                                <div class="custom-selector no-icons" id="careers_sort_selector" data-type="regular" data-required="false"   data-is-mobile="0">
+			<div class="cs-input-cover " role="button" tabindex="0" aria-label="custom selector"></div>
+		<input class="cust-sel-input" data-id="careers_sort_selector" data-value="" value="" placeholder="Select Filter..." autocomplete="false" type="text"    aria-label="custom selector"/>
+							<span role="none" class="cs-arrow caret">&nbsp;</span>
+		
+		<div class="options-container" notranslate>
+			<div class="opt" data-value="DESC" >Newest</div><div class="opt" data-value="ASC" >Oldest</div>		</div>
+</div>                            </div>
+                        </div>
+                        
+                    <div class="col-xs-12 col-sm-6 no-padding">
+                        <div class="padding-10">
+                            <div class="careers-label black-color bold">
+                                Search                            </div>
+                            <input class="aria-careers-posting-search" aria-label="search" id="forms-search" type="text" value="" placeholder="Search..." notranslate />
+                        </div>
+                    </div>
+                </div>
+                
+                        <div id="careers-list">
+                                                        <div class="col-xs-12 no-padding careers-list-wrapper">
+                        <div class="col-xs-12 aria-careers-list-department" data-department-name="Client Services">
+                            <span role="heading">Client Services</span> <span class="align-vertical-middle badge careers-badge">2</span>
+                        </div>
+                                                    <div class="col-xs-12 careers-list-posting"  data-location-id="1" data-type-id="1">
+                                <div class="col-sm-8 col-xs-12">
+                                    <div class="aria-careers-list-position notranslate"><a href="https://theminery.hr4.ca/careers/view/261" target="_blank">JR HRCX & Culture Coordinator</a></div>
+                                    <div class="aria-careers-list-location"><span notranslate>The Minery</span> | <span>Full Time</span></div>
+                                </div>
+                                <div class="col-sm-4 col-xs-12 align-right align-left-xs margin-top-10-xs">
+                                                                    <a href="https://theminery.hr4.ca/careers/view/261" target="_blank" class="btn btn-main aria-details-btn" aria-label="DETAILS">DETAILS</a>
+                                </div>
+                            </div>
+                                                    <div class="col-xs-12 careers-list-posting"  data-location-id="1" data-type-id="1">
+                                <div class="col-sm-8 col-xs-12">
+                                    <div class="aria-careers-list-position notranslate"><a href="https://theminery.hr4.ca/careers/view/260" target="_blank">Used Car Sales Manager</a></div>
+                                    <div class="aria-careers-list-location"><span notranslate>The Minery</span> | <span>Full Time</span></div>
+                                </div>
+                                <div class="col-sm-4 col-xs-12 align-right align-left-xs margin-top-10-xs">
+                                                                    <a href="https://theminery.hr4.ca/careers/view/260" target="_blank" class="btn btn-main aria-details-btn" aria-label="DETAILS">DETAILS</a>
+                                </div>
+                            </div>
+                                            </div>
+                            </div>
+                    </div>
+    </div>
+
+    <style>
+        .careers-posting-listing {
+            border-radius: 8px;
+            box-shadow: none !important;
+            background: transparent;
+            
+            input.cust-sel-input {
+                padding: 10px 24px 10px 16px;
+                border-radius: 4px;
+                border: 1px solid rgba(51, 51, 51, .2);
+                line-height: 18px;
+            }
+
+            .cs-arrow {
+                right: 16px;
+                bottom: 18px;
+                color: #333;
+                top: 18px;
+            }
+
+            input, textarea {
+                padding: 10px 16px;
+                border-radius: 4px;
+                border: 1px solid rgba(51, 51, 51, 0.2);
+                line-height: 18px;
+            }
+
+            .badge {
+                position: relative;
+                top: -4px;
+                right: -6px;
+                background-color: #c21735;
+                z-index: 99;
+            }
+
+            .btn-main:not(.hide-element), .btn-grey:not(.hide-element) {
+                display: inline-block;
+                padding: 4px 16px 4px;
+                height: 28px;
+                margin-right: 5px;
+                border: none;
+                border-radius: 4px;
+                font-size: 13px;
+                text-transform: none;
+                box-sizing: content-box;
+                cursor: pointer;
+                transition: opacity 0.2s ease-in-out;
+            }
+
+            h1, h2 {
+                font-weight: 400;
+                color: #000;
+            }
+            
+            .card-content {
+                padding: 32px;
+            }
+
+            .card-header {
+                padding: 30px 24px;
+            }
+        }
+    </style>
+
+<script type="text/javascript" src="/assets/a429b518/js/bootstrap.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+jQuery('body').popover({'selector':'a\x5Brel\x3Dpopover\x5D'});
+jQuery('body').tooltip({'selector':'a\x5Brel\x3Dtooltip\x5D'});
+
+			$(document).ready(function() {
+
+				if(window.location.search.indexOf('?intercom') >= 0 || window.location.search.indexOf('&intercom') >= 0) {
+					triggerIntercom();
+				}
+				
+				$('input, textarea').placeholder();
+
+				var message = hr4.getUrlParam('message');
+				var popped = true;
+				switch(message) {
+					case 'kiosk_webcam_error': hr4.toast('We were unable to capture your photo. Check your camera permissions and try again.', 'error'); break;
+					case 'kiosk_invalid_request': hr4.toast('We were unable to update your punch status. Please try again using the toggle.', 'error'); break;
+					case 'kiosk_blacklisted_device': hr4.toast('Your device is not enabled for punching.', 'error'); break;
+					case 'kiosk_error': hr4.toast('We were unable to update your punch status. Please try again.', 'error'); break;
+					case 'kiosk_unable_to_punch_in': hr4.toast('We were unable to punch you in.', 'error'); break;
+					case 'kiosk_unable_to_punch_out': hr4.toast('We were unable to punch you out.', 'error'); break;
+					case 'kiosk_browser_not_supported': hr4.toast('Your browser is not supported.', 'error'); break;
+					default: popped = false; break;
+				}
+				popped && hr4.removeUrlParam('message');
+
+				var check_in_spinner = $('#check-in-spinner');
+				
+			});
+
+			var intercom_attempts = 0;
+			var maximum_intercom_attempts = 10;
+			function triggerIntercom() {
+				if(typeof window.Intercom !== 'undefined' && window.Intercom.booted) {
+					window.Intercom('show');
+				} else if(++intercom_attempts < maximum_intercom_attempts) {
+					setTimeout(triggerIntercom, 100*intercom_attempts);
+				}
+			}
+			
+			hr4.click('.trigger-intercom-password-recovery', function() {
+                Intercom('showNewMessage', 'I\'m experiencing issues with sign in. Please help me to recover my password.');
+            });
+
+			
+		
+/*]]>*/
+</script>
+</body>
+</html>

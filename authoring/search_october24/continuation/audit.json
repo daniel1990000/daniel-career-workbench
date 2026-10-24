@@ -1,0 +1,205 @@
+{
+  "checkedAt": "2026-10-24T03:09:46.374870+00:00",
+  "count": 19,
+  "newPreparedPairs": 1,
+  "clearedRoles": 0,
+  "scope": "Continuation checks; not all are full primary reviews or fresh vacancies. Do not add these counts to prior screens without identity reconciliation.",
+  "families": [
+    "Advertising operations",
+    "Advertising production coordination",
+    "Certification administration",
+    "Creative production operations",
+    "Customer education / technical writing",
+    "Design production support",
+    "Digital media operations",
+    "Education coordination",
+    "Education programme administration",
+    "Graduate HR administration",
+    "Industrial logistics",
+    "Insurance support",
+    "Procurement administration",
+    "Production planning",
+    "Purchasing / supply chain",
+    "Technical support"
+  ],
+  "records": [
+    {
+      "employer": "Wonderbrands",
+      "title": "HR Coordinator",
+      "url": "https://vizi.vizirecruiter.com/Wonderbrands-4624/420869/index.html",
+      "family": "Graduate HR administration",
+      "sourceDepth": "complete employer advert",
+      "decision": "New conditional pair; current vacancy and full-time explicit. Salary, worksite, event travel and TEER3/4 duty split unresolved.",
+      "evidence": "authoring/search_october24/continuation/wonder-hr.html"
+    },
+    {
+      "employer": "PheedLoop",
+      "title": "Customer Education Specialist",
+      "url": "https://secure.collage.co/jobs/pheedloop/62183",
+      "family": "Customer education / technical writing",
+      "sourceDepth": "complete employer ATS",
+      "decision": "55–60k full-time, relevant experience an asset; explicitly NOT an existing vacancy. Exclude from immediate openings.",
+      "evidence": "authoring/search_october24/continuation/pheedloop.html"
+    },
+    {
+      "employer": "Winters Instruments",
+      "title": "Supply Chain Coordinator",
+      "url": "https://ca.linkedin.com/jobs/view/supply-chain-coordinator-at-winters-instruments-4480078416",
+      "family": "Purchasing / supply chain",
+      "sourceDepth": "complete employer-posted LinkedIn; company careers403",
+      "decision": "53–60k,121RailsideRoad, closing26October. Required1year relevant purchasing/inventory/supply-chain experience not established. PO/expediting duties also createTEER4 risk.",
+      "evidence": "authoring/search_october24/continuation/winters-linkedin.html"
+    },
+    {
+      "employer": "Tecsys",
+      "title": "Technical Support Analyst",
+      "url": "https://apply.workable.com/tecsys/j/57FFB75199/",
+      "family": "Technical support",
+      "sourceDepth": "complete employer ATS JSON",
+      "decision": "Toronto eligible remote full-time; strong SQL and Java-reading requirements unsupported. Late/weekend shifts. Not a graduate fit solely because training exists.",
+      "evidence": "authoring/search_october24/continuation/tecsys.html"
+    },
+    {
+      "employer": "Wynford",
+      "title": "Creative Operations Coordinator",
+      "url": "https://wynfordtwg.com/career-post-type/creative-ops-coord/",
+      "family": "Creative production operations",
+      "sourceDepth": "complete employer web-tool readback; shell403",
+      "decision": "50–55k;2–3years related operations/financial admin plus PO/invoice/budget experience required and unsupported.",
+      "evidence": "authoring/search_october24/continuation/public-source-notes.txt"
+    },
+    {
+      "employer": "Wonderbrands",
+      "title": "Supply Chain Planner",
+      "url": "https://vizi.vizirecruiter.com/Wonderbrands-4624/420932/index.html",
+      "family": "Production planning",
+      "sourceDepth": "complete employer advert",
+      "decision": "New-graduate title still requests1–2years relevant work and engineering/supply-chain/statistics/maths education; not demonstrated. Pay unpublished.",
+      "evidence": "authoring/search_october24/continuation/wonder-planner.html"
+    },
+    {
+      "employer": "TutorMe Education",
+      "title": "Educational Coordinator",
+      "url": "https://apply.workable.com/tutor-me-education-1/j/F04A2796D6/",
+      "family": "Education coordination",
+      "sourceDepth": "complete employer ATS JSON",
+      "decision": "Some education-setting/tutoring experience required and unsupported. Pay not published in primary source; clerical scheduling duty mix unresolved.",
+      "evidence": "authoring/search_october24/continuation/tutor.json"
+    },
+    {
+      "employer": "Cluep",
+      "title": "Ad Operations Coordinator",
+      "url": "https://ca.linkedin.com/jobs/view/ad-operations-coordinator-at-cluep-4450378375",
+      "family": "Advertising operations",
+      "sourceDepth": "complete employer-posted LinkedIn",
+      "decision": "60–75k full-time existing vacancy; mandatory1year programmatic media trading and ad-tech stack expertise unsupported. General marketing degree/PPC does not establish this.",
+      "evidence": "authoring/search_october24/continuation/cluep.html"
+    },
+    {
+      "employer": "Publicis",
+      "title": "Trafficking Coordinator",
+      "url": "https://careers.publicisgroupe.com/jobs/176987?lang=en-us",
+      "family": "Advertising production coordination",
+      "sourceDepth": "employer careers403; complete employer-posted LinkedIn4475446199",
+      "decision": "60–65k. Specific ad-trafficking2–3years preferred, but separate2+years advertising/media/related work requirement remains unsupported. Do not ignore that second requirement.",
+      "evidence": "authoring/search_october24/continuation/publicis.html"
+    },
+    {
+      "employer": "PENN Interactive",
+      "title": "Media Operations Associate",
+      "url": "https://ca.linkedin.com/jobs/view/media-operations-associate-evenings-weekends-at-penn-interactive-4472955672",
+      "family": "Digital media operations",
+      "sourceDepth": "complete employer-posted LinkedIn",
+      "decision": "45–50k below strict base>50k requirement; extensive North American sports knowledge not established. Evening/weekend duties include data entry, so title alone does not establishTEER0–3.",
+      "evidence": "authoring/search_october24/continuation/penn.html"
+    },
+    {
+      "employer": "SPG Canada",
+      "title": "Underwriting Assistant",
+      "url": "https://spgcanada.ca/careers/underwriting-assistant/",
+      "family": "Insurance support",
+      "sourceDepth": "complete employer web-tool readback; shell403",
+      "decision": "BC offices only;40–45k. Excluded despite Toronto corporate footer.",
+      "evidence": "authoring/search_october24/continuation/public-source-notes.txt"
+    },
+    {
+      "employer": "CAPREIT",
+      "title": "Purchase to Pay Coordinator",
+      "url": "https://careers-capreit.icims.com/jobs/15003/purchase-to-pay-coordinator-%28%2a1-year-contract%2a%29/job",
+      "family": "Procurement administration",
+      "sourceDepth": "employer ATS shell only",
+      "decision": "Exact embedded advert unresolved. Not counted as verified suitable.",
+      "evidence": "authoring/search_october24/continuation/capreit.html"
+    },
+    {
+      "employer": "The Minery",
+      "title": "Design Assistant",
+      "url": "https://theminery.hr4.ca/careers/embed",
+      "family": "Design production support",
+      "sourceDepth": "live employer careers index",
+      "decision": "Search results suggested an older design vacancy, but live index returns other requisitions260/261. No current design vacancy verified.",
+      "evidence": "authoring/search_october24/continuation/minery-index.html"
+    },
+    {
+      "employer": "Managing Matters",
+      "title": "Certification Specialist",
+      "url": "https://www.managingmatters.com/careers",
+      "family": "Certification administration",
+      "sourceDepth": "careers link found; full employer posting not recovered",
+      "decision": "Secondary pay at/below50k; exact current salary and body unverified. Not promoted.",
+      "evidence": null
+    },
+    {
+      "employer": "Digital Health Canada",
+      "title": "Education Coordinator",
+      "url": "https://ca.jobrapido.com/jobpreview/2017196743862517760",
+      "family": "Education programme administration",
+      "sourceDepth": "secondary advert only",
+      "decision": "Secondary requirements include3–4years member programmes and advancedOutlook, unsupported. No primary vacancy confirmation.",
+      "evidence": null
+    },
+    {
+      "employer": "Newcom",
+      "title": "Education Coordinator",
+      "url": "https://www.ziprecruiter.com/c/newcom-media/Job/Education-Coordinator/-in-Toronto%2CON?jid=fa71979b3086ee5a",
+      "family": "Education coordination",
+      "sourceDepth": "secondary advert only",
+      "decision": "French requirement unsupported; secondary page marked expired. Not a live role.",
+      "evidence": null
+    },
+    {
+      "employer": "Siemens",
+      "title": "Material Logistics Coordinator524351",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524351",
+      "family": "Industrial logistics",
+      "sourceDepth": "employer fetch406; secondary description",
+      "decision": "Secondary3–5years logistics plus SAP/CMMS/advancedExcel unsupported. Not counted as complete primary review.",
+      "evidence": null
+    },
+    {
+      "employer": "AXA XL",
+      "title": "Underwriting Assistant Cyber/E&O27704",
+      "url": "https://careers.axa.com/careers-home/jobs/27704?lang=en-us",
+      "family": "Insurance support",
+      "sourceDepth": "employer fetch403",
+      "decision": "Exact full primary body unresolved. Existing AXA inventory match needs requisition reconciliation before treating as fresh.",
+      "evidence": null
+    },
+    {
+      "employer": "USLI",
+      "title": "Underwriting Assistant",
+      "url": "https://www.workopolis.com/jobsearch/viewjob/9rX7DqtX4hRSwVNQqx2UW2ZJjZTdWLcdIUadfdc60tsgV_TbOz1txC5zrVBRp2Xq",
+      "family": "Insurance support",
+      "sourceDepth": "secondary advert only",
+      "decision": "Actual locationMississauga, excluded. Toronto search label was misleading.",
+      "evidence": null
+    }
+  ],
+  "additionalLimits": [
+    "Manual QA and document-control targeted searches returned mainly senior/technical or out-of-area roles; no new qualified lead selected.",
+    "No23October batch retrieved; personal context unavailable. Latest retained batch22October.",
+    "Current owner/browser application history remains uninspected.",
+    "No employer outreach, submission or automatic approval denial.",
+    "This bounded search does not establish market exhaustion or satisfy the substantial suitable-role target."
+  ]
+}

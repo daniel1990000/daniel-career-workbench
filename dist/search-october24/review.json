@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-10-24T02:41:35.139697+00:00",
-  "method": "Manual duty and qualification review; scores prioritize supported candidate evidence, employment terms and access. All five pairs remain held; no cleared immigration-eligible roles.",
+  "checkedAt": "2026-10-24T03:08:34.328110+00:00",
+  "method": "Manual duty and qualification review. Six conditional preparations; no cleared roles. Continuation distinguishes employer-only questions from unsupported mandatory qualifications. Scores are prioritization, not hiring odds.",
   "records": [
     {
       "id": "O24-GD",
@@ -10,24 +10,24 @@
       "requisition": "27798",
       "url": "https://careers.gi-de.com/GieseckeDevrientEP/job/Markham-Procurement-Coordinator-ON/1439673933/",
       "location": "Markham; hybrid3days",
-      "pay": "C$45,000\u201355,000 base + bonus",
+      "pay": "C$45,000–55,000 base + bonus",
       "terms": "Employee vacancy; full-time status and paid weekly hours need confirmation. Office attendance three days per week.",
       "source": "authoring/search_october24/research/sources/giesecke_procurement.html",
       "decision": "Verify first",
       "score": 67,
       "reason": "Personal supplier sourcing and business education offer a credible entry route. Preferred experience is not mandatory.",
-      "biggestGap": "Pay above50k, SAP learning, exact site/travel and duty split. Confirm employment type and paid weekly hours; original extraction asserted40hours without support in the retained primary advert.",
+      "biggestGap": "Employer-only: base above50k, full-time paid hours, actual site and travel. SAP and2–4years are preferred, not automatic exclusions; substantial procurement understanding still needs demonstrating. NOC12102 versus14403 depends on actual sourcing duties.",
       "required": [
-        "Conditional preparation only. Base C$45\u201355k: offer must exceed saved C$50k minimum. Entry-level label; 2\u20134 years indirect procurement preferred. No SAP/SRM, enterprise procurement or commercial PO experience established. Confirm exact Markham office, three-day hybrid schedule, travel and occasional evening/weekend expectations. Duties suggest NOC12102 TEER2 only if sourcing/bid evaluation is substantive; routine PO processing may instead fall under14403 TEER4. No eligibility claim."
+        "Conditional preparation only. Base C$45–55k: offer must exceed saved C$50k minimum. Entry-level label; 2–4 years indirect procurement preferred. No SAP/SRM, enterprise procurement or commercial PO experience established. Confirm exact Markham office, three-day hybrid schedule, travel and occasional evening/weekend expectations. Duties suggest NOC12102 TEER2 only if sourcing/bid evaluation is substantive; routine PO processing may instead fall under14403 TEER4. No eligibility claim."
       ],
       "noc": "12102 / TEER2 possible;14403 / TEER4 risk if mainly transactions",
-      "commute": "No street address in advert. Markham is not automatically transit-practical; obtain worksite and occasional-travel expectations. No car assumed.",
+      "commute": "Official corporate privacy contact lists316MarklandStreet, Markham; this identifies the Canadian entity, not the requisition worksite. YRT24 corridor is a lead only; exact site, work hours and occasional travel must be confirmed before commute clearance.",
       "deadlineDay": null,
       "deadlineTimeNote": "No closing date published",
       "sourceDepth": "complete_primary",
       "sourceStatus": "Current employer advert returned; application form not cleared",
       "history": "No exact employer/requisition match found in retained dashboard and saved-lead inventory; current owner/browser state unknown.",
-      "nextAction": "Resolve the listed pay, experience, transit and duty gates before applying. No submission authorized.",
+      "nextAction": "Use the recorded distinction between candidate gaps and employer-only questions. No contact or submission is authorized in this task.",
       "evidence": [
         "PROJECT_INSTRUCTIONS_V15.md",
         "authoring/candidate-profile/versions/2026-10-19.1.json"
@@ -46,32 +46,71 @@
       "requisition": "5174421007",
       "url": "https://job-boards.greenhouse.io/banyansoftware/jobs/5174421007",
       "location": "Remote Canada",
-      "pay": "C$48,000\u201352,000 base",
+      "pay": "C$48,000–52,000 base",
       "terms": "Full-time; variable hours",
       "source": "authoring/search_october24/research/hr4.json",
       "decision": "Verify first",
-      "score": 65,
-      "reason": "Graduate entry role; client websites and paid checklist-based review align with setup quality work.",
-      "biggestGap": "Offer above50k, Ontario payroll entity, dealer visits and occupation classification.",
+      "score": 69,
+      "reason": "Strongest original entry route: university graduates are eligible without the alternative college-plus-experience requirement. HR interest is accepted; French is an asset. Client websites and paid review are relevant.",
+      "biggestGap": "Employer-only questions: base above50k, Ontario employment arrangements, dealer-immersion travel and variable hours. Predominant duties remain insufficient for a firm NOC conclusion. No mandatory HR tenure or Jira expertise stated.",
       "required": [
-        "Conditional preparation. Remote Canada full-time; C$48\u201352k, so offer must be above C$50k. No HR4/Jira expertise or HR employment established. Confirm Ontario employment entity, working hours and whether dealer immersion requires travel. NOC unresolved: setup audit/reporting is not automatically22221 user-support work or21221 business-systems analysis. Determine predominant actual duties before TEER conclusion."
+        "Conditional preparation. Remote Canada full-time; C$48–52k, so offer must be above C$50k. No HR4/Jira expertise or HR employment established. Confirm Ontario employment entity, working hours and whether dealer immersion requires travel. NOC unresolved: setup audit/reporting is not automatically22221 user-support work or21221 business-systems analysis. Determine predominant actual duties before TEER conclusion."
       ],
       "noc": "Unresolved. Software setup and checklist audits alone do not demonstrate most22221 technical support or21221 analyst duties.",
-      "commute": "Remote avoids daily commute. Dealer immersion and hours outside9\u20135 require clarification.",
+      "commute": "Remote avoids daily commute. Dealer immersion and hours outside9–5 require clarification.",
       "deadlineDay": null,
       "deadlineTimeNote": "No closing date published",
       "sourceDepth": "complete_primary",
       "sourceStatus": "Current employer advert returned; application form not cleared",
       "history": "No exact employer/requisition match found in retained dashboard and saved-lead inventory; current owner/browser state unknown.",
-      "nextAction": "Resolve the listed pay, experience, transit and duty gates before applying. No submission authorized.",
+      "nextAction": "Use the recorded distinction between candidate gaps and employer-only questions. No contact or submission is authorized in this task.",
       "evidence": [
         "PROJECT_INSTRUCTIONS_V15.md",
         "authoring/candidate-profile/versions/2026-10-19.1.json"
       ],
       "components": {
-        "candidate": 40,
+        "candidate": 46,
         "terms": 15,
-        "access": 10
+        "access": 8
+      }
+    },
+    {
+      "id": "O24-WONDER",
+      "uid": "efb588dd952e6db3d57",
+      "employer": "Wonderbrands",
+      "title": "Human Resources Coordinator (Open to New Graduates)",
+      "requisition": "Vizi 420869",
+      "url": "https://vizi.vizirecruiter.com/Wonderbrands-4624/420869/index.html",
+      "location": "Etobicoke; exact worksite unconfirmed",
+      "pay": "Not published by employer",
+      "terms": "Full-time; onsite event/training support required",
+      "source": "authoring/search_october24/continuation/wonder-hr.html",
+      "decision": "Verify first",
+      "score": 61,
+      "reason": "Graduate role with no mandatory HR employment tenure. Business education, client content, paid review and AI workflow experience are relevant.",
+      "biggestGap": "Employer-only: base above50k, exact site/schedule and travel. Duty mix may beTEER3 administration orTEER4 personnel records; no classification cleared.",
+      "required": [
+        "Conditional preparation only. Employer advert explicitly describes a current full-time graduate vacancy; business-related degree and communications/AI experience provide a plausible entry route. HR knowledge is preferred and HRIS/LMS/content-platform experience an asset, not mandatory years of HR work. Salary is unpublished: require annual CAD base above50k. Official company contact is1425TheQueensway, but exact job site, onsite frequency, event hours and cross-site travel remain unconfirmed. TTC80 serves the Queensway corridor fromKeele; no door-to-door time or practical late return has been established fromUnionville. NOC13110 TEER3 is plausible for correspondence, meeting/event administration, filing and procedures;14102 TEER4 remains a material alternative if employee-record processing dominates. Do not classify as11200 HR professional from title or degree alone. No eligibility or submission claim."
+      ],
+      "noc": "13110 TEER3 plausible for correspondence, meeting/event administration, filing and procedures;14102 TEER4 risk if personnel processing dominates. Title does not establish11200.",
+      "commute": "Official company address1425TheQueensway is a lead, not a confirmed job site. TTC80 connects the Queensway corridor withKeeleStation. Long cross-city journey fromUnionville; exact departure/return and onsite frequency untested.",
+      "deadlineDay": null,
+      "deadlineTimeNote": "No closing date published",
+      "sourceDepth": "complete_primary",
+      "sourceStatus": "Employer Vizi advert returned and explicitly states current existing vacancy; actual application flow unverified",
+      "history": "No exact role match in retained baseline1067records or1104saved leads. Older Wonderbrands roles are distinct. October23batch and current browser history unavailable.",
+      "nextAction": "Check employer salary, site, hours and predominant duty mix before treating this as a viable immigration-focused option. No submission.",
+      "evidence": [
+        "PROJECT_INSTRUCTIONS_V15.md",
+        "authoring/candidate-profile/versions/2026-10-19.1.json",
+        "authoring/search_october24/continuation/noc13110.html",
+        "authoring/search_october24/continuation/noc14102.html",
+        "authoring/search_october24/continuation/public-source-notes.txt"
+      ],
+      "components": {
+        "candidate": 43,
+        "terms": 10,
+        "access": 8
       }
     },
     {
@@ -82,15 +121,15 @@
       "requisition": "REQ539262",
       "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Toronto-ON/Facility-Coordinator_REQ539262",
       "location": "Toronto client site, onsite",
-      "pay": "Estimated C$50,000\u201360,000 base",
+      "pay": "Estimated C$50,000–60,000 base",
       "terms": "Full-time replacement; regular MonFri, occasional afterhours",
       "source": "authoring/search_october24/research/jll.json",
-      "decision": "Verify first",
+      "decision": "Experience stretch",
       "score": 57,
       "reason": "Client project communication and information review transfer to workplace requests, with a facilities experience gap.",
-      "biggestGap": "1\u20133years related experience not established; exact site and afterhours; base above50k.",
+      "biggestGap": "Requested1–3years related facilities/office/admin experience is not established. This is a candidate evidence gap, separate from employer-only questions about exact Toronto client site, afterhours and offer above50k.",
       "required": [
-        "Conditional preparation. Advert live, full-time replacement; listed endDate31Dec2026. Estimated base C$50\u201360k; require offer above C$50k. 1\u20133 years related facilities/office/admin experience requested; freelance client projects do not establish this duration. Regular MonFri with occasional afterhours. Toronto Omnicom client floor address unconfirmed, no door-to-door commute established. NOC13100 TEER3 plausible for facilities services/work-order coordination, but front-desk/routine service share can change classification."
+        "Conditional preparation. Advert live, full-time replacement; listed endDate31Dec2026. Estimated base C$50–60k; require offer above C$50k. 1–3 years related facilities/office/admin experience requested; freelance client projects do not establish this duration. Regular MonFri with occasional afterhours. Toronto Omnicom client floor address unconfirmed, no door-to-door commute established. NOC13100 TEER3 plausible for facilities services/work-order coordination, but front-desk/routine service share can change classification."
       ],
       "noc": "13100 / TEER3 plausible for coordinating facilities services.14100 / TEER4 risk if mainly routine office work.",
       "commute": "Client floor listed as Toronto-Omnicom; exact building unconfirmed. Cannot calculate transit from an unknown worksite.",
@@ -99,7 +138,7 @@
       "sourceDepth": "complete_primary",
       "sourceStatus": "Current employer advert returned; application form not cleared",
       "history": "No exact employer/requisition match found in retained dashboard and saved-lead inventory; current owner/browser state unknown.",
-      "nextAction": "Resolve the listed pay, experience, transit and duty gates before applying. No submission authorized.",
+      "nextAction": "Use the recorded distinction between candidate gaps and employer-only questions. No contact or submission is authorized in this task.",
       "evidence": [
         "PROJECT_INSTRUCTIONS_V15.md",
         "authoring/candidate-profile/versions/2026-10-19.1.json"
@@ -118,32 +157,32 @@
       "requisition": "R1308",
       "url": "https://optrust.wd3.myworkdayjobs.com/OPTrust/job/Toronto-ON/Facilities-and-Administrative-Coordinator_R1308",
       "location": "Toronto1AdelaideStEast; hybrid",
-      "pay": "C$71,899\u201380,289",
+      "pay": "C$71,899–80,289",
       "terms": "Permanent full-time",
       "source": "authoring/search_october24/research/optrust-facilities.json",
-      "decision": "Deprioritize",
-      "score": 43,
+      "decision": "Deprioritize: required experience",
+      "score": 39,
       "reason": "Accessible downtown office and good pay, but required related experience is not supported.",
-      "biggestGap": "At least2years related facilities/admin experience; reception/mail share and exact hours.",
+      "biggestGap": "At least2years related facilities/admin experience required and not established. Do not treat this as a routine employer clarification or substitute excluded service work.",
       "required": [
-        "Lower priority stretch, not cleared. C$71,899\u201380,289, permanent full-time hybrid, deadline2Nov2026. At least2years related experience required; approved evidence does not establish2years facilities/admin. Do not substitute excluded service history. Employer office1AdelaideStE needs official address confirmation and schedule check. NOC13100 TEER3 plausible for retention procedures/facilities acquisition but substantial reception/mail duties create TEER4 risk."
+        "Lower priority stretch, not cleared. C$71,899–80,289, permanent full-time hybrid, deadline2Nov2026. At least2years related experience required; approved evidence does not establish2years facilities/admin. Do not substitute excluded service history. Employer office1AdelaideStE needs official address confirmation and schedule check. NOC13100 TEER3 plausible for retention procedures/facilities acquisition but substantial reception/mail duties create TEER4 risk."
       ],
       "noc": "13100 / TEER3 possible from records procedures/facilities coordination; routine reception/mail creates TEER4 uncertainty.",
-      "commute": "Official contact confirms1AdelaideStEast. Unionville GO to Union then walk or Line1King is a plausible corridor, not a timed home-to-work itinerary. Confirm days/start/end and station access.",
+      "commute": "Employer office1AdelaideStreetEast is confirmed; downtown rail/subway access is plausible. Exact onsite pattern and actual home-to-site journey remain untested.",
       "deadlineDay": "2026-11-02",
       "deadlineTimeNote": "Employer timezone/cutoff not established",
       "sourceDepth": "complete_primary",
       "sourceStatus": "Current employer advert returned; application form not cleared",
       "history": "No exact employer/requisition match found in retained dashboard and saved-lead inventory; current owner/browser state unknown.",
-      "nextAction": "Resolve the listed pay, experience, transit and duty gates before applying. No submission authorized.",
+      "nextAction": "Use the recorded distinction between candidate gaps and employer-only questions. No contact or submission is authorized in this task.",
       "evidence": [
         "PROJECT_INSTRUCTIONS_V15.md",
         "authoring/candidate-profile/versions/2026-10-19.1.json"
       ],
       "components": {
-        "candidate": 18,
-        "terms": 15,
-        "access": 10
+        "candidate": 14,
+        "terms": 20,
+        "access": 5
       }
     },
     {
@@ -157,10 +196,10 @@
       "pay": "Not published",
       "terms": "Full-time40hours MonFri; occasional evenings/weekends",
       "source": "authoring/search_october24/research/gambles.json",
-      "decision": "Verify first",
-      "score": 39,
+      "decision": "Deprioritize: ERP and travel",
+      "score": 30,
       "reason": "Supplier discussions, business degree and spreadsheets align; ERP and produce-market experience are gaps.",
-      "biggestGap": "Pay unknown; required prior ERP use unsupported; stale1year advert age and intersite travel.",
+      "biggestGap": "Required ERP experience is unsupported. Salary and active recruitment are unconfirmed; regular travel between165TheQueensway and302DwightAve adds a material no-car constraint.",
       "required": [
         "Verify-first hold. Official advert/apply form returns, but page says posted1yearago and has no deadline; current active hiring unconfirmed. Salary unpublished. ERP experience required and not evidenced. 40hours MonFri with occasional evenings/weekends; regular travel165TheQueensway to302DwightAve required. Both in Toronto but far from Unionville; exact start/end and paid transit transfer practicality unresolved. Wholesale buying duties plausibly62101 TEER2, but buying assistant/PO processing share requires review. Do not apply before pay/ERP/location gates resolve."
       ],
@@ -171,15 +210,15 @@
       "sourceDepth": "complete_primary",
       "sourceStatus": "Current employer advert returned; application form not cleared",
       "history": "No exact employer/requisition match found in retained dashboard and saved-lead inventory; current owner/browser state unknown.",
-      "nextAction": "Resolve the listed pay, experience, transit and duty gates before applying. No submission authorized.",
+      "nextAction": "Use the recorded distinction between candidate gaps and employer-only questions. No contact or submission is authorized in this task.",
       "evidence": [
         "PROJECT_INSTRUCTIONS_V15.md",
         "authoring/candidate-profile/versions/2026-10-19.1.json"
       ],
       "components": {
-        "candidate": 14,
-        "terms": 15,
-        "access": 10
+        "candidate": 23,
+        "terms": 4,
+        "access": 3
       }
     }
   ],
@@ -189,7 +228,7 @@
       "title": "Inventory Control Coordinator",
       "url": "https://careers.sysco.ca/en/job/vaughan/inventory-control-coordinator/48750/101627964320",
       "decision": "Deprioritize",
-      "reason": "Inventory counting/reconciliation primarily points toward14403 TEER4, plus2\u20134years relevant experience and uncertain Vaughan shifts/travel. Do not promote as TEER0\u20133.",
+      "reason": "Inventory counting/reconciliation primarily points toward14403 TEER4, plus2–4years relevant experience and uncertain Vaughan shifts/travel. Do not promote as TEER0–3.",
       "source": "authoring/search_october24/research/sources/sysco_inventory.html",
       "noc": null
     },
@@ -207,7 +246,7 @@
       "title": "CNC Optical Technician (Afternoon Shift) 1",
       "url": "https://careers.l3harris.com/en/job/toronto/cnc-optical-technician-afternoon-shift-1/4832/99079460336",
       "decision": "Deprioritize",
-      "reason": "Precision CNC optics operation is not established by Daniel\u2019s background. Security assessment, actual training, paid hours and afternoon return transit unresolved; do not infer a skilled NOC from technician title.",
+      "reason": "Precision CNC optics operation is not established by Daniel’s background. Security assessment, actual training, paid hours and afternoon return transit unresolved; do not infer a skilled NOC from technician title.",
       "source": "authoring/search_october24/research/sources/l3_cnc_optical.html",
       "noc": null
     },
@@ -216,7 +255,7 @@
       "title": "Intermediate Quality Control Inspector, afternoon shift, Level B",
       "url": "https://careers.l3harris.com/en/job/toronto/intermediate-quality-control-inspector/4832/100679988608",
       "decision": "Deprioritize",
-      "reason": "Current official posting, C$59,000\u201365,000; requires HS + 4 years relevant experience or 2-year diploma/associate + 0\u20132 years, manufacturing/QMS, AS9100/ISO, drawings, auditing; specialized intermediate role. Afternoon exact hours not shown. Capture sources/l3_quality_inspector.html.",
+      "reason": "Current official posting, C$59,000–65,000; requires HS + 4 years relevant experience or 2-year diploma/associate + 0–2 years, manufacturing/QMS, AS9100/ISO, drawings, auditing; specialized intermediate role. Afternoon exact hours not shown. Capture sources/l3_quality_inspector.html.",
       "source": null,
       "noc": null
     },
@@ -225,7 +264,7 @@
       "title": "Production Planner, Afternoon Shift, Level B",
       "url": "https://careers.l3harris.com/en/job/toronto/production-planner-afternoon-shift/4832/102003368624",
       "decision": "Deprioritize",
-      "reason": "Current official posting, C$27\u201332/hour, 9/80 shift with every other Friday off (exact hours not posted); requires university/college credential plus intimate ERP/MRP, inventory planning, engineering change and material-planning systems. Not entry-level and annual base cannot be confirmed absent hours. Capture sources/l3_production_planner.html.",
+      "reason": "Current official posting, C$27–32/hour, 9/80 shift with every other Friday off (exact hours not posted); requires university/college credential plus intimate ERP/MRP, inventory planning, engineering change and material-planning systems. Not entry-level and annual base cannot be confirmed absent hours. Capture sources/l3_production_planner.html.",
       "source": null,
       "noc": null
     },
@@ -243,7 +282,7 @@
       "title": "Purchasing Specialist",
       "url": null,
       "decision": "Deprioritize",
-      "reason": "Secondary reposts conflict on pay (C$50\u201360k vs C$45\u201355k), one page indicates expired; scraped text includes suspicious template/feedback language and minimum 5 years toy/game demand planning/purchasing, NetSuite. Not confirmed current on employer source; excluded as unreliable.",
+      "reason": "Secondary reposts conflict on pay (C$50–60k vs C$45–55k), one page indicates expired; scraped text includes suspicious template/feedback language and minimum 5 years toy/game demand planning/purchasing, NetSuite. Not confirmed current on employer source; excluded as unreliable.",
       "source": null,
       "noc": null
     },
@@ -252,7 +291,7 @@
       "title": "Production Coordinator",
       "url": null,
       "decision": "Deprioritize",
-      "reason": "Official career site indicates Pickering, outside named target locations; pay C$55\u201362.5k. Not expanded to full ad.",
+      "reason": "Official career site indicates Pickering, outside named target locations; pay C$55–62.5k. Not expanded to full ad.",
       "source": null,
       "noc": null
     },
@@ -261,7 +300,7 @@
       "title": "Order Fulfillment Coordinator",
       "url": null,
       "decision": "Deprioritize",
-      "reason": "Scarborough; third-party listing pay C$45\u201360k (range below annual minimum at lower bound) and listing indicates expired 2026-10-18; excluded.",
+      "reason": "Scarborough; third-party listing pay C$45–60k (range below annual minimum at lower bound) and listing indicates expired 2026-10-18; excluded.",
       "source": null,
       "noc": null
     },
@@ -279,7 +318,7 @@
       "title": "Logistics Coordinator",
       "url": null,
       "decision": "Deprioritize",
-      "reason": "Third-party-only posting; C$55\u201375k, Toronto, but full facility operates 24/7 and this role\u2019s exact schedule was unavailable; primary posting not found.",
+      "reason": "Third-party-only posting; C$55–75k, Toronto, but full facility operates 24/7 and this role’s exact schedule was unavailable; primary posting not found.",
       "source": null,
       "noc": null
     },
@@ -306,7 +345,7 @@
       "title": "Production Planning Coordinator",
       "url": "https://jobs.dayforcehcm.com/en-CA/rfrk/candidateportal",
       "decision": "Verify first",
-      "reason": "Employer vacancy not verified; see complete retained requirements and source limitation. 1\u20132 years food manufacturing, production planning/scheduling or manufacturing coordination; experience scheduling runs around demand, inventory, labour and capacity; proficiency in ERP (Business Central), Microsoft 365 and Excel/Google Sheets; post-secondary degree or diploma; written/verbal English; legally entitled to work in Canada. WHMIS, food-handler/food-safety, first aid and HACCP listed as nice-to-haves, not requirements.",
+      "reason": "Employer vacancy not verified; see complete retained requirements and source limitation. 1–2 years food manufacturing, production planning/scheduling or manufacturing coordination; experience scheduling runs around demand, inventory, labour and capacity; proficiency in ERP (Business Central), Microsoft 365 and Excel/Google Sheets; post-secondary degree or diploma; written/verbal English; legally entitled to work in Canada. WHMIS, food-handler/food-safety, first aid and HACCP listed as nice-to-haves, not requirements.",
       "source": "authoring/search_october24/research/three-requested-role-extractions.json",
       "noc": null
     },
@@ -333,7 +372,7 @@
       "title": "Underwriting Associate (Property)",
       "url": "https://careers.swissre.com/job/Toronto-Underwriting-Associate-(Property)-ON/1444951733/",
       "decision": "Deprioritize",
-      "reason": "Live Toronto60\u201380k advert considers entry-level, but support documents/premium records do not establish underwriting risk authority.14201 insurance-clerk TEER4 risk;12202 TEER2 not established. Not a reliable immigration-target lead.",
+      "reason": "Live Toronto60–80k advert considers entry-level, but support documents/premium records do not establish underwriting risk authority.14201 insurance-clerk TEER4 risk;12202 TEER2 not established. Not a reliable immigration-target lead.",
       "source": "authoring/search_october24/research/swiss-property.json",
       "noc": null
     },
@@ -342,7 +381,7 @@
       "title": "Underwriting Associate (Engineering & Construction)",
       "url": "https://careers.swissre.com/job/Toronto-Underwriting-Associate-(Engineering-&-Construction)-ON/1444952933/",
       "decision": "Deprioritize",
-      "reason": "Live Toronto60\u201380k advert considers entry-level, but support documents/premium records do not establish underwriting risk authority.14201 insurance-clerk TEER4 risk;12202 TEER2 not established. Not a reliable immigration-target lead.",
+      "reason": "Live Toronto60–80k advert considers entry-level, but support documents/premium records do not establish underwriting risk authority.14201 insurance-clerk TEER4 risk;12202 TEER2 not established. Not a reliable immigration-target lead.",
       "source": "authoring/search_october24/research/swiss-engineering.json",
       "noc": null
     },
@@ -369,7 +408,7 @@
       "title": "Credit Analyst Trainee",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Credit-Analyst-Trainee_R260029541",
       "decision": "Deprioritize",
-      "reason": "Trainee title misleading for fit: official ad requires typically4\u20136years relevant experience and advanced lending/credit knowledge.",
+      "reason": "Trainee title misleading for fit: official ad requires typically4–6years relevant experience and advanced lending/credit knowledge.",
       "source": "authoring/search_october24/research/scanner-48.json",
       "noc": null
     },
@@ -396,7 +435,7 @@
       "title": "Coordinator, Buying",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Buying_R1132954",
       "decision": "Deprioritize",
-      "reason": "Base45\u201347k below saved above50k minimum.",
+      "reason": "Base45–47k below saved above50k minimum.",
       "source": "authoring/search_october24/research/scanner-59.json",
       "noc": null
     },
@@ -405,7 +444,7 @@
       "title": "Coordinator, Planning",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Planning_R1131685",
       "decision": "Deprioritize",
-      "reason": "Base46\u201348k below saved above50k minimum.",
+      "reason": "Base46–48k below saved above50k minimum.",
       "source": "authoring/search_october24/research/scanner-60.json",
       "noc": null
     },
@@ -414,7 +453,7 @@
       "title": "Coordinator, Client Operations",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
       "decision": "Deprioritize",
-      "reason": "50\u201355k but invoice/data-entry emphasis raises14200 TEER4 risk; no confirmed media billing experience.",
+      "reason": "50–55k but invoice/data-entry emphasis raises14200 TEER4 risk; no confirmed media billing experience.",
       "source": "authoring/search_october24/research/scanner-63.json",
       "noc": null
     },
@@ -450,7 +489,7 @@
       "title": "Logistics Coordinator",
       "url": "https://careers.bfg.ca/jobs/721472-logistics-coordinator",
       "decision": "Deprioritize",
-      "reason": "Official19\u201321/hour below retained annual pay floor.",
+      "reason": "Official19–21/hour below retained annual pay floor.",
       "source": null,
       "noc": null
     },
@@ -459,7 +498,7 @@
       "title": "Procurement Specialist",
       "url": "https://careers.bfg.ca/jobs/723411-procurement-specialist",
       "decision": "Deprioritize",
-      "reason": "Official53\u201362k but5\u201310years procurement required; not attainable from current evidence.",
+      "reason": "Official53–62k but5–10years procurement required; not attainable from current evidence.",
       "source": null,
       "noc": null
     },

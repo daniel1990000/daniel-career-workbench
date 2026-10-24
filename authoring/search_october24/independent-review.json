@@ -1,12 +1,12 @@
 {
-  "review_type": "Independent factual and visual review of five pairs",
+  "review_type": "Independent factual and visual review of six pairs",
   "reviewer": "/root/dedup_inventory",
   "review_date": "2026-10-24",
-  "source_snapshot": "authoring/search_october24/content.json and pdf-manifest.json; current candidate profile authoring/candidate-profile/versions/2026-10-19.1.json; PROJECT_INSTRUCTIONS_V15.md; employer sources retained in authoring/search_october24/research/ (including giesecke procurement capture, hr4.json, jll.json, optrust-facilities.json, gambles.json).",
-  "documents_opened": 10,
-  "pages_inspected": 10,
-  "pair_count": 5,
-  "overall": "All five pairs are factually supported and visually readable, with conditional eligibility/source holds retained. One HR4 project-attribution phrasing caution is recorded. This review does not clear any hold, establish NOC/TEER, or authorize submission.",
+  "source_snapshot": "authoring/search_october24/content.json and pdf-manifest.json; current candidate profile authoring/candidate-profile/versions/2026-10-19.1.json; PROJECT_INSTRUCTIONS_V15.md; employer sources retained in authoring/search_october24/research/ (including giesecke procurement capture, hr4.json, jll.json, optrust-facilities.json, gambles.json).; Wonderbrands continuation advert authoring/search_october24/continuation/wonder-hr.html and .txt.",
+  "documents_opened": 12,
+  "pages_inspected": 12,
+  "pair_count": 6,
+  "overall": "All six pairs are factually supported and visually readable, with conditional eligibility/source holds retained. One HR4 project-attribution phrasing caution remains recorded. Wonderbrands review found no unsupported HR, experience-duration, blanket Office, or publication-attribution claims. This review does not clear any hold, establish NOC/TEER, or authorize submission.",
   "pairs": [
     {
       "id": "O24-GD",
@@ -203,6 +203,48 @@
           "sha_matches_manifest": true,
           "inspected_page_images": [
             "work/search-october24/pdf-pages/O24-GAMBLES-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "O24-WONDER",
+      "employer": "Wonderbrands",
+      "title": "Human Resources Coordinator (Open to New Graduates)",
+      "review_outcome": "Pass; no factual misrepresentation found in résumé or letter.",
+      "issues": [],
+      "claim_checks": [
+        "Role framing as graduate/entry-level is supported by the advert title (“Open to New Graduates”) and Next Gen Talent Program description.",
+        "Degrees, award dates and grades match the selected candidate profile. The BA is shown accurately as Marketing Management; the documents do not claim an HR qualification.",
+        "DataAnnotation is correctly current from March 2026 with AI response evaluation/text revision. Outlier is correctly past from November 2024 to September 2026 with the approved Tier 3 Earth Science Specialist / Senior Reviewer title and supported evidence/numerical/citation review description.",
+        "WordPress work is correctly identified as freelance client projects for two businesses; no unsupported duration, metrics or HR/communications-employment tenure is asserted.",
+        "Excel PivotTables/VLOOKUP, PowerPoint, basic Outlook and AI-assisted project workflows are within approved facts. The resume does not claim blanket advanced Microsoft Office proficiency or Word/HRIS/LMS proficiency.",
+        "Letter says no HR-department experience and frames employee-record procedures/systems as learning needs; it does not imply HR experience, employee-file processing, audit execution or HRIS/LMS familiarity.",
+        "AI use with human review is framed as intended practice, consistent with the advert and approved AI-assisted/review work. No HLE/Nature publication attribution or other external publication credit appears."
+      ],
+      "conditional_hold": "Private hold remains: employer did not publish salary, so annual CAD base must be confirmed above $50,000. Exact work site, onsite cadence, event/training hours and travel remain unknown; no door-to-door transit/late-return plan established. NOC13110 TEER3 is only a hypothesis; 14102 TEER4 remains a material alternative if employee-record processing dominates. No eligibility determination or application.",
+      "visual_outcome": "Pass. Both one-page PDFs and their page PNGs were opened at original size. Text is legible, layout and hierarchy are consistent, spacing is ample, and no clipping, overlap or obscured content was observed. Programmatic render comparison confirms each saved PNG pixel-matches its PDF page.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-WONDER/Daniel_Spurr_resume.pdf",
+          "sha256": "58b6179ca87f3eecc61ef966a4123978c3b12c05a5bcb0b40a565dc7b9dc78cb",
+          "manifest_sha256": "58b6179ca87f3eecc61ef966a4123978c3b12c05a5bcb0b40a565dc7b9dc78cb",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-WONDER-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-WONDER/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "62e84dcfaad32416d643ebe74ffcd19f839a21083cae735c41534dd614bbad31",
+          "manifest_sha256": "62e84dcfaad32416d643ebe74ffcd19f839a21083cae735c41534dd614bbad31",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-WONDER-cover_letter-page-1.png"
           ],
           "page_count": 1
         }
