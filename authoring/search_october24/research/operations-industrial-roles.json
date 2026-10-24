@@ -1,0 +1,191 @@
+{
+  "task": "direct-employer operations and industrial-role extraction",
+  "capture_date_utc": "2026-10-24",
+  "source_baseline": "ac063d12dfd78765b6034d2d7afe54325df6653e",
+  "scope": [
+    "Toronto",
+    "Markham/Unionville",
+    "Ontario-eligible remote"
+  ],
+  "exclusions": [
+    "Mississauga",
+    "Cineplex",
+    "Olive Garden Vaughan",
+    "car or licence requirement",
+    "early/overnight shift without known transport solution"
+  ],
+  "dedup": {
+    "dashboard_rows": 1067,
+    "cli": "npm run records -- --query TEXT --limit 50 --excerpt 300; exact URL use --key URL --history; records.mjs delegates readDashboard() and identity() from authoring/career-ops/core.mjs.",
+    "checks": [
+      {
+        "query": "Procurement",
+        "matches": 5,
+        "note": "5 source rows exist; includes Extendicare/SGP Procurement Coordinator R34592 (uid 54ea8e5f98ad35bae0f3), distinct employer/requisition from G+D. Other procurement roles include Beneco, Future Appliances, Trigrand, L Squared Digital. Review identity before adding any broader procurement role."
+      },
+      {
+        "query": "Inventory Control Coordinator",
+        "matches": 0
+      },
+      {
+        "query": "CNC Optical Technician",
+        "matches": 0
+      },
+      {
+        "query": "Production Planner",
+        "matches": 0
+      },
+      {
+        "query": "Quality Control Inspector",
+        "matches": 0
+      },
+      {
+        "query": "Giesecke",
+        "matches": 0
+      },
+      {
+        "query": "Sysco",
+        "matches": 0
+      },
+      {
+        "query": "Westlake",
+        "matches": 0
+      },
+      {
+        "query": "L3Harris",
+        "matches": 0
+      }
+    ],
+    "status_limit": "CLI explicitly reports browser_history Unknown; source records do not establish submission status. It cannot establish current live owner browser state. Oct 22 handover says no Oct 23 search record found.",
+    "known_applied_history": "CURRENT.md records Lane Four QA Technician and Global Aerospace Underwriting Assistant as email applications sent 18 Oct; no employer acknowledgement established; do not resend. These are outside the current target employer set."
+  },
+  "roles": [
+    {
+      "employer": "Giesecke+Devrient",
+      "title": "Procurement Coordinator",
+      "requisition": "27798",
+      "url": "https://careers.gi-de.com/GieseckeDevrientEP/job/Markham-Procurement-Coordinator-ON/1439673933/",
+      "location": "Markham; hybrid, 3 days/week in office",
+      "pay": "C$45,000–55,000 plus up to 3% bonus; base range crosses preference threshold and lower bound is below >C$50,000.",
+      "terms": "Full-time, 40 hours/week.",
+      "duties": "Indirect purchasing; enter/manage purchase orders in SAP/SRM; supplier acknowledgements and delivery follow-up; RFx/bid comparisons; schedule/pricing; records/compliance; resolve supplier and internal-user issues.",
+      "requirements": "Bachelor’s or college diploma; posting labels entry-level, but prefers 2–4 years indirect procurement. SAP MM/purchasing ERP preferred; Excel and stakeholder communication.",
+      "schedule_transport": "May require evening/weekend deadlines; occasional travel. No driving requirement stated.",
+      "date_status": "Official source available at capture; search result gave Sep 21/23 while page stated Oct 20, 2026, so posting date conflicts.",
+      "application": "SuccessFactors apply route exposed: https://career5.successfactors.eu/career?company=gieseckede&career_job_req_id=27798&career_ns=job_application ; not submitted; form not tested in this pass.",
+      "dedup": "No Giesecke or exact title hit. Broader Procurement search has five rows, including distinct employer Extendicare/SGP R34592.",
+      "capture": "sources/giesecke_procurement.html; raw direct employer HTML status 200, SHA-256 in source-captures.json.",
+      "limits": "No street address in source; no user fit or schedule judgment."
+    },
+    {
+      "employer": "Sysco / Buckhead Meat & Seafood Canada",
+      "title": "Inventory Control Coordinator",
+      "requisition": "R269087",
+      "url": "https://careers.sysco.ca/en/job/vaughan/inventory-control-coordinator/48750/101627964320",
+      "location": "Vaughan; employer describes Buckhead Toronto; street address absent.",
+      "pay": "C$60,000 annual.",
+      "terms": "Not established in extracted page.",
+      "duties": "Stock/cycle counts, discrepancy reconciliation, audit trails and inventory systems in warehouse/distribution environment.",
+      "requirements": "Supply chain/operations/finance education is an asset; 2–4 years inventory control, reconciliation, manufacturing/distribution/warehousing; ERP/WMS and intermediate Excel; lot/serialized products preferred.",
+      "schedule_transport": "Flexible evenings/weekends; 0–25% travel; wet/refrigerated/freezer work, standing/walking/bending. No driver licence stated; travel/commute logistics unclear.",
+      "date_status": "Official careers page says posted 2026-10-06 and appears open/current at capture.",
+      "application": "Workday Apply Now link available on official employer page; not submitted; form not tested.",
+      "dedup": "Sysco and exact title queries zero matches.",
+      "capture": "sources/sysco_inventory.html; raw direct employer HTML status 200, SHA-256 in source-captures.json.",
+      "limits": "Experience requirement makes it not a clear entry role; location and travel logistics need checking."
+    },
+    {
+      "employer": "Westlake Royal Building Products",
+      "title": "Production Planning (Production Scheduler) Representative, Concord Aluminum",
+      "requisition": "R33867",
+      "url": "https://www.westlaketalent.com/production-planning-production-scheduler-representative-concord-aluminum-on/job/4B9B555D7300FC9509B88205E9247FA1",
+      "location": "Concord, ON; third-party Indeed lists 750 Creditstone Rd, Concord, ON L4K 5A5; outside named core municipalities.",
+      "pay": "C$78,624–108,108 inclusive of bonus opportunities; base salary component not separated.",
+      "terms": "Not established in extraction.",
+      "duties": "Daily production schedules/work orders; inventory and cycle counts; shortages; reports; coordination across customer service, production, shipping and purchasing; supplier packaging forecasts; labour forecasts and S&OP.",
+      "requirements": "High-school diploma required; college/associate preferred; minimum 2 years manufacturing; production scheduling across multiple product lines; advanced MS Office/Excel/database. JDE preferred.",
+      "schedule_transport": "No shifts or driving requirement stated.",
+      "date_status": "Official employer posting available at capture; current status not independently established from page date.",
+      "application": "Official Workday Apply Now route exposed; its apply page returned blank in browser source, so reachability is uncertain; not submitted.",
+      "dedup": "Westlake and Production Planner exact query zero matches.",
+      "capture": "sources/westlake_scheduler.html; raw employer HTML status 200, SHA-256 in source-captures.json.",
+      "limits": "Concord commute, current availability, base-pay threshold unresolved; 2 years experience and specialty system requirements."
+    },
+    {
+      "employer": "L3Harris Technologies / WESCAM",
+      "title": "CNC Optical Technician (Afternoon Shift) 1",
+      "requisition": "42536",
+      "url": "https://careers.l3harris.com/en/job/toronto/cnc-optical-technician-afternoon-shift-1/4832/99079460336",
+      "location": "Toronto, Ontario; street address absent.",
+      "pay": "C$27–28/hour; annual base not stated, weekly hours unspecified.",
+      "terms": "Current vacancy per official page.",
+      "duties": "Generate, polish and turn optical components using CNC optics/diamond turning machines; interpret mechanical/optical schematics; troubleshoot/inspect components; document maintenance/tests; process improvement.",
+      "requirements": "High school/equivalent with 0–3 years related experience, or Photonics/Mechanical Engineering Technology diploma. Page says minimal job knowledge but also expects optical/mechanical drawing interpretation, optical component expertise, troubleshooting, and ability to operate precision optics/CNC equipment. Controlled Goods eligibility and positive security assessment; may lift 30 lb.",
+      "schedule_transport": "Afternoon shift; exact start/end times absent, so cannot verify whether it extends into overnight. No driving requirement stated.",
+      "date_status": "Official page calls it a current vacancy.",
+      "application": "Official Apply Now link shown to career-hcm20.ns2cloud.com; not submitted, form not tested.",
+      "dedup": "L3Harris, CNC Optical Technician, exact title queries zero matches.",
+      "capture": "sources/l3_cnc_optical.html; raw employer HTML status 200, SHA-256 in source-captures.json.",
+      "limits": "Hourly only, full-time hours not stated; shift hours unknown. Specialized technical education/experience requirements."
+    }
+  ],
+  "screened_out_or_unresolved": [
+    {
+      "employer": "L3Harris",
+      "title": "Intermediate Quality Control Inspector, afternoon shift, Level B",
+      "url": "https://careers.l3harris.com/en/job/toronto/intermediate-quality-control-inspector/4832/100679988608",
+      "reason": "Current official posting, C$59,000–65,000; requires HS + 4 years relevant experience or 2-year diploma/associate + 0–2 years, manufacturing/QMS, AS9100/ISO, drawings, auditing; specialized intermediate role. Afternoon exact hours not shown. Capture sources/l3_quality_inspector.html."
+    },
+    {
+      "employer": "L3Harris",
+      "title": "Production Planner, Afternoon Shift, Level B",
+      "requisition": "46251",
+      "url": "https://careers.l3harris.com/en/job/toronto/production-planner-afternoon-shift/4832/102003368624",
+      "reason": "Current official posting, C$27–32/hour, 9/80 shift with every other Friday off (exact hours not posted); requires university/college credential plus intimate ERP/MRP, inventory planning, engineering change and material-planning systems. Not entry-level and annual base cannot be confirmed absent hours. Capture sources/l3_production_planner.html."
+    },
+    {
+      "employer": "BEUMER Group",
+      "title": "CMMS Spare Parts Coordinator",
+      "url": "https://www.beumergroup.com/job/cmms-spare-parts-coordinator/",
+      "reason": "Official ad requires 5 years CMMS/spare parts, forklift licence, ability to drive company truck, airport credentials; nights/weekends/holidays. Exclude due driving/licence and shifts; pay absent. Capture sources/beumer_parts.html."
+    },
+    {
+      "employer": "Mind Games USA",
+      "title": "Purchasing Specialist",
+      "reason": "Secondary reposts conflict on pay (C$50–60k vs C$45–55k), one page indicates expired; scraped text includes suspicious template/feedback language and minimum 5 years toy/game demand planning/purchasing, NetSuite. Not confirmed current on employer source; excluded as unreliable."
+    },
+    {
+      "employer": "CannaPiece",
+      "title": "Production Coordinator",
+      "reason": "Official career site indicates Pickering, outside named target locations; pay C$55–62.5k. Not expanded to full ad."
+    },
+    {
+      "employer": "International Waxes Inc.",
+      "title": "Order Fulfillment Coordinator",
+      "reason": "Scarborough; third-party listing pay C$45–60k (range below annual minimum at lower bound) and listing indicates expired 2026-10-18; excluded."
+    },
+    {
+      "employer": "IPEX",
+      "title": "Quality Control Technician",
+      "reason": "Third-party results only; prior listing expired and no matching current role found on employer careers page; pay unresolved."
+    },
+    {
+      "employer": "Canada Clean Fuels",
+      "title": "Logistics Coordinator",
+      "reason": "Third-party-only posting; C$55–75k, Toronto, but full facility operates 24/7 and this role’s exact schedule was unavailable; primary posting not found."
+    },
+    {
+      "employer": "BV Glazing",
+      "title": "Production Scheduler/Coordinator",
+      "url": "https://bvglazing.com/careers/",
+      "reason": "Not retained as a direct-employer-confirmed posting. Secondary source and inaccessible posting route; details remain unverified. Field details kept in this JSON for audit only."
+    },
+    {
+      "employer": "Mariani Metal Fabricators Ltd.",
+      "title": "Manufacturing Planner / Production Scheduler",
+      "url": "https://ca.indeed.com/viewjob?jk=9a13bada55f13ccb",
+      "reason": "Not retained as a direct-employer-confirmed posting. Secondary source; Etobicoke commute feasibility unknown without assuming transportation. Field details kept in this JSON for audit only."
+    }
+  ],
+  "counting": "Four distinct openings captured directly from employer pages and retained for extraction. BV Glazing and Mariani leads were demoted to unresolved because their specific ads were not available from an employer-controlled posting. Additional relevant but ineligible/unverified openings are recorded under screened_out_or_unresolved. No roles submitted; no TEER/NOC or final fit conclusion."
+}

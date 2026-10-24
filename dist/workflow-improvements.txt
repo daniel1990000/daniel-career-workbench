@@ -693,3 +693,181 @@ reconciliation, actual first10 export and desktop/mobile views passed. Independe
 factual/every-page PDF review passed for the new Sterling pair. Human verification
 and remote TinyFish exact-file transfer remain external holds; no scheduler.
 Evidence: ops/application-batch-20261018/REPORT.txt and BROWSER.json.
+
+IMP-031 | 2026-10-18 | Email application routes executed
+Scanned retained collections and ratified email instructions against full adverts.
+Raw regex contact counts included accommodation, process-only and portal metadata;
+they are discovery hits, not approved routes. Verify purpose and current status.
+Three new sends with exact independent PDF review and Gmail Sent readbacks.
+Keep ordinary short email wording, resume spelling and digits-only phone.
+After user correction do not add salary/arrangement questions to application emails.
+Do not count roles in one email as separate submissions or Sent as employer acknowledgement.
+Evidence: authoring/email-applications-20261018/REPORT.txt and sent-ledger.json.
+
+IMP-031 completion follow-up | 2026-10-18 | Three additional sends; external source holds remain
+Previous text-only scan missed Apply mailto anchors (FUSE) and script-obfuscated
+public email instructions (WorkInNonProfits). Include both when reviewing routes.
+Recover standard public ATS job data when HTML only contains an app shell.
+Inventory coverage is not vacancy review: persist an outcome for every URL and
+keep maintenance, rate-limit, thin-shell, historical-only and unavailable distinct.
+Do not call an incomplete source sweep all possible applications. Of1110 prior
+missing-body URLs,593 now have body/closure/not-found outcomes;517remain unresolved.
+Three additional sends verified with independently reviewed exact PDFs.
+Completion evidence: authoring/email-completion-20261018/REPORT.txt and coverage.json.
+
+18 October — IMPLEMENTED: reconcile verified email sends into the main application list. Earlier send receipts were retained privately but not ticked on the published dashboard. Seven explicit sent facts now supply Applied ticks and Email sent labels; exact source aliases leave To apply. Preserve newer browser edits, notes and outcomes. Completion check: seven sent records, duplicate-role URL suppression, four portal holds unchanged, full suite and private deployment. No new sends.
+
+IMP-032 | 2026-10-18 | High | Test-audit fixes implemented locally; publication not performed
+Observed: sent-email alias matching discarded query requisitions, fragments and
+ports; missing UIDs also compared equal. Distinct or malformed vacancies could
+inherit a sent status and disappear from To apply. Match only explicit nonempty
+UIDs or valid HTTP(S) aliases preserving vacancy-bearing URL fields. Keep older
+browser edits and the seven verified sent facts authoritative.
+Discovery also consumed an identity before title/location eligibility, suppressing
+a later usable capture after an incomplete one. Accept an identity only after
+those gates; reject US Toronto/Markham locations, including state-only forms,
+while retaining explicit Ontario multi-location adverts and review holds.
+Tests reproduced the defects before fixing them. Current test discovery includes
+all Career Ops *.test.mjs files. The supported js-yaml 4.x lock update removes
+the reported parser advisories. No historic executable suite or runtime file
+proved obsolete: published HTML loads all 45 top-level JavaScript modules;
+archive, scanner, download and upstream-preservation consumers remain active.
+Completion check: full npm test, exact runtime derivation, historical preservation,
+705 retained-field checks, recovery/tamper checks, local desktop/mobile queue
+checks, and dependency audit. Evidence and remaining limits are recorded in
+ops/test-audit-20261018/REPORT.txt and VALIDATION.json. No application, source
+scan, browser-history import or employer action belongs to this audit.
+
+IMP032 follow-up,18 October: full revalidation passed85Node/fourPython tests,705fields and4873original-file preservation; npm audit0. Exact private release follows in ops/test-audit-fixes-20261018/RELEASE.json. Initial local-only audit remains historical. No further runtime defect found; existing employer/source holds unchanged.
+
+19 OCTOBER 2026 — IMPROVEMENT STAGES 1–2
+
+IMP-023 | 2026-10-19 | High | Implemented and verified; owner-private v51 published
+Problem: no GitHub CI directory; the current release pointer still selected v48
+although the native Site and dated audit-fix receipt selected v50. Chronological
+handover notes repeatedly called different older states current.
+Change: full-history GitHub Actions, a clean-source test/browser/audit/link/archive
+release gate with stale-receipt rejection, CURRENT.md/status and corrected release
+pointer. Exact baseline/source/storage-key inventory retained.
+Completion: the complete gate passes on committed source; both remotes match and
+native private release/readback is recorded. Required branch rules are not claimed
+from workflow existence alone. See ops/stages-1-2-20261019/.
+
+IMP-021/022 follow-up | 2026-10-19 | Implemented and verified; owner-private v51 published
+Observed extension: old active-page permit notice used February2028, while later
+source/settings used February2029. Candidate defaults were independently hardcoded;
+later contact/sponsorship observations needed their own provenance.
+Change: immutable source-bound current profile, generated defaults/current guidance,
+conditional missing-details list, visible browser conflicts and structured impacts
+across evidence/requirements/documents/answers/examples. Existing material-change
+and history controls are extended, not replaced. Original sources/documents remain
+unchanged. Completion: tests reject tampering, current reuse of stale facts and
+stale-profile results, while historical records and browser edits survive; native
+publication/readback passes. Bounded matching does not certify every old PDF.
+
+19 October completion: all92Node tests, Python/cohort/preservation and705field checks,
+three isolated browser journeys, audit and exact-commit package passed. GitHub
+Actions run39209391284 passed independently. Private v51 deployed exact source
+ffcb481cbebb2117909d647d6556eaef18be09d5;12changed hosted files matched.
+Receipt-only closeout changes no runtime. See ops/stages-1-2-20261019/RELEASE.json.
+
+19 OCTOBER STAGES 3–4 FOLLOW-UP
+User explicitly requested stages3–4. See ops/stages-3-4-20261019/REPORT.txt.
+Main dashboard compact/lazy loading preserves identities and original details;
+initial data59%lower and paired local cold page readiness36%lower. These are local
+browser metrics, not whole-task/cost savings. D1 private records plus exact R2
+object delivery retain old URLs/source bytes. Offline outbox, explicit conflicts,
+first-visit migration backup, remote-apply backup and server revision history are
+implemented; current owner browser migration remains pending its first visit.
+Compatible fallback must stay live until all immutable objects are verified;
+thin packaging rejects incomplete verification. No schedule or employer action.
+
+Stages3–4 completion: private v55, exact-source preflight and GitHub Actions passed.
+All2,332original document objects verified after cutover; all old URLs/source files
+retained. Added explicit reconciliation when a previously unseen online tombstone
+meets an older device's local record. Tests retain the pre-migration backup and
+verify both ordinary deletion and explicit restoration paths. No owner-browser
+record read/seed, employer action, application PDF or unattended schedule.
+
+20 OCTOBER AUDIT REFINEMENTS
+
+IMP-033 | 2026-10-20 | High | Authoring edits implemented for GitHub refinement
+Observed: four October packets repeated a short DataAnnotation duty near the top;
+research/client deliverables received less prominence. Some letters repeated
+career-transition explanations. Partial inbox counts mixed receipt aliases,
+assessments and interview progression; current owner records were unavailable.
+Change: full official working v15 at PROJECT_INSTRUCTIONS_V15.md; four separate
+editable reference pairs with duty-specific section order and concrete evidence.
+Research/project support and editorial/communications support form a four-week
+12–15 suitable-completion experiment. Existing tasks/Follow through/cohort views
+remain the tracker; reconciliation notes keep old reminders and unknown outcomes
+separate. No new metrics, skills, required-gate waiver or conversion rate inferred.
+Completion check: independently review draft source claims, verify JSON/identity
+and original-source hashes, run the existing suite and handoff, and push GitHub.
+Historical instructions, profile bindings, submitted PDFs/ZIPs and owner records
+remain intact. No new PDF, live dashboard deployment, employer action or schedule.
+Evidence: authoring/audit-refinements-20261020/ and its validation/review records.
+Later work: reconcile current owner outcomes and completion evidence, then use
+the editable sources for a checked new vacancy with exact-byte PDF review.
+
+IMP-034 | 2026-10-20 | High | Fresh search source and requirement review
+Observed: search-indexed Advanis PDF differs from the file linked on its current
+careers page in pay, visualization requirements and work arrangement. Torstar's
+PR API returns an advert with an October2 deadline; UHN metadata says full-time
+where its advert says22.5hours/part-time. Existing leads dominate fresh results.
+Change: retain both Advanis originals; use employer-linked evidence with explicit
+conflict holds. Record20 full-advert decisions with canonical retained-history
+checks. Add a verified Ontario Energy Board SuccessFactors source and a direct
+source registry/foreground capture for10 public employer or sector pages.
+Completion: exact source bindings, existing-record deduplication, generated
+runtime, full release preflight and private readback. Source page success is not
+job suitability; unknown salaries/forms remain holds. No whole-task speed/cost
+improvement or20new suitable vacancies claimed. No unattended monitoring.
+Evidence: authoring/search_october20/. OEB returned5senior/specialist titles in
+2requests; these are title triage only and excluded from the suitable batch.
+
+IMP-035 | 2026-10-20 | High | Visible priority scores
+Observed: Daniel could not see scores out of 100. The default To apply list
+showed ordinal positions; the October20 report showed decisions without scores.
+Change: show a score on every job row, with a labelled basis and expandable
+breakdown. Bind twenty individual scores to their original advert review; retain
+older dated scores. Other rows use an explicit coarse triage estimate from their
+saved decision, review depth and recorded reason/gap. Do not present estimates
+as fresh individual reviews or hiring probabilities. Keep eligibility separate.
+Completion: 1,033 queue rows and20 report jobs show scores at1440px and390px;
+score CSV exports, no overflow or script errors. Exact source identity, totals,
+source hash binding and nonmutation of holds/outcomes verified. Mandatory release
+gate and owner-private publication receipts belong in ops/priority-scores-20261020/.
+
+IMP-036 | 2026-10-22 | High | Current-role completion and broad search
+Observed:247 tracked records lacked complete document pairs, predominantly
+historical/blocked records.99 saved Consider/Verify-first leads also needed
+reconciliation. User chose current viable roles with archives/blocks separate.
+Change:14 tailored pairs, including4 missing current pairs and10 current lead
+records; preserve HRAI historical done/closed identity as a possible repost.
+78-source scan:20,568 posting occurrences,345 title/location leads; all345
+screened,55 absent from bounded prior tracked/discovery comparison. Six sector
+searches retained93 overlapping records. Original adverts and per-role gates
+remain explicit. No employer messages or completed applications sent.
+Verification:29PDFs/30actualpages independently fact-checked and visually
+inspected; source hashes, exact bytes, aliases, historical outcomes and URLs
+checked. Sidebar collisions and duplicate signatures corrected before review.
+Advanis inspection deviation:anonymous survey session created after role
+selection; no candidate details, uploads or final application. No further form
+interaction. Final screening remains held.
+Infrastructure:cloud proxy required CAREER_OPS_TRUST_PROXY_EGRESS=1; first
+blocked attempt is retained separately and never counted as coverage. New
+cohort added to each retained-data loader so documents appear in the main UI,
+preparation flow and sync identity list. Latest individual scores are layered
+over dated reviews without rewriting old scores or clearing requirements.
+Evidence:authoring/search_october22/. Release receipts:ops/search-20261022/.
+No speed, cost, interview-rate or immigration-outcome improvement claimed.
+Delivery refinement:live manifest correctly rejected unknown new object hashes.
+The44small new PDF/ZIP assets are bundled in the exact Worker archive; existing
+2,332R2objects reverified. No endpoint bypass or temporary broken downloads.
+Release gate found Vite8.3.2 affected by current advisories; patched build-only
+dependency to8.3.5 and reran exact-commit release checks. Candidate documents
+and prior submission bytes remain unchanged.
+
+24October2026 | Open | Priority2 | Overlooked-occupation search repeatedly surfaced inventory/insurance-clerk TEER4 duties under coordinator/associate titles. Keep an explicit duty-based TEER risk field before preparation. Completion check: next search contrasts actual lead statement/main duties against official NOC, with no title-only promotion.
+24October2026 | Open | Priority2 | Dayforce RFRK full advert inaccessible through portal/API403; mirrors carry detailed ad. Keep source hold; resolve through ordinary employer UI or user-supplied advert, not a mirror-only live claim.

@@ -1,0 +1,68 @@
+{
+  "captured_utc": "2026-10-24",
+  "scope": "Only the three requested openings; no broad additional searches. No application attempted.",
+  "roles": [
+    {
+      "employer": "Real Food for Real Kids",
+      "title": "Production Planning Coordinator",
+      "requisition": null,
+      "official_board_url": "https://jobs.dayforcehcm.com/en-CA/rfrk/candidateportal",
+      "primary_ad_status": "Current job-board portal opened normally in browser, but rendered only a generic search shell (29 extracted lines); no vacancy-specific URL or complete posting was exposed there. Earlier direct public search API request returned 403; no bypass attempted. Exact primary advert remains unresolved.",
+      "full_advert_repost_url": "https://emplois.ca.indeed.com/viewjob?jk=87a495f40f925930",
+      "location": "115 Saulter Street South, Toronto, ON M4M 3K8; onsite at Saulter.",
+      "salary": "C$53,000–57,000 per year, commensurate with experience; salary role; annual performance bonus also listed.",
+      "hours": "Full-time, Monday–Friday, 9:00 am–5:00 pm.",
+      "duties": "Translate approved menus, demand forecasts and service requirements into weekly/daily production schedules; create/release/revise Business Central production orders; check labour, equipment, ingredients, packaging, shelf life and storage capacity; sequence production around allergens, sanitation, changeovers, cooling, packing and distribution cutoffs; monitor progress and coordinate recovery; communicate changes across production, supply chain, QA, pack, warehouse and logistics; support seasonal menu/product/packaging/process changes; review order variances and maintain ERP/scheduling/inventory records; examine WIP and finished-goods inventory, shelf life/FEFO, shortages, overproduction, yield, labour, material and capacity.",
+      "requirements": "1–2 years food manufacturing, production planning/scheduling or manufacturing coordination; experience scheduling runs around demand, inventory, labour and capacity; proficiency in ERP (Business Central), Microsoft 365 and Excel/Google Sheets; post-secondary degree or diploma; written/verbal English; legally entitled to work in Canada. WHMIS, food-handler/food-safety, first aid and HACCP listed as nice-to-haves, not requirements.",
+      "work_environment": "Combination of office and production floor. Benefits and other perks listed; no driving or licence requirement identified in repost.",
+      "application_route": "Repost says upload resume and optional cover letter with salary expectations; exact employer application URL not recovered. No application made.",
+      "evidence_limit": "The retrieved full advert is a third-party Indeed page; official Dayforce portal did not expose individual advert content. Current status was reported by search indexing/crawl, not confirmed in an employer detail page.",
+      "saved_source_files": [
+        "sources/rfrk_dayforce_board.html",
+        "sources/rfrk_indeed_repost.html"
+      ],
+      "source_metadata": "bounded-extraction-captures.json"
+    },
+    {
+      "employer": "Leon's Furniture",
+      "title": "Assistant Buyer (Appliances) / Drop Ship Coordinator",
+      "requisition": "1528 (reported by Jobted; not verified on employer portal)",
+      "official_careers_url": "https://careers.leons.ca/",
+      "official_apply_portal": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=9201201083952_3&cid=1f61ac33-4f1e-45b1-8ea9-8376227e765a&lang=en_CA&selectedMenuKey=CurrentOpenings",
+      "primary_ad_status": "Employer careers page links to the ADP Current Openings portal. No vacancy-specific Assistant Buyer detail or exact employer job URL could be recovered from the public portal; direct browser link shows only generic/empty extraction. Search and third-party posting agree on role but do not verify the current employer requisition.",
+      "full_advert_repost_url": "https://www.jobs.ca/leon-s-furniture/jobs/assistant-buyer-appliances-drop-ship-coordinator-toronto-on-42372e1737ce",
+      "location": "Toronto/North York Home Office; onsite; third-party postings also show Toronto, ON M9N 3X3. No street address confirmed in employer source.",
+      "salary": "C$50,000–60,000 per year plus; advert says income may vary based on volume and location. Bonus also offered.",
+      "hours": "Third-party Jobs.ca says full-time, 40 hours/week.",
+      "duties": "Support Appliance Buyer managing appliance category: assortment planning, purchasing, supplier relationships, merchandise allocation, inventory, analytics; coordinate cross-functional marketing campaigns/promotions and drop-ship/online business (including other categories); track seller-through/co-op/volume rebate allowances; maintain departmental relationships; provide product knowledge to sales associates and coordinate vendor e-learning and in-store sales support.",
+      "requirements": "Experience and knowledge of home-appliance trends; experience supporting procurement of appliances (washers, dryers, refrigerators, ranges, dishwashers and small appliances); previous category-management experience; Excel proficiency; analytical/problem-solving, organization, project management, written/verbal communication, deadline and multiple-priority management. This is experience/category-specific, despite employer careers copy describing internal advancement from entry-level generally.",
+      "application_route": "Jobs.ca says apply on employer site, but external destination was not present in the captured advert HTML. Employer ADP portal was opened but its vacancy-specific role was not exposed. No application made.",
+      "evidence_limit": "Complete advert and pay are from Jobs.ca third-party repost, not a verified direct employer job page. Salary differs from a separate older Leon's Assistant Appliance Category Manager/Buyer result ($40k–50k), likely a distinct/older title; do not conflate.",
+      "saved_source_files": [
+        "sources/leons_careers.html",
+        "sources/leons_adp_openings.html",
+        "sources/leons_jobs_ca_repost.html"
+      ],
+      "source_metadata": "bounded-extraction-captures.json"
+    },
+    {
+      "employer": "Motion LP / Motion Cares",
+      "title": "Purchasing & Process Coordinator",
+      "requisition": "2067 (JobTarget posting)",
+      "official_primary_url": null,
+      "full_posting_url": "https://www.jobtarget.com/jobs/jt-8j3huzrtp7/purchasing-and-process-coordinator-north-york-ontario",
+      "location": "North York, ON M4A 2K7; Indeed repost gives 72 Carnforth Road, North York, ON M4A 2K7; hybrid.",
+      "salary": "C$40,000–56,000 annually; range dips below retained >C$50,000 base preference; bonus-plan eligibility also mentioned.",
+      "hours": "Full-time; JobTarget says position type FT Temp Shared Services; exact end date/contract duration not stated.",
+      "duties": "Prepare/enter/track ERP purchase orders; review request completeness; maintain purchasing, inventory, pricing and shipping data; correct discrepancies in pricing/orders/invoices/system records; help locations follow purchasing/inventory procedures; find process errors/non-compliance and cost/efficiency improvements; coordinate with locations, suppliers and Finance to resolve purchasing/invoice issues.",
+      "requirements": "At least 1 year in purchasing, procurement, inventory, retail, healthcare or related environment; Microsoft Office; ERP is an asset; postsecondary Business/Supply Chain/related education preferred; detail/accuracy, organization/follow-through, communication and independent/team collaboration.",
+      "application_route": "JobTarget page provides an Apply For This Position control; page says apply directly there in partnership with ADP. Employer-controlled source URL was not found; no submission made.",
+      "evidence_limit": "Full posting retrieved from JobTarget, a third-party job host, and corroborated in Indeed/LinkedIn snippets. No official Motion company career posting found in bounded search. Listed salary lower bound is under preference; term length described as temporary by JobTarget listing.",
+      "saved_source_files": [
+        "sources/motion_jobtarget_repost.html"
+      ],
+      "source_metadata": "bounded-extraction-captures.json"
+    }
+  ],
+  "dedup": "CLI checks: Production Planning Coordinator=0 retained rows; Purchasing & Process Coordinator=0; Assistant Buyer=2 source rows, both different employers/roles (T&T Supermarket uid 46a2e92c6b945e12e113; Holt Renfrew jewellery buyer uid 888218195246d7b8088e). Leon Appliances is a different employer and category, but assistant-buyer concept overlaps the existing records. CLI browser_history is Unknown; this does not establish live browser state or past submissions."
+}

@@ -83,7 +83,7 @@ class Storage(unittest.TestCase):
   status,actual,_=self.call('/'+item['path'],headers={'Range':'bytes=0-15'});self.assertEqual(status,206);self.assertEqual(actual,content[:16]);self.assertEqual(self.call('/'+item['path'],headers={'Range':'bytes=9999999999-'})[0],416)
   RESULT.append({'test':'exact R2 document checksum, existing URL and byte ranges','passed':True})
  def test_new_batch_bundled_document_delivery(self):
-  paths=['/search-october22/O22-EPIC/Daniel_Spurr_resume.pdf','/Daniel_Spurr_22_October_2026_application_packs.zip']
+  paths=['/search-october22/O22-EPIC/Daniel_Spurr_resume.pdf','/Daniel_Spurr_22_October_2026_application_packs.zip','/search-october24/O24-GD/Daniel_Spurr_resume.pdf','/search-october24/all-conditional-pairs.zip']
   for path in paths:
    entry=self.manifest['entries'][path];self.assertFalse(entry['offload'])
    status,content,headers=self.call(path);self.assertEqual(status,200);self.assertEqual(headers.get('X-Career-Asset-Source'),'bundled');self.assertEqual(hashlib.sha256(content).hexdigest(),entry['sha256'])

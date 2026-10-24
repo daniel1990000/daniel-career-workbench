@@ -2,7 +2,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const Q=require('../../dist/priority-score-core.js'),L=require('../../dist/to-apply-core.js');
 const w={};vm.runInNewContext(fs.readFileSync('dist/priority-scores-data.js','utf8'),{window:w});const data=w.CAREER_PRIORITY_SCORES;
 test('dated exact reviewed scores match UID and canonical vacancy without merging requisitions',()=>{
- assert.equal(Object.keys(data.byKey).length,33);
+ assert.equal(Object.keys(data.byKey).length,38);
  const a=Q.assess({url:'https://jobs.smartrecruiters.com/Klick1/744000155833978-other-title'},data);assert.equal(a.total,84);
  assert.equal(Q.assess({uid:'575bebd43b7781b6462e'},data).total,84);
  assert.notEqual(Q.assess({url:'https://jobs.smartrecruiters.com/Klick1/744000155833979-other'},data).label,'20 Oct review');

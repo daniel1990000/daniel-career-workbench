@@ -1,0 +1,49 @@
+{
+  "method": "authoring/career-ops/records.mjs --key URL --history; queries use --query TEXT",
+  "identities": [
+    {
+      "identity": "Giesecke",
+      "source_record_matches": 0,
+      "history_state": "no_retained_match",
+      "limitation": "No retained indexed match; earlier submissions and current browser state remain unknown."
+    },
+    {
+      "identity": "Sysco",
+      "source_record_matches": 0,
+      "history_state": "no_retained_match",
+      "limitation": "No retained indexed match; earlier submissions and current browser state remain unknown."
+    },
+    {
+      "identity": "Westlake",
+      "source_record_matches": 0,
+      "history_state": "no_retained_match",
+      "limitation": "No retained indexed match; earlier submissions and current browser state remain unknown."
+    },
+    {
+      "identity": "L3Harris",
+      "source_record_matches": 0,
+      "history_state": "no_retained_match",
+      "limitation": "No retained indexed match; earlier submissions and current browser state remain unknown."
+    },
+    {
+      "identity": "Mariani Indeed URL",
+      "source_record_matches": 0,
+      "history_state": "no_retained_match",
+      "limitation": "No retained indexed match; earlier submissions and current browser state remain unknown."
+    }
+  ],
+  "query_checks": {
+    "Procurement": {
+      "matches": 5,
+      "related_record": "Extendicare / SGP Procurement Coordinator R34592 (uid 54ea8e5f98ad35bae0f3); distinct employer/requisition from Giesecke+Devrient."
+    },
+    "Inventory Control Coordinator": 0,
+    "CNC Optical Technician": 0,
+    "Production Planner": 0,
+    "Quality Control Inspector": 0,
+    "Giesecke": 0,
+    "Sysco": 0,
+    "Westlake": 0,
+    "L3Harris": 0
+  }
+}

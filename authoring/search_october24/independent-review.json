@@ -1,0 +1,212 @@
+{
+  "review_type": "Independent factual and visual review of five pairs",
+  "reviewer": "/root/dedup_inventory",
+  "review_date": "2026-10-24",
+  "source_snapshot": "authoring/search_october24/content.json and pdf-manifest.json; current candidate profile authoring/candidate-profile/versions/2026-10-19.1.json; PROJECT_INSTRUCTIONS_V15.md; employer sources retained in authoring/search_october24/research/ (including giesecke procurement capture, hr4.json, jll.json, optrust-facilities.json, gambles.json).",
+  "documents_opened": 10,
+  "pages_inspected": 10,
+  "pair_count": 5,
+  "overall": "All five pairs are factually supported and visually readable, with conditional eligibility/source holds retained. One HR4 project-attribution phrasing caution is recorded. This review does not clear any hold, establish NOC/TEER, or authorize submission.",
+  "pairs": [
+    {
+      "id": "O24-GD",
+      "employer": "Giesecke+Devrient",
+      "title": "Procurement Coordinator",
+      "review_outcome": "Pass; no factual misrepresentation found in résumé or letter.",
+      "issues": [],
+      "claim_checks": [
+        "Education and contact details match selected profile.",
+        "DataAnnotation is correctly current (March 2026–present) and described only as freelance AI response evaluation/text revision.",
+        "Outlier is correctly past (November 2024–September 2026), with the approved Tier 3/Senior Reviewer title and source/criteria/numerical/citation checks.",
+        "Excel PivotTables/VLOOKUP are confirmed.",
+        "Supplier sourcing and negotiation are explicitly labelled personal/commercial, not procurement employment; this follows v15 and does not claim enterprise procurement, customs, or supplier-portfolio scale.",
+        "No number of years, SAP/SRM proficiency, professional purchasing tenure, or HLE/Nature publication attribution is claimed. “Entry-level opening” and SAP/SRM learning are consistent with saved advert notes and are not claims of current expertise."
+      ],
+      "conditional_hold": "Private hold remains: C$45k–55k base range includes offers below the strict >C$50k minimum; 2–4 years indirect procurement preferred; no SAP/SRM or commercial PO experience established. No application.",
+      "visual_outcome": "Pass. Both one-page PDFs were visually opened at full size. Text is legible at normal scale, hierarchy and margins are consistent, line breaks are clean, and no clipping, overlap or obscured content was observed. The saved PNGs were checked against the PDFs; HR4 resume header was additionally verified by a second rasterization because of a preview rendering ambiguity.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-GD/Daniel_Spurr_resume.pdf",
+          "sha256": "4c8d7f614b27cddb667846459a07600821425afad798262e0f1e9c74e6e8f0c8",
+          "manifest_sha256": "4c8d7f614b27cddb667846459a07600821425afad798262e0f1e9c74e6e8f0c8",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-GD-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-GD/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "1086cec11ea60ea08e806314bf8f33c5870d32c36fa79e880caf89d4ceed1f6f",
+          "manifest_sha256": "1086cec11ea60ea08e806314bf8f33c5870d32c36fa79e880caf89d4ceed1f6f",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-GD-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "O24-HR4",
+      "employer": "HR4",
+      "title": "Implementation Coordinator",
+      "review_outcome": "Pass with one wording caution; no factual misrepresentation found.",
+      "issues": [
+        "The personal project is described as “built an AI-assisted browser game” and linked at sciencedaniel.ca/play. It is explicitly AI-assisted and identified as a personal project; this is supported by the v15 project record, and it does not claim professional engineering experience or Nature/HLE publication. For maximum attribution precision, prefer v15 wording “directed AI-assisted development” in a later revision; this is a caution, not a blocker."
+      ],
+      "claim_checks": [
+        "Current/past paid AI work dates and descriptions match the profile.",
+        "Two-business WordPress project description is approved and placed under Projects/Freelance client work, not represented as software engineering employment.",
+        "Browser game is correctly separated as a personal AI-assisted web project; debugging/deployment are supported project actions. No HLE publication credit appears.",
+        "Degree names, dates and grades match the profile. No unsupported experience years, HR4/Jira skill, or HR employment are claimed."
+      ],
+      "conditional_hold": "Private hold remains: C$48k–52k range includes below-minimum offers; confirm offer exceeds C$50k; no HR4/Jira or HR employment experience is established. No application.",
+      "visual_outcome": "Pass. Both one-page PDFs were visually opened at full size. Text is legible at normal scale, hierarchy and margins are consistent, line breaks are clean, and no clipping, overlap or obscured content was observed. The saved PNGs were checked against the PDFs; HR4 resume header was additionally verified by a second rasterization because of a preview rendering ambiguity.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-HR4/Daniel_Spurr_resume.pdf",
+          "sha256": "f7a12f4910bec3691b060821b5b2daf02ec90553cadc177eb66ad0a0adbbced3",
+          "manifest_sha256": "f7a12f4910bec3691b060821b5b2daf02ec90553cadc177eb66ad0a0adbbced3",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-HR4-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-HR4/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "f1cfdce23561b279a0b83632f87bb04c13af638deada98ceac40609ce4e892f0",
+          "manifest_sha256": "f1cfdce23561b279a0b83632f87bb04c13af638deada98ceac40609ce4e892f0",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-HR4-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "O24-JLL",
+      "employer": "JLL",
+      "title": "Facility Coordinator",
+      "review_outcome": "Pass; no factual misrepresentation found in résumé or letter.",
+      "issues": [],
+      "claim_checks": [
+        "Contact, BA/MSc, Excel and basic Outlook use match profile.",
+        "Client websites are described as freelance project work; no facilities or office-administration tenure is implied.",
+        "SPSS is explicitly academic coursework and the description aligns with approved climate-attitudes survey project.",
+        "Cover letter says the candidate has not worked in corporate facilities and asks about the relationship to the experience requirement; it does not assert that the 1–3 year requirement is met. No years are invented.",
+        "No after-hours, work-order, invoice, vendor-management, or corporate facilities past experience is claimed."
+      ],
+      "conditional_hold": "Private hold remains: base range C$50k–60k; offer must exceed the strict >C$50k minimum. Employer asks for 1–3 years related experience; current evidence does not establish that duration. Address/commute and occasional after-hours remain unresolved. No application.",
+      "visual_outcome": "Pass. Both one-page PDFs were visually opened at full size. Text is legible at normal scale, hierarchy and margins are consistent, line breaks are clean, and no clipping, overlap or obscured content was observed. The saved PNGs were checked against the PDFs; HR4 resume header was additionally verified by a second rasterization because of a preview rendering ambiguity.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-JLL/Daniel_Spurr_resume.pdf",
+          "sha256": "cbc9fb93b95c44fc50177aaa9737c800210ff374e87fa548e92a8340725ad6f5",
+          "manifest_sha256": "cbc9fb93b95c44fc50177aaa9737c800210ff374e87fa548e92a8340725ad6f5",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-JLL-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-JLL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "54a6799a7743ae1815fdbad1e513ac121c09177b286bd7a320cb4733278620e4",
+          "manifest_sha256": "54a6799a7743ae1815fdbad1e513ac121c09177b286bd7a320cb4733278620e4",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-JLL-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "O24-OPTRUST",
+      "employer": "OPTrust",
+      "title": "Facilities and Administrative Coordinator",
+      "review_outcome": "Pass; no factual misrepresentation found in résumé or letter.",
+      "issues": [],
+      "claim_checks": [
+        "Paid AI review and project descriptions match approved work history; websites remain client projects.",
+        "MSc research statement about organizing interviews and policy documents for analysis is supported by the approved dissertation/project history.",
+        "Excel PivotTables/VLOOKUP, academic SPSS and academic PowerPoint claims are bounded accurately.",
+        "No claim of 2 years facilities/admin experience, reception, mail processing, statutory records retention or security responsibility. Letter explicitly says background is project work/information review rather than a dedicated facilities role. No Nature/HLE attribution."
+      ],
+      "conditional_hold": "Private hold remains: at least 2 years related experience is required and not established; substantial front-desk/mail duties in the advert create duty-fit/classification uncertainty. No application.",
+      "visual_outcome": "Pass. Both one-page PDFs were visually opened at full size. Text is legible at normal scale, hierarchy and margins are consistent, line breaks are clean, and no clipping, overlap or obscured content was observed. The saved PNGs were checked against the PDFs; HR4 resume header was additionally verified by a second rasterization because of a preview rendering ambiguity.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-OPTRUST/Daniel_Spurr_resume.pdf",
+          "sha256": "3c903cd5cce9cc34ab41e7e7e982692c14ca07d902909aa153543dcd05dbe186",
+          "manifest_sha256": "3c903cd5cce9cc34ab41e7e7e982692c14ca07d902909aa153543dcd05dbe186",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-OPTRUST-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-OPTRUST/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "e375756cb83c89318aeb4872b5c4f060dffed009b8851f971a9b8c9a207487ec",
+          "manifest_sha256": "e375756cb83c89318aeb4872b5c4f060dffed009b8851f971a9b8c9a207487ec",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-OPTRUST-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "O24-GAMBLES",
+      "employer": "Gambles Produce",
+      "title": "Jr. Buyer Analyst",
+      "review_outcome": "Pass with continued conditional hold; no factual misrepresentation found in résumé or letter.",
+      "issues": [],
+      "claim_checks": [
+        "Personal/commercial supplier sourcing is labelled correctly and the cover letter explicitly distinguishes it from salaried purchasing work, aligned with v15.",
+        "No ERP proficiency is claimed. No experience years are invented. The letter frames supplier availability/pricing discussion as transferable experience and learning, not existing wholesale produce expertise.",
+        "Excel PivotTables/VLOOKUP and academic SPSS analysis match the profile; SPSS is explicitly tied to MSc work.",
+        "Regular two-location travel is referenced, while the private hold preserves unresolved transport feasibility; no car/licence is claimed."
+      ],
+      "conditional_hold": "Private hold remains: employer page gives no salary and appears stale (“posted 1 year ago”); ERP experience is required but not evidenced; occasional evening/weekend work and regular travel between 165 The Queensway and 302 Dwight Ave need resolution. No application.",
+      "visual_outcome": "Pass. Both one-page PDFs were visually opened at full size. Text is legible at normal scale, hierarchy and margins are consistent, line breaks are clean, and no clipping, overlap or obscured content was observed. The saved PNGs were checked against the PDFs; HR4 resume header was additionally verified by a second rasterization because of a preview rendering ambiguity.",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october24/O24-GAMBLES/Daniel_Spurr_resume.pdf",
+          "sha256": "6301e1a26324ee5b66f7357b95861137cf11c7d83f4976fde5198e6fdcc73055",
+          "manifest_sha256": "6301e1a26324ee5b66f7357b95861137cf11c7d83f4976fde5198e6fdcc73055",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-GAMBLES-resume-page-1.png"
+          ],
+          "page_count": 1
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october24/O24-GAMBLES/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "0484ccbba027fbebc35acb897d3b03e94168ef3d2bb454c99b6f0d5155c4909f",
+          "manifest_sha256": "0484ccbba027fbebc35acb897d3b03e94168ef3d2bb454c99b6f0d5155c4909f",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/search-october24/pdf-pages/O24-GAMBLES-cover_letter-page-1.png"
+          ],
+          "page_count": 1
+        }
+      ]
+    }
+  ]
+}

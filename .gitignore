@@ -108,3 +108,10 @@ authoring/career-ops/runs/2026-10-22T07-20-17-830Z/*
 !authoring/career-ops/runs/2026-10-22T07-20-17-830Z/checkpoint.json
 # Initial cloud-proxy blocked attempt: summary retained with search evidence.
 authoring/career-ops/runs/2026-10-22T07-13-48-178Z/
+
+# Completed24October scan: normalized evidence, no redundant HTTP mirrors.
+authoring/career-ops/runs/2026-10-24T02-29-09-520Z/*
+!authoring/career-ops/runs/2026-10-24T02-29-09-520Z/boards.json.gz
+!authoring/career-ops/runs/2026-10-24T02-29-09-520Z/screening-decisions.json.gz
+!authoring/career-ops/runs/2026-10-24T02-29-09-520Z/result.json
+!authoring/career-ops/runs/2026-10-24T02-29-09-520Z/checkpoint.json

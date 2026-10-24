@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rfrk_dayforce_board",
+    "url": "https://jobs.dayforcehcm.com/en-CA/rfrk/candidateportal",
+    "captured_utc": "2026-10-24T02:37:37.202573+00:00",
+    "status": 200,
+    "final_url": "https://jobs.dayforcehcm.com/en-CA/rfrk/candidateportal",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 523154,
+    "sha256": "fe73890ae971e090e4ea3335a985198b8e2f86e89333f0442225c79e210bc7f2",
+    "file": "sources/rfrk_dayforce_board.html"
+  },
+  {
+    "id": "leons_careers",
+    "url": "https://careers.leons.ca/",
+    "captured_utc": "2026-10-24T02:37:37.468288+00:00",
+    "status": 200,
+    "final_url": "https://careers.leons.ca/",
+    "content_type": "text/html",
+    "bytes": 34185,
+    "sha256": "fe421cd5078316477ae5c431a6fbb820ace41ee37109a9ccb726897643834ac7",
+    "file": "sources/leons_careers.html"
+  },
+  {
+    "id": "leons_adp_openings",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=9201201083952_3&cid=1f61ac33-4f1e-45b1-8ea9-8376227e765a&lang=en_CA&selectedMenuKey=CurrentOpenings",
+    "captured_utc": "2026-10-24T02:37:38.162422+00:00",
+    "status": 200,
+    "final_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=9201201083952_3&cid=1f61ac33-4f1e-45b1-8ea9-8376227e765a&lang=en_CA&selectedMenuKey=CurrentOpenings",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 19240,
+    "sha256": "c846fa07319a01dd903e914093c369bea054694742647902d3ce967d50069c48",
+    "file": "sources/leons_adp_openings.html"
+  },
+  {
+    "id": "rfrk_indeed_repost",
+    "url": "https://emplois.ca.indeed.com/viewjob?jk=87a495f40f925930",
+    "captured_utc": "2026-10-24T02:37:38.471636+00:00",
+    "status": 200,
+    "final_url": "https://emplois.ca.indeed.com/viewjob?jk=87a495f40f925930",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 590387,
+    "sha256": "1722ab6ac98ded40bf7bd09e91890433bd0400c29757976f8ee2186142a3d916",
+    "file": "sources/rfrk_indeed_repost.html"
+  },
+  {
+    "id": "motion_jobtarget_repost",
+    "url": "https://www.jobtarget.com/jobs/jt-8j3huzrtp7/purchasing-and-process-coordinator-north-york-ontario",
+    "captured_utc": "2026-10-24T02:37:38.917466+00:00",
+    "status": 200,
+    "final_url": "https://www.jobtarget.com/jobs/jt-8j3huzrtp7/purchasing-and-process-coordinator-north-york-ontario",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 160593,
+    "sha256": "b8f6176f8b6cd0541f7984900c7b57bd21bc99caa77a6189639617b82d01b9a1",
+    "file": "sources/motion_jobtarget_repost.html"
+  },
+  {
+    "id": "leons_jobs_ca_repost",
+    "url": "https://www.jobs.ca/leon-s-furniture/jobs/assistant-buyer-appliances-drop-ship-coordinator-toronto-on-42372e1737ce",
+    "captured_utc": "2026-10-24T02:37:39.392459+00:00",
+    "status": 200,
+    "final_url": "https://www.jobs.ca/leon-s-furniture/jobs/assistant-buyer-appliances-drop-ship-coordinator-toronto-on-42372e1737ce",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 144662,
+    "sha256": "b522d57ff98d7efb9c4de348e1869e8b4dbcec374d3b3d4d977dd49c3502f9bb",
+    "file": "sources/leons_jobs_ca_repost.html"
+  }
+]
