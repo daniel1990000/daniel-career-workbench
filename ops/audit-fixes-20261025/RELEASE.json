@@ -1,0 +1,26 @@
+{
+  "id": "appgdep_6addae86a37881919f95e8310a669563",
+  "project_id": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "title": "Daniel's Career Search",
+  "version_id": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_1be67dd24f988191957b56ab1c30f2c7",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "site---6aa4df2a84fc819195baef27de76738c",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-10-25T07:24:00.251119+00:00",
+  "version_number": 61,
+  "commit": "b3fc5ab4f69ad9409199c51e66d0cf693076b8e9",
+  "cloudRowsBeforeAfter": 7,
+  "cloudRecordsUnchanged": true,
+  "wordpress": "Verified live chronology and two exact-PDF downloads on desktop/mobile",
+  "library_file_id": "libfile_7a502343c2088191b7977d48a63f6a39",
+  "liveReadback": {
+    "files": 5,
+    "allMatch": true,
+    "receipt": "ops/audit-fixes-20261025/LIVE-READBACK.json"
+  }
+}
