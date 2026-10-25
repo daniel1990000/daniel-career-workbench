@@ -1,32 +1,27 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-22T08:06:10.756066+00:00",
-  "state": "published_owner_private_github_mirrored",
+  "publishedAt": "2026-10-25T07:24:00.251119+00:00",
+  "state": "published_owner_private_github_branch_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 58,
-  "deployedSourceCommit": "1aae7c3493ad6708b06badd63a4068872c733bc1",
+  "publishedVersion": 61,
+  "deployedSourceCommit": "b3fc5ab4f69ad9409199c51e66d0cf693076b8e9",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
-    "origin/main",
+    "origin/codex/career-audit-fixes-oct25",
     "sites/main"
   ],
-  "releaseReceipt": "ops/search-20261022/RELEASE.json",
+  "releaseReceipt": "ops/audit-fixes-20261025/RELEASE.json",
   "validation": {
-    "receipt": "ops/search-20261022/RELEASE-CHECK.json",
+    "receipt": "ops/audit-fixes-20261025/RELEASE-CHECK.json",
     "status": "passed",
-    "reviewedPDFs": 29,
-    "inspectedPages": 30,
-    "hostedReadbackFiles": 48,
-    "readback": "ops/search-20261022/OWNER-READBACK.json",
+    "checks": 10,
+    "newResumePagesReviewed": 1,
     "syncedOwnerRecordsUnchanged": 7
   },
   "previousRelease": {
-    "publishedVersion": 57,
-    "receipt": "ops/search-20261022/PREVIOUS-RELEASE.json"
+    "publishedVersion": 60,
+    "deployedSourceCommit": "40d16ae5685cd9b3bc2e0d138631d9f8f2580776"
   },
-  "candidateProfileVersion": "2026-10-19.1",
-  "documentObjects": 2332,
-  "bundledNewBinaryAssets": 44,
-  "personalRecordMigration": "Existing7owner-server records preserved; browser-only state not inferred or changed."
+  "candidateProfileVersion": "2026-10-19.1"
 }

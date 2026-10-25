@@ -1,3 +1,5 @@
+Latest25October audit fixes: see authoring/audit-fixes-20261025/REPORT.txt. Corrected general Research & GIS resume; default queue filters explicit practical exclusions and separates broader research. Existing records and sent PDFs preserved. Publication status belongs in the dated release receipt, not this source note.
+
 Latest continuation24October: six conditional pairs /12PDFs;19additional targeted source checks. See authoring/search_october24/continuation/audit.json and REPORT.txt. HR4/G+D remain strongest original entry routes; Wonderbrands is new; OPTrust/Gambles deprioritized for mandatory gaps. No fully cleared roles. Earlier release and application records preserved.
 
 Latest work:24October2026 overlooked occupations. Read authoring/search_october24/REPORT.txt, review.json, independent-review.json, integration.json and release receipt if present. Five conditional pairs; zero cleared roles or submissions. KCI requested EDI survey; Pigment reported a filled position without naming the role. Preserve original application states. Updated source is not proof of publication; use exact release receipt.

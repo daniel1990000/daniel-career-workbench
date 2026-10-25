@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "startedAt": "2026-10-25T07:20:52.611Z",
+  "source": {
+    "commit": "b3fc5ab4f69ad9409199c51e66d0cf693076b8e9",
+    "tree": "9b59d598cb8f6e47ec395192b6ab1fcca7e7d6ee",
+    "fingerprint": "b919e5e1b762d595929e0653db0089c9c6cc4af03f8bc6ce8548a00b5de39081",
+    "trackedFiles": 18093
+  },
+  "checks": [
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-25T07:20:56.340Z",
+      "finishedAt": "2026-10-25T07:20:56.655Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/startup.log",
+      "logSHA256": "0216629c2f1900b2c961a2270848e00f611856c5046c36c03836a6a18d5064ac"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-25T07:20:56.655Z",
+      "finishedAt": "2026-10-25T07:21:34.962Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/tests.log",
+      "logSHA256": "1279a14b3d3f8ba4f7de69a7900036ac585ba76df793eb615602f0a675544f61"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "npm",
+        "run",
+        "test:browser"
+      ],
+      "startedAt": "2026-10-25T07:21:34.962Z",
+      "finishedAt": "2026-10-25T07:21:51.275Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/browser.log",
+      "logSHA256": "fcf1605eec31e436c657ba0df23b8a98b3b2a038eb4b23904f194f5cb6dd413b"
+    },
+    {
+      "name": "hosting-build",
+      "command": [
+        "npm",
+        "run",
+        "hosting:build"
+      ],
+      "startedAt": "2026-10-25T07:21:51.275Z",
+      "finishedAt": "2026-10-25T07:21:59.323Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/hosting-build.log",
+      "logSHA256": "fe11d11952ac1f381ec6604091ec1b49eb5facea0c5b2bc29d77d7f84308d726"
+    },
+    {
+      "name": "storage",
+      "command": [
+        "npm",
+        "run",
+        "test:storage"
+      ],
+      "startedAt": "2026-10-25T07:21:59.323Z",
+      "finishedAt": "2026-10-25T07:22:44.995Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/storage.log",
+      "logSHA256": "4d48b6f9c8995331b1413825120c88dfd1e5375a6a5c36467a306093aeb9889e"
+    },
+    {
+      "name": "runtime-security",
+      "command": [
+        "npm",
+        "--prefix",
+        "runtime",
+        "test"
+      ],
+      "startedAt": "2026-10-25T07:22:44.996Z",
+      "finishedAt": "2026-10-25T07:22:45.541Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/runtime-security.log",
+      "logSHA256": "fd36637ea32c7e60543b08058968af835e2ed736ee78b817327a7d41dce0e8cd"
+    },
+    {
+      "name": "runtime-dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--prefix",
+        "runtime",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-25T07:22:45.541Z",
+      "finishedAt": "2026-10-25T07:22:46.813Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/runtime-dependencies.log",
+      "logSHA256": "2072d084681e3006f8ef6f2b2734cf2c010cab505a2824135c34e5994485a677"
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-25T07:22:46.813Z",
+      "finishedAt": "2026-10-25T07:22:47.257Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/dependencies.log",
+      "logSHA256": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9"
+    },
+    {
+      "name": "links",
+      "command": [
+        "node",
+        "authoring/workbench/site-links.mjs"
+      ],
+      "startedAt": "2026-10-25T07:22:47.258Z",
+      "finishedAt": "2026-10-25T07:22:47.305Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/links.log",
+      "logSHA256": "62e8baeb2691adc461d3946aed475e0f45668a3c9d7d8094cf0485cc3947cfd5"
+    },
+    {
+      "name": "package",
+      "command": [
+        "python",
+        "authoring/workbench/package-runtime.py",
+        "--out",
+        "/tmp/career-audit-fixes-20261025.tar.gz"
+      ],
+      "startedAt": "2026-10-25T07:22:47.305Z",
+      "finishedAt": "2026-10-25T07:22:49.966Z",
+      "exitCode": 0,
+      "log": "/workspace/career-search/source/work/audit-fixes-20261025/logs/package.log",
+      "logSHA256": "9740bf9b57ae142b552b5a3a07c83e7e0fe79204d9435bcd17e38bedd6654b20"
+    }
+  ],
+  "package": {
+    "commit": "b3fc5ab4f69ad9409199c51e66d0cf693076b8e9",
+    "archive": "/tmp/career-audit-fixes-20261025.tar.gz",
+    "sha256": "b39f597487125232051e62422678b8a04b323cf44c80907f4af09c3bd17ef8a9",
+    "files": 4052,
+    "expandedTarBytes": 20387840,
+    "compressedBytes": 13935739,
+    "limitBytes": 268435456,
+    "expandedHeadroomBytes": 248047616,
+    "allGitBlobsVerified": true,
+    "staticSourceFilesVerified": 6313,
+    "mode": "thin",
+    "objects": 2332
+  },
+  "finishedAt": "2026-10-25T07:22:51.255Z"
+}
