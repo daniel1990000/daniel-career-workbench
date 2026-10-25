@@ -1,0 +1,74 @@
+{
+  "review_id": "public-resume-independent-review-20261025",
+  "review_date": "2026-10-25",
+  "scope": "Independent factual and rendered visual review only; no candidate-content edits, publication, application, employer contact, or immigration assessment.",
+  "artifact": {
+    "path": "dist/audit-fixes-october25/Daniel_Spurr_resume.pdf",
+    "sha256": "8ca690fe8de58704a638e3fc39278e67b70f52b970d8dbc7730106d5660abb9c",
+    "page_count": 1,
+    "reviewed_pages": [
+      1
+    ]
+  },
+  "visual_evidence": {
+    "path": "work/audit-fixes-20261025/pdf-pages/public-resume.png",
+    "pages_visually_inspected": [
+      1
+    ],
+    "result": "Readable, polished one-page layout. Clear section hierarchy, consistent spacing, readable type, no clipping or overflow; substantial unused lower-page whitespace but content remains balanced and legible."
+  },
+  "text_evidence": {
+    "path": "work/audit-fixes-20261025/pdf-pages/public-resume.txt",
+    "pdf_extracted_text_checked": true
+  },
+  "source_paths": [
+    "CURRENT.md",
+    "AGENTS.md",
+    "PROJECT_INSTRUCTIONS_V15.md",
+    "authoring/candidate-profile/versions/2026-10-19.1.json",
+    "authoring/audit-fixes-20261025/public-resume-content.json"
+  ],
+  "factual_checks": [
+    {
+      "claim": "Toronto, ON, phone, email, and portfolio are presented in the header.",
+      "result": "supported",
+      "basis": "Current profile confirms Toronto and contact details; PDF link annotations resolve to https://sciencedaniel.ca and mailto:danielspurr60@gmail.com."
+    },
+    {
+      "claim": "Current DataAnnotation freelance work begins March 2026; Outlier is past freelance work from November 2024 to September 2026, with Senior Reviewer title.",
+      "result": "supported",
+      "basis": "Matches CURRENT.md and v15; presented as distinct employers and periods."
+    },
+    {
+      "claim": "Academic GIS, dissertation and SPSS projects are presented as King’s College London research/coursework dated 2024, distinct from employment.",
+      "result": "supported",
+      "basis": "Labels explicitly identify academic GIS/remote sensing, MSc dissertation and SPSS survey analysis. Claims on Sentinel-2/GEE/QGIS, NVivo, dissertation length and SPSS methods match relevant v15 evidence."
+    },
+    {
+      "claim": "Education lists MSc Merit awarded January 2025 and University of Greenwich BA (Hons) Marketing Management 2:1, 2023.",
+      "result": "supported",
+      "basis": "Matches authoring source and candidate profile; separates coursework/project year from award date."
+    },
+    {
+      "claim": "Freelance website delivery covers two business clients without adding unsupported dates or results.",
+      "result": "supported",
+      "basis": "Matches v15 website-project evidence and profile; no dates or performance results are invented."
+    },
+    {
+      "claim": "Skills are scoped to confirmed tools and proficiency.",
+      "result": "supported",
+      "basis": "QGIS, Google Earth Engine, SPSS, NVivo, Excel PivotTables/VLOOKUP, PowerPoint and WordPress; no unsupported SQL, Python, Power BI or blanket advanced Office claim."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor editorial opportunity",
+      "finding": "The GIS bullet accurately identifies Sentinel-2, Google Earth Engine, Halytsyniv Forest, Ukraine and QGIS map output, but omits the two comparison periods documented in v15. This is compression, not a factual error; add detail only if desired and space permits."
+    },
+    {
+      "severity": "none found",
+      "finding": "No invented dates, results, paid GIS tenure, publication claim, or prohibited prior service work detected in extracted text or rendered page."
+    }
+  ],
+  "overall": "PASS with one optional specificity improvement. Factual claims reviewed are supported by the supplied profile and v15 instructions; all one page visually inspected."
+}

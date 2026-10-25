@@ -19,6 +19,23 @@ function reconcileEmails(jobs,records,tracker){
  return next;
 }
 function compare(a,b){return (groups[a.browseDecision]??2)-(groups[b.browseDecision]??2)||((b.browseScore?.total??-1)-(a.browseScore?.total??-1))||(a.browsePriority??9999)-(b.browsePriority??9999)||(a.hunt_lead?1:0)-(b.hunt_lead?1:0)||a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title);}
+// Filter presentation only: never edits application records or source evidence.
+function queueReason(j){
+ if(/mississauga/i.test(j.location||''))return 'Outside your location preferences: Mississauga.';
+ if(/cineplex/i.test(j.employer||'')||(/olive garden/i.test(j.employer||'')&&/vaughan/i.test(j.location||'')))return 'Excluded employer/location.';
+ if(j.excluded_sales)return 'Sales route previously set aside.';
+ const pay=String(j.pay||'');
+ // Only explicit annual CAD/default-$ ranges. Unknown, hourly, estimated,
+ // variable compensation and other currencies remain questions, not exclusions.
+ if(/(?:annual|per year|\/year|\/yr|yearly)/i.test(pay)&&!/(?:USD|US\$|OTE|estimated|total compensation|GBP|EUR)/i.test(pay)){
+  const base=pay.split(/\b(?:plus|bonus|commission)\b/i)[0];
+  const amounts=[...base.matchAll(/(?:C?\$|CAD\s*)?\s*(\d{2,3}(?:,\d{3})|\d{5,6}|\d{2,3}(?:\.\d+)?\s*k)\b/gi)].map(m=>Number(m[1].replace(/[,k\s]/gi,''))*(/k/i.test(m[1])?1000:1));
+  if(amounts.length&&Math.max(...amounts)<=50000)return 'Advertised annual pay does not exceed your C$50,000 floor.';
+ }
+ if(['Deprioritize','Archive','Optional','Optional income','High stretch','Stretch','Selective'].includes(j.browseDecision))return 'Selective or lower-fit research; review separately.';
+ if(j.hunt_lead)return 'Research lead: inspect the full advert and establish a tracked application record first.';
+ return '';
+}
 function queue(jobs,hunt,scope,matches,handled,activity){
  const selected=new Set([...(scope.active_uids||[]),...(scope.hold_uids||[]),...Object.keys(matches.rankings||{})]),byUID=new Map(jobs.map(j=>[j.uid,j])),rows=new Map();
  function tracked(j,lead){const rank=matches.rankings?.[j.uid]||j.priority_review;return {...j,hunt_review:lead?.review,browseDecision:rank?.decision||lead?.review?.decision||j.priority||'Verify first',browsePriority:rank?.fitRank||lead?.review?.priority||j.scope_rank||9999,browseReason:rank?.reason||lead?.review?.reason||j.reason||j.summary,browseGap:rank?.gap||lead?.review?.biggestGap||j.gap,browseKey:j.uid};}
@@ -31,5 +48,5 @@ function queue(jobs,hunt,scope,matches,handled,activity){
  }
  return [...rows.values()].sort(compare);
 }
-return {queue,compare,emailActivity,withEmailActivity,reconcileEmails};
+return {queue,queueReason,compare,emailActivity,withEmailActivity,reconcileEmails};
 });

@@ -22,8 +22,9 @@ vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREE
 
 assert.equal(q.state.view,'pending');
 assert(get('results').innerHTML.includes('class="priority-score"'),'Each default row displays its score');
-assert(q.filteredRows().length>1000,'To apply must expose the combined older and new leads');
-assert(get('results').innerHTML.includes('data-job-more="all"'),'Every job remains reachable in the same list');
+const actionable=q.filteredRows();assert(actionable.length>0&&actionable.length<1000,'Default queue filters research and excluded roles');
+assert(actionable.every(j=>!context.window.CareerJobList.queueReason(j)),'Default queue respects practical preferences');
+q.state.view='allleads';assert(q.filteredRows().length>1000,'All saved leads remain accessible');q.state.view='pending';
 const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length+(D.reviewed||[]).length);
 const fresh=all.find(j=>j.packet&&!T.isApplied(j,{})&&!T.isDone(j,{})&&!T.isClosed(j,{}));
 assert(fresh);

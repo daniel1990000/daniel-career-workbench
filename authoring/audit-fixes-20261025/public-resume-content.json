@@ -1,0 +1,103 @@
+{
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "roles": [
+    {
+      "id": "PUBLIC-RESEARCH-GIS",
+      "uid": "public-research-gis-20261025",
+      "employer": "Portfolio",
+      "title": "Research & GIS",
+      "subtitle": "Research, GIS & Scientific Review",
+      "summary": "MSc Climate Change graduate with academic GIS and social-research experience, paid AI-content review, and freelance website delivery for two business clients. Uses QGIS, Google Earth Engine, SPSS and NVivo in research projects.",
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "projects_label": "Research",
+      "projects": [
+        {
+          "org": "King\u2019s College London",
+          "role": "Academic GIS and remote sensing",
+          "date": "2024",
+          "bullets": [
+            "Compared Sentinel-2 imagery in Google Earth Engine for Halytsyniv Forest, Ukraine, and prepared map output in QGIS."
+          ]
+        },
+        {
+          "org": "King\u2019s College London",
+          "role": "MSc dissertation: Blue Belt governance, St Helena",
+          "date": "2024",
+          "bullets": [
+            "Analysed policy documents and semi-structured interviews in NVivo for a 9,850-word dissertation."
+          ]
+        },
+        {
+          "org": "King\u2019s College London",
+          "role": "Survey analysis in IBM SPSS",
+          "date": "2024",
+          "bullets": [
+            "Analysed climate-attitudes survey data using cross-tabulations and chi-square tests; documented sampling and data-quality limitations."
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text for freelance assignments."
+          ]
+        },
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed AI-generated scientific material against source evidence; checked facts, numerical consistency and citations."
+          ]
+        },
+        {
+          "org": "Business website projects",
+          "role": "Freelance client work",
+          "date": "",
+          "bullets": [
+            "Built WordPress websites for two business clients, working from briefs through content revisions and launch."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "date": "Awarded January 2025",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit"
+        },
+        {
+          "org": "University of Greenwich",
+          "date": "2023",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1"
+        }
+      ],
+      "skills": [
+        [
+          "Research",
+          "QGIS; Google Earth Engine; IBM SPSS; NVivo"
+        ],
+        [
+          "Delivery",
+          "Excel PivotTables and VLOOKUP; PowerPoint; WordPress"
+        ]
+      ],
+      "author": "/root"
+    }
+  ]
+}
