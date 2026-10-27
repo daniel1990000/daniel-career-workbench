@@ -21,7 +21,6 @@ function reconcileEmails(jobs,records,tracker){
 function compare(a,b){return (groups[a.browseDecision]??2)-(groups[b.browseDecision]??2)||((b.browseScore?.total??-1)-(a.browseScore?.total??-1))||(a.browsePriority??9999)-(b.browsePriority??9999)||(a.hunt_lead?1:0)-(b.hunt_lead?1:0)||a.employer.localeCompare(b.employer)||a.title.localeCompare(b.title);}
 // Filter presentation only: never edits application records or source evidence.
 function queueReason(j){
- if(/mississauga/i.test(j.location||''))return 'Outside your location preferences: Mississauga.';
  if(/cineplex/i.test(j.employer||'')||(/olive garden/i.test(j.employer||'')&&/vaughan/i.test(j.location||'')))return 'Excluded employer/location.';
  if(j.excluded_sales)return 'Sales route previously set aside.';
  const pay=String(j.pay||'');
