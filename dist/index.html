@@ -47,7 +47,8 @@
 
     <p class="scope">Toronto. Markham.<br>Eligible remote.</p>
     <nav class="main-nav" aria-label="Dashboard views">
-      <button class="nav-item primary-jobs-tab" data-view="pending"><span>To apply</span><b id="nav-pending">…</b></button>
+      <button class="nav-item primary-jobs-tab" data-view="pending"><span>To apply · All pending</span><b id="nav-pending">…</b></button>
+      <button class="nav-item" data-view="recommended"><span>Recommended</span><b id="nav-recommended">…</b></button>
       <button class="nav-item" data-view="applied"><span>Applied</span><b id="nav-applied">0</b></button>
       <button class="nav-item" data-view="closed"><span>Closed / expired</span><b id="nav-closed">0</b></button>
       <button class="nav-item" data-view="done"><span>Done</span><b id="nav-done">0</b></button>
@@ -82,6 +83,7 @@
     <section class="workspace" aria-labelledby="view-title">
       <div class="workspace-heading"><h2 id="view-title" tabindex="-1">To apply</h2><button class="quiet" id="export-csv">Export this view</button></div>
       <p class="view-help" id="view-help"></p>
+      <nav id="queue-views" class="queue-more" aria-label="Pending job views"><button class="button" data-view="pending">All pending&nbsp; <strong id="queue-all-count">…</strong></button><button class="button" data-view="recommended">Recommended&nbsp; <strong id="queue-recommended-count">…</strong></button><span class="metadata">Changing views never changes your application status. Archived source leads stay archived.</span></nav>
       <section id="cec-review" class="access-review" hidden aria-label="Remote work and CEC checks">
         <!-- current-profile-guidance:start --><p data-candidate-guidance><strong>Permit expiry: February 2029.</strong> Exact day and printed conditions remain unconfirmed. Check the time needed for qualifying work and any immigration pathway against current official requirements. <a href="application-settings.html#profile-questions">Current profile and missing details</a>.</p><!-- current-profile-guidance:end -->
         <p><strong>Work from Canada, for a Canadian employer.</strong> For CEC, the experience must be paid, authorized and in TEER 0–3, with duties matching the NOC. You generally need at least 1 year / 1,560 qualifying hours in the last 3 years; at most 30 hours per week count. Self-employment and work gained while studying full-time normally do not count. Language and other eligibility requirements also apply.</p>

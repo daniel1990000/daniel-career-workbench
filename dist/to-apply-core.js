@@ -35,10 +35,10 @@ function queueReason(j){
  if(j.hunt_lead)return 'Research lead: inspect the full advert and establish a tracked application record first.';
  return '';
 }
-function queue(jobs,hunt,scope,matches,handled,activity){
+function queue(jobs,hunt,scope,matches,handled,activity,options={}){
  const selected=new Set([...(scope.active_uids||[]),...(scope.hold_uids||[]),...Object.keys(matches.rankings||{})]),byUID=new Map(jobs.map(j=>[j.uid,j])),rows=new Map();
  function tracked(j,lead){const rank=matches.rankings?.[j.uid]||j.priority_review;return {...j,hunt_review:lead?.review,browseDecision:rank?.decision||lead?.review?.decision||j.priority||'Verify first',browsePriority:rank?.fitRank||lead?.review?.priority||j.scope_rank||9999,browseReason:rank?.reason||lead?.review?.reason||j.reason||j.summary,browseGap:rank?.gap||lead?.review?.biggestGap||j.gap,browseKey:j.uid};}
- for(const j of jobs)if(selected.has(j.uid)&&!handled(j))rows.set(j.uid,tracked(j));
+ for(const j of jobs)if((options.allTracked||selected.has(j.uid))&&!handled(j))rows.set(j.uid,tracked(j));
  for(const lead of hunt.leads||[]){
   if(lead.review?.decision==='Archive'||emailActivity(lead,activity))continue;
   const known=byUID.get(matches.byKey?.[lead.key]);

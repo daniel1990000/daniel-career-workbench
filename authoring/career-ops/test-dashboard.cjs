@@ -22,8 +22,8 @@ vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREE
 
 assert.equal(q.state.view,'pending');
 assert(get('results').innerHTML.includes('class="priority-score"'),'Each default row displays its score');
-const actionable=q.filteredRows();assert(actionable.length>0&&actionable.length<1000,'Default queue filters research and excluded roles');
-assert(actionable.every(j=>!context.window.CareerJobList.queueReason(j)),'Default queue respects practical preferences');
+const backlog=q.filteredRows();assert(backlog.length>1000,'All pending is the discoverable default, including research and lower-fit roles');
+q.state.view='recommended';const actionable=q.filteredRows();assert(actionable.length>0&&actionable.length<backlog.length,'Recommended is a separate smaller shortlist');assert(actionable.every(j=>!context.window.CareerJobList.queueReason(j)),'Recommended respects practical preferences');
 q.state.view='allleads';assert(q.filteredRows().length>1000,'All saved leads remain accessible');q.state.view='pending';
 const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length+(D.reviewed||[]).length);
 const fresh=all.find(j=>j.packet&&!T.isApplied(j,{})&&!T.isDone(j,{})&&!T.isClosed(j,{}));
@@ -31,10 +31,11 @@ assert(fresh);
 const before=JSON.stringify(q.getRecords());
 q.changeApplied(fresh.uid,true);assert(T.isApplied(fresh,q.getRecords()));
 q.setView('applied');assert(q.filteredRows().some(j=>j.uid===fresh.uid));
+q.setView('pending');assert(!q.filteredRows().some(j=>j.uid===fresh.uid),'Applied role stays out of All pending');q.setView('recommended');assert(!q.filteredRows().some(j=>j.uid===fresh.uid),'Applied role stays out of Recommended');
 q.getUndo()();assert(!T.isApplied(fresh,q.getRecords()));
 q.changeClosed(fresh.uid);assert(T.isClosed(fresh,q.getRecords()));q.getUndo()();
 q.changeDone(fresh.uid);assert(T.isDone(fresh,q.getRecords()));q.getUndo()();
-for(const v of ['october17','skilled','scopehold','scopearchive','career16','income16','october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,Math.min(40,q.filteredRows().length),v);}
+for(const v of ['october17','skilled','scopehold','scopearchive','career16','income16','october16','october13','october10','october06','live','uncertain','availability','applied','closed','done','pending','recommended','audit']){q.setView(v);assert.equal((get('results').innerHTML.match(/<article class=/g)||[]).length,Math.min(40,q.filteredRows().length),v);}
 q.setView('october06');assert.equal(q.filteredRows().length,0,'Unreviewed earlier batch is outside the active scope');q.setView('skilled');
 assert(get('results').innerHTML.includes('Duty review:'));
 assert(get('results').innerHTML.includes('Check first:'));

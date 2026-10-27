@@ -35,7 +35,8 @@
     "browse:build": "node authoring/workbench/build-browse.mjs",
     "hosting:build": "node runtime/scripts/assets.mjs && npm --prefix runtime run build",
     "test:storage": "python authoring/workbench/storage-checks.py",
-    "benchmark:page": "python authoring/workbench/page-performance.py"
+    "benchmark:page": "python authoring/workbench/page-performance.py",
+    "dev": "node authoring/workbench/preview-static.mjs"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",
