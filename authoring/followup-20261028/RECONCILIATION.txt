@@ -1,0 +1,33 @@
+Confirmed receipt reconciliation pending authenticated owner review
+
+Source defaults are merged beneath device/cloud records by tracking.record().
+Changing source defaults cannot safely reconcile authoritative current records.
+Authenticated /api/career/sync read returned401; no write attempted.
+Required user action: open the owner-private dashboard while signed in, use its
+complete backup/export, and provide that export for exact UID reconciliation;
+or review/update the exact matching rows in the dashboard directly.
+
+Apply only exact matched identities; preserve newer events and submitted files:
+HRAI O22-HRAI: Indeed submitted October27. Fitzii assessment requested;
+completion unknown. Preserve old closed/done HRAI identity.
+Veeva Associate Product Manager Network MDM: rejected October27.
+Sun Life Consultant Operational Risk JR00128607: rejected October28.
+Forma.ai Implementation Analyst: submitted receipt; no interview inferred.
+Sterling Brokers Implementation Analyst: submitted October26,
+message1a17a07bce2a376a; reconcile earlier uncertain attempt, never resubmit.
+Aviso Wealth Responsible Investment Analyst temporary AM-26-870:
+submitted October26, message1a17a57a68caef2e. Preserve submitted PDFs and subject.
+Canadian Tire Forecasting Analyst: submitted October26,
+message1a17a1060b7b9747.
+Hitachi Project Coordinator R0146367: posting closed October26,
+message1a17a0f03746afd1. This is posting closure, not application rejection.
+Pigment: position filled October22, message1a164eceb8633b64; role unnamed.
+Earlier1a137fad79cb445e suggests Product Operations Specialist; unresolved.
+Klick receipt1a17a20f9a34391f: role unnamed; resolve before matching.
+No interviews inferred. These facts were supplied by parent from receipt reads;
+they were not independently fetched in this execution environment.
+
+INVIRO matched existing S22-003 exact title, location, pay and duties. Refreshed
+employer route; no duplicate added, historical packets untouched.
+ICF R2603623 employer Workday JSON retained here: Toronto/Ottawa hybrid,
+Summer2027 start; CAD56,019–95,232. Future verification lead only.
