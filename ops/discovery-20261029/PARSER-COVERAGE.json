@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-10-29T05:07:21.262Z",
+  "importerVersion": "2026-10-29.2",
+  "messages": 10,
+  "extractedJobs": 25,
+  "cases": [
+    {
+      "messageId": "1a183bc5f3e349b9",
+      "receivedAt": "2026-10-28T18:18:41.000Z",
+      "bodySHA256": "861466cdeec7c1043384ff962ed390bc8332a06da21cf8b3cfbbdb7335f77f0e",
+      "jobs": 0,
+      "skipped": "Not a supported job alert"
+    },
+    {
+      "messageId": "1a183b8b653568a8",
+      "receivedAt": "2026-10-28T18:14:42.000Z",
+      "bodySHA256": "b7ea04b9d9ec436bfa0f2ac4751ffd34ffc14b62bb20e51e14fc55a919aae7ae",
+      "jobs": 18,
+      "skipped": null
+    },
+    {
+      "messageId": "1a183b84bb6cf93d",
+      "receivedAt": "2026-10-28T18:14:14.000Z",
+      "bodySHA256": "de19673217f89d2552a64686948d9c908aa315b3a2e43e19d8627071c3267793",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a17f16292b1261f",
+      "receivedAt": "2026-10-27T20:38:40.000Z",
+      "bodySHA256": "1349f6145df361d5daf331a882fa223251b804643d1c5a44bd1a765aefe083fe",
+      "jobs": 0,
+      "skipped": "Not a supported job alert"
+    },
+    {
+      "messageId": "1a17b9dd4e9c9b91",
+      "receivedAt": "2026-10-27T04:28:22.000Z",
+      "bodySHA256": "78f62338a07457a32adbf35f8a97d91cc8876dfaf56e7d9621aeae81d00b921a",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a176779f3b437df",
+      "receivedAt": "2026-10-26T04:28:31.000Z",
+      "bodySHA256": "a7fc6e758d41b7f57fafe5c8fb47ee213bc8e36603f677329c5700903b3bf7f0",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a171517c9eda1fd",
+      "receivedAt": "2026-10-25T04:28:47.000Z",
+      "bodySHA256": "93a74307d5a54a9abf8454aeee111a413bc48247ca00a36e0788d03fb737b05e",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a16c2b786a86bd1",
+      "receivedAt": "2026-10-24T04:29:08.000Z",
+      "bodySHA256": "782239d11bc949dec877f25ba76676c2170d5beb064c46e322f5a9f84cec02ef",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a16705cc5c3daae",
+      "receivedAt": "2026-10-23T04:29:55.000Z",
+      "bodySHA256": "ba1064925ae2b08e45f08e07cc80f36e616d10a5601866cf8ee92c0a00151784",
+      "jobs": 1,
+      "skipped": null
+    },
+    {
+      "messageId": "1a161df88456a800",
+      "receivedAt": "2026-10-22T04:29:58.000Z",
+      "bodySHA256": "06d8da5841e6e160117393efb635204caefc51cf18cf6296770a69bc4e2796a3",
+      "jobs": 1,
+      "skipped": null
+    }
+  ],
+  "note": "Local actual-message parser verification. Hosted import results are separate receipts. Complete email bodies and tracking tokens are excluded from this report."
+}

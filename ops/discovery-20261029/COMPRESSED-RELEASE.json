@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-10-29T05:05:47.779481+00:00",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "version": 65,
+  "versionId": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_aedd4489b9488191bea334be28ebdd4e",
+  "deploymentId": "appgdep_6ae2d4209508819199a3afc332dd5216",
+  "sourceCommit": "125ad7d011d5735326d87c252efed0bab920742b",
+  "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "mcpEnabled": true,
+  "pluginId": "plugin_asdk_app_sites_a55805195280819189ec39a9994e7f14",
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "releaseCheck": "ops/discovery-20261029/COMPRESSED-RELEASE-CHECK.json",
+  "hostedReadback": "ops/discovery-20261029/HOSTED-READBACK.json",
+  "previousVersion": 64,
+  "previousSourceCommit": "01915462fef20c13619ed0d4ea7c4ef0fb8943e5",
+  "originalServerRecords": 7,
+  "originalServerRecordsUnchanged": true,
+  "dailySchedule": {
+    "enabled": true,
+    "id": "Automation_21f832554dfc8191a412931743c61c50",
+    "time": "09:00",
+    "timezone": "America/Toronto",
+    "receipt": "ops/discovery-20261029/DAILY-SCHEDULE.json"
+  },
+  "linkedIn": "Sign-in handoff offered; no recorded sign-in.",
+  "independentReadiness": {
+    "state": "passed",
+    "runId": "45b84a81-44d4-8324-8912-dba424d59a1a",
+    "emailReceipt": "readiness-20261029-1a183b8b653568a8",
+    "emailJobs": 18,
+    "newEmployerLeads": 1,
+    "matchedExisting": 1,
+    "initialPendingLeads": 19,
+    "sourceCoverage": "Two of82sources verified in readiness; full bounded scan belongs to the daily task."
+  },
+  "parserVersion": "2026-10-29.2",
+  "parserCoverage": "ops/discovery-20261029/PARSER-COVERAGE.json",
+  "rolloutNote": "Version64 verified independent unattended Gmail/write/readback. Version65 adds bounded offline decoding of compressed single-job Indeed links, verified in the actual built Worker. Reprocessing uses a new versioned receipt namespace.",
+  "finalVerification": "ops/discovery-20261029/FINAL-VERIFICATION.json",
+  "hostedReprocess": {
+    "receipt": "ops/discovery-20261029/COMPRESSED-IMPORT.json",
+    "newJobs": 7,
+    "duplicateOccurrences": 18,
+    "pendingLeads": 26,
+    "inScopeLeads": 16
+  }
+}

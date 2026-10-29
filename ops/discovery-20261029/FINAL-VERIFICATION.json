@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "verifiedAt": "2026-10-29 05:11:23 UTC",
+  "version": 65,
+  "dailySchedule": {
+    "id": "Automation_21f832554dfc8191a412931743c61c50",
+    "title": "Find new career jobs",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261029T090000\nRRULE:FREQ=DAILY;BYHOUR=9;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+    "timezone": "America/Toronto",
+    "is_enabled": true
+  },
+  "setupTask": {
+    "id": "Automation_239cf23a62348191a20d2601c1e5ded4",
+    "title": "Import remaining Indeed alerts",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261029T010727\nEND:VEVENT",
+    "timezone": "America/Toronto",
+    "is_enabled": false
+  },
+  "pendingLeads": 26,
+  "inScopeLeads": 16,
+  "newRecoveredByCompressedParser": 7,
+  "duplicateOccurrencesOnReprocess": 18,
+  "originalApplicationRecords": {
+    "count": 7,
+    "unchanged": true
+  },
+  "receipts": [
+    {
+      "id": "1a176779-f3b4-537d-9a16-1df88456a800",
+      "completedAt": "2026-10-29T04:57:29.710Z",
+      "data": {
+        "runId": "1a176779-f3b4-537d-9a16-1df88456a800",
+        "channel": "email",
+        "completedAt": "2026-10-29T04:57:29.710Z",
+        "received": 0,
+        "newJobs": 0,
+        "duplicates": 0,
+        "existingJobs": 0,
+        "sourceAdditions": 0,
+        "notes": [
+          {
+            "messageId": "1a176779f3b437df",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          },
+          {
+            "messageId": "1a171517c9eda1fd",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          },
+          {
+            "messageId": "1a16c2b786a86bd1",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          },
+          {
+            "messageId": "1a16705cc5c3daae",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          },
+          {
+            "messageId": "1a161df88456a800",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1a183bc5-1a16-5df8-8456-a800f3e349b9",
+      "completedAt": "2026-10-29T04:57:47.549Z",
+      "data": {
+        "runId": "1a183bc5-1a16-5df8-8456-a800f3e349b9",
+        "channel": "daily-refresh",
+        "state": "success",
+        "message": "Initial Gmail import completed: 10 matching messages were read as full MIME across 2 batches. Receipt-backed result: 0 new jobs and 18 duplicates; 7 messages had no individual posting links and 2 were not supported job alerts. Daily task Automation_21f832554dfc8191a412931743c61c50 is enabled at 09:00 America/Toronto, verified 2026-10-29T04:56:26.403Z.",
+        "completedAt": "2026-10-29T04:57:47.549Z"
+      }
+    },
+    {
+      "id": "1a183bc5-f3e3-549b-9a17-b9dd4e9c9b91",
+      "completedAt": "2026-10-29T04:57:21.840Z",
+      "data": {
+        "runId": "1a183bc5-f3e3-549b-9a17-b9dd4e9c9b91",
+        "channel": "email",
+        "completedAt": "2026-10-29T04:57:21.840Z",
+        "received": 18,
+        "newJobs": 0,
+        "duplicates": 18,
+        "existingJobs": 0,
+        "sourceAdditions": 0,
+        "notes": [
+          {
+            "messageId": "1a183bc5f3e349b9",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "Not a supported job alert"
+          },
+          {
+            "messageId": "1a183b8b653568a8",
+            "provider": "Indeed",
+            "count": 18,
+            "skipped": null
+          },
+          {
+            "messageId": "1a183b84bb6cf93d",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          },
+          {
+            "messageId": "1a17f16292b1261f",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "Not a supported job alert"
+          },
+          {
+            "messageId": "1a17b9dd4e9c9b91",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "No individual posting links found"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-10-29.2-1a176779f3b437df-1a161df88456a800",
+      "completedAt": "2026-10-29T05:08:40.745Z",
+      "data": {
+        "runId": "2026-10-29.2-1a176779f3b437df-1a161df88456a800",
+        "channel": "email",
+        "completedAt": "2026-10-29T05:08:40.745Z",
+        "received": 5,
+        "newJobs": 5,
+        "duplicates": 0,
+        "existingJobs": 0,
+        "sourceAdditions": 0,
+        "notes": [
+          {
+            "messageId": "1a176779f3b437df",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          },
+          {
+            "messageId": "1a171517c9eda1fd",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          },
+          {
+            "messageId": "1a16c2b786a86bd1",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          },
+          {
+            "messageId": "1a16705cc5c3daae",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          },
+          {
+            "messageId": "1a161df88456a800",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-10-29.2-1a183bc5f3e349b9-1a17b9dd4e9c9b91",
+      "completedAt": "2026-10-29T05:08:32.284Z",
+      "data": {
+        "runId": "2026-10-29.2-1a183bc5f3e349b9-1a17b9dd4e9c9b91",
+        "channel": "email",
+        "completedAt": "2026-10-29T05:08:32.284Z",
+        "received": 20,
+        "newJobs": 2,
+        "duplicates": 18,
+        "existingJobs": 0,
+        "sourceAdditions": 0,
+        "notes": [
+          {
+            "messageId": "1a183bc5f3e349b9",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "Not a supported job alert"
+          },
+          {
+            "messageId": "1a183b8b653568a8",
+            "provider": "Indeed",
+            "count": 18,
+            "skipped": null
+          },
+          {
+            "messageId": "1a183b84bb6cf93d",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          },
+          {
+            "messageId": "1a17f16292b1261f",
+            "provider": "Indeed",
+            "count": 0,
+            "skipped": "Not a supported job alert"
+          },
+          {
+            "messageId": "1a17b9dd4e9c9b91",
+            "provider": "Indeed",
+            "count": 1,
+            "skipped": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-10-29.2-result-1a183bc5f3e349b9-1a161df88456a800",
+      "completedAt": "2026-10-29T05:08:57.695Z",
+      "data": {
+        "runId": "2026-10-29.2-result-1a183bc5f3e349b9-1a161df88456a800",
+        "channel": "daily-refresh",
+        "state": "success",
+        "message": "Compressed-link reprocess completed with importer 2026-10-29.2: 10 Gmail messages read as full MIME in 2 batches; receipts show 7 new jobs and 18 duplicate occurrences. Discovery status read across 3 pages: 26 pending leads, 16 with inScope=true. Actual scheduler readback confirms Automation_21f832554dfc8191a412931743c61c50 remains enabled daily at 09:00 America/Toronto. No employer feeds were collected.",
+        "completedAt": "2026-10-29T05:08:57.695Z"
+      }
+    },
+    {
+      "id": "readiness-20261029-1a183b8b653568a8",
+      "completedAt": "2026-10-29T04:52:34.247Z",
+      "data": {
+        "runId": "readiness-20261029-1a183b8b653568a8",
+        "channel": "email",
+        "completedAt": "2026-10-29T04:52:34.247Z",
+        "received": 18,
+        "newJobs": 18,
+        "duplicates": 0,
+        "existingJobs": 0,
+        "sourceAdditions": 0,
+        "notes": [
+          {
+            "messageId": "1a183b8b653568a8",
+            "provider": "Indeed",
+            "count": 18,
+            "skipped": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "readiness-20261029-complete",
+      "completedAt": "2026-10-29T04:53:02.747Z",
+      "data": {
+        "runId": "readiness-20261029-complete",
+        "channel": "daily-refresh",
+        "state": "success",
+        "message": "READY. Connected Gmail search returned 10 message IDs on the first page using the saved query and exposed a next-page token. Full-MIME read succeeded for Indeed message 1a183b8b653568a8; decoded text/html was imported without recipient headers. Email receipt readiness-20261029-1a183b8b653568a8: received 18, newJobs 18, duplicates 0, existingJobs 0, sourceAdditions 0. Discovery-status readback persisted total 20, pending 19, matchedExisting 1, dismissed 0, and retained the email receipt. Cursor 0 collected the first two public sources successfully: AIP Connect 12 occurrences/2 matches and BIS Safety Software 4 occurrences/0 matches. Employer-feed receipt source:a6b03d20925ad8d4238dfd04e44ef34bad4ee9159f2f503e0d59f266caf209de: received 2, newJobs 1, existingJobs 1, duplicates 0. Status readback persisted success health for both sources. No applications, application-history changes, messages, paid services, or recurring task actions were performed.",
+        "completedAt": "2026-10-29T04:53:02.747Z"
+      }
+    },
+    {
+      "id": "source:a6b03d20925ad8d4238dfd04e44ef34bad4ee9159f2f503e0d59f266caf209de",
+      "completedAt": "2026-10-29T04:52:52.125Z",
+      "data": {
+        "runId": "source:a6b03d20925ad8d4238dfd04e44ef34bad4ee9159f2f503e0d59f266caf209de",
+        "channel": "employer-feed",
+        "completedAt": "2026-10-29T04:52:52.125Z",
+        "received": 2,
+        "newJobs": 1,
+        "duplicates": 0,
+        "existingJobs": 1,
+        "sourceAdditions": 0,
+        "notes": []
+      }
+    }
+  ],
+  "remaining": "LinkedIn sign-in and email job-alert configuration have not been observed. No paid browser collection enabled."
+}
