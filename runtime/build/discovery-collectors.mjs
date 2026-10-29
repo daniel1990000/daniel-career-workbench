@@ -84,7 +84,8 @@ export async function collectSource(source,filters,fetcher=fetch) {
       partial=true;
     } else return {sourceId:source.id,name:source.name,state:'unsupported',message:'Use the existing authoring scanner or job-alert emails for this provider.',jobs:[],requests:0};
     if(!Array.isArray(jobs))throw Error('Provider did not return a posting list.');
-    const selected=jobs.filter(j=>locationMatch(j.location)&&titleMatch(j.title,filters)).slice(0,100).map(j=>({url:j.url,title:j.title,employer:j.company||source.name,location:j.location,description:j.description||'',source:source.name,sourceId:source.id,evidence:['niche','rss','smartrecruiters','successfactors'].includes(source.provider)?'listing_excerpt':j.description?'advert_body':'listing_excerpt',postedAt:j.postedAt||null}));
+    const matching=jobs.filter(j=>https(j.url)&&locationMatch(j.location)&&titleMatch(j.title,filters));if(matching.length>100)partial=true;
+    const selected=matching.slice(0,100).map(j=>({url:j.url,title:j.title,employer:j.company||source.name,location:j.location,description:j.description||'',source:source.name,sourceId:source.id,evidence:['niche','rss','smartrecruiters','successfactors'].includes(source.provider)?'listing_excerpt':j.description?'advert_body':'listing_excerpt',postedAt:j.postedAt||null}));
     return {sourceId:source.id,name:source.name,state:partial?'partial':jobs.length?'success':'empty',message:partial?'Bounded collection; additional pages or advert details may remain.':jobs.length?'Public listings collected.':'No listings returned; source availability remains unconfirmed.',occurrences:jobs.length,jobs:selected,requests:budget.requests};
   } catch(error) {return {sourceId:source.id,name:source.name,state:/HTTP (401|403|429)/.test(error.message)?'blocked':'failed',message:error.message.slice(0,250),jobs:[],requests:budget.requests};}
 }

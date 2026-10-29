@@ -18,6 +18,7 @@ test('multi-job alerts retain exact links, titles, employers, dates and limited 
  const mail={id:'fixture-mail',from:'Indeed <donotreply@match.indeed.com>',subject:'Research Coordinator at Example and 1 more new job',receivedAt:'2026-10-28T12:00:00Z',body:'<a href="https://ca.indeed.com/viewjob?jk=abc123&amp;utm_source=email">Research Coordinator</a><p>Example Ltd</p><p>Toronto, ON</p><a href="https://ca.indeed.com/pagead/clk/dl?ad=opaque-id">Policy Analyst</a><p>Other Ltd</p><p>Markham, ON</p><a href="https://ca.indeed.com/viewjob?jk=abc123">Apply</a>'};
  const r=parseAlert(mail);assert.equal(r.jobs.length,2);assert.equal(r.jobs[0].title,'Research Coordinator');assert.equal(r.jobs[0].employer,'Example Ltd');assert.equal(r.jobs[0].location,'Toronto, ON');assert.equal(r.jobs[1].title,'Policy Analyst');assert.equal(r.jobs[0].evidence,'alert_excerpt');assert.equal(r.jobs[0].sourceId,'gmail:fixture-mail');
  assert.equal(parseAlert({...mail,subject:'Application confirmation: Research Coordinator'}).jobs.length,0);
+ assert.equal(parseAlert({...mail,subject:'Application Support Analyst at Example and 1 more new job'}).jobs.length,2);
  assert.equal(parseAlert({...mail,from:'Indeed <phishing@example.com>'}).jobs.length,0);
  assert.equal(parseAlert({...mail,body:'<a href="https://ca.indeed.com/">Find jobs</a>'}).jobs.length,0);
 });

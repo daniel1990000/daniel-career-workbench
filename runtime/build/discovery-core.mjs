@@ -47,7 +47,7 @@ export function postingLink(value) {
 export function parseAlert(mail) {
   if (!mail || typeof mail.id!=='string' || mail.id.length>200 || typeof mail.body!=='string' || mail.body.length>500000 || !Number.isFinite(Date.parse(mail.receivedAt))) throw Error('Alert needs a message ID, body and receivedAt timestamp.');
   const provider=alertProvider(mail.from),subject=text(mail.subject);
-  if (!provider || /application(?:\s+(?:received|confirmation|submitted|update))?|applied|interview|assessment|receipt|seasonal hiring|unsubscribe confirmation/i.test(subject)) return {provider,skipped:'Not a supported job alert',jobs:[]};
+  if (!provider || /^(?:Indeed Application:|(?:Your |Job )?Application\s+(?:received|confirmation|submitted|update|status)|Your application\b|You applied\b|Thank you for applying\b|Interview invitation\b|Assessment invitation\b|Receipt\b)|seasonal hiring|unsubscribe confirmation/i.test(subject)) return {provider,skipped:'Not a supported job alert',jobs:[]};
   const html=mail.body,anchors=[...html.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
   const candidates=anchors.map(m=>({url:unwrap(m[1]),title:text(m[2]),index:m.index,end:m.index+m[0].length}));
   for (const m of html.matchAll(/https:\/\/[^\s<>"']+/g)) candidates.push({url:unwrap(m[0]),title:'',index:m.index,end:m.index+m[0].length});
