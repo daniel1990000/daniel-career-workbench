@@ -1,3 +1,5 @@
+Latest29October discovery: requested free-first daily collection is implemented in source. See authoring/career-ops/README-discovery.md and ops/discovery-20261029/ for actual release, connection and scheduling receipts. Imported leads, source checks and dismissals use separate D1 tables; original application records and documents remain intact. Do not infer live publication, Gmail scheduling or completed LinkedIn sign-in from this source note.
+
 Latest25October audit fixes: see authoring/audit-fixes-20261025/REPORT.txt. Corrected general Research & GIS resume; default queue filters explicit practical exclusions and separates broader research. Existing records and sent PDFs preserved. Publication status belongs in the dated release receipt, not this source note.
 
 Latest continuation24October: six conditional pairs /12PDFs;19additional targeted source checks. See authoring/search_october24/continuation/audit.json and REPORT.txt. HR4/G+D remain strongest original entry routes; Wonderbrands is new; OPTrust/Gambles deprioritized for mandatory gaps. No fully cleared roles. Earlier release and application records preserved.

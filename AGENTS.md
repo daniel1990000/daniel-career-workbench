@@ -1,3 +1,5 @@
+29 October discovery request: Daniel authorized implementation of free-first daily job discovery at 09:00 America/Toronto. Read authoring/career-ops/README-discovery.md and actual ops/discovery-20261029 receipts for connection, publication and scheduling state. Earlier no-unattended-work notes describe prior tasks; they do not cancel this specific authorization. Application history, documents and review holds remain separate.
+
 25 October audit implementation: also read authoring/audit-fixes-20261025/authoring-addendum.md for current queue and writing rules. The root v15 remains unchanged for historical evidence bindings.
 
 Current authoring instructions: read PROJECT_INSTRUCTIONS_V15.md (official v15 working revision, 20 October 2026) after CURRENT.md. The October 13 authoring/Daniel_Spurr_Project_Instructions_v15.md is frozen evidence for historical source/PDF/profile hashes. Earlier directions below to read v15 mean the root working revision for new authoring, with the frozen copy consulted for provenance. GitHub refinement work is recorded in authoring/audit-refinements-20261020/; no live release or employer action follows from those source-only drafts.

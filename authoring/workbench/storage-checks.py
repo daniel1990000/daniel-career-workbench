@@ -44,6 +44,22 @@ class Storage(unittest.TestCase):
   with concurrent.futures.ThreadPoolExecutor(2) as pool:codes=list(pool.map(lambda op:self.call(method='POST',value=op)[0],choices))
   self.assertEqual(sorted(codes),[200,409]);history=json.loads(self.call('/api/career/sync?history=1')[1])['history'];self.assertEqual(len(history),2)
   RESULT.append({'test':'atomic/idempotent updates, concurrency, isolation, rejection and history','passed':True})
+ def test_discovery_import_main_queue_and_dismissal(self):
+  user='fixture-discovery-browser';owner={'oai-authenticated-user-email':'danielspurr68@gmail.com'}
+  job={'url':'https://jobs.lever.co/discovery-browser-fixture/req-1','title':'Discovery fixture policy analyst','employer':'Discovery Fixture Employer','location':'Toronto, ON','description':'Fixture advert for private browser integration checks.','source':'Isolated fixture advert','sourceId':'fixture-browser:1','capturedAt':'2026-10-28T12:00:00Z','evidence':'advert_body'}
+  op={'tool':'career_import_jobs','arguments':{'runId':'browser-integration-import','jobs':[job]}}
+  self.assertEqual(self.call('/api/career/discovery',user=user,method='POST',value=op,headers=owner)[0],200)
+  self.assertEqual(self.call('/api/career/discovery',user=user)[0],403)
+  with sync_playwright() as p:
+   options={'headless':True,'args':['--no-sandbox']}
+   if os.environ.get('CAREER_BROWSER_EXECUTABLE'):options['executable_path']=os.environ['CAREER_BROWSER_EXECUTABLE']
+   browser=p.chromium.launch(**options);context=browser.new_context(extra_http_headers={'oai-authenticated-user-id':user,**owner});page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+   page.goto(self.origin+'/index.html');expect(page.locator('#live-discovery-status')).to_contain_text('1 new leads');page.locator('#search').fill('Discovery fixture policy analyst');expect(page.locator('.job-row')).to_have_count(1);expect(page.locator('.job-row')).to_contain_text('Unreviewed discovery')
+   page.goto(self.origin+'/discovery.html');expect(page.locator('#discovery-jobs')).to_contain_text(job['title']);page.get_by_text('Source excerpt and evidence',exact=True).click();expect(page.locator('blockquote')).to_contain_text('Fixture advert');page.get_by_role('button',name='Dismiss lead',exact=True).click();expect(page.locator('#discovery-count')).to_contain_text('1 dismissed');self.assertEqual(errors,[])
+   page.reload();expect(page.locator('#discovery-count')).to_contain_text('1 dismissed');context.close();browser.close()
+  self.assertEqual(self.call('/api/career/discovery',user=user,method='POST',value=op,headers=owner)[0],200)
+  status=json.loads(self.call('/api/career/discovery',user=user,headers=owner)[1]);self.assertEqual(status['summary']['dismissed'],1);self.assertEqual(status['jobs'],[])
+  RESULT.append({'test':'discovery import, main queue, evidence, owner gate and persistent dismissal','passed':True})
  def test_lazy_details_retry_archive_and_saved_filter(self):
   with sync_playwright() as p:
    options={'headless':True,'args':['--no-sandbox']}

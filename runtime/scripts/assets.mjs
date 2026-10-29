@@ -13,4 +13,7 @@ function walk(dir){for(const name of fs.readdirSync(dir)){const file=path.join(d
 walk(path.join(root,'dist'));const manifest={schema:1,mode,entries,objects:[...objects.values()],stats:{files:Object.keys(entries).length,uniqueObjects:objects.size,sourceBytes,offloadBytes,bundledBytes}};
 fs.writeFileSync(path.join(root,'runtime/generated/assets.json'),JSON.stringify(manifest)+'\n');
 const {window:w}=originalRuntime(),jobs=W.rows(w.CAREER_DATA,w.CAREER_SCOPE).map(j=>({uid:j.uid,requisition:j.requisition||null,url:j.url||'',title:j.title,employer:j.employer}));fs.writeFileSync(path.join(root,'runtime/generated/identities.json'),JSON.stringify([...new Map(jobs.map(j=>[j.uid,j])).values()])+'\n');
+const known=W.rows(w.CAREER_DATA,w.CAREER_SCOPE).map(j=>({uid:j.uid,url:j.url||'',application_url:j.application_url||'',urls:j.source_urls||[],title:j.title,employer:j.employer}));
+for(const lead of w.CAREER_HUNT?.leads||[])known.push({uid:'lead:'+lead.key,url:lead.url,application_url:lead.employerUrl||'',title:lead.title,employer:lead.employer});
+fs.writeFileSync(path.join(root,'runtime/generated/discovery-known.json'),JSON.stringify(known)+'\n');
 console.log(JSON.stringify({mode,...manifest.stats}));

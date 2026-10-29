@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[2];LIMIT=256*1024*1024
 def package(commit,output):
  git=lambda *args:subprocess.check_output(['git',*args],cwd=ROOT)
  commit=git('rev-parse',commit).decode().strip();manifest=json.loads(git('show',commit+':runtime/generated/assets.json'));hosting=json.loads(git('show',commit+':.openai/hosting.json'))
- if hosting!={'project_id':'appgprj_6aa4df2a84fc819195baef27de76738c','d1':'DB','r2':'BUCKET'}:raise ValueError('Unexpected Career Worker identity/bindings')
+ if hosting!={'project_id':'appgprj_6aa4df2a84fc819195baef27de76738c','d1':'DB','r2':'BUCKET','capabilities':['mcp']}:raise ValueError('Unexpected Career Worker identity/bindings')
  if manifest['mode']=='thin':
   receipt=json.loads(git('show',commit+':ops/stages-3-4-20261019/R2-VERIFICATION.json'));keys=sorted(o['sha256'] for o in manifest['objects'])
   if not receipt.get('passed') or receipt.get('siteProjectId')!=hosting['project_id'] or receipt.get('verifiedKeys')!=keys or receipt.get('manifestObjectSetSHA256')!=hashlib.sha256('\n'.join(keys).encode()).hexdigest():raise ValueError('Thin delivery requires complete matching R2 verification')

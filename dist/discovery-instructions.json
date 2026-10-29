@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "purpose": "Import new relevant jobs into Daniel's existing private career-search app using free sources.",
+  "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "timezone": "America/Toronto",
+  "cadence": "Daily at 09:00; enable only after independent access and persistence verification.",
+  "steps": [
+    "Call career_discovery_context and read its current Gmail query, scope and source registry.",
+    "Use connected Gmail search and full-message reads. Follow pagination. Decode one text/html MIME body (or text/plain fallback) per message. Pass only message ID, From, Subject, receivedAt and decoded body to career_import_alerts. Use batches of at most 10 messages and 100 extracted jobs; a stable runId based on message IDs. Split rejected oversized batches. Import actual message text, never invented listings. Do not label, archive, send or change email.",
+    "Call career_collect_sources starting at cursor 0, continuing returned nextCursor until null. Each call collects and saves at most two registered sources. Errors, empty sources and page caps remain explicit. Continue other sources after a source fails.",
+    "For promising alert-only jobs, use free public employer pages when accessible. Import a verified matching employer advert with career_import_jobs, retaining the alert URL as url and exact matching employer advert as employerUrl, source reference and capture time. Match requisition or explicit advert evidence; title similarity alone is insufficient. The importer adds supported new employer boards automatically. Never bypass a sign-in, CAPTCHA or access block.",
+    "Call career_discovery_status to read back actual receipts, new jobs and source health. Record career_discovery_run_result with a unique date-based runId and factual message. Use partial if Gmail, pagination, blocked sources, provider coverage or any required step is incomplete. Do not describe a saved schedule as a completed refresh.",
+    "Report a short count of new unique in-scope leads, duplicates and unresolved channels, with a link to the app. Measure new unique leads per source over the first seven days; existing source snapshots are the baseline. Preserve current application history, IDs, dismissed discoveries, documents, review holds and candidate facts. Do not prepare documents or apply in this discovery task."
+  ],
+  "budget": "Free first. No metered browser automation, paid APIs or subscriptions in scheduled runs.",
+  "linkedin": "User signs in directly to enable daily email job alerts. Saved browser access is a separately costed optional pilot; sign-in does not establish reliable unattended collection."
+}

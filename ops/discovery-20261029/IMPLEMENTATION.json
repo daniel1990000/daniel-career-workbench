@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "startedAt": null,
+  "baselineCommit": "2059400bfb1c63773aa9cfd8bf66941034fca0ab",
+  "githubBaseline": "ac063d12dfd78765b6034d2d7afe54325df6653e",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "previousVersion": 63,
+  "implemented": [
+    "Owner-only discovery API/MCP and separate D1 evidence, alias, dismissal and receipt tables",
+    "Gmail alert parser verified against one actual Indeed email containing eighteen job links",
+    "Seven hosted ATS adapters, four public niche channels, automatic supported-employer expansion",
+    "Main queue integration, source health, seven-day yield, export and daily-run procedure"
+  ],
+  "checks": {
+    "unit": "8 discovery tests passed; source cards, auth, modern MCP, duplicates, replay, reposts, atomicity and source failures",
+    "existing": "npm test passed",
+    "worker": "7 storage/browser journeys passed including new imports and persistent dismissal"
+  },
+  "limits": [
+    "Live release and cloud-task readiness must be read from later receipts, not this preparation report.",
+    "LinkedIn sign-in handoff offered; user completion not yet observed. Metered browser pilot is excluded from free scheduled runs.",
+    "iCIMS and Job Bank remain supported by the existing authoring scanner; hosted collection marks them unsupported instead of fabricating zero jobs.",
+    "New imported jobs are source leads; qualification, salary, employment, availability and application history need their separate checks.",
+    "Source scan uses explicit page/request caps and reports partial coverage."
+  ],
+  "upstream": {
+    "jobs": "New upstream changes reported; no automatic adoption",
+    "workbench": "Metadata check incomplete; pinned adoption retained"
+  },
+  "applicationHistory": "No application record, document, candidate fact or employer message changed.",
+  "effortNote": "Complete session start was not separately measured; no speed or total-effort claim."
+}

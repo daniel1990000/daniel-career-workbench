@@ -1,8 +1,11 @@
 import handler from 'vinext/server/fetch-handler';
 import manifest from '../generated/assets.json';
 import {sync,assetAPI,json} from './service.mjs';
+import {discoveryAPI,discoveryMCP} from './discovery.mjs';
 export default {async fetch(request:Request,env:any,ctx:any){
- const url=new URL(request.url);if(url.pathname==='/api/career/sync')return sync(request,env);
+ const url=new URL(request.url);if(url.pathname==='/mcp')return discoveryMCP(request,env);
+ if(url.pathname==='/api/career/discovery')return discoveryAPI(request,env);
+ if(url.pathname==='/api/career/sync')return sync(request,env);
  if(url.pathname.startsWith('/api/career/assets/'))return assetAPI(request,env,manifest);
  if(url.pathname==='/api/career/health'){try{await env.DB.prepare('SELECT revision FROM career_heads LIMIT 1').first();return json({runtime:true,storage:!!env.DB&&!!env.BUCKET,schemaReady:true,mode:manifest.mode,files:manifest.stats.files,objects:manifest.stats.uniqueObjects});}catch{return json({runtime:true,schemaReady:false},503);}}
  let pathname;try{pathname=decodeURIComponent(url.pathname);}catch{return new Response('Invalid path',{status:400});}

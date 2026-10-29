@@ -24,6 +24,7 @@ October 13 instruction file stays unchanged for original evidence hashes.
 - `/workbench.html` shows tasks and next actions.
 - `/prepare.html` covers evidence, document versions, answers and review.
 - `/career-ops.html` shows dated discovery/availability observations.
+- `/discovery.html` shows job-alert/employer-feed imports, source health and dismissals. See [hosted discovery](authoring/career-ops/README-discovery.md) for the daily task and access requirements.
 
 The private Worker saves application records, profile settings and preparation
 to D1; retained documents use R2 at their original URLs. Your first visit backs up
