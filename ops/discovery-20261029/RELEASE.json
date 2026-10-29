@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-10-29T04:46:13.433224+00:00",
+  "projectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "version": 64,
+  "versionId": "appgprj_6aa4df2a84fc819195baef27de76738c~appgver_5a990a6c1eb081918322b3ced280285b",
+  "deploymentId": "appgdep_6ae2cf897fc08191aab4bf795eca96a7",
+  "sourceCommit": "01915462fef20c13619ed0d4ea7c4ef0fb8943e5",
+  "url": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "ownerOnly": true,
+  "mcpEnabled": true,
+  "pluginId": "plugin_asdk_app_sites_a55805195280819189ec39a9994e7f14",
+  "sourceMirrors": [
+    "origin/main",
+    "sites/main"
+  ],
+  "releaseCheck": "ops/discovery-20261029/RELEASE-CHECK.json",
+  "hostedReadback": "ops/discovery-20261029/HOSTED-READBACK.json",
+  "previousVersion": 63,
+  "previousSourceCommit": "2059400bfb1c63773aa9cfd8bf66941034fca0ab",
+  "originalServerRecords": 7,
+  "originalServerRecordsUnchanged": true,
+  "dailySchedule": {
+    "enabled": true,
+    "id": "Automation_21f832554dfc8191a412931743c61c50",
+    "time": "09:00",
+    "timezone": "America/Toronto",
+    "receipt": "ops/discovery-20261029/DAILY-SCHEDULE.json"
+  },
+  "linkedIn": "Sign-in handoff offered; no recorded sign-in.",
+  "independentReadiness": {
+    "state": "passed",
+    "runId": "45b84a81-44d4-8324-8912-dba424d59a1a",
+    "emailReceipt": "readiness-20261029-1a183b8b653568a8",
+    "emailJobs": 18,
+    "newEmployerLeads": 1,
+    "matchedExisting": 1,
+    "initialPendingLeads": 19,
+    "sourceCoverage": "Two of82sources verified in readiness; full bounded scan belongs to the daily task."
+  }
+}

@@ -1,8 +1,9 @@
 /** Discovery evidence is separate from application history. Shared by imports and collectors. */
 import {normalizeUrl,aggregatorPostingId} from '../../authoring/career-ops/vendor/url-key.mjs';
 import {htmlToText} from '../../authoring/career-ops/vendor/providers/_html-to-text.mjs';
+import {gunzipSync} from 'node:zlib';
 
-export const text = value => htmlToText(String(value || '')).trim();
+export const text = value => htmlToText(String(value || '').replace(/&(?:emsp|ensp|thinsp|zwnj|zwj);/gi,' ')).replace(/[\u200B-\u200D\uFEFF]/g,'').trim();
 export function https(value) {
   try { const u = new URL(value); return u.protocol === 'https:' && !u.username && !u.password ? u.href : ''; } catch { return ''; }
 }
@@ -18,6 +19,10 @@ export function unwrap(value) {
   for (let i=0;i<4;i++) {
     if (!https(current)) return '';
     const u=new URL(current);
+    if(u.hostname==='cts.indeed.com'){
+      const encoded=u.pathname.match(/^\/v3\/([A-Za-z0-9_-]{1,20000})(?:\/[A-Za-z0-9_-]{1,200})?$/)?.[1];
+      if(encoded)try{const payload=JSON.parse(gunzipSync(Buffer.from(encoded,'base64url'),{maxOutputLength:100000}).toString('utf8'));if(https(payload.u)){current=payload.u;continue;}}catch{/* Opaque or malformed tracking data stays unresolved. */}
+    }
     // Only documented link-container parameters; never execute a redirect or fetch mail links.
     const nested=['url','dest','destination','redirect','redirectUrl'].map(k=>u.searchParams.get(k)).find(v=>https(v));
     if (!nested) break; current=nested;
@@ -40,7 +45,7 @@ export function postingLink(value) {
   if (!https(value)) return false;
   const u=new URL(value),h=u.hostname;
   if (/(^|\.)linkedin\.com$/.test(h)) return /\/jobs\/view\/[^/]*\d+/.test(u.pathname);
-  if (/(^|\.)indeed\.(com|ca)$/.test(h)) return !!u.searchParams.get('jk') || /^\/pagead\/clk\//.test(u.pathname)&&!!u.searchParams.get('ad');
+  if (/(^|\.)indeed\.(com|ca)$/.test(h)) return !!u.searchParams.get('jk') || /^\/pagead\/clk(?:\/|$)/.test(u.pathname)&&!!u.searchParams.get('ad');
   if (/jobbank\.gc\.ca$/.test(h)) return /\/jobposting\/\d+/.test(u.pathname);
   return /\/(jobs?|careers?|positions?|postings?|opportunities)\/.+/i.test(u.pathname)||/job_id|jobId|gh_jid|requisition/i.test(u.search);
 }
@@ -51,13 +56,15 @@ export function parseAlert(mail) {
   const html=mail.body,anchors=[...html.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
   const candidates=anchors.map(m=>({url:unwrap(m[1]),title:text(m[2]),index:m.index,end:m.index+m[0].length}));
   for (const m of html.matchAll(/https:\/\/[^\s<>"']+/g)) candidates.push({url:unwrap(m[0]),title:'',index:m.index,end:m.index+m[0].length});
+  const generic=t=>!t||/^(view|apply|see|save|learn|find|read|job details|more)/i.test(t);
+  candidates.sort((a,b)=>Number(generic(a.title))-Number(generic(b.title)));
   const seen=new Set(),jobs=[];
   for (const a of candidates) {
     const key=identity(a.url);
     if (!postingLink(a.url)||!key||seen.has(key)) continue;
     const context=text(html.slice(Math.max(0,a.index-160),a.end+700));
     let title=a.title;
-    if (!title || /^(view|apply|see|save|learn|find|read|job details|more)/i.test(title)) {
+    if (generic(title)) {
       title=subject.replace(/\s+(?:at|@)\s+.+$/i,'').replace(/\s+and \d+ more.*$/i,'');
       if (!title || /jobs? (?:for|you|alert)|new jobs|recommended jobs/i.test(title)) title='Job from '+provider+' alert';
     }
@@ -66,7 +73,8 @@ export function parseAlert(mail) {
     const suffix=text(html.slice(a.end,a.end+1800)),place=/(?:Greater Toronto Area|Toronto|Markham|Mississauga|North York|Scarborough|Etobicoke|Vaughan|Richmond Hill|Thornhill|Ajax|Pickering|Oakville|Guelph)(?:,?\s*(?:ON|Ontario|Canada))?|(?:Canada|Ontario)[ -]*Remote|Remote[ -]*(?:Canada|Ontario)/i;
     const location=(suffix.match(place)||context.match(place)||[])[0]||'Location needs checking';
     const org=location==='Location needs checking'?'':suffix.slice(0,suffix.indexOf(location)).trim().replace(/[·|]+$/,'').trim();
-    jobs.push({url:a.url,title,employer:org&&org.length<160&&!/apply|view|https:|\$/.test(org)?org:'Employer needs checking',location,description:context,source:provider+' email alert',sourceId:'gmail:'+mail.id,receivedAt:mail.receivedAt,evidence:'alert_excerpt'});
+    const subjectEmployer=!/\band \d+ more\b/i.test(subject)?subject.match(/\s+(?:@|at)\s+(.+)$/i)?.[1]:null;
+    jobs.push({url:a.url,title,employer:subjectEmployer||org&&org.length<160&&!/apply|view|https:|\$/.test(org)?subjectEmployer||org:'Employer needs checking',location,description:context,source:provider+' email alert',sourceId:'gmail:'+mail.id,receivedAt:mail.receivedAt,evidence:'alert_excerpt'});
   }
   return {provider,skipped:jobs.length?null:'No individual posting links found',jobs};
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/discovery.html",
+    "status": 200,
+    "sha256": "2e0e19ed5e9880ce41bea816a197a33c8e8735aa0f418b0851271b299ff3e934",
+    "matchesSource": true
+  },
+  {
+    "path": "/discovery-client.js",
+    "status": 200,
+    "sha256": "0aacea8de524ebd61204abecf14b71cc6319f2511a59d87056ff1e8c279efb28",
+    "matchesSource": true
+  },
+  {
+    "path": "/discovery-instructions.json",
+    "status": 200,
+    "sha256": "7365462845988cdc3f8c8cde2d7586596517e151310eb132db50c012d8898258",
+    "matchesSource": true
+  },
+  {
+    "path": "/api/career/discovery",
+    "status": 401,
+    "sha256": "8cd08d5431bbf7457a4a691bb9b97e842ece3f301db1cdf8f5bdf6bfc0763e4a",
+    "identityRequired": true
+  }
+]

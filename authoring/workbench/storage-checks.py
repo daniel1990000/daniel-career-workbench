@@ -1,5 +1,5 @@
 """Exercise the built Worker with fresh local D1/R2 and isolated browser devices."""
-import concurrent.futures,hashlib,json,os,socket,subprocess,tempfile,time,unittest,uuid,urllib.request,urllib.error
+import base64,concurrent.futures,gzip,hashlib,json,os,socket,subprocess,tempfile,time,unittest,uuid,urllib.request,urllib.error
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[2];RT=ROOT/'runtime';RESULT=[]
@@ -44,6 +44,13 @@ class Storage(unittest.TestCase):
   with concurrent.futures.ThreadPoolExecutor(2) as pool:codes=list(pool.map(lambda op:self.call(method='POST',value=op)[0],choices))
   self.assertEqual(sorted(codes),[200,409]);history=json.loads(self.call('/api/career/sync?history=1')[1])['history'];self.assertEqual(len(history),2)
   RESULT.append({'test':'atomic/idempotent updates, concurrency, isolation, rejection and history','passed':True})
+ def test_compressed_alert_in_built_worker(self):
+  target='https://ca.indeed.com/pagead/clk?ad=synthetic-worker-fixture';encoded=base64.urlsafe_b64encode(gzip.compress(json.dumps({'u':target,'m':'synthetic fixture'}).encode(),mtime=0)).decode().rstrip('=');wrapped='https://cts.indeed.com/v3/'+encoded+'/synthetic-signature'
+  mail={'id':'fixture-worker-compressed','from':'Indeed <donotreply@match.indeed.com>','subject':'Research Assistant @ Synthetic Employer','receivedAt':'2026-10-28T12:00:00Z','body':f'<a href="{wrapped}">&emsp; View job</a><a href="{wrapped}">Research Assistant</a><p>Synthetic Employer</p><p>Toronto, ON</p>'}
+  headers={'oai-authenticated-user-email':'danielspurr68@gmail.com'};op={'tool':'career_import_alerts','arguments':{'runId':'fixture-worker-compressed','emails':[mail]}}
+  status,data,_=self.call('/api/career/discovery',user='fixture-compressed-worker',method='POST',value=op,headers=headers);self.assertEqual(status,200);self.assertEqual(json.loads(data)['newJobs'],1)
+  actual=json.loads(self.call('/api/career/discovery',user='fixture-compressed-worker',headers=headers)[1]);self.assertEqual(actual['jobs'][0]['title'],'Research Assistant');self.assertEqual(actual['jobs'][0]['url'],target)
+  RESULT.append({'test':'compressed tracking-link decoding in the actual built Worker','passed':True})
  def test_discovery_import_main_queue_and_dismissal(self):
   user='fixture-discovery-browser';owner={'oai-authenticated-user-email':'danielspurr68@gmail.com'}
   job={'url':'https://jobs.lever.co/discovery-browser-fixture/req-1','title':'Discovery fixture policy analyst','employer':'Discovery Fixture Employer','location':'Toronto, ON','description':'Fixture advert for private browser integration checks.','source':'Isolated fixture advert','sourceId':'fixture-browser:1','capturedAt':'2026-10-28T12:00:00Z','evidence':'advert_body'}

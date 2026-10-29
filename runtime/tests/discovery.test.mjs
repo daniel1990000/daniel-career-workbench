@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
+import {gzipSync} from 'node:zlib';
 import {parseAlert,identity,unwrap,normalizeJob,boardFromURL} from '../build/discovery-core.mjs';
 import {collectSource} from '../build/discovery-collectors.mjs';
 import {discoveryAPI,discoveryMCP} from '../build/discovery.mjs';
@@ -28,6 +29,12 @@ test('identity preserves distinct requisitions and resolves known tracking wrapp
  assert.notEqual(identity('https://jobs.smartrecruiters.com/Example/123-title'),identity('https://jobs.smartrecruiters.com/Example/124-title'));
  assert.equal(unwrap('javascript:alert(1)'),'');assert.throws(()=>normalizeJob({...job,employerUrl:'http://internal.test'}));
  assert.equal(boardFromURL('https://jobs.lever.co/fixture-employer/req-1','Example').id,'lever:fixture-employer');assert.equal(boardFromURL('https://jobs.lever.co.evil.test/example/1'),null);
+});
+test('compressed Indeed single-job links are decoded offline and title links take precedence over buttons',()=>{
+ const target='https://ca.indeed.com/pagead/clk?ad=fixture-ad&from=email',wrapped='https://cts.indeed.com/v3/'+gzipSync(JSON.stringify({u:target,m:'synthetic fixture'})).toString('base64url')+'/synthetic-signature';
+ const mail={id:'fixture-compressed',from:'Indeed <donotreply@match.indeed.com>',subject:'Author Assistant @ Example Medical',receivedAt:'2026-10-28T12:00:00Z',body:`<a href="${wrapped}">&emsp;&#8203; View job &emsp;</a><p>Other navigation</p><a href="${wrapped}">Author Assistant</a><p>Example Medical</p><p>Toronto, ON</p>`};
+ const parsed=parseAlert(mail);assert.equal(parsed.jobs.length,1);assert.equal(parsed.jobs[0].title,'Author Assistant');assert.equal(parsed.jobs[0].employer,'Example Medical');assert.equal(parsed.jobs[0].location,'Toronto, ON');assert.equal(parsed.jobs[0].url,target);
+ assert.equal(unwrap('https://cts.indeed.com/v3/not-valid-gzip'),'https://cts.indeed.com/v3/not-valid-gzip');
 });
 test('owner authentication is required independently of Site visibility',async()=>{
  const db=database();assert.equal((await invoke(db,'career_discovery_context',{}, {'oai-authenticated-user-id':''})).status,401);assert.equal((await invoke(db,'career_discovery_context',{}, {'oai-authenticated-user-email':'other@example.com'})).status,403);

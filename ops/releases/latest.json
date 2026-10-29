@@ -1,27 +1,35 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-25T07:24:00.251119+00:00",
-  "state": "published_owner_private_github_branch_mirrored",
+  "publishedAt": "2026-10-29T04:46:13.433224+00:00",
+  "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 61,
-  "deployedSourceCommit": "b3fc5ab4f69ad9409199c51e66d0cf693076b8e9",
+  "publishedVersion": 64,
+  "deployedSourceCommit": "01915462fef20c13619ed0d4ea7c4ef0fb8943e5",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/codex/career-audit-fixes-oct25",
     "sites/main"
   ],
-  "releaseReceipt": "ops/audit-fixes-20261025/RELEASE.json",
+  "releaseReceipt": "ops/discovery-20261029/RELEASE.json",
   "validation": {
-    "receipt": "ops/audit-fixes-20261025/RELEASE-CHECK.json",
+    "receipt": "ops/discovery-20261029/RELEASE-CHECK.json",
     "status": "passed",
-    "checks": 10,
-    "newResumePagesReviewed": 1,
-    "syncedOwnerRecordsUnchanged": 7
+    "hostedReadback": "ops/discovery-20261029/HOSTED-READBACK.json",
+    "syncedOwnerRecordsUnchanged": 7,
+    "discoveryTests": 8,
+    "storageJourneys": 7
   },
   "previousRelease": {
-    "publishedVersion": 60,
-    "deployedSourceCommit": "40d16ae5685cd9b3bc2e0d138631d9f8f2580776"
+    "publishedVersion": 63,
+    "sourceCommit": "2059400bfb1c63773aa9cfd8bf66941034fca0ab"
   },
-  "candidateProfileVersion": "2026-10-19.1"
+  "candidateProfileVersion": "2026-10-19.1",
+  "discoverySchedule": {
+    "id": "Automation_21f832554dfc8191a412931743c61c50",
+    "enabled": true,
+    "time": "09:00",
+    "timezone": "America/Toronto"
+  },
+  "personalRecordMigration": "Seven existing owner application records unchanged; new discovery tables are separate."
 }

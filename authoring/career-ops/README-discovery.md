@@ -25,6 +25,9 @@ Only job evidence, message IDs and timestamps are retained, not complete message
 recipient headers, credentials or attachments. Marketing and application receipts
 are excluded. Opaque Indeed advertising links remain exact private source links;
 they are not guessed into job IDs. Title similarity cannot merge requisitions.
+Indeed's gzip/base64url tracking wrappers are decoded locally with bounded
+output, without visiting tracking or feedback endpoints. Import run IDs include
+the context's importerVersion so parser upgrades retain earlier receipts.
 Full employer verification and requirements review remain outstanding for alerts.
 
 The MCP endpoint supports MCP 2026-07-28 and legacy initialization. Tool calls
