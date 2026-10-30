@@ -52,6 +52,9 @@ for p in content['roles']:
   notes=list(p['private_notes']);r={'id':p['id'],'reviewUnit':p['reviewUnit'],'uid':match['uid']if match else p['uid'],'documentDraftUID':p['uid'],'existingTracked':bool(match),'employer':p['employer'],'title':p['title'],'requisition':p['requisition'],'url':q['sourceURL'],'applicationUrl':q.get('actualApplicationURL')or q['sourceURL'],'decision':decision,'reason':q['reason'],'biggestGap':' '.join(notes),'score':score,'components':{'evidence':score-35,'career':23,'practical':12},'source':str(source.relative_to(ROOT)),'history':'Existing tracking identity retained; current personal history remains authoritative.'if match else'No exact retained vacancy URL match; current owner application history remains authoritative.','privateNotes':notes,'location':q.get('location')or'GTA / Ontario-eligible Canada remote; confirm exact office','pay':'See exact source and decision notes; annual base must exceed C$50,000.','sourceDepth':q.get('sourceDepth','Source review')}
   if not q.get('alternativeFor') and p['reviewUnit']!='M412-1':by[p['reviewUnit']].update(decision=decision,reason=q['reason'],reviewDepth='Complete advert read'if full_depth(q.get('sourceDepth',''))else q.get('sourceDepth','Source review'),sourceReference=r['source'])
   elif q.get('alternativeFor'):r.update(separateAlternative=True,alternativeFor=q['alternativeFor'])
+ correction=read(C/'availability-corrections.json').get(p['reviewUnit'])
+ if correction:
+  r.update(correction);r['privateNotes']=[correction['reason']]+r['privateNotes'];r['biggestGap']=correction['reason'];by[p['reviewUnit']].update(decision=r['decision'],reason=r['reason'])
  r['applicationUrl']=routes.get(r['id'],{}).get('url')or r['applicationUrl']
  row=by[p['reviewUnit']]
  if not r.get('separateAlternative'):row.update(prepared=True,packetId=p['id'],applicationUrl=r['applicationUrl'],url=r['url'])
@@ -72,6 +75,11 @@ for p in content['roles']:
    elif observed.get('error'):r['applicationStatus']='Prepared; application not submitted. Browser route failed: '+observed['error'].split('\n')[0]
    elif 'linkedin.com'in observed.get('finalURL',''):r['applicationStatus']='Prepared; application not submitted. Public LinkedIn listing checked; application access requires the employer route or signed-in job-seeker flow.'
    else:r['applicationStatus']='Prepared; public route checked. Final application access/questions remain unresolved; no submission claimed.'
+ recovered=next((t for t in read(C/'route-review-merged.json')if t['reviewUnit']==p['reviewUnit']),None)
+ if recovered:
+  r['applicationRouteReview']=recovered
+  if not portal and not sent and not current and not correction:r['applicationStatus']='Prepared; not submitted. '+str(recovered['finding'])+' Application access: '+str(recovered['fieldsAndGates'])
+ if correction:r['applicationStatus']='Reference files only; no new application. '+correction['reason']
  if not r.get('separateAlternative'):row['nextAction']=r['applicationStatus']
  selected.append(r)
 for x in rows:

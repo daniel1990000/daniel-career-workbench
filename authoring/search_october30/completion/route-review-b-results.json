@@ -1,0 +1,2625 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-30",
+  "scope": "B plan 69 non-overlapping application route reviews; read-only; no applicant data entered",
+  "count": 69,
+  "summary": {
+    "employer direct form": 1,
+    "employer Workday": 5,
+    "Jobs.ca intermediary form only": 3,
+    "employer Workday via Weber Shandwick official site": 1,
+    "multiple intermediaries, employer route unresolved": 1,
+    "NewGrad Jobs intermediary": 1,
+    "LinkedIn offsite gate only": 8,
+    "employer UKG via PublicJobs link": 1,
+    "employer SuccessFactors": 6,
+    "Built In intermediary login": 1,
+    "employer SuccessFactors via third-party link": 1,
+    "employer Rippling ATS": 1,
+    "conflicting mirror identity; official iCIMS candidate route inaccessible": 1,
+    "closed or unavailable original LinkedIn posting; distinct title": 1,
+    "employer UKG indexed": 1,
+    "employer Workday via targeted search": 1,
+    "EmploymentHero demo intermediary, employer route unresolved": 1,
+    "employer Phenom closed posting": 1,
+    "employer Workday via Home Depot career page": 1,
+    "employer Workday via Trimble official careers": 1,
+    "employer Level Agency Workable": 1,
+    "Indeed company-site redirect hidden": 6,
+    "Indeed Apply intermediary": 3,
+    "employer Greenhouse direct form": 1,
+    "employer Kula direct form": 1,
+    "proxy-blocked JobsCA mirror, employer board lacks exact role": 1,
+    "employer UKG via Applyify listing": 1,
+    "employer Workday via Home Depot official page": 1,
+    "source attachment, not application route": 1,
+    "employer Publicis portal": 1,
+    "employer Recruitee direct form": 1,
+    "JobLeads intermediary": 1,
+    "employer Snaplii EasyApply": 1,
+    "employer Workday indexed": 1,
+    "employer Workday via Critical Mass official site": 1,
+    "employer Ross Video TTC portal": 1,
+    "employer Oracle Candidate Experience": 1,
+    "employer iCIMS": 1,
+    "proxy-blocked JobsCA mirror": 1,
+    "recruiter White Bay apply": 1,
+    "employer Cronos Jobvite direct form": 1,
+    "employer PepsiCo portal": 1,
+    "expired aggregator listing": 1,
+    "Workopolis Quick Apply": 1
+  },
+  "results": [
+    {
+      "id": "O30C-M287-1",
+      "reviewUnit": "M287-1",
+      "expectedEmployer": "PKF ANTARES",
+      "expectedTitle": "Digital Marketing Associate",
+      "expectedRequisition": "M287-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/7fec0f093b30bf40.json",
+      "retainedSourceSHA256": "b1a74fde522c08252e8a1a3c01eca931c2dbca30cad8f28bca453e523e85a66d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M287-1.json",
+        "/workspace/career-batch-20261030/completion/sources/7fec0f093b30bf40.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/digital-marketing-associate-at-pkf-antares-4483283272",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/digital-marketing-associate-at-pkf-antares-4483283272",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/digital-marketing-associate-at-pkf-antares-4483283272",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/digital-marketing-associate-at-pkf-antares-4483283272",
+          "title": "Digital Marketing Associate at PKF ANTARES — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Digital Marketing Associate at PKF Antares on official careers page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://galaxy.pkfantares.com/jobs/apply/digital-marketing-associate-141",
+      "actualAccessibility": "HTTP 200 official PKF job and application form",
+      "routeType": "employer direct form",
+      "applicationGate": "No mandatory sign-in seen before form; required name, email, phone and either resume file or LinkedIn profile. Short introduction field exposed.",
+      "exposedFields": [
+        "name*",
+        "email*",
+        "phone*",
+        "LinkedIn profile or resume file*",
+        "short introduction"
+      ],
+      "finding": "Official PKF jobs page links exact title to /jobs/digital-marketing-associate-141 and direct form; supersedes LinkedIn-only route.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://galaxy.pkfantares.com/jobs",
+        "https://galaxy.pkfantares.com/jobs/digital-marketing-associate-141"
+      ]
+    },
+    {
+      "id": "O30C-M289-1",
+      "reviewUnit": "M289-1",
+      "expectedEmployer": "CI Financial",
+      "expectedTitle": "Digital Marketing Coordinator",
+      "expectedRequisition": "M289-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/a1809773ce81f162.json",
+      "retainedSourceSHA256": "7c330156631306677774b8d7e737d32c9105481a1c88cc8c1dbec995f8c84869",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M289-1.json",
+        "/workspace/career-batch-20261030/completion/sources/a1809773ce81f162.json"
+      ],
+      "originalListedURL": "https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Digital-Marketing-Coordinator_JR6071",
+      "priorApplicationURL": "https://jobs-search.org/digital-marketing_toronto-c117072/2026-10-ci-financial_i4258705292",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Digital-Marketing-Coordinator_JR6071",
+          "status": 200,
+          "finalURL": "https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Digital-Marketing-Coordinator_JR6071",
+          "title": "",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://jobs-search.org/digital-marketing_toronto-c117072/2026-10-ci-financial_i4258705292",
+          "status": 403,
+          "finalURL": "https://jobs-search.org/digital-marketing_toronto-c117072/2026-10-ci-financial_i4258705292",
+          "title": "Attention Required! | Cloudflare",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "CXS exact Digital Marketing Coordinator",
+      "requisitionIdentityStatus": "JR6071 exact in CXS jobPostingInfo",
+      "actualObservedApplicationURL": "https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Digital-Marketing-Coordinator_JR6071",
+      "actualAccessibility": "HTTP 200 employer Workday CXS JSON, canApply=true; prior jobs-search.org proxy HTTP403",
+      "routeType": "employer Workday",
+      "applicationGate": "Workday employer job route recovered; personal sign-in/create-account and form step not yet exposed in GET.",
+      "exposedFields": [],
+      "finding": "Live employer CXS endpoint establishes exact role and canApply true; prior aggregator route is unnecessary.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M307-1",
+      "reviewUnit": "M307-1",
+      "expectedEmployer": "Mars",
+      "expectedTitle": "Digital Merchandiser & Media Analyst",
+      "expectedRequisition": "M307-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/ac9759cce41025c4.json",
+      "retainedSourceSHA256": "7297813f379ec1dcd5aebc10e47636caeb8a0a7d859d376436a432dd1f3216f4",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M307-1.json",
+        "/workspace/career-batch-20261030/completion/sources/ac9759cce41025c4.json"
+      ],
+      "originalListedURL": "https://www.jobs.ca/mars/jobs/digital-merchandiser-media-analyst-toronto-on-96732361ac0d",
+      "priorApplicationURL": "https://www.jobs.ca/mars/jobs/digital-merchandiser-media-analyst-toronto-on-96732361ac0d",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/mars/jobs/digital-merchandiser-media-analyst-toronto-on-96732361ac0d",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/mars/jobs/digital-merchandiser-media-analyst-toronto-on-96732361ac0d",
+          "title": "Digital Merchandiser & Media Analyst – Hybrid · Toronto, ON | Mars",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Jobs.ca intermediary form only",
+      "applicationGate": "No employer form/account gate observable; do not POST an empty Jobs.ca application.",
+      "exposedFields": [],
+      "finding": "Mars Digital Merchandiser & Media Analyst Jobs.ca exact page HTTP200; its local /jobs/digital-merchandiser-media-analyst-2419797471/apply endpoint rejects GET with 405 and would require POST. Targeted employer-career search found no exact Mars ATS URL; Indeed and Simplify mirrors are distinct intermediaries.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "site:careers.mars.com \"Digital Merchandiser\" \"Media Analyst\" Toronto",
+        "\"Digital Merchandiser & Media Analyst\" Mars careers apply"
+      ]
+    },
+    {
+      "id": "O30C-M311-1",
+      "reviewUnit": "M311-1",
+      "expectedEmployer": "Weber Shandwick",
+      "expectedTitle": "Associate, Integrated Media",
+      "expectedRequisition": "M311-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/targeted-second-pass.json",
+      "retainedSourceSHA256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M311-1.json",
+        "/workspace/career-batch-20261030/completion/targeted-second-pass.json"
+      ],
+      "originalListedURL": "https://webershandwick.com/job-offer/associate-integrated-media",
+      "priorApplicationURL": "https://webershandwick.com/job-offer/associate-integrated-media",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://webershandwick.com/job-offer/associate-integrated-media",
+          "status": 200,
+          "finalURL": "https://webershandwick.com/job-offer/associate-integrated-media",
+          "title": "Associate, Integrated Media - Weber Shandwick",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "R15431 in official Apply Now href",
+      "actualObservedApplicationURL": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Toronto-Ontario-Canada/Associate--Integrated-Media_R15431/apply",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "employer Workday via Weber Shandwick official site",
+      "applicationGate": "Official Apply Now opens Interpublic Workday; account/form step not confirmed by GET.",
+      "exposedFields": [],
+      "finding": "Weber Shandwick exact role official page links directly to Interpublic Workday R15431.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M326-1",
+      "reviewUnit": "M326-1",
+      "expectedEmployer": "dentsu",
+      "expectedTitle": "Analyst, Media Effectiveness",
+      "expectedRequisition": "M326-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/1cbb8c3658d3496f.json",
+      "retainedSourceSHA256": "31e37e9c04186f42eda6ee9e7519bf7447f2e23eeb7674702abccda2029867ef",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M326-1.json",
+        "/workspace/career-batch-20261030/completion/sources/1cbb8c3658d3496f.json"
+      ],
+      "originalListedURL": "https://hirocareers.com/jobs/2fd453fe-982c-4718-9e44-c0fb0325228e",
+      "priorApplicationURL": "https://maplestack.ca/jobs/dentsu-com/analyst-media-effectiveness",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://hirocareers.com/jobs/2fd453fe-982c-4718-9e44-c0fb0325228e",
+          "status": 200,
+          "finalURL": "https://hirocareers.com/jobs/2fd453fe-982c-4718-9e44-c0fb0325228e",
+          "title": "Analyst, Media Effectiveness at Dentsu Americas",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://maplestack.ca/jobs/dentsu-com/analyst-media-effectiveness",
+          "status": 200,
+          "finalURL": "https://maplestack.ca/jobs/dentsu-com/analyst-media-effectiveness",
+          "title": "Analyst, Media Effectiveness at dentsu Media, Remote | MapleStack",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "multiple intermediaries, employer route unresolved",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "dentsu Analyst, Media Effectiveness exact title appears on HiroCareers and Built In; targeted Workday search yielded Senior Analyst R1122132, a different role. No exact Analyst employer requisition can be safely bound.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "site:dentsuaegis.wd3.myworkdayjobs.com \"Analyst, Media Effectiveness\"",
+        "\"Analyst, Media Effectiveness\" dentsu R11"
+      ]
+    },
+    {
+      "id": "O30C-M328-1",
+      "reviewUnit": "M328-1",
+      "expectedEmployer": "Omnicom Media",
+      "expectedTitle": "Research Analyst",
+      "expectedRequisition": "M328-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/b882e07897bae6b3.json",
+      "retainedSourceSHA256": "fe47aedc7ac29afeb978dd324ec8f7075878cd00844660df414b80e1738f7303",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M328-1.json",
+        "/workspace/career-batch-20261030/completion/sources/b882e07897bae6b3.json"
+      ],
+      "originalListedURL": "https://www.newgrad-jobs.com/list-data-analyst/research_analyst_at_omnicom_16045418",
+      "priorApplicationURL": "https://www.newgrad-jobs.com/list-data-analyst/research_analyst_at_omnicom_16045418",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.newgrad-jobs.com/list-data-analyst/research_analyst_at_omnicom_16045418",
+          "status": 200,
+          "finalURL": "https://www.newgrad-jobs.com/list-data-analyst/research_analyst_at_omnicom_16045418",
+          "title": "Research Analyst at Omnicom | Toronto, ON",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "NewGrad Jobs intermediary",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Omnicom Media Research Analyst NewGrad listing HTTP200 but Apply Now points to Jobright intermediary. Fresh LinkedIn Research Analyst/Consumer Insights listing exists, while Jobs.ca Research Analyst (Media) mirror says expired; no exact employer ATS or req recovered.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Research Analyst, Consumer Insights\" Omnicom Media careers apply",
+        "site:omnicommediagroup.com \"Research Analyst\""
+      ]
+    },
+    {
+      "id": "O30C-M341-1",
+      "reviewUnit": "M341-1",
+      "expectedEmployer": "RemoExperts",
+      "expectedTitle": "Remote Marketing Generalist (Canada)",
+      "expectedRequisition": "M341-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/targeted-second-pass.json",
+      "retainedSourceSHA256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M341-1.json",
+        "/workspace/career-batch-20261030/completion/targeted-second-pass.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/remote-marketing-generalist-canada-at-remoexperts-4434255635",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/remote-marketing-generalist-canada-at-remoexperts-4434255635",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/remote-marketing-generalist-canada-at-remoexperts-4434255635",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/remote-marketing-generalist-canada-at-remoexperts-4434255635",
+          "title": "Remote Marketing Generalist (Canada) at RemoExperts — Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "RemoExperts Canada-specific Remote Marketing Generalist LinkedIn page HTTP200, but public Apply opens contextual LinkedIn sign-in and exposes no employer destination. Other country variants are distinct posts.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Remote Marketing Generalist\" \"RemoExperts\" apply"
+      ]
+    },
+    {
+      "id": "O30C-M348-1",
+      "reviewUnit": "M348-1",
+      "expectedEmployer": "TSSA",
+      "expectedTitle": "Communications Advisor, Digital Communication and Website Management",
+      "expectedRequisition": "M348-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/193ce82132ad5e1a.json",
+      "retainedSourceSHA256": "69d5b00b3207ff5c6dbfc293dedf1a5a6dcc0f57ed78214e32e81999d0f1eade",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M348-1.json",
+        "/workspace/career-batch-20261030/completion/sources/193ce82132ad5e1a.json"
+      ],
+      "originalListedURL": "https://publicjobs.ca/jobs/technical-standards-and-safety-authority-tssa/communications-advisor-digital-communication-and-website-management/",
+      "priorApplicationURL": "https://publicjobs.ca/jobs/technical-standards-and-safety-authority-tssa/communications-advisor-digital-communication-and-website-management/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://publicjobs.ca/jobs/technical-standards-and-safety-authority-tssa/communications-advisor-digital-communication-and-website-management/",
+          "status": 200,
+          "finalURL": "https://publicjobs.ca/jobs/technical-standards-and-safety-authority-tssa/communications-advisor-digital-communication-and-website-management/",
+          "title": "Communications Advisor, Digital Communication and…, TSSA",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "UKG opportunityId 4ee57d86-e71b-4623-8df4-e8870f32a495 in exact listing Apply href",
+      "actualObservedApplicationURL": "https://recruiting.ultipro.ca/TEC5002TECS/JobBoard/d42f4eb0-deb2-4bb0-874b-b574273d04ce/OpportunityDetail?opportunityId=4ee57d86-e71b-4623-8df4-e8870f32a495",
+      "actualAccessibility": "PublicJobs exact listing HTTP200; employer UKG destination could not be read because proxy returned 503",
+      "routeType": "employer UKG via PublicJobs link",
+      "applicationGate": "Employer UKG form/login not exposed; PublicJobs navigation sign-in does not establish employer sign-in.",
+      "exposedFields": [],
+      "finding": "Exact TSSA listing explicitly links employer UKG OpportunityDetail; accessibility beyond redirect unresolved.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M350-1",
+      "reviewUnit": "M350-1",
+      "expectedEmployer": "Plan International Canada",
+      "expectedTitle": "Specialist, Internal Communications & Events (Term Contract)",
+      "expectedRequisition": "M350-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/9a0aac3ab8f55b17.json",
+      "retainedSourceSHA256": "36d01807e30b5502252c94fe07cd5d0a31e0234643911d3f266c757dfbfee99c",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M350-1.json",
+        "/workspace/career-batch-20261030/completion/sources/9a0aac3ab8f55b17.json"
+      ],
+      "originalListedURL": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+      "priorApplicationURL": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+          "status": 200,
+          "finalURL": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+          "title": "Specialist, Internal Communications & Events (Term Contract) Job Details | planintern",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+      "actualAccessibility": "Official job details HTTP200; visible Apply now /talentcommunity/apply/605940717 redirects to career home in no-session GET",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Manual Apply step not exposed in no-session GET; home redirect does not prove required sign-in or job closure.",
+      "exposedFields": [],
+      "finding": "Official role page remains readable; its Apply now link did not yield an application form in read-only no-session request.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M351-1",
+      "reviewUnit": "M351-1",
+      "expectedEmployer": "TD",
+      "expectedTitle": "Corporate Communications Associate II",
+      "expectedRequisition": "M351-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/f101804427ec0f1f.json",
+      "retainedSourceSHA256": "82930c80e9b875e9d34fc0fc725d3967c3bffe0d53c988970e6a533a402d4842",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M351-1.json",
+        "/workspace/career-batch-20261030/completion/sources/f101804427ec0f1f.json"
+      ],
+      "originalListedURL": "https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+      "priorApplicationURL": "https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+          "status": 403,
+          "finalURL": "https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+          "title": "",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact TD role in indexed employer Workday result; HTTP403 live body",
+      "requisitionIdentityStatus": "R_1515554-1 exact in indexed employer route",
+      "actualObservedApplicationURL": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+      "actualAccessibility": "TD CXS endpoint returned HTTP403; indexed exact Workday UI route found, live form unavailable",
+      "routeType": "employer Workday",
+      "applicationGate": "No form or account requirement observable because endpoint denied access.",
+      "exposedFields": [],
+      "finding": "Employer Workday UI route recovered despite 403 CXS; neither closure nor form access established.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M358-1",
+      "reviewUnit": "M358-1",
+      "expectedEmployer": "Postmedia Network Inc.",
+      "expectedTitle": "Communications Specialist",
+      "expectedRequisition": "M358-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/search-037.json",
+      "retainedSourceSHA256": "4d1247b651e4aa2846d05398d5286c2e3c5eb6475c2c785e2d297e7ecbeab3b8",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M358-1.json",
+        "/workspace/career-batch-20261030/completion/search-037.json"
+      ],
+      "originalListedURL": "https://www.jobs.ca/postmedia-network-inc/jobs/communications-specialist-remote-toronto-ontario-canada-1c1030ec5130",
+      "priorApplicationURL": "https://www.jobs.ca/postmedia-network-inc/jobs/communications-specialist-remote-toronto-ontario-canada-1c1030ec5130",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/postmedia-network-inc/jobs/communications-specialist-remote-toronto-ontario-canada-1c1030ec5130",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/postmedia-network-inc/jobs/communications-specialist-remote-toronto-ontario-canada-1c1030ec5130",
+          "title": "Communications Specialist – $65K–$80K/yr | Postmedia Network Inc.",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Jobs.ca intermediary form only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Postmedia Communications Specialist exact Jobs.ca page HTTP200; local /jobs/communications-specialist-2404992312/apply rejects GET 405. Built In and remote-job mirrors found, no employer-controlled route.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Communications Specialist\" Postmedia careers Toronto",
+        "\"Communications Specialist\" Postmedia apply"
+      ]
+    },
+    {
+      "id": "O30C-M364-1",
+      "reviewUnit": "M364-1",
+      "expectedEmployer": "Postmedia Network Inc.",
+      "expectedTitle": "Contra & Local Partnerships Specialist",
+      "expectedRequisition": "M364-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/search-037.json",
+      "retainedSourceSHA256": "4d1247b651e4aa2846d05398d5286c2e3c5eb6475c2c785e2d297e7ecbeab3b8",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M364-1.json",
+        "/workspace/career-batch-20261030/completion/search-037.json"
+      ],
+      "originalListedURL": "https://builtintoronto.com/job/contra-local-partnerships-specialist/11646078",
+      "priorApplicationURL": "https://builtintoronto.com/job/contra-local-partnerships-specialist/11646078",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://builtintoronto.com/job/contra-local-partnerships-specialist/11646078",
+          "status": 200,
+          "finalURL": "https://builtintoronto.com/job/contra-local-partnerships-specialist/11646078",
+          "title": "Contra & Local Partnerships Specialist - Postmedia Network Inc. | Built In Toronto",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Built In intermediary login",
+      "applicationGate": "Built In login is intermediary requirement; employer sign-in/form unknown.",
+      "exposedFields": [],
+      "finding": "Postmedia Contra & Local Partnerships Specialist Built In page HTTP200 with exact company/title; BuiltIn.jobPostInit has empty applyUrl and its own Log In to apply buttons. Targeted search found Indeed and remote mirrors but no employer URL.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Contra & Local Partnerships Specialist\" Postmedia official careers",
+        "\"Contra & Local Partnerships Specialist\" Postmedia apply"
+      ]
+    },
+    {
+      "id": "O30C-M377-1",
+      "reviewUnit": "M377-1",
+      "expectedEmployer": "Ferrero",
+      "expectedTitle": "CSU Specialist",
+      "expectedRequisition": "M377-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/018afa426910937b.json",
+      "retainedSourceSHA256": "29e6e75666030496769b01f492b99cf53ce4bb6d399864c663284f713d450255",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M377-1.json",
+        "/workspace/career-batch-20261030/completion/sources/018afa426910937b.json"
+      ],
+      "originalListedURL": "https://www.ferrerocareers.com/uk/en/jobs/csu-specialist",
+      "priorApplicationURL": "https://markhamontario.ca/jobs/csu-specialist-2668106?before=WyIyMDI2LTEwLTIyVDE1OjUwOjI4LjcwMFoiLCIyNjY5NDA4IiwwXQ",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.ferrerocareers.com/uk/en/jobs/csu-specialist",
+          "status": 200,
+          "finalURL": "https://www.ferrerocareers.com/uk/en/jobs/csu-specialist",
+          "title": "CSU Specialist | Ferrero Careers",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://markhamontario.ca/jobs/csu-specialist-2668106?before=WyIyMDI2LTEwLTIyVDE1OjUwOjI4LjcwMFoiLCIyNjY5NDA4IiwwXQ",
+          "status": 200,
+          "finalURL": "https://markhamontario.ca/jobs/csu-specialist-2668106?before=WyIyMDI2LTEwLTIyVDE1OjUwOjI4LjcwMFoiLCIyNjY5NDA4IiwwXQ",
+          "title": "CSU Specialist in Toronto, ON | Ferrero | My Markham",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Ferrero employer job identifier 1420397233 in Markham Apply href",
+      "actualObservedApplicationURL": "https://jobs.ferrero.com/job/North-York-CSU-Specialist-ON/1420397233/",
+      "actualAccessibility": "Ferrero careers role HTTP200; Markham listing links exact North York employer job, employer destination proxy 503",
+      "routeType": "employer SuccessFactors via third-party link",
+      "applicationGate": "Ferrero Apply now path exists; form/login not exposed by no-session GET.",
+      "exposedFields": [],
+      "finding": "Exact North York Ferrero role has employer career route; UK Ferrero page alone was ambiguous, so use North York URL.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M383-1",
+      "reviewUnit": "M383-1",
+      "expectedEmployer": "Dialogue",
+      "expectedTitle": "Program Adoption Advisor",
+      "expectedRequisition": "M383-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/4891e01061d1d2f6.json",
+      "retainedSourceSHA256": "8f6cc0711f967e394841e648237332f5066997c9b045e5a5aec1502f264a8e72",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M383-1.json",
+        "/workspace/career-batch-20261030/completion/sources/4891e01061d1d2f6.json"
+      ],
+      "originalListedURL": "https://builtin.com/job/program-adoption-advisor/11819445",
+      "priorApplicationURL": "https://builtin.com/job/program-adoption-advisor/11819445",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://builtin.com/job/program-adoption-advisor/11819445",
+          "status": 200,
+          "finalURL": "https://builtin.com/job/program-adoption-advisor/11819445",
+          "title": "Program Adoption Advisor - Dialogue | Built In",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Dialogue Program Adoption Advisor in indexed ATS result",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://ats.rippling.com/dialogue-en/jobs/25a42429-2ce8-4f78-bcf7-170c9f187c99",
+      "actualAccessibility": "Exact official Rippling route indexed; direct GET returned proxy503",
+      "routeType": "employer Rippling ATS",
+      "applicationGate": "Form/login not exposed due proxy 503.",
+      "exposedFields": [],
+      "finding": "Employer Rippling exact job route recovered from targeted search; Built In login is intermediary only.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M389-1",
+      "reviewUnit": "M389-1",
+      "expectedEmployer": "McCarthy Tétrault",
+      "expectedTitle": "Business Development Specialist",
+      "expectedRequisition": "M389-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/008cd1bf8b2082c6.json",
+      "retainedSourceSHA256": "cd194dd31bb22ebc5367255b43a7933d5133b9511a7455cefbf036a575b715e5",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M389-1.json",
+        "/workspace/career-batch-20261030/completion/sources/008cd1bf8b2082c6.json"
+      ],
+      "originalListedURL": "https://builtin.com/job/business-development-specialist/11568112",
+      "priorApplicationURL": "https://builtin.com/job/business-development-specialist/11568112",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://builtin.com/job/business-development-specialist/11568112",
+          "status": 200,
+          "finalURL": "https://builtin.com/job/business-development-specialist/11568112",
+          "title": "Business Development Specialist - McCarthy Building Companies | Built In",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "Built In header and company field say McCarthy Building Companies (US), but structured job description and advertText are unmistakably McCarthy Tétrault Canadian law-firm role in Toronto",
+      "requisitionIdentityStatus": "No requisition in Built In mirror. Official Toronto iCIMS req2384 shares exact title/location, but body equivalence cannot be proven from now-unavailable official page.",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "Built In mirror HTTP200 with conflicting employer metadata; official iCIMS Toronto req2384 and Vancouver req2387 web opens returned HTTP410 Gone (proxy requests 503)",
+      "routeType": "conflicting mirror identity; official iCIMS candidate route inaccessible",
+      "applicationGate": "Do not apply via misattributed Built In page. Official application form inaccessible; do not infer prior iCIMS req is same captured job.",
+      "exposedFields": [],
+      "finding": "Retained advert body supports Tétrault role, but mirror header/route is wrong. Official Toronto iCIMS candidate req2384 is now inaccessible (410); no safe verified submission route.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://careers-mccarthyca.icims.com/jobs/2384/business-development-specialist/job?in_iframe=1",
+        "https://careers-mccarthyca.icims.com/jobs/2387/business-development-specialist/job?in_iframe=1"
+      ]
+    },
+    {
+      "id": "O30C-M395-1",
+      "reviewUnit": "M395-1",
+      "expectedEmployer": "OMD",
+      "expectedTitle": "Buyer",
+      "expectedRequisition": "M395-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/63643268846147eb.json",
+      "retainedSourceSHA256": "1ccb489781f7070a068736b2b583394393f40d3b0c1cb82cbac71500175bede1",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M395-1.json",
+        "/workspace/career-batch-20261030/completion/sources/63643268846147eb.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/broadcast-media-buyer-at-omd-canada-4446312607",
+      "priorApplicationURL": "https://jobily.ca/jobs?q=Buyer&province=ON",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/broadcast-media-buyer-at-omd-canada-4446312607",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/broadcast-media-buyer-at-omd-canada-4446312607",
+          "title": "Broadcast Media Buyer at OMD Canada — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://jobily.ca/jobs?q=Buyer&province=ON",
+          "status": 200,
+          "finalURL": "https://jobily.ca/jobs?q=Buyer&province=ON",
+          "title": "Buyer Jobs in Canada — Search Results | Jobily",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "Original source is Broadcast Media Buyer at OMD Canada, not generic Buyer; another Buyer posting would be distinct unless requisition matched",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP200 LinkedIn exact Broadcast Media Buyer page states no longer accepting applications",
+      "routeType": "closed or unavailable original LinkedIn posting; distinct title",
+      "applicationGate": "No current Apply for original; LinkedIn contextual sign-in is not employer login evidence.",
+      "exposedFields": [],
+      "finding": "Original Broadcast Media Buyer listing is no longer accepting applications; current generic OMD Buyer route remains separate and unverified.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M419-1",
+      "reviewUnit": "M419-1",
+      "expectedEmployer": "Pinchin Canada",
+      "expectedTitle": "Tender Coordinator",
+      "expectedRequisition": "M419-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/targeted-second-pass.json",
+      "retainedSourceSHA256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M419-1.json",
+        "/workspace/career-batch-20261030/completion/targeted-second-pass.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/tender-coordinator-at-pinchin-canada-4479720468",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/tender-coordinator-at-pinchin-canada-4479720468",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/tender-coordinator-at-pinchin-canada-4479720468",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/tender-coordinator-at-pinchin-canada-4479720468",
+          "title": "Tender Coordinator at Pinchin Canada — Mississauga, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "UKG opportunityId 2ca1865d-3a1d-4919-b056-d9e08f5e29dc in indexed exact role",
+      "actualObservedApplicationURL": "https://recruiting.ultipro.ca/PIN5100PINCH/JobBoard/9a8366c3-1176-4a5a-a975-6d3d69566f75/OpportunityDetail?opportunityId=2ca1865d-3a1d-4919-b056-d9e08f5e29dc",
+      "actualAccessibility": "Employer Pinchin UKG exact Tender Coordinator link indexed; browser fetch says unsupported browser, form not exposed",
+      "routeType": "employer UKG indexed",
+      "applicationGate": "Unsupported-browser page in web fetch; do not infer required sign-in or closure.",
+      "exposedFields": [],
+      "finding": "Pinchin employer UKG opportunity recovered from exact title search; normal supported browser needs route inspection.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M479-1",
+      "reviewUnit": "M479-1",
+      "expectedEmployer": "EllisDon",
+      "expectedTitle": "Business Assurance & Transformation Coordinator (12-month Contract)",
+      "expectedRequisition": "M479-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/65ad87a31efd3bd3.json",
+      "retainedSourceSHA256": "b0cf63c1ebbf7a1290abdf8f9e4567e314d6f27a34038139d456f8953173d9ba",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M479-1.json",
+        "/workspace/career-batch-20261030/completion/sources/65ad87a31efd3bd3.json"
+      ],
+      "originalListedURL": "https://builtin.com/job/business-assurance-transformation-coordinator-12-month-contract/11491546",
+      "priorApplicationURL": "https://builtin.com/job/business-assurance-transformation-coordinator-12-month-contract/11491546",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://builtin.com/job/business-assurance-transformation-coordinator-12-month-contract/11491546",
+          "status": 200,
+          "finalURL": "https://builtin.com/job/business-assurance-transformation-coordinator-12-month-contract/11491546",
+          "title": "Business Assurance & Transformation Coordinator (12-month Contract) - EllisDon Corporation | Built In",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "R2026-01393 in exact indexed employer route",
+      "actualObservedApplicationURL": "https://ellisdon.wd3.myworkdayjobs.com/en-US/Ellis-Don/job/Business-Assurance---Transformation-Coordinator_R2026-01393",
+      "actualAccessibility": "Exact title employer Workday indexed; direct GET proxy503",
+      "routeType": "employer Workday via targeted search",
+      "applicationGate": "Account/form not exposed; browser route inaccessible to read-only client.",
+      "exposedFields": [],
+      "finding": "Official EllisDon Workday URL recovered; still verify 12-month contract and req identity on normal page before uploading.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M564-2",
+      "reviewUnit": "M564-2",
+      "expectedEmployer": "PepsiCo",
+      "expectedTitle": "Marketing 2027 New Grad",
+      "expectedRequisition": "M564-2",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/targeted-second-pass.json",
+      "retainedSourceSHA256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M564-2.json",
+        "/workspace/career-batch-20261030/completion/targeted-second-pass.json"
+      ],
+      "originalListedURL": "https://employmenthero.com/en-ca/jobs/position/careerbeacon-demo-pepsico-canada-marketing-2027-new-grad-cl40r/",
+      "priorApplicationURL": "https://employmenthero.com/en-ca/jobs/position/careerbeacon-demo-pepsico-canada-marketing-2027-new-grad-cl40r/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://employmenthero.com/en-ca/jobs/position/careerbeacon-demo-pepsico-canada-marketing-2027-new-grad-cl40r/",
+          "status": 200,
+          "finalURL": "https://employmenthero.com/en-ca/jobs/position/careerbeacon-demo-pepsico-canada-marketing-2027-new-grad-cl40r/",
+          "title": "PepsiCo Canada: Marketing 2027 New Grad Job at PepsiCo Canada",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "EmploymentHero demo intermediary, employer route unresolved",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "PepsiCo Marketing 2027 New Grad EmploymentHero page HTTP200 but URL is careerbeacon-demo, not PepsiCo ATS. LinkedIn/Prosple/Joinrs mirrors found; official PepsiCo req for this exact program not recovered. Do not apply via demo.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Marketing 2027 New Grad\" site:pepsicojobs.com",
+        "\"PepsiCo Canada: Marketing 2027 New Grad\" jobs"
+      ]
+    },
+    {
+      "id": "O30C-M565-2",
+      "reviewUnit": "M565-2",
+      "expectedEmployer": "Bell",
+      "expectedTitle": "Graduate Program 2027 - Consumer and Small Business (Channels)",
+      "expectedRequisition": "M565-2",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/92091726f59cd9e9.json",
+      "retainedSourceSHA256": "b0e1df16c73799ff20e5570ab53a0821034be087790420d8e5a41d6b2b897002",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M565-2.json",
+        "/workspace/career-batch-20261030/completion/sources/92091726f59cd9e9.json"
+      ],
+      "originalListedURL": "https://jobs.bell.ca/ca/en/job/BECACA432877EXTERNALENCA/jointalentcommunity?applyType=JTC",
+      "priorApplicationURL": "https://jobs.bell.ca/ca/en/job/BECACA432877EXTERNALENCA/jointalentcommunity?applyType=JTC",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://jobs.bell.ca/ca/en/job/BECACA432877EXTERNALENCA/jointalentcommunity?applyType=JTC",
+          "status": 200,
+          "finalURL": "https://jobs.bell.ca/ca/en/job/BECACA432877EXTERNALENCA/jointalentcommunity?applyType=JTC",
+          "title": "2027 Graduate Program - Consumer and Small Business (Channels) Job | Students & Graduates Jobs at Bell Canada",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Bell 2027 Graduate Program Channels title on filled page",
+      "requisitionIdentityStatus": "BECACA432877EXTERNALENCA matches Bell job route",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP200 exact Bell job URL and talent-community path both explicitly state job has been filled",
+      "routeType": "employer Phenom closed posting",
+      "applicationGate": "No application form; employer says job filled. Talent community invite is not this role application.",
+      "exposedFields": [],
+      "finding": "Employer-confirmed filled vacancy; do not upload or mark submitted.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M574-1",
+      "reviewUnit": "M574-1",
+      "expectedEmployer": "The Home Depot Canada",
+      "expectedTitle": "ECommerce Brand Advocate Analyst",
+      "expectedRequisition": "M574-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/281dead5ff8f0e63.json",
+      "retainedSourceSHA256": "035da64e24592892bb5efeda78b6fe5af67810847b20ec3d9ef80eedd072b92a",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M574-1.json",
+        "/workspace/career-batch-20261030/completion/sources/281dead5ff8f0e63.json"
+      ],
+      "originalListedURL": "https://careers.homedepot.ca/fr/vue-d-emploi/ecommerce-brand-advocate-analyst-job-posting-3-158584",
+      "priorApplicationURL": "https://careers.homedepot.ca/fr/vue-d-emploi/ecommerce-brand-advocate-analyst-job-posting-3-158584",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.homedepot.ca/fr/vue-d-emploi/ecommerce-brand-advocate-analyst-job-posting-3-158584",
+          "status": 200,
+          "finalURL": "https://careers.homedepot.ca/fr/vue-d-emploi/ecommerce-brand-advocate-analyst-job-posting-3-158584",
+          "title": "ECommerce Brand Advocate Analyst in Toronto, ON chez Home Depot Canada (Req191795)",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Req191795 on official career page and Workday Apply href",
+      "actualObservedApplicationURL": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/ECommerce-Brand-Advocate-Analyst_Req191795/apply?source=Careers.Homedepot.ca",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "employer Workday via Home Depot career page",
+      "applicationGate": "Workday Apply destination exposed; actual account/form step not inspected.",
+      "exposedFields": [],
+      "finding": "Official Home Depot page exposes exact Workday Apply link despite French-language rendering.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M579-2",
+      "reviewUnit": "M579-2",
+      "expectedEmployer": "Trimble Inc.",
+      "expectedTitle": "Marketing Intern",
+      "expectedRequisition": "M579-2",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/d49735e5a9b24f11.json",
+      "retainedSourceSHA256": "098d258ed9de995a53aa44fd5bf03a8cd93365a2bef26b30fe8df3cbafe88e3d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M579-2.json",
+        "/workspace/career-batch-20261030/completion/sources/d49735e5a9b24f11.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/marketing-intern-at-trimble-inc-4483809146",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/marketing-intern-at-trimble-inc-4483809146",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/marketing-intern-at-trimble-inc-4483809146",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/marketing-intern-at-trimble-inc-4483809146",
+          "title": "Marketing Intern at Trimble Inc. — Richmond Hill, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "R58007 in official careers and Workday Apply href",
+      "actualObservedApplicationURL": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Marketing-Intern_R58007",
+      "actualAccessibility": "Official Trimble exact Richmond Hill role HTTP200 with Standard Apply Workday link",
+      "routeType": "employer Workday via Trimble official careers",
+      "applicationGate": "Workday account/form step not inspected; official page also offers Olivia chat-to-apply as optional alternative.",
+      "exposedFields": [],
+      "finding": "Exact official Marketing Intern application route recovered; source says enrollment in or recent completion of related degree program.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://trimblecareers.trimble.com/marketing-intern/job/R58007"
+      ]
+    },
+    {
+      "id": "O30C-M020-1",
+      "reviewUnit": "M020-1",
+      "expectedEmployer": "Level Agency",
+      "expectedTitle": "Account Coordinator (Performance Marketing Agency)",
+      "expectedRequisition": "M020-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M020-1.json",
+      "retainedSourceSHA256": "8d49fc745ca705431814e40d0201d2ffda000dbbf1263d5a6d6d8d8f0c77be70",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M020-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M020-1.json"
+      ],
+      "originalListedURL": "https://psstjobs.com/job/account-coordinator-performance-marketing-agency-at-level-agency-e2efdbe78c10/",
+      "priorApplicationURL": "https://psstjobs.com/job/account-coordinator-performance-marketing-agency-at-level-agency-e2efdbe78c10/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://psstjobs.com/job/account-coordinator-performance-marketing-agency-at-level-agency-e2efdbe78c10/",
+          "status": 200,
+          "finalURL": "https://psstjobs.com/job/account-coordinator-performance-marketing-agency-at-level-agency-e2efdbe78c10/",
+          "title": "Account Coordinator (Performance Marketing Agency) at Level Agency (Remote, US, Canada) | Psst",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Account Coordinator (Performance Marketing Agency) on employer career page and Workable",
+      "requisitionIdentityStatus": "Workable posting 6168811 redirects to token 08C6C1A89D",
+      "actualObservedApplicationURL": "https://apply.workable.com/levelagency/j/08C6C1A89D/apply/",
+      "actualAccessibility": "Official Level Agency career page HTTP200 links exact Workable job; job and /apply URLs HTTP200 JS frontend",
+      "routeType": "employer Level Agency Workable",
+      "applicationGate": "Workable form fields not exposed by GET/initial read-only browser render; cookie prompt appeared, not an account gate.",
+      "exposedFields": [],
+      "finding": "Exact official employer Workable application route recovered from Level Agency careers.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://www.level.agency/digital-marketing-careers/",
+        "https://levelagency.workable.com/jobs/6168811"
+      ]
+    },
+    {
+      "id": "O30C-M033-1",
+      "reviewUnit": "M033-1",
+      "expectedEmployer": "Yoh",
+      "expectedTitle": "Marketing Coordinator Bilingual French/English",
+      "expectedRequisition": "M033-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M033-1.json",
+      "retainedSourceSHA256": "023d0ee3d81e9cbb8d64336d533fcf3c1cd9f06ed6d2c50f0e79b26b1a9ec95f",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M033-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M033-1.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/marketing-coordinator-bilingual-french-english-content-digital-marketing-hybrid-at-yoh-a-day-zimmermann-company-4484263387",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/marketing-coordinator-bilingual-french-english-content-digital-marketing-hybrid-at-yoh-a-day-zimmermann-company-4484263387",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/marketing-coordinator-bilingual-french-english-content-digital-marketing-hybrid-at-yoh-a-day-zimmermann-company-4484263387",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/marketing-coordinator-bilingual-french-english-content-digital-marketing-hybrid-at-yoh-a-day-zimmermann-company-4484263387",
+          "title": "Marketing Coordinator Bilingual French/English (Content & Digital Marketing)- Hybrid at Yoh, A Day & Zimmermann Company — Greater Toronto Area, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Yoh Bilingual French/English Marketing Coordinator LinkedIn exact page HTTP200; public Apply exposes LinkedIn sign-in, no recruiter/employer destination. Bilingual requirement remains a substantive suitability gate for beginner French.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Marketing Coordinator\" \"Yoh\" \"French/English\" Toronto apply"
+      ]
+    },
+    {
+      "id": "O30C-M035-1",
+      "reviewUnit": "M035-1",
+      "expectedEmployer": "Mastercard",
+      "expectedTitle": "Associate Managing Consultant, Advisors & Consulting Services, Marketing",
+      "expectedRequisition": "M035-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M035-1.json",
+      "retainedSourceSHA256": "97111c485137387eda1f48ace20765eafc221fdcd7a86f8d307754f71c57feb8",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M035-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M035-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=2600ef0743e764bd",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=2600ef0743e764bd",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=2600ef0743e764bd",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=2600ef0743e764bd",
+          "title": "Associate Managing Consultant, Advisors & Consulting Services, Marketing - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed says account creation before continuing to company; this is an Indeed gate, not proof of Mastercard account requirement.",
+      "exposedFields": [],
+      "finding": "Mastercard Toronto Associate Managing Consultant Marketing Indeed exact page HTTP200 with Apply on company site button; Indeed JSON has no direct target until account continuation. Search surfaced Mastercard R-275725 in Purchase, US, a distinct vacancy; no Toronto employer requisition bound.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "site:careers.mastercard.com \"Associate Managing Consultant\" Marketing Toronto",
+        "\"Associate Managing Consultant\" Mastercard Marketing Toronto apply"
+      ]
+    },
+    {
+      "id": "O30C-M045-1",
+      "reviewUnit": "M045-1",
+      "expectedEmployer": "Bimbo Canada",
+      "expectedTitle": "Analyst, Revenue Growth Management",
+      "expectedRequisition": "M045-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M045-1.json",
+      "retainedSourceSHA256": "066f556558786da91655e3d9efd34db101b1b5d645e7c54286e3acd21faac7d1",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M045-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M045-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=df38adb2f00a71a9",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=df38adb2f00a71a9",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=df38adb2f00a71a9",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=df38adb2f00a71a9",
+          "title": "Analyst, Revenue Growth Management - Etobicoke, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed Apply intermediary",
+      "applicationGate": "Indeed application route is exposed; employer-specific login or form unknown.",
+      "exposedFields": [],
+      "finding": "Bimbo Canada Revenue Growth Management Analyst exact Indeed page HTTP200 with Indeed SmartApply link. Bimbo careers search did not identify matching requisition; no employer ATS route established.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "site:careers.bimbocanada.com \"Revenue Growth Management\" Analyst",
+        "\"Analyst, Revenue Growth Management\" Bimbo apply"
+      ]
+    },
+    {
+      "id": "O30C-M053-1",
+      "reviewUnit": "M053-1",
+      "expectedEmployer": "Kensington",
+      "expectedTitle": "Marketing Insights & Reporting Analyst",
+      "expectedRequisition": "M053-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M053-1.json",
+      "retainedSourceSHA256": "b89e75c41940a6b0890c31eb2fbbfd0e51a42c2be1311d7476ef698776a65c06",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M053-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M053-1.json"
+      ],
+      "originalListedURL": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+      "priorApplicationURL": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+          "status": 200,
+          "finalURL": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+          "title": "Job Application for Marketing Insights & Reporting Analyst at Kensington",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Greenhouse job 5222458007 exact title",
+      "actualObservedApplicationURL": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+      "actualAccessibility": "HTTP200 Greenhouse exact posting with embedded applicant form",
+      "routeType": "employer Greenhouse direct form",
+      "applicationGate": "No sign-in before form. Required name, email, location, Canada-or-USA legal work eligibility, employee referral and base salary expectation; resume attachment available.",
+      "exposedFields": [
+        "first name*",
+        "last name*",
+        "email*",
+        "phone*",
+        "location*",
+        "resume",
+        "LinkedIn",
+        "Canada or USA legal work eligibility*",
+        "employee referral*",
+        "base salary expectation*"
+      ],
+      "finding": "Greenhouse direct form exposed; normal screening questions require truthful applicant-specific answers.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M056-1",
+      "reviewUnit": "M056-1",
+      "expectedEmployer": "Mappedin",
+      "expectedTitle": "Content Marketing Specialist",
+      "expectedRequisition": "M056-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M056-1.json",
+      "retainedSourceSHA256": "ca04d77994793c5722523c99eb3350b464259a3777bafb5df5e7fa47719d0aa6",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M056-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M056-1.json"
+      ],
+      "originalListedURL": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+      "priorApplicationURL": "https://careers.kula.ai/mappedin/54692",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+          "status": 200,
+          "finalURL": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+          "title": "Content Marketing Specialist – Remote | Mappedin Careers",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://careers.kula.ai/mappedin/54692",
+          "status": 200,
+          "finalURL": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+          "title": "Content Marketing Specialist – Remote | Mappedin Careers",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Content Marketing Specialist at Mappedin on employer Kula",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+      "actualAccessibility": "Employer Kula page HTTP200 and read-only Playwright exposed full applicant form after Apply click",
+      "routeType": "employer Kula direct form",
+      "applicationGate": "No sign-in before form. Required first name, last name, email, LinkedIn URL, resume, What do you know about Mappedin? answer, Canada location yes/no, salary expectation and start date. Phone and cover letter appear optional.",
+      "exposedFields": [
+        "first name*",
+        "last name*",
+        "email*",
+        "phone",
+        "LinkedIn URL*",
+        "website URL",
+        "resume*",
+        "cover letter",
+        "What do you know about Mappedin?*",
+        "located in Canada*",
+        "salary expectation*",
+        "available start date*"
+      ],
+      "finding": "Direct Kula application form is accessible without login; includes a required company-knowledge personal writing answer.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M074-1",
+      "reviewUnit": "M074-1",
+      "expectedEmployer": "Fidelity Canada",
+      "expectedTitle": "Digital Product Analyst, Marketing Automation",
+      "expectedRequisition": "M074-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M074-1.json",
+      "retainedSourceSHA256": "4a389b9b724d2cacce753e3e06073967f0c416de152ccb5a2165245a944947cc",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M074-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M074-1.json"
+      ],
+      "originalListedURL": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+      "priorApplicationURL": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+          "status": 200,
+          "finalURL": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+          "title": "",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "CXS exact Digital Product Analyst, Marketing Automation",
+      "requisitionIdentityStatus": "J69975 exact in CXS jobPostingInfo",
+      "actualObservedApplicationURL": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+      "actualAccessibility": "Official Workday CXS HTTP200 JSON, canApply=true; UI GET shell only",
+      "routeType": "employer Workday",
+      "applicationGate": "Workday UI/apply step not exposed by shell GET; no mandatory login conclusion.",
+      "exposedFields": [],
+      "finding": "CXS proves exact live apply-capable employer posting, correcting blank frontend impression.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M092-1",
+      "reviewUnit": "M092-1",
+      "expectedEmployer": "Metro Inc.",
+      "expectedTitle": "Advisor, eCommerce Growth Ontario - Food Basics",
+      "expectedRequisition": "M092-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M092-1.json",
+      "retainedSourceSHA256": "19f890ff2b19f1396664fa8aaa06d9455b9e68debe5530ebc0fdbbf80b5b9540",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M092-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M092-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=aef24d7f43a131d3",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=aef24d7f43a131d3",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=aef24d7f43a131d3",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=aef24d7f43a131d3",
+          "title": "Advisor, eCommerce Growth Ontario - Food Basics - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed Apply intermediary",
+      "applicationGate": "Indeed SmartApply available, employer ATS form not established.",
+      "exposedFields": [],
+      "finding": "Metro Advisor eCommerce Growth Ontario - Food Basics exact Indeed page HTTP200 with Indeed SmartApply link; targeted official Metro search did not expose an employer job URL. Distinct M248 Marketplaces role should not be merged.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Advisor, eCommerce Growth Ontario\" Metro apply",
+        "site:careers.metro.ca \"eCommerce Growth\""
+      ]
+    },
+    {
+      "id": "O30C-M093-1",
+      "reviewUnit": "M093-1",
+      "expectedEmployer": "Flywheel",
+      "expectedTitle": "Commerce Specialist",
+      "expectedRequisition": "M093-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M093-1.json",
+      "retainedSourceSHA256": "96e5c1d86850ddfe54ca9ad6ec8be25f30fee54ea8c5f4d19990cfab93481b33",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M093-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M093-1.json"
+      ],
+      "originalListedURL": "https://jobsca.org/specialist-position_toronto-c117072/2026-10-flywheel_i4231549659",
+      "priorApplicationURL": "https://jobsca.org/specialist-position_toronto-c117072/2026-10-flywheel_i4231549659",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://jobsca.org/specialist-position_toronto-c117072/2026-10-flywheel_i4231549659",
+          "status": 403,
+          "finalURL": "https://jobsca.org/specialist-position_toronto-c117072/2026-10-flywheel_i4231549659",
+          "title": "Attention Required! | Cloudflare",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "not established from fetched page; retained capture only",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "Original jobsca.org HTTP403; Flywheel Greenhouse board API HTTP200 but no exact job",
+      "routeType": "proxy-blocked JobsCA mirror, employer board lacks exact role",
+      "applicationGate": "No exact active employer form; absence on current board does not alone prove closure.",
+      "exposedFields": [],
+      "finding": "Flywheel Commerce Specialist original jobsca.org route HTTP403. Targeted Greenhouse search found Flywheel Digital board, but current boards-api response contains no Commerce Specialist; an indexed Greenhouse 4964358008 is Senior Business Manager in Arkansas, not this role.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "site:job-boards.greenhouse.io/flywheeldigital/jobs/ \"Commerce Specialist\" Toronto",
+        "\"Commerce Specialist\" Flywheel Toronto apply"
+      ]
+    },
+    {
+      "id": "O30C-M110-1",
+      "reviewUnit": "M110-1",
+      "expectedEmployer": "Elevation Pictures Corp.",
+      "expectedTitle": "Coordinator, Content & Creator Marketing",
+      "expectedRequisition": "M110-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M110-1.json",
+      "retainedSourceSHA256": "f302fcdad5657074afd24f4d852e5e2ba8bf470262f69d2454e452fb9b3f3cbc",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M110-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M110-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=f17a2e52e3115648",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=f17a2e52e3115648",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=f17a2e52e3115648",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=f17a2e52e3115648",
+          "title": "Coordinator, Content & Creator Marketing - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed account continuation may be required to reveal destination; not an employer sign-in gate.",
+      "exposedFields": [],
+      "finding": "Elevation Pictures Content & Creator Marketing Coordinator exact Indeed page HTTP200 with company-site Apply button; LinkedIn and Workopolis mirrors found, but no employer ATS URL.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Coordinator, Content & Creator Marketing\" \"Elevation Pictures\" apply"
+      ]
+    },
+    {
+      "id": "O30C-M111-1",
+      "reviewUnit": "M111-1",
+      "expectedEmployer": "YMCA of Greater Toronto",
+      "expectedTitle": "Marketing and Communications Content Specialist",
+      "expectedRequisition": "M111-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M111-1.json",
+      "retainedSourceSHA256": "3bdd2b0e74c6866d70025142912a8a59c1c27796e96166dd201c1d3f86da181e",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M111-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M111-1.json"
+      ],
+      "originalListedURL": "https://applyify.co/jobs/10314082-marketing-and-communications-content-specialist-ymca-of-greater-toront",
+      "priorApplicationURL": "https://applyify.co/jobs/10314082-marketing-and-communications-content-specialist-ymca-of-greater-toront",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://applyify.co/jobs/10314082-marketing-and-communications-content-specialist-ymca-of-greater-toront",
+          "status": 200,
+          "finalURL": "https://applyify.co/jobs/10314082-marketing-and-communications-content-specialist-ymca-of-greater-toront",
+          "title": "Marketing and Communications Content Specialist at YMCA of Greater… | Applyify",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "UKG opportunityId and postingId in exact listing",
+      "actualObservedApplicationURL": "https://recruiting.ultipro.ca/YMC5001YMGT/JobBoard/7fde8f3e-7920-4d9d-8394-87bd44cc2330/OpportunityDetail?opportunityId=db27858f-87e5-41b7-9245-64d83ba3e7b1&postingId=e49020e1-f84d-4f75-8ef2-dec4eb7d9c4e",
+      "actualAccessibility": "Applyify exact listing HTTP200 with explicit employer UKG Apply link; UKG destination proxy 503",
+      "routeType": "employer UKG via Applyify listing",
+      "applicationGate": "Employer form/login unresolved; Applyify site login and auto-apply are unrelated to employer route.",
+      "exposedFields": [],
+      "finding": "Use YMCA employer UKG link rather than Applyify intermediary auto-apply.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M138-1",
+      "reviewUnit": "M138-1",
+      "expectedEmployer": "Ontario Tech University",
+      "expectedTitle": "Special Projects Coordinator - Limited Term",
+      "expectedRequisition": "M138-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M138-1.json",
+      "retainedSourceSHA256": "1fbd421df1a3cd16af19d5751cc4d78526d6ce153119fcb070e61b1cfb75733d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M138-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M138-1.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/special-projects-coordinator-limited-term-at-ontario-tech-university-4481825018",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/special-projects-coordinator-limited-term-at-ontario-tech-university-4481825018",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/special-projects-coordinator-limited-term-at-ontario-tech-university-4481825018",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/special-projects-coordinator-limited-term-at-ontario-tech-university-4481825018",
+          "title": "Special Projects Coordinator - Limited Term at Ontario Tech University — Oshawa, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Ontario Tech Limited-Term Special Projects Coordinator LinkedIn exact page HTTP200; public Apply modal requires LinkedIn continuation and reveals no university job req. Local board mirrors found but no official URL.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Special Projects Coordinator\" \"Ontario Tech University\" apply official",
+        "site:careers.ontariotechu.ca \"Special Projects Coordinator\""
+      ]
+    },
+    {
+      "id": "O30C-M192-1",
+      "reviewUnit": "M192-1",
+      "expectedEmployer": "The Home Depot Canada",
+      "expectedTitle": "Search Engine Optimization Analyst",
+      "expectedRequisition": "196866",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M192-1.json",
+      "retainedSourceSHA256": "b1bd3f068a746ec73fbab5eaa7b6de07a3f6b539ecd6f83421f3ffdf9841fce3",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M192-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M192-1.json"
+      ],
+      "originalListedURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+      "priorApplicationURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+          "status": 200,
+          "finalURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+          "title": "Search Engine Optimization Analyst (6 month contract) in Toronto, ON at The Home Depot Canada (Req196866)",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Req196866-1 in official Apply Now href",
+      "actualObservedApplicationURL": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Search-Engine-Optimization-Analyst--6-month-contract-_Req196866-1/apply?source=Careers.Homedepot.ca",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "employer Workday via Home Depot official page",
+      "applicationGate": "Workday account/form step not exposed by listing GET.",
+      "exposedFields": [],
+      "finding": "Exact official 6-month SEO Analyst posting links Workday Apply Now.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M196-1",
+      "reviewUnit": "M196-1",
+      "expectedEmployer": "WCG Services",
+      "expectedTitle": "Communications & Social Media Specialist",
+      "expectedRequisition": "M196-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M196-1.json",
+      "retainedSourceSHA256": "9fe3e71b19c9e75bb219f84fc7b372dbd43161eb425f1af21952761d4b335760",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M196-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M196-1.json"
+      ],
+      "originalListedURL": "https://c.smartrecruiters.com/sr-company-attachments-prod-aws-dc11/667e7a52f1835308d418f1b5/3908a0ca-7cf1-4b48-8dfb-efc3e7ecb6e7?r=s3-us-east-2",
+      "priorApplicationURL": "https://c.smartrecruiters.com/sr-company-attachments-prod-aws-dc11/667e7a52f1835308d418f1b5/3908a0ca-7cf1-4b48-8dfb-efc3e7ecb6e7?r=s3-us-east-2",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://c.smartrecruiters.com/sr-company-attachments-prod-aws-dc11/667e7a52f1835308d418f1b5/3908a0ca-7cf1-4b48-8dfb-efc3e7ecb6e7?r=s3-us-east-2",
+          "status": 200,
+          "finalURL": "https://c.smartrecruiters.com/sr-company-attachments-prod-aws-dc11/667e7a52f1835308d418f1b5/3908a0ca-7cf1-4b48-8dfb-efc3e7ecb6e7?r=s3-us-east-2",
+          "title": "",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "PDF attachment alone cannot establish active vacancy/application route",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "Listed SmartRecruiters CDN URL returned HTTP200 PDF attachment, not a job or applicant form",
+      "routeType": "source attachment, not application route",
+      "applicationGate": "No employer application route from attachment; requires SmartRecruiters job-page recovery.",
+      "exposedFields": [],
+      "finding": "Prior URL is a SmartRecruiters-hosted PDF position description, not an application. Targeted search found the LinkedIn role Communications & Social Media Specialist (Fixed Term Mat Leave Coverage) but no exact SmartRecruiters job page; no safe employer submission route recovered.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Communications & Social Media Specialist\" \"WCG Services\" SmartRecruiters",
+        "site:jobs.smartrecruiters.com \"WCG Services\" Communications"
+      ],
+      "additionalEvidenceURLs": [
+        "https://ca.linkedin.com/jobs/view/communications-social-media-specialist-fixed-term-mat-leave-coverage-at-wcg-services-4436410892"
+      ]
+    },
+    {
+      "id": "O30C-M203-1",
+      "reviewUnit": "M203-1",
+      "expectedEmployer": "Global Technical Talent",
+      "expectedTitle": "Digital Marketing Content Writer",
+      "expectedRequisition": "M203-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M203-1.json",
+      "retainedSourceSHA256": "2563390b10429e9f2ca0888c163daab9890e5e5f0e044e9ce3d558975e01cc2e",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M203-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M203-1.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/digital-marketing-content-writer-at-global-technical-talent-an-inc-5000-company-4482548541",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/digital-marketing-content-writer-at-global-technical-talent-an-inc-5000-company-4482548541",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/digital-marketing-content-writer-at-global-technical-talent-an-inc-5000-company-4482548541",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/digital-marketing-content-writer-at-global-technical-talent-an-inc-5000-company-4482548541",
+          "title": "Digital Marketing Content Writer at Global Technical Talent, an Inc. 5000 Company — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Global Technical Talent Digital Marketing Content Writer LinkedIn exact page HTTP200; no external recruiter application URL visible publicly; search found the same LinkedIn listing only.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Digital Marketing Content Writer\" \"Global Technical Talent\" apply"
+      ]
+    },
+    {
+      "id": "O30C-M205-1",
+      "reviewUnit": "M205-1",
+      "expectedEmployer": "Starcom Canada",
+      "expectedTitle": "Media Buyer, Digital",
+      "expectedRequisition": "M205-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M205-1.json",
+      "retainedSourceSHA256": "7b4e7d725e9903d6824aa7fbda279cad1711d1765ba7fac8e81f49647582815d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M205-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M205-1.json"
+      ],
+      "originalListedURL": "https://www.jobs.ca/starcom-canada/jobs/media-buyer-digital-toronto-on-7b412b2f2dc9",
+      "priorApplicationURL": "https://www.jobs.ca/starcom-canada/jobs/media-buyer-digital-toronto-on-7b412b2f2dc9",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/starcom-canada/jobs/media-buyer-digital-toronto-on-7b412b2f2dc9",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/starcom-canada/jobs/media-buyer-digital-toronto-on-7b412b2f2dc9",
+          "title": "Media Buyer, Digital – Toronto, ON – $50K–$55K/yr | Starcom Canada",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Publicis job 175333 indexed exact role",
+      "actualObservedApplicationURL": "https://careers.publicisgroupe.com/jobs/175333?lang=en-US",
+      "actualAccessibility": "Exact Starcom/Media Buyer title indexed on Publicis official route; direct GET proxy503/web fetch 403",
+      "routeType": "employer Publicis portal",
+      "applicationGate": "Actual form/login not exposed due portal access denial.",
+      "exposedFields": [],
+      "finding": "Official Publicis route recovered, but accessibility and current availability remain unconfirmed.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M211-1",
+      "reviewUnit": "M211-1",
+      "expectedEmployer": "LG2",
+      "expectedTitle": "Copywriter",
+      "expectedRequisition": "M211-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M211-1.json",
+      "retainedSourceSHA256": "3e3b936f67d635fbf75be4bf16aab0d99a5b2d70b31f9e95b7a90d60c7c33f5d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M211-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M211-1.json"
+      ],
+      "originalListedURL": "https://lg2.recruitee.com/o/cw-to",
+      "priorApplicationURL": "https://lg2.recruitee.com/o/cw-to",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://lg2.recruitee.com/o/cw-to",
+          "status": 200,
+          "finalURL": "https://lg2.recruitee.com/o/cw-to",
+          "title": "Groupe LG2 - Copywriter",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://lg2.recruitee.com/o/cw-to",
+      "actualAccessibility": "HTTP200 exact LG2 Recruitee posting with applicant form",
+      "routeType": "employer Recruitee direct form",
+      "applicationGate": "No sign-in before form. Required name, email, phone, CV; personal answers on Canada permanent full-time work authorization, French, English, office, opportunity type, current employment and salary; portfolio link optional. Interpret temporary open permit answer with applicant.",
+      "exposedFields": [
+        "full name*",
+        "email*",
+        "phone*",
+        "CV*",
+        "cover letter",
+        "Canada work authorization for any employer full time on permanent basis*",
+        "French*",
+        "English*",
+        "office*",
+        "opportunity type*",
+        "current LG2 employee*",
+        "annual salary*",
+        "portfolio link"
+      ],
+      "finding": "Direct form exposed. Work authorization question is nuanced for time-limited open permit and needs truthful applicant review.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M237-1",
+      "reviewUnit": "M237-1",
+      "expectedEmployer": "Beanfield",
+      "expectedTitle": "Digital Experience Specialist, Web & Optimization",
+      "expectedRequisition": "M237-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M237-1.json",
+      "retainedSourceSHA256": "5a00b2715d211caa5e05a836593c357ae8bb9753cf5052db5bd3e1706a2a3c92",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M237-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M237-1.json"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/digital-experience-specialist-web-optimization-at-beanfield-4483876592",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/digital-experience-specialist-web-optimization-at-beanfield-4483876592",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/digital-experience-specialist-web-optimization-at-beanfield-4483876592",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/digital-experience-specialist-web-optimization-at-beanfield-4483876592",
+          "title": "Digital Experience Specialist, Web & Optimization at Beanfield — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Beanfield Digital Experience Specialist, Web & Optimization LinkedIn exact page HTTP200; public Apply does not disclose employer ATS destination, and targeted search found no matching official job route.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Digital Experience Specialist, Web & Optimization\" Beanfield apply"
+      ]
+    },
+    {
+      "id": "O30C-M248-1",
+      "reviewUnit": "M248-1",
+      "expectedEmployer": "Metro Inc.",
+      "expectedTitle": "Advisor eCommerce Growth, Marketplaces Ontario",
+      "expectedRequisition": "M248-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M248-1.json",
+      "retainedSourceSHA256": "6afa909b5d528aa4e13841634d8ef1bb65460061d682854561bc47f64007a147",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M248-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M248-1.json"
+      ],
+      "originalListedURL": "https://www.jobleads.com/ca/job/advisor-ecommerce-growth-marketplaces-ontario--toronto--e94f131f9a73e4c2bad6fe05343493889",
+      "priorApplicationURL": "https://www.jobleads.com/ca/job/advisor-ecommerce-growth-marketplaces-ontario--toronto--e94f131f9a73e4c2bad6fe05343493889",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobleads.com/ca/job/advisor-ecommerce-growth-marketplaces-ontario--toronto--e94f131f9a73e4c2bad6fe05343493889",
+          "status": 200,
+          "finalURL": "https://www.jobleads.com/ca/job/advisor-ecommerce-growth-marketplaces-ontario--toronto--e94f131f9a73e4c2bad6fe05343493889",
+          "title": "Advisor eCommerce Growth, Marketplaces Ontario | Toronto | JobLeads.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "JobLeads intermediary",
+      "applicationGate": "JobLeads application/sign-in may be intermediary; employer form unknown.",
+      "exposedFields": [],
+      "finding": "Metro Advisor eCommerce Growth, Marketplaces Ontario exact JobLeads page HTTP200; targeted search yields separate Indeed Marketplaces listing but not a Metro ATS URL. Preserve distinction from M092 Food Basics role.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Advisor eCommerce Growth, Marketplaces Ontario\" Metro Apply",
+        "site:careers.metro.ca \"Marketplaces Ontario\""
+      ]
+    },
+    {
+      "id": "O30C-M274-1",
+      "reviewUnit": "M274-1",
+      "expectedEmployer": "Snaplii",
+      "expectedTitle": "Growth Operations Specialist",
+      "expectedRequisition": "M274-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M274-1.json",
+      "retainedSourceSHA256": "aa51c09e21d9f7acbaacd7003cbd5f18f0bf8b2553b0e3515a35930306da978e",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M274-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M274-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=e84c8510b4f4db12",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=e84c8510b4f4db12",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=e84c8510b4f4db12",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=e84c8510b4f4db12",
+          "title": "Growth Operations Specialist - Etobicoke, ON M9C 5L6 - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact role and Snaplii employer on direct portal",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://easyapply.co/a/e1811467-8113-4bfd-8837-88bc0529b125",
+      "actualAccessibility": "Official Snaplii EasyApply board and exact Growth Operations Specialist page HTTP200",
+      "routeType": "employer Snaplii EasyApply",
+      "applicationGate": "GetHired/EasyApply page exposes résumé upload and email with Apply Now; existing-account Login to Apply is optional. Indeed Apply is another option. No form submission attempted.",
+      "exposedFields": [
+        "resume file",
+        "email address"
+      ],
+      "finding": "Official Snaplii board links exact role to EasyApply posting, replacing Indeed-only route.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://snaplii.easyapply.co/"
+      ]
+    },
+    {
+      "id": "O30C-M280-1",
+      "reviewUnit": "M280-1",
+      "expectedEmployer": "dentsu",
+      "expectedTitle": "Buyer, Digital",
+      "expectedRequisition": "M280-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M280-1.json",
+      "retainedSourceSHA256": "510ffd3e6d05d51887875291e3fb19305cccd714e4e6245349dbff83c4f11d23",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M280-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M280-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=090652d6843aafce",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=090652d6843aafce",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=090652d6843aafce",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=090652d6843aafce",
+          "title": "Buyer, Digital - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "R1124577 in indexed employer route",
+      "actualObservedApplicationURL": "https://dentsuaegis.wd3.myworkdayjobs.com/fr-FR/DAN_GLOBAL/job/Buyer--Digital_R1124577",
+      "actualAccessibility": "Exact Buyer Digital title/req in indexed Workday result; direct CXS GET proxy503 and HTML shell cached",
+      "routeType": "employer Workday indexed",
+      "applicationGate": "Form/login cannot be inspected in this environment.",
+      "exposedFields": [],
+      "finding": "Employer Workday route recovered; live availability not confirmed from shell.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M293-1",
+      "reviewUnit": "M293-1",
+      "expectedEmployer": "Critical Mass",
+      "expectedTitle": "Performance Media Associate, Planning",
+      "expectedRequisition": "M293-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M293-1.json",
+      "retainedSourceSHA256": "e9e197fe9da37b771d6aefdd76fcb0438ac49c7cf5d9ab370ae55baa18cdba07",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M293-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M293-1.json"
+      ],
+      "originalListedURL": "https://www.criticalmass.com/jobs/detail/performance-media-associate-planning-toronto-ontario-canada-r15264",
+      "priorApplicationURL": "https://www.criticalmass.com/jobs/detail/performance-media-associate-planning-toronto-ontario-canada-r15264",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.criticalmass.com/jobs/detail/performance-media-associate-planning-toronto-ontario-canada-r15264",
+          "status": 200,
+          "finalURL": "https://www.criticalmass.com/jobs/detail/performance-media-associate-planning-toronto-ontario-canada-r15264",
+          "title": "Performance Media Associate, Planning | Jobs | Critical Mass",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "R15264 in official Apply href",
+      "actualObservedApplicationURL": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Performance-Media-Associate--Planning_R15264",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "employer Workday via Critical Mass official site",
+      "applicationGate": "Workday form/account step not exposed by initial read-only GET.",
+      "exposedFields": [],
+      "finding": "Critical Mass exact official page links Interpublic Workday R15264.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M339-1",
+      "reviewUnit": "M339-1",
+      "expectedEmployer": "Ross Video",
+      "expectedTitle": "Marketing Automation Specialist",
+      "expectedRequisition": "M339-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M339-1.json",
+      "retainedSourceSHA256": "59be3c1d59e5caac90c958e961ff711e7caf5a6ea542eb9b2c33b0727896a7a5",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M339-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M339-1.json"
+      ],
+      "originalListedURL": "https://ca.jobrapido.com/jobpreview/8366230805923495936",
+      "priorApplicationURL": "https://ca.jobrapido.com/jobpreview/8366230805923495936",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.jobrapido.com/jobpreview/8366230805923495936",
+          "status": 200,
+          "finalURL": "https://ca.jobrapido.com/jobpreview/8366230805923495936",
+          "title": "Marketing Automation Specialist at Ross Video in Canada | Jobrapido.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "Ross TTC job 18063406 exact title",
+      "actualObservedApplicationURL": "https://ross-video.ttcportals.com/jobs/18063406-marketing-automation-specialist",
+      "actualAccessibility": "Exact official portal route indexed; direct GET proxy503",
+      "routeType": "employer Ross Video TTC portal",
+      "applicationGate": "Employer form/login not exposed due proxy503.",
+      "exposedFields": [],
+      "finding": "Employer portal route recovered from targeted search; prior Jobrapido points to LinkedIn intermediary.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M353-1",
+      "reviewUnit": "M353-1",
+      "expectedEmployer": "CAMH",
+      "expectedTitle": "Communications Coordinator - Public Affairs",
+      "expectedRequisition": "M353-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M353-1.json",
+      "retainedSourceSHA256": "69e89c23a492847e516da035f870853aac466e9ffa20c15c0280c318246f8372",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M353-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M353-1.json"
+      ],
+      "originalListedURL": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+      "priorApplicationURL": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+          "status": 200,
+          "finalURL": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+          "title": "Centre for Addiction and Mental Health (CAMH)",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact CAMH Communications Coordinator - Public Affairs indexed official Oracle URL",
+      "requisitionIdentityStatus": "Oracle job 1988 exact in URL",
+      "actualObservedApplicationURL": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+      "actualAccessibility": "Official Oracle exact job URL HTTP200 but read-only Playwright body rendered blank; no form fields loaded",
+      "routeType": "employer Oracle Candidate Experience",
+      "applicationGate": "No applicant fields or sign-in visible in blank shell; do not infer closure or mandatory account.",
+      "exposedFields": [],
+      "finding": "Exact employer Oracle route exists, but frontend did not render in this environment.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M362-1",
+      "reviewUnit": "M362-1",
+      "expectedEmployer": "Mackenzie Health",
+      "expectedTitle": "Philanthropy Communications Officer",
+      "expectedRequisition": "M362-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M362-1.json",
+      "retainedSourceSHA256": "2a13b66f5f9c4163beeeddf0585baf958bd5d26d3f3fac1ca5161ade48fd5efc",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M362-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M362-1.json"
+      ],
+      "originalListedURL": "https://simplify.jobs/p/11350db4-34f4-4f4d-bb42-1d64786573d8/Philanthropy-Communications-Officer",
+      "priorApplicationURL": "https://simplify.jobs/p/11350db4-34f4-4f4d-bb42-1d64786573d8/Philanthropy-Communications-Officer",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://simplify.jobs/p/11350db4-34f4-4f4d-bb42-1d64786573d8/Philanthropy-Communications-Officer",
+          "status": 200,
+          "finalURL": "https://simplify.jobs/p/11350db4-34f4-4f4d-bb42-1d64786573d8/Philanthropy-Communications-Officer",
+          "title": "Philanthropy Communications Officer @ Mackenzie Health | Simplify Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "2026-19059 exact iCIMS route",
+      "actualObservedApplicationURL": "https://employment-mackenziehealth.icims.com/jobs/19059/2026-19059/job",
+      "actualAccessibility": "Exact employer iCIMS job indexed; direct GET proxy503",
+      "routeType": "employer iCIMS",
+      "applicationGate": "Employer form/login not exposed due proxy503.",
+      "exposedFields": [],
+      "finding": "Official Mackenzie Health Foundation iCIMS route recovered from targeted search.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M403-1",
+      "reviewUnit": "M403-1",
+      "expectedEmployer": "BDO Canada",
+      "expectedTitle": "Funding Analyst (BDO GrantMatch)",
+      "expectedRequisition": "JR7208",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M403-1.json",
+      "retainedSourceSHA256": "7c7e76d9faff87a2775e8b1bb7c2adf53d5f332b47860475e40e99fd64820c5e",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M403-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M403-1.json"
+      ],
+      "originalListedURL": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Funding-Analyst--BDO-GrantMatch-_JR7208",
+      "priorApplicationURL": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Funding-Analyst--BDO-GrantMatch-_JR7208",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Funding-Analyst--BDO-GrantMatch-_JR7208",
+          "status": 200,
+          "finalURL": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Funding-Analyst--BDO-GrantMatch-_JR7208",
+          "title": "",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "CXS exact Funding Analyst (BDO GrantMatch)",
+      "requisitionIdentityStatus": "JR7208 exact in CXS jobPostingInfo",
+      "actualObservedApplicationURL": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Funding-Analyst--BDO-GrantMatch-_JR7208",
+      "actualAccessibility": "Official Workday CXS HTTP200 JSON, canApply=true; UI GET shell",
+      "routeType": "employer Workday",
+      "applicationGate": "Workday applicant account/form step not visible in shell GET.",
+      "exposedFields": [],
+      "finding": "Exact live apply-capable employer CXS posting recovered.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M410-1",
+      "reviewUnit": "M410-1",
+      "expectedEmployer": "PowerON Energy Solutions",
+      "expectedTitle": "Strategic Programs Coordinator",
+      "expectedRequisition": "M410-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M410-1.json",
+      "retainedSourceSHA256": "bbc38177e1dc486871c68a612725e9ffff9263d2b626456fc86246d94c95770d",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M410-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M410-1.json"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=71e069d2a6be7c75",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=71e069d2a6be7c75",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=71e069d2a6be7c75",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=71e069d2a6be7c75",
+          "title": "Strategic Programs Coordinator - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed Apply intermediary",
+      "applicationGate": "Indeed SmartApply available; employer-specific form/login unknown.",
+      "exposedFields": [],
+      "finding": "PowerON Strategic Programs Coordinator Indeed exact page HTTP200 with Indeed SmartApply button; targeted search found same job mirrors, not PowerON ATS URL.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Strategic Programs Coordinator\" PowerON Energy Solutions apply"
+      ]
+    },
+    {
+      "id": "O30C-M423-1",
+      "reviewUnit": "M423-1",
+      "expectedEmployer": "Fitch Ratings",
+      "expectedTitle": "Sustainability Analyst (TOR)",
+      "expectedRequisition": "M423-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M423-1.json",
+      "retainedSourceSHA256": "7ca49c1f56041e69611a4313a4d30b06c0e84a89fb91e9901eabb6d1e809f456",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M423-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M423-1.json"
+      ],
+      "originalListedURL": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+      "priorApplicationURL": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+          "status": 200,
+          "finalURL": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+          "title": "Sustainability Analyst (TOR) Job Details | Fitch Group",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Apply now /talentcommunity/apply/1442478833 visible, but no-session form step not independently exposed; login not assumed.",
+      "exposedFields": [],
+      "finding": "Official exact Sustainability Analyst posting; follow Apply now in normal browser for personal form steps.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M435-1",
+      "reviewUnit": "M435-1",
+      "expectedEmployer": "IMCD Group",
+      "expectedTitle": "HSEQR Analyst",
+      "expectedRequisition": "M435-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M435-1.json",
+      "retainedSourceSHA256": "d05eb1f78980aa110f6f92b26ad5d5adcad5acb8a95c36ee80123004eba05e83",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M435-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M435-1.json"
+      ],
+      "originalListedURL": "https://jobsca.org/analyst_brampton-c117068/2026-10-imcd-group_i4249534693",
+      "priorApplicationURL": "https://jobsca.org/analyst_brampton-c117068/2026-10-imcd-group_i4249534693",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://jobsca.org/analyst_brampton-c117068/2026-10-imcd-group_i4249534693",
+          "status": 403,
+          "finalURL": "https://jobsca.org/analyst_brampton-c117068/2026-10-imcd-group_i4249534693",
+          "title": "Attention Required! | Cloudflare",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "not established from fetched page; retained capture only",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "Original JobsCA HTTP403; LinkedIn exact listing indexed",
+      "routeType": "proxy-blocked JobsCA mirror",
+      "applicationGate": "No employer form/account gate visible; 403 does not prove closure.",
+      "exposedFields": [],
+      "finding": "IMCD HSEQR Analyst jobsca.org URL returned HTTP403. Targeted search found LinkedIn exact Brampton listing but no official IMCD ATS; separate bilingual HSEQR listing may be another req.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"HSEQR Analyst\" IMCD site:careers.imcdgroup.com",
+        "\"HSEQR Analyst\" IMCD Brampton apply"
+      ]
+    },
+    {
+      "id": "O30C-M452-1",
+      "reviewUnit": "M452-1",
+      "expectedEmployer": "QuadReal Property Group",
+      "expectedTitle": "Analyst, Sustainability",
+      "expectedRequisition": "M452-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/sources/review-M452-1.json",
+      "retainedSourceSHA256": "c01f18bd214b1b20398253c4512948ef8f40685c562c33637ac4a8fafa0915cc",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M452-1.json",
+        "/workspace/career-batch-20261030/completion/sources/review-M452-1.json"
+      ],
+      "originalListedURL": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+      "priorApplicationURL": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+          "status": 200,
+          "finalURL": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Analyst--Sustainability_R0006873",
+          "title": "",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "CXS exact Analyst, Sustainability",
+      "requisitionIdentityStatus": "R0006873 exact in CXS jobPostingInfo",
+      "actualObservedApplicationURL": "https://quadreal.wd10.myworkdayjobs.com/QuadReal/job/Toronto/Analyst--Sustainability_R0006873",
+      "actualAccessibility": "Official Workday CXS HTTP200 JSON, canApply=true; UI GET shell",
+      "routeType": "employer Workday",
+      "applicationGate": "Workday form/account step not exposed by shell GET.",
+      "exposedFields": [],
+      "finding": "Exact live apply-capable employer CXS posting recovered.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M001-1",
+      "reviewUnit": "M001-1",
+      "expectedEmployer": "Mosaic North America",
+      "expectedTitle": "Account Manager",
+      "expectedRequisition": "M001-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M001-1.web.txt",
+      "retainedSourceSHA256": "63ada7ab2175bed0f8c0f47d3b95403f4c3e2451f56e2c2a06a1916557784479",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M001-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M001-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/account-manager-at-mosaic-north-america-4479405162",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/account-manager-at-mosaic-north-america-4479405162",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/account-manager-at-mosaic-north-america-4479405162",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/account-manager-at-mosaic-north-america-4479405162",
+          "title": "Account Manager at Mosaic North America — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Mosaic North America Toronto Account Manager exact LinkedIn page HTTP200; public Apply opens LinkedIn sign-in and no employer destination. Mosaic Account Manager XM is a distinct role.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Account Manager\" \"Mosaic North America\" Toronto apply 2026"
+      ]
+    },
+    {
+      "id": "O30C-M025-1",
+      "reviewUnit": "M025-1",
+      "expectedEmployer": "CanPrev",
+      "expectedTitle": "Associate Trade Marketing Manager (Contract)",
+      "expectedRequisition": "M025-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M025-1.web.txt",
+      "retainedSourceSHA256": "bc7d7e1e7a7698e5f9c43f05e68d4aafe905e007eed56581840d0a4aeca1655b",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M025-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M025-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/associate-trade-marketing-manager-contract-at-canprev-4482648814",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/associate-trade-marketing-manager-contract-at-canprev-4482648814",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/associate-trade-marketing-manager-contract-at-canprev-4482648814",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/associate-trade-marketing-manager-contract-at-canprev-4482648814",
+          "title": "Associate Trade Marketing Manager (Contract) at CanPrev — North York, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "CanPrev North York Associate Trade Marketing Manager (Contract) exact LinkedIn page HTTP200; public Apply reveals no employer destination; other CanPrev trade role titles may be distinct vacancies.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Associate Trade Marketing Manager\" CanPrev apply"
+      ]
+    },
+    {
+      "id": "O30C-M028-1",
+      "reviewUnit": "M028-1",
+      "expectedEmployer": "White Bay",
+      "expectedTitle": "Associate Trade Marketing Manager - FDM space",
+      "expectedRequisition": "M028-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M028-1.web.txt",
+      "retainedSourceSHA256": "d791012833b85785e28b87c9e2c3c619bc37d980631ec7308e27a5e22e290737",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M028-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M028-1.web.txt"
+      ],
+      "originalListedURL": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-%2465-70k-plus-comms-685979",
+      "priorApplicationURL": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-%2465-70k-plus-comms-685979",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-%2465-70k-plus-comms-685979",
+          "status": 200,
+          "finalURL": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-%2465-70k-plus-comms-685979",
+          "title": "Associate Trade Marketing Manager | Health & Wellness Space · Whitebay",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-$65-70k-plus-comms-685979/apply",
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "recruiter White Bay apply",
+      "applicationGate": "Exact recruiter posting exposes Apply Now path; GET of application endpoint returned proxy 503, so fields/login unresolved.",
+      "exposedFields": [],
+      "finding": "White Bay exact role Apply Now href resolved; no assertion about completed form accessibility.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M036-1",
+      "reviewUnit": "M036-1",
+      "expectedEmployer": "Mondelēz International",
+      "expectedTitle": "Associate Shopper Marketing Manager",
+      "expectedRequisition": "M036-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M036-1.web.txt",
+      "retainedSourceSHA256": "3126181aadd8c1146da69edf80db4b992d650cb0cc2bada7a29f387f96045e54",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M036-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M036-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=95e6a0a4ee13835c",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=95e6a0a4ee13835c",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=95e6a0a4ee13835c",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=95e6a0a4ee13835c",
+          "title": "Associate Shopper Marketing Manager - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed account continuation required to see company-site destination; employer sign-in unknown.",
+      "exposedFields": [],
+      "finding": "Mondelēz Associate Shopper Marketing Manager exact Indeed page HTTP200; Built In/other mirrors found, no employer requisition route surfaced.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Associate Shopper Marketing Manager\" Mondelez Toronto apply"
+      ]
+    },
+    {
+      "id": "O30C-M060-1",
+      "reviewUnit": "M060-1",
+      "expectedEmployer": "Trivium Group",
+      "expectedTitle": "Marketing Manager",
+      "expectedRequisition": "M060-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M060-1.indexed.txt",
+      "retainedSourceSHA256": "7e90a38d0ad1b0081e0b63171d4a0cfa7829e8075af1e1c26ee39a0690c0a6ab",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M060-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M060-1.indexed.txt"
+      ],
+      "originalListedURL": "https://www.jobs.ca/trivium/jobs/marketing-manager-remote-toronto-ontario-canada-6c7a7514c9a5",
+      "priorApplicationURL": "https://www.jobs.ca/trivium/jobs/marketing-manager-remote-toronto-ontario-canada-6c7a7514c9a5",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/trivium/jobs/marketing-manager-remote-toronto-ontario-canada-6c7a7514c9a5",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/trivium/jobs/marketing-manager-remote-toronto-ontario-canada-6c7a7514c9a5",
+          "title": "Marketing Manager – Remote · Toronto, Ontario, Canada | Trivium Group",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Jobs.ca intermediary form only",
+      "applicationGate": "No employer form/account gate visible; do not POST empty Jobs.ca application.",
+      "exposedFields": [],
+      "finding": "Trivium Group Marketing Manager exact Jobs.ca page HTTP200; local /jobs/marketing-manager-2434266824/apply rejects GET 405. Trivium/M&P Partners mirrors found but no verified employer ATS route; other country roles are distinct.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Marketing Manager\" Trivium Group M&P Partners apply",
+        "site:apply.workable.com/trivium/ \"Marketing Manager\""
+      ]
+    },
+    {
+      "id": "O30C-M065-1",
+      "reviewUnit": "M065-1",
+      "expectedEmployer": "Nestlé",
+      "expectedTitle": "Assistant Marketing Manager, Häagen-Dazs",
+      "expectedRequisition": "M065-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M065-1.web.txt",
+      "retainedSourceSHA256": "37f8abe641a05f09b64f6f8b918ebcdef46c23f0b9c17c48b577131babf20f30",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M065-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M065-1.web.txt"
+      ],
+      "originalListedURL": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+      "priorApplicationURL": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+          "status": 200,
+          "finalURL": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+          "title": "Assistant Marketing Manager, Häagen-Dazs Job Details | Nestle Operational Services Worldwide SA",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+      "actualAccessibility": "Official job detail HTTP200; visible /talentcommunity/apply/1445804833 redirected career home in no-session GET",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Apply form not exposed in no-session request; redirect does not prove mandatory sign-in or closure.",
+      "exposedFields": [],
+      "finding": "Exact official Nestle posting remains readable; direct Apply now step needs normal browser session.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M083-2",
+      "reviewUnit": "M083-2",
+      "expectedEmployer": "Suntory Global Spirits",
+      "expectedTitle": "Associate Brand Manager",
+      "expectedRequisition": "M083-2",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M083-2.web.txt",
+      "retainedSourceSHA256": "fec6025089a6c94329cd5226144246b2ba7cf3dc064d986b3012061993d79adb",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M083-2.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M083-2.web.txt"
+      ],
+      "originalListedURL": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+      "priorApplicationURL": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+          "status": 200,
+          "finalURL": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+          "title": "Associate Brand Manager Job Details | Suntory Global Spirits",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+      "actualAccessibility": "Official job detail HTTP200; visible /talentcommunity/apply/1444064100 redirected career home in no-session GET",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Apply form not exposed by no-session GET; do not infer closure or mandatory sign-in.",
+      "exposedFields": [],
+      "finding": "Exact official Suntory posting; Apply step redirects home in this read-only client.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M083-3",
+      "reviewUnit": "M083-3",
+      "expectedEmployer": "Mars",
+      "expectedTitle": "Associate Brand Manager",
+      "expectedRequisition": "M083-3",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M083-3.web.txt",
+      "retainedSourceSHA256": "0f08ace3be84114b7afee56456b6be2fe78ad5572ae0336a1e0ed0fdfc4f0bae",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M083-3.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M083-3.web.txt"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=f93c648b01528cba",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=f93c648b01528cba",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=f93c648b01528cba",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=f93c648b01528cba",
+          "title": "Associate Brand Manager - Toronto, ON M6J 1G5 - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed says account creation before company site; employer login unknown.",
+      "exposedFields": [],
+      "finding": "Mars Pringles Associate Brand Manager exact Indeed page HTTP200 with Apply on company site button, but no direct Mars ATS target without Indeed continuation. Separate employer variants/aggregators do not prove exact requisition.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Associate Brand Manager\" Pringles Mars Toronto careers"
+      ]
+    },
+    {
+      "id": "O30C-M083-4",
+      "reviewUnit": "M083-4",
+      "expectedEmployer": "Cronos Group",
+      "expectedTitle": "Associate Brand Manager",
+      "expectedRequisition": "M083-4",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M083-4.web.txt",
+      "retainedSourceSHA256": "f69fd7dd6ae5f83517fba90085361665ffbc39b3657c73b82d3654cfbf146b1c",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M083-4.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M083-4.web.txt"
+      ],
+      "originalListedURL": "https://www.jobs.ca/cronos-group-inc/jobs/associate-brand-manager-remote-stayner-ontario-canada-toronto-ontario-can-6cec644bbef6",
+      "priorApplicationURL": "https://www.jobs.ca/cronos-group-inc/jobs/associate-brand-manager-remote-stayner-ontario-canada-toronto-ontario-can-6cec644bbef6",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/cronos-group-inc/jobs/associate-brand-manager-remote-stayner-ontario-canada-toronto-ontario-can-6cec644bbef6",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/cronos-group-inc/jobs/associate-brand-manager-remote-stayner-ontario-canada-toronto-ontario-can-6cec644bbef6",
+          "title": "Associate Brand Manager – $85K–$95K/yr | Cronos Group",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact Associate Brand Manager at Cronos, remote Canada/Toronto, official board",
+      "requisitionIdentityStatus": "Jobvite posting token ol3BAfwj, exact role",
+      "actualObservedApplicationURL": "https://jobs.jobvite.com/cronosgroup/job/ol3BAfwj/apply",
+      "actualAccessibility": "Official Cronos Jobvite board, exact role and /apply page HTTP200",
+      "routeType": "employer Cronos Jobvite direct form",
+      "applicationGate": "No sign-in shown before form; required resume, optional cover letter/social profile; full prescreen step follows.",
+      "exposedFields": [
+        "resume*",
+        "social profile optional",
+        "cover letter optional",
+        "personal information and prescreen steps"
+      ],
+      "finding": "Official Cronos board lists exact job and links direct applicant page; replaces Jobs.ca intermediary.",
+      "checkedAt": "2026-10-30",
+      "additionalEvidenceURLs": [
+        "https://jobs.jobvite.com/cronosgroup/search",
+        "https://jobs.jobvite.com/cronosgroup/job/ol3BAfwj"
+      ]
+    },
+    {
+      "id": "O30C-M094-1",
+      "reviewUnit": "M094-1",
+      "expectedEmployer": "Thomson Reuters",
+      "expectedTitle": "Marketer, ABM",
+      "expectedRequisition": "M094-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M094-1.web.txt",
+      "retainedSourceSHA256": "cf3e0ab62f0fe46856d16e693f2ba377ba3befa3bfe1e6225f601c52d2602784",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M094-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M094-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/marketer-abm-at-thomson-reuters-4478839123",
+      "priorApplicationURL": "https://ca.linkedin.com/jobs/view/marketer-abm-at-thomson-reuters-4478839123",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/marketer-abm-at-thomson-reuters-4478839123",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/marketer-abm-at-thomson-reuters-4478839123",
+          "title": "Marketer, ABM at Thomson Reuters — Toronto, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "LinkedIn offsite gate only",
+      "applicationGate": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+      "exposedFields": [],
+      "finding": "Thomson Reuters Toronto Marketer, ABM LinkedIn exact page HTTP200; public Apply exposes no employer URL. Searches primarily returned US Marketer ABM roles, which are distinct.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Marketer, ABM\" Thomson Reuters careers apply",
+        "site:careers.thomsonreuters.com \"Marketer, ABM\""
+      ]
+    },
+    {
+      "id": "O30C-M133-1",
+      "reviewUnit": "M133-1",
+      "expectedEmployer": "CYBEX",
+      "expectedTitle": "Assistant Marketing Manager (m/f/d)",
+      "expectedRequisition": "M133-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M133-1.web.txt",
+      "retainedSourceSHA256": "a4a9670887b76b52d091c93d8ee0d994a519140848315089c055cac0a88a0d49",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M133-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M133-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.linkedin.com/jobs/view/assistant-marketing-manager-m-f-d-at-cybex-4454269738",
+      "priorApplicationURL": "https://careers.cybex-online.com/job/Assistant-Marketing-Manager-%28mfd%29/1424073733/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.linkedin.com/jobs/view/assistant-marketing-manager-m-f-d-at-cybex-4454269738",
+          "status": 200,
+          "finalURL": "https://ca.linkedin.com/jobs/view/assistant-marketing-manager-m-f-d-at-cybex-4454269738",
+          "title": "Assistant Marketing Mana ger (m/f/d) at CYBEX — Mississauga, Ontario, Canada | LinkedIn Jobs",
+          "error": null
+        },
+        {
+          "kind": "priorApplication",
+          "requestedURL": "https://careers.cybex-online.com/job/Assistant-Marketing-Manager-%28mfd%29/1424073733/",
+          "status": 200,
+          "finalURL": "https://careers.cybex-online.com/job/Assistant-Marketing-Manager-%28mfd%29/1424073733/",
+          "title": "Assistant Marketing Mana ger (m/f/d) Job Details | CYBEX GMBH",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.cybex-online.com/job/Assistant-Marketing-Manager-%28mfd%29/1424073733/",
+      "actualAccessibility": "Official exact job detail HTTP200; visible /talentcommunity/apply/1424073733 redirected career home in no-session GET",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Apply form not exposed in no-session GET; no mandatory sign-in/closure conclusion.",
+      "exposedFields": [],
+      "finding": "Official CYBEX exact posting route recovered from LinkedIn; manual Apply step requires normal browser.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M143-1",
+      "reviewUnit": "M143-1",
+      "expectedEmployer": "PepsiCo",
+      "expectedTitle": "Assistant Marketing Manager: Carbonated Soft Drink Flavours",
+      "expectedRequisition": "M143-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M143-1.mirror.txt",
+      "retainedSourceSHA256": "b4b7efe260ee471b73171f36143378aad6d4b21f5dccd6c20c3216fc5e8cad62",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M143-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M143-1.mirror.txt"
+      ],
+      "originalListedURL": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+      "priorApplicationURL": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+          "status": 403,
+          "finalURL": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+          "title": "403 Forbidden",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "not established from fetched page; retained capture only",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+      "actualAccessibility": "Exact employer URL returned HTTP403 to read-only client; source capture retains full exact ad",
+      "routeType": "employer PepsiCo portal",
+      "applicationGate": "Actual form/login unavailable because employer portal denies GET; do not infer closure.",
+      "exposedFields": [],
+      "finding": "Employer URL and req 470090 known, but access blocked by HTTP403 in this environment.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M207-3",
+      "reviewUnit": "M207-3",
+      "expectedEmployer": "BLAZESOFT",
+      "expectedTitle": "Social Media Manager",
+      "expectedRequisition": "M207-3",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M207-3.web.txt",
+      "retainedSourceSHA256": "dfb9a21ff353c4c70c731c1e6372d93784284200c5d4ddf62da0f3402dad8729",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M207-3.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M207-3.web.txt"
+      ],
+      "originalListedURL": "https://www.jobs.ca/blazesoft/jobs/social-media-manager-vaughan-on-c130e3a04152",
+      "priorApplicationURL": "https://www.jobs.ca/blazesoft/jobs/social-media-manager-vaughan-on-c130e3a04152",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.jobs.ca/blazesoft/jobs/social-media-manager-vaughan-on-c130e3a04152",
+          "status": 200,
+          "finalURL": "https://www.jobs.ca/blazesoft/jobs/social-media-manager-vaughan-on-c130e3a04152",
+          "title": "Social Media Manager - Expired | BLAZESOFT",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "Jobs.ca exact BLAZESOFT page HTTP200 but title explicitly says Social Media Manager - Expired",
+      "routeType": "expired aggregator listing",
+      "applicationGate": "No active Apply on aggregator page; employer route not recovered.",
+      "exposedFields": [],
+      "finding": "Aggregator listing expired; this does not prove employer vacancy closure without official route.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M443-1",
+      "reviewUnit": "M443-1",
+      "expectedEmployer": "Glass, Lewis & Co.",
+      "expectedTitle": "RFP Writer",
+      "expectedRequisition": "M443-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M443-1.web.txt",
+      "retainedSourceSHA256": "ba4f049dd5d18cf445a00c075199f16402d89f128de047bf3c188ea430c7a87e",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M443-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M443-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=c196a3a9d6a4e972",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=c196a3a9d6a4e972",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=c196a3a9d6a4e972",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=c196a3a9d6a4e972",
+          "title": "RFP Writer - Toronto, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed account gate is intermediary only; employer form/login unknown.",
+      "exposedFields": [],
+      "finding": "Glass Lewis Toronto RFP Writer exact Indeed page HTTP200 with Apply on company site; direct employer route withheld until Indeed account continuation. US Kansas City RFP Writer is a different location/req.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"RFP Writer\" Glass Lewis Toronto careers apply"
+      ]
+    },
+    {
+      "id": "O30C-M508-1",
+      "reviewUnit": "M508-1",
+      "expectedEmployer": "Bayshore HealthCare",
+      "expectedTitle": "Manager, Impact (Bayshore Foundation & Sustainability)",
+      "expectedRequisition": "M508-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M508-1.web.txt",
+      "retainedSourceSHA256": "34f4f936da3c782364add6ff17a2791bbb61649708bd04128252a28cd7b3beb4",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M508-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M508-1.web.txt"
+      ],
+      "originalListedURL": "https://ca.indeed.com/viewjob?jk=9f718fd628ec0e34",
+      "priorApplicationURL": "https://ca.indeed.com/viewjob?jk=9f718fd628ec0e34",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://ca.indeed.com/viewjob?jk=9f718fd628ec0e34",
+          "status": 200,
+          "finalURL": "https://ca.indeed.com/viewjob?jk=9f718fd628ec0e34",
+          "title": "Manager, Impact (Bayshore Foundation & Sustainability), - Mississauga, ON - Indeed.com",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": null,
+      "actualAccessibility": "HTTP 200 listing page",
+      "routeType": "Indeed company-site redirect hidden",
+      "applicationGate": "Indeed account continuation needed before company-site redirect; employer form/login unknown.",
+      "exposedFields": [],
+      "finding": "Bayshore Mississauga Manager, Impact exact Indeed page HTTP200 with Apply on company site; no employer ATS URL in page, targeted search found mirrors only.",
+      "checkedAt": "2026-10-30",
+      "targetedQueries": [
+        "\"Manager, Impact\" \"Bayshore Foundation\" apply"
+      ]
+    },
+    {
+      "id": "O30C-M120-1",
+      "reviewUnit": "M120-1",
+      "expectedEmployer": "The Hershey Company",
+      "expectedTitle": "Assistant Marketing Manager - Candy, Mints and Protein",
+      "expectedRequisition": "130888",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M120-1.web.txt",
+      "retainedSourceSHA256": "b9ed29fd44af14d837e60a993a53bdb4104b5de8e9ef759c21a923f44d86cfd6",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M120-1.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M120-1.web.txt"
+      ],
+      "originalListedURL": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+      "priorApplicationURL": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+          "status": 200,
+          "finalURL": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+          "title": "Assistant Marketing Manager - Candy, Mints and Protein Job Details | The Hershey Company",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact title visibly present in fetched page",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+      "actualAccessibility": "Official exact job detail HTTP200; visible /talentcommunity/apply/1443135500 redirected career home in no-session GET",
+      "routeType": "employer SuccessFactors",
+      "applicationGate": "Apply form not exposed in no-session GET; redirect does not prove closure or mandatory login.",
+      "exposedFields": [],
+      "finding": "Exact official Hershey req130888 role remains readable; Apply step requires normal browser session.",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "O30C-M148-ALT",
+      "reviewUnit": "M148-1",
+      "expectedEmployer": "Ringball Corporation",
+      "expectedTitle": "Marketing Coordinator",
+      "expectedRequisition": "M148-1",
+      "retainedSourcePath": "/workspace/career-batch-20261030/completion/remaining207-sources/M148-alt.workopolis.txt",
+      "retainedSourceSHA256": "b390a8f58db652e129423c4e3566b783133a64884c4de9ee54d455c6fb4e60f3",
+      "sourceTrail": [
+        "authoring/search_october30/completion/vacancy-evidence/M148-1-alternative.json",
+        "/workspace/career-batch-20261030/completion/remaining207-sources/M148-alt.workopolis.txt"
+      ],
+      "originalListedURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+      "priorApplicationURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+      "observedPages": [
+        {
+          "kind": "listed",
+          "requestedURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+          "status": 200,
+          "finalURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+          "title": "Marketing Coordinator - Ringball Corporation | Mississauga, ON",
+          "error": null
+        }
+      ],
+      "titleIdentityStatus": "exact fresh Marketing Coordinator title at Ringball; original Corporate-title identity remains unproven",
+      "requisitionIdentityStatus": "not exposed in fetched page",
+      "actualObservedApplicationURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+      "actualAccessibility": "Current exact Ringball Marketing Coordinator page HTTP200; Workopolis Quick Apply /out redirect returned 307 to /api/auth/logout in no-session GET",
+      "routeType": "Workopolis Quick Apply",
+      "applicationGate": "Quick Apply available on Workopolis; login/form step not exposed in no-session request. Do not infer employer account requirement.",
+      "exposedFields": [],
+      "finding": "Current alternate role route remains live on Workopolis; no Ringball employer-direct ATS found. Keep separate from original Corporate-title lead.",
+      "checkedAt": "2026-10-30"
+    }
+  ]
+}

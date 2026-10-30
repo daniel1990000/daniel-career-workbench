@@ -101,7 +101,7 @@ class Journeys(unittest.TestCase):
         self.assertEqual(self.page.locator('details.review-row:visible').count(), 1)
         self.page.locator('#query').fill('')
         self.page.locator('#decision').select_option(label='Source unavailable')
-        self.assertEqual(self.page.locator('details.review-row:visible').count(), 10)
+        self.assertEqual(self.page.locator('details.review-row:visible').count(), 13)
         for a in self.page.locator('article.packet a[href$=".pdf"]').all():
             response = self.context.request.get(self.origin + '/' + a.get_attribute('href'))
             self.assertEqual(response.status, 200)

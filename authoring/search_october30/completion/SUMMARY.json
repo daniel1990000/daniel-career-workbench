@@ -1,20 +1,20 @@
 {
-  "checkedAt": "2026-10-30T05:44:43.359159+00:00",
+  "checkedAt": "2026-10-30T06:30:33.246765+00:00",
   "originalEntries": 594,
   "expandedReviewUnits": 715,
   "decisions": {
-    "Selective stretch": 126,
+    "Selective stretch": 120,
     "Outside scope": 470,
-    "Consider": 33,
-    "Closed": 33,
-    "Source unavailable": 10,
+    "Consider": 32,
+    "Closed": 35,
+    "Source unavailable": 13,
     "Duplicate": 26,
-    "Talent pool": 9,
+    "Talent pool": 10,
     "Prior attempt unconfirmed": 1,
-    "Personal step required": 4,
+    "Personal step required": 5,
     "Already applied": 3
   },
-  "shortlistedOriginalUnits": 159,
+  "shortlistedOriginalUnits": 152,
   "separateCurrentAlternative": 1,
   "preparedPairs": 164,
   "pairedPDFs": 328,
@@ -22,7 +22,7 @@
   "additionalWritingSamplePages": 6,
   "newTrackingRows": 154,
   "existingIdentitiesWithReferenceVersions": 10,
-  "portalConfirmed": 7,
+  "portalConfirmed": 10,
   "applicationEmailsSentInMasterBatch": 5,
   "newUnconfirmedAttempts": [
     "Feathery",
@@ -32,7 +32,7 @@
   ],
   "submittedClaimsRequireActualReceipt": true,
   "priorApplicationHistoryPreserved": true,
-  "profileVersion": "2026-10-30.6",
+  "profileVersion": "2026-10-30.8",
   "sourceUnavailableUnits": [
     "M016-5",
     "M040-6",
@@ -40,9 +40,12 @@
     "M091-1",
     "M137-1",
     "M148-1",
+    "M207-3",
     "M207-4",
     "M250-1",
     "M312-1",
+    "M389-1",
+    "M395-1",
     "M455-1"
   ]
 }

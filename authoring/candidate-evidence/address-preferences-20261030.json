@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-10-30",
+  "userStatement": "for Toronto use 35 little avenue m9n 1k3 Toronto, for Markham jobs or nearby use 50 hollingham road, Markham, l3r 7x4",
+  "confirmed": {
+    "torontoApplicationAddress": {
+      "street": "35 Little Avenue",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9N 1K3",
+      "country": "Canada"
+    },
+    "markhamNearbyApplicationAddress": {
+      "street": "50 Hollingham Road",
+      "city": "Markham",
+      "province": "Ontario",
+      "postalCode": "L3R 7X4",
+      "country": "Canada"
+    }
+  },
+  "limits": "User-authorized application address selection by job location. Does not rewrite historical answers or independently establish residential chronology."
+}

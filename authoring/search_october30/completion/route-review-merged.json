@@ -1,0 +1,1392 @@
+[
+  {
+    "reviewUnit": "M329-1",
+    "packetId": "O30-IPSOS",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M007-1",
+    "packetId": "O30-DENTSU",
+    "checkedAt": "2026-10-30",
+    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 200",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "route slug/requisition aligns; visible page body could not be checked",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M565-5",
+    "packetId": "O30-BELL",
+    "checkedAt": "2026-10-30",
+    "url": "https://jobs.bell.ca/ca/en/job/BECACA432880EXTERNALENCA/Graduate%20Program%202027%20-%20Consumer%20and%20Small%20Business%20(Marketing)",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M103-1",
+    "packetId": "O30-PACIFIC",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M041-1",
+    "packetId": "O30-ARMSTRONG",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M056-2",
+    "packetId": "O30-MCASPHALT",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M131-1",
+    "packetId": "O30-AMAZON",
+    "checkedAt": "2026-10-30",
+    "url": "https://www.amazon.jobs/applicant/jobs/10582349/apply",
+    "finding": "Exact Amazon.jobs role page returns job ID 10582349 and the exact Toronto title; its Apply now target is job-specific and redirects to Amazon SSO. Authentication is required to proceed beyond that redirect; no account or login attempted.",
+    "fieldsAndGates": "Amazon Apply now redirects to Amazon identity provider / SSO sign-in; no application fields inspected and no login attempted.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M185-1",
+    "packetId": "O30-ROGERS",
+    "checkedAt": "2026-10-30",
+    "url": "https://jobs.rogers.com/talentcommunity/apply/1442585700/?locale=en_US",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M211-4",
+    "packetId": "O30-CHEIL",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M276-1",
+    "packetId": "O30-NORTHLAND",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M319-1",
+    "packetId": "O30-WALMART",
+    "checkedAt": "2026-10-30",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Analyst--Walmart-Services_R-2551420-1/",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 200",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M368-1",
+    "packetId": "O30-QUINCE",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M496-1",
+    "packetId": "O30-AURORA",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M061-1",
+    "packetId": "O30-COLLIERS",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M064-7",
+    "packetId": "O30-FITZROVIA",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M139-1",
+    "packetId": "O30-PAMA",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers-peelregion.icims.com/jobs/16215/coordinator%2c-pama-marketing/job?in_iframe=1",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M253-1",
+    "packetId": "O30-INDIGO",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M275-2",
+    "packetId": "O30-DAC",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M317-1",
+    "packetId": "O30-INGRAM",
+    "checkedAt": "2026-10-30",
+    "url": "https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Mississauga-Canada/Junior-Digital-Marketing-Specialist_R-117905",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 200",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M340-1",
+    "packetId": "O30-MOONSHOT",
+    "checkedAt": "2026-10-30",
+    "url": "https://apply.workable.com/moonshot/j/553E57888C/",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M063-1",
+    "packetId": "O30-DANDURAND",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M304-1",
+    "packetId": "O30-CANON",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M008-1",
+    "packetId": "O30C-M008-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://www.google.com/about/careers/applications/apply?jobId=CiUAL2FckVFuFviihkXgNsx1cEQ5MVeUzn1YCaj40oRSK9ku4fuhEjsA9yzvglHrLPcY68p_kbP5hCPrm1be9KgFL-PD9v66JJReyoT8KkoI-L1d9-oxkBukOIm4qTA-OORJLA%3D%3D_V2&loc=CA&title=Account+Strategist&distance=50&employment_type=FULL_TIME&hl=en_US&jlo=en_US&page=1&q&sort_by=date",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M018-1",
+    "packetId": "O30C-M018-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M034-1",
+    "packetId": "O30C-M034-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "title substantially matches; confirm exact requisition on employer route",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M044-1",
+    "packetId": "O30C-M044-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.ey.com/talentcommunity/apply/1413933633/?locale=en_US",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M064-12",
+    "packetId": "O30C-M064-12",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M071-1",
+    "packetId": "O30C-M071-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "no reachable exact application endpoint recovered",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M079-1",
+    "packetId": "O30C-M079-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Content-Specialist--Enterprise_REQ-5216",
+    "finding": "official Workday CXS record identifies the exact role/requisition; candidate-facing Workday URL derived from its site/slug; direct applicant form not independently exposed in this check",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M085-1",
+    "packetId": "O30C-M085-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "employer career/ATS landing page identified, but exact job/application endpoint not recovered",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "role appears in public search evidence; exact role-specific employer application page not independently confirmed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M086-1",
+    "packetId": "O30C-M086-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "title substantially matches; confirm exact requisition on employer route",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M088-1",
+    "packetId": "O30C-M088-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M095-2",
+    "packetId": "O30C-M095-2",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M100-1",
+    "packetId": "O30C-M100-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M102-1",
+    "packetId": "O30C-M102-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_CANADA/job/CAN-Mississauga---Derry-Road-West/Marketing-Operations-Associate-MMS_R-554059-1/apply",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M105-1",
+    "packetId": "O30C-M105-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "employer career/ATS landing page identified, but exact job/application endpoint not recovered",
+    "fieldsAndGates": "Employer-linked ApplyToJobs board reachable only to HTTP 403 in public check; no posting form or fields inspected.",
+    "identityMatch": "role appears in public search evidence; exact role-specific employer application page not independently confirmed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M112-1",
+    "packetId": "O30C-M112-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M113-1",
+    "packetId": "O30C-M113-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Marketing-Specialist--Assurance-Services_JR7162",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 200",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M118-1",
+    "packetId": "O30C-M118-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M129-1",
+    "packetId": "O30C-M129-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M130-1",
+    "packetId": "O30C-M130-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://canada-canoncareers.icims.com/jobs/34744/job?mode=apply",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M130-2",
+    "packetId": "O30C-M130-2",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M132-1",
+    "packetId": "O30C-M132-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.puig.com/opportunity/31521",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "captured source title: Puig Careers",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M140-1",
+    "packetId": "O30C-M140-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://main.cloudsites.brunel.net/en-au/apply?vacancyID=CR-304567",
+    "finding": "Official Brunel role page and candidate application form both opened through web capture. Apply route is job-specific, no account gate surfaced; form asks for name, email, optional phone and resume upload (PDF/DOC/DOCX/RTF under 4 MB). Canada phone prefix is selectable; no values entered.",
+    "fieldsAndGates": "Brunel recruiter application form is public. First/last name, email and resume upload (PDF/DOC/DOCX/RTF under 4 MB); phone marked optional; Seek sign-in is offered as optional autofill. No values entered.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M141-1",
+    "packetId": "O30C-M141-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "employer career/ATS landing page identified, but exact job/application endpoint not recovered",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "role appears in public search evidence; exact role-specific employer application page not independently confirmed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M145-1",
+    "packetId": "O30C-M145-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M146-1",
+    "packetId": "O30C-M146-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M153-1",
+    "packetId": "O30C-M153-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M166-1",
+    "packetId": "O30C-M166-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M167-1",
+    "packetId": "O30C-M167-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://job-boards.greenhouse.io/mitratech/jobs/8286638",
+    "finding": "exact Greenhouse application page returned HTTP 200 in browser; role title matches and the application fields were visible without login; no data entered",
+    "fieldsAndGates": "Public Greenhouse application form visible (HTTP 200). Required starred fields include name, email, country, phone, current Canada residence, Canadian work authorization, LinkedIn URL, website, source, education, sponsorship, start date, relocation, travel, desired CAD base salary, and text consent. Resume and cover-letter upload controls are shown. No values/files entered.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M168-1",
+    "packetId": "O30C-M168-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://job-boards.greenhouse.io/muckrack/jobs/8887161002",
+    "finding": "exact user-facing Greenhouse route identified from matching employer API record; current candidate-facing form route returned network/proxy error or was not separately opened, so availability/form requirements unresolved",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M168-2",
+    "packetId": "O30C-M168-2",
+    "checkedAt": "2026-10-30",
+    "url": "https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/Toronto/Growth-Marketing-Specialist_R-102655",
+    "finding": "official Workday CXS record identifies the exact role/requisition; candidate-facing Workday URL derived from its site/slug; direct applicant form not independently exposed in this check",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M172-1",
+    "packetId": "O30C-M172-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M194-1",
+    "packetId": "O30C-M194-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M197-1",
+    "packetId": "O30C-M197-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Analyst-Online-Customer-Experience--Contract----Future-Opportunities_Req194379/apply?source=Careers.Homedepot.ca",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M214-1",
+    "packetId": "O30C-M214-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M220-1",
+    "packetId": "O30C-M220-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://mlse.wd3.myworkdayjobs.com/en-US/MLSE/job/XMLNAME--C--Email-Marketing---Campaigns-Coordinator_JR0000879",
+    "finding": "official Workday CXS record identifies the exact role/requisition; candidate-facing Workday URL derived from its site/slug; direct applicant form not independently exposed in this check",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M239-1",
+    "packetId": "O30C-M239-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Toronto-Corporate-Office/Analyst--Retail-E-Commerce--Tim-Hortons--Canada_R4029",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M240-4",
+    "packetId": "O30C-M240-4",
+    "checkedAt": "2026-10-30",
+    "url": "https://job-boards.greenhouse.io/levitate/jobs/5441322008",
+    "finding": "exact user-facing Greenhouse route identified from matching employer API record; current candidate-facing form route returned network/proxy error or was not separately opened, so availability/form requirements unresolved",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M242-1",
+    "packetId": "O30C-M242-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M242-2",
+    "packetId": "O30C-M242-2",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M244-1",
+    "packetId": "O30C-M244-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.loblaw.ca/digital-merchandising-specialist-14-months-contract/job/R2000712191",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M257-1",
+    "packetId": "O30C-M257-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M262-1",
+    "packetId": "O30C-M262-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M263-4",
+    "packetId": "O30C-M263-4",
+    "checkedAt": "2026-10-30",
+    "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5455387008",
+    "finding": "exact user-facing Greenhouse route identified from matching employer API record; current candidate-facing form route returned network/proxy error or was not separately opened, so availability/form requirements unresolved",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M271-1",
+    "packetId": "O30C-M271-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.ey.com/talentcommunity/apply/1433174033/?locale=en_US",
+    "finding": "exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved)",
+    "fieldsAndGates": "No form fields confirmed; only the public employer job page or route was inspected.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M275-1",
+    "packetId": "O30C-M275-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M282-1",
+    "packetId": "O30C-M282-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://wd1.myworkdaysite.com/en-US/recruiting/abinbev/CAN/job/Digital-Communication-Specialist_30105395",
+    "finding": "exact route loaded in public browser",
+    "fieldsAndGates": "No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "identityMatch": "not verified from accessible listing; route/source needs employer-side identity confirmation",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M284-1",
+    "packetId": "O30C-M284-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M286-1",
+    "packetId": "O30C-M286-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "third-party/company-board listing reachable; no verified employer ATS destination",
+    "fieldsAndGates": "No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+    "identityMatch": "exact title match observed",
+    "source": "authoring/search_october30/completion/route-review-a-results.json"
+  },
+  {
+    "reviewUnit": "M287-1",
+    "packetId": "O30C-M287-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://galaxy.pkfantares.com/jobs/apply/digital-marketing-associate-141",
+    "finding": "Official PKF jobs page links exact title to /jobs/digital-marketing-associate-141 and direct form; supersedes LinkedIn-only route.",
+    "fieldsAndGates": "No mandatory sign-in seen before form; required name, email, phone and either resume file or LinkedIn profile. Short introduction field exposed.",
+    "identityMatch": "exact Digital Marketing Associate at PKF Antares on official careers page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M289-1",
+    "packetId": "O30C-M289-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Digital-Marketing-Coordinator_JR6071",
+    "finding": "Live employer CXS endpoint establishes exact role and canApply true; prior aggregator route is unnecessary.",
+    "fieldsAndGates": "Workday employer job route recovered; personal sign-in/create-account and form step not yet exposed in GET.",
+    "identityMatch": "CXS exact Digital Marketing Coordinator",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M307-1",
+    "packetId": "O30C-M307-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Mars Digital Merchandiser & Media Analyst Jobs.ca exact page HTTP200; its local /jobs/digital-merchandiser-media-analyst-2419797471/apply endpoint rejects GET with 405 and would require POST. Targeted employer-career search found no exact Mars ATS URL; Indeed and Simplify mirrors are distinct intermediaries.",
+    "fieldsAndGates": "No employer form/account gate observable; do not POST an empty Jobs.ca application.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M311-1",
+    "packetId": "O30C-M311-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Toronto-Ontario-Canada/Associate--Integrated-Media_R15431/apply",
+    "finding": "Weber Shandwick exact role official page links directly to Interpublic Workday R15431.",
+    "fieldsAndGates": "Official Apply Now opens Interpublic Workday; account/form step not confirmed by GET.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M326-1",
+    "packetId": "O30C-M326-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "dentsu Analyst, Media Effectiveness exact title appears on HiroCareers and Built In; targeted Workday search yielded Senior Analyst R1122132, a different role. No exact Analyst employer requisition can be safely bound.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M328-1",
+    "packetId": "O30C-M328-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Omnicom Media Research Analyst NewGrad listing HTTP200 but Apply Now points to Jobright intermediary. Fresh LinkedIn Research Analyst/Consumer Insights listing exists, while Jobs.ca Research Analyst (Media) mirror says expired; no exact employer ATS or req recovered.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M341-1",
+    "packetId": "O30C-M341-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "RemoExperts Canada-specific Remote Marketing Generalist LinkedIn page HTTP200, but public Apply opens contextual LinkedIn sign-in and exposes no employer destination. Other country variants are distinct posts.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M348-1",
+    "packetId": "O30C-M348-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://recruiting.ultipro.ca/TEC5002TECS/JobBoard/d42f4eb0-deb2-4bb0-874b-b574273d04ce/OpportunityDetail?opportunityId=4ee57d86-e71b-4623-8df4-e8870f32a495",
+    "finding": "Exact TSSA listing explicitly links employer UKG OpportunityDetail; accessibility beyond redirect unresolved.",
+    "fieldsAndGates": "Employer UKG form/login not exposed; PublicJobs navigation sign-in does not establish employer sign-in.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M350-1",
+    "packetId": "O30C-M350-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.plancanada.ca/job/Toronto-Specialist%2C-Internal-Communications-%26-Events-%28Term-Contract%29-ON/605940717/",
+    "finding": "Official role page remains readable; its Apply now link did not yield an application form in read-only no-session request.",
+    "fieldsAndGates": "Manual Apply step not exposed in no-session GET; home redirect does not prove required sign-in or job closure.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M351-1",
+    "packetId": "O30C-M351-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Corporate-Communications-Associate-II_R_1515554-1",
+    "finding": "Employer Workday UI route recovered despite 403 CXS; neither closure nor form access established.",
+    "fieldsAndGates": "No form or account requirement observable because endpoint denied access.",
+    "identityMatch": "exact TD role in indexed employer Workday result; HTTP403 live body",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M358-1",
+    "packetId": "O30C-M358-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Postmedia Communications Specialist exact Jobs.ca page HTTP200; local /jobs/communications-specialist-2404992312/apply rejects GET 405. Built In and remote-job mirrors found, no employer-controlled route.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M364-1",
+    "packetId": "O30C-M364-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Postmedia Contra & Local Partnerships Specialist Built In page HTTP200 with exact company/title; BuiltIn.jobPostInit has empty applyUrl and its own Log In to apply buttons. Targeted search found Indeed and remote mirrors but no employer URL.",
+    "fieldsAndGates": "Built In login is intermediary requirement; employer sign-in/form unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M377-1",
+    "packetId": "O30C-M377-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://jobs.ferrero.com/job/North-York-CSU-Specialist-ON/1420397233/",
+    "finding": "Exact North York Ferrero role has employer career route; UK Ferrero page alone was ambiguous, so use North York URL.",
+    "fieldsAndGates": "Ferrero Apply now path exists; form/login not exposed by no-session GET.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M383-1",
+    "packetId": "O30C-M383-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://ats.rippling.com/dialogue-en/jobs/25a42429-2ce8-4f78-bcf7-170c9f187c99",
+    "finding": "Employer Rippling exact job route recovered from targeted search; Built In login is intermediary only.",
+    "fieldsAndGates": "Form/login not exposed due proxy 503.",
+    "identityMatch": "exact Dialogue Program Adoption Advisor in indexed ATS result",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M389-1",
+    "packetId": "O30C-M389-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Retained advert body supports Tétrault role, but mirror header/route is wrong. Official Toronto iCIMS candidate req2384 is now inaccessible (410); no safe verified submission route.",
+    "fieldsAndGates": "Do not apply via misattributed Built In page. Official application form inaccessible; do not infer prior iCIMS req is same captured job.",
+    "identityMatch": "Built In header and company field say McCarthy Building Companies (US), but structured job description and advertText are unmistakably McCarthy Tétrault Canadian law-firm role in Toronto",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M395-1",
+    "packetId": "O30C-M395-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Original Broadcast Media Buyer listing is no longer accepting applications; current generic OMD Buyer route remains separate and unverified.",
+    "fieldsAndGates": "No current Apply for original; LinkedIn contextual sign-in is not employer login evidence.",
+    "identityMatch": "Original source is Broadcast Media Buyer at OMD Canada, not generic Buyer; another Buyer posting would be distinct unless requisition matched",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M419-1",
+    "packetId": "O30C-M419-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://recruiting.ultipro.ca/PIN5100PINCH/JobBoard/9a8366c3-1176-4a5a-a975-6d3d69566f75/OpportunityDetail?opportunityId=2ca1865d-3a1d-4919-b056-d9e08f5e29dc",
+    "finding": "Pinchin employer UKG opportunity recovered from exact title search; normal supported browser needs route inspection.",
+    "fieldsAndGates": "Unsupported-browser page in web fetch; do not infer required sign-in or closure.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M479-1",
+    "packetId": "O30C-M479-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://ellisdon.wd3.myworkdayjobs.com/en-US/Ellis-Don/job/Business-Assurance---Transformation-Coordinator_R2026-01393",
+    "finding": "Official EllisDon Workday URL recovered; still verify 12-month contract and req identity on normal page before uploading.",
+    "fieldsAndGates": "Account/form not exposed; browser route inaccessible to read-only client.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M564-2",
+    "packetId": "O30C-M564-2",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "PepsiCo Marketing 2027 New Grad EmploymentHero page HTTP200 but URL is careerbeacon-demo, not PepsiCo ATS. LinkedIn/Prosple/Joinrs mirrors found; official PepsiCo req for this exact program not recovered. Do not apply via demo.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M565-2",
+    "packetId": "O30C-M565-2",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Employer-confirmed filled vacancy; do not upload or mark submitted.",
+    "fieldsAndGates": "No application form; employer says job filled. Talent community invite is not this role application.",
+    "identityMatch": "exact Bell 2027 Graduate Program Channels title on filled page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M574-1",
+    "packetId": "O30C-M574-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/ECommerce-Brand-Advocate-Analyst_Req191795/apply?source=Careers.Homedepot.ca",
+    "finding": "Official Home Depot page exposes exact Workday Apply link despite French-language rendering.",
+    "fieldsAndGates": "Workday Apply destination exposed; actual account/form step not inspected.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M579-2",
+    "packetId": "O30C-M579-2",
+    "checkedAt": "2026-10-30",
+    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Marketing-Intern_R58007",
+    "finding": "Exact official Marketing Intern application route recovered; source says enrollment in or recent completion of related degree program.",
+    "fieldsAndGates": "Workday account/form step not inspected; official page also offers Olivia chat-to-apply as optional alternative.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M020-1",
+    "packetId": "O30C-M020-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://apply.workable.com/levelagency/j/08C6C1A89D/apply/",
+    "finding": "Exact official employer Workable application route recovered from Level Agency careers.",
+    "fieldsAndGates": "Workable form fields not exposed by GET/initial read-only browser render; cookie prompt appeared, not an account gate.",
+    "identityMatch": "exact Account Coordinator (Performance Marketing Agency) on employer career page and Workable",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M033-1",
+    "packetId": "O30C-M033-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Yoh Bilingual French/English Marketing Coordinator LinkedIn exact page HTTP200; public Apply exposes LinkedIn sign-in, no recruiter/employer destination. Bilingual requirement remains a substantive suitability gate for beginner French.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M035-1",
+    "packetId": "O30C-M035-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Mastercard Toronto Associate Managing Consultant Marketing Indeed exact page HTTP200 with Apply on company site button; Indeed JSON has no direct target until account continuation. Search surfaced Mastercard R-275725 in Purchase, US, a distinct vacancy; no Toronto employer requisition bound.",
+    "fieldsAndGates": "Indeed says account creation before continuing to company; this is an Indeed gate, not proof of Mastercard account requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M045-1",
+    "packetId": "O30C-M045-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Bimbo Canada Revenue Growth Management Analyst exact Indeed page HTTP200 with Indeed SmartApply link. Bimbo careers search did not identify matching requisition; no employer ATS route established.",
+    "fieldsAndGates": "Indeed application route is exposed; employer-specific login or form unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M053-1",
+    "packetId": "O30C-M053-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5222458007",
+    "finding": "Greenhouse direct form exposed; normal screening questions require truthful applicant-specific answers.",
+    "fieldsAndGates": "No sign-in before form. Required name, email, location, Canada-or-USA legal work eligibility, employee referral and base salary expectation; resume attachment available.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M056-1",
+    "packetId": "O30C-M056-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.kula.ai/mappedin/54692-content-marketing-specialist",
+    "finding": "Direct Kula application form is accessible without login; includes a required company-knowledge personal writing answer.",
+    "fieldsAndGates": "No sign-in before form. Required first name, last name, email, LinkedIn URL, resume, What do you know about Mappedin? answer, Canada location yes/no, salary expectation and start date. Phone and cover letter appear optional.",
+    "identityMatch": "exact Content Marketing Specialist at Mappedin on employer Kula",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M074-1",
+    "packetId": "O30C-M074-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+    "finding": "CXS proves exact live apply-capable employer posting, correcting blank frontend impression.",
+    "fieldsAndGates": "Workday UI/apply step not exposed by shell GET; no mandatory login conclusion.",
+    "identityMatch": "CXS exact Digital Product Analyst, Marketing Automation",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M092-1",
+    "packetId": "O30C-M092-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Metro Advisor eCommerce Growth Ontario - Food Basics exact Indeed page HTTP200 with Indeed SmartApply link; targeted official Metro search did not expose an employer job URL. Distinct M248 Marketplaces role should not be merged.",
+    "fieldsAndGates": "Indeed SmartApply available, employer ATS form not established.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M093-1",
+    "packetId": "O30C-M093-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Flywheel Commerce Specialist original jobsca.org route HTTP403. Targeted Greenhouse search found Flywheel Digital board, but current boards-api response contains no Commerce Specialist; an indexed Greenhouse 4964358008 is Senior Business Manager in Arkansas, not this role.",
+    "fieldsAndGates": "No exact active employer form; absence on current board does not alone prove closure.",
+    "identityMatch": "not established from fetched page; retained capture only",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M110-1",
+    "packetId": "O30C-M110-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Elevation Pictures Content & Creator Marketing Coordinator exact Indeed page HTTP200 with company-site Apply button; LinkedIn and Workopolis mirrors found, but no employer ATS URL.",
+    "fieldsAndGates": "Indeed account continuation may be required to reveal destination; not an employer sign-in gate.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M111-1",
+    "packetId": "O30C-M111-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://recruiting.ultipro.ca/YMC5001YMGT/JobBoard/7fde8f3e-7920-4d9d-8394-87bd44cc2330/OpportunityDetail?opportunityId=db27858f-87e5-41b7-9245-64d83ba3e7b1&postingId=e49020e1-f84d-4f75-8ef2-dec4eb7d9c4e",
+    "finding": "Use YMCA employer UKG link rather than Applyify intermediary auto-apply.",
+    "fieldsAndGates": "Employer form/login unresolved; Applyify site login and auto-apply are unrelated to employer route.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M138-1",
+    "packetId": "O30C-M138-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Ontario Tech Limited-Term Special Projects Coordinator LinkedIn exact page HTTP200; public Apply modal requires LinkedIn continuation and reveals no university job req. Local board mirrors found but no official URL.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M192-1",
+    "packetId": "O30C-M192-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Search-Engine-Optimization-Analyst--6-month-contract-_Req196866-1/apply?source=Careers.Homedepot.ca",
+    "finding": "Exact official 6-month SEO Analyst posting links Workday Apply Now.",
+    "fieldsAndGates": "Workday account/form step not exposed by listing GET.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M196-1",
+    "packetId": "O30C-M196-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Prior URL is a SmartRecruiters-hosted PDF position description, not an application. Targeted search found the LinkedIn role Communications & Social Media Specialist (Fixed Term Mat Leave Coverage) but no exact SmartRecruiters job page; no safe employer submission route recovered.",
+    "fieldsAndGates": "No employer application route from attachment; requires SmartRecruiters job-page recovery.",
+    "identityMatch": "PDF attachment alone cannot establish active vacancy/application route",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M203-1",
+    "packetId": "O30C-M203-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Global Technical Talent Digital Marketing Content Writer LinkedIn exact page HTTP200; no external recruiter application URL visible publicly; search found the same LinkedIn listing only.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M205-1",
+    "packetId": "O30C-M205-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.publicisgroupe.com/jobs/175333?lang=en-US",
+    "finding": "Official Publicis route recovered, but accessibility and current availability remain unconfirmed.",
+    "fieldsAndGates": "Actual form/login not exposed due portal access denial.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M211-1",
+    "packetId": "O30C-M211-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://lg2.recruitee.com/o/cw-to",
+    "finding": "Direct form exposed. Work authorization question is nuanced for time-limited open permit and needs truthful applicant review.",
+    "fieldsAndGates": "No sign-in before form. Required name, email, phone, CV; personal answers on Canada permanent full-time work authorization, French, English, office, opportunity type, current employment and salary; portfolio link optional. Interpret temporary open permit answer with applicant.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M237-1",
+    "packetId": "O30C-M237-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Beanfield Digital Experience Specialist, Web & Optimization LinkedIn exact page HTTP200; public Apply does not disclose employer ATS destination, and targeted search found no matching official job route.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M248-1",
+    "packetId": "O30C-M248-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Metro Advisor eCommerce Growth, Marketplaces Ontario exact JobLeads page HTTP200; targeted search yields separate Indeed Marketplaces listing but not a Metro ATS URL. Preserve distinction from M092 Food Basics role.",
+    "fieldsAndGates": "JobLeads application/sign-in may be intermediary; employer form unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M274-1",
+    "packetId": "O30C-M274-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://easyapply.co/a/e1811467-8113-4bfd-8837-88bc0529b125",
+    "finding": "Official Snaplii board links exact role to EasyApply posting, replacing Indeed-only route.",
+    "fieldsAndGates": "GetHired/EasyApply page exposes résumé upload and email with Apply Now; existing-account Login to Apply is optional. Indeed Apply is another option. No form submission attempted.",
+    "identityMatch": "exact role and Snaplii employer on direct portal",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M280-1",
+    "packetId": "O30C-M280-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://dentsuaegis.wd3.myworkdayjobs.com/fr-FR/DAN_GLOBAL/job/Buyer--Digital_R1124577",
+    "finding": "Employer Workday route recovered; live availability not confirmed from shell.",
+    "fieldsAndGates": "Form/login cannot be inspected in this environment.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M293-1",
+    "packetId": "O30C-M293-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Performance-Media-Associate--Planning_R15264",
+    "finding": "Critical Mass exact official page links Interpublic Workday R15264.",
+    "fieldsAndGates": "Workday form/account step not exposed by initial read-only GET.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M339-1",
+    "packetId": "O30C-M339-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://ross-video.ttcportals.com/jobs/18063406-marketing-automation-specialist",
+    "finding": "Employer portal route recovered from targeted search; prior Jobrapido points to LinkedIn intermediary.",
+    "fieldsAndGates": "Employer form/login not exposed due proxy503.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M353-1",
+    "packetId": "O30C-M353-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://iaemup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CAMH/job/1988",
+    "finding": "Exact employer Oracle route exists, but frontend did not render in this environment.",
+    "fieldsAndGates": "No applicant fields or sign-in visible in blank shell; do not infer closure or mandatory account.",
+    "identityMatch": "exact CAMH Communications Coordinator - Public Affairs indexed official Oracle URL",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M362-1",
+    "packetId": "O30C-M362-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://employment-mackenziehealth.icims.com/jobs/19059/2026-19059/job",
+    "finding": "Official Mackenzie Health Foundation iCIMS route recovered from targeted search.",
+    "fieldsAndGates": "Employer form/login not exposed due proxy503.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M403-1",
+    "packetId": "O30C-M403-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Funding-Analyst--BDO-GrantMatch-_JR7208",
+    "finding": "Exact live apply-capable employer CXS posting recovered.",
+    "fieldsAndGates": "Workday applicant account/form step not visible in shell GET.",
+    "identityMatch": "CXS exact Funding Analyst (BDO GrantMatch)",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M410-1",
+    "packetId": "O30C-M410-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "PowerON Strategic Programs Coordinator Indeed exact page HTTP200 with Indeed SmartApply button; targeted search found same job mirrors, not PowerON ATS URL.",
+    "fieldsAndGates": "Indeed SmartApply available; employer-specific form/login unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M423-1",
+    "packetId": "O30C-M423-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+    "finding": "Official exact Sustainability Analyst posting; follow Apply now in normal browser for personal form steps.",
+    "fieldsAndGates": "Apply now /talentcommunity/apply/1442478833 visible, but no-session form step not independently exposed; login not assumed.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M435-1",
+    "packetId": "O30C-M435-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "IMCD HSEQR Analyst jobsca.org URL returned HTTP403. Targeted search found LinkedIn exact Brampton listing but no official IMCD ATS; separate bilingual HSEQR listing may be another req.",
+    "fieldsAndGates": "No employer form/account gate visible; 403 does not prove closure.",
+    "identityMatch": "not established from fetched page; retained capture only",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M452-1",
+    "packetId": "O30C-M452-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://quadreal.wd10.myworkdayjobs.com/QuadReal/job/Toronto/Analyst--Sustainability_R0006873",
+    "finding": "Exact live apply-capable employer CXS posting recovered.",
+    "fieldsAndGates": "Workday form/account step not exposed by shell GET.",
+    "identityMatch": "CXS exact Analyst, Sustainability",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M001-1",
+    "packetId": "O30C-M001-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Mosaic North America Toronto Account Manager exact LinkedIn page HTTP200; public Apply opens LinkedIn sign-in and no employer destination. Mosaic Account Manager XM is a distinct role.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M025-1",
+    "packetId": "O30C-M025-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "CanPrev North York Associate Trade Marketing Manager (Contract) exact LinkedIn page HTTP200; public Apply reveals no employer destination; other CanPrev trade role titles may be distinct vacancies.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M028-1",
+    "packetId": "O30C-M028-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://www.whitebay.com.au/job/associate-trade-marketing-manager-health-and-wellness-space-permanent-position-hybrid-north-york-on-$65-70k-plus-comms-685979/apply",
+    "finding": "White Bay exact role Apply Now href resolved; no assertion about completed form accessibility.",
+    "fieldsAndGates": "Exact recruiter posting exposes Apply Now path; GET of application endpoint returned proxy 503, so fields/login unresolved.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M036-1",
+    "packetId": "O30C-M036-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Mondelēz Associate Shopper Marketing Manager exact Indeed page HTTP200; Built In/other mirrors found, no employer requisition route surfaced.",
+    "fieldsAndGates": "Indeed account continuation required to see company-site destination; employer sign-in unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M060-1",
+    "packetId": "O30C-M060-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Trivium Group Marketing Manager exact Jobs.ca page HTTP200; local /jobs/marketing-manager-2434266824/apply rejects GET 405. Trivium/M&P Partners mirrors found but no verified employer ATS route; other country roles are distinct.",
+    "fieldsAndGates": "No employer form/account gate visible; do not POST empty Jobs.ca application.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M065-1",
+    "packetId": "O30C-M065-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://jobdetails.nestle.com/job/North-York-Assistant-Marketing-Manager%2C-H%C3%A4agen-Dazs-ON/1445804833/",
+    "finding": "Exact official Nestle posting remains readable; direct Apply now step needs normal browser session.",
+    "fieldsAndGates": "Apply form not exposed in no-session request; redirect does not prove mandatory sign-in or closure.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M083-2",
+    "packetId": "O30C-M083-2",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.suntoryglobalspirits.com/job/Toronto-Associate-Brand-Manager-ON/1444064100/",
+    "finding": "Exact official Suntory posting; Apply step redirects home in this read-only client.",
+    "fieldsAndGates": "Apply form not exposed by no-session GET; do not infer closure or mandatory sign-in.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M083-3",
+    "packetId": "O30C-M083-3",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Mars Pringles Associate Brand Manager exact Indeed page HTTP200 with Apply on company site button, but no direct Mars ATS target without Indeed continuation. Separate employer variants/aggregators do not prove exact requisition.",
+    "fieldsAndGates": "Indeed says account creation before company site; employer login unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M083-4",
+    "packetId": "O30C-M083-4",
+    "checkedAt": "2026-10-30",
+    "url": "https://jobs.jobvite.com/cronosgroup/job/ol3BAfwj/apply",
+    "finding": "Official Cronos board lists exact job and links direct applicant page; replaces Jobs.ca intermediary.",
+    "fieldsAndGates": "No sign-in shown before form; required resume, optional cover letter/social profile; full prescreen step follows.",
+    "identityMatch": "exact Associate Brand Manager at Cronos, remote Canada/Toronto, official board",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M094-1",
+    "packetId": "O30C-M094-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Thomson Reuters Toronto Marketer, ABM LinkedIn exact page HTTP200; public Apply exposes no employer URL. Searches primarily returned US Marketer ABM roles, which are distinct.",
+    "fieldsAndGates": "No employer applicant form or employer account gate exposed; any intermediary sign-in does not prove an employer requirement.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M133-1",
+    "packetId": "O30C-M133-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.cybex-online.com/job/Assistant-Marketing-Manager-%28mfd%29/1424073733/",
+    "finding": "Official CYBEX exact posting route recovered from LinkedIn; manual Apply step requires normal browser.",
+    "fieldsAndGates": "Apply form not exposed in no-session GET; no mandatory sign-in/closure conclusion.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M143-1",
+    "packetId": "O30C-M143-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://www.pepsicojobs.com/main/jobs/470090?lang=en-us",
+    "finding": "Employer URL and req 470090 known, but access blocked by HTTP403 in this environment.",
+    "fieldsAndGates": "Actual form/login unavailable because employer portal denies GET; do not infer closure.",
+    "identityMatch": "not established from fetched page; retained capture only",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M207-3",
+    "packetId": "O30C-M207-3",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Aggregator listing expired; this does not prove employer vacancy closure without official route.",
+    "fieldsAndGates": "No active Apply on aggregator page; employer route not recovered.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M443-1",
+    "packetId": "O30C-M443-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Glass Lewis Toronto RFP Writer exact Indeed page HTTP200 with Apply on company site; direct employer route withheld until Indeed account continuation. US Kansas City RFP Writer is a different location/req.",
+    "fieldsAndGates": "Indeed account gate is intermediary only; employer form/login unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M508-1",
+    "packetId": "O30C-M508-1",
+    "checkedAt": "2026-10-30",
+    "url": null,
+    "finding": "Bayshore Mississauga Manager, Impact exact Indeed page HTTP200 with Apply on company site; no employer ATS URL in page, targeted search found mirrors only.",
+    "fieldsAndGates": "Indeed account continuation needed before company-site redirect; employer form/login unknown.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M120-1",
+    "packetId": "O30C-M120-1",
+    "checkedAt": "2026-10-30",
+    "url": "https://careers.thehersheycompany.com/job/Mississauga-Associate-Marketing-Manager-Candy%2C-Mints-and-Protein-Onta/1443135500/",
+    "finding": "Exact official Hershey req130888 role remains readable; Apply step requires normal browser session.",
+    "fieldsAndGates": "Apply form not exposed in no-session GET; redirect does not prove closure or mandatory login.",
+    "identityMatch": "exact title visibly present in fetched page",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  },
+  {
+    "reviewUnit": "M148-1",
+    "packetId": "O30C-M148-ALT",
+    "checkedAt": "2026-10-30",
+    "url": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+    "finding": "Current alternate role route remains live on Workopolis; no Ringball employer-direct ATS found. Keep separate from original Corporate-title lead.",
+    "fieldsAndGates": "Quick Apply available on Workopolis; login/form step not exposed in no-session request. Do not infer employer account requirement.",
+    "identityMatch": "exact fresh Marketing Coordinator title at Ringball; original Corporate-title identity remains unproven",
+    "source": "authoring/search_october30/completion/route-review-b-results.json"
+  }
+]
