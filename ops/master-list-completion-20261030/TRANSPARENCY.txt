@@ -1,0 +1,57 @@
+30 October job-list and application breakdown
+
+594 supplied grouped entries expanded into715 role/employer review units. These are not715 proven distinct live vacancies. Every review unit has a recorded disposition.
+
+Initial review decisions:
+Selective stretch: 120
+Outside scope: 470
+Consider: 32
+Closed: 35
+Source unavailable: 13
+Duplicate: 26
+Talent pool: 10
+Prior attempt unconfirmed: 1
+Personal step required: 5
+Already applied: 3
+
+Shortlist:152 original review units (32 Consider,120 Selective stretch), plus1 separately labelled current Ringball alternative.
+Prepared:165 resume/cover pairs, including held/reference versions,330 paired PDFs plus2 writing-sample PDFs.332PDF files /343 actual pages independently reviewed.
+
+Application follow-through, all165 prepared identities covered:
+Employer-confirmed portal applications:43
+Gmail Sent-verified master-batch application emails:5 (delivery verified; employer acknowledgement not established)
+Portal Submit attempts without receipt:9 (do not repeat blindly)
+Remaining identities with explicit access/screening/history/reference outcomes:108
+
+Exact application states:
+account_access_required: 1
+already_applied: 1
+application_route_access_failed: 45
+application_route_error: 2
+current_exact_vacancy_unavailable: 1
+email_sent_receipt_unconfirmed: 5
+employer_account_access_required: 2
+employer_account_creation_error: 1
+employer_form_error: 1
+employer_route_access_failed: 10
+employer_route_error: 1
+human_verification_required: 10
+intermediary_signin_required: 12
+personal_attestation_required: 1
+portal_submitted_receipt_confirmed: 43
+posting_closed: 3
+prior_same_title_application_receipt_found: 1
+reference_only: 3
+required_document_missing: 1
+required_fact_or_route_clarification: 2
+source_application_route_unresolved: 9
+submission_attempt_unconfirmed: 1
+submission_unconfirmed: 8
+verification_service_error: 1
+
+Latest portal confirmations: EY Social, YMCA, Suntory, Plan International, Puig, CYBEX and Osler.
+Bell Marketing transcript: user deferred until later. Trimble answers No/No/No saved and application confirmed.
+
+Publication: owner-private version73 is live from cf639e4a24ffe517296da974db5d49990b126adf. Full exact-source checks passed; both Git mirrors verified. Earlier failed connection/audit attempts are preserved.
+
+Every prepared identity is itemized in application_progress.csv; every original review unit is itemized in complete_review.csv.

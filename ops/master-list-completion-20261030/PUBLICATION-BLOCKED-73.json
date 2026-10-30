@@ -22,5 +22,13 @@
     "nativeSourcePush": "503 upstream remote connection failure",
     "githubSourcePush": "503 upstream remote connection failure",
     "failedValidationReport": "work/master-list-completion-73/report.json"
+  },
+  "resolution": {
+    "resolvedAt": "2026-10-30T11:03:54.550793+00:00",
+    "sourceMirrors": "Both exact final source heads verified",
+    "validation": "ops/master-list-completion-20261030/VALIDATION-73.json",
+    "deployment": "ops/master-list-completion-20261030/RELEASE-73.json",
+    "hostedReadback": "ops/master-list-completion-20261030/HOSTED-READBACK-73.json",
+    "status": "Resolved; owner-private version73 succeeded. Earlier failures are preserved as dated evidence."
   }
 }
