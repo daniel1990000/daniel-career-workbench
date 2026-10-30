@@ -1,0 +1,28 @@
+{
+  "pairId": "O30C-M452-1",
+  "checkedAt": "2026-10-30T08:25:33.297338+00:00",
+  "accountCreationAttempted": true,
+  "accountCreated": null,
+  "observed": "Create Account returned to email/password sign-in; one sign-in with newly generated password returned wrong email/password or account locked. Existing owner account/creation outcome unresolved.",
+  "applicationSubmitted": false,
+  "applicantDocumentsUploaded": false,
+  "accountAccessRequired": true,
+  "noPasswordResetAttempted": true,
+  "priorReceiptFound": {
+    "messageId": "1a0b7317f0206a62",
+    "receivedAt": "2026-09-19T01:04:28+00:00",
+    "employer": "QuadReal",
+    "title": "Analyst, Sustainability",
+    "requisitionNotInEmail": true
+  },
+  "doNotRepeat": true,
+  "historyReconciliationRequired": true,
+  "url": "https://quadreal.wd10.myworkdayjobs.com/en-US/QuadReal/job/Toronto/Analyst--Sustainability_R0006873",
+  "retainedHistoricalState": {
+    "uid": "cdb476948ddf24e7dd60",
+    "record": "PAST-010",
+    "doneMarkedAt": "2026-09-19T17:18:00Z",
+    "initialStage": "Previously found",
+    "preserved": true
+  }
+}

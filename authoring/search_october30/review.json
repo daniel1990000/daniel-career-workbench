@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T08:20:43.704004+00:00",
+  "checkedAt": "2026-10-30T08:58:37.253658+00:00",
   "scope": "All594supplied bullets retained as715expanded role/employer review units. These are not715proven distinct live vacancies. Every unit has an explicit completed screen or specific source/personal/talent-pool disposition; hiring outcomes are not predicted.",
   "counts": {
     "originalEntries": 594,
@@ -25,9 +25,9 @@
     "PDFs": 330,
     "newTrackedRows": 155,
     "existingIdentitiesWithNewReferencePairs": 10,
-    "applicationsSubmitted": 20,
+    "applicationsSubmitted": 25,
     "applicationEmailsSent": 5,
-    "portalSubmissions": 20,
+    "portalSubmissions": 25,
     "shortlistedUnits": 152,
     "additionalIdentifiedAlternatives": 1,
     "additionalWritingSamplePDFs": 2,
@@ -8649,7 +8649,7 @@
       "searchReference": "",
       "sourceMatches": [],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. CXS proves exact live apply-capable employer posting, correcting blank frontend impression. Application access: Workday UI/apply step not exposed by shell GET; no mandatory login conclusion.",
+      "nextAction": "Employer account access required. Normal account creation returned to sign-in. One sign-in with the newly generated password failed; account creation versus existing owner account unresolved. No application or documents submitted, no password reset attempted.",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M074-1.json",
       "completionReview": true,
       "packetId": "O30C-M074-1"
@@ -10874,7 +10874,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Submitted; employer confirmation received 2026-10-30T08:24:35.108149+00:00. Do not repeat.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M113-1.json",
       "completionReview": true,
@@ -13481,7 +13481,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. official Workday CXS record identifies the exact role/requisition; candidate-facing Workday URL derived from its site/slug; direct applicant form not independently exposed in this check Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Submitted; employer confirmation received 2026-10-30T08:40:41.003770+00:00. Do not repeat.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M168-2.json",
       "completionReview": true,
@@ -16718,7 +16718,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved) Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Required form answer pending. Required previous-employer question awaits one user fact. No answer or final Submit entered; normal account created and contact draft saved. Other applications continue.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M239-1.json",
       "completionReview": true,
@@ -19071,7 +19071,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. exact route loaded in public browser Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Required form answer pending. Required citizenship-country selector awaits the country of citizenship. Canadian work permit does not establish citizenship. Reviewed resume and cover are uploaded; no final Submit action.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M282-1.json",
       "completionReview": true,
@@ -19436,7 +19436,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. Live employer CXS endpoint establishes exact role and canApply true; prior aggregator route is unnecessary. Application access: Workday employer job route recovered; personal sign-in/create-account and form step not yet exposed in GET.",
+      "nextAction": "Submitted; employer confirmation received 2026-10-30T08:44:35.944084+00:00. Do not repeat.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M289-1.json",
       "mandatoryCriteria": [
@@ -20045,7 +20045,7 @@
       "checkedAt": "2026-10-30",
       "source": "User-supplied master list",
       "url": "https://maplestack.ca/jobs/canon-ca/loyalty-program-associate-specialist-hybrid",
-      "applicationUrl": "https://maplestack.ca/jobs/canon-ca/loyalty-program-associate-specialist-hybrid",
+      "applicationUrl": "https://canada-canoncareers.icims.com/jobs/34860/job?mode=apply",
       "candidateEvidence": [
         "See role-specific resume and independent review."
       ],
@@ -20076,7 +20076,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. third-party/company-board listing reachable; no verified employer ATS destination Application access: No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+      "nextAction": "Submitted; employer confirmation received 2026-10-30T08:52:50.336154+00:00. Do not repeat.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "selected-source-map.json",
       "mandatoryCriteria": [
@@ -20626,7 +20626,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Submitted; employer confirmation received 2026-10-30T08:37:12.169782+00:00. Do not repeat.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "selected-source-map.json",
       "mandatoryCriteria": [
@@ -20714,7 +20714,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "nextAction": "Employer account access required. Normal account creation returned to sign-in; one sign-in with a newly generated password failed. Account creation versus existing owner account unresolved. No documents or application submitted; no password reset attempted.",
       "auditSource": "remaining-decisions.json",
       "sourceReference": "selected-source-map.json",
       "mandatoryCriteria": [
@@ -27594,7 +27594,7 @@
         }
       ],
       "sourceMatchesLabel": "Possible search matches; identity and full requirements are not verified.",
-      "nextAction": "Prepared; not submitted. Exact live apply-capable employer CXS posting recovered. Application access: Workday form/account step not exposed by shell GET.",
+      "nextAction": "Prior same-title receipt; reconcile history. Gmail employer receipt on 19 September 2026 acknowledges Analyst, Sustainability. Email does not identify a requisition. Hold this exact current role until history is reconciled; no new application submitted. Employer account sign-in also remains unresolved.",
       "sourceReference": "authoring/search_october30/completion/vacancy-evidence/M452-1.json",
       "completionReview": true,
       "packetId": "O30C-M452-1"
@@ -35249,7 +35249,7 @@
       "location": "Mississauga, ON",
       "pay": "C$64,700–88,990",
       "applicationUrl": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Analyst--Walmart-Services_R-2551420-1/",
-      "applicationStatus": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Employer account access required. Normal account creation returned to sign-in; one sign-in with a newly generated password failed. Account creation versus existing owner account unresolved. No documents or application submitted; no password reset attempted.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T04:38:05.539920+00:00",
         "status": 200,
@@ -35709,7 +35709,7 @@
       "location": "Mississauga, ON; three office days",
       "pay": "C$56,000–60,000",
       "applicationUrl": "https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Mississauga-Canada/Junior-Digital-Marketing-Specialist_R-117905",
-      "applicationStatus": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Submitted; employer confirmation received 2026-10-30T08:37:12.169782+00:00. Do not repeat.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T04:38:50.842588+00:00",
         "status": 200,
@@ -35957,8 +35957,8 @@
       ],
       "location": "Brampton, ON; three office days",
       "pay": "C$58,700–62,000",
-      "applicationUrl": "https://maplestack.ca/jobs/canon-ca/loyalty-program-associate-specialist-hybrid",
-      "applicationStatus": "Prepared; not submitted. third-party/company-board listing reachable; no verified employer ATS destination Application access: No employer application form exposed; any sign-in controls on third-party listing pages are not evidence of mandatory employer login.",
+      "applicationUrl": "https://canada-canoncareers.icims.com/jobs/34860/job?mode=apply",
+      "applicationStatus": "Submitted; employer confirmation received 2026-10-30T08:52:50.336154+00:00. Do not repeat.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T04:38:56.548172+00:00",
         "status": 200,
@@ -36785,7 +36785,7 @@
       "location": "Toronto/GTA",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "current exact full advert",
-      "applicationStatus": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 200 Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Submitted; employer confirmation received 2026-10-30T08:24:35.108149+00:00. Do not repeat.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:09:42.687243+00:00",
         "status": 503,
@@ -37481,7 +37481,7 @@
       "location": "Toronto/GTA",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "current exact full advert",
-      "applicationStatus": "Prepared; not submitted. official Workday CXS record identifies the exact role/requisition; candidate-facing Workday URL derived from its site/slug; direct applicant form not independently exposed in this check Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Submitted; employer confirmation received 2026-10-30T08:40:41.003770+00:00. Do not repeat.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:09:46.806540+00:00",
         "status": 503,
@@ -37801,7 +37801,7 @@
       "location": "Toronto/GTA",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "current exact full advert",
-      "applicationStatus": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved) Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Required form answer pending. Required previous-employer question awaits one user fact. No answer or final Submit entered; normal account created and contact draft saved. Other applications continue.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:09:48.321817+00:00",
         "status": 503,
@@ -38309,7 +38309,7 @@
       "location": "Toronto onsite five days",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "targeted exact full web advert",
-      "applicationStatus": "Prepared; not submitted. exact route loaded in public browser Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+      "applicationStatus": "Required form answer pending. Required citizenship-country selector awaits the country of citizenship. Canadian work permit does not establish citizenship. Reviewed resume and cover are uploaded; no final Submit action.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:09:52.552727+00:00",
         "status": 503,
@@ -38497,7 +38497,7 @@
       "location": "not confirmed from captured body",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "current exact full advert",
-      "applicationStatus": "Prepared; not submitted. Live employer CXS endpoint establishes exact role and canApply true; prior aggregator route is unnecessary. Application access: Workday employer job route recovered; personal sign-in/create-account and form step not yet exposed in GET.",
+      "applicationStatus": "Submitted; employer confirmation received 2026-10-30T08:44:35.944084+00:00. Do not repeat.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:09:53.593361+00:00",
         "status": 503,
@@ -39846,7 +39846,7 @@
       "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "official full text recovered via public API or website",
-      "applicationStatus": "Prepared; not submitted. CXS proves exact live apply-capable employer posting, correcting blank frontend impression. Application access: Workday UI/apply step not exposed by shell GET; no mandatory login conclusion.",
+      "applicationStatus": "Employer account access required. Normal account creation returned to sign-in. One sign-in with the newly generated password failed; account creation versus existing owner account unresolved. No application or documents submitted, no password reset attempted.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:10:03.101913+00:00",
         "status": 503,
@@ -40966,7 +40966,7 @@
       "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
       "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
       "sourceDepth": "official full text recovered via public API or website",
-      "applicationStatus": "Prepared; not submitted. Exact live apply-capable employer CXS posting recovered. Application access: Workday form/account step not exposed by shell GET.",
+      "applicationStatus": "Prior same-title receipt; reconcile history. Gmail employer receipt on 19 September 2026 acknowledges Analyst, Sustainability. Email does not identify a requisition. Hold this exact current role until history is reconciled; no new application submitted. Employer account sign-in also remains unresolved.",
       "applicationRouteCheck": {
         "checkedAt": "2026-10-30T05:10:09.580495+00:00",
         "status": 503,

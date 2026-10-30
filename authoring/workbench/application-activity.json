@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T08:19:55.009130+00:00",
+  "checkedAt": "2026-10-30T08:58:33.193235+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -305,7 +305,7 @@
     {
       "uid": "e9abb6249d5c265dcdb5",
       "employer": "Feathery",
-      "title": "Field Marketing Specialist – North America",
+      "title": "Field Marketing Specialist \u2013 North America",
       "state": "submission_unconfirmed",
       "label": "Submit attempted; confirmation not established",
       "detail": "Reviewed resume uploaded and Submit clicked; last saved page still showed the form. Execution environment restarted before final readback. No employer confirmation email found. Reconcile employer status before retrying. Prepared cover letter was not uploaded because the form offered resume only.",
@@ -373,7 +373,7 @@
       "title": "Content Strategist",
       "state": "human_verification_required",
       "label": "Human Check required; not submitted",
-      "detail": "Application fields and reviewed resume prepared. Salary band70–80k contains the exact75k advertised minimum, clarified in the written answer. Mandatory visible Human Check remains; no Submit action performed.",
+      "detail": "Application fields and reviewed resume prepared. Salary band70\u201380k contains the exact75k advertised minimum, clarified in the written answer. Mandatory visible Human Check remains; no Submit action performed.",
       "confirmedSubmitted": false,
       "doNotRepeat": false,
       "source": "authoring/search_october30/completion/Ratehub-human-check-handoff.json",
@@ -395,7 +395,7 @@
     },
     {
       "uid": "aa2e1bd54c445e2bd70f",
-      "employer": "McCarthy Tétrault",
+      "employer": "McCarthy T\u00e9trault",
       "title": "Coordinator, Clients and Markets (Market Recognition)",
       "state": "human_verification_required",
       "label": "Human verification at applicant login; not submitted",
@@ -515,7 +515,7 @@
       "title": "Product Marketing Specialist",
       "state": "submission_unconfirmed",
       "label": "Submit attempted; receipt unconfirmed",
-      "detail": "Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed résumé. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
+      "detail": "Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed r\u00e9sum\u00e9. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
       "confirmedSubmitted": false,
       "doNotRepeat": true,
       "source": "authoring/search_october30/completion/BRUNEL-after-submit.json",
@@ -538,7 +538,7 @@
     {
       "uid": "eb49a6bad5b3198f1f2b",
       "employer": "Mitratech",
-      "title": "Associate Product Marketing Manager – GRC",
+      "title": "Associate Product Marketing Manager \u2013 GRC",
       "state": "portal_submitted_receipt_confirmed",
       "label": "Submitted; employer receipt confirmed",
       "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
@@ -688,6 +688,131 @@
       "source": "authoring/search_october30/completion/DENTSU-BUYER-confirmation-receipt.json",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/fr-FR/DAN_GLOBAL/job/Buyer--Digital_R1124577",
       "sentAt": "2026-10-30T08:19:55.009130+00:00"
+    },
+    {
+      "uid": "efa8eeb34db4d55bd9f2",
+      "employer": "BDO Canada",
+      "title": "Marketing Specialist, Assurance Services",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/BDO-MARKETING-confirmation-receipt.json",
+      "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Marketing-Specialist--Assurance-Services_JR7162",
+      "sentAt": "2026-10-30T08:24:35.108149+00:00"
+    },
+    {
+      "uid": "19b8e8b66a55df661552",
+      "employer": "Walmart Canada",
+      "title": "(CAN) Analyst, Walmart Services",
+      "state": "employer_account_access_required",
+      "label": "Employer account access required",
+      "detail": "Normal account creation returned to sign-in; one sign-in with a newly generated password failed. Account creation versus existing owner account unresolved. No documents or application submitted; no password reset attempted.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/WALMART-account-gate.json",
+      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Mississauga-ON/XMLNAME--CAN--Analyst--Walmart-Services_R-2551420-1/"
+    },
+    {
+      "uid": "cdb476948ddf24e7dd60",
+      "employer": "QuadReal Property Group",
+      "title": "Analyst, Sustainability",
+      "state": "prior_same_title_application_receipt_found",
+      "label": "Prior same-title receipt; reconcile history",
+      "detail": "Gmail employer receipt on 19 September 2026 acknowledges Analyst, Sustainability. Email does not identify a requisition. Hold this exact current role until history is reconciled; no new application submitted. Employer account sign-in also remains unresolved.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/QUADREAL-account-gate.json",
+      "url": "https://quadreal.wd10.myworkdayjobs.com/QuadReal/job/Toronto/Analyst--Sustainability_R0006873"
+    },
+    {
+      "uid": "6a4d29f8715df5f8b02f",
+      "employer": "Ingram Micro",
+      "title": "Junior Digital Marketing Specialist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/INGRAM-confirmation-receipt.json",
+      "url": "https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Mississauga-Canada/Junior-Digital-Marketing-Specialist_R-117905",
+      "sentAt": "2026-10-30T08:37:12.169782+00:00"
+    },
+    {
+      "uid": "b3521ec215579b3260a9",
+      "employer": "Turo",
+      "title": "Growth Marketing Specialist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/TURO-confirmation-receipt.json",
+      "url": "https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/Toronto/Growth-Marketing-Specialist_R-102655",
+      "sentAt": "2026-10-30T08:40:41.003770+00:00"
+    },
+    {
+      "uid": "9458411b40db8c873ef0",
+      "employer": "CI Financial",
+      "title": "Digital Marketing Coordinator",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/CI-confirmation-receipt.json",
+      "url": "https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Digital-Marketing-Coordinator_JR6071",
+      "sentAt": "2026-10-30T08:44:35.944084+00:00"
+    },
+    {
+      "uid": "8c2109328a4bcd893f8b",
+      "employer": "Restaurant Brands International",
+      "title": "Analyst, Retail E-Commerce, Tim Hortons, Canada",
+      "state": "required_factual_answer_pending",
+      "label": "Required form answer pending",
+      "detail": "Required previous-employer question awaits one user fact. No answer or final Submit entered; normal account created and contact draft saved. Other applications continue.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/RBI-required-fact.json",
+      "url": "https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Toronto-Corporate-Office/Analyst--Retail-E-Commerce--Tim-Hortons--Canada_R4029"
+    },
+    {
+      "uid": "5fc609afa1e2942c3d0d",
+      "employer": "Labatt Breweries of Canada",
+      "title": "Digital Communication Specialist",
+      "state": "required_factual_answer_pending",
+      "label": "Required form answer pending",
+      "detail": "Required citizenship-country selector awaits the country of citizenship. Canadian work permit does not establish citizenship. Reviewed resume and cover are uploaded; no final Submit action.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/LABATT-required-fact.json",
+      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/abinbev/CAN/job/Digital-Communication-Specialist_30105395"
+    },
+    {
+      "uid": "c2e644d7d9de7bbbe5d2",
+      "employer": "Canon Canada",
+      "title": "Loyalty Program Associate Specialist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/CANON-LOYALTY-confirmation-receipt.json",
+      "url": "https://maplestack.ca/jobs/canon-ca/loyalty-program-associate-specialist-hybrid",
+      "sentAt": "2026-10-30T08:52:50.336154+00:00"
+    },
+    {
+      "uid": "065d09a1eb15d04f2172",
+      "employer": "Fidelity Canada",
+      "title": "Digital Product Analyst, Marketing Automation",
+      "state": "employer_account_access_required",
+      "label": "Employer account access required",
+      "detail": "Normal account creation returned to sign-in. One sign-in with the newly generated password failed; account creation versus existing owner account unresolved. No application or documents submitted, no password reset attempted.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/FIDELITY-account-gate.json",
+      "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975"
     }
   ]
 }
