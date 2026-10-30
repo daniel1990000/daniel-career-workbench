@@ -3,7 +3,7 @@ from pathlib import Path
 import json,sys,datetime,hashlib
 A=Path(__file__).resolve().parent.parent;C=A/'completion';B=Path('/workspace/career-batch-20261030/completion');ROOT=A.parents[1]
 prefix=sys.argv[1];result=json.loads((B/(prefix+'-application-result.json')).read_text());assert result['submitted'] is True
-role=next(r for r in json.loads((A/'selected.json').read_text())if r['id']==result['pairId']);docs=result.get('documents')
+role=next(r for r in (json.loads((A/'selected.json').read_text())+json.loads((C/'followups.json').read_text()))if r['id']==result['pairId']);docs=result.get('documents')
 if docs is None:docs=json.loads((B/(prefix+'-submit-attempt.json')).read_text())['documents']
 assert docs
 for d in docs:assert hashlib.sha256((ROOT/d['path']).read_bytes()).hexdigest()==d['sha256']

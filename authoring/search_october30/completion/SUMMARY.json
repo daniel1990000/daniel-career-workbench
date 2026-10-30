@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-30T06:30:33.246765+00:00",
+  "checkedAt": "2026-10-30T06:59:30.976599+00:00",
   "originalEntries": 594,
   "expandedReviewUnits": 715,
   "decisions": {
@@ -16,23 +16,26 @@
   },
   "shortlistedOriginalUnits": 152,
   "separateCurrentAlternative": 1,
-  "preparedPairs": 164,
-  "pairedPDFs": 328,
+  "preparedPairs": 165,
+  "pairedPDFs": 330,
   "additionalWritingSamplePDFs": 1,
   "additionalWritingSamplePages": 6,
-  "newTrackingRows": 154,
+  "newTrackingRows": 155,
   "existingIdentitiesWithReferenceVersions": 10,
-  "portalConfirmed": 10,
+  "portalConfirmed": 14,
   "applicationEmailsSentInMasterBatch": 5,
   "newUnconfirmedAttempts": [
     "Feathery",
     "billups",
     "Leads.io",
-    "WellnessLiving"
+    "WellnessLiving",
+    "Cronos",
+    "Brunel",
+    "LevelAgency"
   ],
   "submittedClaimsRequireActualReceipt": true,
   "priorApplicationHistoryPreserved": true,
-  "profileVersion": "2026-10-30.8",
+  "profileVersion": "2026-10-30.10",
   "sourceUnavailableUnits": [
     "M016-5",
     "M040-6",
@@ -47,5 +50,7 @@
     "M389-1",
     "M395-1",
     "M455-1"
-  ]
+  ],
+  "actualPDFPagesReviewed": 336,
+  "referenceOrHeldPairs": 12
 }

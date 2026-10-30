@@ -30,7 +30,7 @@ for r in read(A/'content.json')['roles']:
  original=Path(r['source_capture']);target=R/(r['id']+'.source'+original.suffix);shutil.copyfile(original,target)
  mapping.append({'packetId':r['id'],'url':r.get('source_review',{}).get('sourceURL',r['url']),'capturedAt':'2026-10-30','reference':str(target.relative_to(ROOT)),'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'sourceDepth':r.get('source_review',{}).get('sourceDepth','Individual source review; see identity and form limits.')})
 (A/'selected-source-map.json').write_text(json.dumps(mapping,ensure_ascii=False,indent=2)+'\n')
-review=read(A/'review.json');selected=review['prepared']
+review=read(A/'review.json');selected=review['prepared']+review.get('additionalPrepared',[])
 for r in selected:
  folder=OUT/r['id'];notes='\n'.join(map(clean,r['privateNotes']))+'\n\nDecision: '+r['decision']+'\nReason: '+r['reason']+'\n\nApplication URL: '+r['applicationUrl']+'\n\nApplication status: '+r['applicationStatus']+'. Check history and employer questions; do not repeat a sent application.\n';(folder/'preparation_notes.txt').write_text(notes)
  with zipfile.ZipFile(folder/'Daniel_Spurr_application_pair.zip','w',zipfile.ZIP_DEFLATED)as z:

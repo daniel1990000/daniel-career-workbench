@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "startedAt": "2026-10-30T06:31:43.590Z",
+  "source": {
+    "commit": "e1f650c6f1ce01b7167cb7cadf6e3c8e78c7a6f8",
+    "tree": "ff1254eab97d02abde38ddfa4f2edb7f70577a27",
+    "fingerprint": "dbfd75e1f27b8371a5ccf7f1eedeb4a72041b31242058df2f1afd8db4ed9aba6",
+    "trackedFiles": 20605
+  },
+  "checks": [
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-30T06:31:44.591Z",
+      "finishedAt": "2026-10-30T06:31:44.687Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/startup.log",
+      "logSHA256": "7f409b869b7a2f91623b700092a0669998474a12d5598816121cd16c82fe2f2d"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-30T06:31:44.687Z",
+      "finishedAt": "2026-10-30T06:32:19.542Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/tests.log",
+      "logSHA256": "a3792c809fd7a67594c45605061ef23530422e3f1dd8072b2d18ffaadf4db1f8"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "npm",
+        "run",
+        "test:browser"
+      ],
+      "startedAt": "2026-10-30T06:32:19.542Z",
+      "finishedAt": "2026-10-30T06:33:02.491Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/browser.log",
+      "logSHA256": "f5a79a48365faede491a261477fdda43ef9ee969df2666a53db8d4911bacf583"
+    },
+    {
+      "name": "hosting-build",
+      "command": [
+        "npm",
+        "run",
+        "hosting:build"
+      ],
+      "startedAt": "2026-10-30T06:33:02.491Z",
+      "finishedAt": "2026-10-30T06:33:06.912Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/hosting-build.log",
+      "logSHA256": "f9a839e6aa2a9ea8caa6a05ed6d3aff8eebee89bbcb181737b5977359c4f126d"
+    },
+    {
+      "name": "storage",
+      "command": [
+        "npm",
+        "run",
+        "test:storage"
+      ],
+      "startedAt": "2026-10-30T06:33:06.912Z",
+      "finishedAt": "2026-10-30T06:34:38.466Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/storage.log",
+      "logSHA256": "cafeb7a64a4da47ece749b767143d4deeaf31806f1b2fadfac00ad928c99bf48"
+    },
+    {
+      "name": "runtime-security",
+      "command": [
+        "npm",
+        "--prefix",
+        "runtime",
+        "test"
+      ],
+      "startedAt": "2026-10-30T06:34:38.466Z",
+      "finishedAt": "2026-10-30T06:34:38.699Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/runtime-security.log",
+      "logSHA256": "48ab7d7f47b04394764fc6353868b373f6c7f802944d7041f021ec65c0bc8894"
+    },
+    {
+      "name": "runtime-dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--prefix",
+        "runtime",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-30T06:34:38.699Z",
+      "finishedAt": "2026-10-30T06:34:39.248Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/runtime-dependencies.log",
+      "logSHA256": "49585e24545ee5fa2af99d5cc5b94d5f7f97f4347cc94eb18706f4f7dfa8c98d"
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-30T06:34:39.249Z",
+      "finishedAt": "2026-10-30T06:34:39.636Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/dependencies.log",
+      "logSHA256": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9"
+    },
+    {
+      "name": "links",
+      "command": [
+        "node",
+        "authoring/workbench/site-links.mjs"
+      ],
+      "startedAt": "2026-10-30T06:34:39.636Z",
+      "finishedAt": "2026-10-30T06:34:39.664Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/links.log",
+      "logSHA256": "68ee7dabaf2effe083ff096408c7887f6fc7c3965bdd671cb517b469e600a562"
+    },
+    {
+      "name": "package",
+      "command": [
+        "python",
+        "authoring/workbench/package-runtime.py",
+        "--out",
+        "/tmp/career-e1f650c6f1ce01b7167cb7cadf6e3c8e78c7a6f8.tar.gz"
+      ],
+      "startedAt": "2026-10-30T06:34:39.665Z",
+      "finishedAt": "2026-10-30T06:34:41.900Z",
+      "exitCode": 0,
+      "log": "/workspace/sites/career-review/work/master-list-completion-release-2/logs/package.log",
+      "logSHA256": "b782f49c5890300a8394daa1161866e17eb940ba52f90c77cbc5a4beb65a1488"
+    }
+  ],
+  "package": {
+    "commit": "e1f650c6f1ce01b7167cb7cadf6e3c8e78c7a6f8",
+    "archive": "/tmp/career-e1f650c6f1ce01b7167cb7cadf6e3c8e78c7a6f8.tar.gz",
+    "sha256": "8e7ca059ea63d6822bed19bcd3dcf0984f3f706c12f71f8005e1457de28d66d3",
+    "files": 5251,
+    "expandedTarBytes": 58736640,
+    "compressedBytes": 48302273,
+    "limitBytes": 268435456,
+    "expandedHeadroomBytes": 209698816,
+    "allGitBlobsVerified": true,
+    "staticSourceFilesVerified": 7510,
+    "mode": "thin",
+    "objects": 2332
+  },
+  "finishedAt": "2026-10-30T06:34:42.733Z"
+}

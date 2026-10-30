@@ -10,10 +10,12 @@ A=Path(__file__).parent
 OUT=ROOT/'dist/search-october30'
 QA=ROOT/'work/search-october30/pdf-pages'
 OUT.mkdir(parents=True,exist_ok=True);QA.mkdir(parents=True,exist_ok=True)
-content=json.loads((A/'content.json').read_text())
+content_source=Path(sys.argv[sys.argv.index('--source')+1])if '--source'in sys.argv else A/'content.json'
+manifest_path=Path(sys.argv[sys.argv.index('--manifest')+1])if '--manifest'in sys.argv else A/'pdf-manifest.json'
+content=json.loads(content_source.read_text())
 template=ROOT/'authoring/search_october13/build_packets.py'
 prefix=template.read_text().split('qa=[];manifest=[];new_index=0')[0]
-prefix=prefix.replace("SOURCE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('/workspace/shared/ai_job_batch_2026_10_13/parent_content.json')",'SOURCE = Path('+repr(str(A/'content.json'))+')')
+prefix=prefix.replace("SOURCE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('/workspace/shared/ai_job_batch_2026_10_13/parent_content.json')",'SOURCE = Path('+repr(str(content_source))+')')
 prefix=prefix.replace("OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path('/workspace/shared/ai_job_batch_2026_10_13/initial_packets')",'OUT = Path('+repr(str(OUT))+')')
 prefix=prefix.replace("QA = Path('/workspace/shared/ai_job_batch_2026_10_13/pdf_qa')",'QA = Path('+repr(str(QA))+')').replace('13 October 2026','30 October 2026')
 ns={'__file__':str(A/'renderer.py')};exec(compile(prefix,str(template),'exec'),ns)
@@ -45,7 +47,7 @@ def resume(path,role):
     return y+15
 
 only=sys.argv[sys.argv.index('--only')+1] if '--only' in sys.argv else None
-manifest=json.loads((A/'pdf-manifest.json').read_text()) if only and (A/'pdf-manifest.json').exists() else []
+manifest=json.loads(manifest_path.read_text()) if only and manifest_path.exists() else []
 if only:manifest=[r for r in manifest if r['id']!=only]
 exclude=r'\b(Tesco|KFC|Cineplex|XOYO|Wetherspoons|Superdrug|Tim Hortons|Wendy.s|Brands Hatch|retail experience|customer.service background|stock replenishment|till handling)\b'
 for role in content['roles']:
@@ -96,5 +98,5 @@ for role in content['roles']:
         for i,page in enumerate(d,1):
             png=QA/f"{role['id']}-combined-page-{i}.png";page.get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(png);renders.append(str(png.relative_to(ROOT)))
     manifest.append({'id':role['id'],'uid':role['uid'],'employer':role['employer'],'title':role['title'],'kind':'combined','path':str(p.relative_to(ROOT)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size,'pageCount':2,'renders':renders,'author':role['author'],'parentEditor':'/root','independentReview':'pending'})
-(A/'pdf-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+manifest_path.write_text(json.dumps(manifest,indent=2)+'\n')
 print(json.dumps({'pairs':len(content['roles']),'pdfs':len(manifest),'bytes':sum(x['bytes'] for x in manifest)}))

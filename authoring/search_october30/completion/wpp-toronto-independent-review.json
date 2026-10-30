@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-30",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "reviewReceiptId": "wpp-toronto-media-planner-independent-review-20261030",
+  "scope": "Independent factual and actual-render visual review of the O30-WPP-TORONTO resume and cover letter. Both actual rendered pages were inspected. No application action was performed or represented.",
+  "candidateProfileRef": {
+    "path": "/workspace/sites/career-review/authoring/candidate-profile/versions/2026-10-30.9.json",
+    "sha256": "38d24765f52a11efc49019d5f8d9245ec4cd4dce35d9250376e0366788f94f9a"
+  },
+  "candidateEvidenceRefs": [
+    {
+      "path": "/workspace/sites/career-review/authoring/candidate-evidence/experience-confirmation-20261030.json",
+      "sha256": "32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09"
+    }
+  ],
+  "vacancyEvidenceRefs": [
+    {
+      "path": "/workspace/sites/career-review/authoring/search_october30/completion/wpp-toronto-source.json",
+      "sha256": "da8bddd472a9a0a4e1b1b32bd13764fa2e7690920e123000a84deaa575322286",
+      "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5416583008",
+      "identity": "Greenhouse API requisition 5416583008; title Media Planner; company WPP Media; location Toronto, Canada"
+    },
+    {
+      "path": "/workspace/sites/career-review/authoring/search_october30/completion/wpp-toronto-content.json",
+      "sha256": "c38813d0eeb47a5867929b354bdca5494a543177b7bef65ebc5498919c7c0a26"
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "O30-WPP-TORONTO",
+      "reviewUnitId": "M263-4",
+      "vacancyUid": "d59571aa9c31de7486a3",
+      "vacancy": {
+        "employer": "WPP Media",
+        "title": "Media Planner",
+        "requisition": "5416583008",
+        "applicationUrl": "https://job-boards.greenhouse.io/wppmedia/jobs/5416583008"
+      },
+      "outcome": "factual_and_visual_review_pass__application_suitability_gate_preserved",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "/workspace/sites/career-review/dist/search-october30/O30-WPP-TORONTO/Daniel_Spurr_resume.pdf",
+          "sha256": "f5d66393c50600147d7e1d0681742e8242615d3f7a97a2826fb87311b4c6db36",
+          "pageCount": 1,
+          "pdfPagesInspected": [1],
+          "renderReviewed": "/workspace/sites/career-review/work/search-october30/pdf-pages/O30-WPP-TORONTO-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "f5d66393c50600147d7e1d0681742e8242615d3f7a97a2826fb87311b4c6db36",
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "/workspace/sites/career-review/dist/search-october30/O30-WPP-TORONTO/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "7cf316f900c44d790deed4f806ad2f15bcb57033ecfbec7ddc3bac409fa6e399",
+          "pageCount": 1,
+          "pdfPagesInspected": [1],
+          "renderReviewed": "/workspace/sites/career-review/work/search-october30/pdf-pages/O30-WPP-TORONTO-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "factualNotes": [
+        "The official Greenhouse API body confirms the exact employer, title, requisition and Toronto location.",
+        "Candidate claims match the confirmed profile: over three years of website experience, two years of AI evaluation, and prior PPC/CPA campaign management. Dates and named platforms are not invented.",
+        "The documents do not claim agency media-planning tenure, trafficking experience, media accounting experience, campaign results, or proficiency with WPP proprietary research tools. Excel PivotTables/VLOOKUP and PowerPoint are represented as confirmed skills.",
+        "The truthful fit narrative is supported while the 1-2 year media planning/buying requirement and other suitability gaps remain for the primary reviewer/application decision."
+      ],
+      "visualNotes": [
+        "Both single-page renders were visually inspected at original resolution. Text is legible, fully contained, and not clipped or overlapping; section hierarchy and page spacing are intact."
+      ]
+    }
+  ],
+  "counts": {
+    "pairs": 1,
+    "documents": 2,
+    "actualPagesInspected": 2,
+    "factualPassPairs": 1,
+    "visualPassPairs": 1,
+    "manifestSha256Matches": 2,
+    "onePagePdfs": 2
+  }
+}

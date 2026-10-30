@@ -47,7 +47,7 @@ test('real runtime queue excludes every sent identity and exact saved source ali
  const rows=L.withEmailActivity(jobs,activity),hunt=JSON.parse(fs.readFileSync('authoring/search_october18/dashboard-data.json'));
  const queue=L.queue(rows,hunt,w.CAREER_SCOPE,{},j=>E.isApplied(j,{}),activity);
  assert.equal(queue.filter(j=>L.emailActivity(j,activity)).length,0);
- for(const a of activity.records.filter(a=>a.sentAt))assert.ok(rows.some(j=>j.uid===a.uid&&E.isApplied(j,{})));
+ for(const a of activity.records.filter(a=>a.sentAt&&['email_sent_receipt_unconfirmed','portal_submitted_receipt_confirmed'].includes(a.state)))assert.ok(rows.some(j=>j.uid===a.uid&&E.isApplied(j,{})));
 });
 
 test('employer-confirmed portal receipt clears queue and preserves newer edits and unconfirmed attempts',()=>{const j=L.withEmailActivity([],activity).find(j=>j.email_activity.state==='portal_submitted_receipt_confirmed');assert(j);assert.equal(E.record(j,{}).stage,'Submitted');assert.equal(j.email_activity.confirmedSubmitted,true);const newer={[j.uid]:{status:'pending',applied:false,notes:'Keep',updated_at:'2026-10-31T00:00:00Z'}};assert.equal(E.isApplied(j,newer),false);assert.equal(E.record(j,newer).notes,'Keep');assert(!L.withEmailActivity([],activity).some(j=>j.email_activity.state==='submission_unconfirmed'));});

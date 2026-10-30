@@ -1284,7 +1284,7 @@
     "location": "Ontario, Canada; remote",
     "pay": "C$55,000–64,000",
     "applicationUrl": "https://apply.workable.com/moonshot/j/553E57888C/",
-    "applicationStatus": "Prepared; not submitted. exact employer/ATS route identified; browser attempt returned HTTP 503 (network/proxy response; availability unresolved) Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "applicationStatus": "Employer application form unavailable. Full Moonshot ad opens and offers Apply. The actual /apply route returned Workable unknown-error page. No applicant data entered and no submission. Availability of the vacancy itself remains unresolved.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T04:38:56.057526+00:00",
       "status": 200,
@@ -2594,7 +2594,7 @@
     "location": "Toronto/GTA",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "current exact full advert",
-    "applicationStatus": "Prepared; not submitted. Official Brunel role page and candidate application form both opened through web capture. Apply route is job-specific, no account gate surfaced; form asks for name, email, optional phone and resume upload (PDF/DOC/DOCX/RTF under 4 MB). Canada phone prefix is selectable; no values entered. Application access: Brunel recruiter application form is public. First/last name, email and resume upload (PDF/DOC/DOCX/RTF under 4 MB); phone marked optional; Seek sign-in is offered as optional autofill. No values entered.",
+    "applicationStatus": "Submit attempted; receipt unconfirmed. Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed résumé. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T04:39:03.746078+00:00",
       "status": 200,
@@ -2913,7 +2913,7 @@
     "location": "remote Canada",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "current exact full advert",
-    "applicationStatus": "Prepared; not submitted. exact Greenhouse application page returned HTTP 200 in browser; role title matches and the application fields were visible without login; no data entered Application access: Public Greenhouse application form visible (HTTP 200). Required starred fields include name, email, country, phone, current Canada residence, Canadian work authorization, LinkedIn URL, website, source, education, sponsorship, start date, relocation, travel, desired CAD base salary, and text consent. Resume and cover-letter upload controls are shown. No values/files entered.",
+    "applicationStatus": "Submitted; employer confirmation received 2026-10-30T06:48:16.892088+00:00. Do not repeat.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:09:46.386739+00:00",
       "status": 503,
@@ -3412,7 +3412,7 @@
     "location": "not confirmed from captured body",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "current exact full advert",
-    "applicationStatus": "Prepared; not submitted. exact user-facing Greenhouse route identified from matching employer API record; current candidate-facing form route returned network/proxy error or was not separately opened, so availability/form requirements unresolved Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "applicationStatus": "Submitted; employer confirmation received 2026-10-30T06:34:41.725999+00:00. Do not repeat.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:09:49.538258+00:00",
       "status": 503,
@@ -3674,10 +3674,10 @@
     "title": "Assistant Media Planner",
     "requisition": "M263-4",
     "url": "https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs/5455387008?questions=true",
-    "applicationUrl": "https://job-boards.greenhouse.io/wppmedia/jobs/5455387008",
-    "decision": "Selective stretch",
-    "reason": "WPP source is Assistant Media Planner, an entry media role with transferable PPC/Excel; exact title differs from supplied Media Planner and pay must be established.",
-    "biggestGap": "Selective stretch. WPP source is Assistant Media Planner, an entry media role with transferable PPC/Excel; exact title differs from supplied Media Planner and pay must be established. Specific platforms, professional sector tenure, campaign budgets and results are not claimed where unconfirmed. Application route: https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs/5455387008?questions=true",
+    "applicationUrl": "https://job-boards.greenhouse.io/wppmedia",
+    "decision": "Source unavailable",
+    "reason": "The retained Assistant Media Planner requisition5455387008 is explicitly Montréal with about four office days weekly, outside the GTA scope. It cannot establish the supplied Toronto Media Planner vacancy. Toronto Media Planner requisitions5416583008 and5310974008 are different roles requiring their own review and documents. Hold this mismatched reference packet; no applicant data entered.",
+    "biggestGap": "The retained Assistant Media Planner requisition5455387008 is explicitly Montréal with about four office days weekly, outside the GTA scope. It cannot establish the supplied Toronto Media Planner vacancy. Toronto Media Planner requisitions5416583008 and5310974008 are different roles requiring their own review and documents. Hold this mismatched reference packet; no applicant data entered.",
     "score": 65,
     "components": {
       "evidence": 30,
@@ -3687,6 +3687,7 @@
     "source": "authoring/search_october30/completion/vacancy-evidence/M263-4.json",
     "history": "No exact retained vacancy URL match; current owner application history remains authoritative.",
     "privateNotes": [
+      "The retained Assistant Media Planner requisition5455387008 is explicitly Montréal with about four office days weekly, outside the GTA scope. It cannot establish the supplied Toronto Media Planner vacancy. Toronto Media Planner requisitions5416583008 and5310974008 are different roles requiring their own review and documents. Hold this mismatched reference packet; no applicant data entered.",
       "Selective stretch. WPP source is Assistant Media Planner, an entry media role with transferable PPC/Excel; exact title differs from supplied Media Planner and pay must be established.",
       "Specific platforms, professional sector tenure, campaign budgets and results are not claimed where unconfirmed.",
       "Application route: https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs/5455387008?questions=true"
@@ -3694,7 +3695,7 @@
     "location": "not confirmed from captured body",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "current exact full advert",
-    "applicationStatus": "Prepared; not submitted. exact user-facing Greenhouse route identified from matching employer API record; current candidate-facing form route returned network/proxy error or was not separately opened, so availability/form requirements unresolved Application access: No form fields confirmed in this review. Role page/API or route link was inspected without entering data; sign-in links, where present in navigation, are not treated as mandatory.",
+    "applicationStatus": "Reference files only; no new application. The retained Assistant Media Planner requisition5455387008 is explicitly Montréal with about four office days weekly, outside the GTA scope. It cannot establish the supplied Toronto Media Planner vacancy. Toronto Media Planner requisitions5416583008 and5310974008 are different roles requiring their own review and documents. Hold this mismatched reference packet; no applicant data entered.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:09:51.662599+00:00",
       "status": 503,
@@ -5088,7 +5089,7 @@
     "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "full exact advert opened",
-    "applicationStatus": "Prepared; not submitted. Exact official employer Workable application route recovered from Level Agency careers. Application access: Workable form fields not exposed by GET/initial read-only browser render; cookie prompt appeared, not an account gate.",
+    "applicationStatus": "Submit attempted; receipt unconfirmed. Exact reviewed resume and cover text supplied with truthful Canada eligibility, agency No, bilingual No and CAD45,000 advertised minimum. Submit clicked once; Workable remains Submitting with a Cloudflare verification frame and no receipt. Do not repeat before reconciling.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:10:01.536954+00:00",
       "status": 503,
@@ -5843,7 +5844,7 @@
     "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "targeted exact advert reviewed in final pass",
-    "applicationStatus": "Prepared; not submitted. Direct form exposed. Work authorization question is nuanced for time-limited open permit and needs truthful applicant review. Application access: No sign-in before form. Required name, email, phone, CV; personal answers on Canada permanent full-time work authorization, French, English, office, opportunity type, current employment and salary; portfolio link optional. Interpret temporary open permit answer with applicant.",
+    "applicationStatus": "Submitted; employer confirmation received 2026-10-30T06:47:49.520331+00:00. Do not repeat.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:10:05.486629+00:00",
       "status": 503,
@@ -5984,7 +5985,7 @@
     "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "full exact advert opened",
-    "applicationStatus": "Prepared; not submitted. Official Snaplii board links exact role to EasyApply posting, replacing Indeed-only route. Application access: GetHired/EasyApply page exposes résumé upload and email with Apply Now; existing-account Login to Apply is optional. Indeed Apply is another option. No form submission attempted.",
+    "applicationStatus": "Human verification required. Reviewed resume and email entered; Apply Now opened an image-letter human check. Application receipt not established. Human must complete the check; assistant does not solve it.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:10:06.219496+00:00",
       "status": 503,
@@ -6984,7 +6985,7 @@
     "location": "GTA / Ontario-eligible Canada remote; confirm exact office",
     "pay": "See exact source and decision notes; annual base must exceed C$50,000.",
     "sourceDepth": "full_ad_read from opened exact advert",
-    "applicationStatus": "Prepared; not submitted. Official Cronos board lists exact job and links direct applicant page; replaces Jobs.ca intermediary. Application access: No sign-in shown before form; required resume, optional cover letter/social profile; full prescreen step follows.",
+    "applicationStatus": "Submit attempted; receipt unconfirmed. Reviewed pair and exact screening answers supplied. Jobvite Send Application clicked once; no confirmation after readback and an image CAPTCHA remains. Do not repeat before checking employer status.",
     "applicationRouteCheck": {
       "checkedAt": "2026-10-30T05:10:12.663866+00:00",
       "status": 503,

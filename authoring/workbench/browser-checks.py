@@ -95,7 +95,7 @@ class Journeys(unittest.TestCase):
 
     def test_master_list_review_downloads_filters_and_email_activity(self):
         self.visit('/master-list-october30.html')
-        self.assertEqual(self.page.locator('article.packet').count(), 164)
+        self.assertEqual(self.page.locator('article.packet').count(), 165)
         self.assertEqual(self.page.locator('details.review-row').count(), 715)
         self.page.locator('#query').fill('WWF')
         self.assertEqual(self.page.locator('details.review-row:visible').count(), 1)

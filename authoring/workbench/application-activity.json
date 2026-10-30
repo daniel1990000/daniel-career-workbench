@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T06:28:43.236832+00:00",
+  "checkedAt": "2026-10-30T06:51:25.366660+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -482,6 +482,121 @@
       "doNotRepeat": false,
       "source": "authoring/search_october30/completion/availability-corrections.json",
       "url": "https://job-boards.greenhouse.io/muckrack/jobs/8887161002"
+    },
+    {
+      "uid": "47a526dd87aa361df246",
+      "employer": "Cronos Group",
+      "title": "Associate Brand Manager",
+      "state": "submission_unconfirmed",
+      "label": "Submit attempted; receipt unconfirmed",
+      "detail": "Reviewed pair and exact screening answers supplied. Jobvite Send Application clicked once; no confirmation after readback and an image CAPTCHA remains. Do not repeat before checking employer status.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/CRONOS-after-submit.json",
+      "url": "https://jobs.jobvite.com/cronosgroup/job/ol3BAfwj/apply",
+      "sentAt": "2026-10-30T06:38:29.703052+00:00"
+    },
+    {
+      "uid": "87b0e41532bbd54e042c",
+      "employer": "Levitate",
+      "title": "Digital Marketing Specialist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/LEVITATE-confirmation-receipt.json",
+      "url": "https://job-boards.greenhouse.io/levitate/jobs/5441322008",
+      "sentAt": "2026-10-30T06:34:41.725999+00:00"
+    },
+    {
+      "uid": "b7bce3c3447e20866df2",
+      "employer": "Brunel",
+      "title": "Product Marketing Specialist",
+      "state": "submission_unconfirmed",
+      "label": "Submit attempted; receipt unconfirmed",
+      "detail": "Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed résumé. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/BRUNEL-after-submit.json",
+      "url": "https://main.cloudsites.brunel.net/en-au/apply?vacancyID=CR-304567",
+      "sentAt": "2026-10-30T06:48:12.419252+00:00"
+    },
+    {
+      "uid": "2561a86f07fd50e2f16a",
+      "employer": "LG2",
+      "title": "Copywriter",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/LG2-confirmation-receipt.json",
+      "url": "https://lg2.recruitee.com/o/cw-to",
+      "sentAt": "2026-10-30T06:47:49.520331+00:00"
+    },
+    {
+      "uid": "eb49a6bad5b3198f1f2b",
+      "employer": "Mitratech",
+      "title": "Associate Product Marketing Manager – GRC",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/MITRATECH-confirmation-receipt.json",
+      "url": "https://job-boards.greenhouse.io/mitratech/jobs/8286638",
+      "sentAt": "2026-10-30T06:48:16.892088+00:00"
+    },
+    {
+      "uid": "999e0f7665340a90c9a0",
+      "employer": "Snaplii",
+      "title": "Growth Operations Specialist",
+      "state": "human_verification_required",
+      "label": "Human verification required",
+      "detail": "Reviewed resume and email entered; Apply Now opened an image-letter human check. Application receipt not established. Human must complete the check; assistant does not solve it.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "url": "https://easyapply.co/a/e1811467-8113-4bfd-8837-88bc0529b125",
+      "source": "authoring/search_october30/completion/SNAPLII-after-submit.json"
+    },
+    {
+      "uid": "d59571aa9c31de7486a3",
+      "employer": "WPP Media",
+      "title": "Media Planner",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/WPP-confirmation-receipt.json",
+      "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5416583008",
+      "sentAt": "2026-10-30T06:51:25.366660+00:00"
+    },
+    {
+      "uid": "433f6ff03c53b05f384b",
+      "employer": "Level Agency",
+      "title": "Account Coordinator (Performance Marketing Agency)",
+      "state": "submission_unconfirmed",
+      "label": "Submit attempted; receipt unconfirmed",
+      "detail": "Exact reviewed resume and cover text supplied with truthful Canada eligibility, agency No, bilingual No and CAD45,000 advertised minimum. Submit clicked once; Workable remains Submitting with a Cloudflare verification frame and no receipt. Do not repeat before reconciling.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/LEVEL-after-submit.json",
+      "url": "https://apply.workable.com/levelagency/j/08C6C1A89D/apply/",
+      "sentAt": "2026-10-30T06:58:32.807312+00:00"
+    },
+    {
+      "uid": "eb3014f9106ca21a88c9",
+      "employer": "Moonshot",
+      "title": "Digital Advertising Coordinator",
+      "state": "application_route_error",
+      "label": "Employer application form unavailable",
+      "detail": "Full Moonshot ad opens and offers Apply. The actual /apply route returned Workable unknown-error page. No applicant data entered and no submission. Availability of the vacancy itself remains unresolved.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/MOONSHOT-form-error.json",
+      "url": "https://apply.workable.com/moonshot/j/553E57888C/"
     }
   ]
 }

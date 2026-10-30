@@ -182,10 +182,9 @@
     "limits": "No mandatory account gate confirmed from navigation alone. If route was 503, blocked or a job-shell, record it as unresolved rather than closed."
   },
   "O30C-M263-4": {
-    "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5455387008",
-    "checkedAt": "2026-10-30",
-    "basis": "exact title match observed",
-    "limits": "No mandatory account gate confirmed from navigation alone. If route was 503, blocked or a job-shell, record it as unresolved rather than closed."
+    "url": "https://job-boards.greenhouse.io/wppmedia",
+    "basis": "Prior role-specific link is Montréal, not Toronto; exact Toronto role needs separate review.",
+    "held": true
   },
   "O30C-M271-1": {
     "url": "https://careers.ey.com/talentcommunity/apply/1433174033/?locale=en_US",
