@@ -1,0 +1,323 @@
+{
+  "review_type": "Independent factual and every-page visual review of four pairs",
+  "reviewer": "/root/packet_review",
+  "author": "/root",
+  "review_date": "2026-10-30",
+  "reviewedAt": "2026-10-30T02:23:49.776291+00:00",
+  "source_snapshot": "Exact originals and derived text retained under authoring/linkedin_october30/sources; selected candidate profile, current root v15/addendum and original dissertation listed with SHA-256 below.",
+  "documents_opened": 8,
+  "pages_inspected": 8,
+  "pair_count": 4,
+  "overall": "All four final pairs pass factual and every-page visual review after correction of long section-label collisions and repetitive banned letter closings. The three credible application targets and one conditional support-role target retain qualification/form/terms checks. This review does not establish submission, offer suitability, NOC/TEER or immigration eligibility.",
+  "input_bindings": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    },
+    {
+      "reference": "authoring/linkedin_october30/content.json",
+      "sha256": "6356be2e7e0de4dcb13f195b37edcae5d10ce5a2c48ced8d51e0ec4f9e5a0846"
+    },
+    {
+      "reference": "authoring/linkedin_october30/pdf-manifest.json",
+      "sha256": "4b374cd382e11cdb5a09853a429a84ea83a50111eacd2631652259057b65d5a0"
+    },
+    {
+      "reference": "authoring/linkedin_october30/sources/captures.json",
+      "sha256": "b406b4393df9d4d614cc136e65b79c81890883c5a86fcb624fcad7f1a247c12d"
+    }
+  ],
+  "original_dissertation_checks": {
+    "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+    "pagesReadForClaims": [
+      2,
+      18,
+      19,
+      20
+    ],
+    "claims": [
+      "9850words",
+      "BlueBelt/StHelena governance and stakeholder dynamics",
+      "semi-structured interviews",
+      "NVivo coding and thematic analysis"
+    ]
+  },
+  "resolved_issues": [
+    "Initial long left-column Selected Research/Selected Projects labels overlapped first project headings in all four resumes. Author shortened the labels and regenerated; reviewer reopened all eight final images.",
+    "Initial letters used repetitive would-welcome closing sentences, including an exact v15-banned phrase in WWF/Treow. Author removed those sentences before final inspection."
+  ],
+  "pairs": [
+    {
+      "id": "O30-WWF",
+      "uid": "b40903e2774c4d4b5aff",
+      "employer": "WWF-Canada",
+      "title": "Associate Specialist, Conservation & Shipping",
+      "review_outcome": "Pass; supported bounded evidence in resume and cover letter.",
+      "issues": [],
+      "claim_checks": [
+        "Contact details match the selected candidate profile: Toronto, ON, monitored email and confirmed phone; no unsupported authorization statement appears.",
+        "DataAnnotation remains current freelance AI response evaluation/text revision from March2026, with one bounded duties bullet. The author did not transfer Outlier specialist duties to DataAnnotation.",
+        "Outlier remains past freelance Tier3 Earth Science Specialist / Senior Reviewer, November2024–September2026. Source/criteria, numerical consistency, citations and documented corrections match v15; no people-management or commercial metrics appear.",
+        "The author retained the exact formal BA/MSc names, 2023 BA, January2025 MSc award, Merit and2:1 grades. Academic and freelance labels distinguish the evidence.",
+        "The documents contain no excluded service-work history, unverified Nature publication credit, invented licences, professional compliance/fieldwork or software proficiency.",
+        "The original dissertation PDF page2 states9850words; pages18–20 support semi-structured interviews, qualitative governance research, documentary analysis and NVivo thematic coding. The dissertation remains one academic study of StHelena’s BlueBelt implementation.",
+        "The original WWF advert supports shipping-impact research, synthesis, briefing materials, relationships and conservation programme support. The letter frames Canadian shipping knowledge as learning and does not claim existing marine-shipping employment, Indigenous partnerships, budgets or contractor responsibility.",
+        "The education/related-support route makes this credible to apply. The reviewer has not cleared the final ADP form or employer interpretation of related experience."
+      ],
+      "conditional_hold": "Suitable application target; verify final ADP form, Toronto hybrid arrangement, employee terms and occasional travel. CAD55,000–59,000 and10November2026 deadline match the original. Employer interpretation of related-support experience remains unverified. No submission follows from review.",
+      "visual_outcome": "Pass. The independent reviewer opened both final one-page PNGs at original size and inspected the full header, body, dates, section labels, margins and closing. Text is readable; no clipping, overlap or missing glyphs remain. Research/Projects labels now fit the left column. Separate pixel comparison confirms that each inspected PNG matches the exact PDF page at1.5× rendering; that automated comparison supplements the actual visual inspection.",
+      "original_vacancy_bindings": [
+        {
+          "reference": "authoring/linkedin_october30/sources/wwf.html",
+          "sha256": "7556ba9214b9cfe50fa41209f1dcec93713498f6981457e1340b10e8683433be"
+        },
+        {
+          "reference": "authoring/linkedin_october30/sources/wwf.txt",
+          "sha256": "a9d385f69f37cc8760a7142e49685af81cec03feada79f52e35b76cef4ab918c"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/linkedin-october30/O30-WWF/Daniel_Spurr_resume.pdf",
+          "sha256": "2226f75ad324731b9169740a5a639b9f462f6576e4726a071caf7dfe7c06366b",
+          "manifest_sha256": "2226f75ad324731b9169740a5a639b9f462f6576e4726a071caf7dfe7c06366b",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-WWF-resume-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "e13d17f3f3813ae22b40d80d74c6f7979cfa2384038b5e83586b52ad3104085a"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-WWF-resume.json"
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/linkedin-october30/O30-WWF/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "71b7d6bfdbdb97282d212fe88cd4521b3d00dac8e94c876db15590d38da97af9",
+          "manifest_sha256": "71b7d6bfdbdb97282d212fe88cd4521b3d00dac8e94c876db15590d38da97af9",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-WWF-cover_letter-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "ea05e285a0506635227f42eadb687b396277a7712e050af305a6ade4895fa8d2"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-WWF-cover_letter.json"
+        }
+      ]
+    },
+    {
+      "id": "O30-ISS",
+      "uid": "e5049b928f2a37f2860a",
+      "employer": "ISS STOXX",
+      "title": "Canadian Research Analyst (Temporary)",
+      "review_outcome": "Pass; supported bounded evidence in resume and cover letter.",
+      "issues": [],
+      "claim_checks": [
+        "Contact details match the selected candidate profile: Toronto, ON, monitored email and confirmed phone; no unsupported authorization statement appears.",
+        "DataAnnotation remains current freelance AI response evaluation/text revision from March2026, with one bounded duties bullet. The author did not transfer Outlier specialist duties to DataAnnotation.",
+        "Outlier remains past freelance Tier3 Earth Science Specialist / Senior Reviewer, November2024–September2026. Source/criteria, numerical consistency, citations and documented corrections match v15; no people-management or commercial metrics appear.",
+        "The author retained the exact formal BA/MSc names, 2023 BA, January2025 MSc award, Merit and2:1 grades. Academic and freelance labels distinguish the evidence.",
+        "The documents contain no excluded service-work history, unverified Nature publication credit, invented licences, professional compliance/fieldwork or software proficiency.",
+        "The original JR_10549 Workday JSON reports canApply=true, full-time, Toronto, February–earlyJune2027, five days onsite and CAD26–27/hour. Business is an accepted degree field; prior sector experience is an asset.",
+        "The letter connects supported source review and academic governance research to disclosure searches, tracking and draft-report checks. It describes ISS guidelines and corporate-governance knowledge as learning; no finance, securities or compensation-analysis tenure appears.",
+        "Excel PivotTables/VLOOKUP, NVivo, SPSS, PowerPoint and WordPress remain within the selected profile/v15 evidence. The original dissertation supports the academic methods and length."
+      ],
+      "conditional_hold": "Suitable application target with practical checks. Confirm paid weekly hours and an annualized base aboveCAD50,000, third-party payroll employee terms, five-day office commute, peak-season overtime and acceptance of the February–June2027 fixed term. Actual short-term earnings are lower than annualized salary. Final form remains unverified.",
+      "visual_outcome": "Pass. The independent reviewer opened both final one-page PNGs at original size and inspected the full header, body, dates, section labels, margins and closing. Text is readable; no clipping, overlap or missing glyphs remain. Research/Projects labels now fit the left column. Separate pixel comparison confirms that each inspected PNG matches the exact PDF page at1.5× rendering; that automated comparison supplements the actual visual inspection.",
+      "original_vacancy_bindings": [
+        {
+          "reference": "authoring/linkedin_october30/sources/iss.json",
+          "sha256": "77f11858ba1c1f92629110275d096af66f1c774c5d961dcba02e48b1b1790949"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/linkedin-october30/O30-ISS/Daniel_Spurr_resume.pdf",
+          "sha256": "54be04cc2ac0947bf338379581f24b6e6fbf308c4e475cb2ab7c6e07be70f77f",
+          "manifest_sha256": "54be04cc2ac0947bf338379581f24b6e6fbf308c4e475cb2ab7c6e07be70f77f",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-ISS-resume-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "f8795f4416c80ca27475ee72c0401466da24155b6df0189e6bf8941ec2a6fc25"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-ISS-resume.json"
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/linkedin-october30/O30-ISS/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "1afbb3486fe59be719abd9b8ee08fdec3a6dde708eea27722c89d0b72f5594f0",
+          "manifest_sha256": "1afbb3486fe59be719abd9b8ee08fdec3a6dde708eea27722c89d0b72f5594f0",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-ISS-cover_letter-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "0490f9ed114a2d04d9f63b62f4a3b78ef275a8fcf1f639b230f238c771314ca5"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-ISS-cover_letter.json"
+        }
+      ]
+    },
+    {
+      "id": "O30-TREOW",
+      "uid": "f41ccc0d6640a4ddae0c",
+      "employer": "TreowGroup Recruitment",
+      "title": "Environmental Coordinator",
+      "review_outcome": "Pass; supported bounded evidence in resume and cover letter.",
+      "issues": [],
+      "claim_checks": [
+        "Contact details match the selected candidate profile: Toronto, ON, monitored email and confirmed phone; no unsupported authorization statement appears.",
+        "DataAnnotation remains current freelance AI response evaluation/text revision from March2026, with one bounded duties bullet. The author did not transfer Outlier specialist duties to DataAnnotation.",
+        "Outlier remains past freelance Tier3 Earth Science Specialist / Senior Reviewer, November2024–September2026. Source/criteria, numerical consistency, citations and documented corrections match v15; no people-management or commercial metrics appear.",
+        "The author retained the exact formal BA/MSc names, 2023 BA, January2025 MSc award, Merit and2:1 grades. Academic and freelance labels distinguish the evidence.",
+        "The documents contain no excluded service-work history, unverified Nature publication credit, invented licences, professional compliance/fieldwork or software proficiency.",
+        "The original Treow advert accepts business/environment/public-policy education and0–2years related experience. It describes an unnamed chemical-manufacturing client in Etobicoke, ESG research, metrics/documentation and reporting support.",
+        "The author labels two-business WordPress work as freelance client projects, gives no invented dates or business results, and uses the approved brief-through-revisions-and-launch wording.",
+        "The letter presents ESG frameworks/manufacturing practice as learning; the author does not claim GRI/TCFD/SASB/CDP delivery, emissions accounting, audits or plant experience. Basic framework understanding remains a practical qualification check."
+      ],
+      "conditional_hold": "Suitable junior target with checks. Confirm current owner application history for existing UID, salary strictly aboveCAD50,000, employee terms, client identity, Etobicoke commute and basic ESG framework understanding. Final form remains unverified; retain prior packet/status history.",
+      "visual_outcome": "Pass. The independent reviewer opened both final one-page PNGs at original size and inspected the full header, body, dates, section labels, margins and closing. Text is readable; no clipping, overlap or missing glyphs remain. Research/Projects labels now fit the left column. Separate pixel comparison confirms that each inspected PNG matches the exact PDF page at1.5× rendering; that automated comparison supplements the actual visual inspection.",
+      "original_vacancy_bindings": [
+        {
+          "reference": "authoring/linkedin_october30/sources/treow.html",
+          "sha256": "1897d9f511e063f10a806f0f5e53a0f72cec244880948d620bb4dda5b42a657e"
+        },
+        {
+          "reference": "authoring/linkedin_october30/sources/treow.txt",
+          "sha256": "d93715c1b2db30abf5e23bf9c7ec609555c032eb9383e9f83d0162e999806b0d"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/linkedin-october30/O30-TREOW/Daniel_Spurr_resume.pdf",
+          "sha256": "3f27c9721276cc5800f3c83ee61df77a501006bd9bc1ee4ee5e28ce96983d2ff",
+          "manifest_sha256": "3f27c9721276cc5800f3c83ee61df77a501006bd9bc1ee4ee5e28ce96983d2ff",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-TREOW-resume-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "105b2196da55d584a70d9daed53e616628b8cb8814397c176ae18b303f6b86ef"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-TREOW-resume.json"
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/linkedin-october30/O30-TREOW/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "327a57737422e2c8a1de58c7fab5da82da29c400b1fc3fd314f1bddecf6950f9",
+          "manifest_sha256": "327a57737422e2c8a1de58c7fab5da82da29c400b1fc3fd314f1bddecf6950f9",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-TREOW-cover_letter-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "741954c0f6becf0b9812a138acb6c4eca07ecea860e263b8b829fb1369dd4472"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-TREOW-cover_letter.json"
+        }
+      ]
+    },
+    {
+      "id": "O30-SAMUEL",
+      "uid": "f0aa018af7f962a5e5d9",
+      "employer": "Samuel, Son & Co.",
+      "title": "EHS Programs Coordinator",
+      "review_outcome": "Pass; supported bounded evidence in resume and cover letter.",
+      "issues": [],
+      "claim_checks": [
+        "Contact details match the selected candidate profile: Toronto, ON, monitored email and confirmed phone; no unsupported authorization statement appears.",
+        "DataAnnotation remains current freelance AI response evaluation/text revision from March2026, with one bounded duties bullet. The author did not transfer Outlier specialist duties to DataAnnotation.",
+        "Outlier remains past freelance Tier3 Earth Science Specialist / Senior Reviewer, November2024–September2026. Source/criteria, numerical consistency, citations and documented corrections match v15; no people-management or commercial metrics appear.",
+        "The author retained the exact formal BA/MSc names, 2023 BA, January2025 MSc award, Merit and2:1 grades. Academic and freelance labels distinguish the evidence.",
+        "The documents contain no excluded service-work history, unverified Nature publication credit, invented licences, professional compliance/fieldwork or software proficiency.",
+        "The original Indeed HTML and extracted JobPosting agree on EHS Programs Coordinator, Oakville, full-time and CAD56,640–77,800 annual base. The source describes documentation, training-resource coordination, corrective-action follow-up and reporting support.",
+        "The author does not claim industrial EHS, statutory compliance, incident investigation, SSOP authorship, audit execution, JHSC, TRIR/DART or contractor-safety experience. The letter frames EHS programme/site/reporting knowledge as learning.",
+        "Two-business WordPress client work and MSc SPSS survey demographics, cross-tabulations, Pearson chi-square testing/charts and methodology critique match v15. The author has not invented client dates or advanced Office skill."
+      ],
+      "conditional_hold": "Conditional documentation/program-support target. Full board advert is retained, but exact employer requisition, complete employer detail/form and any essential practical EHS experience remain unverified. Confirm Oakville commute and employee terms. The public text’s lack of minimum years/degree does not waive an unknown employer gate.",
+      "visual_outcome": "Pass. The independent reviewer opened both final one-page PNGs at original size and inspected the full header, body, dates, section labels, margins and closing. Text is readable; no clipping, overlap or missing glyphs remain. Research/Projects labels now fit the left column. Separate pixel comparison confirms that each inspected PNG matches the exact PDF page at1.5× rendering; that automated comparison supplements the actual visual inspection.",
+      "original_vacancy_bindings": [
+        {
+          "reference": "authoring/linkedin_october30/sources/samuel.html",
+          "sha256": "410e2740057258dd64da354a0e7991e1c92ce59e3c4b100489b564afdd9aa126"
+        },
+        {
+          "reference": "authoring/linkedin_october30/sources/samuel-jobposting.json",
+          "sha256": "51a8afce44de99439582293b417da369f0d17b6e6b1c1a7c8862955fe4d2f300"
+        },
+        {
+          "reference": "authoring/linkedin_october30/sources/samuel.txt",
+          "sha256": "63df48d96a68d7e25b00abb9f6ea3b81f18646828aa7ef3ebf8ce99c02db853e"
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/linkedin-october30/O30-SAMUEL/Daniel_Spurr_resume.pdf",
+          "sha256": "7158c5046b5a1bb5aa5cfbc4366dafe15394c0c5e9f6b43411540196d9a6519a",
+          "manifest_sha256": "7158c5046b5a1bb5aa5cfbc4366dafe15394c0c5e9f6b43411540196d9a6519a",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-SAMUEL-resume-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "463b9a79ac31ad1aee9a9928b09d37d5bdfe4b0d6997e7d411f15986f1f4d0a6"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-SAMUEL-resume.json"
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/linkedin-october30/O30-SAMUEL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "7ce5203b67b281f871cd681f8f19dcb729b5c0fa608030a047fac415030925c2",
+          "manifest_sha256": "7ce5203b67b281f871cd681f8f19dcb729b5c0fa608030a047fac415030925c2",
+          "sha_matches_manifest": true,
+          "inspected_page_images": [
+            "work/linkedin-october30/pdf-pages/O30-SAMUEL-cover_letter-page-1.png"
+          ],
+          "inspected_image_sha256": [
+            "3015bd37e3da83a3d113668fd50e3863f15de258f151a19a3167850a57815f2a"
+          ],
+          "page_count": 1,
+          "pixel_match": true,
+          "receipt": "authoring/linkedin_october30/receipts/O30-SAMUEL-cover_letter.json"
+        }
+      ]
+    }
+  ]
+}

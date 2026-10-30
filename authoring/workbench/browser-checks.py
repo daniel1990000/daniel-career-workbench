@@ -71,6 +71,28 @@ class Journeys(unittest.TestCase):
         self.assertEqual(response.status, 200); self.assertTrue(response.body().startswith(b'%PDF'))
         self.assertEqual(self.errors, [])
 
+    def test_october30_documents_and_preserved_treow_history(self):
+        self.visit('/index.html')
+        expect(self.page.get_by_role('link', name='30 Oct application packs')).to_be_visible()
+        self.page.evaluate("localStorage.setItem('daniel-career-search-records-v1',JSON.stringify({'f41ccc0d6640a4ddae0c':{applied:true,submitted_date:'2026-10-06',document_version:'historical sent version'}}))")
+        self.page.reload()
+        before = self.page.evaluate("localStorage.getItem('daniel-career-search-records-v1')")
+        self.page.locator('.main-nav [data-view="applied"]').click()
+        self.page.locator('#search').fill('TreowGroup')
+        self.page.locator('[data-open="f41ccc0d6640a4ddae0c"]').first.click()
+        expect(self.page.locator('#detail a', has_text='Open resume').first).to_have_attribute('href', 'linkedin-october30/O30-TREOW/Daniel_Spurr_resume.pdf')
+        self.assertEqual(self.page.evaluate("localStorage.getItem('daniel-career-search-records-v1')"), before)
+        self.visit('/linkedin-october30/index.html')
+        self.assertEqual(self.page.locator('article').count(), 4)
+        for a in self.page.locator('article a[href$=".pdf"]').all():
+            response = self.context.request.get(self.origin + '/linkedin-october30/' + a.get_attribute('href'))
+            self.assertEqual(response.status, 200)
+            self.assertTrue(response.body().startswith(b'%PDF'))
+        self.page.set_viewport_size({'width': 390, 'height': 844})
+        self.assertLessEqual(self.page.evaluate('document.documentElement.scrollWidth'), 391)
+        self.page.screenshot(path=str(ROOT / 'work/qa/linkedin-october30-mobile.png'), full_page=True)
+        self.assertEqual(self.errors, [])
+
     def test_preparation_request_result_stale_replay_and_backup(self):
         self.visit('/prepare.html')
         expect(self.page.locator('#prep-request')).to_be_enabled()

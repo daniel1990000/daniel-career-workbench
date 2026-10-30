@@ -1,0 +1,59 @@
+{
+  "uid": "f41ccc0d6640a4ddae0c",
+  "author": "/root",
+  "reviewer": "/root/packet_review",
+  "independent": true,
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "sha256": "3f27c9721276cc5800f3c83ee61df77a501006bd9bc1ee4ee5e28ce96983d2ff",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "receiptId": "linkedin-oct30-O30-TREOW-resume",
+  "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md; authoring/candidate-profile/versions/2026-10-19.1.json; authoring/audit-fixes-20261025/authoring-addendum.md; authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/linkedin_october30/sources/treow.html; authoring/linkedin_october30/sources/treow.txt",
+  "independentReviewRef": "authoring/linkedin_october30/independent-review.json",
+  "candidateEvidenceBindings": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    }
+  ],
+  "vacancyEvidenceBindings": [
+    {
+      "reference": "authoring/linkedin_october30/sources/treow.html",
+      "sha256": "1897d9f511e063f10a806f0f5e53a0f72cec244880948d620bb4dda5b42a657e"
+    },
+    {
+      "reference": "authoring/linkedin_october30/sources/treow.txt",
+      "sha256": "d93715c1b2db30abf5e23bf9c7ec609555c032eb9383e9f83d0162e999806b0d"
+    }
+  ],
+  "inspectedPageImages": [
+    {
+      "path": "work/linkedin-october30/pdf-pages/O30-TREOW-resume-page-1.png",
+      "sha256": "105b2196da55d584a70d9daed53e616628b8cb8814397c176ae18b303f6b86ef",
+      "pdfPage": 1,
+      "pixelMatchesExactPdf": true
+    }
+  ],
+  "reviewedAt": "2026-10-30T02:23:49.776291+00:00",
+  "qualificationAndTermsHold": "Suitable junior target with checks. Confirm current owner application history for existing UID, salary strictly aboveCAD50,000, employee terms, client identity, Etobicoke commute and basic ESG framework understanding. Final form remains unverified; retain prior packet/status history."
+}
