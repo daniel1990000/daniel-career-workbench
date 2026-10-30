@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-10-30T10:47:12.027208+00:00",
-  "attemptedSourceCommit": "4d0ce2e37bb889027e30a031a0882e0fb9afd7f6",
+  "checkedAt": "2026-10-30T10:51:21.778142+00:00",
+  "attemptedSourceCommit": "3e629f3315582361d190879672cf41e1caf9af7e",
   "published": false,
   "liveVersionUnchanged": 72,
   "liveSourceCommit": "a6b829494e7097e07d053d04805b00ed204a132e",
@@ -12,9 +12,15 @@
     "storage",
     "runtime-security"
   ],
-  "failedRequiredCheck": "runtime-dependencies: npm security advisory endpoint503 upstream remote connection failure; direct normal retry also503",
-  "nativeSourcePush": "503 upstream remote connection failure",
-  "githubSourcePush": "503 upstream remote connection failure",
-  "failedValidationReport": "work/master-list-completion-73/report.json",
-  "limits": "No checks bypassed; no new deployment called. Latest application receipts remain safely in source. Further route outcomes collected after this attempted commit require a fresh gate."
+  "failedRequiredCheck": "runtime-dependencies: npm advisory endpoint503, repeated on final committed source",
+  "nativeSourcePush": "Succeeded; authenticated remote HEAD readback equals3e629f3315582361d190879672cf41e1caf9af7e",
+  "githubSourcePush": "Still503 upstream connection failure after retry",
+  "failedValidationReport": "ops/master-list-completion-20261030/VALIDATION-73-BLOCKED.json",
+  "limits": "All165 prepared identities have explicit application outcomes;43 portal receipts,5Sent emails,9unconfirmed attempts,108access/screening/history/reference outcomes. Native source is backed up; GitHub and required advisory check remain blocked. No new deployment called; livev72 remains unchanged. Fresh full gate and both source mirrors required before publication.",
+  "earlierAttempt": {
+    "attemptedSourceCommit": "4d0ce2e37bb889027e30a031a0882e0fb9afd7f6",
+    "nativeSourcePush": "503 upstream remote connection failure",
+    "githubSourcePush": "503 upstream remote connection failure",
+    "failedValidationReport": "work/master-list-completion-73/report.json"
+  }
 }
