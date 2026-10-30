@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "authorization": "User requested applications to suitable non-senior experience roles on30October2026.",
+  "records": [
+    {
+      "pairId": "O30-KOHL",
+      "messageId": "1a18abf95d130824",
+      "threadId": "1a18abf95d130824",
+      "sentLabels": [
+        "SENT"
+      ],
+      "sentAt": "2026-10-30T02:59:33.000Z",
+      "headers": [
+        {
+          "name": "Subject",
+          "value": "Marketing Coordinator"
+        },
+        {
+          "name": "To",
+          "value": "recruitment@kohlandfrisch.com"
+        },
+        {
+          "name": "Date",
+          "value": "Fri, 30 Oct 2026 03:59:33 +0100"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXRrKfdYO3zsV9pBV0t3rn=OkGvCZSejZysm05OHRaBrNg@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Daniel Spurr <danielspurr60@gmail.com>"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Daniel_Spurr_resume.pdf",
+          "bytes": 30222
+        },
+        {
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "bytes": 18233
+        }
+      ],
+      "outcome": "Application email sent; Gmail Sent readback verified",
+      "employerAcknowledgement": false,
+      "doNotResend": true,
+      "uid": "13ecc109fbafe83fd373",
+      "employer": "Kohl & Frisch",
+      "title": "Marketing Coordinator",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_resume.pdf",
+          "sha256": "defe0385c845d49c56fc1f5b0d9a0244bcc696c65b0573a8e3df896c36c032e2",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "c6af371015fb26584c8d94f57e6c281c5920877af9ac1c9ace2afbc0e7f3ab88",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ]
+    },
+    {
+      "pairId": "O30-ALAYN",
+      "messageId": "1a18abfbafc83579",
+      "threadId": "1a18abfbafc83579",
+      "sentLabels": [
+        "SENT"
+      ],
+      "sentAt": "2026-10-30T02:59:43.000Z",
+      "headers": [
+        {
+          "name": "Subject",
+          "value": "Marketing Specialist"
+        },
+        {
+          "name": "To",
+          "value": "careers@al-ayn.ca"
+        },
+        {
+          "name": "Date",
+          "value": "Fri, 30 Oct 2026 03:59:43 +0100"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXTHXEXMcrieoWZnwxuRhsg8vo1yYjfLvmSjOtzFVo-Ghw@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Daniel Spurr <danielspurr60@gmail.com>"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Daniel_Spurr_resume.pdf",
+          "bytes": 29869
+        },
+        {
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "bytes": 17685
+        }
+      ],
+      "outcome": "Application email sent; Gmail Sent readback verified",
+      "employerAcknowledgement": false,
+      "doNotResend": true,
+      "uid": "9858d304b3069d3e88ee",
+      "employer": "Al-Ayn Social Care Foundation Canada",
+      "title": "Marketing Specialist",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-ALAYN/Daniel_Spurr_resume.pdf",
+          "sha256": "335ccd82e5ddcb004e99dcacbfb081db65816a9e0e663db54cc13cd9465fb94a",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-ALAYN-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-ALAYN/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "194573ed6480ca6545f845c758a765e485a6c0419593016f455a108cfe924c80",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-ALAYN-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2650 @@
+<!DOCTYPE html>
+<html class="html5" xml:lang="en-US" lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+
+        <head>
+            <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+            <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+            <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script type="text/javascript" class="keepscript">
+            var gtmscript = function() {
+                (function(w, d, s, l, i){w[l] = w[l] || [];w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});var f = d.getElementsByTagName(s)[0],j = d.createElement(s),dl = l != 'dataLayer' ? '&l=' + l : '';j.async = true;j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;f.parentNode.insertBefore(j, f);})(window, document, 'script', 'dataLayer', 'GTM-NJ9X8QZ7');
+            }
+        </script>
+                        <link type="text/css" class="keepscript" rel="stylesheet" href="https://jobs.rational-online.com/platform/bootstrap/3.4.8_NES/css/bootstrap.min.css" />
+                            <link type="text/css" rel="stylesheet" href="/platform/css/j2w/min/bootstrapV3.global.responsive.min.css?h=275f70e9" />
+                            <link type="text/css" rel="stylesheet" href="/platform/csb/css/navbar-fixed-top.css" />
+                
+                <script type="text/javascript" src="/platform/js/j2w/j2w.fallbacks.js"></script>
+                
+                
+                <script type="text/javascript" src="https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js" onerror="loadFallbacks('/platform/js/jquery/jquery-3.5.1.min.js', '/platform/js/jquery/jquery-migrate-3.1.0.min.js')"></script>
+                <script type="text/javascript" src="https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js"></script>
+            <script type="text/javascript" src="/platform/js/jquery/jquery-migrate-1.4.1.js"></script>
+                <title>Digital Marketing &amp; Communications Specialist Job Details | Rational AG</title>
+
+        <meta name="keywords" content="Digital Marketing &amp; Communications Specialist" />
+        <meta name="description" content="Digital Marketing &amp; Communications Specialist" />
+        <link rel="canonical" href="https://jobs.rational-online.com/job/Digital-Marketing-&amp;-Communications-Specialist/16310-en_US/" />
+            <meta name="robots" content="index" />
+        <meta name="twitter:card" content="summary" />
+                <meta property="og:title" content="Digital Marketing &amp; Communications Specialist" />
+                <meta property="og:description" content="Digital Marketing &amp; Communications Specialist" />
+                <meta name="twitter:title" content="Digital Marketing &amp; Communications Specialist" />
+                <meta name="twitter:description" content="Digital Marketing &amp; Communications Specialist" />
+                 <span id="aria-pageTitleText-hidden" class="aria-pageTitleText-hidden" role="heading" aria-level="1"></span>
+                <link type="text/css" rel="stylesheet" href="//rmkcdn.successfactors.com/c99a97c4/97debeb0-a132-4431-9b1d-7.css" />
+                            <link type="text/css" rel="stylesheet" href="/platform/csb/css/customHeader.css?h=275f70e9" />
+                            <link type="text/css" rel="stylesheet" href="/platform/css/j2w/min/sitebuilderframework.min.css?h=275f70e9" />
+                            <link type="text/css" rel="stylesheet" href="/platform/css/j2w/min/sitebuilderframeworkunify.min.css?h=275f70e9" />
+                            <link type="text/css" rel="stylesheet" href="/platform/css/j2w/min/BS3ColumnizedSearch.min.css?h=275f70e9" />
+                            <link type="text/css" rel="stylesheet" href="/platform/fontawesome4.7/css/font-awesome-4.7.0.min.css?h=275f70e9" /><!-- Additional script for bootstrap tooltips -->
+<script href="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+
+<!-- Additional source for fontawesome icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<!-- Break Word if it is too long -->
+<style>* { word-break: break-word; } </style>
+
+<!-- Change 2 Columns Component BEGIN -->
+<script>
+$(document).ready(function() {
+	$('.twocolumn').each(function() {
+		let $this = $(this); // Store the current .twocolumn element for better readability
+		let foundClass = null; // Variable to store the class that contains the background image
+
+		// Find the class that starts with "backgroundimage" in the current .twocolumn element
+		let classes = $this.attr('class').split(/\s+/); // Get all classes of the element
+		for (let className of classes) {
+			if (className.startsWith('backgroundimage') && className.length > 'backgroundimage'.length) {
+				foundClass = className; // Store the found class
+				break; // Exit loop once a class is found
+			}
+		}
+
+		if (foundClass) {
+			let backgroundImage = getBackgroundImageJQuery(foundClass); // Get the background image
+			$this.css('background-image', 'unset!important'); // Remove the existing background image
+
+			if (backgroundImage && backgroundImage !== 'none') {
+				let backgroundImageValue = backgroundImage.split('"')[1]; // Extract the image URL
+				let blankChild = $this.find('.blank'); // Find the child element with class 'blank'
+
+				if (blankChild.length) {
+					let imgElement = $('<img>').attr('src', backgroundImageValue); // Create an <img> element
+					blankChild.append(imgElement); // Append the image inside the 'blank' element
+				} else {
+					console.log("No child element with class 'blank' found in this element."); // Log if no 'blank' child exists
+				}
+			}
+		}
+	});
+});
+
+// Helper function to get the background image of an element based on its class
+function getBackgroundImageJQuery(className) {
+	let $dummyElement = $('<div>').addClass(className).appendTo('body'); // Create a temporary element with the given class
+	let styles = window.getComputedStyle($dummyElement[0]); // Get computed styles of the temporary element
+	let backgroundImage = styles.getPropertyValue('background-image'); // Extract the background image property
+	
+	$dummyElement.remove(); // Remove the temporary element to clean up the DOM
+	return backgroundImage; // Return the background image value
+}
+</script>
+
+<style>
+/* Set the width of images inside '.blank' elements to 100% */
+.twocolumn .inner .blank img {
+	width: 100%;
+}
+
+/* Reset padding for '.blank' elements */
+.twocolumn .inner .blank {
+	padding-left: 0;
+	padding-right: 0;
+}
+</style>
+<!-- Change 2 Columns Component END -->
+
+<!-- Automatically forward Short URLs to appropriate Page BEGIN -->
+<script type="text/javascript">
+// Get the base URL (protocol + domain)
+var locationOrigin = window.location.origin;
+
+// Check the current path of the URL and redirect to the appropriate page
+switch (window.location.pathname.toLowerCase()) {
+	case "/de":
+		// Redirect to the German locale page
+		window.location.href = locationOrigin + "/locale=de_DE";
+		break;
+	case "/en":
+		// Redirect to the English locale page
+		window.location.href = locationOrigin + "/locale=en_US";
+		break;
+	default:
+		// Do nothing for other paths
+		break;
+}
+</script>
+<!-- Automatically forward Short URLs to appropriate Page END -->
+
+<!-- Set Page & Image Carousel Width BEGIN -->
+<style>
+.inner, .container {
+    max-width: 1200px;
+}
+.imagecarousel4 .slick-slider .main-slider .item.floatleft, .imagecarousel4 .slick-slider .main-slider .item.floatright {
+	width: 50%;
+	height: unset;
+	min-height: 100%;
+}
+.imagecarousel4 .slick-slider .main-slider .item-content {
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    width: 100% !important;
+    padding: 30px 15px 50px !important;
+    margin-top: 0px !important;
+}
+.imagecarousel4 .slick-slider  {
+    user-select: auto;
+}
+
+@media (min-width: 768px) {
+    .imagecarousel4 .slick-list {
+        height: 100% !important;
+    }
+}
+</style>
+<!-- Set Page & Image Carousel Width END -->
+
+<script>
+    // set to true or false to activate or deactivate features
+    var isActive = {
+        expandFilters : false,
+        largeImageFullWidth : false,
+        buttonTextFullWidth : false,
+        hideSearchOnCategories : false,
+        buttonApplyNow : true,
+        buttonCareerPortal : true,
+        hideStandardNavigation : true,
+        maintenance : false,
+        buttonReferAFriend : true,
+        apprentice : true,
+    }
+    $(document).ready(function () {
+        /* 
+        script to expand the search filters at start 
+        */
+        if(isActive.expandFilters){
+            $("#options-search").hide();
+            setTimeout(function () {
+                $("#options-search").trigger("click");
+                setTimeout(function () {
+                    $(document).scrollTop(0);
+                }, 400);
+            }, 200);
+        }
+
+        /* 
+        script to set large images to full width. 
+        */
+        if(isActive.largeImageFullWidth){
+            $("div[class*='large-image-component']").addClass("csb-wide-image");
+            $("div[class*='large-image-component']").each(function(){
+                 $(this).after("<div style='height:" + $(this).css('height') + ";'/>");
+            });
+        }
+         /* 
+        script to set buttontext to full width. 
+        */
+        if (isActive.buttonTextFullWidth){
+			if ((window.location.href.indexOf("/go/Sch") > -1) ||
+                           (window.location.href.indexOf("/go/Studierende") > -1) ||
+                           (window.location.href.indexOf("/go/Pupils/") > -1) || 
+			   (window.location.href.indexOf("/go/Students/") > -1) ||
+                           (window.location.href.indexOf("/lp/") > -1)){
+				$("#innershell").css({"max-width":"100%",  "width":"100%"});
+                                $(".innershell .inner, .customPlugin .inner").not(".col-sm-6").css({"max-width":"100%",  "width":"100%"});
+				console.log('Information: Full width not activated for this site');
+				}
+			else {
+				$("div[class*='buttontext']").each(function() { 
+					var $this = $(this);
+					if (!$this.prev().prev().hasClass('customPlugin') && $this.prev().prev().find('.panelContent').length === 0) {
+						$this.addClass("csb-wide-image");
+						var $nextElement = $this.next();
+						
+						if ($nextElement.hasClass('customPlugin') && $nextElement.find('.panelContent').length) {
+							$this.after("<div style='height:" + (parseInt($this.css('height')) + 40) + "px;'/>");
+						} else {
+							$this.after("<div style='height:" + $this.css('height') + ";'/>");
+						}
+					}
+				});
+            }
+        }
+        /*
+        script to hide search wrapper and table overhead on category pages 
+        */
+        if(isActive.hideSearchOnCategories){
+            if(window.location.href.indexOf("/go/") > -1){
+                $(".pagination-top").hide();
+                $("#search-wrapper").hide();
+            }
+            if($("#noresults").length){
+                $('#noresults').addClass("csb-noresults");
+                $("#searchresults").hide();
+                var attentionIcon = "<i class='fa fa-exclamation-triangle' aria-hidden='true' style='padding-right: 4px;'></i>";
+                $("#attention").prepend(attentionIcon);
+            }
+        }
+        /*
+        Script to make the "apply now" button in the upper left corner available
+        */
+        if(isActive.buttonApplyNow){
+            $(".job").css("padding-top", "50px");
+        }
+        /*
+        Script to hide the "My career portal" button
+        */
+        if(isActive.buttonCareerPortal){
+                    $('.profileWidget').hide();
+                    console.log('Button Career Portal disabled');
+        }
+       /*
+        Hide the standard navigation
+        */
+        if(isActive.hideStandardNavigation){
+                   $('.custom-header-menu').css('display', 'none');
+                   document.querySelector('.menu-items').after(document.querySelector('.custom-header-signinLanguage'));
+                    console.log('Standard Navigation disabled');
+        }
+        /*
+        Redirect to maintenance Site
+        */
+	if(isActive.maintenance){
+		console.log('maintenance is on');
+		var currentUrl = window.location.href;
+		var redirectUrl = 'https://www.rational-online.com/en_xx/lp/hr-maintenance/';
+    
+		if (currentUrl === 'https://jobs.rational-online.com/') {
+			console.log('Weiterleitung zu ' + redirectUrl);
+			window.location.href = redirectUrl;
+		} 
+                else if (currentUrl.startsWith('https://jobs.rational-online.com/content/Jobs/') || currentUrl.startsWith('https://jobs.rational-online.com/job/')) {
+		console.log('Weiterleitung zu ' + redirectUrl);
+			window.location.href = redirectUrl;
+		}
+		}
+        /*
+        Redirect to new apprentice site
+        */
+if (isActive.apprentice) {
+    console.log('apprentice redirect is on');
+    var currentUrl = window.location.href;
+
+    // Mapping Alte URL => Neue URL
+    var redirectMap = {
+        'https://jobs.rational-online.com/go/1_Cat_DE_Apprenticeship/9551701/?utm_source=qrprint&utm_campaign=20250204_DE_FlyerAzubis_LandingKarriereseite': 'https://jobs.rational-online.com/go/1CatDE_Apprenticeship/9629001/?locale=de_DE',
+        'https://jobs.rational-online.com/go/1_Cat_DE_Apprenticeship/9551701/?utm_source=qrprint&utm_campaign=20240625_DE_QRprint_LandingAzubiseiteZeitung': 'https://jobs.rational-online.com/go/1CatDE_Apprenticeship/9629001/?locale=de_DE',
+        'https://jobs.rational-online.com/go/1_Cat_DE_Students/9551801/?utm_source=qrprint&utm_campaign=20250204_DE_FlyerStudis_LandingKarriereseite': 'https://jobs.rational-online.com/go/1CatDE_Students/9629101/',
+        'https://jobs.rational-online.com/go/1_Cat_DE_Trainees/9551201/?utm_source=qrprint&utm_campaign=20250204_DE_FlyerTrainees_LandingKarriereseite': 'https://jobs.rational-online.com/go/1CatDE_Students/9629101/'
+    };
+
+    // Prüfen, ob aktuelle URL in der Liste ist und weiterleiten
+    if (redirectMap.hasOwnProperty(currentUrl)) {
+        var targetUrl = redirectMap[currentUrl];
+        console.log('Weiterleitung von ' + currentUrl + ' zu ' + targetUrl);
+        window.location.href = targetUrl;
+    }
+if (currentUrl.includes('/go/1_Cat_DE_Apprenticeship/9551701/')) {
+        var targetUrl = 'https://jobs.rational-online.com/go/1CatDE_Apprenticeship/9629001/?locale=de_DE';
+        console.log('Weiterleitung zu ' + targetUrl);
+        window.location.href = targetUrl;
+    }
+    
+}
+        /*
+        Script to hide the "Refer a Friend" button
+        */
+        if(isActive.buttonReferAFriend){
+                    $('.employee-refer-a-friend').hide();
+                    console.log('Button Refer a Friend disabled');
+        }
+    });
+</script>
+
+<style>
+    /* ---- LARGE IMAGE ---- */
+    .csb-wide-image{
+        position: absolute;
+        width: 100%;
+        left: 0;
+    }
+
+    /* ---- NO RESULTS DATA ----*/
+    .csb-noresults{
+        background: none;
+        border: none;
+        color: rgb(60,60,60) !important;
+        font-weight: bold;
+    }
+
+    #noresults-message{
+        display: none;
+    }
+
+/* ---- HEADER FORMAT ---- */
+span[itemprop="title"] {
+margin-top: 22px;
+font-size: 32px;
+font-family: custom77b3bc4c71dd4bb9a9d47;
+display: inline-block;
+width: 100%;
+text-align: center;
+}
+
+/* ---- TWO COLUMNS ---- */
+
+@media screen and (min-width: 1000px) {
+.twoColBox{
+display: flex;
+overflow: hidden;
+}
+
+.twoColBox .col1{
+background: #E50612;
+color: #fff;
+padding: 20px 196px 20px 20px;
+clip-path: polygon(0 0, 100% 0%, 65% 100%, 0 100%);
+}
+
+.twoColBox .col2{
+background: #1A3C74;
+color: #fff;
+position: absolute;
+padding: 20px 20px 20px 196px;
+left: 394px;
+clip-path: polygon(0 100%, 100% -186%, 100% 100%, 0 100%);
+}
+
+.col1, .col2{
+min-height: 280px;
+width: 572px;
+}
+}
+
+.jobdescription ul{
+padding-left: 0 !important;
+}
+.jobdescription li:before {
+  content: "-";
+  padding: 0 14px;
+}
+
+.jobdescription  li{
+    list-style-type: none;
+    list-style-position: inside;
+    text-indent: -2.25em;
+    padding-left: 2em;
+}
+
+h1 {
+    font-size: 54px;
+}
+
+h6 {
+    font-size: 80px;
+}
+
+h5 {
+    font-size: 29px;
+}
+
+.btn  {
+  color: #3C3C3C !important;
+  padding: 10px 30px;
+  border: 2px solid #3c3c3c;
+  border-radius: 5px;
+  text-align: center;
+  min-width: 180px;
+  display: inline-block;
+  transition: background-color, color 0.8s ease;
+  margin-top: 5px;
+}
+
+/* hides unformatted benefits, otherwise it would show "benefit1;benefit2;..." */
+#customBenefitsRow {
+display:none;
+}
+
+</style>
+
+<script>
+// QR code library 
+ var QRCode; !function () { function a(a) { this.mode = c.MODE_8BIT_BYTE, this.data = a, this.parsedData = []; for (var b = [], d = 0, e = this.data.length; e > d; d++) { var f = this.data.charCodeAt(d); f > 65536 ? (b[0] = 240 | (1835008 & f) >>> 18, b[1] = 128 | (258048 & f) >>> 12, b[2] = 128 | (4032 & f) >>> 6, b[3] = 128 | 63 & f) : f > 2048 ? (b[0] = 224 | (61440 & f) >>> 12, b[1] = 128 | (4032 & f) >>> 6, b[2] = 128 | 63 & f) : f > 128 ? (b[0] = 192 | (1984 & f) >>> 6, b[1] = 128 | 63 & f) : b[0] = f, this.parsedData = this.parsedData.concat(b) } this.parsedData.length != this.data.length && (this.parsedData.unshift(191), this.parsedData.unshift(187), this.parsedData.unshift(239)) } function b(a, b) { this.typeNumber = a, this.errorCorrectLevel = b, this.modules = null, this.moduleCount = 0, this.dataCache = null, this.dataList = [] } function i(a, b) { if (void 0 == a.length) throw new Error(a.length + "/" + b); for (var c = 0; c < a.length && 0 == a[c];)c++; this.num = new Array(a.length - c + b); for (var d = 0; d < a.length - c; d++)this.num[d] = a[d + c] } function j(a, b) { this.totalCount = a, this.dataCount = b } function k() { this.buffer = [], this.length = 0 } function m() { return "undefined" != typeof CanvasRenderingContext2D } function n() { var a = !1, b = navigator.userAgent; return /android/i.test(b) && (a = !0, aMat = b.toString().match(/android ([0-9]\.[0-9])/i), aMat && aMat[1] && (a = parseFloat(aMat[1]))), a } function r(a, b) { for (var c = 1, e = s(a), f = 0, g = l.length; g >= f; f++) { var h = 0; switch (b) { case d.L: h = l[f][0]; break; case d.M: h = l[f][1]; break; case d.Q: h = l[f][2]; break; case d.H: h = l[f][3] }if (h >= e) break; c++ } if (c > l.length) throw new Error("Too long data"); return c } function s(a) { var b = encodeURI(a).toString().replace(/\%[0-9a-fA-F]{2}/g, "a"); return b.length + (b.length != a ? 3 : 0) } a.prototype = { getLength: function () { return this.parsedData.length }, write: function (a) { for (var b = 0, c = this.parsedData.length; c > b; b++)a.put(this.parsedData[b], 8) } }, b.prototype = { addData: function (b) { var c = new a(b); this.dataList.push(c), this.dataCache = null }, isDark: function (a, b) { if (0 > a || this.moduleCount <= a || 0 > b || this.moduleCount <= b) throw new Error(a + "," + b); return this.modules[a][b] }, getModuleCount: function () { return this.moduleCount }, make: function () { this.makeImpl(!1, this.getBestMaskPattern()) }, makeImpl: function (a, c) { this.moduleCount = 4 * this.typeNumber + 17, this.modules = new Array(this.moduleCount); for (var d = 0; d < this.moduleCount; d++) { this.modules[d] = new Array(this.moduleCount); for (var e = 0; e < this.moduleCount; e++)this.modules[d][e] = null } this.setupPositionProbePattern(0, 0), this.setupPositionProbePattern(this.moduleCount - 7, 0), this.setupPositionProbePattern(0, this.moduleCount - 7), this.setupPositionAdjustPattern(), this.setupTimingPattern(), this.setupTypeInfo(a, c), this.typeNumber >= 7 && this.setupTypeNumber(a), null == this.dataCache && (this.dataCache = b.createData(this.typeNumber, this.errorCorrectLevel, this.dataList)), this.mapData(this.dataCache, c) }, setupPositionProbePattern: function (a, b) { for (var c = -1; 7 >= c; c++)if (!(-1 >= a + c || this.moduleCount <= a + c)) for (var d = -1; 7 >= d; d++)-1 >= b + d || this.moduleCount <= b + d || (this.modules[a + c][b + d] = c >= 0 && 6 >= c && (0 == d || 6 == d) || d >= 0 && 6 >= d && (0 == c || 6 == c) || c >= 2 && 4 >= c && d >= 2 && 4 >= d ? !0 : !1) }, getBestMaskPattern: function () { for (var a = 0, b = 0, c = 0; 8 > c; c++) { this.makeImpl(!0, c); var d = f.getLostPoint(this); (0 == c || a > d) && (a = d, b = c) } return b }, createMovieClip: function (a, b, c) { var d = a.createEmptyMovieClip(b, c), e = 1; this.make(); for (var f = 0; f < this.modules.length; f++)for (var g = f * e, h = 0; h < this.modules[f].length; h++) { var i = h * e, j = this.modules[f][h]; j && (d.beginFill(0, 100), d.moveTo(i, g), d.lineTo(i + e, g), d.lineTo(i + e, g + e), d.lineTo(i, g + e), d.endFill()) } return d }, setupTimingPattern: function () { for (var a = 8; a < this.moduleCount - 8; a++)null == this.modules[a][6] && (this.modules[a][6] = 0 == a % 2); for (var b = 8; b < this.moduleCount - 8; b++)null == this.modules[6][b] && (this.modules[6][b] = 0 == b % 2) }, setupPositionAdjustPattern: function () { for (var a = f.getPatternPosition(this.typeNumber), b = 0; b < a.length; b++)for (var c = 0; c < a.length; c++) { var d = a[b], e = a[c]; if (null == this.modules[d][e]) for (var g = -2; 2 >= g; g++)for (var h = -2; 2 >= h; h++)this.modules[d + g][e + h] = -2 == g || 2 == g || -2 == h || 2 == h || 0 == g && 0 == h ? !0 : !1 } }, setupTypeNumber: function (a) { for (var b = f.getBCHTypeNumber(this.typeNumber), c = 0; 18 > c; c++) { var d = !a && 1 == (1 & b >> c); this.modules[Math.floor(c / 3)][c % 3 + this.moduleCount - 8 - 3] = d } for (var c = 0; 18 > c; c++) { var d = !a && 1 == (1 & b >> c); this.modules[c % 3 + this.moduleCount - 8 - 3][Math.floor(c / 3)] = d } }, setupTypeInfo: function (a, b) { for (var c = this.errorCorrectLevel << 3 | b, d = f.getBCHTypeInfo(c), e = 0; 15 > e; e++) { var g = !a && 1 == (1 & d >> e); 6 > e ? this.modules[e][8] = g : 8 > e ? this.modules[e + 1][8] = g : this.modules[this.moduleCount - 15 + e][8] = g } for (var e = 0; 15 > e; e++) { var g = !a && 1 == (1 & d >> e); 8 > e ? this.modules[8][this.moduleCount - e - 1] = g : 9 > e ? this.modules[8][15 - e - 1 + 1] = g : this.modules[8][15 - e - 1] = g } this.modules[this.moduleCount - 8][8] = !a }, mapData: function (a, b) { for (var c = -1, d = this.moduleCount - 1, e = 7, g = 0, h = this.moduleCount - 1; h > 0; h -= 2)for (6 == h && h--; ;) { for (var i = 0; 2 > i; i++)if (null == this.modules[d][h - i]) { var j = !1; g < a.length && (j = 1 == (1 & a[g] >>> e)); var k = f.getMask(b, d, h - i); k && (j = !j), this.modules[d][h - i] = j, e--, -1 == e && (g++, e = 7) } if (d += c, 0 > d || this.moduleCount <= d) { d -= c, c = -c; break } } } }, b.PAD0 = 236, b.PAD1 = 17, b.createData = function (a, c, d) { for (var e = j.getRSBlocks(a, c), g = new k, h = 0; h < d.length; h++) { var i = d[h]; g.put(i.mode, 4), g.put(i.getLength(), f.getLengthInBits(i.mode, a)), i.write(g) } for (var l = 0, h = 0; h < e.length; h++)l += e[h].dataCount; if (g.getLengthInBits() > 8 * l) throw new Error("code length overflow. (" + g.getLengthInBits() + ">" + 8 * l + ")"); for (g.getLengthInBits() + 4 <= 8 * l && g.put(0, 4); 0 != g.getLengthInBits() % 8;)g.putBit(!1); for (; ;) { if (g.getLengthInBits() >= 8 * l) break; if (g.put(b.PAD0, 8), g.getLengthInBits() >= 8 * l) break; g.put(b.PAD1, 8) } return b.createBytes(g, e) }, b.createBytes = function (a, b) { for (var c = 0, d = 0, e = 0, g = new Array(b.length), h = new Array(b.length), j = 0; j < b.length; j++) { var k = b[j].dataCount, l = b[j].totalCount - k; d = Math.max(d, k), e = Math.max(e, l), g[j] = new Array(k); for (var m = 0; m < g[j].length; m++)g[j][m] = 255 & a.buffer[m + c]; c += k; var n = f.getErrorCorrectPolynomial(l), o = new i(g[j], n.getLength() - 1), p = o.mod(n); h[j] = new Array(n.getLength() - 1); for (var m = 0; m < h[j].length; m++) { var q = m + p.getLength() - h[j].length; h[j][m] = q >= 0 ? p.get(q) : 0 } } for (var r = 0, m = 0; m < b.length; m++)r += b[m].totalCount; for (var s = new Array(r), t = 0, m = 0; d > m; m++)for (var j = 0; j < b.length; j++)m < g[j].length && (s[t++] = g[j][m]); for (var m = 0; e > m; m++)for (var j = 0; j < b.length; j++)m < h[j].length && (s[t++] = h[j][m]); return s }; for (var c = { MODE_NUMBER: 1, MODE_ALPHA_NUM: 2, MODE_8BIT_BYTE: 4, MODE_KANJI: 8 }, d = { L: 1, M: 0, Q: 3, H: 2 }, e = { PATTERN000: 0, PATTERN001: 1, PATTERN010: 2, PATTERN011: 3, PATTERN100: 4, PATTERN101: 5, PATTERN110: 6, PATTERN111: 7 }, f = { PATTERN_POSITION_TABLE: [[], [6, 18], [6, 22], [6, 26], [6, 30], [6, 34], [6, 22, 38], [6, 24, 42], [6, 26, 46], [6, 28, 50], [6, 30, 54], [6, 32, 58], [6, 34, 62], [6, 26, 46, 66], [6, 26, 48, 70], [6, 26, 50, 74], [6, 30, 54, 78], [6, 30, 56, 82], [6, 30, 58, 86], [6, 34, 62, 90], [6, 28, 50, 72, 94], [6, 26, 50, 74, 98], [6, 30, 54, 78, 102], [6, 28, 54, 80, 106], [6, 32, 58, 84, 110], [6, 30, 58, 86, 114], [6, 34, 62, 90, 118], [6, 26, 50, 74, 98, 122], [6, 30, 54, 78, 102, 126], [6, 26, 52, 78, 104, 130], [6, 30, 56, 82, 108, 134], [6, 34, 60, 86, 112, 138], [6, 30, 58, 86, 114, 142], [6, 34, 62, 90, 118, 146], [6, 30, 54, 78, 102, 126, 150], [6, 24, 50, 76, 102, 128, 154], [6, 28, 54, 80, 106, 132, 158], [6, 32, 58, 84, 110, 136, 162], [6, 26, 54, 82, 110, 138, 166], [6, 30, 58, 86, 114, 142, 170]], G15: 1335, G18: 7973, G15_MASK: 21522, getBCHTypeInfo: function (a) { for (var b = a << 10; f.getBCHDigit(b) - f.getBCHDigit(f.G15) >= 0;)b ^= f.G15 << f.getBCHDigit(b) - f.getBCHDigit(f.G15); return (a << 10 | b) ^ f.G15_MASK }, getBCHTypeNumber: function (a) { for (var b = a << 12; f.getBCHDigit(b) - f.getBCHDigit(f.G18) >= 0;)b ^= f.G18 << f.getBCHDigit(b) - f.getBCHDigit(f.G18); return a << 12 | b }, getBCHDigit: function (a) { for (var b = 0; 0 != a;)b++, a >>>= 1; return b }, getPatternPosition: function (a) { return f.PATTERN_POSITION_TABLE[a - 1] }, getMask: function (a, b, c) { switch (a) { case e.PATTERN000: return 0 == (b + c) % 2; case e.PATTERN001: return 0 == b % 2; case e.PATTERN010: return 0 == c % 3; case e.PATTERN011: return 0 == (b + c) % 3; case e.PATTERN100: return 0 == (Math.floor(b / 2) + Math.floor(c / 3)) % 2; case e.PATTERN101: return 0 == b * c % 2 + b * c % 3; case e.PATTERN110: return 0 == (b * c % 2 + b * c % 3) % 2; case e.PATTERN111: return 0 == (b * c % 3 + (b + c) % 2) % 2; default: throw new Error("bad maskPattern:" + a) } }, getErrorCorrectPolynomial: function (a) { for (var b = new i([1], 0), c = 0; a > c; c++)b = b.multiply(new i([1, g.gexp(c)], 0)); return b }, getLengthInBits: function (a, b) { if (b >= 1 && 10 > b) switch (a) { case c.MODE_NUMBER: return 10; case c.MODE_ALPHA_NUM: return 9; case c.MODE_8BIT_BYTE: return 8; case c.MODE_KANJI: return 8; default: throw new Error("mode:" + a) } else if (27 > b) switch (a) { case c.MODE_NUMBER: return 12; case c.MODE_ALPHA_NUM: return 11; case c.MODE_8BIT_BYTE: return 16; case c.MODE_KANJI: return 10; default: throw new Error("mode:" + a) } else { if (!(41 > b)) throw new Error("type:" + b); switch (a) { case c.MODE_NUMBER: return 14; case c.MODE_ALPHA_NUM: return 13; case c.MODE_8BIT_BYTE: return 16; case c.MODE_KANJI: return 12; default: throw new Error("mode:" + a) } } }, getLostPoint: function (a) { for (var b = a.getModuleCount(), c = 0, d = 0; b > d; d++)for (var e = 0; b > e; e++) { for (var f = 0, g = a.isDark(d, e), h = -1; 1 >= h; h++)if (!(0 > d + h || d + h >= b)) for (var i = -1; 1 >= i; i++)0 > e + i || e + i >= b || (0 != h || 0 != i) && g == a.isDark(d + h, e + i) && f++; f > 5 && (c += 3 + f - 5) } for (var d = 0; b - 1 > d; d++)for (var e = 0; b - 1 > e; e++) { var j = 0; a.isDark(d, e) && j++, a.isDark(d + 1, e) && j++, a.isDark(d, e + 1) && j++, a.isDark(d + 1, e + 1) && j++, (0 == j || 4 == j) && (c += 3) } for (var d = 0; b > d; d++)for (var e = 0; b - 6 > e; e++)a.isDark(d, e) && !a.isDark(d, e + 1) && a.isDark(d, e + 2) && a.isDark(d, e + 3) && a.isDark(d, e + 4) && !a.isDark(d, e + 5) && a.isDark(d, e + 6) && (c += 40); for (var e = 0; b > e; e++)for (var d = 0; b - 6 > d; d++)a.isDark(d, e) && !a.isDark(d + 1, e) && a.isDark(d + 2, e) && a.isDark(d + 3, e) && a.isDark(d + 4, e) && !a.isDark(d + 5, e) && a.isDark(d + 6, e) && (c += 40); for (var k = 0, e = 0; b > e; e++)for (var d = 0; b > d; d++)a.isDark(d, e) && k++; var l = Math.abs(100 * k / b / b - 50) / 5; return c += 10 * l } }, g = { glog: function (a) { if (1 > a) throw new Error("glog(" + a + ")"); return g.LOG_TABLE[a] }, gexp: function (a) { for (; 0 > a;)a += 255; for (; a >= 256;)a -= 255; return g.EXP_TABLE[a] }, EXP_TABLE: new Array(256), LOG_TABLE: new Array(256) }, h = 0; 8 > h; h++)g.EXP_TABLE[h] = 1 << h; for (var h = 8; 256 > h; h++)g.EXP_TABLE[h] = g.EXP_TABLE[h - 4] ^ g.EXP_TABLE[h - 5] ^ g.EXP_TABLE[h - 6] ^ g.EXP_TABLE[h - 8]; for (var h = 0; 255 > h; h++)g.LOG_TABLE[g.EXP_TABLE[h]] = h; i.prototype = { get: function (a) { return this.num[a] }, getLength: function () { return this.num.length }, multiply: function (a) { for (var b = new Array(this.getLength() + a.getLength() - 1), c = 0; c < this.getLength(); c++)for (var d = 0; d < a.getLength(); d++)b[c + d] ^= g.gexp(g.glog(this.get(c)) + g.glog(a.get(d))); return new i(b, 0) }, mod: function (a) { if (this.getLength() - a.getLength() < 0) return this; for (var b = g.glog(this.get(0)) - g.glog(a.get(0)), c = new Array(this.getLength()), d = 0; d < this.getLength(); d++)c[d] = this.get(d); for (var d = 0; d < a.getLength(); d++)c[d] ^= g.gexp(g.glog(a.get(d)) + b); return new i(c, 0).mod(a) } }, j.RS_BLOCK_TABLE = [[1, 26, 19], [1, 26, 16], [1, 26, 13], [1, 26, 9], [1, 44, 34], [1, 44, 28], [1, 44, 22], [1, 44, 16], [1, 70, 55], [1, 70, 44], [2, 35, 17], [2, 35, 13], [1, 100, 80], [2, 50, 32], [2, 50, 24], [4, 25, 9], [1, 134, 108], [2, 67, 43], [2, 33, 15, 2, 34, 16], [2, 33, 11, 2, 34, 12], [2, 86, 68], [4, 43, 27], [4, 43, 19], [4, 43, 15], [2, 98, 78], [4, 49, 31], [2, 32, 14, 4, 33, 15], [4, 39, 13, 1, 40, 14], [2, 121, 97], [2, 60, 38, 2, 61, 39], [4, 40, 18, 2, 41, 19], [4, 40, 14, 2, 41, 15], [2, 146, 116], [3, 58, 36, 2, 59, 37], [4, 36, 16, 4, 37, 17], [4, 36, 12, 4, 37, 13], [2, 86, 68, 2, 87, 69], [4, 69, 43, 1, 70, 44], [6, 43, 19, 2, 44, 20], [6, 43, 15, 2, 44, 16], [4, 101, 81], [1, 80, 50, 4, 81, 51], [4, 50, 22, 4, 51, 23], [3, 36, 12, 8, 37, 13], [2, 116, 92, 2, 117, 93], [6, 58, 36, 2, 59, 37], [4, 46, 20, 6, 47, 21], [7, 42, 14, 4, 43, 15], [4, 133, 107], [8, 59, 37, 1, 60, 38], [8, 44, 20, 4, 45, 21], [12, 33, 11, 4, 34, 12], [3, 145, 115, 1, 146, 116], [4, 64, 40, 5, 65, 41], [11, 36, 16, 5, 37, 17], [11, 36, 12, 5, 37, 13], [5, 109, 87, 1, 110, 88], [5, 65, 41, 5, 66, 42], [5, 54, 24, 7, 55, 25], [11, 36, 12], [5, 122, 98, 1, 123, 99], [7, 73, 45, 3, 74, 46], [15, 43, 19, 2, 44, 20], [3, 45, 15, 13, 46, 16], [1, 135, 107, 5, 136, 108], [10, 74, 46, 1, 75, 47], [1, 50, 22, 15, 51, 23], [2, 42, 14, 17, 43, 15], [5, 150, 120, 1, 151, 121], [9, 69, 43, 4, 70, 44], [17, 50, 22, 1, 51, 23], [2, 42, 14, 19, 43, 15], [3, 141, 113, 4, 142, 114], [3, 70, 44, 11, 71, 45], [17, 47, 21, 4, 48, 22], [9, 39, 13, 16, 40, 14], [3, 135, 107, 5, 136, 108], [3, 67, 41, 13, 68, 42], [15, 54, 24, 5, 55, 25], [15, 43, 15, 10, 44, 16], [4, 144, 116, 4, 145, 117], [17, 68, 42], [17, 50, 22, 6, 51, 23], [19, 46, 16, 6, 47, 17], [2, 139, 111, 7, 140, 112], [17, 74, 46], [7, 54, 24, 16, 55, 25], [34, 37, 13], [4, 151, 121, 5, 152, 122], [4, 75, 47, 14, 76, 48], [11, 54, 24, 14, 55, 25], [16, 45, 15, 14, 46, 16], [6, 147, 117, 4, 148, 118], [6, 73, 45, 14, 74, 46], [11, 54, 24, 16, 55, 25], [30, 46, 16, 2, 47, 17], [8, 132, 106, 4, 133, 107], [8, 75, 47, 13, 76, 48], [7, 54, 24, 22, 55, 25], [22, 45, 15, 13, 46, 16], [10, 142, 114, 2, 143, 115], [19, 74, 46, 4, 75, 47], [28, 50, 22, 6, 51, 23], [33, 46, 16, 4, 47, 17], [8, 152, 122, 4, 153, 123], [22, 73, 45, 3, 74, 46], [8, 53, 23, 26, 54, 24], [12, 45, 15, 28, 46, 16], [3, 147, 117, 10, 148, 118], [3, 73, 45, 23, 74, 46], [4, 54, 24, 31, 55, 25], [11, 45, 15, 31, 46, 16], [7, 146, 116, 7, 147, 117], [21, 73, 45, 7, 74, 46], [1, 53, 23, 37, 54, 24], [19, 45, 15, 26, 46, 16], [5, 145, 115, 10, 146, 116], [19, 75, 47, 10, 76, 48], [15, 54, 24, 25, 55, 25], [23, 45, 15, 25, 46, 16], [13, 145, 115, 3, 146, 116], [2, 74, 46, 29, 75, 47], [42, 54, 24, 1, 55, 25], [23, 45, 15, 28, 46, 16], [17, 145, 115], [10, 74, 46, 23, 75, 47], [10, 54, 24, 35, 55, 25], [19, 45, 15, 35, 46, 16], [17, 145, 115, 1, 146, 116], [14, 74, 46, 21, 75, 47], [29, 54, 24, 19, 55, 25], [11, 45, 15, 46, 46, 16], [13, 145, 115, 6, 146, 116], [14, 74, 46, 23, 75, 47], [44, 54, 24, 7, 55, 25], [59, 46, 16, 1, 47, 17], [12, 151, 121, 7, 152, 122], [12, 75, 47, 26, 76, 48], [39, 54, 24, 14, 55, 25], [22, 45, 15, 41, 46, 16], [6, 151, 121, 14, 152, 122], [6, 75, 47, 34, 76, 48], [46, 54, 24, 10, 55, 25], [2, 45, 15, 64, 46, 16], [17, 152, 122, 4, 153, 123], [29, 74, 46, 14, 75, 47], [49, 54, 24, 10, 55, 25], [24, 45, 15, 46, 46, 16], [4, 152, 122, 18, 153, 123], [13, 74, 46, 32, 75, 47], [48, 54, 24, 14, 55, 25], [42, 45, 15, 32, 46, 16], [20, 147, 117, 4, 148, 118], [40, 75, 47, 7, 76, 48], [43, 54, 24, 22, 55, 25], [10, 45, 15, 67, 46, 16], [19, 148, 118, 6, 149, 119], [18, 75, 47, 31, 76, 48], [34, 54, 24, 34, 55, 25], [20, 45, 15, 61, 46, 16]], j.getRSBlocks = function (a, b) { var c = j.getRsBlockTable(a, b); if (void 0 == c) throw new Error("bad rs block @ typeNumber:" + a + "/errorCorrectLevel:" + b); for (var d = c.length / 3, e = [], f = 0; d > f; f++)for (var g = c[3 * f + 0], h = c[3 * f + 1], i = c[3 * f + 2], k = 0; g > k; k++)e.push(new j(h, i)); return e }, j.getRsBlockTable = function (a, b) { switch (b) { case d.L: return j.RS_BLOCK_TABLE[4 * (a - 1) + 0]; case d.M: return j.RS_BLOCK_TABLE[4 * (a - 1) + 1]; case d.Q: return j.RS_BLOCK_TABLE[4 * (a - 1) + 2]; case d.H: return j.RS_BLOCK_TABLE[4 * (a - 1) + 3]; default: return void 0 } }, k.prototype = { get: function (a) { var b = Math.floor(a / 8); return 1 == (1 & this.buffer[b] >>> 7 - a % 8) }, put: function (a, b) { for (var c = 0; b > c; c++)this.putBit(1 == (1 & a >>> b - c - 1)) }, getLengthInBits: function () { return this.length }, putBit: function (a) { var b = Math.floor(this.length / 8); this.buffer.length <= b && this.buffer.push(0), a && (this.buffer[b] |= 128 >>> this.length % 8), this.length++ } }; var l = [[17, 14, 11, 7], [32, 26, 20, 14], [53, 42, 32, 24], [78, 62, 46, 34], [106, 84, 60, 44], [134, 106, 74, 58], [154, 122, 86, 64], [192, 152, 108, 84], [230, 180, 130, 98], [271, 213, 151, 119], [321, 251, 177, 137], [367, 287, 203, 155], [425, 331, 241, 177], [458, 362, 258, 194], [520, 412, 292, 220], [586, 450, 322, 250], [644, 504, 364, 280], [718, 560, 394, 310], [792, 624, 442, 338], [858, 666, 482, 382], [929, 711, 509, 403], [1003, 779, 565, 439], [1091, 857, 611, 461], [1171, 911, 661, 511], [1273, 997, 715, 535], [1367, 1059, 751, 593], [1465, 1125, 805, 625], [1528, 1190, 868, 658], [1628, 1264, 908, 698], [1732, 1370, 982, 742], [1840, 1452, 1030, 790], [1952, 1538, 1112, 842], [2068, 1628, 1168, 898], [2188, 1722, 1228, 958], [2303, 1809, 1283, 983], [2431, 1911, 1351, 1051], [2563, 1989, 1423, 1093], [2699, 2099, 1499, 1139], [2809, 2213, 1579, 1219], [2953, 2331, 1663, 1273]], o = function () { var a = function (a, b) { this._el = a, this._htOption = b }; return a.prototype.draw = function (a) { function g(a, b) { var c = document.createElementNS("http://www.w3.org/2000/svg", a); for (var d in b) b.hasOwnProperty(d) && c.setAttribute(d, b[d]); return c } var b = this._htOption, c = this._el, d = a.getModuleCount(); Math.floor(b.width / d), Math.floor(b.height / d), this.clear(); var h = g("svg", { viewBox: "0 0 " + String(d) + " " + String(d), width: "100%", height: "100%", fill: b.colorLight }); h.setAttributeNS("http://www.w3.org/2000/xmlns/", "xmlns:xlink", "http://www.w3.org/1999/xlink"), c.appendChild(h), h.appendChild(g("rect", { fill: b.colorDark, width: "1", height: "1", id: "template" })); for (var i = 0; d > i; i++)for (var j = 0; d > j; j++)if (a.isDark(i, j)) { var k = g("use", { x: String(i), y: String(j) }); k.setAttributeNS("http://www.w3.org/1999/xlink", "href", "#template"), h.appendChild(k) } }, a.prototype.clear = function () { for (; this._el.hasChildNodes();)this._el.removeChild(this._el.lastChild) }, a }(), p = "svg" === document.documentElement.tagName.toLowerCase(), q = p ? o : m() ? function () { function a() { this._elImage.src = this._elCanvas.toDataURL("image/png"), this._elImage.style.display = "block", this._elCanvas.style.display = "none" } function d(a, b) { var c = this; if (c._fFail = b, c._fSuccess = a, null === c._bSupportDataURI) { var d = document.createElement("img"), e = function () { c._bSupportDataURI = !1, c._fFail && _fFail.call(c) }, f = function () { c._bSupportDataURI = !0, c._fSuccess && c._fSuccess.call(c) }; return d.onabort = e, d.onerror = e, d.onload = f, d.src = "data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg==", void 0 } c._bSupportDataURI === !0 && c._fSuccess ? c._fSuccess.call(c) : c._bSupportDataURI === !1 && c._fFail && c._fFail.call(c) } if (this._android && this._android <= 2.1) { var b = 1 / window.devicePixelRatio, c = CanvasRenderingContext2D.prototype.drawImage; CanvasRenderingContext2D.prototype.drawImage = function (a, d, e, f, g, h, i, j) { if ("nodeName" in a && /img/i.test(a.nodeName)) for (var l = arguments.length - 1; l >= 1; l--)arguments[l] = arguments[l] * b; else "undefined" == typeof j && (arguments[1] *= b, arguments[2] *= b, arguments[3] *= b, arguments[4] *= b); c.apply(this, arguments) } } var e = function (a, b) { this._bIsPainted = !1, this._android = n(), this._htOption = b, this._elCanvas = document.createElement("canvas"), this._elCanvas.width = b.width, this._elCanvas.height = b.height, a.appendChild(this._elCanvas), this._el = a, this._oContext = this._elCanvas.getContext("2d"), this._bIsPainted = !1, this._elImage = document.createElement("img"), this._elImage.style.display = "none", this._el.appendChild(this._elImage), this._bSupportDataURI = null }; return e.prototype.draw = function (a) { var b = this._elImage, c = this._oContext, d = this._htOption, e = a.getModuleCount(), f = d.width / e, g = d.height / e, h = Math.round(f), i = Math.round(g); b.style.display = "none", this.clear(); for (var j = 0; e > j; j++)for (var k = 0; e > k; k++) { var l = a.isDark(j, k), m = k * f, n = j * g; c.strokeStyle = l ? d.colorDark : d.colorLight, c.lineWidth = 1, c.fillStyle = l ? d.colorDark : d.colorLight, c.fillRect(m, n, f, g), c.strokeRect(Math.floor(m) + .5, Math.floor(n) + .5, h, i), c.strokeRect(Math.ceil(m) - .5, Math.ceil(n) - .5, h, i) } this._bIsPainted = !0 }, e.prototype.makeImage = function () { this._bIsPainted && d.call(this, a) }, e.prototype.isPainted = function () { return this._bIsPainted }, e.prototype.clear = function () { this._oContext.clearRect(0, 0, this._elCanvas.width, this._elCanvas.height), this._bIsPainted = !1 }, e.prototype.round = function (a) { return a ? Math.floor(1e3 * a) / 1e3 : a }, e }() : function () { var a = function (a, b) { this._el = a, this._htOption = b }; return a.prototype.draw = function (a) { for (var b = this._htOption, c = this._el, d = a.getModuleCount(), e = Math.floor(b.width / d), f = Math.floor(b.height / d), g = ['<table style="border:0;border-collapse:collapse;">'], h = 0; d > h; h++) { g.push("<tr>"); for (var i = 0; d > i; i++)g.push('<td style="border:0;border-collapse:collapse;padding:0;margin:0;width:' + e + "px;height:" + f + "px;background-color:" + (a.isDark(h, i) ? b.colorDark : b.colorLight) + ';"></td>'); g.push("</tr>") } g.push("</table>"), c.innerHTML = g.join(""); var j = c.childNodes[0], k = (b.width - j.offsetWidth) / 2, l = (b.height - j.offsetHeight) / 2; k > 0 && l > 0 && (j.style.margin = l + "px " + k + "px") }, a.prototype.clear = function () { this._el.innerHTML = "" }, a }(); QRCode = function (a, b) { if (this._htOption = { width: 256, height: 256, typeNumber: 4, colorDark: "#000000", colorLight: "#ffffff", correctLevel: d.H }, "string" == typeof b && (b = { text: b }), b) for (var c in b) this._htOption[c] = b[c]; "string" == typeof a && (a = document.getElementById(a)), this._android = n(), this._el = a, this._oQRCode = null, this._oDrawing = new q(this._el, this._htOption), this._htOption.text && this.makeCode(this._htOption.text) }, QRCode.prototype.makeCode = function (a) { this._oQRCode = new b(r(a, this._htOption.correctLevel), this._htOption.correctLevel), this._oQRCode.addData(a), this._oQRCode.make(), this._el.title = a, this._oDrawing.draw(this._oQRCode), this.makeImage() }, QRCode.prototype.makeImage = function () { "function" == typeof this._oDrawing.makeImage && (!this._android || this._android >= 3) && this._oDrawing.makeImage() }, QRCode.prototype.clear = function () { this._oDrawing.clear() }, QRCode.CorrectLevel = d }();
+
+</script>
+
+        
+        <link rel="shortcut icon" href="//rmkcdn.successfactors.com/c99a97c4/43817756-bc1a-4f74-938c-5.jpg" type="image/x-icon" />
+            <script type="text/javascript">
+              (function() {
+                var faviconUrl = '//rmkcdn.successfactors.com/c99a97c4/43817756-bc1a-4f74-938c-5.jpg';
+
+                // Check if favicon link already exists in head
+                var headElement = document.getElementsByTagName('head')[0];
+                var existingFavicon = headElement.querySelector("link[rel*='icon']");
+
+                // Only inject if not found
+                if (!existingFavicon) {
+                  var link = document.createElement('link');
+                  link.type = 'image/x-icon';
+                  link.rel = 'shortcut icon';
+                  link.href = faviconUrl;
+                  headElement.appendChild(link);
+                }
+              })();
+            </script>
+            <style id="antiClickjack" type="text/css">body{display:none !important;}</style>
+            <script type="text/javascript" id="antiClickJackScript">
+                if (self === top) {
+                    var antiClickjack = document.getElementById("antiClickjack");
+                    antiClickjack.parentNode.removeChild(antiClickjack);
+                } else {
+                    top.location = self.location;
+                }
+            </script>
+        </head>
+
+        <body class="coreCSB job-page body unify body" id="body">
+
+        <div id="outershell" class="outershell">
+
+    <div class="cookiePolicy cookiemanager " style="display:none" role="region" aria-labelledby="cookieManagerModalLabel">
+        <div class="centered">
+                <p>We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.</p>
+            <button id="cookie-bannershow" tabindex="1" data-toggle="modal" data-target="#cookieManagerModal" class="link cookieSmallBannerButton secondarybutton shadowfocus">
+                Modify Cookie Preferences</button>
+            <div id="reject-accept-cookiewrapper">
+                <button id="cookie-reject" tabindex="1" class="cookieSmallBannerButton cookiemanagerrejectall shadowfocus">
+                    Reject All Cookies</button>
+            <button id="cookie-accept" tabindex="1" class="cookieSmallBannerButton cookiemanageracceptall shadowfocus">
+                Accept All Cookies</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="header" class="custom-header header headermain navbar navbar-default navbar-fixed-top" role="banner">
+        <script type="text/javascript">
+            //<![CDATA[
+            $(function()
+            {
+                /* Using 'skipLinkSafari' to include CSS styles specific to Safari. */
+                if (navigator.userAgent.indexOf('Safari') != -1 && navigator.userAgent.indexOf('Chrome') == -1) {
+                    $("#skipLink").attr('class', 'skipLinkSafari');
+                }
+            });
+            //]]>
+             $(document).ready(function() {
+                $("#skipLink").click(function (e) {
+                    e.preventDefault();
+                    $("#content").focus().css('outline','none');
+                    var offset = $(':target').offset();
+                    var fixedHeaderHeight = $("#header").innerHeight();
+                    var scrollto = offset.top - fixedHeaderHeight;
+                    $('html, body').animate({scrollTop:scrollto}, 0);
+                });
+              });
+
+        </script>
+        <div id="skip">
+            <a href="#content" id="skipLink" class="skipLink" title="Skip to main content"><span>Skip to main content</span></a>
+        </div>
+
+        <div class="custom-mobile-header displayM center scaled backgroundimage">
+        <div class="custom-header-content custom-header-row-0">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-8 content-align-left content-align-top backgroundcolor72228158" style="padding:0px 0px 0px 0px; height:120px;">
+
+    <div class="customheaderimagecontainer">
+            <div class="custom-header-image backgroundimageb3156db2-8d38-4adc-b004-3 unmodified left" role="img" style="height:120px;"> 
+            </div>
+    </div>
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-4 content-align-right content-align-middle backgroundcolor72228158" style="padding:20px 0px 5px 0px; height:50px;">
+
+    <div class="custom-header-menu backgroundcolor72228158">
+                <div class="menu mobile upper">
+                    <div class="nav">
+                        <div class="dropdown mobile-nav">
+                            <a href="#" title="Menu" aria-label="Menu" class="dropdown-toggle" role="button" aria-expanded="false" data-toggle="collapse" data-target="#dropdown-menu-mobile" aria-controls="dropdown-menu-mobile"><span class="mobilelink fa fa-compass"></span></a>
+                            
+                        </div>
+                    </div>
+                </div>
+
+
+    </div>
+    <script type="text/javascript"> 
+    //<![CDATA[
+        (function waitForJQueryAndRun() {
+        if (typeof window.$ === 'function') {
+            // jQuery is loaded, run your code
+            $(function() {
+                $(document).on('shown.bs.dropdown', '.custom-header-menu div.menu.upper li.dropdown', function(e) {
+                    var $dropdown = $(this);
+                    var $anchor = $dropdown.find('a[data-toggle="dropdown"], a.dropdown-toggle').first();
+                    var $menuPopover = $dropdown.children('ul.dropdown-menu').first();
+                    
+                    if ($menuPopover.length && $anchor.length) {
+                        // Focus the first focusable element when menu opens
+                        var focusableEls = $menuPopover.find('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])').filter(':visible');
+                        var first = focusableEls.first()[0];
+                        if (first) first.focus();
+
+                        $menuPopover.on('keydown.dropdown-navigation', function (e) {
+                            // Only trap focus if menu is open
+                            if ($anchor.attr('aria-expanded') === 'true') {
+                                if (e.key === 'Escape' || e.key === 'Tab') {
+                                    $anchor.attr('aria-expanded', 'false');
+                                    $dropdown.removeClass('open');
+                                    $anchor.focus();
+                                }
+                            }
+                        });
+                    }
+                });
+            // Clean up event handlers when dropdown closes
+                $(document).on('hidden.bs.dropdown', '.custom-header-menu div.menu.upper li.dropdown', function(e) {
+                    var $dropdown = $(this);
+                    var $menuPopover = $dropdown.children('ul.dropdown-menu').first();
+                    $menuPopover.off('keydown.dropdown-navigation');
+                });
+            });
+        } else {
+            // jQuery not loaded yet, try again soon
+            setTimeout(waitForJQueryAndRun, 50);
+        }
+    })();
+    //]]>
+    </script>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+
+    <div class="menu mobile upper">
+        <div class="nav">
+            <div class="dropdown mobile">
+                <ul id="dropdown-menu-mobile" class="dropdown-menu nav-collapse-mobile-e7ce527eb83804fd backgroundcolor72228158">
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/" title="Welcome">Welcome</a></li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/About-us/?locale=en_US" title="About us">About us</a></li>
+        <li class="dropdown linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+            <a class="dropdown-toggle" role="button" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false" title="Career opportunities" aria-controls="customheadermenuitemsmobilerow0column12">
+                Career opportunities <b class="caret"></b>
+            </a>
+            <ul role="menu" class="dropdown-menu company-dropdown headerdropdown backgroundcolor72228158" id="customheadermenuitemsmobilerow0column12">
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Pupils">Pupils</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Students">Students</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Career Starters">Career Starters</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Experienced professionals">Experienced professionals</a></span></li>
+            </ul>
+        </li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/News/?locale=en_US" title="News">News</a></li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/Jobs/?locale=en_US" title="Jobs">Jobs</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        </div>
+        <div class="custom-header-content custom-header-row-1">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-4 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-4 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-2 col-xs-4 content-align-right content-align-middle backgroundcolor72228158" style="padding:5px 0px 5px 0px; height:40px;">
+
+    <div class="custom-header-signinLanguage backgroundcolor72228158" style="padding: 10px;">
+        <div class="inner limitwidth">
+            <div class="links" role="list">
+                <div class="language node dropdown header-one headerlocaleselector linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+        <a class="dropdown-toggle languageselector fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="#">Language <span class="caret"></span></a>
+        <ul role="menu" class="dropdown-menu company-dropdown headerdropdown backgroundcolor72228158" onclick=" event.stopPropagation();">
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=de_DE" lang="de-DE">Deutsch</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=en_US" lang="en-US">English</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=es_ES" lang="es-ES">Español</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=fr_FR" lang="fr-FR">Français</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=it_IT" lang="it-IT">Italiano</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=ja_JP" lang="ja-JP">日本語</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pl_PL" lang="pl-PL">Polski</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pt_BR" lang="pt-BR">Português</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=zh_CN" lang="zh-CN">简体中文</a>
+                    </li>
+        </ul>
+                </div>
+                    <div class="profile node linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+
+            <div class="employeeWidget linkhovecolor8679b4a6d1dfa3d8">
+                        <a class="empLoginLink fontcolorf5ff3ef2e7589463" href="javascript:;" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" xml:lang="en-US" lang="en-US">Employee Login</a>
+            </div>
+                    </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+        </div>
+        </div>
+        <div class="custom-tablet-header displayT center scaled backgroundimage">
+        <div class="custom-header-content custom-header-row-0">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-8 content-align-left content-align-top backgroundcolor72228158" style="padding:0px 0px 0px 0px; height:120px;">
+
+    <div class="customheaderimagecontainer">
+            <div class="custom-header-image backgroundimageb3156db2-8d38-4adc-b004-3 unmodified left" role="img" style="height:120px;"> 
+            </div>
+    </div>
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-4 content-align-right content-align-middle backgroundcolor72228158" style="padding:20px 0px 5px 0px; height:50px;">
+
+    <div class="custom-header-menu backgroundcolor72228158">
+                <div class="limitwidth">
+                    <div class="menu tablet upper">
+                        <div class="nav">
+                            <div class="dropdown mobile-nav">
+                                <a href="#" title="Menu" aria-label="Menu" class="dropdown-toggle" role="button" aria-expanded="false" data-toggle="collapse" data-target="#dropdown-menu-tablet" aria-controls="dropdown-menu-tablet"><span class="mobilelink fa fa-compass"></span></a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+    </div>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+
+    <div class="menu tablet upper">
+        <div class="nav">
+            <div class="dropdown tablet">
+                <ul id="dropdown-menu-tablet" class="dropdown-menu nav-collapse-tablet-e7ce527eb83804fd backgroundcolor72228158">
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/" title="Welcome">Welcome</a></li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/About-us/?locale=en_US" title="About us">About us</a></li>
+        <li class="dropdown linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+            <a class="dropdown-toggle" role="button" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false" title="Career opportunities" aria-controls="customheadermenuitemstabletrow0column12">
+                Career opportunities <b class="caret"></b>
+            </a>
+            <ul role="menu" class="dropdown-menu company-dropdown headerdropdown backgroundcolor72228158" id="customheadermenuitemstabletrow0column12">
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Pupils">Pupils</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Students">Students</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Career Starters">Career Starters</a></span></li>
+                        <li class="menu" role="none"><span><a role="menuitem" class="menu linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" title="Experienced professionals">Experienced professionals</a></span></li>
+            </ul>
+        </li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/News/?locale=en_US" title="News">News</a></li>
+        <li class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8"><a href="/content/Jobs/?locale=en_US" title="Jobs">Jobs</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        </div>
+        <div class="custom-header-content custom-header-row-1">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-4 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-4 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-2 col-xs-4 content-align-right content-align-middle backgroundcolor72228158" style="padding:5px 0px 5px 0px; height:40px;">
+
+    <div class="custom-header-signinLanguage backgroundcolor72228158" style="padding: 10px;">
+        <div class="inner limitwidth">
+            <div class="links" role="list">
+                <div class="language node dropdown header-one headerlocaleselector linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+        <a class="dropdown-toggle languageselector fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="#">Language <span class="caret"></span></a>
+        <ul role="menu" class="dropdown-menu company-dropdown headerdropdown backgroundcolor72228158" onclick=" event.stopPropagation();">
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=de_DE" lang="de-DE">Deutsch</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=en_US" lang="en-US">English</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=es_ES" lang="es-ES">Español</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=fr_FR" lang="fr-FR">Français</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=it_IT" lang="it-IT">Italiano</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=ja_JP" lang="ja-JP">日本語</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pl_PL" lang="pl-PL">Polski</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pt_BR" lang="pt-BR">Português</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=zh_CN" lang="zh-CN">简体中文</a>
+                    </li>
+        </ul>
+                </div>
+                    <div class="profile node linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+
+            <div class="employeeWidget linkhovecolor8679b4a6d1dfa3d8">
+                        <a class="empLoginLink fontcolorf5ff3ef2e7589463" href="javascript:;" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" xml:lang="en-US" lang="en-US">Employee Login</a>
+            </div>
+                    </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+        </div>
+        </div>
+        <div class="custom-desktop-header displayD center scaled backgroundimage" role="navigation" aria-label="Header">
+        <div class="custom-header-content custom-header-row-0">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-3 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-3 content-align-left content-align-top backgroundcolor" style="padding:0px 0px 0px 0px; height:px;">
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-2 col-xs-6 content-align-right content-align-middle backgroundcolor72228158" style="padding:5px 0px 5px 0px; height:16px;">
+
+    <div class="custom-header-text backgroundcolor72228158 linkhovercolor customheaderlinkhovercolor">
+        <div class="inner" style="font-family:custom5ba430d025994a58a1dd7; font-size:16px;"><span class="fontcolorf5ff3ef2e7589463"><p style="text-align: right;"><a href="/" target="" title="RATIONAL career">RATIONAL career</a>&nbsp; |&nbsp;&nbsp;<a href="https://www.rational-online.com/en_xx/home/" target="_blank" title="to our products and services">RATIONAL products and services</a>&nbsp;&nbsp;</p>
+</span>
+        </div>
+    </div>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+        </div>
+        <div class="custom-header-content custom-header-row-1">
+            <div class="row">
+
+                    <div class="custom-header-row-content custom-header-column-0 col-xs-3 content-align-left content-align-top backgroundcolor72228158" style="padding:0px 0px 0px 0px; height:40px;">
+
+    <div class="customheaderimagecontainer">
+            <a href="https://jobs.rational-online.com/?locale=en_US">
+            <span class="custom-header-image backgroundimage458bb636-1830-4707-bcef-e verticallyscaled center customheaderlinkhovercolor" role="img" style="height:40px;">    
+             </span></a>
+    </div>
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-1 col-xs-6 content-align-right content-align-middle backgroundcolor72228158" style="padding:5px 0px 5px 0px; height:40px;">
+
+    <div class="custom-header-menu backgroundcolor72228158">
+                <div class="limitwidth">
+                    <div class="menu desktop upper">
+                        <div class="inner">
+                            <ul class="nav nav-pills" role="list">
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+    </div>
+                    </div>
+
+                    <div class="custom-header-row-content custom-header-column-2 col-xs-3 content-align-right content-align-middle backgroundcolor72228158" style="padding:5px 0px 5px 0px; height:40px;">
+
+    <div class="custom-header-signinLanguage backgroundcolor72228158" style="padding: 10px;">
+        <div class="inner limitwidth">
+            <div class="links" role="list">
+                <div class="language node dropdown header-one headerlocaleselector linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+        <a class="dropdown-toggle languageselector fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" role="button" aria-haspopup="true" aria-expanded="false" data-toggle="dropdown" href="#">Language <span class="caret"></span></a>
+        <ul role="menu" class="dropdown-menu company-dropdown headerdropdown backgroundcolor72228158" onclick=" event.stopPropagation();">
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=de_DE" lang="de-DE">Deutsch</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=en_US" lang="en-US">English</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=es_ES" lang="es-ES">Español</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=fr_FR" lang="fr-FR">Français</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=it_IT" lang="it-IT">Italiano</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=ja_JP" lang="ja-JP">日本語</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pl_PL" lang="pl-PL">Polski</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=pt_BR" lang="pt-BR">Português</a>
+                    </li>
+                    <li role="none" class="linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8">
+                        <a role="menuitem" href="https://jobs.rational-online.com?locale=zh_CN" lang="zh-CN">简体中文</a>
+                    </li>
+        </ul>
+                </div>
+                    <div class="profile node linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+			<div class="profileWidget">
+					<a href="#" onclick="j2w.TC.handleViewProfileAction(event)" xml:lang="en-US" class="fontcolorf5ff3ef2e7589463" lang="en-US" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">My career profile</a>
+			</div>
+                    </div>
+                    <div class="profile node linkhovercolor8679b4a6d1dfa3d8 customheaderlinkhovercolor8679b4a6d1dfa3d8" role="listitem">
+
+            <div class="employeeWidget linkhovecolor8679b4a6d1dfa3d8">
+                        <a class="empLoginLink fontcolorf5ff3ef2e7589463" href="javascript:;" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;" xml:lang="en-US" lang="en-US">Employee Login</a>
+            </div>
+                    </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+                    </div>
+
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        
+        <div class="menu-items">
+        </div>
+        </div>
+    </div>
+        
+        <script type="text/javascript">
+            //<![CDATA[
+                $(document).on('resizeFixedHeader', function () {
+                    $('#fixedHeaderInlineStyle').remove();
+                    $("<style type='text/css' id='fixedHeaderInlineStyle'>@media only screen and (min-width: 767px) { body { padding-top: " + $('#header').outerHeight(true) + "px;} }</style>").appendTo("head");
+                }).trigger('resizeFixedHeader');
+                $(window).on( "ready", function() {
+                    $(document).trigger('resizeFixedHeader');
+                });
+                $(window).on( "load", function() {
+                    $(document).trigger('resizeFixedHeader');
+                });
+            //]]>
+        </script>
+            <div id="innershell" class="innershell">
+                <div id="content" tabindex="-1" class="content" role="main">
+                    <div class="inner">
+
+        <script type="application/javascript">
+          // Variables for CSB determined properties
+          var jobAlertLinkLabelTextFontColor = "";
+          var jobAlertLinkLabelTextHoverColor = "";
+
+          document.getElementById("aria-pageTitleText-hidden").innerText = "Digital Marketing & Communications Specialist";
+        </script>
+
+        
+        <div id="search-wrapper">
+    <div class="row displayDT marginTopNone marginBottomNone marginRightNone marginLeftNone" role="img" style="    ">
+        <div class="col-xs-12 top scaled backgroundimagef378cbf1-8c25-4592-8898-4 large-image-component" style="height: 400px;"></div>
+    </div>
+    <div class="row displayM marginTopNone marginBottomNone marginRightNone marginLeftNone" role="img" style="    ">
+        <div class="col-xs-12 right scaled backgroundimage31e37dd8-3890-4ac3-accb-9 large-image-component" style="height: 409px;"></div>
+    </div>
+            <div class="clear clearfix"></div>
+        </div>
+        
+        <div class="jobDisplayShell" itemscope="itemscope" itemtype="http://schema.org/JobPosting">
+            <div class="jobDisplay">
+                <div class="content">
+                    <div class="job">
+                                <div data-layout-id="67fb51f009cd2fc3" data-layout-name="EN_Chocolate"></div>
+                                        <div class="jobColumnOne" role="region" aria-labelledby="jobColumnOneRegion" style="width:70%;">
+                                            <span id="jobColumnOneRegion" class="aria-jobDescRegionHeader-hidden">Job Description</span>
+    <style type="text/css">
+        .buttontexta9bc674997a775bd a{
+            border: 1px solid transparent;
+        }
+        .buttontexta9bc674997a775bd a:focus{
+            border: 1px dashed #e10019 !important;
+            outline: none !important;
+        }
+    </style>
+    <div dir="auto" style="    " class="buttontext buttontexta9bc674997a775bd rtltextaligneligible center unmodified backgroundimage backgroundcolor72228158 linkcolorf5ff3ef2e7589463 linkhovercolor8679b4a6d1dfa3d8       displayM marginTopNone marginBottomNone marginRightNone marginLeftNone customSpacingEnabled">
+        <div class="inner disableHorizontalPadding" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:24px;"><span class="fontcolorf5ff3ef2e7589463"><p><strong>Let that melt on your tongue.</strong><br />
+Your talent for communication makes it even sweeter.</p>
+</span>
+        </div>
+    </div>
+    <div class="joblayouttoken displayDTM marginTopNone marginBottomNone marginRightNone marginLeftNone" style="   ">
+        <div class="inner fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">
+            <div class="row">
+                <div class="col-xs-12 fontalign-left">
+
+    <span xml:lang="en-US" lang="en-US" class="rtltextaligneligible"><p>Digital Marketing &amp; Communications Specialist</p>
+    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="joblayouttoken displayDTM marginTopNone marginBottomNone marginRightNone marginLeftNone" style="   ">
+        <div class="inner fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">
+            <div class="row">
+                <div class="col-xs-12 fontalign-left">
+
+    <span xml:lang="en-US" lang="en-US" itemprop="description" class="rtltextaligneligible"><table style="width:661.0px" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="width:495.9pt" colspan="2" valign="top">
+<p><strong> </strong></p>
+<p><strong>ESSENTIAL DUTIES AND RESPONSIBILITIES</strong></p>
+<h2>1.0 – <u>PR and Comms</u></h2>
+<p> </p>
+<ul>
+<li><strong>PR Activation: </strong>Build and execute an annual PR strategy — pitching Canadian foodservice and hospitality trade media, writing press releases, coordinating interview opportunities, and positioning RATIONAL as a category expert and thought leader.</li>
+<li><strong>Strategic Communications: </strong>Write and edit marketing collateral, email communications, and external announcements; develop and maintain the annual editorial calendar, aligning PR and advertising with campaign priorities and ensuring copy is consistently on-brand, concise, and compelling.</li>
+<li><strong>Media Partner Relations: </strong>Manage relationships with strategic media partners and industry publications; develop annual tactical plans by partner, oversee media budgets, coordinate ad deliverables (print, digital, sponsored content), and report on results monthly.</li>
+</ul>
+<p> </p>
+<p> </p>
+<p><strong>2.0 – <u>Digital &amp; Social Media Management</u> </strong></p>
+<p><strong> </strong></p>
+<ul>
+<li><strong>Social Strategy &amp; Engagement: </strong>Own RATIONAL Canada's social media presence; develop and execute a content calendar, monitor and respond to engagement within agreed time frame, and deliver pre- and post-event promotion across email and social platforms to drive campaign registrations.</li>
+<li><strong>Lead Quality &amp; Funnel Governance: </strong>Monitor digital lead quality and maintain a structured feedback loop with the global digital team to ensure incoming leads meet qualification standards before entering the sales funnel.</li>
+<li><strong>Performance Optimization: </strong>Track and report on digital and communications performance monthly; make data-driven recommendations to improve CTA completion rates, engagement, and conversion across all channels.</li>
+<li><strong>Owned Channels: </strong>Manage RATIONAL Canada's website and digital tools; keep content current, ensure accessibility compliance and SEO best practices, and coordinate with the global web team on updates and new initiatives.</li>
+</ul>
+<p> </p>
+<p> </p>
+<p><strong>3.0 – Content Management </strong></p>
+<p><strong> </strong></p>
+<ul>
+<li><strong>Video Platform: </strong>Manage publication and promotion of RATIONAL’s video content in the Canadian market; localize and distribute video assets, drive registrations to the gated platform, and track leads attributed to content.</li>
+<li><strong>Ambassador &amp; Influencer Program: </strong>Recruit, onboard, and manage a roster of culinary ambassadors; coordinate content deliverables, ensure brand alignment, and measure reach and impact.</li>
+<li><strong>Competitor Intelligence: </strong>Monitor competitor activity across media, social, and digital channels; synthesize findings into actionable insights that inform positioning, messaging, and campaign priorities.</li>
+</ul>
+<p> </p>
+<p><strong>4.0 - Other Duties:</strong></p>
+<ul>
+<li>Partner with the Central Marketing team in Germany to localize global content for the Canadian market, adopt and adapt best practices, and continuously optimize campaign and channel performance.</li>
+<li>Work with creative design team to have an up-do-date collection of campaign and house ads that highlight our products, their features, and customer benefits, with an eye for design.</li>
+</ul>
+<h2> </h2>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>QUALIFICATIONS:  </strong>The requirements listed below are representative of the knowledge, skill, and/or ability required.  Reasonable accommodation may be made to enable individuals with disabilities to perform the essential functions.</p>
+<p> </p>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong> </strong></p>
+<p><strong>EDUCATION and/or EXPERIENCE:</strong></p>
+<ul>
+<li>Experience working with Influencers and/or Brand Ambassadors</li>
+<li>Bachelor’s degree (B.A.) from a four-year college or university in Marketing, business, communications, or related field;</li>
+<li>One to three years of relevant marketing experience</li>
+<li>Experience writing and editing marketing collateral</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>LANGUAGE SKILLS:</strong></p>
+<ul>
+<li>Ability to effectively present information, conduct conference calls, and respond to questions from groups of managers, clients, customers and the public.</li>
+<li>Excellent writing skills</li>
+<li>Ability to speak, write, or read French (preferred)</li>
+</ul>
+<p> </p>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>MATHEMATICAL SKILLS:</strong></p>
+<ul>
+<li>Analytical skills</li>
+<li>Comfortable interpreting data from multiple sources and drawing actionable conclusions</li>
+<li>Understanding of marketing attribution models and how to measure ROI across channels</li>
+<li>Comfortable working with budgets, tracking spend, forecasting, and reconciling actuals vs. planned</li>
+</ul>
+<p> </p>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>REASONING ABILITY and WORK BEHAVIOR:</strong></p>
+<ul>
+<li>Comfortable interpreting data from multiple sources and drawing actionable conclusions</li>
+<li>Ability to build and maintain basic performance dashboards and reporting templates</li>
+<li>Self-Motivated Professional</li>
+</ul>
+</td>
+</tr>
+<tr style="height:68.25pt">
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>OTHER QUALIFICATIONS</strong></p>
+<ul>
+<li>Microsoft Office skills, especially PowerPoint and Excel</li>
+<li>Knowledge of customer relationship management (CRM) systems such as Salesforce is a plus</li>
+<li>Familiarity with marketing automation tools (experience with enterprise-level CRM or marketing cloud solutions is an asset)</li>
+<li>Experience with social media analytics and paid media reporting dashboards (Meta Business Suite, LinkedIn Campaign Manager, Google Ads)</li>
+<li>Design Tools: Canva</li>
+</ul>
+</td>
+</tr>
+<tr style="height:88.35pt">
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>PHYSICAL DEMANDS:  </strong>Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.</p>
+<p> </p>
+<ul>
+<li>While performing the duties of this job, the employee is regularly required to talk or hear, frequently required to sit, stand, walk, use hand to finger, handle or feel, and reach with hands and arms.</li>
+<li>The employee must occasionally lift and/or move up to 23 Kilos.</li>
+</ul>
+<ul>
+<li>Specific vision abilities required, include close vision, distance vision, and ability to adjust focus.</li>
+</ul>
+<p> </p>
+</td>
+</tr>
+<tr>
+<td>
+<p> </p>
+</td>
+<td style="width:495.0pt" valign="top">
+<p><strong> </strong></p>
+<p><strong>WORK ENVIRONMENT:</strong></p>
+<ul>
+<li>The noise level in the work environment is usually moderate.</li>
+<li>Will require periodic ground and/or air travel, including local and distance destinations and possible continuous overnight stays.</li>
+</ul>
+<p> </p>
+</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<p><strong>SUBSTANCE ADDICTION:</strong></p>
+<ul>
+<li>  It is required from the employee to follow all corporate guidelines, using common-sense while interacting with peers, leadership team and customers.</li>
+<li>  Must also make sure not to be under the influence of any substances while on duty. In case of substance addiction, employee is expected to communicate the company for the suitable accommodations to be made under what is required by law.</li>
+</ul>
+<p> </p>
+    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="joblayouttoken displayDTM marginTopNone marginBottomNone marginRightNone marginLeftNone" style="   ">
+        <div class="inner fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">
+            <div class="row">
+                <div class="col-xs-12 fontalign-left">
+
+    <span xml:lang="en-US" lang="en-US" itemprop="description" class="rtltextaligneligible">
+    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+                                        </div>
+                                        <div class="jobColumnTwo" role="region" aria-labelledby="jobColumnTwoRegion" style="width:30%;">
+                                            <span id="jobColumnTwoRegion" class="aria-jobDescRegionHeader-hidden">Information at a Glance</span>
+    <div class="row displayDTM marginTopNone marginBottomMedium marginRightNone marginLeftNone" role="img" style="    ">
+        <div class="col-xs-12 center verticallyscaled backgroundimagea810ffcf-ab51-49bf-9c28-9 large-image-component" style="height: 226px;"></div>
+    </div>
+    <div class="joblayouttoken displayDTM marginTopNone marginBottomMedium marginRightNone marginLeftNone" style="   ">
+        <div class="inner fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">
+            <div class="row">
+                <div class="col-xs-12 fontalign-center">
+        <span class="joblayouttoken-label" role="heading" aria-level="2">Req Id: 
+        </span>
+
+    <span xml:lang="en-US" lang="en-US" class="rtltextaligneligible">16310
+    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-fcdb47b3af9da9fa displayDTM">
+        <div class="inner"><script>
+window.absteraim = {
+  bootstrap: {
+    customI18nBundles: [
+      {
+        locale: /de.*/,
+        texts: {
+          "button.scrollToAIM.text": "Jetzt bewerben »",
+        },
+      },
+      {
+        locale: /en.*/,
+        texts: {
+          "button.scrollToAIM.text": "text goes here",
+        },
+      },
+    ],
+  },
+};
+</script>
+
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-96cd928d5a252811 displayDTM">
+        <div class="inner"><script
+    id="absteraim-bootstrap"
+    src="https://rational-ag-cloud-apps-prod-dnwgt2ij-apply-in-minutes-a6a746dab.cfapps.eu20-001.hana.ondemand.com/embedding/bootstrap-csb.js"
+    data-absteraim-app-url="?sap-ui-theme=rational_fiori_3@/theme"
+    data-absteraim-config-id-value="DE_Standard"
+    data-absteraim-hide-error-details="X"
+    data-absteraim-add-scroll-buttons="">
+</script>
+
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-5bf2c055ac4bff21 displayDTM">
+        <div class="inner"><script>
+    // Funktion zur Prüfung, ob Google Analytics (GA) vom Nutzer akzeptiert wurde
+    function isGoogleAnalyticsActive() {
+        // Holt die gespeicherten Cookie-Präferenzen aus dem localStorage des Browsers
+        const rawPreferences = localStorage.getItem("careersitecookiepreferences");
+
+        // Wenn keine Präferenzen vorhanden sind, wird false zurückgegeben
+        if (!rawPreferences) return false;
+
+        try {
+            // Wandelt den JSON-String in ein JavaScript-Objekt um
+            const preferences = JSON.parse(rawPreferences);
+
+            // Extrahiert die Liste der Werbe-Cookies (advertisingCookies)
+            // Falls nicht vorhanden, wird ein leeres Array verwendet
+            const advertisingCookies = preferences.advertisingCookies || [];
+
+            // Prüft, ob ein Eintrag für Google Analytics vorhanden ist UND ob dieser aktiviert wurde (checked === 1)
+            return advertisingCookies.some(cookie =>
+                cookie.company === "GoogleAnalytics" && cookie.checked === 1
+            );
+        } catch (e) {
+            // Falls ein Fehler beim Parsen des JSON-Strings auftritt, wird dieser in der Konsole ausgegeben
+            console.error("Fehler beim Parsen der Cookie-Präferenzen:", e);
+
+            // Rückgabe von false, da keine gültige Information verarbeitet werden konnte
+            return false;
+        }
+    }
+    // Ist das AIM Formular eingabebereit?
+    window.addEventListener("absteraim:formReady", () => {
+        console.log("Das Appyl in Minutes Formular ist geladen und eingabebereit.");
+    });
+    // Anwendung der Funktion: Prüfung, ob GA aktiv ist
+    if (isGoogleAnalyticsActive()) {
+        // Wenn GA akzeptiert wurde, wird dies in der Konsole ausgegeben
+        console.log("Google Analytics ist aktiv.");
+
+        window.addEventListener("absteraim:submitSuccess", () => {
+            console.log("Die Bewerbung wurde erfolgreich abgesendet.");
+            // Event zur Auswertung an GA übergeben
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                'event': 'formSubmit'
+            });
+        });
+
+        // Hier kannst du optional GA-spezifische Aktionen ausführen, z. B. Tags laden oder Tracking starten
+    } else {
+        // Wenn GA nicht akzeptiert wurde, wird dies ebenfalls in der Konsole ausgegeben
+        console.log("Google Analytics ist NICHT aktiv.");
+    }
+</script>
+
+        </div>
+    </div>
+                                        </div>
+                    </div>
+                    <div class="clear clearfix"></div>
+                </div>
+                <div class="clear clearfix"></div>
+            </div>
+        <div class="clear clearfix"></div>
+        </div>
+
+        
+        <div id="unifyJobFooter">
+
+    <div class="customPlugin customPlugin-42bdf67e1dec282c displayDTM">
+        <div class="inner"><!-- Structure of the 3 boxes in the footer of the job advertisment -->
+
+<!-- Sourrounding div container for the 3 boxes -->
+<div class="customPluginThreeBoxes"></div>
+
+<!-- Script adds 3 boxes to the job advertisment -->
+<script>
+	var currentPlugin = {
+		active: true,
+		inRoot: true,
+		marginBottom: true, // set false to remove bottom margin
+		css: {
+		},
+		renderImages: true,
+	 
+		// adds the headlines, container for contact box and the container for the QR Code <div id="qrcode"></div>
+		content: [
+			{
+				// Contact Box and QRCode will be filled by another custom plugin
+				title: "Kontakt",
+				html: '<div id="csb-contact"></div> <div id="qrcode"></div>'
+			},
+			{
+				// Video
+				title: "Video",
+				html: "<video autoplay muted loop playsinline src='https://content.rational-online.com/supplier-downloads/s/QT2Jckj2RB4YMmm/download?dir=/Karriereseite&file=KarriereFilm_V7_short.mp4' controls=''></video>"
+			},
+			{
+				// Social media share URLs will be filled by another custom plugin
+				title: "Teilen",
+				html: "<div class='csb-box'></div>"
+			},
+		]
+	};
+	if (currentPlugin.active) {
+		if (!threeBoxesCount) {
+			var threeBoxesCount = 1;
+		} else {
+			threeBoxesCount++;
+		}
+		currentPlugin.element = $(".customPluginThreeBoxes")[threeBoxesCount - 1];
+		currentPlugin.id = "customPluginThreeBoxes" + threeBoxesCount;
+
+		// Get root element of the 3 boxes
+		currentPlugin.rootElement = $(currentPlugin.element)
+			.parent()
+			.parent();
+
+		// Add box elements into the HTML structure
+		if (currentPlugin.inRoot) {
+			// $(currentPlugin.rootElement).empty();
+			$(currentPlugin.rootElement).append(currentPlugin.element);
+		}
+		$(currentPlugin.element).attr("id", currentPlugin.id);
+
+		// Set margin bottom 
+		if (!currentPlugin.marginBottom) {
+			$(currentPlugin.element).css("margin-bottom", 0);
+		}
+
+		// Set styling, set inactive due to problems with Unified data Model
+		/** $("#" + currentPlugin.id).css({
+			position: "relative"
+		}); **/
+
+		// Set HTML structure with ids and classes
+		currentPlugin.content.forEach(function (fourColumnContent) {
+			$("#" + currentPlugin.id).append(
+				'<article class="articleFC"><h2 class="h1 fontalign-center">' +
+				fourColumnContent.title + '</h2>' +
+				fourColumnContent.html + '</article>'
+			);
+		});
+
+		// $(".articleHtml").css("height", currentPlugin.css.imgHeight);
+	}
+	currentPlugin = undefined;
+</script>
+
+<style>
+	/* Set styling */
+	.articleFC {
+		margin: 0px 0px 0px 2%;
+		width: 32%;
+		height: auto;
+		display: inline-block;
+		vertical-align: top;
+	}
+
+	.articleFC:first {
+		margin-left: 0px;
+	}
+
+	.articleFC:first-child {
+		margin-left: 0px;
+	}
+
+	.articleFC h2 {
+		color: rgb(60, 60, 60);
+		font-family: custom6c454d4f8c9342879dade;
+		font-weight: 600;
+		padding-bottom: 0px;
+		font-size: 16px;
+		display: none;
+	}
+
+	.articleFC video {
+		width: 100%;
+	}
+
+	/* Set styling for Tablet devices */
+	@media (max-width: 1009px) {
+
+		.articleFC {
+			/*Von 48% auf 32% runter gesetzt*/
+			width: 32%;
+		}
+		/*Contact Box auch auf Mobil anzeigen. Das Youtube Video nicht*/
+		/*.articleFC:nth-child(2) {
+			display: none;
+		}*/
+		.csb-button-row.socialMediaButtonRow {
+			justify-content: center !important;
+		}
+	}
+
+	/* Set styling for Mobile devices */
+	@media (max-width: 768px) {
+
+		.articleFC {
+			width: 100%;
+			margin: 15px 0 0 0;
+		}
+		.csb-button-row.socialMediaButtonRow {
+			justify-content: center !important;
+		}
+	}
+</style>
+
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-45515e3cc734a6bc displayDTM">
+        <div class="inner"><!-- Contact Box START -->
+<script>
+    $(document).ready(function () {
+        var contactName = $('#customContactRow-name').text()
+        var contactPhone = $('#customContactRow-phone').text() ? $('#customContactRow-phone').text() : '-'
+        var contactEmail = $('#customContactRow-email').text()
+        var contactImg = ''
+        switch (contactPhone) {
+            case '-':
+                contactPhone = '+49 8191 327 0'
+            }
+        switch (contactName) {
+            case 'Manuel Tischler':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/a8cd1861-53b1-4baa-a35c-f.jpg'
+                break
+            case 'Martina Helmers':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/1e11289e-11b5-4f8c-ba4f-c.jpg'
+                break
+            case 'Sophia Bachmayr':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/5b42bcc0-82ea-4f21-9118-c.jpg'
+                break
+            case 'Tabitha Fünfer':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/350b0848-6c8e-4f6c-8663-4.jpg'
+                break
+            case 'Teresa Schmid':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/9a6eaf66-e65a-4acd-b0ca-7.jpg'
+                break
+            case 'Vildane Hasani':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/e7d155b5-375c-4dc4-8118-2.jpg'
+                break
+            case 'Regina Miller':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/a17d21a6-660d-457e-977f-6.jpg'
+                break
+case 'Hanna Svitlenko':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/25f21e91-121b-4856-b21f-e.jpg'
+                break
+case 'Ursula Andrea Hegemann':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/70180147-5baf-4e6c-a211-a.jpg'
+                break
+case 'Helen Varley':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/041cbd01-b317-404e-b4e8-4.jpg'
+                break
+case 'Anna Rößle':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/af0e0a89-0ba3-43fe-9897-c.jpg'
+                break
+case 'Celine Bell':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/783cd29b-b20b-45d1-9dc2-4.jpg'
+                break
+case 'Douriya Bell':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/900ceced-ac7f-456e-bdc2-e.jpg'
+                break
+case 'Stefanie Reiner':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/8692ac21-33fa-41c4-bc2f-3.jpg'
+                break
+case 'Jeffrey Romanek':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/3df61e12-80c2-493d-b11a-a.jpg'
+                break
+case 'Daniela Stedele':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/b5a2d1de-68d3-4214-9dda-3.jpg'
+                break
+case 'Franziska Anthauer':
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/7d260d39-057d-4026-ac2a-1.jpg'
+                break
+            default:
+                contactImg = 'https://rmkcdn.successfactors.com/c99a97c4/ae1b5a30-0558-4c98-8fea-2.jpg'
+        }
+        $('#csb-contact')
+            .append(
+            `<div class="csb-contact-picture">
+                <img src="${contactImg}"></img>
+            </div>
+            <div class="csb-contact-information">
+                <p class="csb-contact-information-name">${contactName}</p>
+                            <p class=".csb-contact-information-title">RATIONAL</p>
+                <p class="csb-contact-information-phone"><a href="tel:${contactPhone}">${contactPhone}</a></p>
+                            <!-- Email should not be used
+                <p class="csb-contact-information-email"><a href="mailto:${contactEmail}">${contactEmail}</a></p>
+                            -->
+            </div>`
+            )
+    })
+    </script>
+    <style>
+    #customContactRow {
+        display: none;
+    }
+    #csb-contact {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 25px;
+    }
+    .csb-contact-headline {
+        text-align: center;
+        font-weight: bold
+    }
+    .csb-contact-picture {
+        width: 35%;
+        padding-right: 5%;
+    }
+    .csb-contact-picture img {
+        width: 100%;
+        max-width: 100px;
+        border: white;
+        border-radius: 150px;
+        float: right;
+    }
+    .csb-contact-information {
+        width: 65%;
+        word-break: break-word;
+        font-size: 14px;
+    }
+    .csb-contact-information-name {
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .csb-contact-information-title {
+        font-size: 16px;
+    }
+    .csb-contact-information-phone:before {
+        content: "\f095";
+        font-family: "FontAwesome";
+        color: #003c75;
+        padding-right: 5px;
+    }
+    .csb-contact-information-email:before {
+        content: "\f0e0";
+        font-family: "FontAwesome";
+        color: #003c75;
+        padding-right: 5px;
+    }
+    /* Set styling for Mobile devices */
+        @media (max-width: 768px) {
+            #csb-contact {
+                justify-content: center;
+            }
+            .csb-contact-picture {
+                width: 45%;
+            }
+            .csb-contact-information {
+                width: 50%;
+            }
+        }
+        @media print {
+            #csb-contact {
+                display: none;
+            }
+        }
+    </style>
+    <!-- Contact Box END -->
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-5ac1854cdeb63495 displayDTM">
+        <div class="inner"><!-- Social Media Share URLs -->
+
+<!-- Set styling -->
+<style>
+    .csb-box {
+        display: inline-block;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .csb-button-row.socialMediaButtonRow {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        flex-direction: row;
+    }
+
+    .fas {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .csb-round-btn .csb-link:hover {
+        color: #ffffff !important;
+    }
+
+    .csb-button-row .csb-link {
+        color: #003c75 !important;
+    }
+
+    .csb-button-row .csb-btn {
+        background: none;
+        border: none;
+        font-size: 30px;
+        margin: 0px 0px;
+        padding: 16px 11px;
+        color: #003c75;
+    }
+
+
+    .csb-button-row .csb-link:hover,
+    .csb-button-row .csb-btn:hover {
+        color: #234B8C !important;
+    }
+
+
+    .csb-button-row .csb-btn:last-of-type {
+        /*padding-left: 25px;*/
+    }
+
+    .csb-button-row {
+        font-size: 1em;
+        text-align: left;
+    }
+</style>
+
+<script>
+    // Create share URLs for each Social Media Platform
+    var createURL = function (source, event) {
+        var uri;
+        switch (source) {
+            case 'facebook':
+                {
+                    uri =
+                        "https://www.facebook.com/sharer/sharer.php?u=" +
+                        encodeURIComponent(document.URL);
+                    break;
+                }
+            case 'whatsapp':
+                {
+                    if (!navigator.userAgent.match(/iPhone|iPad|iPod|Android/i)) {
+                        uri = "https://web.whatsapp.com/send?text=" + encodeURIComponent(
+                            document.URL);
+                    } else {
+                        uri = "https://api.whatsapp.com/send?text=" + encodeURIComponent(
+                            document.URL);
+                    }
+                    break;
+                }
+            case 'xing-square':
+                {
+                    uri = "https://www.xing.com/spi/shares/new?url=" + encodeURIComponent(document.URL);
+                    break;
+                }
+            case 'linkedin-square':
+                {
+                    uri = "https://www.linkedin.com/shareArticle?mini=true&url=" + encodeURIComponent(document.URL);
+                    break;
+                }
+
+            case 'twitter':
+                {
+                    uri = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(
+                        document.URL);
+                    break;
+                }
+            
+			// Set e-mail content - ?subject and ?body paramater can be used
+            case 'mail':
+                {
+                    uri = "mailto:?body=Hallo,%0D%0A%0D%0Adiese Stellenanzeige könnte dich interessieren: " + encodeURIComponent(
+                        document.URL);
+                    break;
+                }
+        };
+        return uri;
+    };
+
+    var openURL = function (source, event) {
+        var el = ".fa-" + source;
+        document.getElementById($(el).parent().attr("id")).click();
+    };
+
+	// Function createURL will be fired as soon as the social media share icons are clicked and generated URL will be opened in a new tab
+    $(document).ready(function () {
+        $("#csb-btn-whatsapp").on('click', function (event) {
+            var url = createURL('whatsapp');
+            window.open(url);
+        });
+
+        $("#csb-btn-facebook").on('click', function (event) {
+            var url = createURL('facebook');
+            window.open(url);
+        });
+
+        $("#csb-btn-xing-square").on('click', function (event) {
+            var url = createURL('xing-square');
+            window.open(url);
+        });
+
+        $("#csb-btn-linkedin-square").on('click', function (event) {
+            var url = createURL('linkedin-square');
+            window.open(url);
+        });
+
+        $("#csb-btn-mail").on('click', function (event) {
+            var url = createURL('mail');
+            window.open(url);
+        });
+
+        $("#csb-btn-twitter").on('click', function (event) {
+            var url = createURL('twitter');
+            window.open(url);
+        });
+    });
+
+	// Print function
+    function printPreview() {
+        window.print();
+    }
+</script>
+
+<!-- HTML structure of social media share icons with ids and classes -->
+<div class="csb-button-row socialMediaButtonRow">
+    <button id="csb-btn-whatsapp" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+    </button>
+    <button id="csb-btn-facebook" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fab fa-facebook fa-fw" aria-hidden="true"></i>
+        </a>
+    </button>
+    <button id="csb-btn-xing-square" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fab fa-xing-square fa-fw" aria-hidden="true"></i>
+        </a>
+    </button>
+    <button id="csb-btn-linkedin-square" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fab fa-linkedin-square fa-fw" aria-hidden="true"></i>
+        </a>
+    </button>
+    <button id="csb-btn-twitter" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fab fa-x-twitter fa-fw" aria-hidden="true"></i>
+        </a>
+    </button>
+    <button id="csb-btn-mail" class="csb-btn" value="">
+        <a class="csb-link">
+            <i class="fa fa-regular fa-envelope" aria-hidden="true"></i>
+        </a>
+    </button>
+	<!-- calls the function printPreview -->
+    <button class="csb-btn" onclick="printPreview()" value="">
+        <i class="fa fa-print fa-fw" aria-hidden="true"></i>
+    </button>
+</div>
+
+<!-- Social Media Share HTML structure added to the job advertisement -->
+<script>
+    $(".csb-box").append($('.csb-button-row.socialMediaButtonRow'))
+</script>
+        </div>
+    </div>
+
+    <div class="customPlugin customPlugin-dc4865eaf02066f1 displayDTM">
+        <div class="inner"><!-- Print Layout & Show QRCode -->
+
+<!-- Create QR Code -->
+<script>
+	$(document).ready(function () {
+		if ($('#qrcode').length) {
+
+			// Set size and URL of QRCode
+			new QRCode("qrcode", {
+				// Parameter "?utm_source" is needed for Advanced Analytics in order to evaluate the application sources
+				text: window.location.href + "?utm_source=qrprint",
+				width: 150,
+				height: 150,
+				colorDark: "#000000",
+				colorLight: "#ffffff",
+				correctLevel: QRCode.CorrectLevel.H
+			});
+		}
+	});
+</script>
+
+<!-- Set styling -->
+<style>
+	#qrcode {
+		display: none;
+		text-align: center;
+	}
+
+
+	/* Set styling for print layout with "@media print {...}" */
+	@media print {
+		* {
+			-webkit-print-color-adjust: exact !important;
+			/* Chrome, Safari, Edge */
+			color-adjust: exact !important;
+			/*Firefox*/
+			text-shadow: initial !important;
+			background: 0 0 !important;
+			-webkit-box-shadow: initial !important;
+			box-shadow: initial !important;
+		}
+
+		span[style="color:#ff0000"],
+		span[style="color:#ff0000"] * {
+			color: #ff0000 !important
+		}
+
+		/* Remove Back to Search */
+		#back-to-search {
+			display: none !important;
+		}
+
+		/* Remove Footer */
+		#footer {
+			display: none !important;
+		}
+
+		/* Remove benefits box */
+		.articleFC:nth-child(2) {
+			display: none !important;
+		}
+
+		/* Remove Contact Headline */
+		.csb-contact-headline {
+			display: none;
+		}
+
+		/* Remove social media share box */
+		.articleFC:last-child {
+			display: none;
+		}
+
+		.articleFC {
+			width: 100% !important;
+		}
+
+		.articleFC:nth-child(2) {
+			display: inline-block;
+		}
+
+		.articleFC:nth-child(2) h2 {
+			display: none;
+		}
+
+		.articleFC:nth-child(2) iframe {
+			display: none !important;
+		}
+
+		/* Show QRCode */
+		.articleFC #qrcode {
+			display: block;
+		}
+
+		div#customPluginThreeBoxes1 {
+			position: absolute !important;
+			top: 0;
+			right: 10px;
+		}
+
+		/* Set styling for QRCode */
+		div#qrcode img {
+			width: 150px;
+			margin-left: auto;
+			margin-right: auto;
+			padding: 7px;
+			background-color: white !important;
+			-webkit-print-color-adjust: exact;
+		}
+
+		/* Removing elements */
+		h1 span {
+			color: rgb(60, 60, 60) !important;
+		}
+
+		.csb-button-row .csb-btn:last-of-type {
+			display: none;
+		}
+
+		/* Fix flexbox in media print styling */
+		#custJobPosting .job-details-container {
+			display: block;
+			width: 100%
+		}
+
+		#custJobPosting .job-details-container .job-details-section {
+			display: inline-grid;
+			display: -ms-inline-grid;
+			display: -moz-inline-grid;
+			width: 33%;
+		}
+
+		#custJobPosting .job-details-container .job-details-section {
+			page-break-before: always
+		}
+
+
+		ul {
+			page-break-after: avoid;
+			page-break-inside: avoid;
+		}
+
+		#content .jobDisplayShell {
+			margin-bottom: 0px !important;
+			padding: 0px;
+		}
+
+		/* Restore styling removed by SFSF */
+		#custJobPosting .job-details-container .job-details-section ul {
+			font-size: 14px;
+		}
+
+		#custJobPosting .job-details-container .job-details-section u {
+			color: #ff6900 !important;
+		}
+
+		#custJobPosting .job-details-container .job-details-section u:after {
+			content: '';
+			display: block;
+			margin-bottom: 20px;
+			width: 51px;
+			height: 8px;
+			margin-top: 10px;
+		}
+
+		/* Tokenrow */
+		.csb-token-row {
+			color: #fff !important;
+			padding: 0 20px !important;
+			margin: 2rem 0 !important;
+			background: #003d4a !important;
+			color: #fff !important;
+			display: flex !important;
+			justify-content: center !important;
+		}
+
+		.csb-token-row .token-label *,
+		.csb-token-row .token-label i,
+		.csb-token-row .token-label i::before,
+		.csb-token-row * {
+			color: #fff !important;
+		}
+
+
+		.csb-button-row .csb-round-btn i,
+		.customPlugin .csb-box .csb-button-row #csb-btn-whatsapp.csb-btn,
+		.customPlugin .csb-box .csb-button-row #csb-btn-whatsapp.csb-btn *,
+		.csb-button-row.socialMediaButtonRow,
+		.csb-button-row .csb-link,
+		.csb-button-row .csb-link i,
+		.csb-button-row .csb-btn i,
+		.csb-button-row .csb-btn i::before,
+		.csb-button-row .csb-link i::before {
+			color: #47759A !important;
+		}
+
+		/* Resize elements like text */
+		span.jobdescription {
+			font-size: 12px;
+		}
+		body.coreCSB .h1 {
+			font-size: 16px;
+		}
+		.csb-button-row .csb-round-btn {
+			margin: 15.5px 0px;
+		}
+	}
+</style>
+
+        </div>
+    </div>
+    <div class="joblayouttoken displayDTM ">
+        <div class="inner fontcolorf5ff3ef2e7589463" style="font-family:custom77b3bc4c71dd4bb9a9d47; font-size:16px;">
+            <div class="row">
+                <div class="col-xs-12 fontalign-justify">
+
+    <span xml:lang="en-US" lang="en-US" class="rtltextaligneligible"><p>RATIONAL Canada Inc.<br/>6950 Creditview Rd.<br/>Mississauga, Ontario, L5N 8E2<br/>Canada<br/></p>
+    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+            <div class="clear clearfix"></div>
+        </div>
+        
+        <script type="text/javascript">
+          //<![CDATA[
+          jobAlertLinkLabelTextFontColor = "#e2001a";
+          jobAlertLinkLabelTextHoverColor = "#3c3c3c";
+          var backToSearchFontColor = "";
+          var backToSearchHoverColor = "";
+          var systemLinkColor = "";
+          var systemLinkHoverColor = "";
+
+          // Set CSS custom properties
+          const jobAlertLinkLabelTextFontName = 'custom77b3bc4c71dd4bb9a9d47' || 'Arial';
+          const jobAlertLinkLabelTextFontSize = '16' || '16';
+          const calcJobAlertLinkLabelTextFontColor = jobAlertLinkLabelTextFontColor || '#0064D9';
+          const calcJobAlertLinkLabelTextHoverColor = jobAlertLinkLabelTextHoverColor || '223548';
+          document.documentElement.style.cssText += '--jobAlertLinkLabelTextFontName: '.concat(jobAlertLinkLabelTextFontName).concat(";");
+          document.documentElement.style.cssText += '--jobAlertLinkLabelTextFontSize: '.concat(jobAlertLinkLabelTextFontSize).concat("px;");
+          document.documentElement.style.cssText += '--jobAlertLinkLabelTextFontColor: '.concat(calcJobAlertLinkLabelTextFontColor).concat(";");
+          document.documentElement.style.cssText += '--jobAlertLinkLabelTextHoverColor: '.concat(calcJobAlertLinkLabelTextHoverColor).concat(";");
+ 
+          const backToSearchFontName = '' || '';
+          const backToSearchFontSize = '' || '';
+          const calcBackToSearchLinkLabelTextFontColor = (backToSearchFontColor !== "") ? backToSearchFontColor : systemLinkColor;
+          const calcBackToSearchLinkLabelTextHoverColor = (backToSearchHoverColor !== "") ? backToSearchHoverColor : systemLinkHoverColor;
+          document.documentElement.style.cssText += '--backToSearchFontName: '.concat(backToSearchFontName).concat(";");
+          document.documentElement.style.cssText += '--backToSearchFontSize: '.concat(backToSearchFontSize).concat("px;");
+          document.documentElement.style.cssText += '--backToSearchFontColor: '.concat(calcBackToSearchLinkLabelTextFontColor).concat(";");
+          document.documentElement.style.cssText += '--backToSearchHoverColor: '.concat(calcBackToSearchLinkLabelTextHoverColor).concat(";");
+
+          $(function() {
+            $('.jobAlertComponent--button').click(function (e) {
+              e.preventDefault();
+              j2w.TC.collectForCASWorkflow({
+                agent: null,
+                emailAddress: "",
+                action: "subscribe",
+                socialSrc: "",
+                frequency: 7,
+                keywords: "",
+                location: ""
+              });
+            });
+          });
+
+          //]]>
+        </script>
+
+        <script type="text/javascript">
+            //<![CDATA[
+             window.jobDataHidden = {};
+            //]]>
+        </script>
+                    </div>
+                </div>
+            </div>
+
+    <div id="footer" role="contentinfo">
+        <div id="footerRowTop" class="footer footerRow">
+            <div class="container  footer-fullwidth">
+
+    <div id="footerInnerLinksSocial" class="row">
+        <ul class="inner links" role="list">
+                    <li><a href="/content/1Con_EN_Locations/?locale=en_US" title="Locations">Locations</a></li>
+                    <li><a href="/content/Imprint/?locale=en_US" title="Imprint">Imprint</a></li>
+                    <li><a href="/content/Data-privacy-statement/?locale=en_US" title="Data privacy statement">Data privacy statement</a></li>
+                    <li><a href="https://www.rational-online.com/en_us/home/" title="Company website" target="_blank">Company website</a></li>
+                    <li><a href="https://www.ktchnrebel.com/" title="KTCHNrebel" target="_blank">KTCHNrebel</a></li>
+                    <li><a href="#cookieManagerModal" role="button" title="Cookie Consent Manager" data-target="#cookieManagerModal" data-toggle="modal">Cookie Consent Manager</a></li>
+        </ul>
+            <div class="rightfloat">
+                    <ul class="disclaimer social-links" role="list">
+                                <li class="social-icons">
+                                        <a href="https://www.linkedin.com/authwall?trk=ripf&amp;trkInfo=AQHocp0KnoWSNQAAAXGBixzwBbB3kfuzdqwmtIIDQE847PCgOUHNZp0HU1_wPZ9RtnixFxJsdzgX13YnpdSSbATgGG2G0XthprDOpos3QuwMRlx8IBAeCHTMRD8jymJ4VWC_hlM=&amp;originalReferer=https://www.rational-online.com/de_de/home/&amp;sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Frational-ag" class="social-icon btn-linkedin" target="_blank" aria-label="Follow us on LinkedIn" aria-describedby="socialIconAriaDescribed" title="linkedin">
+                                        <span class="sr-only" id="socialIconAriaDescribed">Opens in a new tab.</span>
+                                            <svg width="48px" height="48px" viewBox="0 0 48 48">
+                                                <path fill="#3c3c3c" id="linkedin1" d="M41,4.1H7A2.9,2.9,0,0,0,4,7V41.1A2.9,2.9,0,0,0,7,44H41a2.9,2.9,0,0,0,2.9-2.9V7A2.9,2.9,0,0,0,41,4.1Zm-25.1,34h-6v-19h6Zm-3-21.6A3.5,3.5,0,0,1,9.5,13a3.4,3.4,0,0,1,6.8,0A3.5,3.5,0,0,1,12.9,16.5ZM38,38.1H32.1V28.8c0-2.2,0-5-3.1-5s-3.5,2.4-3.5,4.9v9.4H19.6v-19h5.6v2.6h.1a6.2,6.2,0,0,1,5.6-3.1c6,0,7.1,3.9,7.1,9.1Z"></path>
+                                            </svg>
+                                    </a>
+                                </li>
+                                <li class="social-icons">
+                                        <a href="https://www.youtube.com/user/RATIONALAG" class="social-icon btn-youtube" target="_blank" aria-label="Visit our YouTube channel" aria-describedby="socialIconAriaDescribed" title="youtube">
+                                        <span class="sr-only" id="socialIconAriaDescribed">Opens in a new tab.</span>
+                                            <svg width="48px" height="48px" viewBox="0 0 24 24">
+                                                <path fill="#3c3c3c" id="youtube1" d="M19.67 8.14002C19.5811 7.7973 19.4028 7.48433 19.1533 7.23309C18.9038 6.98185 18.5921 6.80134 18.25 6.71001C16.176 6.4654 14.0883 6.35517 12 6.38001C9.91174 6.35517 7.82405 6.4654 5.75001 6.71001C5.40793 6.80134 5.09622 6.98185 4.84674 7.23309C4.59725 7.48433 4.41894 7.7973 4.33001 8.14002C4.10282 9.41396 3.99236 10.706 4.00001 12C3.99198 13.3007 4.10244 14.5994 4.33001 15.88C4.42355 16.2172 4.60391 16.5239 4.85309 16.7696C5.10226 17.0153 5.41153 17.1913 5.75001 17.28C7.82405 17.5246 9.91174 17.6349 12 17.61C14.0883 17.6349 16.176 17.5246 18.25 17.28C18.5885 17.1913 18.8978 17.0153 19.1469 16.7696C19.3961 16.5239 19.5765 16.2172 19.67 15.88C19.8976 14.5994 20.008 13.3007 20 12C20.0077 10.706 19.8972 9.41396 19.67 8.14002ZM10.36 14.39V9.63001L14.55 12L10.36 14.38V14.39Z"></path>
+                                            </svg>
+                                    </a>
+                                </li>
+                                <li class="social-icons">
+                                        <a href="https://www.facebook.com/RATIONAL.AG" class="social-icon btn-facebook" target="_blank" aria-label="Visit our Facebook page" aria-describedby="socialIconAriaDescribed" title="facebook">
+                                        <span class="sr-only" id="socialIconAriaDescribed">Opens in a new tab.</span>
+                                            <svg width="48px" height="48px" viewBox="0 0 24 24">
+                                                <path fill="#3c3c3c" id="facebook1" d="M12 2.03998C6.5 2.03998 2 6.52998 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.84998C10.44 7.33998 11.93 5.95998 14.22 5.95998C15.31 5.95998 16.45 6.14998 16.45 6.14998V8.61998H15.19C13.95 8.61998 13.56 9.38998 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96C15.9164 21.5878 18.0622 20.3855 19.6099 18.57C21.1576 16.7546 22.0054 14.4456 22 12.06C22 6.52998 17.5 2.03998 12 2.03998Z"></path>
+                                            </svg>
+                                    </a>
+                                </li>
+                                <li class="social-icons">
+                                        <a href="https://www.instagram.com/rational_ag/" class="social-icon btn-instagram" target="_blank" aria-label="Follow us on Instagram" aria-describedby="socialIconAriaDescribed" title="instagram">
+                                        <span class="sr-only" id="socialIconAriaDescribed">Opens in a new tab.</span>
+                                            <svg fill="#3c3c3c" width="48px" height="48px" viewBox="0 0 32 32"><path id="instagram1" d="M20.445 5h-8.891A6.559 6.559 0 0 0 5 11.554v8.891A6.559 6.559 0 0 0 11.554 27h8.891a6.56 6.56 0 0 0 6.554-6.555v-8.891A6.557 6.557 0 0 0 20.445 5zm4.342 15.445a4.343 4.343 0 0 1-4.342 4.342h-8.891a4.341 4.341 0 0 1-4.341-4.342v-8.891a4.34 4.34 0 0 1 4.341-4.341h8.891a4.342 4.342 0 0 1 4.341 4.341l.001 8.891z"></path><path d="M16 10.312c-3.138 0-5.688 2.551-5.688 5.688s2.551 5.688 5.688 5.688 5.688-2.551 5.688-5.688-2.55-5.688-5.688-5.688zm0 9.163a3.475 3.475 0 1 1-.001-6.95 3.475 3.475 0 0 1 .001 6.95zM21.7 8.991a1.363 1.363 0 1 1-1.364 1.364c0-.752.51-1.364 1.364-1.364z"></path></svg>
+                                    </a>
+                                </li>
+                    </ul>
+            </div>
+        </div>
+            </div>
+        </div>
+
+        <div id="footerRowBottom" class="footer footerRow">
+            <div class="container  footer-fullwidth">
+                    <p>You as a person are important to us. Therefore it does not matter which gender, age, sexual identity, ethnic origin etc. you have. Just for the sake of easy readability we only use the masculine form on our website. \\ © 2025 RATIONAL. All rights reserved. RATIONAL AG, Siegfried-Meister-Strasse 1, 86899 Landsberg am Lech.</p>
+            </div>
+        </div>
+    </div>
+        </div>
+    
+    <style>
+        .onoffswitch .onoffswitch-inner:before {
+            content: "Yes";
+        }
+        .onoffswitch .onoffswitch-inner:after {
+            content: "No";
+        }
+
+    </style>
+    <div class="outershell cookiemanageroutershell">
+        <div class="modal fade cookiemanager" data-keyboard="true" data-backdrop="static" id="cookieManagerModal" tabindex="-1" role="dialog" aria-labelledby="cookieManagerModalLabel">
+            <div class="modal-dialog modal-lg modal-dialog-centered styled">
+
+                
+                <div class="modal-content">
+                    <div class="modal-header" aria-live="assertive">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="close"><span aria-hidden="true">×</span></button>
+                        <h2 class="modal-title text-center" id="cookieManagerModalLabel">Cookie Consent Manager</h2>
+                    </div>
+                    <div class="modal-body">
+                        <div id="cookie-info" class="cookie-info">
+                                <p>When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.</p>
+                        </div>
+                        <div id="action-block" class="action-block">
+                            <div id="requiredcookies">
+                                <div class="row display-table">
+                                    <div class="col-sm-10 display-table-cell">
+                                        <div class="title-section">
+                                            <h3 class="title" id="reqtitle">Required Cookies</h3>
+                                            <div id="reqdescription">
+                                                    <p>These cookies are required to use this website and can't be turned off.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-2 display-table-cell">
+                                        <div class="toggle-group cookietoggle">
+                                            <input type="checkbox" role="switch" class="cookiecheckbox" name="req-cookies-switch-1" id="req-cookies-switch-1" checked="" onclick="return false;" disabled="disabled" />
+                                            
+                                            <label for="req-cookies-switch-1"><span class="sr-only">Required Cookies</span></label>
+                                            <div class="onoffswitch" aria-hidden="true">
+                                                <div class="onoffswitch-label">
+                                                    <div class="onoffswitch-inner"></div>
+                                                    <div class="onoffswitch-switch"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-sm-12">
+                                        <button data-toggle="collapse" data-target="#requiredcookies-config" class="arrow-toggle link linkfocusborder" aria-label="Required Cookies Show More Details">
+                                            <i class="glyphicon glyphicon-chevron-right"></i>
+                                            <i class="glyphicon glyphicon-chevron-down"></i>
+                                            Show More Details
+                                        </button>
+
+                                        <div id="requiredcookies-config" class="collapse">
+                                            <table class="table">
+                                                <caption>Required Cookies</caption>
+                                                <thead>
+                                                <tr>
+                                                    <th scope="col" class="col-sm-2">Provider</th>
+                                                    <th scope="col" class="col-sm-9">Description</th>
+                                                    <th scope="col" class="col-sm-1"><span class="pull-right">Enabled</span></th>
+                                                </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <th scope="row">SAP as service provider</th>
+                                                        <td id="SAPasserviceproviderreqdescription">
+                                                            <div role="region" aria-label="SAP as service provider-Description">We use the following session cookies, which are all required to enable the website to function:<br /><ul><li>"route" is used for session stickiness</li><li>"careerSiteCompanyId" is used to send the request to the correct data center</li><li>"JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor</li><li>"Load balancer cookie" (actual cookie name may vary)  prevents a visitor from bouncing from one instance to another</li></ul>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <div class="toggle-group cookietoggle">
+                                                                
+                                                                <input type="checkbox" role="switch" class="cookiecheckbox" data-usercountrytype="optin" id="req-cookies-switch-2" checked="" onclick="return false;" disabled="disabled" />
+                                                                <label for="req-cookies-switch-2"><span class="sr-only">Cookies from provider SAPasserviceprovider are required and cannot be turned off</span></label>
+                                                                <div class="onoffswitch" aria-hidden="true">
+                                                                    <div class="onoffswitch-label">
+                                                                        <div class="onoffswitch-inner"></div>
+                                                                        <div class="onoffswitch-switch"></div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                                <hr class="splitter" />
+                                <div id="functionalcookies">
+                                    <div class="row display-table">
+                                        <div class="col-sm-10 display-table-cell">
+                                            <div class="title-section">
+                                                <h3 class="title" id="funtitle">Functional Cookies</h3>
+                                                <div id="fundescription">
+                                                        <p>These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these third-parties make available may be impacted if you do not accept these cookies.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-2 display-table-cell">
+                                            <div class="toggle-group cookietoggle">
+                                                <input type="checkbox" role="switch" class="cookiecheckbox" name="fun-cookies-switch-1" id="fun-cookies-switch-1" onchange="changeFunSwitches()" checked="" tabindex="0" />
+                                                <label for="fun-cookies-switch-1"><span class="sr-only">Consent to all Functional Cookies</span></label>
+                                                <div class="onoffswitch" aria-hidden="true">
+                                                    <div class="onoffswitch-label">
+                                                        <div class="onoffswitch-inner"></div>
+                                                        <div class="onoffswitch-switch"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-sm-12">
+                                            <button data-toggle="collapse" data-target="#functionalcookies-switch" class="arrow-toggle link linkfocusborder" aria-label="Functional Cookies Show More Details">
+                                                <i class="glyphicon glyphicon-chevron-right"></i>
+                                                <i class="glyphicon glyphicon-chevron-down"></i>
+                                                Show More Details
+                                            </button>
+
+                                            <div id="functionalcookies-switch" class="collapse">
+                                                <table class="table">
+                                                    <caption>Functional Cookies</caption>
+                                                    <thead>
+                                                    <tr>
+                                                        <th scope="col" class="col-sm-2">Provider</th>
+                                                        <th scope="col" class="col-sm-9">Description</th>
+                                                        <th scope="col" class="col-sm-1"><span class="pull-right">Enabled</span></th>
+                                                    </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                            <tr>
+                                                                <th scope="row">YouTube</th>
+                                                                <td id="YouTubefundescription">
+                                                                    <div role="region" aria-label="YouTube-Description">YouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies will disable your ability to watch or interact with YouTube videos.<br /><a href="https://policies.google.com/technologies/cookies" target="_blank" title="opens in new window or tab">Cookie Policy</a><br /><a href="https://policies.google.com/privacy" target="_blank" title="opens in new window or tab">Privacy Policy</a><br /><a href="https://policies.google.com/terms" target="_blank" title="opens in new window or tab">Terms and Conditions</a>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="toggle-group cookietoggle">
+                                                                        <input type="checkbox" role="switch" class="cookiecheckbox funcookiescheckbox" id="funcookieswitchYouTube" checked="" tabindex="0" data-provider="youTube" onchange="changeOneFunSwitch()" />
+                                                                        <label for="funcookieswitchYouTube"><span class="sr-only">Consent to cookies from provider YouTube</span></label>
+                                                                        <div class="onoffswitch" aria-hidden="true">
+                                                                            <div class="onoffswitch-label">
+                                                                                <div class="onoffswitch-inner"></div>
+                                                                                <div class="onoffswitch-switch"></div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <hr class="splitter" />
+                                <div id="advertisingcookies">
+                                    <div class="row display-table">
+                                        <div class="col-sm-10 display-table-cell">
+                                            <div class="title-section">
+                                                <h3 class="title" id="advtitle">Advertising Cookies</h3>
+                                                <div id="advdescription">
+                                                        <p>These cookies serve ads that are relevant to your interests. You may freely choose to accept or decline these cookies at any time. Note that certain functionality that these third parties make available may be impacted if you do not accept these cookies.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-2 display-table-cell">
+                                            <div class="toggle-group cookietoggle">
+                                                <input type="checkbox" role="switch" class="cookiecheckbox" name="adv-cookies-switch-1" id="adv-cookies-switch-1" onchange="changeAdvSwitches()" checked="" tabindex="0" />
+                                                <label for="adv-cookies-switch-1"><span class="sr-only">Consent to all Advertising Cookies</span></label>
+                                                <div class="onoffswitch" aria-hidden="true">
+                                                    <div class="onoffswitch-label">
+                                                        <div class="onoffswitch-inner"></div>
+                                                        <div class="onoffswitch-switch"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-sm-12">
+                                            <button data-toggle="collapse" data-target="#advertisingcookies-switch" class="arrow-toggle link linkfocusborder" aria-label="Advertising Cookies Show More Details">
+                                                <i class="glyphicon glyphicon-chevron-right"></i>
+                                                <i class="glyphicon glyphicon-chevron-down"></i>
+                                                Show More Details
+                                            </button>
+
+                                            <div id="advertisingcookies-switch" class="collapse">
+                                                <table class="table">
+                                                    <caption>Advertising Cookies</caption>
+                                                    <thead>
+                                                    <tr>
+                                                        <th scope="col" class="col-sm-2">Provider</th>
+                                                        <th scope="col" class="col-sm-9">Description</th>
+                                                        <th scope="col" class="col-sm-1"><span class="pull-right">Enabled</span></th>
+                                                    </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                            <tr>
+                                                                <th scope="row">Google Tag Manager</th>
+                                                                <td id="GoogleTagManageradvdescription">
+                                                                    <div role="region" aria-label="Google Tag Manager-Description">Google Tag Manager is a tag management system for conversion tracking, site analytics, remarketing, and more.<br /><a href="https://policies.google.com/privacy" target="_blank" title="opens in new window or tab">Privacy Policy</a><br /><a href="https://policies.google.com/terms"  target="_blank" title="opens in new window or tab">Terms and Conditions</a>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="toggle-group cookietoggle">
+                                                                        <input type="checkbox" role="switch" class="cookiecheckbox advcookiescheckbox" id="advcookieswitchGoogleTagManager" checked="" tabindex="0" data-provider="googleTagManager" onchange="changeOneAdvSwitch()" />
+                                                                        <label for="advcookieswitchGoogleTagManager"><span class="sr-only">Consent to cookies from provider GoogleTagManager</span></label>
+                                                                        <div class="onoffswitch" aria-hidden="true">
+                                                                            <div class="onoffswitch-label">
+                                                                                <div class="onoffswitch-inner"></div>
+                                                                                <div class="onoffswitch-switch"></div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th scope="row">Google Analytics</th>
+                                                                <td id="GoogleAnalyticsadvdescription">
+                                                                    <div role="region" aria-label="Google Analytics-Description">Google Analytics is a web analytics service offered by Google that tracks and reports website traffic.<br /><a href="https://policies.google.com/technologies/cookies" target="_blank" title="opens in new window or tab">Cookie Information</a><br /><a href="https://policies.google.com/privacy" target="_blank" title="opens in new window or tab">Privacy Policy</a><br /><a href="https://policies.google.com/terms" target="_blank" title="opens in new window or tab">Terms and Conditions</a>
+                                                                    </div>
+                                                                </td>
+                                                                <td>
+                                                                    <div class="toggle-group cookietoggle">
+                                                                        <input type="checkbox" role="switch" class="cookiecheckbox advcookiescheckbox" id="advcookieswitchGoogleAnalytics" checked="" tabindex="0" data-provider="googleAnalytics" onchange="changeOneAdvSwitch()" />
+                                                                        <label for="advcookieswitchGoogleAnalytics"><span class="sr-only">Consent to cookies from provider GoogleAnalytics</span></label>
+                                                                        <div class="onoffswitch" aria-hidden="true">
+                                                                            <div class="onoffswitch-label">
+                                                                                <div class="onoffswitch-inner"></div>
+                                                                                <div class="onoffswitch-switch"></div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button tabindex="1" type="button" class="link btn-default pull-left shadowfocus" id="cookiemanageracceptselected" data-dismiss="modal">Confirm My Choices
+                        </button>
+                        <div style="float:right">
+                                <button tabindex="1" type="button" id="cookiemanagerrejectall" class="shadowfocus btn-primary cookiemanagerrejectall" data-dismiss="modal">Reject All Cookies</button>
+                            <button tabindex="1" type="button" id="cookiemanageracceptall" class="shadowfocus btn-primary cookiemanageracceptall" data-dismiss="modal">Accept All Cookies</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+					<script type="text/javascript" class="keepscript" src="https://jobs.rational-online.com/platform/js/j2w/min/j2w.cookiemanagershared.min.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.cookiemanager.min.js?h=275f70e9"></script>
+            <script class="keepscript" src="https://jobs.rational-online.com/platform/bootstrap/3.4.8_NES/js/lib/dompurify/purify.min.js" type="text/javascript"></script>
+            <script class="keepscript" src="https://jobs.rational-online.com/platform/bootstrap/3.4.8_NES/js/bootstrap.min.js" type="text/javascript"></script><script type="text/javascript"></script>
+ 
+<!-- Start: Job Referral DPCS Text -->
+<script>
+	$( document ).ready(function() {
+        var selectedLanguage = document.documentElement.lang;
+        console.log("Die ausgewählte Sprache ist: " + selectedLanguage);
+        if (selectedLanguage == 'de-DE')
+        {
+		    var theDiv = document.getElementById('main-form-content');
+		    var content = document.createTextNode('Indem Sie auf Senden klicken, bestätigen Sie, dass der Empfänger mit der Verarbeitung seiner Daten einverstanden ist.');
+		    theDiv.appendChild(content);
+		    console.log('Information: Job Referral DPCS Text in Deutsch hinzugefügt');
+        }
+        else
+        {
+            var theDiv = document.getElementById('main-form-content');
+		    var content = document.createTextNode('By clicking on Send, you confirm that the recipient has agreed to the processing of their data.');
+		    theDiv.appendChild(content);
+		    console.log('Information: Added Job Referral DPCS Text in englisch');
+        }
+	});
+</script>
+<!-- END: Job Referral DPCS Text -->
+<!-- Reorder Candidate Profile Sections BEGIN -->
+<style
+    onload="var observerSections = new MutationObserver(function(mutations) {mutations.forEach(function(mutationRecord) {if (document.querySelector('div.rcmFormSection.row').style.display !== 'none'){document.querySelector('div.rcmFormSection.row').style.display = 'none';document.querySelectorAll('div.rcmFormSection.row')[1].before(document.querySelectorAll('div.rcmFormSection.row')[3]);document.querySelectorAll('div.rcmFormSection.row > h2 > button')[1].click();};});    });if (document.getElementById('rcmCandidateProfileCtr')){var target = document.getElementById('rcmCandidateProfileCtr');observerSections.observe(target, { childList : true });};">
+</style>
+<!-- Reorder Candidate Profile Sections END -->
+
+<!-- Save After Attachment Upload BEGIN -->
+<style
+    onload="var observerDocuments = new MutationObserver(function(mutationsDoc) {mutationsDoc.forEach(function(mutationRecordDoc) {if (mutationRecordDoc.target.getAttribute('class').indexOf('displayNone')>-1) {document.querySelector('.rcmActionBtnCtr .rcmJobsAppliedPageBtn').click();}});    });if (document.getElementById('rcmJobApplicationCtr')){var targetsDoc = undefined;var intervalIdPage = window.setInterval(function() {if (document.querySelector('#rcmJobApplicationCtr .attachLoading')) {targetsDoc = document.querySelectorAll('.attachLoading');for (let targetDoc of targetsDoc) {observerDocuments.observe(targetDoc, { attributes : true, attributeFilter : ['class'] });};}}, 1000);};">
+</style>
+<!-- Save After Attachment Upload END -->
+
+<!-- Show Cookie Image on YouTube Videos BEGIN -->
+<script>
+$(document).ready(function(){
+	// Check cookie preferences stored in localStorage
+	const cookiePreferences = localStorage.getItem("careersitecookiepreferences");
+	if (cookiePreferences) {
+		try {
+			// Parse the stored preferences
+			const parsedPreferences = JSON.parse(cookiePreferences);
+			const functionalCookies = parsedPreferences.functionalCookies || [];
+			const youtubeCookie = functionalCookies.find(cookie => cookie.company === "YouTube");
+
+			if (youtubeCookie) {
+				console.log(`The value of "checked" for YouTube is:`, youtubeCookie.checked);
+				if (!youtubeCookie.checked) {
+					setDefaultImage(); // Show default image if YouTube cookie is not accepted
+				}
+			} else {
+				console.log('No functionalCookie found for "YouTube".');
+				setDefaultImage();
+			}
+		} catch (error) {
+			console.error("Error parsing JSON:", error);
+			setDefaultImage();
+		}
+	} else {
+		console.log("Key 'careersitecookiepreferences' does not exist in localStorage.");
+		setDefaultImage();
+	};
+});
+
+// Function to set a default image if YouTube cookies are not allowed
+function setDefaultImage() {
+	var lang = document.documentElement.lang.split('-')[0]; // Get language from the HTML tag
+	var cookieObj = {
+		'imgURL':'https://rmkcdn.successfactors.com/c99a97c4/8085d0f3-707b-4df2-87e2-0.jpg', // Default image URL
+		'title':'Cookie Consent Manager' // Default title
+	};
+	
+	// Adjust image and title based on language
+	switch (lang){
+		case "de":
+			cookieObj.imgURL = 'https://rmkcdn.successfactors.com/c99a97c4/8106ae90-aa66-4508-9d56-b.jpg';
+			cookieObj.title = 'Manager für Cookie-Einwilligungen';
+			break;
+		case "fr":
+			cookieObj.imgURL = 'https://rmkcdn.successfactors.com/c99a97c4/073b7370-83ac-41f4-8fe2-a.jpg';
+			cookieObj.title = 'Gestionnaire de consentements pour les cookies';
+			break;
+		default:
+			break;
+	}
+	
+	// Append the default image to YouTube video containers
+	$('.embed-responsive').parent().parent().each(function(i, el) {
+		el.style.display = 'block';
+	});
+	$('.embed-responsive').append(`<a href="#cookieManagerModal" role="button" title="${cookieObj.title}" data-target="#cookieManagerModal" data-toggle="modal"><img src="${cookieObj.imgURL}"></a>`)
+}
+</script>
+
+<style>
+a[data-toggle="modal"] img {
+	width: 100%;
+}
+</style>
+<!-- Show Cookie Image on YouTube Videos END -->
+
+<!-- Show Cookie Policy above Sub Navigation BEGIN -->
+<style>
+.cookiePolicy.cookiemanager {
+	z-index: 101;
+}
+</style>
+<!-- Show Cookie Policy above Sub Navigation END -->
+                        <script type="text/javascript" class="keepscript">
+                            var ga4script = function () {
+                                var ga4scriptelement = document.createElement('script');
+                                ga4scriptelement.setAttribute('src','https://www.googletagmanager.com/gtag/js?id='+ 'G-801HZFMHGE');
+                                ga4scriptelement.setAttribute('type','text/javascript');
+                                ga4scriptelement.setAttribute('async',true);
+                                document.head.append(ga4scriptelement);
+
+                                window.dataLayer = window.dataLayer || [];
+
+                                function gtag(){dataLayer.push(arguments);}
+
+                                gtag('js', new Date());
+
+                                gtag('config', 'G-801HZFMHGE');
+                            }
+                        </script>
+		<script type="text/javascript">
+		//<![CDATA[
+			$(function() 
+			{
+				var ctid = '1168626e-8feb-45a9-958b-96b3705731e6';
+				var referrer = '';
+				var landing = document.location.href;
+				var brand = '';
+				$.ajax({ url: '/services/t/l'
+						,data: 'referrer='+ encodeURIComponent(referrer)
+								+ '&ctid=' + ctid 
+								+ '&landing=' + encodeURIComponent(landing)
+								+ '&brand=' + brand
+						,dataType: 'json'
+						,cache: false
+						,success: function(){}
+				});
+			});
+		//]]>
+		</script>
+        <script type="text/javascript">
+            //<![CDATA[
+            $(function() {
+                $('input:submit,button:submit').each(function(){
+                    var submitButton = $(this);
+                    if(submitButton.val() == '') submitButton.val('');
+                });
+
+                $('input, textarea').placeholder();
+            });
+            //]]>
+        </script>
+					<script type="text/javascript" src="/platform/js/localized/strings_en_US.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.core.min.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.tc.min.js?h=275f70e9"></script>
+
+		<script type="text/javascript">
+			//<![CDATA[
+				j2w.init({
+					"cookiepolicy"   : 1,
+					"useSSL"         : true,
+					"isUsingSSL"     : true,
+					"isResponsive"   : true,
+					"categoryId"     : 0,
+					"siteTypeId"     : 1,
+					"ssoCompanyId"   : 'rationalag',
+					"ssoUrl"         : 'https://career5.successfactors.eu',
+					"passwordRegEx"  : '^(?=.{6,20}$)(?!.*(.)\\1{3})(?=.*([\\d]|[^\\w\\d\\s]))(?=.*[A-Za-z])(?!.*[\\u007F-\\uFFFF\\s])',
+					"emailRegEx"     : '^(?![+])(?=([a-zA-Z0-9\\\'.+!_-])+[@]([a-zA-Z0-9]|[a-zA-Z0-9][a-zA-Z0-9.-]*[a-zA-Z0-9])[.]([a-zA-Z]){1,63}$)(?!.*[\\u007F-\\uFFFF\\s,])(?!.*[.]{2})',
+					"hasATSUserID"	 : false,
+					"useCASWorkflow" : true,
+					"brand"          : "",
+					"dpcsStateValid" : true
+					
+				});
+
+				j2w.TC.init({
+					"seekConfig" : {
+						"url" : 'https\x3A\x2F\x2Fwww.seek.com.au\x2Fapi\x2Fiam\x2Foauth2\x2Fauthorize',
+						"id"  : 'successfactors12',
+						"advertiserid" : ''
+					}
+				});
+
+				$.ajaxSetup({
+					cache   : false,
+					headers : {
+						"X-CSRF-Token" : "b83b411d-400e-42bd-b9e3-62bcaf798809"
+					}
+				});
+			//]]>
+		</script>
+					<script type="text/javascript" src="/platform/js/search/search.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.user.min.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.employee.min.js?h=275f70e9"></script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.agent.min.js?h=275f70e9"></script>
+        
+        <script type="text/javascript" src="/platform/js/jquery/js.cookie-2.2.1.min.js"></script>
+        <script type="text/javascript" src="/platform/js/jquery/jquery.lightbox_me.js"></script>
+        <script type="text/javascript" src="/platform/js/jquery/jquery.placeholder.2.0.7.min.js"></script>
+        <script type="text/javascript" src="/js/override.js?locale=en_US&amp;i=1288077511"></script>
+        <script type="text/javascript">
+            const jobAlertSpans = document.querySelectorAll("[data-testid=jobAlertSpanText]");
+            jobAlertSpans?.forEach((jobEl) => {
+              jobEl.textContent = window?.jsStr?.tcjobresultscreatejobalertsdetailstext || "";
+            });
+        </script>
+					<script type="text/javascript" src="/platform/js/j2w/min/j2w.sso.min.js?h=275f70e9"></script>
+            <script type="text/javascript">
+                //<![CDATA[
+                j2w.SSO.init({
+                    email    : '',
+                    enabled  : false,
+                    jobID    : '16310\x2Den_US',
+                    locale   : 'en_US',
+                    tcaction : 'job',
+                    logoutDefaultPath : 'jobs.rational-online.com',
+                    usingRD  : true
+                });
+
+                // This code is to deal with empty e-mail strings on back button clicks to the page when first logging in.
+                $(window).on( "load", function () {
+                    if (''.length && !j2w.SSO.getEmail().length) {
+                        $.ajax({
+                            type    : 'GET',
+                            url     : '/services/security/email',
+                            success : function (data) {
+                                if (data.email.length) {
+                                    j2w.SSO.setEmail(data.email);
+                                }
+                            }
+                        });
+                    }
+                });
+                //]]>
+            </script>
+		</body>
+    </html>

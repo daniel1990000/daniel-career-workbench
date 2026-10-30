@@ -17,7 +17,7 @@ export function buildBrowse(base=root){
  const active=new Set([...(w.CAREER_SCOPE.active_uids||[]),...(w.CAREER_SCOPE.hold_uids||[]),...Object.keys(w.CAREER_BROWSE_MATCHES?.rankings||{}),...Object.values(w.CAREER_BROWSE_MATCHES?.byKey||{})]);
  const tracking=['uid','id','employer','title','url','application_url','requisition','initial_record','initial_stage','legacy_pr_id','done_marked_at','packet','resume_path','letter_path','kind','cohort','location','lane','checked','state','scope_decision'];
  for(const group of groups)data[group]=data[group].map(j=>active.has(j.uid)?j:{...Object.fromEntries(tracking.filter(k=>Object.hasOwn(j,k)).map(k=>[k,j[k]])),...(j.vacancy_audit?{vacancy_audit:{state:j.vacancy_audit.state,checked_at:j.vacancy_audit.checked_at,checked_date:j.vacancy_audit.checked_date}}:{})});
- outputs['browse-index.js']='(()=>{const values='+JSON.stringify(payload).replace(/</g,'\\u003c')+';for(const key of Object.keys(values))window[key]=values[key];})();\n';
+ outputs['browse-index.js']=packWindow(payload);
  return {outputs,full,hunt:w.CAREER_HUNT,stats:{records:ids.length,leads:hunt.leads.length,indexBytes:Buffer.byteLength(outputs['browse-index.js']),detailFiles:Object.keys(outputs).length-1}};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){

@@ -3,8 +3,8 @@ const L=require('../../dist/to-apply-core.js'),T=require('../../dist/tracking.js
 const rawTracker=T;
 const E={isApplied:(j,r)=>T.isApplied(j,L.reconcileEmails([j],r,T)),record:(j,r)=>T.record(j,L.reconcileEmails([j],r,T))};
 const activity=JSON.parse(fs.readFileSync('authoring/workbench/application-activity.json'));
-test('seven verified emails become ticked rows; unconfirmed browser attempts do not',()=>{
- const rows=L.withEmailActivity([],activity);assert.equal(rows.length,7);
+test('verified application emails become ticked rows; unconfirmed browser attempts do not',()=>{
+ const rows=L.withEmailActivity([],activity);assert.equal(rows.length,activity.records.filter(x=>x.state==='email_sent_receipt_unconfirmed').length);assert.equal(rows.length,9);
  for(const j of rows){assert.equal(E.isApplied(j,{}),true);assert.equal(E.record(j,{}).stage,'Email sent');assert.equal(j.email_activity.confirmedSubmitted,false);}
  assert.equal(rows.filter(j=>j.employer==='Elmer Press').length,1);
 });

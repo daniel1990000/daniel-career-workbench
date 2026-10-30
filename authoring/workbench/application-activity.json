@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-18T06:07:14.332964+00:00",
+  "checkedAt": "2026-10-30T02:59:43.000Z",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -164,6 +164,34 @@
       ],
       "messageId": "1a14d97967769c48",
       "sentAt": "2026-10-18T05:59:02+00:00"
+    },
+    {
+      "uid": "13ecc109fbafe83fd373",
+      "employer": "Kohl & Frisch",
+      "title": "Marketing Coordinator",
+      "source": "authoring/search_october30/email-sent-ledger.json",
+      "state": "email_sent_receipt_unconfirmed",
+      "label": "Email sent; awaiting employer acknowledgement",
+      "detail": "Gmail Sent verified with the exact independently reviewed resume and cover letter. Do not resend.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "url": "https://kohlfrischltd.catsone.com/careers/112985/jobs/16838489-Marketing-Coordinator/apply",
+      "messageId": "1a18abf95d130824",
+      "sentAt": "2026-10-30T02:59:33.000Z"
+    },
+    {
+      "uid": "9858d304b3069d3e88ee",
+      "employer": "Al-Ayn Social Care Foundation Canada",
+      "title": "Marketing Specialist",
+      "source": "authoring/search_october30/email-sent-ledger.json",
+      "state": "email_sent_receipt_unconfirmed",
+      "label": "Email sent; awaiting employer acknowledgement",
+      "detail": "Gmail Sent verified with the exact independently reviewed resume and cover letter. Do not resend.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "url": "https://ca.linkedin.com/jobs/view/marketing-specialist-richmond-hill-on-at-al-ayn-social-care-foundation-canada-4436665362",
+      "messageId": "1a18abfbafc83579",
+      "sentAt": "2026-10-30T02:59:43.000Z"
     }
   ]
 }

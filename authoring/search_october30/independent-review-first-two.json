@@ -1,0 +1,149 @@
+{
+  "reviewDate": "2026-10-30",
+  "scope": "Incremental independent factual and actual-page visual review of the first two requested changed pairs; current manifest files only. Does not authorize or claim an email was sent.",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "counts": {
+    "pairs": 2,
+    "documents": 4,
+    "pagesInspected": 4,
+    "factualPassPairs": 2,
+    "visualPassPairs": 2,
+    "emailsSent": 0
+  },
+  "pairs": [
+    {
+      "pairId": "O30-KOHL",
+      "reviewUnitId": "M064-2",
+      "vacancy": {
+        "employer": "Kohl & Frisch",
+        "title": "Marketing Coordinator",
+        "requisition": "16838489",
+        "applicationUrl": "https://kohlfrischltd.catsone.com/careers/112985/jobs/16838489-Marketing-Coordinator/apply"
+      },
+      "outcome": "factual_and_visual_review_pass__role_specific_gate_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_resume.pdf",
+          "sha256": "defe0385c845d49c56fc1f5b0d9a0244bcc696c65b0573a8e3df896c36c032e2",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "c6af371015fb26584c8d94f57e6c281c5920877af9ac1c9ace2afbc0e7f3ab88",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "Over three years website experience (direct user confirmation, 2026-10-30)",
+            "Two years AI work (direct user confirmation, 2026-10-30)",
+            "Prior CPA/PPC campaign work; no platforms or exact dates stated",
+            "BA Marketing Management 2:1 (2023); MSc Climate Change MSc Merit (awarded Jan 2025)",
+            "Outlier past Nov 2024–Sep 2026; DataAnnotation current Mar 2026–present",
+            "Two freelance business websites, briefs/revisions/launch; no named dates/results",
+            "No excluded service-history claims"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "sourcePaths": [
+            "/workspace/career-batch-20261030/source-index.json#sources/7201c0b49bd1695b.raw",
+            "/workspace/career-batch-20261030/priority-sources.json#sources/ed34058e19c667bd.raw"
+          ],
+          "url": "https://kohlfrischltd.catsone.com/careers/112985/jobs/16838489-Marketing-Coordinator/apply",
+          "sourceNote": "Employer posting says 1–3 years marketing experience and French highly valued but not mandatory; candidate is beginner French. Salary captured C$55–65k. Corporate page lists 3 office days while CATS application page lists 4; reconcile. Explicit email application route recruitment@kohlandfrisch.com with subject Marketing Coordinator. Candidate confirmed over 3 years website experience, 2 years AI work and past PPC/CPA; platforms and exact dates remain unknown."
+        }
+      ],
+      "roleSpecificAssessment": "Factual/visual pass on both exact current PDFs. The new 3+ years website and two years AI-evaluation statements come from the user-confirmed facts; PPC/CPA is present without platform/date/results claims. Resume and letter maintain freelance and MSc-coursework labels and contain no excluded service history. Application fit: 1–3 years marketing requirement can be supported by user-confirmed related web/PPC experience for a truthful non-senior stretch, without claiming formal marketing tenure. Explicit email route is recruitment@kohlandfrisch.com, subject Marketing Coordinator. Preserve 3-vs-4 onsite-day conflict and confirm schedule; salary C$55–65k is above threshold if confirmed. No email sent by this review."
+    },
+    {
+      "pairId": "O30-ALAYN",
+      "reviewUnitId": "M057-1",
+      "vacancy": {
+        "employer": "Al-Ayn Social Care Foundation Canada",
+        "title": "Marketing Specialist",
+        "requisition": "review-M057-1",
+        "applicationUrl": "https://ca.linkedin.com/jobs/view/marketing-specialist-richmond-hill-on-at-al-ayn-social-care-foundation-canada-4436665362"
+      },
+      "outcome": "factual_and_visual_review_pass__role_specific_gate_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-ALAYN/Daniel_Spurr_resume.pdf",
+          "sha256": "335ccd82e5ddcb004e99dcacbfb081db65816a9e0e663db54cc13cd9465fb94a",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-ALAYN-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-ALAYN/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "194573ed6480ca6545f845c758a765e485a6c0419593016f455a108cfe924c80",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-ALAYN-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "Over three years website experience (direct user confirmation, 2026-10-30)",
+            "Two years AI work (direct user confirmation, 2026-10-30)",
+            "Prior CPA/PPC campaign work; no platforms or exact dates stated",
+            "BA Marketing Management 2:1 (2023); MSc Climate Change MSc Merit (awarded Jan 2025)",
+            "Outlier past Nov 2024–Sep 2026; DataAnnotation current Mar 2026–present",
+            "Two freelance business websites, briefs/revisions/launch; no named dates/results",
+            "No excluded service-history claims"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "sourcePaths": [
+            "/workspace/career-batch-20261030/remaining-sources/eee94c35b6de728f.raw"
+          ],
+          "url": "https://ca.linkedin.com/jobs/view/marketing-specialist-richmond-hill-on-at-al-ayn-social-care-foundation-canada-4436665362",
+          "sourceNote": "Captured LinkedIn role describes 2–5 years work in a marketing role and broad social-channel/campaign strategy duties. Marketing/business-related postsecondary education preferred. No salary stated. Current route/status and prior application history need checking. User’s 3+ years website experience does not itself establish 2–5 years in a marketing role."
+        }
+      ],
+      "roleSpecificAssessment": "Factual/visual pass on both exact current PDFs. The new 3+ years website and two years AI-work statements use user-confirmed facts; prior PPC/CPA is included without platform/dates/results. Sahel Futures is marked independent and AI-assisted; Outlier and DataAnnotation dates/status, education and academic labels are accurate. No service-history claims or invented social-platform skills. Application fit: verified experience supports a non-senior stretch, but the advert’s 2–5 years specifically in a marketing role and broad social/strategy ownership remain unproven; don’t state tenure requirement met. Pay is unlisted, so confirm annual base above C$50,000; verify current application route and status before sending."
+    }
+  ]
+}

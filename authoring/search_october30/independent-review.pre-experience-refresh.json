@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-30",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "scope": "Final independent factual/text and actual-page visual inspection of the frozen 11-pair, 22-PDF packet. Every current manifest hash and page count was checked; all 22 actual page renders inspected. This review preserves role-specific application holds and is not an application submission or current vacancy guarantee.",
+  "instructionsReviewed": [
+    "/workspace/sites/career-review/AGENTS.md",
+    "/workspace/sites/career-review/CURRENT.md",
+    "/workspace/sites/career-review/PROJECT_INSTRUCTIONS_V15.md",
+    "/workspace/sites/career-review/authoring/audit-fixes-20261025/authoring-addendum.md",
+    "/workspace/sites/career-review/authoring/search_october30/WORKFLOW.txt",
+    "/workspace/sites/career-review/authoring/search_october30/content.json",
+    "/workspace/sites/career-review/authoring/search_october30/pdf-manifest.json"
+  ],
+  "candidateProfileRef": {
+    "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+    "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+  },
+  "counts": {
+    "pairs": 11,
+    "documents": 22,
+    "actualPagesInspected": 22,
+    "factualPassPairs": 11,
+    "visualPassPairs": 11,
+    "applicationClearedPairs": 0
+  },
+  "pairs": [
+    {
+      "pairId": "O30-BELL",
+      "reviewUnitId": "M565-5",
+      "vacancy": {
+        "employer": "Bell",
+        "title": "Graduate Program 2027 - Consumer and Small Business (Marketing)",
+        "requisition": "432880",
+        "applicationUrl": "https://jobs.bce.ca/bell/job/Toronto-Graduate-Program-2027-Consumer-and-Small-Business-%28Marketing%29-ON/1431803900/"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, University of Greenwich, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded January 2025",
+            "Outlier.AI freelance Tier 3 Earth Science Specialist / Senior Reviewer, November 2024–September 2026",
+            "DataAnnotation freelance AI response evaluation and text revision, March 2026–present",
+            "Freelance client websites, briefs/revisions/launch and PPC/CPA with no invented dates, client names or outcomes",
+            "Academic SPSS survey analysis; coursework and research labels",
+            "No service-history claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Excluded service history category-wide",
+            "Retain freelance and academic labels; do not invent dates/platforms/results",
+            "Use completed Marketing BA and MSc accurately"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://jobs.bce.ca/bell/job/Toronto-Graduate-Program-2027-Consumer-and-Small-Business-%28Marketing%29-ON/1431803900/",
+          "sourcePath": "/workspace/career-batch-20261030/remaining-sources/50dc2f1addb74b04.raw",
+          "captureDate": "2026-10-30T02:30:14.181831+00:00",
+          "sha256": "3354ecf29bc3f4d1b2c87680f8dee3922e94b1984c888dc31695119acbd6ecf3",
+          "sourceType": "Bell employer Workday advert capture",
+          "sourceNote": "Req. 432880. Deadline 16 November 2026; 13-month programme. Qualifying Business/Marketing degree or diploma must be completed before programme start; no recent-graduate or current-enrollment requirement stated. Advert body says Toronto office minimum three days weekly; job metadata says Mississauga. Exact reporting office/start date and annual base remain unconfirmed. Resume and most recent transcript required (unofficial accepted); maximum three Bell applications; video interview within 72 hours if invited. Captured 30 October; current availability not rechecked."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-BELL/Daniel_Spurr_resume.pdf",
+          "sha256": "d35592cc747689d9657c76fc9a0a528e16e148766a9d0db10b2e01e59d7aef8f",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-BELL-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-BELL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "63cf9733500e1b6feb6e96ab320c1b8a928eda1c308e635ee6ad22f1cee53237",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-BELL-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "Factual pass: visible degrees/awards, Outlier past dates, DataAnnotation current dates/status, freelance website/PPC-CPA scope, SPSS coursework, contact details and labels align with profile and v15; no unsupported client names/dates/results, team-leadership claims, formal DataAnnotation title or service history. Bell’s degree-before-start eligibility accepts completed degrees; the user’s confirmed lack of current enrollment is not a gate here. Visual pass on both actual one-page renders: readable, no overlap/cutoff, consistent hierarchy and intact labels. Application hold remains for annual base strictly above C$50,000, exact start date and Toronto-vs-Mississauga location reconciliation, and current vacancy verification; prepare a truthful project-leadership example for interview. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-CDW",
+      "reviewUnitId": "M064-6",
+      "vacancy": {
+        "employer": "CDW",
+        "title": "Marketing Coordinator",
+        "requisition": "mirror-11772817",
+        "applicationUrl": "https://builtin.com/job/marketing-coordinator/11772817"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-CDW/Daniel_Spurr_resume.pdf",
+          "sha256": "c247a5599d049c17438ce41903729324d27ad5a59b14101667c3e8f2ce0c6ad1",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-CDW-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-CDW/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "5adab5898d81f08b593c70d0c609a7230789093bf26d13909106d03b71ff1780",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-CDW-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, University of Greenwich, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded January 2025",
+            "Outlier.AI freelance Tier 3 Earth Science Specialist / Senior Reviewer, November 2024–September 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, March 2026–present",
+            "Two freelance business websites, briefs/revisions/launch and PPC/CPA; no invented dates, client names or performance claims",
+            "Excel PivotTables/VLOOKUP and PowerPoint",
+            "No excluded service-history claims"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://builtin.com/job/marketing-coordinator/11772817",
+          "sourcePath": "/workspace/career-batch-20261030/remaining-sources/3bc4df976ce3c22f.raw",
+          "captureDate": "2026-10-30T02:29:53.720389+00:00",
+          "sha256": "43f6c5ed4d6771b280b84a430fc697fd7fe1d1ea8e8ba2a630443a30838d1488",
+          "sourceType": "Captured full job advert; syndicated Built In",
+          "sourceNote": "Complete Built In syndicated CDW Canada Marketing Coordinator body; Toronto hybrid, one-year fixed term, posted salary C$55k–76k. Must-have: generic bachelor’s degree, 1+ year in marketing or other relevant experience, project coordination/communication/analysis. HubSpot/Salesforce and project-management tools appear in preferred/asset section, not the must-have list. Source is not the employer application route."
+        }
+      ],
+      "roleSpecificAssessment": "Document factual pass: BA, freelance WordPress/PPC client projects, Excel/SPSS, Outlier and DataAnnotation claims are supported; no 1+ year tenure or digital platform expertise is claimed. Hold: candidate’s freelance project duration is undated, so the 1+ year “marketing role or other relevant experience” requirement is not established; verify duration and primary application route. C$55–76k syndicated range is above floor; verify current opening and terms."
+    },
+    {
+      "pairId": "O30-CISION",
+      "reviewUnitId": "M347-1",
+      "vacancy": {
+        "employer": "Cision",
+        "title": "Customer Content Specialist",
+        "requisition": "5009120101",
+        "applicationUrl": "https://job-boards.eu.greenhouse.io/cision/jobs/5009120101"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5009120101",
+          "sourcePath": "/workspace/career-batch-20261030/priority-sources.json#sources/6d8650dec7ecb70e.raw",
+          "captureDate": "2026-10-30T02:14:23.755536Z",
+          "sourceType": "Employer Greenhouse vacancy capture",
+          "sourceNote": "Canada requisition 5009120101 is distinct from US 4989795101. Form asks US work-authorization/sponsorship questions; clarify proper Canadian application path before any answer. Heading says Remote Canada while body says hybrid 2 days local office; late 2pm–11pm ET, Sunday–Thursday shift. C$50–60k; base must exceed C$50k. Conditional reference packet only."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-CISION/Daniel_Spurr_resume.pdf",
+          "sha256": "a47b38e97e20397f740159bc8b2caebc6d70536eed1e0f362b1f8344ec5ac02b",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-CISION-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-CISION/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "896f738833c22c92ad2dd450fa37511d7fbc6f15070bac992d66434ca2f262cd",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-CISION-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect, but not cleared for application. Preserve the unresolved US-authorisation/sponsorship form conflict and remote-versus-local-hybrid wording. Ask employer to clarify the Canadian route; never answer as if US work authorization were known. Confirm shift and pay fit. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-DENTSU",
+      "reviewUnitId": "M007-1",
+      "vacancy": {
+        "employer": "dentsu",
+        "title": "Coordinator, Client Operations",
+        "requisition": "R1132113",
+        "applicationUrl": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
+          "sourcePath": "/workspace/career-batch-20261030/priority-sources.json#sources/f08d92812c5027aa.raw",
+          "captureDate": "2026-10-30T02:14:27.088214Z",
+          "sourceType": "Employer Workday advert API capture",
+          "sourceNote": "Permanent full-time Toronto; C$50–55k, minimum base above C$50k. Digital media buying/delivery operations appears both under qualifications and again as an asset in the same advert. PPC/CPA project claim is supported but no specific platform/invoice reconciliation evidence; retain ambiguity and resolve before clearance. Form/sign-in not verified."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-DENTSU/Daniel_Spurr_resume.pdf",
+          "sha256": "b478bd31f03fc2b0be7b2eeefefe21e5c180afe18e011d8ba207a44fac6602ae",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-DENTSU-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-DENTSU/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "d91ad0769486120430737f7356721967ac362dddc341fb7ebe1c5397a5a5532b",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-DENTSU-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect, but retain Verify first. The exact advert inconsistently places digital media buying/delivery experience as both qualification and asset. PPC/CPA work is claimed only at the supported project level; platform experience is not asserted. Confirm the qualification interpretation and ensure offered base exceeds C$50,000. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-IPSOS",
+      "reviewUnitId": "M329-1",
+      "vacancy": {
+        "employer": "Ipsos in Canada",
+        "title": "Market Research Analyst, Innovation",
+        "requisition": "LinkedIn-4482217343",
+        "applicationUrl": "https://ca.linkedin.com/jobs/view/market-research-analyst-innovation-at-ipsos-in-canada-4482217343"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://ca.linkedin.com/jobs/view/market-research-analyst-innovation-at-ipsos-in-canada-4482217343",
+          "sourcePath": "/workspace/career-batch-20261030/priority-sources.json#sources/fbfd378c41b714c6.raw; /workspace/career-batch-20261030/priority-sources.json#sources/0c79219bce3ea11e.raw",
+          "captureDate": "2026-10-30T02:14:27.086744Z; 2026-10-30T02:14:27.088857Z",
+          "sourceType": "Complete Built In and MovoJobs mirror adverts; LinkedIn employer route observed",
+          "sourceNote": "Bachelor required; relevant research/project experience and bilingualism are assets. Mirror salary C$50–55k and Toronto hybrid; employer deadline/form not verified. Do not characterize mirrors as primary employer source."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-IPSOS/Daniel_Spurr_resume.pdf",
+          "sha256": "9c21b24bbffafa39611132b563f6fd0f655d9741e1a40da4ee8045343447019d",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-IPSOS-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-IPSOS/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "7816322ff7509be8146bbb951ba1632ac6f7675ead1784d2bc9a0b7c482c14f0",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-IPSOS-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. Role fit is supported by academic survey/SPSS and NVivo work; BA meets stated degree gate. Salary range begins exactly at C$50,000, so offer must exceed the user’s floor. Evidence is complete mirrors with LinkedIn route observed, not a primary employer advert; deadline and final form unverified. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-KLICK",
+      "reviewUnitId": "M324-1",
+      "vacancy": {
+        "employer": "Klick",
+        "title": "Media Planning Coordinator",
+        "requisition": "744000149408370",
+        "applicationUrl": "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://jobs.smartrecruiters.com/Klick1/744000149408370-media-planning-coordinator",
+          "sourcePath": "/workspace/career-batch-20261030/source-index.json#sources/57afae9312b6f488.raw",
+          "captureDate": "2026-10-30T02:05:29.743405Z",
+          "sourceType": "Employer SmartRecruiters advert capture",
+          "sourceNote": "Complete current advert explicitly accepts relevant coursework or up to 1 year; accepts academic/client quality-control deliverables. Named media platforms/DSP/ad-server experience desired. C$46.5–60k range; offer must exceed C$50k. Prior Klick records/application attempts must be reconciled before any repeat."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-KLICK/Daniel_Spurr_resume.pdf",
+          "sha256": "d1ad6b46e36ec959257e6426893e96daed510eb467b4393d870df4277189012d",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KLICK-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-KLICK/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "88012effa357d245ec49338febd88430ec47d1760737128e1ff77820090652c1",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KLICK-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. This is a plausible fit because the advert accepts coursework/client work and explicitly includes academic quality-control evidence. Base must exceed C$50,000 within the C$46.5–60k range. Before any repeat, reconcile previous Klick lead/application attempts; no submission is inferred. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-KOHL",
+      "reviewUnitId": "M064-2",
+      "vacancy": {
+        "employer": "Kohl & Frisch",
+        "title": "Marketing Coordinator",
+        "requisition": "16838489",
+        "applicationUrl": "https://kohlfrischltd.catsone.com/careers/112985/jobs/16838489-Marketing-Coordinator/apply"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://kohlfrischltd.catsone.com/careers/112985/jobs/16838489-Marketing-Coordinator/apply",
+          "sourcePath": "/workspace/career-batch-20261030/source-index.json#sources/7201c0b49bd1695b.raw; /workspace/career-batch-20261030/priority-sources.json#sources/ed34058e19c667bd.raw",
+          "captureDate": "2026-10-30T02:03:37.517671Z; 2026-10-30T02:14:27.089771Z",
+          "sourceType": "Employer job-description PDF plus application-form capture",
+          "sourceNote": "Employer posting asks 1–3 years marketing; candidate has two client site projects with dates/duration not established. Corporate page lists 3 office days, CATS page 4; reconcile schedule. Captured range C$55–65k."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_resume.pdf",
+          "sha256": "f5f755ad030b61257120651924d8ff6d0600ded5aa2515a4511de693e1de489a",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-KOHL/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "f769c959ef6dc75c9286a3120ecb03171f057691cfff76c9f40ad52ad764f9cd",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-KOHL-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. Selective stretch: required 1–3 years marketing experience is not established because client-project dates/duration are unknown. Do not claim threshold met. Resolve employer’s 3-versus-4-day office schedule conflict and commute before any application decision. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-MCCARTHY",
+      "reviewUnitId": "M004-1",
+      "vacancy": {
+        "employer": "McCarthy Tétrault",
+        "title": "Coordinator, Clients and Markets (Market Recognition)",
+        "requisition": "2649",
+        "applicationUrl": "https://careers-mccarthyca.icims.com/jobs/2649/coordinator%2C-clients-and-markets-%28market-recognition%29/job"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://careers-mccarthyca.icims.com/jobs/2649/coordinator%2C-clients-and-markets-%28market-recognition%29/job?in_iframe=1",
+          "sourcePath": "/workspace/career-batch-20261030/source-index.json#sources/d62d0c99ffeed8a4.raw",
+          "captureDate": "2026-10-30T02:05:23.287729Z",
+          "sourceType": "Employer iCIMS advert capture",
+          "sourceNote": "Official full advert: minimum 1–3 years relevant business experience; business/marketing/comms/related education; French is asset, not mandatory; Salesforce/SharePoint assets. C$56–70k; Toronto, hybrid, onsite possible; existing vacancy."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-MCCARTHY/Daniel_Spurr_resume.pdf",
+          "sha256": "c6fbf85e1dab4e2c4ccc378287f27b11c5c4671a2a1585ba191b0e88c14e47df",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MCCARTHY-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-MCCARTHY/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "17ee39c3b82effcc00c57bab280c8ee3b0c536bc5a3d8ccf457bba8e6044032e",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MCCARTHY-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. Application suitability remains conditional on showing the required 1–3 years relevant business experience; exact dates of freelance website work are intentionally omitted. French is beginner and an asset only; not an eligibility failure. Check current vacancy and prior application before any reuse. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-MGI",
+      "reviewUnitId": "M064-3",
+      "vacancy": {
+        "employer": "MGI Construction",
+        "title": "Marketing Coordinator",
+        "requisition": "employer-marketing-coordinator-page",
+        "applicationUrl": "https://www.mgicorp.ca/careers/marketing-coordinator"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://www.mgicorp.ca/careers/marketing-coordinator",
+          "sourcePath": "/workspace/career-batch-20261030/source-index.json#sources/005124ea1d57208a.raw; /workspace/career-batch-20261030/source-index.json#sources/65d9f7082c71fe30.raw",
+          "captureDate": "2026-10-30T02:03:39.053341Z; 2026-10-30T02:03:38.987069Z",
+          "sourceType": "Employer careers page and Marketing Coordinator page captures",
+          "sourceNote": "Page/form observed but generic/evertgreen, no requisition/date or statement of active vacancy. 40 hours, 9–5 shown; worksite/transport and base above C$50k unconfirmed. Conditional reference packet only."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-MGI/Daniel_Spurr_resume.pdf",
+          "sha256": "5c84fb86f9ebad9dcbbbc93a429d221ce452e40dc18f74745ccef923f0b13425",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MGI-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-MGI/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "d1c95aace10109a7da5f9f5919a22d08427b187ec4eccf221c408222ced3c355",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MGI-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. Do not treat the evergreen page as a current vacancy. Confirm an actual requisition/active recruitment, terms, worksite and base above C$50,000 before using this reference packet. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-MOVABLE",
+      "reviewUnitId": "M147-1",
+      "vacancy": {
+        "employer": "Movable Ink",
+        "title": "Content Marketing Coordinator",
+        "requisition": "8221933",
+        "applicationUrl": "https://movableink.com/job-listing?gh_jid=8221933"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded Jan 2025",
+            "Outlier.AI, Tier 3 Earth Science Specialist / Senior Reviewer | Freelance, Nov 2024–Sep 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, Mar 2026–present",
+            "PowerPoint; Excel PivotTables/VLOOKUP",
+            "no retail/hospitality/service history in claims"
+          ]
+        },
+        {
+          "path": "PROJECT_INSTRUCTIONS_V15.md",
+          "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0",
+          "factsUsed": [
+            "Two business websites, briefs, revisions, launch and PPC/CPA; no invented dates/client names/results",
+            "St Helena governance interviews/NVivo; 9,850-word dissertation",
+            "SPSS coursework scope; labels for academic/freelance/independent projects"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://movableink.com/job-listing?gh_jid=8221933",
+          "sourcePath": "/workspace/career-batch-20261030/source-index.json#sources/8631741d465fdd98.raw; /workspace/career-batch-20261030/movableink-board.json",
+          "captureDate": "2026-10-30T02:03:32.691140Z",
+          "sourceType": "Employer Greenhouse board API / retained job board evidence",
+          "sourceNote": "Current Greenhouse requisition HC-2589, Toronto; posting accepts BA/equivalent and 0+ years marketing, encourages candidates without every qualification. Salary C$45.8–60k; exact offer must exceed C$50k. Attendance/form remains unverified."
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_resume.pdf",
+          "sha256": "127e03451510fe9934b6d9650dce781ffa36883418fc7b5a73e897f4b04b9c03",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MOVABLE-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "9a0d2e5d58159e88ea4b617c4204d0873e9d1652b8abcc3b0b077b4ff26e4eac",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-MOVABLE-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "roleSpecificAssessment": "No document-level factual or visual defect. Plausible entry fit; salary range crosses the strict minimum, so actual base offer must exceed C$50,000. Toronto attendance and employer form remain unresolved. Resume/letter do not claim proficiency in unverified platforms. Current frozen PDF text and both actual page renders were independently checked against the current manifest; hashes match. The role-specific application hold is preserved."
+    },
+    {
+      "pairId": "O30-PACIFIC",
+      "reviewUnitId": "M103-1",
+      "vacancy": {
+        "employer": "Pacific Smoke International Inc.",
+        "title": "B2B Marketing Coordinator",
+        "requisition": "LinkedIn-4462732665",
+        "applicationUrl": "https://ca.linkedin.com/jobs/view/b2b-marketing-coordinator-at-pacific-smoke-international-inc-4462732665"
+      },
+      "outcome": "factual_and_visual_review_pass__application_hold_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30-PACIFIC/Daniel_Spurr_resume.pdf",
+          "sha256": "d4d72fb958ec3b3398e2d59ca4083ab4955569e655d9e22d69998062b021410a",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-PACIFIC-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30-PACIFIC/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "f9cfa7691559e597100fe03943550c88a332825a870b3716fcc845abdbb3c5ff",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30-PACIFIC-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "candidateEvidenceRefs": [
+        {
+          "path": "authoring/candidate-profile/versions/2026-10-19.1.json",
+          "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727",
+          "factsUsed": [
+            "BA (Hons) Marketing Management, University of Greenwich, 2:1, 2023",
+            "MSc Climate Change: Environment, Science & Policy, Merit, awarded January 2025",
+            "Outlier.AI freelance Tier 3 Earth Science Specialist / Senior Reviewer, November 2024–September 2026",
+            "DataAnnotation freelance AI response evaluation/text revision, March 2026–present",
+            "Two freelance business websites, briefs/revisions/launch and PPC/CPA; no invented dates, client names or performance claims",
+            "Excel PivotTables/VLOOKUP and PowerPoint",
+            "No excluded service-history claims"
+          ]
+        }
+      ],
+      "vacancyEvidenceRefs": [
+        {
+          "url": "https://ca.linkedin.com/jobs/view/b2b-marketing-coordinator-at-pacific-smoke-international-inc-4462732665",
+          "sourcePath": "/workspace/career-batch-20261030/remaining-sources/c76605943d4ed6df.raw",
+          "captureDate": "2026-10-30T02:29:56.498854+00:00",
+          "sha256": "3c6b1ae55b5a5dc7fad65edc3936c633d4381da9c8fa64751ec36841bd3f099e",
+          "sourceType": "Employer-posted LinkedIn advert capture",
+          "sourceNote": "Complete LinkedIn employer-posted B2B Marketing Coordinator body, Markham; 4 days onsite. Posting says ideal launchpad for recent graduates; 1–2 years is preferred, not mandatory; Mandarin is strongly preferred, not required. Role includes purchasing/vendor quotes/POs/materials/inventory and sales-team support. Captured salary range C$50–55k; employer basis and actual offer require verification."
+        }
+      ],
+      "roleSpecificAssessment": "Document factual pass: degree, freelance websites/PPC, Excel and Outlier claims align. Supplier sourcing is explicitly labelled personal/commercial; the documents do not claim enterprise procurement, commercial employer purchasing, or Mandarin. Hold: actual annual base must exceed C$50,000; captured range starts at the floor and pay basis/offer is not confirmed. Four onsite days in Markham require commute feasibility confirmation. 1–2 years is a preference, not a knockout; no duration is claimed. LinkedIn route/current status should be verified."
+    }
+  ],
+  "textAndHashChecks": {
+    "currentManifestDocuments": 22,
+    "sha256Matched": 22,
+    "pageCountOnePage": 22,
+    "textExtractionNonempty": 22,
+    "contactFieldsPresentAllDocs": true,
+    "excludedServiceHistoryMatches": [],
+    "candidateDatesChecked": [
+      "BA 2023",
+      "MSc awarded January 2025",
+      "Outlier November 2024–September 2026",
+      "DataAnnotation March 2026–present"
+    ],
+    "academicFreelanceIndependentLabelsChecked": true
+  },
+  "roleGatePreservation": [
+    "Cheil M016-2: captured salary C$45–50k, fails strict >C$50k floor at stated range; no role pair prepared.",
+    "Ace Beverage M064-4: full driver licence gate; candidate reports no full licence; keep outside scope.",
+    "Girl Guides M072-1: deadline 5 October 2026 has passed; keep closed.",
+    "Ratehub M206-1: 4–6 years required; duration evidence not established; keep deprioritized.",
+    "Amazon MGM M131-1: prior entertainment-industry/agency experience not established; preserve as a mandatory source-backed gap.",
+    "CDW M064-6 and Pacific M103-1: see pair-specific assessments; do not claim platform/enterprise procurement/Mandarin experience."
+  ],
+  "visualFindings": "All 22 current renders show one page per document with intact typography and reading order, no clipping or overlap, consistent spacing, readable contact/education/experience sections and accurate role labels. Pacific supplier sourcing is explicitly marked personal/commercial. CDW and Pacific cover letters do not imply unverified platforms or Mandarin."
+}
