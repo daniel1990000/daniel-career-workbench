@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T09:22:00.518939+00:00",
+  "checkedAt": "2026-10-30T09:34:35.048884+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -914,6 +914,43 @@
       "source": "authoring/search_october30/completion/MACKENZIE-human-verification.json",
       "url": "https://employment-mackenziehealth.icims.com/jobs/19059/philanthropy-communications-officer---mackenzie-health-foundation/job?mode=apply",
       "checkedAt": "2026-10-30T09:22:45.529217+00:00"
+    },
+    {
+      "uid": "3e3444bfd109efdfad52",
+      "employer": "TSSA",
+      "title": "Communications Advisor, Digital Communication and Website Management",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/TSSA-confirmation-receipt.json",
+      "url": "https://recruiting.ultipro.ca/TEC5002TECS/JobBoard/d42f4eb0-deb2-4bb0-874b-b574273d04ce/OpportunityDetail?opportunityId=4ee57d86-e71b-4623-8df4-e8870f32a495",
+      "sentAt": "2026-10-30T09:34:35.048884+00:00"
+    },
+    {
+      "uid": "6d93b2429a0613d67403",
+      "employer": "Rogers Communications",
+      "title": "Content Designer",
+      "state": "human_verification_required",
+      "label": "Human verification required; not submitted",
+      "detail": "From exact current Toronto-eligible343371 advert, ordinary Apply Now opens employer SAP SuccessFactors sign-in. Mandatory Confirm you are not a robot reCAPTCHA before account sign-in. No applicant data, password or final application Submit supplied.",
+      "confirmedSubmitted": false,
+      "source": "authoring/search_october30/completion/ROGERS-human-verification.json",
+      "url": "https://jobs.rogers.com/job/Calgary-Content-Designer-AB/1442585700/",
+      "checkedAt": "2026-10-30T09:35:16.624627+00:00"
+    },
+    {
+      "uid": "0ac449fdcbbfef811746",
+      "employer": "Bell",
+      "title": "Graduate Program 2027 - Consumer and Small Business (Marketing)",
+      "state": "required_document_missing",
+      "label": "Required transcript missing; not submitted",
+      "detail": "Exact eligible Marketing432880 form reached My Documents. Academic transcript is a required upload. No transcript found by workspace filename search, connected Drive name/fulltext search or relevant Gmail attachment search. User asked for an existing download link; waiting. Only email entered; no final Submit.",
+      "confirmedSubmitted": false,
+      "source": "authoring/search_october30/completion/BELL-required-transcript.json",
+      "url": "https://jobs.bell.ca/ca/en/apply?jobSeqNo=BECACA432880EXTERNALENCA",
+      "checkedAt": "2026-10-30T09:35:16.624627+00:00"
     }
   ]
 }

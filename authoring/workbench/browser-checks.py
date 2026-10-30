@@ -80,6 +80,7 @@ class Journeys(unittest.TestCase):
         self.page.locator('.main-nav [data-view="applied"]').click()
         self.page.locator('#search').fill('TreowGroup')
         self.page.locator('[data-open="f41ccc0d6640a4ddae0c"]').first.click()
+        expect(self.page.locator('#search')).to_have_value('TreowGroup')
         expect(self.page.locator('#detail a', has_text='Open resume').first).to_have_attribute('href', 'linkedin-october30/O30-TREOW/Daniel_Spurr_resume.pdf')
         self.assertEqual(self.page.evaluate("localStorage.getItem('daniel-career-search-records-v1')"), before)
         self.visit('/linkedin-october30/index.html')
