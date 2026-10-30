@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-30T10:41:02.116644+00:00",
+  "checkedAt": "2026-10-30T10:47:44.517384+00:00",
   "originalEntries": 594,
   "expandedReviewUnits": 715,
   "decisions": {
@@ -54,5 +54,32 @@
     "M455-1"
   ],
   "actualPDFPagesReviewed": 343,
-  "referenceOrHeldPairs": 12
+  "referenceOrHeldPairs": 12,
+  "preparedIdentitiesWithRecordedOutcome": 165,
+  "preparedApplicationOutcomes": {
+    "human_verification_required": 10,
+    "email_sent_receipt_unconfirmed": 5,
+    "portal_submitted_receipt_confirmed": 43,
+    "submission_unconfirmed": 8,
+    "verification_service_error": 1,
+    "application_route_error": 2,
+    "personal_attestation_required": 1,
+    "employer_account_access_required": 2,
+    "prior_same_title_application_receipt_found": 1,
+    "employer_form_error": 1,
+    "employer_account_creation_error": 1,
+    "required_document_missing": 1,
+    "account_access_required": 1,
+    "posting_closed": 3,
+    "employer_route_access_failed": 10,
+    "intermediary_signin_required": 12,
+    "employer_route_error": 1,
+    "current_exact_vacancy_unavailable": 1,
+    "submission_attempt_unconfirmed": 1,
+    "application_route_access_failed": 45,
+    "source_application_route_unresolved": 9,
+    "required_fact_or_route_clarification": 2,
+    "reference_only": 3,
+    "already_applied": 1
+  }
 }

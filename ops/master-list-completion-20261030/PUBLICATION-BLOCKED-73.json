@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-30T10:47:12.027208+00:00",
+  "attemptedSourceCommit": "4d0ce2e37bb889027e30a031a0882e0fb9afd7f6",
+  "published": false,
+  "liveVersionUnchanged": 72,
+  "liveSourceCommit": "a6b829494e7097e07d053d04805b00ed204a132e",
+  "passedChecks": [
+    "startup",
+    "tests",
+    "browser",
+    "hosting-build",
+    "storage",
+    "runtime-security"
+  ],
+  "failedRequiredCheck": "runtime-dependencies: npm security advisory endpoint503 upstream remote connection failure; direct normal retry also503",
+  "nativeSourcePush": "503 upstream remote connection failure",
+  "githubSourcePush": "503 upstream remote connection failure",
+  "failedValidationReport": "work/master-list-completion-73/report.json",
+  "limits": "No checks bypassed; no new deployment called. Latest application receipts remain safely in source. Further route outcomes collected after this attempted commit require a fresh gate."
+}

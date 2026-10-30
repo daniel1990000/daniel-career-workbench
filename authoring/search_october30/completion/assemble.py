@@ -101,4 +101,6 @@ summary=read(C/'SUMMARY.json');activity=read(ROOT/'authoring/workbench/applicati
 batch_uids={r['uid'] for r in selected+followups}
 unconfirmed=[r['employer'] for r in activity['records'] if r['uid'] in batch_uids and r.get('state') in ['submission_unconfirmed','submission_attempt_unconfirmed']]
 summary.update(checkedAt=old['checkedAt'],portalConfirmed=len(portals),newUnconfirmedAttempts=unconfirmed,profileVersion=read(ROOT/'authoring/candidate-profile/index.json')['current'])
+batch_activity=[r for r in activity['records'] if r['uid'] in batch_uids]
+summary.update(preparedIdentitiesWithRecordedOutcome=len(batch_activity),preparedApplicationOutcomes=dict(collections.Counter(r['state'] for r in batch_activity)))
 write(C/'SUMMARY.json',summary)
