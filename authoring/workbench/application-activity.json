@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T08:58:33.193235+00:00",
+  "checkedAt": "2026-10-30T09:22:00.518939+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -813,6 +813,107 @@
       "doNotRepeat": false,
       "source": "authoring/search_october30/completion/FIDELITY-account-gate.json",
       "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975"
+    },
+    {
+      "uid": "f824c269c4432144bc2a",
+      "employer": "MLSE",
+      "title": "Email Marketing & Campaigns Coordinator",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/MLSE-confirmation-receipt.json",
+      "url": "https://mlse.wd3.myworkdayjobs.com/en-US/MLSE/job/XMLNAME--C--Email-Marketing---Campaigns-Coordinator_JR0000879",
+      "sentAt": "2026-10-30T09:05:48.922648+00:00"
+    },
+    {
+      "uid": "1b8bfbc501c815721d4c",
+      "employer": "Weber Shandwick",
+      "title": "Associate, Integrated Media",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/WEBER-confirmation-receipt.json",
+      "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Toronto-Ontario-Canada/Associate--Integrated-Media_R15431/apply",
+      "sentAt": "2026-10-30T09:13:36.366759+00:00"
+    },
+    {
+      "uid": "f4745760ac5232283a59",
+      "employer": "The Home Depot Canada",
+      "title": "Search Engine Optimization Analyst",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/HOMEDEPOT-SEO-confirmation-receipt.json",
+      "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Search-Engine-Optimization-Analyst--6-month-contract-_Req196866-1/apply?source=Careers.Homedepot.ca",
+      "sentAt": "2026-10-30T09:13:46.805215+00:00"
+    },
+    {
+      "uid": "553241a4d1c0e4cbefb8",
+      "employer": "Amazon",
+      "title": "Marketing Coordinator, Amazon MGM Studios Theatrical Marketing",
+      "state": "employer_account_creation_error",
+      "label": "Employer account creation error; not submitted",
+      "detail": "Amazon.jobs recognized the email as new. Entered legal name through ordinary account creation. Two code-request attempts returned Something went wrong. No verification email found; no resume or final application Submit.",
+      "confirmedSubmitted": false,
+      "source": "authoring/search_october30/completion/AMAZON-account-gate.json",
+      "url": "https://www.amazon.jobs/applicant/jobs/10582349/apply",
+      "checkedAt": "2026-10-30T09:15:08.238298+00:00"
+    },
+    {
+      "uid": "3663d4aad63aa59353c3",
+      "employer": "Critical Mass",
+      "title": "Performance Media Associate, Planning",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/CRITICAL-MASS-confirmation-receipt.json",
+      "url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Performance-Media-Associate--Planning_R15264",
+      "sentAt": "2026-10-30T09:20:48.500701+00:00"
+    },
+    {
+      "uid": "a9813c29fc9111316f50",
+      "employer": "The Home Depot Canada",
+      "title": "ECommerce Brand Advocate Analyst",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/HOMEDEPOT-ECOMMERCE-confirmation-receipt.json",
+      "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/ECommerce-Brand-Advocate-Analyst_Req191795/apply?source=Careers.Homedepot.ca",
+      "sentAt": "2026-10-30T09:21:09.849873+00:00"
+    },
+    {
+      "uid": "6b6ba8a30fc1f55c6d54",
+      "employer": "Region of Peel",
+      "title": "Coordinator, PAMA Marketing",
+      "state": "human_verification_required",
+      "label": "Human verification required; not submitted",
+      "detail": "Official iCIMS application email-entry step rendered an hCaptcha challenge (Please try again / Verify). No applicant information or final Submit supplied.",
+      "confirmedSubmitted": false,
+      "source": "authoring/search_october30/completion/PAMA-human-verification.json",
+      "url": "https://careers-peelregion.icims.com/jobs/16215/coordinator%2c-pama-marketing/job?mode=apply",
+      "checkedAt": "2026-10-30T09:21:41.676073+00:00"
+    },
+    {
+      "uid": "33f86e1a0bd8d649494e",
+      "employer": "Mackenzie Health",
+      "title": "Philanthropy Communications Officer",
+      "state": "human_verification_required",
+      "label": "Human verification required; not submitted",
+      "detail": "Exact employer iCIMS application rendered its email-entry step with hCaptcha challenge (Please try again / Verify). No applicant information or final Submit supplied.",
+      "confirmedSubmitted": false,
+      "source": "authoring/search_october30/completion/MACKENZIE-human-verification.json",
+      "url": "https://employment-mackenziehealth.icims.com/jobs/19059/philanthropy-communications-officer---mackenzie-health-foundation/job?mode=apply",
+      "checkedAt": "2026-10-30T09:22:45.529217+00:00"
     }
   ]
 }
