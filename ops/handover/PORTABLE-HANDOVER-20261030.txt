@@ -1,0 +1,43 @@
+PORTABLE HANDOVER — USE THIS ACROSS CHATS
+30 October 2026
+
+The earlier local filesystem path is specific to its execution workspace. A new
+chat may have a different workspace. Do not stop merely because the old absolute
+path is absent, and do not tell Daniel that no saved records exist without
+checking this portable archive.
+
+Private Google Drive archive (owner-only; no public sharing):
+https://drive.google.com/file/d/11XAFOPHJGAH-pJUTF3u25odOuo-6jWA4/view?usp=drivesdk
+
+Drive file ID:11XAFOPHJGAH-pJUTF3u25odOuo-6jWA4
+File name: Daniel Spurr - Portable Job Applications Handover - 30 October 2026.zip
+Size:22697256bytes
+SHA-256:ed63bb6055a2e5be6b06ee2b52d7cddd18997940f0741ddc21341471a0c956ae
+
+Use the connected Google Drive plugin to read metadata and fetch this stored ZIP
+with download_raw_file=true, then materialize/extract the returned file reference.
+Do not use native-Doc export for a ZIP or request inline base64. If Drive tools
+are unavailable, Daniel can download this ZIP and attach it to the new chat.
+
+Read READ_FIRST.txt at the archive root, then the included main handover. It
+contains2558files including332reviewed PDFs,43employer portal receipts,5Sent-email
+records, all22verified original candidate sources, saved answers, the full
+application-activity log,715screening dispositions and the167-row readable action
+report (165prepared records plus2Canonical personal-writing applications).
+Every included source file has a SHA-256 in MANIFEST.json. No raw browser sessions,
+cookies, login tokens or passwords are included. This is an application-record
+snapshot; get the full private Git repository before dashboard engineering.
+
+Extract under any writable folder. The career-review/ directory inside is the
+root. Resolve historical absolute paths against that actual extracted root.
+48applications were sent (43confirmed portals+5emails);9attempts unconfirmed;
+100prepared records unfinished;8closed/future/already-applied/history holds.
+No TinyFish. No blind repeats or re-asking settled facts. Bell transcript deferred.
+No new application was submitted while producing this export.
+
+NEW CHAT PROMPT
+Continue my job applications using the private Google Drive ZIP linked above.
+Fetch and extract it, read READ_FIRST.txt, and load the included candidate profile,
+submission/no-repeat ledger and unfinished-role list. Use my saved answers. Do not
+repeat completed or unconfirmed applications and do not use TinyFish. If the old
+workspace path is missing, use the extracted archive instead.
