@@ -1,44 +1,44 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-30T09:08:26.242790+00:00",
+  "publishedAt": "2026-10-30T10:04:27.720347+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 71,
-  "deployedSourceCommit": "0fe6d506d543f863ad03ebe8ad2b110536c061a0",
+  "publishedVersion": 72,
+  "deployedSourceCommit": "a6b829494e7097e07d053d04805b00ed204a132e",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/master-list-completion-20261030/RELEASE-71.json",
+  "releaseReceipt": "ops/master-list-completion-20261030/RELEASE-72.json",
   "validation": {
-    "receipt": "ops/master-list-completion-20261030/VALIDATION-71.json",
+    "receipt": "ops/master-list-completion-20261030/VALIDATION-72.json",
     "status": "passed",
-    "hostedReadback": "ops/master-list-completion-20261030/HOSTED-READBACK-71.json",
-    "hostedFilesMatched": 510,
+    "hostedReadback": "ops/master-list-completion-20261030/HOSTED-READBACK-72.json",
+    "hostedFilesMatched": 511,
     "independentlyReviewedPDFs": 332,
     "browserJourneys": 5,
     "runtimeSecurityTests": 26
   },
   "previousRelease": {
-    "publishedVersion": 70,
-    "receipt": "ops/master-list-completion-20261030/RELEASE-70.json"
+    "publishedVersion": 71,
+    "receipt": "ops/master-list-completion-20261030/RELEASE-71.json"
   },
-  "candidateProfileVersion": "2026-10-30.13",
+  "candidateProfileVersion": "2026-10-30.15",
   "discoverySchedule": {
     "id": "Automation_21f832554dfc8191a412931743c61c50",
     "enabled": true,
     "time": "09:00",
     "timezone": "America/Toronto"
   },
-  "personalRecordMigration": "No sync writes. Existing source identities/status/document fields preserved. Twenty-five confirmed portal submissions and five master-batch Gmail Sent emails are published separately from eight unconfirmed attempts and preparation. Later applications await publication.",
+  "personalRecordMigration": "No sync writes. Existing source identities/status/document fields preserved. Thirty-six confirmed portal submissions and five master-batch Gmail Sent emails published separately from eight unconfirmed attempts. Later applications await their next publication.",
   "newTrackedRecords": 155,
   "existingIdentitiesWithReferencePairs": 10,
-  "applicationsSubmitted": 25,
+  "applicationsSubmitted": 36,
   "preparedPairs": 165,
   "applicationEmailsSent": 5,
-  "portalSubmissions": 25,
+  "portalSubmissions": 36,
   "coverage": {
     "originalEntries": 594,
     "reviewUnits": 715,

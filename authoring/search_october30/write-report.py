@@ -70,3 +70,17 @@ with tarfile.open(A/'research-evidence.tar.gz','w:gz')as archive:
     arc=('retained/'+str(p.relative_to(A)))if p.is_relative_to(A)else('public-captures/'+str(p.relative_to(B)))
     archive.add(p,arcname=arc)
 print(json.dumps({'pairs':len(selected),'reviewUnits':len(rows),'researchArchiveBytes':(A/'research-evidence.tar.gz').stat().st_size}))
+# Reconcile the transparency download from exact current receipts and retained
+# form-answer records. Preserve the earlier narrative as dated history.
+completion=A/'completion'
+receipts=[read(p) for p in completion.glob('*-confirmation-receipt.json') if read(p).get('confirmedSubmitted')]
+activity=read(ROOT/'authoring/workbench/application-activity.json')['records']
+batch_uids={r['uid'] for r in selected}
+unconfirmed=[r for r in activity if r['uid'] in batch_uids and r.get('state') in ['submission_unconfirmed','submission_attempt_unconfirmed']]
+lines=['Application form answers and outcomes — current receipt ledger', '', f"{len(receipts)} employer-confirmed portal applications; {len(read(A/'email-sent-ledger.json')['records'])} Gmail Sent-verified application emails; {len(unconfirmed)} unconfirmed portal Submit attempts. Unconfirmed attempts are not counted as submitted.", '', 'Current defaults: Toronto for Toronto roles; lowest advertised salary figure alone, or the fixed band containing it. Canadian open work permit through February 2029; no indefinite authorization claimed. Beginner French; no full driving licence; not enrolled. White, male, straight, not trans, not Indigenous, not disabled and not a veteran, as supplied. British citizenship is recovered from the saved original instructions; no other citizenship or Hispanic/Latino identity is inferred.', '', 'Recorded form answers (JSON keys preserve the exact retained answer record):']
+for p in sorted(completion.glob('*-questions.json')):
+ q=read(p);role=next((r for r in selected if r['id']==q.get('pairId')),None)
+ if not role:continue
+ lines.extend(['',role['employer']+' — '+role['title'],json.dumps(q,ensure_ascii=False,indent=2)])
+lines.extend(['','Unconfirmed attempts — do not blindly repeat: '+', '.join(r['employer'] for r in unconfirmed), '', 'Earlier narrative and checkpoint totals (historical; current totals are above)', '', (completion/'form-answer-history-through32.txt').read_text()])
+(OUT/'Application_answers_and_outcomes.txt').write_text('\n'.join(lines).rstrip()+'\n')

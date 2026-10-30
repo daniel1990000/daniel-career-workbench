@@ -1,3 +1,224 @@
+Application form answers and outcomes — current receipt ledger
+
+43 employer-confirmed portal applications; 5 Gmail Sent-verified application emails; 9 unconfirmed portal Submit attempts. Unconfirmed attempts are not counted as submitted.
+
+Current defaults: Toronto for Toronto roles; lowest advertised salary figure alone, or the fixed band containing it. Canadian open work permit through February 2029; no indefinite authorization claimed. Beginner French; no full driving licence; not enrolled. White, male, straight, not trans, not Indigenous, not disabled and not a veteran, as supplied. British citizenship is recovered from the saved original instructions; no other citizenship or Hispanic/Latino identity is inferred.
+
+Recorded form answers (JSON keys preserve the exact retained answer record):
+
+CYBEX — Assistant Marketing Manager (m/f/d)
+{
+  "pairId": "O30C-M133-1",
+  "city": "Toronto",
+  "address": "35 Little Avenue, M9N 1K3",
+  "salutation": "Mr.",
+  "countryResidence": "Canada",
+  "priorCYBEXEmployment": "No",
+  "source": "Company Career Site",
+  "earliestStart": "10/30/2026",
+  "salary": "55000",
+  "advertisedSalary": "55000–65000",
+  "phone": "+14374321860"
+}
+
+EY — Proposal Strategist
+{
+  "pairId": "O30C-M044-1",
+  "city": "Toronto",
+  "country": "Canada",
+  "phone": "+14374321860",
+  "parserCorrection": "Removed optional auto-parsed work and education rows because parser invented exact days. Accurate month/year history and degree information remain in reviewed CV.",
+  "salary": "Not asked",
+  "accommodations": "Not requested"
+}
+
+EY — BMC Social Media Specialist
+{
+  "pairId": "O30C-M271-1",
+  "city": "Toronto",
+  "country": "Canada",
+  "phone": "+14374321860",
+  "salary": "Not asked",
+  "optionalStructuredHistory": "Removed five optional parsed rows containing invented exact dates; accurate history and education remain in CV.",
+  "documents": "Replaced through ordinary upload controls with this role-specific reviewed resume and cover."
+}
+
+Fitch Ratings — Sustainability Analyst (TOR)
+{
+  "pairId": "O30C-M423-1",
+  "answers": [
+    {
+      "label": "English US ‎(English US)‎",
+      "value": null
+    },
+    {
+      "label": "Do you currently or will you in the future require sponsorship for the country to which you are applying?",
+      "value": "No"
+    },
+    {
+      "label": "Country Code",
+      "value": "1"
+    },
+    {
+      "label": "Country",
+      "value": "Canada"
+    },
+    {
+      "label": "How did you hear about this position?",
+      "value": "Company Website"
+    },
+    {
+      "label": "Do you require any reasonable adjustments to the recruitment process?",
+      "value": "No"
+    },
+    {
+      "label": "What is your self identified gender?",
+      "value": "Male"
+    },
+    {
+      "label": "What is your ethnic origin?",
+      "value": "Prefer not to disclose"
+    },
+    {
+      "label": "Do you consider yourself to have a disability, impairment, learning difference or long-term condition?",
+      "value": "No"
+    },
+    {
+      "label": "Have you ever previously been employed by a company within The Fitch Group?",
+      "value": "No"
+    },
+    {
+      "label": "Currency",
+      "value": ""
+    },
+    {
+      "label": "Currency",
+      "value": "CAD"
+    },
+    {
+      "label": "Country/Region of Residence",
+      "value": "CA"
+    }
+  ],
+  "desiredSalary": "55000",
+  "currentSalary": "Optional; blank",
+  "profileVisibility": "Only roles directly applied to",
+  "jobNotifications": false,
+  "ethnicOrigin": "Prefer not to disclose: no White option; did not infer English/Scottish origin"
+}
+
+Osler, Hoskin & Harcourt LLP — Client Development Analyst, Deals
+{
+  "pairId": "O30C-M100-1",
+  "source": "Osler.com",
+  "employeeReferral": "No",
+  "relatives": "No",
+  "CanadaWorkEligible": "Yes",
+  "start": "10/30/2026 immediate",
+  "salary": "70000–80000 fixed band containing minimum70000",
+  "structuredHistory": "Optional rows blank; accurate reviewed CV supplied",
+  "demographics": "Not asked"
+}
+
+Pinchin Canada — Tender Coordinator
+{
+  "pairId": "O30C-M419-1",
+  "city": "Toronto",
+  "address": "35 Little Avenue, Toronto ON M9N 1K3",
+  "CanadaWorkEligible": "Yes",
+  "employeeReferral": "No",
+  "source": "Company Website",
+  "start": "10/30/2026 immediate",
+  "salary": "Not asked",
+  "optionalStructuredHistory": "Accurate month/year history and education supplied in attached CV",
+  "documents": [
+    "Resume",
+    "Cover Letter"
+  ]
+}
+
+Plan International Canada — Specialist, Internal Communications & Events (Term Contract)
+{
+  "pairId": "O30C-M350-1",
+  "city": "Toronto",
+  "source": "Plan International Career Site / Not Applicable",
+  "gender": "Male",
+  "ethnicity": "White",
+  "coreValues": "Yes",
+  "backgroundReferenceVulnerableScreen": "Yes",
+  "criminalConviction": "No",
+  "age18": "Yes",
+  "CanadaWorkEligibility": "Yes, I am on a work permit",
+  "permit": "Open work permit; expires February 2029.",
+  "signature": "Daniel Spurr",
+  "salary": "Not asked",
+  "structuredHistory": "Accurate CV supplied; no parsed history rows generated"
+}
+
+Puig — Retail Coordinator
+{
+  "pairId": "O30C-M132-1",
+  "CanadaResidence": "Canada",
+  "phone": "+14374321860",
+  "currentEmployer": "DataAnnotation (freelance)",
+  "currentRole": "AI Response Evaluator",
+  "salary": "Not asked",
+  "privacy": "Required candidate privacy statement accepted; only recruiters managing applied roles; optional notifications declined",
+  "documents": "Both PDFs successfully uploaded through file chooser after required privacy consent"
+}
+
+Suntory Global Spirits — Associate Brand Manager
+{
+  "pairId": "O30C-M083-2",
+  "city": "Toronto",
+  "province": "Ontario",
+  "source": "Direct Source / Suntory Global Spirits Website (Career’s Page)",
+  "gender": "Male",
+  "CanadaWorkEligible": "Yes",
+  "age18": "Yes",
+  "proofCanadaWorkEntitlement": "Yes",
+  "sponsorship": "No, in context of Canadian role; no US work authorization claimed",
+  "salary": "Not asked",
+  "optionalUnknowns": "Alcohol licence ownership, dismissal/suspension history, alternative names and other conflicts left blank; optional, no answer inferred. Broad relocation left blank.",
+  "parserCorrection": "Removed four optional parsed work/education rows that required invented dates; accurate history retained in CV"
+}
+
+YMCA of Greater Toronto — Marketing and Communications Content Specialist
+{
+  "pairId": "O30C-M111-1",
+  "city": "Toronto",
+  "CanadaWorkEligible": "YES",
+  "previousYMCAEmployment": "NO",
+  "previousEmploymentDetails": "N/A",
+  "employeeReferral": "No",
+  "truthDeclaration": "I Acknowledge",
+  "salary": "Not asked; advertised minimum57280",
+  "start": "10/30/2026 immediate; vacancy anticipated January2027",
+  "optionalStructuredHistory": "In accurate CV",
+  "documentTypes": [
+    "Resume",
+    "Cover Letter"
+  ]
+}
+
+Yoh — Marketing Coordinator Bilingual French/English
+{
+  "pairId": "O30C-M033-1",
+  "gender": "Male",
+  "veteran": "Not a veteran",
+  "race": "Optional; left blank because combined White/non-Hispanic category adds an unconfirmed identity",
+  "SMSConsent": false,
+  "privacyAgreement": true,
+  "salary": "Not asked",
+  "city": "Not asked",
+  "French": "Not asked; no bilingual claim made",
+  "coverLetter": "No cover-letter field"
+}
+
+Unconfirmed attempts — do not blindly repeat: Feathery, billups, Leads.io, WellnessLiving, Cronos Group, Brunel, Level Agency, Dialogue, Yoh
+
+Earlier narrative and checkpoint totals (historical; current totals are above)
+
 Application form answers and outcomes - 30 October 2026
 
 Latest instructions

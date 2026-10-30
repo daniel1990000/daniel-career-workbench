@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "2026-10-30.15",
+  "current": "2026-10-30.16",
   "versions": [
     {
       "id": "2026-10-19.1",
@@ -81,6 +81,11 @@
       "id": "2026-10-30.15",
       "reference": "authoring/candidate-profile/versions/2026-10-30.15.json",
       "sha256": "f72c28521d865d685865e96182fce0671713e4668f7f1981660218ab5fac543d"
+    },
+    {
+      "id": "2026-10-30.16",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.16.json",
+      "sha256": "950af7e5807235f25df4f67dc9c7237a7b64ddb4479f7f14078e5222edb31f56"
     }
   ]
 }
