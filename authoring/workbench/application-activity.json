@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T09:34:35.048884+00:00",
+  "checkedAt": "2026-10-30T09:58:21.489252+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -305,7 +305,7 @@
     {
       "uid": "e9abb6249d5c265dcdb5",
       "employer": "Feathery",
-      "title": "Field Marketing Specialist \u2013 North America",
+      "title": "Field Marketing Specialist – North America",
       "state": "submission_unconfirmed",
       "label": "Submit attempted; confirmation not established",
       "detail": "Reviewed resume uploaded and Submit clicked; last saved page still showed the form. Execution environment restarted before final readback. No employer confirmation email found. Reconcile employer status before retrying. Prepared cover letter was not uploaded because the form offered resume only.",
@@ -373,7 +373,7 @@
       "title": "Content Strategist",
       "state": "human_verification_required",
       "label": "Human Check required; not submitted",
-      "detail": "Application fields and reviewed resume prepared. Salary band70\u201380k contains the exact75k advertised minimum, clarified in the written answer. Mandatory visible Human Check remains; no Submit action performed.",
+      "detail": "Application fields and reviewed resume prepared. Salary band70–80k contains the exact75k advertised minimum, clarified in the written answer. Mandatory visible Human Check remains; no Submit action performed.",
       "confirmedSubmitted": false,
       "doNotRepeat": false,
       "source": "authoring/search_october30/completion/Ratehub-human-check-handoff.json",
@@ -395,7 +395,7 @@
     },
     {
       "uid": "aa2e1bd54c445e2bd70f",
-      "employer": "McCarthy T\u00e9trault",
+      "employer": "McCarthy Tétrault",
       "title": "Coordinator, Clients and Markets (Market Recognition)",
       "state": "human_verification_required",
       "label": "Human verification at applicant login; not submitted",
@@ -515,7 +515,7 @@
       "title": "Product Marketing Specialist",
       "state": "submission_unconfirmed",
       "label": "Submit attempted; receipt unconfirmed",
-      "detail": "Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed r\u00e9sum\u00e9. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
+      "detail": "Exact Oakville Product Marketing Specialist CR-304567 form filled with contact details and reviewed résumé. Apply Now clicked once; form remained with no confirmation or field-validation message. No repeat until reconciled. No cover-letter field was offered.",
       "confirmedSubmitted": false,
       "doNotRepeat": true,
       "source": "authoring/search_october30/completion/BRUNEL-after-submit.json",
@@ -538,7 +538,7 @@
     {
       "uid": "eb49a6bad5b3198f1f2b",
       "employer": "Mitratech",
-      "title": "Associate Product Marketing Manager \u2013 GRC",
+      "title": "Associate Product Marketing Manager – GRC",
       "state": "portal_submitted_receipt_confirmed",
       "label": "Submitted; employer receipt confirmed",
       "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
@@ -769,13 +769,14 @@
       "uid": "8c2109328a4bcd893f8b",
       "employer": "Restaurant Brands International",
       "title": "Analyst, Retail E-Commerce, Tim Hortons, Canada",
-      "state": "required_factual_answer_pending",
-      "label": "Required form answer pending",
-      "detail": "Required previous-employer question awaits one user fact. No answer or final Submit entered; normal account created and contact draft saved. Other applications continue.",
-      "confirmedSubmitted": false,
-      "doNotRepeat": false,
-      "source": "authoring/search_october30/completion/RBI-required-fact.json",
-      "url": "https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Toronto-Corporate-Office/Analyst--Retail-E-Commerce--Tim-Hortons--Canada_R4029"
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms R4029 application successfully submitted. Both reviewed PDFs supplied. The prior employer-question hold is resolved by the user answer. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/RBI-confirmation-receipt.json",
+      "url": "https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Toronto-Corporate-Office/Analyst--Retail-E-Commerce--Tim-Hortons--Canada_R4029",
+      "sentAt": "2026-10-30T09:22:00.518939+00:00"
     },
     {
       "uid": "5fc609afa1e2942c3d0d",
@@ -946,11 +947,96 @@
       "title": "Graduate Program 2027 - Consumer and Small Business (Marketing)",
       "state": "required_document_missing",
       "label": "Required transcript missing; not submitted",
-      "detail": "Exact eligible Marketing432880 form reached My Documents. Academic transcript is a required upload. No transcript found by workspace filename search, connected Drive name/fulltext search or relevant Gmail attachment search. User asked for an existing download link; waiting. Only email entered; no final Submit.",
+      "detail": "User deferred supplying the required academic transcript until later. Keep Bell Marketing432880 draft; no final Submit. Continue other applications.",
       "confirmedSubmitted": false,
       "source": "authoring/search_october30/completion/BELL-required-transcript.json",
       "url": "https://jobs.bell.ca/ca/en/apply?jobSeqNo=BECACA432880EXTERNALENCA",
       "checkedAt": "2026-10-30T09:35:16.624627+00:00"
+    },
+    {
+      "uid": "646497b7908142743b76",
+      "employer": "Quince",
+      "title": "Site Merchandising Specialist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/QUINCE-confirmation-receipt.json",
+      "url": "https://thesaraslist.com/jobs/site-merchandising-specialist-quince-toronto-on-e721f75b",
+      "sentAt": "2026-10-30T09:51:06.676558+00:00"
+    },
+    {
+      "uid": "1b190f942d4057abe257",
+      "employer": "Pinchin Canada",
+      "title": "Tender Coordinator",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/PINCHIN-confirmation-receipt.json",
+      "url": "https://recruiting.ultipro.ca/PIN5100PINCH/JobBoard/9a8366c3-1176-4a5a-a975-6d3d69566f75/OpportunityDetail?opportunityId=2ca1865d-3a1d-4919-b056-d9e08f5e29dc",
+      "sentAt": "2026-10-30T09:56:11.631198+00:00"
+    },
+    {
+      "uid": "9f71e19a09f23cf505e6",
+      "employer": "EY",
+      "title": "Proposal Strategist",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/EY-PROPOSAL-confirmation-receipt.json",
+      "url": "https://careers.ey.com/talentcommunity/apply/1413933633/?locale=en_US",
+      "sentAt": "2026-10-30T09:57:09.508396+00:00"
+    },
+    {
+      "uid": "85f81bda6f1bfe79b0e5",
+      "employer": "Fitch Ratings",
+      "title": "Sustainability Analyst (TOR)",
+      "state": "account_access_required",
+      "label": "Existing account access required",
+      "detail": "Actual final Apply explicitly rejected with Account Already Exists; form reset and no employer application receipt. No repeated Submit or password reset. Reviewed resume and cover letter uploaded before the rejection.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/FITCH-account-gate.json",
+      "url": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29-ON/1442478833/",
+      "checkedAt": "2026-10-30T09:57:26.054107+00:00"
+    },
+    {
+      "uid": "0ec9f93fefecaf8c5e9b",
+      "employer": "Trimble Inc.",
+      "title": "Marketing Intern",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/TRIMBLE-confirmation-receipt.json",
+      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Marketing-Intern_R58007",
+      "sentAt": "2026-10-30T09:58:21.489252+00:00"
+    }
+  ],
+  "amendments": [
+    {
+      "uid": "8c2109328a4bcd893f8b",
+      "recordedAt": "2026-10-30T09:45:15.727776+00:00",
+      "reason": "User answered the pending prior-employer question; exact R4029 employer confirmation now received. Supersede the draft hold as the current activity. Preserve prior state and receipt.",
+      "previousRecord": {
+        "uid": "8c2109328a4bcd893f8b",
+        "employer": "Restaurant Brands International",
+        "title": "Analyst, Retail E-Commerce, Tim Hortons, Canada",
+        "state": "required_factual_answer_pending",
+        "label": "Required form answer pending",
+        "detail": "Required previous-employer question awaits one user fact. No answer or final Submit entered; normal account created and contact draft saved. Other applications continue.",
+        "confirmedSubmitted": false,
+        "doNotRepeat": false,
+        "source": "authoring/search_october30/completion/RBI-required-fact.json",
+        "url": "https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Toronto-Corporate-Office/Analyst--Retail-E-Commerce--Tim-Hortons--Canada_R4029"
+      },
+      "receipt": "authoring/search_october30/completion/RBI-confirmation-receipt.json"
     }
   ]
 }

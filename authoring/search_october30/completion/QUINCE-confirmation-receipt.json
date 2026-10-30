@@ -1,0 +1,27 @@
+{
+  "pairId": "O30-QUINCE",
+  "employer": "Quince",
+  "title": "Site Merchandising Specialist",
+  "receivedAt": "2026-10-30T09:51:06.676558+00:00",
+  "confirmationURL": "https://job-boards.greenhouse.io/quince/jobs/5430401008/confirmation",
+  "onScreenConfirmation": "Thank you for your application and interest in Quince! We sincerely apologize in advance, but due to a high volume of applications, we will only be in touch if your experience is a match for the role.",
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30-QUINCE/Daniel_Spurr_resume.pdf",
+      "sha256": "6ca1bb66d7e9e4ffb36ac90fac634fb186cbf9b51ca871e6929a286184e82bf5"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30-QUINCE/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "ef81c9cc1636784d65788534d0dd6bf04b35edbd9e9ca9184cf9bb537a5ce7aa"
+    }
+  ],
+  "deliveryMethods": {
+    "resume": "PDF upload",
+    "cover_letter": "PDF upload"
+  },
+  "confirmedSubmitted": true,
+  "doNotRepeat": true,
+  "existingTrackingUID": "646497b7908142743b76"
+}

@@ -44,9 +44,11 @@ const recordedHolds=j=>preparationWarning?['Preparation records could not be rea
 const available=j=>!recordedHolds(j).length&&scopeActive.has(j.uid)&&!expired(j)&&!j.access_blocked&&!applied(j)&&!closed(j)&&!finished(j)&&!j.excluded_sales;
 const blueRows=()=>[...new Map([...(D.blue||[]),...reviewed.filter(j=>j.blue_collar)].map(j=>[j.uid,j])).values()].filter(available);
 const pendingBase=()=>withDiscoveries(window.CareerJobList&&window.CAREER_HUNT?window.CareerJobList.queue(all,window.CAREER_HUNT,scope,window.CAREER_BROWSE_MATCHES||{},j=>expired(j)||applied(j)||closed(j)||finished(j),window.CAREER_APPLICATION_ACTIVITY):all.filter(available));
-const savedLeads=()=>pendingBase().map(j=>({...j,browseScore:Q.assess(j,window.CAREER_PRIORITY_SCORES)})).sort(window.CareerJobList.compare);
-const recommended=()=>savedLeads().filter(j=>!window.CareerJobList.queueReason(j));
-const pending=()=>withDiscoveries(window.CareerJobList.queue(all,window.CAREER_HUNT||{},scope,window.CAREER_BROWSE_MATCHES||{},j=>expired(j)||applied(j)||closed(j)||finished(j),window.CAREER_APPLICATION_ACTIVITY,{allTracked:true})).map(j=>({...j,browseScore:j.browseScore||Q.assess(j,window.CAREER_PRIORITY_SCORES)})).sort(window.CareerJobList.compare);
+let renderQueues=null;
+const cachedQueue=(key,build)=>renderQueues?(renderQueues[key]||(renderQueues[key]=build())):build();
+const savedLeads=()=>cachedQueue('saved',()=>pendingBase().map(j=>({...j,browseScore:Q.assess(j,window.CAREER_PRIORITY_SCORES)})).sort(window.CareerJobList.compare));
+const recommended=()=>cachedQueue('recommended',()=>savedLeads().filter(j=>!window.CareerJobList.queueReason(j)));
+const pending=()=>cachedQueue('pending',()=>withDiscoveries(window.CareerJobList.queue(all,window.CAREER_HUNT||{},scope,window.CAREER_BROWSE_MATCHES||{},j=>expired(j)||applied(j)||closed(j)||finished(j),window.CAREER_APPLICATION_ACTIVITY,{allTracked:true})).map(j=>({...j,browseScore:j.browseScore||Q.assess(j,window.CAREER_PRIORITY_SCORES)})).sort(window.CareerJobList.compare));
 const auditView=()=>['audit','review'].includes(state.view);
 const cohort=j=>j.kind==='history'&&j.reopened?'reopened':j.kind;
 function locationGroup(j){if(/^remote/i.test(j.mode||'')||/^remote/i.test(j.location||''))return 'Remote';if(/markham/i.test(j.location||''))return 'Markham';if(/ajax/i.test(j.location||''))return 'Ajax';return /toronto|north york|etobicoke|scarborough/i.test(j.location||'')?'Toronto':'Other';}
@@ -192,6 +194,8 @@ function refreshStats(){
  $('stats').innerHTML=[['All pending',counts.pending,'Unsubmitted records and research leads','pending'],['Recommended',counts.recommended,'Preference-filtered shortlist','recommended'],['Applied',counts.applied,'Your recorded applications','applied'],['Closed / expired',counts.closed,'Unavailable or closed jobs','closed'],['Done',counts.done,'Jobs you have set aside','done']].map(([label,value,note,view])=>`<button class="stat" data-view="${view}"><span>${label}</span><strong>${value}</strong><small>${note}</small></button>`).join('');
 }
 function render(){
+ renderQueues={};
+ try{
  try{sessionStorage.setItem('career-browse-view-v1',JSON.stringify({state,limit:jobListLimit,scroll:scrollY}));}catch{}
  document.body?.classList.toggle("jobs-view",["pending","recommended","allleads"].includes(state.view));
  refreshPreparation();
@@ -243,6 +247,7 @@ function render(){
  $('sort').disabled=auditView();
  const rows=filteredRows();$('result-count').textContent=`${rows.length} of ${baseRows().length} ${auditView()?'decisions':'roles'}`;
  if(auditView())renderAudit(rows);else renderJobs(rows);refreshStats();
+ }finally{renderQueues=null;}
 }
 function fact(label,text,cls=''){return text?`<section class="detail-section ${cls}"><h3>${esc(label)}</h3><p>${esc(text)}</p></section>`:'';}
 function transportDetail(j){
