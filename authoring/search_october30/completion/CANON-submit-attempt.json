@@ -1,0 +1,34 @@
+{
+  "pairId": "O30C-M130-1",
+  "checkedAt": "2026-10-30T08:05:45.018900+00:00",
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30C-M130-1/Daniel_Spurr_resume.pdf",
+      "sha256": "d1dd4710226bca863be9e405937c17c56b894fabdcd32b91c5a74cd92da03979"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30C-M130-1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "4b08eb2fbd2af9ade6bcc33a8c44686c261341ed5dd7dc18b61593f0eab7c934"
+    }
+  ],
+  "compensationExpectation": "$56,000 - $60,000",
+  "basis": "Only dropdown bands; contains posted minimum 58700",
+  "finalSubmitClicked": true,
+  "answers": {
+    "CanadaWorkEligible": "Yes",
+    "relatives": "No",
+    "priorCanon": "No",
+    "referredByEmployee": "No",
+    "address": "35 Little Avenue, Toronto, Ontario M9N 1K3, Canada",
+    "selfIdentification": {
+      "participate": "Yes",
+      "gender": "Male",
+      "visibleMinority": "No",
+      "Aboriginal": "No",
+      "disability": "No",
+      "basis": "User supplied self-identification"
+    }
+  }
+}

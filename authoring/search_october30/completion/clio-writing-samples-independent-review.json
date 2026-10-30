@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-30",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "pairId": "O30C-M079-1",
+  "kind": "writing_samples",
+  "outcome": "factual_source_and_visual_review_pass_with_minor_punctuation_note",
+  "factualReview": "passed",
+  "visualReview": "passed",
+  "document": {
+    "path": "/workspace/sites/career-review/dist/search-october30/O30C-M079-1/Daniel_Spurr_three_writing_samples.pdf",
+    "sha256": "68a28a2883bcbe505d905376b1932224f7493d27e566ea9bad550f864c13858a",
+    "manifestSha256": "68a28a2883bcbe505d905376b1932224f7493d27e566ea9bad550f864c13858a",
+    "pageCount": 7,
+    "pdfPagesInspected": [1, 2, 3, 4, 5, 6, 7]
+  },
+  "manifest": {
+    "path": "/workspace/sites/career-review/authoring/search_october30/completion/clio-writing-samples-manifest.json",
+    "sha256": "bd9acf0175a8cb00aadac0c1ffe2bb4af2bdf92f9613ab74b345b8933c086df8"
+  },
+  "sourceBindings": [
+    {
+      "path": "/workspace/sites/career-review/dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+      "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d",
+      "sourcePages": [2, 3, 4, 5, 6],
+      "verification": "Extracted text matches the corresponding new PDF pages 2-6 exactly. The academic source excerpts also match the original dissertation PDF pages printed 4, 6 and 7."
+    },
+    {
+      "path": "/workspace/sites/career-review/authoring/search_october30/completion/clio-standards-source.html",
+      "sha256": "9f725d7eea4d62f7fc75a56c65860a1ee864efa82d3a637521a70498c61e3bff",
+      "url": "https://sahelfutures.org/standards/",
+      "verification": "Page 7’s policy statements, version/date, and AI-use language match the retained source. The introductory disclaimer accurately distinguishes required standards from a claim that every past source or article has been verified."
+    },
+    {
+      "path": "/workspace/sites/career-review/authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "sourcePages": [4, 6, 7],
+      "verification": "The abstract and introduction text shown on new pages 2-4 match the corresponding original dissertation pages; the printed pagination is retained."
+    }
+  ],
+  "pageReviews": [
+    {"page": 1, "visual": "passed", "factual": "passed", "note": "Clearly labels the three styles, sources, academic excerpt limits, independent-project/AI assistance, hypothetical calculation, and policy disclaimer; no claim of unaided writing or past comprehensive verification."},
+    {"page": 2, "visual": "passed", "factual": "passed", "note": "Dissertation abstract excerpt matches source; printed page number 4 retained."},
+    {"page": 3, "visual": "passed", "factual": "passed", "note": "Dissertation introduction excerpt matches source; printed page number 6 retained."},
+    {"page": 4, "visual": "passed", "factual": "passed", "note": "Dissertation continuation/research aims matches source; printed page number 7 retained."},
+    {"page": 5, "visual": "passed", "factual": "passed", "note": "Public methods note is labeled AI-assisted; example is explicitly hypothetical. Calculation checks: 1,000 kg × 10% = 100 kg and 1,000 kg × 20% = 200 kg. Table is legible."},
+    {"page": 6, "visual": "passed", "factual": "passed", "note": "Source limitations and hypothetical-data caveats remain intact. Minor copy artifact: the line “AI-assisted. Editorial standards .” has a space before the final period; optional proofreading correction before submission."},
+    {"page": 7, "visual": "passed", "factual": "passed", "note": "Editorial standards and AI-use section match the source; wording is framed as policy, not proof of past universal compliance."}
+  ],
+  "visualNotes": "All seven actual PNG renders were viewed at original resolution. Text is legible, page content is within bounds, and no clipping, overlap, or table overflow was observed. The original dissertation excerpts and public-method pages retain their source pagination/content.",
+  "applicationAction": "None. No employer contact, submission, or document edit was performed."
+}
