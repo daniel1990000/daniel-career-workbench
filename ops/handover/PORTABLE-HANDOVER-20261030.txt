@@ -15,7 +15,9 @@ Size:22697256bytes
 SHA-256:ed63bb6055a2e5be6b06ee2b52d7cddd18997940f0741ddc21341471a0c956ae
 
 Use the connected Google Drive plugin to read metadata and fetch this stored ZIP
-with download_raw_file=true, then materialize/extract the returned file reference.
+with download_raw_file=true, then materialize/extract the returned file reference. If fetch returns
+a sediment://file_... reference, use download_file with that file ID and extract
+the downloaded ZIP. Do not print or persist the temporary signed download URL.
 Do not use native-Doc export for a ZIP or request inline base64. If Drive tools
 are unavailable, Daniel can download this ZIP and attach it to the new chat.
 
