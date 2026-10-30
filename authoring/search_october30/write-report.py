@@ -2,6 +2,7 @@ from pathlib import Path
 import json,csv,html,zipfile,hashlib,shutil,re,tarfile
 A=Path(__file__).parent;ROOT=A.parents[1];D=ROOT/'dist';B=Path('/workspace/career-batch-20261030');OUT=D/'search-october30';OUT.mkdir(exist_ok=True)
 read=lambda p:json.loads(Path(p).read_text())
+shutil.copyfile(ROOT/'ops/improvements/WORKFLOW-IMPROVEMENTS.txt',D/'workflow-improvements.txt')
 def clean(t):
  t=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',str(t));return re.sub(r'(?<=[a-z])(?=C\$)',' ',t)
 def esc(t):return html.escape(clean(t),quote=True)
