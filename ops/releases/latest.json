@@ -1,28 +1,29 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-29T05:05:47.779481+00:00",
+  "publishedAt": "2026-10-30T02:33:57.156768+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 65,
-  "deployedSourceCommit": "125ad7d011d5735326d87c252efed0bab920742b",
+  "publishedVersion": 66,
+  "deployedSourceCommit": "121fbcc875e7815197a76dcdc9178b1a710429e3",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
-    "origin/codex/career-audit-fixes-oct25",
+    "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/discovery-20261029/COMPRESSED-RELEASE.json",
+  "releaseReceipt": "ops/linkedin-20261030/DEPLOYMENT.json",
   "validation": {
-    "receipt": "ops/discovery-20261029/COMPRESSED-RELEASE-CHECK.json",
+    "receipt": "ops/linkedin-20261030/RELEASE-CHECK.json",
     "status": "passed",
-    "hostedReadback": "ops/discovery-20261029/HOSTED-READBACK.json",
-    "syncedOwnerRecordsUnchanged": 7,
-    "discoveryTests": 9,
-    "storageJourneys": 8
+    "hostedReadback": "ops/linkedin-20261030/HOSTED-READBACK.json",
+    "hostedFilesMatched": 15,
+    "independentlyReviewedPDFs": 8,
+    "browserJourneys": 4,
+    "runtimeSecurityTests": 26
   },
   "previousRelease": {
-    "publishedVersion": 64,
-    "receipt": "ops/discovery-20261029/RELEASE.json"
+    "publishedVersion": 65,
+    "receipt": "ops/discovery-20261029/COMPRESSED-RELEASE.json"
   },
   "candidateProfileVersion": "2026-10-19.1",
   "discoverySchedule": {
@@ -31,10 +32,8 @@
     "time": "09:00",
     "timezone": "America/Toronto"
   },
-  "personalRecordMigration": "Seven existing owner application records unchanged; new discovery tables are separate.",
-  "discoveryResult": {
-    "pendingLeads": 26,
-    "inScopeLeads": 16,
-    "receipt": "ops/discovery-20261029/FINAL-VERIFICATION.json"
-  }
+  "personalRecordMigration": "None. Existing document/status fields preserved; owner browser state not inspected. Direct owner sync read returned401; no sync writes made.",
+  "newTrackedRecords": 3,
+  "refreshedPairs": 1,
+  "applicationsSubmitted": 0
 }
