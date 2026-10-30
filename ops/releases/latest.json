@@ -1,39 +1,49 @@
 {
   "schema": 1,
-  "publishedAt": "2026-10-30T02:33:57.156768+00:00",
+  "publishedAt": "2026-10-30T03:17:29.552749+00:00",
   "state": "published_owner_private_github_mirrored",
   "siteProjectId": "appgprj_6aa4df2a84fc819195baef27de76738c",
-  "publishedVersion": 66,
-  "deployedSourceCommit": "121fbcc875e7815197a76dcdc9178b1a710429e3",
+  "publishedVersion": 67,
+  "deployedSourceCommit": "d37dabaa7b4ab26f67839f5e41dea150292c9b98",
   "siteUrl": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
   "ownerOnly": true,
   "sourceMirrors": [
     "origin/main",
     "sites/main"
   ],
-  "releaseReceipt": "ops/linkedin-20261030/DEPLOYMENT.json",
+  "releaseReceipt": "ops/master-list-20261030/DEPLOYMENT.json",
   "validation": {
-    "receipt": "ops/linkedin-20261030/RELEASE-CHECK.json",
+    "receipt": "ops/master-list-20261030/RELEASE-CHECK.json",
     "status": "passed",
-    "hostedReadback": "ops/linkedin-20261030/HOSTED-READBACK.json",
-    "hostedFilesMatched": 15,
-    "independentlyReviewedPDFs": 8,
-    "browserJourneys": 4,
+    "hostedReadback": "ops/master-list-20261030/HOSTED-READBACK.json",
+    "hostedFilesMatched": 120,
+    "independentlyReviewedPDFs": 72,
+    "browserJourneys": 5,
     "runtimeSecurityTests": 26
   },
   "previousRelease": {
-    "publishedVersion": 65,
-    "receipt": "ops/discovery-20261029/COMPRESSED-RELEASE.json"
+    "publishedVersion": 66,
+    "receipt": "ops/linkedin-20261030/DEPLOYMENT.json"
   },
-  "candidateProfileVersion": "2026-10-19.1",
+  "candidateProfileVersion": "2026-10-30.1",
   "discoverySchedule": {
     "id": "Automation_21f832554dfc8191a412931743c61c50",
     "enabled": true,
     "time": "09:00",
     "timezone": "America/Toronto"
   },
-  "personalRecordMigration": "None. Existing document/status fields preserved; owner browser state not inspected. Direct owner sync read returned401; no sync writes made.",
-  "newTrackedRecords": 3,
-  "refreshedPairs": 1,
-  "applicationsSubmitted": 0
+  "personalRecordMigration": "No sync writes. All1076 prior source identities/status/document fields preserved; owner browser/server application records not inspected. Two new email Sent records are tracked separately from employer acknowledgement.",
+  "newTrackedRecords": 32,
+  "refreshedPairs": 4,
+  "applicationsSubmitted": 2,
+  "preparedPairs": 36,
+  "applicationEmailsSent": 2,
+  "portalSubmissions": 0,
+  "coverage": {
+    "originalEntries": 594,
+    "reviewUnits": 715,
+    "completeAdvertReads": 110,
+    "verifyFirst": 225
+  },
+  "emailEvidence": "authoring/search_october30/email-sent-ledger.json"
 }

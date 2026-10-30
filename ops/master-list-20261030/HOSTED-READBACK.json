@@ -1,0 +1,970 @@
+{
+  "checkedAt": "2026-10-30T03:16:23.296139+00:00",
+  "siteURL": "https://daniel-career-search-september-2026.ds69999.chatgpt.site",
+  "commit": "d37dabaa7b4ab26f67839f5e41dea150292c9b98",
+  "files": [
+    {
+      "path": "/index.html",
+      "status": 200,
+      "sha256": "93cbd6fc433b35a923a0765e155570418909fc7016244bf0288a8a7470cfc4b1",
+      "expectedSha256": "93cbd6fc433b35a923a0765e155570418909fc7016244bf0288a8a7470cfc4b1",
+      "matchesCommittedFile": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/master-list-october30.html",
+      "status": 200,
+      "sha256": "0fff1c253d6591c84996d14972f3432a0a887d1149473bb6dc0919fd16d06048",
+      "expectedSha256": "0fff1c253d6591c84996d14972f3432a0a887d1149473bb6dc0919fd16d06048",
+      "matchesCommittedFile": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/master-list-october30.css",
+      "status": 200,
+      "sha256": "31729502aca695e3a341eafb006f92df04edfd9df93101a736b11aecb5aeede7",
+      "expectedSha256": "31729502aca695e3a341eafb006f92df04edfd9df93101a736b11aecb5aeede7",
+      "matchesCommittedFile": true,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "path": "/master-list-october30.js",
+      "status": 200,
+      "sha256": "f487e4254f6dc0e0f891ae08875b0a6e300d67d3be669fa0b2cb5db0012590fa",
+      "expectedSha256": "f487e4254f6dc0e0f891ae08875b0a6e300d67d3be669fa0b2cb5db0012590fa",
+      "matchesCommittedFile": true,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/browse-index.js",
+      "status": 200,
+      "sha256": "84e95659d934568eabd7c4ce5f161ed24cf5966c6d11318cf5add8e906945826",
+      "expectedSha256": "84e95659d934568eabd7c4ce5f161ed24cf5966c6d11318cf5add8e906945826",
+      "matchesCommittedFile": true,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/application-settings-data.js",
+      "status": 200,
+      "sha256": "4ccbe0aa02989009097a384e7e3aa0649a2ef63069dce704db39789cbc40863c",
+      "expectedSha256": "4ccbe0aa02989009097a384e7e3aa0649a2ef63069dce704db39789cbc40863c",
+      "matchesCommittedFile": true,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/application-activity-data.js",
+      "status": 200,
+      "sha256": "cb783db56ed54c0dd304129542eb77a3c83d1938ffb845b8f2b7f32047021938",
+      "expectedSha256": "cb783db56ed54c0dd304129542eb77a3c83d1938ffb845b8f2b7f32047021938",
+      "matchesCommittedFile": true,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/linkedin-october30/index.html",
+      "status": 200,
+      "sha256": "49d700ab936645510ae5167a4d3a0b30333bfdff82d5fb0caa2771cc5c43f847",
+      "expectedSha256": "49d700ab936645510ae5167a4d3a0b30333bfdff82d5fb0caa2771cc5c43f847",
+      "matchesCommittedFile": true,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/search-october30/Improved_prompt_and_workflow.txt",
+      "status": 200,
+      "sha256": "fae25c2d33de77a899906da522818f2984117bf4667779fef73fce5c785e32ea",
+      "expectedSha256": "fae25c2d33de77a899906da522818f2984117bf4667779fef73fce5c785e32ea",
+      "matchesCommittedFile": true,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/search-october30/complete_review.json",
+      "status": 200,
+      "sha256": "1c055fe47c4e4df57b382183db3afc308e5dc0ff887e016eb6e331e7d669030d",
+      "expectedSha256": "1c055fe47c4e4df57b382183db3afc308e5dc0ff887e016eb6e331e7d669030d",
+      "matchesCommittedFile": true,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/search-october30/complete_review.csv",
+      "status": 200,
+      "sha256": "35899517f308ff689ae6d2acf2d566af6c918ff2afbf1ec7b4ce45e2906eb6d2",
+      "expectedSha256": "35899517f308ff689ae6d2acf2d566af6c918ff2afbf1ec7b4ce45e2906eb6d2",
+      "matchesCommittedFile": true,
+      "contentType": "text/csv; charset=utf-8"
+    },
+    {
+      "path": "/search-october30/Daniel_Spurr_30_October_application_packs.zip",
+      "status": 200,
+      "sha256": "1fa0a52396d184d8553827dc43a51bd3e4989fcd3497bc779ec2254f1dcabfb4",
+      "expectedSha256": "1fa0a52396d184d8553827dc43a51bd3e4989fcd3497bc779ec2254f1dcabfb4",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MOVABLE/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "127e03451510fe9934b6d9650dce781ffa36883418fc7b5a73e897f4b04b9c03",
+      "expectedSha256": "127e03451510fe9934b6d9650dce781ffa36883418fc7b5a73e897f4b04b9c03",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MOVABLE/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "489bb4512ecc8352a8f66a893b2db17720c99163ca4e66890e736c9e10e3fae9",
+      "expectedSha256": "489bb4512ecc8352a8f66a893b2db17720c99163ca4e66890e736c9e10e3fae9",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MOVABLE/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "9a0d2e5d58159e88ea4b617c4204d0873e9d1652b8abcc3b0b077b4ff26e4eac",
+      "expectedSha256": "9a0d2e5d58159e88ea4b617c4204d0873e9d1652b8abcc3b0b077b4ff26e4eac",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DANDURAND/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "7315a4a27529b3d38fc879da929e995cee5c9a7920bf9a1f144e803b032adfbf",
+      "expectedSha256": "7315a4a27529b3d38fc879da929e995cee5c9a7920bf9a1f144e803b032adfbf",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DANDURAND/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "04338113717bfd2cc66af409f8f36054233933c61d82cb922482b1d49ae5042b",
+      "expectedSha256": "04338113717bfd2cc66af409f8f36054233933c61d82cb922482b1d49ae5042b",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-DANDURAND/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "09f7357d9dd1e2e5ec868d5a4961ba71a09d4b00dec0038f7b0828025e1e8bb4",
+      "expectedSha256": "09f7357d9dd1e2e5ec868d5a4961ba71a09d4b00dec0038f7b0828025e1e8bb4",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MCASPHALT/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "7909d22c8c60a3fd66c9fe3ec35a4835e18df2fc94d4d289f22866abd503763c",
+      "expectedSha256": "7909d22c8c60a3fd66c9fe3ec35a4835e18df2fc94d4d289f22866abd503763c",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MCASPHALT/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "0b4ed87b9c5a096444a370dc1b4fbefeb6fc05a51098057b049d0a450d7c11ab",
+      "expectedSha256": "0b4ed87b9c5a096444a370dc1b4fbefeb6fc05a51098057b049d0a450d7c11ab",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MCASPHALT/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "e475fc79853449f6bc4a2616f8d6ca03c0a123efe3d22494237070faea11fff1",
+      "expectedSha256": "e475fc79853449f6bc4a2616f8d6ca03c0a123efe3d22494237070faea11fff1",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-BELL/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "d35592cc747689d9657c76fc9a0a528e16e148766a9d0db10b2e01e59d7aef8f",
+      "expectedSha256": "d35592cc747689d9657c76fc9a0a528e16e148766a9d0db10b2e01e59d7aef8f",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-BELL/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "6322e7c2f175c818183e94dea36891aef9996466a5ba3b00fad15b7a3d74cb67",
+      "expectedSha256": "6322e7c2f175c818183e94dea36891aef9996466a5ba3b00fad15b7a3d74cb67",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-BELL/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "63cf9733500e1b6feb6e96ab320c1b8a928eda1c308e635ee6ad22f1cee53237",
+      "expectedSha256": "63cf9733500e1b6feb6e96ab320c1b8a928eda1c308e635ee6ad22f1cee53237",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-QUINCE/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "6ca1bb66d7e9e4ffb36ac90fac634fb186cbf9b51ca871e6929a286184e82bf5",
+      "expectedSha256": "6ca1bb66d7e9e4ffb36ac90fac634fb186cbf9b51ca871e6929a286184e82bf5",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-QUINCE/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "b38e1ef106b46e7b65183f4d71ea360770b48e2870bdbcc9d28affadc98db045",
+      "expectedSha256": "b38e1ef106b46e7b65183f4d71ea360770b48e2870bdbcc9d28affadc98db045",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-QUINCE/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "ef81c9cc1636784d65788534d0dd6bf04b35edbd9e9ca9184cf9bb537a5ce7aa",
+      "expectedSha256": "ef81c9cc1636784d65788534d0dd6bf04b35edbd9e9ca9184cf9bb537a5ce7aa",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-IPSOS/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "9c21b24bbffafa39611132b563f6fd0f655d9741e1a40da4ee8045343447019d",
+      "expectedSha256": "9c21b24bbffafa39611132b563f6fd0f655d9741e1a40da4ee8045343447019d",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-IPSOS/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "ea46acc72374615a711acbd0434448c5b2790b27b55415c2e026b484bf57c69f",
+      "expectedSha256": "ea46acc72374615a711acbd0434448c5b2790b27b55415c2e026b484bf57c69f",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-IPSOS/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "7816322ff7509be8146bbb951ba1632ac6f7675ead1784d2bc9a0b7c482c14f0",
+      "expectedSha256": "7816322ff7509be8146bbb951ba1632ac6f7675ead1784d2bc9a0b7c482c14f0",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-KOHL/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "defe0385c845d49c56fc1f5b0d9a0244bcc696c65b0573a8e3df896c36c032e2",
+      "expectedSha256": "defe0385c845d49c56fc1f5b0d9a0244bcc696c65b0573a8e3df896c36c032e2",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-KOHL/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "b3ee92bab6536686a8234d2e72c048bb4a8255e032f068c9893791684eba533e",
+      "expectedSha256": "b3ee92bab6536686a8234d2e72c048bb4a8255e032f068c9893791684eba533e",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-KOHL/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "c6af371015fb26584c8d94f57e6c281c5920877af9ac1c9ace2afbc0e7f3ab88",
+      "expectedSha256": "c6af371015fb26584c8d94f57e6c281c5920877af9ac1c9ace2afbc0e7f3ab88",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-RATIONAL/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "3955295a17a7c33619447480dfdd1c46b1e1ae5b4c29ce25c0374bd2943d5139",
+      "expectedSha256": "3955295a17a7c33619447480dfdd1c46b1e1ae5b4c29ce25c0374bd2943d5139",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-RATIONAL/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "d6c8bd4e306b33c6fd4e801b88091f879854c8c1b904d909c195d61142578e11",
+      "expectedSha256": "d6c8bd4e306b33c6fd4e801b88091f879854c8c1b904d909c195d61142578e11",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-RATIONAL/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "1a1ab9375904a49d5ce405d6675f544ed4ae27b9a57d8c5edeb83299478f76ee",
+      "expectedSha256": "1a1ab9375904a49d5ce405d6675f544ed4ae27b9a57d8c5edeb83299478f76ee",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MGI/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "5c84fb86f9ebad9dcbbbc93a429d221ce452e40dc18f74745ccef923f0b13425",
+      "expectedSha256": "5c84fb86f9ebad9dcbbbc93a429d221ce452e40dc18f74745ccef923f0b13425",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MGI/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "7275e0fe731385748c03b17880faa9611a9d6c0864794a1c28b6f04622ddf4ef",
+      "expectedSha256": "7275e0fe731385748c03b17880faa9611a9d6c0864794a1c28b6f04622ddf4ef",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MGI/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "d1c95aace10109a7da5f9f5919a22d08427b187ec4eccf221c408222ced3c355",
+      "expectedSha256": "d1c95aace10109a7da5f9f5919a22d08427b187ec4eccf221c408222ced3c355",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CHEIL/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "3d993f5a274664a2582e12b26fd5b973921a5220b1c664f23f2f58a6b978140a",
+      "expectedSha256": "3d993f5a274664a2582e12b26fd5b973921a5220b1c664f23f2f58a6b978140a",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CHEIL/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "c8b24e4cc134294c17f9ed9c8acdf916064e2d5f2dc98e301cb1247b2185344a",
+      "expectedSha256": "c8b24e4cc134294c17f9ed9c8acdf916064e2d5f2dc98e301cb1247b2185344a",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-CHEIL/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "f044997c23e934a2f7db9d5c366fe5c9b84fa38220918c2e67c410cf12c54db6",
+      "expectedSha256": "f044997c23e934a2f7db9d5c366fe5c9b84fa38220918c2e67c410cf12c54db6",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DAC/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "25124308ed5dae792e6dd35c9c36db00cdba5ee1274289c7f3e995e0154aa5fa",
+      "expectedSha256": "25124308ed5dae792e6dd35c9c36db00cdba5ee1274289c7f3e995e0154aa5fa",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DAC/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "b4fb0884533263d131922a3a05a225f4d6e21b0020a56bb2c3afcaef35c5d0e5",
+      "expectedSha256": "b4fb0884533263d131922a3a05a225f4d6e21b0020a56bb2c3afcaef35c5d0e5",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-DAC/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "7ad94042316bf76f17a49bcf2016b5d1471af2a8bb728922a8543851f19daac1",
+      "expectedSha256": "7ad94042316bf76f17a49bcf2016b5d1471af2a8bb728922a8543851f19daac1",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-AMAZON/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "cd06df2480525d7dcef5fce2553386eed18ff9874909998af527286602f9be7d",
+      "expectedSha256": "cd06df2480525d7dcef5fce2553386eed18ff9874909998af527286602f9be7d",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-AMAZON/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "a41e8497c01187d6c1feef168a910b01c4c36898000de774fa3bfc6ab779a800",
+      "expectedSha256": "a41e8497c01187d6c1feef168a910b01c4c36898000de774fa3bfc6ab779a800",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-AMAZON/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "504d90e08a0ffe3c8b627bd58faf3677dcb631262b2185a7e71107a2fe3492bc",
+      "expectedSha256": "504d90e08a0ffe3c8b627bd58faf3677dcb631262b2185a7e71107a2fe3492bc",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MCCARTHY/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "c6fbf85e1dab4e2c4ccc378287f27b11c5c4671a2a1585ba191b0e88c14e47df",
+      "expectedSha256": "c6fbf85e1dab4e2c4ccc378287f27b11c5c4671a2a1585ba191b0e88c14e47df",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MCCARTHY/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "7e9aaace4a9b66bec17039cd45670b465070687562de0544a2f6b351ec044f1b",
+      "expectedSha256": "7e9aaace4a9b66bec17039cd45670b465070687562de0544a2f6b351ec044f1b",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MCCARTHY/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "17ee39c3b82effcc00c57bab280c8ee3b0c536bc5a3d8ccf457bba8e6044032e",
+      "expectedSha256": "17ee39c3b82effcc00c57bab280c8ee3b0c536bc5a3d8ccf457bba8e6044032e",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-INDIGO/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "c70c2d0964ad374c404e3b747c37b248d1f370bb3912e906769236e00a1e6feb",
+      "expectedSha256": "c70c2d0964ad374c404e3b747c37b248d1f370bb3912e906769236e00a1e6feb",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-INDIGO/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "243975fc91265895c18262c4fe378ec09bb3fe619dc96354f9da1d6fbdd3230b",
+      "expectedSha256": "243975fc91265895c18262c4fe378ec09bb3fe619dc96354f9da1d6fbdd3230b",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-INDIGO/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "6441591d05a49125cc3cc962ca4b085337cc49d20604b89e9a82a2dbecdabd20",
+      "expectedSha256": "6441591d05a49125cc3cc962ca4b085337cc49d20604b89e9a82a2dbecdabd20",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ARMSTRONG/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "4ac5cdf4c1e42faf9479ee8f65c8e054872bb59a6d698250d67c1a1d1c40f9df",
+      "expectedSha256": "4ac5cdf4c1e42faf9479ee8f65c8e054872bb59a6d698250d67c1a1d1c40f9df",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ARMSTRONG/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "eec06cb83fe757ea003254706fe4cf75634a573fb357f5fa4681cee06e75108e",
+      "expectedSha256": "eec06cb83fe757ea003254706fe4cf75634a573fb357f5fa4681cee06e75108e",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-ARMSTRONG/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "1454e4f3a06a808f0dd32485282091675afe5506fff686d3b01b2737d3b85178",
+      "expectedSha256": "1454e4f3a06a808f0dd32485282091675afe5506fff686d3b01b2737d3b85178",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-NORTHLAND/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "6c9e0a4962a11d7e1050ba14789689ef6f14b8233f2b02f121f691897e9efdef",
+      "expectedSha256": "6c9e0a4962a11d7e1050ba14789689ef6f14b8233f2b02f121f691897e9efdef",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-NORTHLAND/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "6c1ef3f187080ca43bf354e635adc079514eed0087f0534fdbcf41082eedecda",
+      "expectedSha256": "6c1ef3f187080ca43bf354e635adc079514eed0087f0534fdbcf41082eedecda",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-NORTHLAND/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "32f7430df2c9112f2fbffac2e151cd445ec3874d6b8e63ea67b0def991ddf9a4",
+      "expectedSha256": "32f7430df2c9112f2fbffac2e151cd445ec3874d6b8e63ea67b0def991ddf9a4",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ROGERS/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "3a62925800f25d62ac6d789ff4c7ef5fa01d97b576396a49fae30a2194db08e6",
+      "expectedSha256": "3a62925800f25d62ac6d789ff4c7ef5fa01d97b576396a49fae30a2194db08e6",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ROGERS/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "80aa67acd743f5c9f79149c68b9a2552d4eeb25bbab659b3e927ce79e902cccc",
+      "expectedSha256": "80aa67acd743f5c9f79149c68b9a2552d4eeb25bbab659b3e927ce79e902cccc",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-ROGERS/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "eb588d04f0e085fa1272361bb0f8f53f9e2578f65cd43732ea3859de4b7d2025",
+      "expectedSha256": "eb588d04f0e085fa1272361bb0f8f53f9e2578f65cd43732ea3859de4b7d2025",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FEATHERY/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "f8b891303092b813b1441a341092dfe0b9f6afb48b2887affa4ac4be4227c1d9",
+      "expectedSha256": "f8b891303092b813b1441a341092dfe0b9f6afb48b2887affa4ac4be4227c1d9",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FEATHERY/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "0d4711d00c40e5d616337a5ac4289dd55107dac50ec3e0a4e2c27cf11a4f2f5c",
+      "expectedSha256": "0d4711d00c40e5d616337a5ac4289dd55107dac50ec3e0a4e2c27cf11a4f2f5c",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-FEATHERY/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "733d39ff66f91791051f43ddf0824342037c9d7ad9f5e180236012a92a7c820d",
+      "expectedSha256": "733d39ff66f91791051f43ddf0824342037c9d7ad9f5e180236012a92a7c820d",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CANON/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "4889c72dc4ff31028bb99a60303b5c5ba4dea898eeae0af69dedf2107856d2ca",
+      "expectedSha256": "4889c72dc4ff31028bb99a60303b5c5ba4dea898eeae0af69dedf2107856d2ca",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CANON/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "ceb29449729e17010540fd4d81f8ad70e32b3f78d13153196922e06e3616bce5",
+      "expectedSha256": "ceb29449729e17010540fd4d81f8ad70e32b3f78d13153196922e06e3616bce5",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-CANON/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "6e883c1ba9ece473b7a6760aac8f50edebccae226a144bec53ba428d301c3d70",
+      "expectedSha256": "6e883c1ba9ece473b7a6760aac8f50edebccae226a144bec53ba428d301c3d70",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FITZROVIA/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "aacf937675c0846cb5facc28f37b110162c64cf2b4fa797908618118bfa44ec5",
+      "expectedSha256": "aacf937675c0846cb5facc28f37b110162c64cf2b4fa797908618118bfa44ec5",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FITZROVIA/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "97ec6f9f3151e23c163fcf52175a3d154893c3cdb87b3af231b38bec85827a7c",
+      "expectedSha256": "97ec6f9f3151e23c163fcf52175a3d154893c3cdb87b3af231b38bec85827a7c",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-FITZROVIA/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "de8646f99e791a15113239cadf17c03f4940aa343de3195d19eda68cd6e31916",
+      "expectedSha256": "de8646f99e791a15113239cadf17c03f4940aa343de3195d19eda68cd6e31916",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MOONSHOT/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "aa4d5231109a8ba2b8e0a04e4e75d4091d04c2e1bd30584cebf08519bf6394f2",
+      "expectedSha256": "aa4d5231109a8ba2b8e0a04e4e75d4091d04c2e1bd30584cebf08519bf6394f2",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-MOONSHOT/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "7b9724240fbca8e28975c785afac4241de91b05c0da0e83bb16060fac6cb3977",
+      "expectedSha256": "7b9724240fbca8e28975c785afac4241de91b05c0da0e83bb16060fac6cb3977",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-MOONSHOT/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "00453cd66cb69923d0c0ccb1e217f09b61123968ad8f9771b9dd60ccb328ebde",
+      "expectedSha256": "00453cd66cb69923d0c0ccb1e217f09b61123968ad8f9771b9dd60ccb328ebde",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-AURORA/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "71970b997fbe09412ac2e93e0d42c1e7f7265d88e621f38c8cd6701666fde713",
+      "expectedSha256": "71970b997fbe09412ac2e93e0d42c1e7f7265d88e621f38c8cd6701666fde713",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-AURORA/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "8732839923c2e8f82ea25d265bcedd6db7ef54c564a7d72775ea9b880b548de4",
+      "expectedSha256": "8732839923c2e8f82ea25d265bcedd6db7ef54c564a7d72775ea9b880b548de4",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-AURORA/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "4de5e493d3f754091c18c85d47a3d9fcdb608953c5bfb7e4691fd5e009557e03",
+      "expectedSha256": "4de5e493d3f754091c18c85d47a3d9fcdb608953c5bfb7e4691fd5e009557e03",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-COLLIERS/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "7c3a874bca483d5e9d9158bd740aacf21106ad7d87ef9f65e97cf06ddab8f183",
+      "expectedSha256": "7c3a874bca483d5e9d9158bd740aacf21106ad7d87ef9f65e97cf06ddab8f183",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-COLLIERS/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "e5d925398ea2bf2569b7ceea6d13561b40b1bc0b0e150407411da706824b8428",
+      "expectedSha256": "e5d925398ea2bf2569b7ceea6d13561b40b1bc0b0e150407411da706824b8428",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-COLLIERS/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "01188a422a74273c96706b5fe54623f30c6ff21f51f70545f8cf7dc51aedc1be",
+      "expectedSha256": "01188a422a74273c96706b5fe54623f30c6ff21f51f70545f8cf7dc51aedc1be",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-PAMA/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "4e862fb5904f860bddf9850a3dd9b39ce0337956418e799c4c428667ec9b01b7",
+      "expectedSha256": "4e862fb5904f860bddf9850a3dd9b39ce0337956418e799c4c428667ec9b01b7",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-PAMA/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "4bb5a04026bf22b0b7f4b039eb0eb459a2699b0f7a6b492ad4d6ae271a0b16b9",
+      "expectedSha256": "4bb5a04026bf22b0b7f4b039eb0eb459a2699b0f7a6b492ad4d6ae271a0b16b9",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-PAMA/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "7e94e9e8d5698a85d0c6898a024baaf51f9abf88afbe45c1f5c2897dec6fd40f",
+      "expectedSha256": "7e94e9e8d5698a85d0c6898a024baaf51f9abf88afbe45c1f5c2897dec6fd40f",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CDW/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "c247a5599d049c17438ce41903729324d27ad5a59b14101667c3e8f2ce0c6ad1",
+      "expectedSha256": "c247a5599d049c17438ce41903729324d27ad5a59b14101667c3e8f2ce0c6ad1",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CDW/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "8c4c6ce053839515a27fe3d034fa1144f98a2e0d71a3053ee041a72af05a28f8",
+      "expectedSha256": "8c4c6ce053839515a27fe3d034fa1144f98a2e0d71a3053ee041a72af05a28f8",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-CDW/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "5adab5898d81f08b593c70d0c609a7230789093bf26d13909106d03b71ff1780",
+      "expectedSha256": "5adab5898d81f08b593c70d0c609a7230789093bf26d13909106d03b71ff1780",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WWF/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "f7dcb12a1bac754c79d117d45d58b2f5f18233d3c5267cb4ab73292ec339050d",
+      "expectedSha256": "f7dcb12a1bac754c79d117d45d58b2f5f18233d3c5267cb4ab73292ec339050d",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WWF/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "206bc65cab3d6c1cf3454d738c8f8b3da9d692ce61c2afaaedee4a9d87c78c04",
+      "expectedSha256": "206bc65cab3d6c1cf3454d738c8f8b3da9d692ce61c2afaaedee4a9d87c78c04",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-WWF/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "0e27555b3ef995d3ee6e1478c7bea50b56d7cd7ac4b3cc1cab70d7b7ada4ecff",
+      "expectedSha256": "0e27555b3ef995d3ee6e1478c7bea50b56d7cd7ac4b3cc1cab70d7b7ada4ecff",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-PACIFIC/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "d4d72fb958ec3b3398e2d59ca4083ab4955569e655d9e22d69998062b021410a",
+      "expectedSha256": "d4d72fb958ec3b3398e2d59ca4083ab4955569e655d9e22d69998062b021410a",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-PACIFIC/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "e4eb62e2121fec250de3d3cf2ed9394a078ce0b758b2b5201a307613bffe13ad",
+      "expectedSha256": "e4eb62e2121fec250de3d3cf2ed9394a078ce0b758b2b5201a307613bffe13ad",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-PACIFIC/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "f9cfa7691559e597100fe03943550c88a332825a870b3716fcc845abdbb3c5ff",
+      "expectedSha256": "f9cfa7691559e597100fe03943550c88a332825a870b3716fcc845abdbb3c5ff",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WALMART/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "275ace727185102a8ce6915f8c81b30c7084782a55f3fbb083f1b0346ca4eb30",
+      "expectedSha256": "275ace727185102a8ce6915f8c81b30c7084782a55f3fbb083f1b0346ca4eb30",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WALMART/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "e2630dfd310512e4fda87bffe03b66fddadcb19df957571527c8b9de4520b79b",
+      "expectedSha256": "e2630dfd310512e4fda87bffe03b66fddadcb19df957571527c8b9de4520b79b",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-WALMART/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "c84ed24f3f3b34176a087858d2599487ea482211bb7f170a363c23eb53670520",
+      "expectedSha256": "c84ed24f3f3b34176a087858d2599487ea482211bb7f170a363c23eb53670520",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WELLNESS/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "cfe9dafae89de3f030448bd2800ba969f93acf66fabc71d58d80fb915824fd5b",
+      "expectedSha256": "cfe9dafae89de3f030448bd2800ba969f93acf66fabc71d58d80fb915824fd5b",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-WELLNESS/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "3314f8aaf6c8a1bd79268f1e5fecb6780119ac385b0938b17726868c690b4d68",
+      "expectedSha256": "3314f8aaf6c8a1bd79268f1e5fecb6780119ac385b0938b17726868c690b4d68",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-WELLNESS/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "a0f0c50b2dd616d087a0e227caefa948d97fc06525d28016f0f57dbdc6f908eb",
+      "expectedSha256": "a0f0c50b2dd616d087a0e227caefa948d97fc06525d28016f0f57dbdc6f908eb",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FANDUEL/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "f50258f1a3f3cf50afb92a748f4a6d3cf735f86faf9c7a48a3ba43351e7b6e38",
+      "expectedSha256": "f50258f1a3f3cf50afb92a748f4a6d3cf735f86faf9c7a48a3ba43351e7b6e38",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-FANDUEL/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "5e5c89bc2ccda00e0e2da4308f477bb918bf3aa473dae70e8f5332167059800e",
+      "expectedSha256": "5e5c89bc2ccda00e0e2da4308f477bb918bf3aa473dae70e8f5332167059800e",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-FANDUEL/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "b601ae34dd43d63075568f9b681fc2faf6988255073a540c853fe96869a4f299",
+      "expectedSha256": "b601ae34dd43d63075568f9b681fc2faf6988255073a540c853fe96869a4f299",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ALAYN/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "335ccd82e5ddcb004e99dcacbfb081db65816a9e0e663db54cc13cd9465fb94a",
+      "expectedSha256": "335ccd82e5ddcb004e99dcacbfb081db65816a9e0e663db54cc13cd9465fb94a",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-ALAYN/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "70630564cab9e587754cc1247bd033e48a441b89bc723ac078fa2110b0675336",
+      "expectedSha256": "70630564cab9e587754cc1247bd033e48a441b89bc723ac078fa2110b0675336",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-ALAYN/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "194573ed6480ca6545f845c758a765e485a6c0419593016f455a108cfe924c80",
+      "expectedSha256": "194573ed6480ca6545f845c758a765e485a6c0419593016f455a108cfe924c80",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-KLICK/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "d1ad6b46e36ec959257e6426893e96daed510eb467b4393d870df4277189012d",
+      "expectedSha256": "d1ad6b46e36ec959257e6426893e96daed510eb467b4393d870df4277189012d",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-KLICK/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "f6a3b2306f2fb6cbcf0ca6b984dff498513153797f78ee935aea9bc1d07608fc",
+      "expectedSha256": "f6a3b2306f2fb6cbcf0ca6b984dff498513153797f78ee935aea9bc1d07608fc",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-KLICK/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "88012effa357d245ec49338febd88430ec47d1760737128e1ff77820090652c1",
+      "expectedSha256": "88012effa357d245ec49338febd88430ec47d1760737128e1ff77820090652c1",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DENTSU/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "b478bd31f03fc2b0be7b2eeefefe21e5c180afe18e011d8ba207a44fac6602ae",
+      "expectedSha256": "b478bd31f03fc2b0be7b2eeefefe21e5c180afe18e011d8ba207a44fac6602ae",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-DENTSU/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "c0657a270dfcfafce57257be7afbbb54d8bd7ab84901e2727e5ddd25e4db38c8",
+      "expectedSha256": "c0657a270dfcfafce57257be7afbbb54d8bd7ab84901e2727e5ddd25e4db38c8",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-DENTSU/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "d91ad0769486120430737f7356721967ac362dddc341fb7ebe1c5397a5a5532b",
+      "expectedSha256": "d91ad0769486120430737f7356721967ac362dddc341fb7ebe1c5397a5a5532b",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-INGRAM/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "90390586a1b32006e80e41e56d155c8e7b6397ed7c50f85f4c862c4ccb29e068",
+      "expectedSha256": "90390586a1b32006e80e41e56d155c8e7b6397ed7c50f85f4c862c4ccb29e068",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-INGRAM/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "b347f5baaded997b46376229de95d4c710898c4b8d2908829532ecd32b347f65",
+      "expectedSha256": "b347f5baaded997b46376229de95d4c710898c4b8d2908829532ecd32b347f65",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-INGRAM/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "2638f6e7a02e98757166e97827e63c613015097acec2d63da7a2ab03e2cd9276",
+      "expectedSha256": "2638f6e7a02e98757166e97827e63c613015097acec2d63da7a2ab03e2cd9276",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CISION/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "a47b38e97e20397f740159bc8b2caebc6d70536eed1e0f362b1f8344ec5ac02b",
+      "expectedSha256": "a47b38e97e20397f740159bc8b2caebc6d70536eed1e0f362b1f8344ec5ac02b",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-CISION/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "aaefa311fc0cabed771230ff954e4ba6bb440dd86c29c1f78c277eaaca11ca1f",
+      "expectedSha256": "aaefa311fc0cabed771230ff954e4ba6bb440dd86c29c1f78c277eaaca11ca1f",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-CISION/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "896f738833c22c92ad2dd450fa37511d7fbc6f15070bac992d66434ca2f262cd",
+      "expectedSha256": "896f738833c22c92ad2dd450fa37511d7fbc6f15070bac992d66434ca2f262cd",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-LATER/Daniel_Spurr_resume.pdf",
+      "status": 200,
+      "sha256": "403465aa48b292f8f0888fff6ef5faf6fe59bdf5c00431817e896ff76ad3488f",
+      "expectedSha256": "403465aa48b292f8f0888fff6ef5faf6fe59bdf5c00431817e896ff76ad3488f",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    },
+    {
+      "path": "/search-october30/O30-LATER/Daniel_Spurr_application_pair.zip",
+      "status": 200,
+      "sha256": "af4c80cb4cd195f5084713a622bb2cd56fe607aaed897c284736970157e43319",
+      "expectedSha256": "af4c80cb4cd195f5084713a622bb2cd56fe607aaed897c284736970157e43319",
+      "matchesCommittedFile": true,
+      "contentType": "application/zip"
+    },
+    {
+      "path": "/search-october30/O30-LATER/Daniel_Spurr_cover_letter.pdf",
+      "status": 200,
+      "sha256": "3a0e3a2e0811bf48d760f53cb0823bd5855e9f2633c15cebbdf3038f62789692",
+      "expectedSha256": "3a0e3a2e0811bf48d760f53cb0823bd5855e9f2633c15cebbdf3038f62789692",
+      "matchesCommittedFile": true,
+      "contentType": "application/pdf"
+    }
+  ],
+  "matched": 120,
+  "total": 120,
+  "ownerApplicationRecords": "No sync writes. Owner records not inspected through this static-file readback."
+}
