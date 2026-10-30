@@ -5,11 +5,11 @@ function record(){const r=P.empty(job,stamp),source=D.sources.find(s=>s.id==='pr
 test('current profile validates original sources and rejects changed bytes, stale outputs and invented defaults',async()=>{
  const {loadProfile,writeProfile}=await import('./candidate-profile.mjs'),root=path.resolve(__dirname,'../..');assert.equal(loadProfile().version,D.version);assert.equal(writeProfile({check:true}).facts,D.facts.length);
  const temp=fs.mkdtempSync(path.join(os.tmpdir(),'career-profile-'));try{
-  const refs=['authoring/candidate-profile/index.json',...D.sources.map(s=>s.reference),D.reference];for(const ref of refs){fs.mkdirSync(path.dirname(path.join(temp,ref)),{recursive:true});fs.copyFileSync(path.join(root,ref),path.join(temp,ref));}
+  const profileIndex=JSON.parse(fs.readFileSync(path.join(root,'authoring/candidate-profile/index.json')));const refs=['authoring/candidate-profile/index.json',...D.sources.map(s=>s.reference),...profileIndex.versions.map(v=>v.reference)];for(const ref of refs){fs.mkdirSync(path.dirname(path.join(temp,ref)),{recursive:true});fs.copyFileSync(path.join(root,ref),path.join(temp,ref));}
   fs.appendFileSync(path.join(temp,D.sources[0].reference),' ');assert.throws(()=>loadProfile(temp),/Original profile source changed/);
   fs.copyFileSync(path.join(root,D.sources[0].reference),path.join(temp,D.sources[0].reference));
   const profile=JSON.parse(fs.readFileSync(path.join(temp,D.reference)));profile.defaults.profile.workPermitExpiryMonth='2030-02';fs.writeFileSync(path.join(temp,D.reference),JSON.stringify(profile));assert.throws(()=>loadProfile(temp),/Profile version changed/);
-  const index=JSON.parse(fs.readFileSync(path.join(temp,refs[0]))),{sha256}=await import('./candidate-profile.mjs');index.versions[0].sha256=sha256(fs.readFileSync(path.join(temp,D.reference)));fs.writeFileSync(path.join(temp,refs[0]),JSON.stringify(index));assert.throws(()=>loadProfile(temp),/default differs/);
+  const index=JSON.parse(fs.readFileSync(path.join(temp,refs[0]))),{sha256}=await import('./candidate-profile.mjs');index.versions.find(v=>v.id===index.current).sha256=sha256(fs.readFileSync(path.join(temp,D.reference)));fs.writeFileSync(path.join(temp,refs[0]),JSON.stringify(index));assert.throws(()=>loadProfile(temp),/default differs/);
  }finally{fs.rmSync(temp,{recursive:true,force:true});}
 });
 test('superseded facts hold every linked dependency without rewriting historical records',()=>{

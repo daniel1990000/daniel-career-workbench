@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "reviewId": "linkedin-oct30-eligibility-independent-20261030",
+  "reviewer": "independent-agent:/root/packet_review",
+  "author": "primary-agent:/root",
+  "reviewedAt": "2026-10-30T02:15:17.251487+00:00",
+  "scope": "Independent preliminary qualification recommendations for nine prior LinkedIn-shortlist roles. Parent retains final selection authority. This receipt does not certify PDFs or current application forms.",
+  "sources": [
+    {
+      "reference": "AGENTS.md",
+      "sha256": "192de68b88a97ec9ec3111c89a72dc69ce279917e2434991067b9f35c7a4aab6"
+    },
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "/workspace/scratch/linkedin-followup-20261030.json",
+      "sha256": "0e39d413d1a341e3171591fd8b05a912b37ed44b49378c45ba9e872d39a5ef67"
+    }
+  ],
+  "decisionRule": "Separate a credible suitable-to-apply judgment from undisclosed pay, final terms, form access and offer checks. Do not treat missing mandatory education, tenure or central technical competence as an ordinary offer check.",
+  "summary": {
+    "credibleApplicationTargets": 3,
+    "conditionalSupportRoleTarget": 1,
+    "mandatoryQualificationGapsOrEquivalencyHolds": 5,
+    "clearedFinalForms": 0,
+    "reviewedPDFs": 0
+  },
+  "roles": [
+    {
+      "key": "wwf-conservation-shipping",
+      "employer": "WWF-Canada",
+      "title": "Associate Specialist, Conservation & Shipping",
+      "uid": null,
+      "url": "https://wwf.ca/jobs/associate-specialist-conservation-shipping/",
+      "decision": "Suitable to apply",
+      "prepare": true,
+      "confidence": "Provisional pending exact employer advert capture",
+      "reason": "Daniel can use Blue Belt marine-governance research, stakeholder interviews and source-led environmental review for an early-career research/policy support role. The reported relevant-postsecondary and 1–3-year supporting-research criteria make this a credible target.",
+      "qualificationGaps": [],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Read the complete current employer advert and any required questions; verify how the employer defines supporting research/policy/conservation experience."
+      ],
+      "offerChecks": [
+        "CAD 55,000–59,000 meets the confirmed salary floor and preferred lower band.",
+        "Verify employee terms, work location and schedule."
+      ],
+      "evidenceScope": "The parent supplied a role summary and direct URL; this reviewer has not independently captured the original advert.",
+      "deadline": "2026-11-10"
+    },
+    {
+      "key": "iss-canadian-research-analyst",
+      "employer": "ISS",
+      "title": "Canadian Research Analyst, Temporary",
+      "uid": null,
+      "requisition": "JR_10549",
+      "url": null,
+      "decision": "Suitable to apply with pay-hours and fixed-term checks",
+      "prepare": true,
+      "confidence": "Provisional pending exact employer advert capture",
+      "reason": "The reported business-degree route accepts Daniel’s BA. Prior governance/finance experience is an asset. His evidence review, research methods and writing give him relevant examples for analyst support without claiming finance employment.",
+      "qualificationGaps": [],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Recover the exact JR_10549 Workday advert and verify the Toronto location and research duties."
+      ],
+      "offerChecks": [
+        "Confirm weekly paid hours. At CAD26/hour, 37.5 hours/week annualizes to CAD50,700; 35 hours/week annualizes to CAD47,320. At CAD27/hour, 35 hours/week annualizes to CAD49,140. The advertised hourly band alone does not confirm a base above CAD50,000.",
+        "The reported February–June2027 term is short. Confirm employee status and Daniel’s willingness to accept the fixed term."
+      ],
+      "evidenceScope": "The parent supplied a role summary; exact Workday URL and original advert remain pending."
+    },
+    {
+      "key": "treowgroup-environmental-coordinator",
+      "employer": "TreowGroup",
+      "title": "Environmental Coordinator",
+      "uid": "f41ccc0d6640a4ddae0c",
+      "requisition": "16710186",
+      "url": null,
+      "decision": "Suitable to apply with terms checks",
+      "prepare": true,
+      "confidence": "Provisional pending exact employer advert capture",
+      "reason": "The reported 0–2-year route and business/environment/public-policy education match Daniel’s BA/MSc. Academic environmental research, paid source review and client brief-to-launch work support junior coordination duties.",
+      "qualificationGaps": [],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Read the exact current advert and check for fieldwork, licence, professional compliance or other central gates beyond the supplied summary."
+      ],
+      "offerChecks": [
+        "Verify salary against the above-CAD50,000 annual base preference. Unknown salary alone does not establish a qualification failure.",
+        "Confirm on-site Etobicoke commute and employee terms."
+      ],
+      "evidenceScope": "The parent supplied a role summary and existing UID; exact original advert and URL remain pending."
+    },
+    {
+      "key": "samuel-ehs-programs-coordinator",
+      "employer": "Samuel, Son & Co.",
+      "title": "EHS Programs Coordinator",
+      "uid": null,
+      "requisition": "Indeed 00d9f630183a3402",
+      "decision": "Plausible support-role application, conditional on full-source check",
+      "prepare": "conditional",
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "Daniel can evidence documentation review, writing and client-project coordination. The reported documentation/training-resource/reporting remit warrants a closer application review. The inspected public advert reportedly states no mandatory degree, years or driving licence.",
+      "qualificationGaps": [
+        "Daniel has no established industrial EHS practice, incident-investigation, statutory-compliance or ISO-audit experience. If the full source/form requires these as entry qualifications, hold the application."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Recover exact employer requisition and complete current advert/form. Distinguish operational EHS responsibility from documentation/program support."
+      ],
+      "offerChecks": [
+        "CAD56,640–77,800 annual base meets the salary floor.",
+        "Confirm Oakville commute and full-time employee terms."
+      ],
+      "url": "https://ca.indeed.com/viewjob?jk=00d9f630183a3402",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    },
+    {
+      "key": "aviso-responsible-investment",
+      "employer": "Aviso Wealth / NEI Investments",
+      "title": "Responsible Investment Analyst, Temporary",
+      "uid": "b1e1ad53eb667d06f198",
+      "requisition": "AM-26-870 / AE8F84069E",
+      "decision": "Substantive mandatory experience gap; hold as selective stretch",
+      "prepare": false,
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "The employer reportedly requires at least three years in a research function, including academic research. Daniel has relevant academic and paid review examples, but the retained evidence does not establish three qualifying years. Overlapping freelance periods cannot supply additive tenure.",
+      "qualificationGaps": [
+        "Minimum three years of qualifying research tenure is unestablished.",
+        "Deep company ESG-risk analysis and responsible-investment/proxy understanding are not established at the required level."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Only reconsider the suitable queue if retained dated work evidence establishes the minimum or the employer accepts an alternative."
+      ],
+      "offerChecks": [
+        "CAD65,000–75,000 annualized meets the floor. Confirm six-month full-time employee terms."
+      ],
+      "url": "https://apply.workable.com/aviso/j/AE8F84069E/",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    },
+    {
+      "key": "fitch-sustainability-analyst",
+      "employer": "Fitch Group",
+      "title": "Sustainability Analyst (TOR)",
+      "uid": "4af0470ede095ec23971",
+      "requisition": "50741 / posting 1442478833",
+      "decision": "Substantive qualification gaps; hold as selective stretch",
+      "prepare": false,
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "Daniel’s degree subjects and research methods are relevant. He has no established 1–3-year sustainability-practice tenure or current taxonomy/regulation competency at the level required for company/debt assessments. Financial-industry experience is an asset and should not become an invented gate.",
+      "qualificationGaps": [
+        "Required sustainability experience is unestablished; academic climate study and scientific AI review do not establish sustainability assessment practice.",
+        "Current sustainability-regulation/taxonomy knowledge and basic financial literacy for the central company/debt work need evidence."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Confirm exact experience wording and any employer equivalency; do not certify this as a cleared application from education alone."
+      ],
+      "offerChecks": [
+        "Verify salary; undisclosed salary alone does not disqualify the candidate.",
+        "Toronto hybrid three office days is reported; confirm employee terms."
+      ],
+      "url": "https://careers.fitch.group/job/Toronto-Sustainability-Analyst-%28TOR%29/1442478833/",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    },
+    {
+      "key": "canon-environmental-affairs",
+      "employer": "Canon Canada",
+      "title": "Environmental Affairs Associate Specialist - Hybrid",
+      "uid": "7fd9ff19f98af1550963",
+      "requisition": "34704",
+      "decision": "Mandatory degree-field and related-work gates unresolved; verify before suitable queue",
+      "prepare": false,
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "Daniel holds a Marketing BA and climate/environment-policy MSc. The employer reportedly asks for a bachelor’s in environmental sustainability or CSR and at least one year of related work. A higher degree does not grant an automatic field-equivalency waiver. Paid AI science review does not establish corporate ISO/EPR delivery.",
+      "qualificationGaps": [
+        "Acceptance of the actual BA/MSc combination against the specified bachelor’s field is unknown.",
+        "At least one year of qualifying environmental/CSR work is unestablished."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Check exact employer equivalency and related-work wording. Preserve the existing Canon done/application marker."
+      ],
+      "offerChecks": [
+        "CAD58,700–62,000 meets the floor.",
+        "Confirm Brampton office commute for Mon/Wed/Thu and employee terms."
+      ],
+      "url": "https://canada-canoncareers.icims.com/jobs/34704/environmental-affairs-associate-specialist---hybrid/job",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    },
+    {
+      "key": "glass-lewis-rfp-writer",
+      "employer": "Glass Lewis",
+      "title": "RFP Writer",
+      "uid": null,
+      "requisition": "Indeed c196a3a9d6a4e972",
+      "decision": "Mandatory writing-tenure threshold unestablished; hold as selective stretch",
+      "prepare": false,
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "Daniel has a relevant business degree and paid evaluation/revision evidence. As of October30, November2024–September2026 Outlier plus overlapping March2026–present DataAnnotation does not by itself establish two years of qualifying professional writing. Proposal focus is reportedly preferred, so lack of proposal ownership alone is not the deciding gate.",
+      "qualificationGaps": [
+        "Required 2–5 years of professional writing is unestablished by the dated retained evidence.",
+        "Salesforce/proposal-tool proficiency is unestablished; verify which tools the employer requires on entry."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Read the complete writing/software criteria and final employer route. Consider only if dated evidence meets the minimum or the employer accepts a different background."
+      ],
+      "offerChecks": [
+        "Reported permanent full-time CAD65,000–75,000 meets the pay preference.",
+        "Confirm Toronto hybrid three-day commute."
+      ],
+      "url": "https://ca.indeed.com/viewjob?jk=c196a3a9d6a4e972",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    },
+    {
+      "key": "potentia-business-management",
+      "employer": "Potentia Renewables Inc.",
+      "title": "Coordinator, Business Management",
+      "uid": null,
+      "requisition": null,
+      "decision": "Substantive mandatory technical-degree and skill gaps; hold",
+      "prepare": false,
+      "confidence": "Qualification recommendation based on retained follow-up notes",
+      "reason": "The 0–2-year experience range and AI/coordination tasks are relevant. The employer reportedly requires an engineering or similar technical bachelor’s plus comfort with drawings/specifications. Daniel’s Marketing BA, climate-policy MSc and AI-assisted web work do not establish that technical entry route.",
+      "qualificationGaps": [
+        "Engineering or similar technical bachelor’s equivalency is unestablished.",
+        "Engineering drawings/specifications competence is unestablished.",
+        "Check strong Office/Excel expectations against confirmed PivotTables/VLOOKUP, PowerPoint and basic Outlook."
+      ],
+      "checksBeforeApplication": [
+        "Check the current final application form and answer screening questions from supported facts.",
+        "Preserve prior application/done markers; preparation does not authorize a repeat application.",
+        "Recover the exact employer requisition and seek evidence of an accepted alternative before treating this as suitable. NERC training is provided, so prior NERC experience must not become an extra mandatory gate."
+      ],
+      "offerChecks": [
+        "Reported CAD65,000–75,000 base meets the preference.",
+        "Confirm Toronto hybrid, minimal travel and employee terms."
+      ],
+      "url": "https://www.simplyhired.ca/job/FEU-vF5jeYazU-C6IkZl9hQK6As30m3Say2shsmCtubBzx6A6kbZXA",
+      "evidenceScope": "Retained follow-up notes describe a full-advert check; this independent judgment has not yet compared the exact original advert bytes.",
+      "sourceNoteReference": "/workspace/scratch/linkedin-followup-20261030.json"
+    }
+  ],
+  "additionalChecks": {
+    "count": 25,
+    "disposition": "Retain the 25 prior exclusions/deprioritizations. None of the recorded reasons makes an additional role a clear suitable target on current evidence. Accenture remains source-unresolved; BMO remains live but technically unsuitable on documented evidence. No new application-state changes authorized by this review.",
+    "source": {
+      "reference": "/workspace/scratch/linkedin-followup-20261030.json",
+      "sha256": "0e39d413d1a341e3171591fd8b05a912b37ed44b49378c45ba9e872d39a5ef67"
+    }
+  },
+  "limits": [
+    "No exact original advert captures have yet been supplied to this reviewer. Parent-supplied role summaries and retained follow-up notes support provisional recommendations only.",
+    "A missing final-form check does not imply failure; any explicit mandatory gate still requires truthful evidence.",
+    "No application records, datasets, source code or publication were changed."
+  ]
+}

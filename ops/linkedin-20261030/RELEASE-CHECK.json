@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "startedAt": "2026-10-30T02:29:45.032Z",
+  "source": {
+    "commit": "121fbcc875e7815197a76dcdc9178b1a710429e3",
+    "tree": "2d4a557c4a35d486d6f7374f7337572d07e61607",
+    "fingerprint": "f45ab9551d1e00583af954f1b2246504d1862301f674272da28a070f598d4fb2",
+    "trackedFiles": 18204
+  },
+  "checks": [
+    {
+      "name": "startup",
+      "command": [
+        "npm",
+        "run",
+        "startup"
+      ],
+      "startedAt": "2026-10-30T02:29:46.514Z",
+      "finishedAt": "2026-10-30T02:29:46.606Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/startup.log",
+      "logSHA256": "b830708ca0d130b8b42ccbc54fd2e7fc6421aa6f71e02970fbdc1165813ab3b8"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "startedAt": "2026-10-30T02:29:46.607Z",
+      "finishedAt": "2026-10-30T02:30:08.397Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/tests.log",
+      "logSHA256": "3f0f6b7c55ffb3cd3cc2e3f31b0b6f2718082400e406b022a52eee94e29d9a53"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "npm",
+        "run",
+        "test:browser"
+      ],
+      "startedAt": "2026-10-30T02:30:08.398Z",
+      "finishedAt": "2026-10-30T02:30:23.747Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/browser.log",
+      "logSHA256": "ed9dd5ff4081daa550a8eab573ecc9da381baa5c328a7e407e226d06b8ffb091"
+    },
+    {
+      "name": "hosting-build",
+      "command": [
+        "npm",
+        "run",
+        "hosting:build"
+      ],
+      "startedAt": "2026-10-30T02:30:23.747Z",
+      "finishedAt": "2026-10-30T02:30:27.725Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/hosting-build.log",
+      "logSHA256": "11f5d5dc6f0d180da6c36cbada621b401dbb2a7209b5b8b9f5c2e642cb6db4b1"
+    },
+    {
+      "name": "storage",
+      "command": [
+        "npm",
+        "run",
+        "test:storage"
+      ],
+      "startedAt": "2026-10-30T02:30:27.725Z",
+      "finishedAt": "2026-10-30T02:31:06.426Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/storage.log",
+      "logSHA256": "9d914f63d138dd5d0cac9a93e46bcfda84c366234be4a55f487dcda34be5eeb1"
+    },
+    {
+      "name": "runtime-security",
+      "command": [
+        "npm",
+        "--prefix",
+        "runtime",
+        "test"
+      ],
+      "startedAt": "2026-10-30T02:31:06.427Z",
+      "finishedAt": "2026-10-30T02:31:06.656Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/runtime-security.log",
+      "logSHA256": "83cddfb3c2f032656a5ddd245eedeaf04e7338f88e61416c1a253579b827af2e"
+    },
+    {
+      "name": "runtime-dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--prefix",
+        "runtime",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-30T02:31:06.656Z",
+      "finishedAt": "2026-10-30T02:31:07.188Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/runtime-dependencies.log",
+      "logSHA256": "49585e24545ee5fa2af99d5cc5b94d5f7f97f4347cc94eb18706f4f7dfa8c98d"
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "npm",
+        "audit",
+        "--audit-level=high",
+        "--json"
+      ],
+      "startedAt": "2026-10-30T02:31:07.189Z",
+      "finishedAt": "2026-10-30T02:31:07.575Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/dependencies.log",
+      "logSHA256": "189540b44d6e219ebb724799f07f40aa7039cfcc87e975e891b81f93724b23f9"
+    },
+    {
+      "name": "links",
+      "command": [
+        "node",
+        "authoring/workbench/site-links.mjs"
+      ],
+      "startedAt": "2026-10-30T02:31:07.575Z",
+      "finishedAt": "2026-10-30T02:31:07.603Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/links.log",
+      "logSHA256": "5fdd555434b3deaf9ae96d2418734cf9b1264c435a6d13d1a37823a3427b1508"
+    },
+    {
+      "name": "package",
+      "command": [
+        "python",
+        "authoring/workbench/package-runtime.py",
+        "--out",
+        "/tmp/career-121fbcc875e7815197a76dcdc9178b1a710429e3.tar.gz"
+      ],
+      "startedAt": "2026-10-30T02:31:07.604Z",
+      "finishedAt": "2026-10-30T02:31:09.008Z",
+      "exitCode": 0,
+      "log": "/workspace/career-review/work/release-check/logs/package.log",
+      "logSHA256": "5f3d391f66b0ef0bfb8af68f18e343ba79bffc074badace09bc6cd5f1c644b46"
+    }
+  ],
+  "package": {
+    "commit": "121fbcc875e7815197a76dcdc9178b1a710429e3",
+    "archive": "/tmp/career-121fbcc875e7815197a76dcdc9178b1a710429e3.tar.gz",
+    "sha256": "8238acf1100952078778a6dff25d4181762cc0d46f0e3715fdc720b82c15649a",
+    "files": 4093,
+    "expandedTarBytes": 21596160,
+    "compressedBytes": 14685426,
+    "limitBytes": 268435456,
+    "expandedHeadroomBytes": 246839296,
+    "allGitBlobsVerified": true,
+    "staticSourceFilesVerified": 6352,
+    "mode": "thin",
+    "objects": 2332
+  },
+  "finishedAt": "2026-10-30T02:31:09.842Z"
+}

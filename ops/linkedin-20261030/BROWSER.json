@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "passed": true,
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "journeys": [
+    {
+      "test": "__main__.Journeys.test_application_tracking_backup_restore_and_download",
+      "scriptErrors": []
+    },
+    {
+      "test": "__main__.Journeys.test_october30_documents_and_preserved_treow_history",
+      "scriptErrors": []
+    },
+    {
+      "test": "__main__.Journeys.test_preparation_request_result_stale_replay_and_backup",
+      "scriptErrors": []
+    },
+    {
+      "test": "__main__.Journeys.test_profile_conflicts_mobile_and_current_guidance",
+      "scriptErrors": []
+    }
+  ],
+  "scope": "Fresh isolated browser contexts against local committed assets. Actual owner records, real SSO, PDF factual review and employer actions are not exercised."
+}

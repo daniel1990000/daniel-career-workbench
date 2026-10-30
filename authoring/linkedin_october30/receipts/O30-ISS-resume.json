@@ -1,0 +1,55 @@
+{
+  "uid": "e5049b928f2a37f2860a",
+  "author": "/root",
+  "reviewer": "/root/packet_review",
+  "independent": true,
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "sha256": "54be04cc2ac0947bf338379581f24b6e6fbf308c4e475cb2ab7c6e07be70f77f",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "receiptId": "linkedin-oct30-O30-ISS-resume",
+  "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md; authoring/candidate-profile/versions/2026-10-19.1.json; authoring/audit-fixes-20261025/authoring-addendum.md; authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/linkedin_october30/sources/iss.json",
+  "independentReviewRef": "authoring/linkedin_october30/independent-review.json",
+  "candidateEvidenceBindings": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    }
+  ],
+  "vacancyEvidenceBindings": [
+    {
+      "reference": "authoring/linkedin_october30/sources/iss.json",
+      "sha256": "77f11858ba1c1f92629110275d096af66f1c774c5d961dcba02e48b1b1790949"
+    }
+  ],
+  "inspectedPageImages": [
+    {
+      "path": "work/linkedin-october30/pdf-pages/O30-ISS-resume-page-1.png",
+      "sha256": "f8795f4416c80ca27475ee72c0401466da24155b6df0189e6bf8941ec2a6fc25",
+      "pdfPage": 1,
+      "pixelMatchesExactPdf": true
+    }
+  ],
+  "reviewedAt": "2026-10-30T02:23:49.776291+00:00",
+  "qualificationAndTermsHold": "Suitable application target with practical checks. Confirm paid weekly hours and an annualized base aboveCAD50,000, third-party payroll employee terms, five-day office commute, peak-season overtime and acceptance of the February–June2027 fixed term. Actual short-term earnings are lower than annualized salary. Final form remains unverified."
+}

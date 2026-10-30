@@ -1,0 +1,59 @@
+{
+  "uid": "b40903e2774c4d4b5aff",
+  "author": "/root",
+  "reviewer": "/root/packet_review",
+  "independent": true,
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "sha256": "71b7d6bfdbdb97282d212fe88cd4521b3d00dac8e94c876db15590d38da97af9",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "receiptId": "linkedin-oct30-O30-WWF-cover_letter",
+  "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md; authoring/candidate-profile/versions/2026-10-19.1.json; authoring/audit-fixes-20261025/authoring-addendum.md; authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/linkedin_october30/sources/wwf.html; authoring/linkedin_october30/sources/wwf.txt",
+  "independentReviewRef": "authoring/linkedin_october30/independent-review.json",
+  "candidateEvidenceBindings": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    }
+  ],
+  "vacancyEvidenceBindings": [
+    {
+      "reference": "authoring/linkedin_october30/sources/wwf.html",
+      "sha256": "7556ba9214b9cfe50fa41209f1dcec93713498f6981457e1340b10e8683433be"
+    },
+    {
+      "reference": "authoring/linkedin_october30/sources/wwf.txt",
+      "sha256": "a9d385f69f37cc8760a7142e49685af81cec03feada79f52e35b76cef4ab918c"
+    }
+  ],
+  "inspectedPageImages": [
+    {
+      "path": "work/linkedin-october30/pdf-pages/O30-WWF-cover_letter-page-1.png",
+      "sha256": "ea05e285a0506635227f42eadb687b396277a7712e050af305a6ade4895fa8d2",
+      "pdfPage": 1,
+      "pixelMatchesExactPdf": true
+    }
+  ],
+  "reviewedAt": "2026-10-30T02:23:49.776291+00:00",
+  "qualificationAndTermsHold": "Suitable application target; verify final ADP form, Toronto hybrid arrangement, employee terms and occasional travel. CAD55,000–59,000 and10November2026 deadline match the original. Employer interpretation of related-support experience remains unverified. No submission follows from review."
+}

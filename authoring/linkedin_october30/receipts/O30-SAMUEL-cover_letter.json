@@ -1,0 +1,63 @@
+{
+  "uid": "f0aa018af7f962a5e5d9",
+  "author": "/root",
+  "reviewer": "/root/packet_review",
+  "independent": true,
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "sha256": "7ce5203b67b281f871cd681f8f19dcb729b5c0fa608030a047fac415030925c2",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "receiptId": "linkedin-oct30-O30-SAMUEL-cover_letter",
+  "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md; authoring/candidate-profile/versions/2026-10-19.1.json; authoring/audit-fixes-20261025/authoring-addendum.md; authoring/Daniel_Spurr_Project_Instructions_v15.md; authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+  "vacancyEvidenceRef": "authoring/linkedin_october30/sources/samuel.html; authoring/linkedin_october30/sources/samuel-jobposting.json; authoring/linkedin_october30/sources/samuel.txt",
+  "independentReviewRef": "authoring/linkedin_october30/independent-review.json",
+  "candidateEvidenceBindings": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "ba79ce0d077a0aa4d67f693c71de731340a0fb9bbf98516a7f30528e62ea43c0"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-10-19.1.json",
+      "sha256": "92222f057a65ced906f2a25db4e90cd218e9fa8771aaf3842b4ae9f3f202c727"
+    },
+    {
+      "reference": "authoring/audit-fixes-20261025/authoring-addendum.md",
+      "sha256": "a82d7d6ce2248ebeccaf9644f8fa7b9ab7d33fbbfa289af61f475d3176e42519"
+    },
+    {
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8"
+    }
+  ],
+  "vacancyEvidenceBindings": [
+    {
+      "reference": "authoring/linkedin_october30/sources/samuel.html",
+      "sha256": "410e2740057258dd64da354a0e7991e1c92ce59e3c4b100489b564afdd9aa126"
+    },
+    {
+      "reference": "authoring/linkedin_october30/sources/samuel-jobposting.json",
+      "sha256": "51a8afce44de99439582293b417da369f0d17b6e6b1c1a7c8862955fe4d2f300"
+    },
+    {
+      "reference": "authoring/linkedin_october30/sources/samuel.txt",
+      "sha256": "63df48d96a68d7e25b00abb9f6ea3b81f18646828aa7ef3ebf8ce99c02db853e"
+    }
+  ],
+  "inspectedPageImages": [
+    {
+      "path": "work/linkedin-october30/pdf-pages/O30-SAMUEL-cover_letter-page-1.png",
+      "sha256": "3015bd37e3da83a3d113668fd50e3863f15de258f151a19a3167850a57815f2a",
+      "pdfPage": 1,
+      "pixelMatchesExactPdf": true
+    }
+  ],
+  "reviewedAt": "2026-10-30T02:23:49.776291+00:00",
+  "qualificationAndTermsHold": "Conditional documentation/program-support target. Full board advert is retained, but exact employer requisition, complete employer detail/form and any essential practical EHS experience remain unverified. Confirm Oakville commute and employee terms. The public text’s lack of minimum years/degree does not waive an unknown employer gate."
+}
