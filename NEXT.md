@@ -1,3 +1,5 @@
+Current next-chat handover: [30 October job applications](ops/handover/JOB-APPLICATIONS-20261030.txt). Read it before the historical instructions below. The readable status list and167-row CSV are in ops/handover/job-applications-20261030/.
+
 # Continue from CURRENT.md
 
 The active handover is [CURRENT.md](CURRENT.md). It selects the current candidate
