@@ -12,8 +12,17 @@ else{
  const output=path.resolve(value('--out')||'work/release-check/report.json'),logs=path.join(path.dirname(output),'logs');fs.mkdirSync(logs,{recursive:true});
  const report={schema:1,status:'running',startedAt:new Date().toISOString(),source:null,checks:[]};
  const run=(name,command)=>{
-  console.log('Checking '+name+'…');const startedAt=new Date().toISOString(),result=spawnSync(command[0],command.slice(1),{cwd:root,encoding:'utf8',maxBuffer:20*1024*1024}),content=(result.stdout||'')+(result.stderr||'')+(result.error?String(result.error):''),log=path.join(logs,name+'.log');fs.writeFileSync(log,content);
-  report.checks.push({name,command,startedAt,finishedAt:new Date().toISOString(),exitCode:result.status??1,log,logSHA256:hash(content)});
+  console.log('Checking '+name+'…');const startedAt=new Date().toISOString(),attempts=[];let result,content;
+  for(let attempt=1;attempt<=3;attempt++){
+   result=spawnSync(command[0],command.slice(1),{cwd:root,encoding:'utf8',maxBuffer:20*1024*1024});content=(result.stdout||'')+(result.stderr||'')+(result.error?String(result.error):'');
+   const log=path.join(logs,name+'-attempt-'+attempt+'.log');fs.writeFileSync(log,content);attempts.push({attempt,exitCode:result.status??1,log,logSHA256:hash(content)});
+   const transientAudit=['runtime-dependencies','dependencies'].includes(name)&&result.status!==0&&/npm warn audit (429|502|503|504)|\b(EAI_AGAIN|ECONNRESET|ETIMEDOUT)\b/.test(result.stderr||'');
+   if(!transientAudit||attempt===3)break;
+   console.log('Retrying '+name+' after transient audit connection failure (attempt '+attempt+').');
+   Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,attempt*2000);
+  }
+  const log=path.join(logs,name+'.log');fs.writeFileSync(log,content);
+  report.checks.push({name,command,startedAt,finishedAt:new Date().toISOString(),exitCode:result.status??1,log,logSHA256:hash(content),attempts});
   if(result.status!==0)throw Error(name+' failed; see '+log);
   return result.stdout;
  };
