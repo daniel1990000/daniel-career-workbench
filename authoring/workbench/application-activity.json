@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-10-30T08:13:31.230430+00:00",
+  "checkedAt": "2026-10-30T08:19:55.009130+00:00",
   "records": [
     {
       "uid": "7ccc437b8e5c291eab50",
@@ -662,6 +662,32 @@
       "source": "authoring/search_october30/completion/DENTSU-confirmation-receipt.json",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL/job/Toronto/Coordinator--Client-Operations_R1132113",
       "sentAt": "2026-10-30T08:13:31.230430+00:00"
+    },
+    {
+      "uid": "b21411ad0bbfb23681c7",
+      "employer": "BDO Canada",
+      "title": "Funding Analyst (BDO GrantMatch)",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/BDO-confirmation-receipt.json",
+      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Funding-Analyst--BDO-GrantMatch-_JR7208",
+      "sentAt": "2026-10-30T08:19:15.721826+00:00"
+    },
+    {
+      "uid": "5fc073343f1736feff39",
+      "employer": "dentsu",
+      "title": "Buyer, Digital",
+      "state": "portal_submitted_receipt_confirmed",
+      "label": "Submitted; employer receipt confirmed",
+      "detail": "Employer portal confirms the application was received. Reviewed materials supplied: resume, cover_letter. Do not repeat.",
+      "confirmedSubmitted": true,
+      "doNotRepeat": true,
+      "source": "authoring/search_october30/completion/DENTSU-BUYER-confirmation-receipt.json",
+      "url": "https://dentsuaegis.wd3.myworkdayjobs.com/fr-FR/DAN_GLOBAL/job/Buyer--Digital_R1124577",
+      "sentAt": "2026-10-30T08:19:55.009130+00:00"
     }
   ]
 }
