@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M312-1",
+    "employer": "PHD",
+    "actualEmployer": "PHD",
+    "title": "Search Assistant",
+    "sourcePath": "completion/targeted-second-pass.json",
+    "sourceURL": "https://joboffer.com/jobs/Search-Assistant-0e742972378d2743",
+    "sourceDepth": "targeted second search; exact full advert unresolved",
+    "sourceStatus": "web search/open checked 2026-10-30",
+    "decision": "Source unavailable",
+    "reason": "Omnicom/PHD Search Assistant repost has a generic performance-media taxonomy paragraph, without requisition-specific qualifications or pay; PHD employer binding and full criteria remain unconfirmed.",
+    "essentialCriteria": [],
+    "assets": [],
+    "gaps": [
+      "Omnicom/PHD Search Assistant repost has a generic performance-media taxonomy paragraph, without requisition-specific qualifications or pay; PHD employer binding and full criteria remain unconfirmed."
+    ],
+    "location": "unconfirmed",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "marketing/operations",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [
+      "https://ca.indeed.com/q-phd-linguistics-jobs.html?q=phd+linguistics",
+      "https://ca.indeed.com/q-phd-applied-linguistics-jobs.html",
+      "https://ca.indeed.com/q-phd-applied-linguistics-l-canada-jobs.html",
+      "https://ca.indeed.com/q-phd-researcher-l-ontario-jobs.html"
+    ],
+    "originalReviewURL": "",
+    "thirdPassPath": "completion/unresolved-third-pass.json",
+    "thirdPassAttempts": [
+      {
+        "uri": "https://joboffer.com/jobs/Search-Assistant-0e742972378d2743",
+        "status": "Opened Toronto req R16953, Agency PHd, but source header IPG Health and employer Omnicom Careers conflict; body is generic performance-media taxonomy and malformed pay 43000k."
+      },
+      {
+        "uri": "https://www.omc.com/privacy-notice/",
+        "status": "Only generic employer privacy page exposed; no full official role details or reliable salary."
+      }
+    ]
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-fb95e00de6da3189b0c1.json",
+      "sha256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-f9f04ea60f665beb9613.json",
+      "sha256": "f9f04ea60f665beb9613dfa8b6ad4d2bbef05452ea46186c139132f6953ad021"
+    }
+  ],
+  "sourceDepth": "targeted second search; exact full advert unresolved"
+}

@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M327-1",
+    "employer": "dentsu",
+    "actualEmployer": "dentsu",
+    "title": "Coordinator, Buying",
+    "sourcePath": "completion/sources/301be5885b22b9a4.json",
+    "sourceURL": "https://www.jobs.ca/dentsu/jobs/coordinator-buying-toronto-on-3a881c9e0774",
+    "sourceDepth": "current exact full advert",
+    "sourceStatus": "captured 2026-10-30",
+    "decision": "Closed",
+    "reason": "dentsu Buying Coordinator source explicitly labels the posting expired.",
+    "essentialCriteria": [
+      "dentsu Buying Coordinator source explicitly labels the posting expired."
+    ],
+    "assets": [],
+    "gaps": [
+      "Posting closed or expired on captured source"
+    ],
+    "location": "Toronto/GTA",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "marketing/operations",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [
+      "https://www.jobs.ca/dentsu/jobs/coordinator-buying-toronto-on-3a881c9e0774",
+      "https://ca.linkedin.com/jobs/view/coordinator-buying-at-dentsu-4451456381",
+      "https://www.linkedin.com/jobs/post-production-coordinator-jobs?trk=expired_jd_redirect",
+      "https://maplestack.ca/jobs/dentsu-com/coordinator-buying-2"
+    ],
+    "originalReviewURL": "https://www.linkedin.com/jobs/post-production-coordinator-jobs?trk=expired_jd_redirect"
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-450aaf7580fe6cb25c8a.json",
+      "sha256": "450aaf7580fe6cb25c8adeb7970bc311e88031caaa3d55bc6917210a3c916656"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

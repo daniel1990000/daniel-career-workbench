@@ -1,0 +1,29 @@
+{
+  "pairId": "O30C-M268-1",
+  "attemptedAt": "2026-10-30T05:11:23.998269+00:00",
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30C-M268-1/Daniel_Spurr_resume.pdf",
+      "sha256": "6ead03599261833ed83a33d5d1c81099a664e86549df73bbe2760c9fa40ded26",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30C-M268-1-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "manifestSHA256": "6ead03599261833ed83a33d5d1c81099a664e86549df73bbe2760c9fa40ded26",
+      "excludedServiceHistoryScanMatches": []
+    }
+  ],
+  "beforeText": "Programmatic Executive\nLocation\n\nToronto\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nManaged Services\nProgrammatic\n\nOverview\nApplication\nAutofill from resume\n\nUpload your resume here to autofill key application fields.\n\nUpload file\nStandard\nName\nEmail\nResume\n\nDaniel_Spurr_resume.pdf\n\nReplace\n\nor drag and drop here\n\nSalary Expectations\nLocation\nAre you fully authorized to work in the location of this position?\nYes\nNo\nWere you referred to this position?\nPlease provide the name of who referred you.\nSubmit Application\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "answers": {
+    "name": "Daniel Spurr",
+    "email": "danielspurr60@gmail.com",
+    "salaryExpectations": "CAD65,000annualbase;opentodiscussion",
+    "location": "Toronto",
+    "authorizedCanada": true,
+    "referral": "No"
+  },
+  "uploadNote": "Employer form offers resume only; prepared cover letter retained on dashboard."
+}

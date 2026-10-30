@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "pairId": "O30C-M067-1",
+  "employer": "TP-Link Canada Inc.",
+  "title": "Marketing Communications Coordinator",
+  "uid": "00fad44fc90be93fa58e",
+  "messageId": "1a18b12667db5599",
+  "threadId": "1a18b12667db5599",
+  "labels": [
+    "SENT"
+  ],
+  "internalDate": "1793334601000",
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 00:30:01 -0400"
+    },
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 00:30:01 -0400"
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0"
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"===============0202912674224015907==\""
+    },
+    {
+      "name": "Subject",
+      "value": "Marketing Communications Coordinator"
+    },
+    {
+      "name": "To",
+      "value": "hr.ca@tp-link.com"
+    },
+    {
+      "name": "Date",
+      "value": "Fri, 30 Oct 2026 00:30:01 -0400"
+    },
+    {
+      "name": "Message-Id",
+      "value": "<CAJHXbXRKtfxRRaoUFtAWqbgKHXcMoZNB8CneL1wzj_9=n9jzzQ@mail.gmail.com>"
+    },
+    {
+      "name": "From",
+      "value": "Daniel Spurr <danielspurr60@gmail.com>"
+    }
+  ],
+  "confirmedSubmitted": false,
+  "doNotRepeat": true,
+  "outcome": "Application email sent; Gmail Sent verified; no employer acknowledgement.",
+  "sentAt": "2026-10-30T04:30:01.000Z",
+  "documents": [
+    {
+      "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_resume.pdf",
+      "sha256": "63bc2f203dd9ab035db330991cd3bf979aa0f52e316bd6e7470dd552efa42aaa"
+    },
+    {
+      "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "893c799d7132421d968a20fac6519d5277d64af115d615abc55e8a4bdbc4f5a1"
+    }
+  ]
+}

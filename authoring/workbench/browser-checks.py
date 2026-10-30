@@ -95,13 +95,13 @@ class Journeys(unittest.TestCase):
 
     def test_master_list_review_downloads_filters_and_email_activity(self):
         self.visit('/master-list-october30.html')
-        self.assertEqual(self.page.locator('article.packet').count(), 36)
+        self.assertEqual(self.page.locator('article.packet').count(), 164)
         self.assertEqual(self.page.locator('details.review-row').count(), 715)
         self.page.locator('#query').fill('WWF')
         self.assertEqual(self.page.locator('details.review-row:visible').count(), 1)
         self.page.locator('#query').fill('')
-        self.page.locator('#decision').select_option(label='Verify first')
-        self.assertEqual(self.page.locator('details.review-row:visible').count(), 225)
+        self.page.locator('#decision').select_option(label='Source unavailable')
+        self.assertEqual(self.page.locator('details.review-row:visible').count(), 10)
         for a in self.page.locator('article.packet a[href$=".pdf"]').all():
             response = self.context.request.get(self.origin + '/' + a.get_attribute('href'))
             self.assertEqual(response.status, 200)

@@ -1,0 +1,88 @@
+{
+  "pairId": "O30C-M240-2",
+  "messageId": "1a18b24774a5986f",
+  "threadId": "1a18b24774a5986f",
+  "sentLabels": [
+    "SENT"
+  ],
+  "sentAt": "2026-10-30T04:49:44.000Z",
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:44 +0000"
+    },
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:44 +0000"
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0"
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"===============8444081769737802701==\""
+    },
+    {
+      "name": "Subject",
+      "value": "Digital Marketing Specialist"
+    },
+    {
+      "name": "To",
+      "value": "hr.canada@carltoncards.ca"
+    },
+    {
+      "name": "Date",
+      "value": "Fri, 30 Oct 2026 04:49:44 +0000"
+    },
+    {
+      "name": "Message-Id",
+      "value": "<CAJHXbXRZNc67C006tp4xnbzRMvLebpankax-rwrGOky7VDBQzw@mail.gmail.com>"
+    },
+    {
+      "name": "From",
+      "value": "Daniel Spurr <danielspurr60@gmail.com>"
+    }
+  ],
+  "attachments": [
+    {
+      "filename": "Daniel_Spurr_resume.pdf",
+      "bytes": 30284
+    },
+    {
+      "filename": "Daniel_Spurr_cover_letter.pdf",
+      "bytes": 17780
+    }
+  ],
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30C-M240-2/Daniel_Spurr_resume.pdf",
+      "sha256": "325ed1f20ad7ab990e099273b40e6df21b593a4f71fa8912a0f376787f11c4da",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30C-M240-2-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "manifestSHA256": "325ed1f20ad7ab990e099273b40e6df21b593a4f71fa8912a0f376787f11c4da",
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30C-M240-2/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "570d37ea3b3aa02084b4cff8df87b0fb76f2843266ddd4381cd7b7c4ff845037",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30C-M240-2-cover_letter-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "manifestSHA256": "570d37ea3b3aa02084b4cff8df87b0fb76f2843266ddd4381cd7b7c4ff845037",
+      "excludedServiceHistoryScanMatches": []
+    }
+  ],
+  "outcome": "Application email sent; Gmail Sent readback verified",
+  "employerAcknowledgement": false,
+  "doNotResend": true
+}

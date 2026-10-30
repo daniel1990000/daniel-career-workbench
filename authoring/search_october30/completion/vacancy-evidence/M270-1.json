@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M270-1",
+    "employer": "WPP Media",
+    "title": "Associate, Direct Activation",
+    "decision": "Outside scope",
+    "reason": "WPP Direct Activation Associate is channel activation and ad-platform trafficking; no directly evidenced platform operations or budget pacing history.",
+    "sourceURL": "https://job-boards.greenhouse.io/wppmedia/jobs/5373287008",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M270-1-deprioritized-opened-sources.jsonl",
+      "sha256": "130dee66cfaec1c63475319f1f115afd2730738fb5fc347ed850707658772f45"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

@@ -1,0 +1,88 @@
+{
+  "pairId": "O30C-M150-1",
+  "messageId": "1a18b247024e182d",
+  "threadId": "1a18b247024e182d",
+  "sentLabels": [
+    "SENT"
+  ],
+  "sentAt": "2026-10-30T04:49:43.000Z",
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:43 +0000"
+    },
+    {
+      "name": "Received",
+      "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:43 +0000"
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0"
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"===============3188273226535744146==\""
+    },
+    {
+      "name": "Subject",
+      "value": "Marketing & Sales Assistant"
+    },
+    {
+      "name": "To",
+      "value": "marketing@kevro.com"
+    },
+    {
+      "name": "Date",
+      "value": "Fri, 30 Oct 2026 04:49:43 +0000"
+    },
+    {
+      "name": "Message-Id",
+      "value": "<CAJHXbXQSGK9bbMUM4LjwkOFvM9od3RKjnKPV+4-UxhS8M-FR_Q@mail.gmail.com>"
+    },
+    {
+      "name": "From",
+      "value": "Daniel Spurr <danielspurr60@gmail.com>"
+    }
+  ],
+  "attachments": [
+    {
+      "filename": "Daniel_Spurr_resume.pdf",
+      "bytes": 30241
+    },
+    {
+      "filename": "Daniel_Spurr_cover_letter.pdf",
+      "bytes": 18326
+    }
+  ],
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30C-M150-1/Daniel_Spurr_resume.pdf",
+      "sha256": "c5a8da9bb7f09208e374275b1f9b7fffa09cd37cbd81d5dd1dc1b7ffc364ba3c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30C-M150-1-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "manifestSHA256": "c5a8da9bb7f09208e374275b1f9b7fffa09cd37cbd81d5dd1dc1b7ffc364ba3c",
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30C-M150-1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "cc43357b05952613a3a7b5db70de64a16ed8649fe82bd4c85080ce216ea38fa7",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30C-M150-1-cover_letter-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "manifestSHA256": "cc43357b05952613a3a7b5db70de64a16ed8649fe82bd4c85080ce216ea38fa7",
+      "excludedServiceHistoryScanMatches": []
+    }
+  ],
+  "outcome": "Application email sent; Gmail Sent readback verified",
+  "employerAcknowledgement": false,
+  "doNotResend": true
+}

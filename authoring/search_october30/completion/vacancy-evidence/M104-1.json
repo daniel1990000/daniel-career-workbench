@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M104-1",
+    "employer": "Phoenix",
+    "title": "Performance Marketing Specialist",
+    "decision": "Outside scope",
+    "reason": "Phoenix performance marketing specialist calls for hands-on Google Ads and Meta Ads campaign execution and optimization; prior PPC is confirmed but those named platforms and 2–4 years direct paid-media ownership are not.",
+    "sourceURL": "https://ca.indeed.com/viewjob?jk=59d6b822094c3f26",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M104-1-deprioritized-opened-sources.jsonl",
+      "sha256": "725f25843189226a8d939cd4bf2f6db3b72a3384e2f647ba70a0f5f145feb298"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

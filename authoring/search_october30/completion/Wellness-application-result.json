@@ -1,0 +1,37 @@
+{
+  "pairId": "O30-WELLNESS",
+  "checkedAt": "2026-10-30T05:38:46.034679+00:00",
+  "url": "https://jobs.gohire.io/wellnessliving-zvcrxvet/marketing-operations-coordinator-301280",
+  "afterText": "Marketing Operations Coordinator\n\nThornhill, Canada\n\nFirst Name\n*\nLast Name\n*\nEmail Address\n*\nPhone\nCover Letter\nCV / Resume\n*\n\nDaniel_Spurr_resume.pdf\n\nDelete\n\nBy clicking submit, I hereby agree and consent to the Terms and Conditions and Privacy Policy of our hiring software partner.\n\nText me about my application. GoHire, the hiring platform used by WellnessLiving, may send texts about your application. Consent is not required to apply. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out, HELP for help.\n\nPowered by GoHire\n\nCancel\n\nSubmit",
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30-WELLNESS/Daniel_Spurr_resume.pdf",
+      "sha256": "cfe9dafae89de3f030448bd2800ba969f93acf66fabc71d58d80fb915824fd5b",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-WELLNESS-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30-WELLNESS/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a0f0c50b2dd616d087a0e227caefa948d97fc06525d28016f0f57dbdc6f908eb",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-WELLNESS-cover_letter-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    }
+  ],
+  "deliveryMethods": {
+    "resume": "file",
+    "cover_letter": "text"
+  },
+  "submitted": false
+}

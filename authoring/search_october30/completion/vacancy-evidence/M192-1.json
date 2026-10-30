@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M192-1",
+    "employer": "The Home Depot Canada",
+    "title": "Search Engine Optimization Analyst",
+    "decision": "Selective stretch",
+    "reason": "English and French employer URLs both end in the same posting identifier 3-169651; consolidate supplied M192/M291 into one vacancy. Prior PPC/CPA and over3years websites support a truthful SEO/SEM stretch; enterprise search-platform ownership is unconfirmed.",
+    "sourceURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not independently confirmed at a live application endpoint",
+    "applicationGate": "",
+    "packetId": "O30C-M192-1",
+    "primaryApproval": "Truthful non-senior related-experience application or recorded conditional preparation; no unconfirmed tools, dates, budgets or results will be claimed.",
+    "actualEmployer": "The Home Depot Canada",
+    "actualTitle": "Search Engine Optimization Analyst",
+    "actualApplicationURL": "https://careers.homedepot.ca/job-view/search-engine-optimization-analyst-6-month-contract-job-posting-3-169651",
+    "requisition": "196866",
+    "sourcePath": "completion/sources/review-M192-1.json"
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-b1bd3f068a746ec73fba.json",
+      "sha256": "b1bd3f068a746ec73fbab5eaa7b6de07a3f6b539ecd6f83421f3ffdf9841fce3"
+    }
+  ],
+  "sourceDepth": "full exact advert opened"
+}

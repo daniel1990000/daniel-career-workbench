@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M301-1",
+    "employer": "The Home Depot Canada",
+    "title": "Marketing Cloud (Agentforce Marketing) Specialist, Askuity division",
+    "decision": "Outside scope",
+    "reason": "Home Depot Askuity Marketing Cloud specialist requires Salesforce Agentforce/Marketing Cloud configuration and segmentation; platform history absent.",
+    "sourceURL": "https://careers.homedepot.ca/job-view/marketing-cloud-agentforce-marketing-specialist-askuity-division-job-posting-3-159257",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M301-1-deprioritized-opened-sources.jsonl",
+      "sha256": "b67c2015b16f02fb3b18752e2f0cad9622635096a93d0c92b4bcca30afdcd77f"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

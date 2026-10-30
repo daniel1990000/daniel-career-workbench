@@ -1,0 +1,141 @@
+{
+  "pairId": "O30-RATIONAL",
+  "employer": "RATIONAL",
+  "title": "Digital Marketing & Communications Specialist",
+  "jobId": "16310",
+  "provider": "SAP Apply in Minutes",
+  "messageId": "1a18b2a8da8a14d0",
+  "threadId": "1a18b2a8da8a14d0",
+  "receivedAt": "2026-10-30T04:56:23.000Z",
+  "headers": [
+    {
+      "name": "Delivered-To",
+      "value": "danielspurr60@gmail.com"
+    },
+    {
+      "name": "Received",
+      "value": "by 2002:a05:7412:190d:b0:20b:80ec:fefb with SMTP id fi13csp1648088rdb;        Thu, 29 Oct 2026 21:56:24 -0700 (PDT)"
+    },
+    {
+      "name": "X-Received",
+      "value": "by 2002:a05:6000:250a:b0:48d:b650:69aa with SMTP id ffacd0b85a97d-48e6e309fb9mr2737837f8f.50.1793336184212;        Thu, 29 Oct 2026 21:56:24 -0700 (PDT)"
+    },
+    {
+      "name": "ARC-Seal",
+      "value": "i=1; a=rsa-sha256; t=1793336184; cv=none;        d=google.com; s=arc-20260327;        b=CEOY1nGdjPbQEeIlkpqXoOlndm8GFxQDyRfLks9svwNPhNkFjiqwjhjHVsoY7OzWmU         5TR+8+QrwtrREw+7bIapQ+9vx56/fTiveY9X+1sX6TwPW2PzzAciOfjXv4Gmnz2F8AdV         0QfHwykJ03N1fgM2M+Mo4BSLQQ02p7X/r6W9WtJL7rXFNeod9efqEWBgCjRpnG8SbVeX         pHOKHEffCw+3cLMTGlYvACul0V/9oO+QdyX8gfs3MbbuN8cujkljYfiXQPiL8VQnCoip         5wDdtLt3tih8YyQgkb8KaI5Xq5aYzeenijqo2jApaVNw2gATNrrlz+YfD0VpU1awKDVc         Zqxg=="
+    },
+    {
+      "name": "ARC-Message-Signature",
+      "value": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;        h=sf-msg-id:content-transfer-encoding:mime-version:subject:message-id         :to:reply-to:from:date:dkim-signature;        bh=RRyihnzKPsauOzsk7IQZoXWlxFkOPFV+YXV/B3dyTas=;        fh=sa/n2fuVofB1hDavCMQg1aFIVCamG5CNQ5MTJC5gXxk=;        b=G8dNVseEpiX5QMiXivY90DBs9HTJBu5qlmqV064vurmY966+4tN314JoOGtU+AIl+M         omJCuXRfsIay3s2LpBjKAIgZXIwmTGCC97Sd1G9qXCcUxJZdrPxL6D9KIQi11Fnm8aDp         tRmDhAB9QbaJbxEXJskUtT9gXcKSzmTmWHSKJAE4R56cxqJP9gTeJjLU2PcDp3mIjue6         tuSI1GbXVlsbpsPnK3EDFKyk38BZrqWh0v32GtNnFPQUBfA5gcTNs2YNhr8T9EWZc40X         Ow0wpKAKrCfPR7FYT6tUXpQzXdfzztO6GegArKeTUpXvIzWqwDQPBSFitNfS0Smdtk17         rFpg==;        dara=google.com"
+    },
+    {
+      "name": "ARC-Authentication-Results",
+      "value": "i=1; mx.google.com;       dkim=pass header.i=@rational-online.com header.s=sfsf header.b=JVp8hGTc;       spf=pass (google.com: domain of noreply@rational-online.com designates 130.214.193.93 as permitted sender) smtp.mailfrom=noreply@rational-online.com;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=rational-online.com"
+    },
+    {
+      "name": "Return-Path",
+      "value": "<noreply@rational-online.com>"
+    },
+    {
+      "name": "Received",
+      "value": "from prodmail33b.sapsf.eu (prodmail33b.sapsf.eu. [130.214.193.93])        by mx.google.com with ESMTPS id ffacd0b85a97d-48e71ba33easi1059559f8f.67.2026.10.29.21.56.24        for <danielspurr60@gmail.com>        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);        Thu, 29 Oct 2026 21:56:24 -0700 (PDT)"
+    },
+    {
+      "name": "Received-SPF",
+      "value": "pass (google.com: domain of noreply@rational-online.com designates 130.214.193.93 as permitted sender) client-ip=130.214.193.93;"
+    },
+    {
+      "name": "Authentication-Results",
+      "value": "mx.google.com;       dkim=pass header.i=@rational-online.com header.s=sfsf header.b=JVp8hGTc;       spf=pass (google.com: domain of noreply@rational-online.com designates 130.214.193.93 as permitted sender) smtp.mailfrom=noreply@rational-online.com;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=rational-online.com"
+    },
+    {
+      "name": "Received",
+      "value": "from ss33mailint03 (unknown [10.33.3.170]) (using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)\t key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256) (No client certificate requested) by prodmail33b.sapsf.eu (Postfix) with ESMTPS id 4jG82H75WrzGrtjq for <danielspurr60@gmail.com>; Fri, 30 Oct 2026 04:56:23 +0000 (UTC)"
+    },
+    {
+      "name": "Received",
+      "value": "from ss33mailint03.dc033.sf.priv (localhost [127.0.0.1]) by ss33mailint03 (Postfix) with ESMTP id 4jG82H6cgPz2xBm for <danielspurr60@gmail.com>; Fri, 30 Oct 2026 04:56:23 +0000 (UTC)"
+    },
+    {
+      "name": "DKIM-Signature",
+      "value": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=rational-online.com; s=sfsf; t=1793336183; bh=RRyihnzKPsauOzsk7IQZoXWlxFkOPFV+YXV/B3dyTas=; h=Date:From:Reply-To:To:Subject:From; b=JVp8hGTc/8Rorq7ND/POTlHyRotp1loJ2x+FPVtaP11BBfperZ1ZEmrpZXtFviJqI\t J6fXzhzXk8tH4zbE3OGj0LeasGQiNMtXakOleY+yEA21RhfVlA2e+432v1f/8I3gkA\t 5qm9qF1tv04XknwRMgqaQYlB/gLpnWfnVWSSUl+Wow4a0ezvbFDywVKE7vlUCkrR8w\t kh5XPewJeZFWACVXsYO7WfwOTLN/5HBNRv67PR3zVfvecPbXOCPFcnY+9xYGanJ3gC\t TMbn7TTSK67rltu2VW4jAal74M83N3AWWCL3fKeRFVl+H1HSCgkBvFOUICqJ6daXlz\t ZJ0Ovkbt7sO3w=="
+    },
+    {
+      "name": "Received",
+      "value": "from pc33bsub09.dc033.sf.priv (mail.dc033.sf.priv [10.33.2.217]) by ss33mailint03.dc033.sf.priv (Postfix) with ESMTPS id 4jG82H6YmmzFpW0 for <danielspurr60@gmail.com>; Fri, 30 Oct 2026 04:56:23 +0000 (UTC)"
+    },
+    {
+      "name": "Received",
+      "value": "from pc33bsub09.dc033.sf.priv (localhost [127.0.0.1]) by pc33bsub09.dc033.sf.priv (Postfix) with ESMTP id 4jG82H6G14z1DFpD for <danielspurr60@gmail.com>; Fri, 30 Oct 2026 04:56:23 +0000 (UTC)"
+    },
+    {
+      "name": "Date",
+      "value": "Fri, 30 Oct 2026 04:56:23 +0000 (UTC)"
+    },
+    {
+      "name": "From",
+      "value": "\"people@RATIONAL\" <noreply@rational-online.com>"
+    },
+    {
+      "name": "Reply-To",
+      "value": "\"people@RATIONAL\" <noreply@rational-online.com>"
+    },
+    {
+      "name": "To",
+      "value": "Daniel Spurr <danielspurr60@gmail.com>"
+    },
+    {
+      "name": "Message-ID",
+      "value": "<588545599.7704.1793336183880@pc33bsub09.dc033.sf.priv.successfactors.com>"
+    },
+    {
+      "name": "Subject",
+      "value": "Your application at ​RATIONAL"
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0"
+    },
+    {
+      "name": "Content-Type",
+      "value": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "Content-Transfer-Encoding",
+      "value": "quoted-printable"
+    },
+    {
+      "name": "sf-msg-id",
+      "value": "70f98a62-387d-402f-81c1-5fd879c1c335@dc33-prod"
+    }
+  ],
+  "confirmationText": "Vielen Dank für ihre Bewerbung! (Thank you for your application)",
+  "confirmedSubmitted": true,
+  "doNotRepeat": true,
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30-RATIONAL/Daniel_Spurr_resume.pdf",
+      "sha256": "3955295a17a7c33619447480dfdd1c46b1e1ae5b4c29ce25c0374bd2943d5139",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-RATIONAL-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30-RATIONAL/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "1a1ab9375904a49d5ce405d6675f544ed4ae27b9a57d8c5edeb83299478f76ee",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-RATIONAL-cover_letter-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    }
+  ]
+}

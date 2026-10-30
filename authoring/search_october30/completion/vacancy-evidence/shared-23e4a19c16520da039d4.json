@@ -1,0 +1,670 @@
+{
+  "url": "https://boards-api.greenhouse.io/v1/boards/cision/jobs/5009120101?questions=true",
+  "capturedAt": "2026-10-30T03:31:10.613438+00:00",
+  "status": 200,
+  "finalUrl": "https://boards-api.greenhouse.io/v1/boards/cision/jobs/5009120101?questions=true",
+  "sha256": "4084413e182751c5e33ae150c4bd8e7fcf3166acc2346b0566ae82ec903225c3",
+  "rawFile": "completion/sources/d24ada2b60c104ff.raw",
+  "job": {
+    "absolute_url": "https://job-boards.eu.greenhouse.io/cision/jobs/5009120101",
+    "data_compliance": [
+      {
+        "type": "gdpr",
+        "requires_consent": false,
+        "requires_processing_consent": false,
+        "requires_retention_consent": false,
+        "retention_period": null,
+        "demographic_data_consent_applies": false
+      }
+    ],
+    "internal_job_id": 4529463101,
+    "location": {
+      "name": "Remote - Canada"
+    },
+    "metadata": [
+      {
+        "id": 8796252101,
+        "name": "Priority",
+        "value": "Critical",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8796266101,
+        "name": "Working Format",
+        "value": [
+          "Hybrid",
+          "Remote"
+        ],
+        "value_type": "multi_select"
+      },
+      {
+        "id": 8796253101,
+        "name": "Acceptable Hiring Locations",
+        "value": [
+          "Albuquerque, US",
+          "Cleveland, US",
+          "Montreal, Canada",
+          "Toronto, Canada"
+        ],
+        "value_type": "multi_select"
+      },
+      {
+        "id": 8795073101,
+        "name": "New or Backfill?",
+        "value": "New",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8795074101,
+        "name": "Name of Backfill (First, Last)",
+        "value": null,
+        "value_type": "short_text"
+      },
+      {
+        "id": 8560831101,
+        "name": "Employment Type",
+        "value": "Regular",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8795115101,
+        "name": "Full-Time or Part-Time",
+        "value": "Full-time",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8796236101,
+        "name": "Contract Duration (in weeks)",
+        "value": "0.0",
+        "value_type": "number"
+      },
+      {
+        "id": 8760692101,
+        "name": "Role recruited across more than one country?",
+        "value": "More than one country",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8787632101,
+        "name": "Primary Base Pay Range (Highest Budgeted Location)",
+        "value": {
+          "unit": "USD",
+          "max_value": "50000.0",
+          "min_value": "50000.0"
+        },
+        "value_type": "currency_range"
+      },
+      {
+        "id": 8787633101,
+        "name": "Secondary Base Pay Range (Lowest Budgeted Location)",
+        "value": {
+          "unit": "USD",
+          "max_value": "0.0",
+          "min_value": "0.0"
+        },
+        "value_type": "currency_range"
+      },
+      {
+        "id": 9130562101,
+        "name": "Highest Base Salary or Highest Hourly Rate",
+        "value": {
+          "unit": "USD",
+          "amount": "50000.0"
+        },
+        "value_type": "currency"
+      },
+      {
+        "id": 8787711101,
+        "name": "Pay Format",
+        "value": "Salary",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8787712101,
+        "name": "Pay Interval",
+        "value": "semi-monthly",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8787713101,
+        "name": "Bonus Target Percentage",
+        "value": null,
+        "value_type": "number"
+      },
+      {
+        "id": 8787714101,
+        "name": "Commission Target Amount",
+        "value": {
+          "unit": null,
+          "amount": "0.0"
+        },
+        "value_type": "currency"
+      },
+      {
+        "id": 8795075101,
+        "name": "Hiring Manager",
+        "value": {
+          "name": "Angel Roybal",
+          "email": "angel.roybal@cision.com",
+          "user_id": 4549334101,
+          "employee_id": "114712"
+        },
+        "value_type": "user"
+      },
+      {
+        "id": 8795077101,
+        "name": "Executive Leader Name (ELT)",
+        "value": "Matthew Brown",
+        "value_type": "single_select"
+      },
+      {
+        "id": 9193203101,
+        "name": "Job Code (HRIS code)",
+        "value": "1CUCOSPT",
+        "value_type": "short_text"
+      },
+      {
+        "id": 13290077101,
+        "name": "Alternate Title",
+        "value": null,
+        "value_type": "short_text"
+      },
+      {
+        "id": 8828691101,
+        "name": "Company ID",
+        "value": "Cision US Inc. | UVGMB",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8828692101,
+        "name": "Function",
+        "value": "GDIS - Global Distribution",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8828693101,
+        "name": "Region",
+        "value": "AMER - Americas",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8828694101,
+        "name": "Line of Biz",
+        "value": "DISTGE - Distribution General",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8828704101,
+        "name": "Level",
+        "value": "5JR",
+        "value_type": "single_select"
+      },
+      {
+        "id": 8796237101,
+        "name": "Job Posting Strategy",
+        "value": "External",
+        "value_type": "single_select"
+      },
+      {
+        "id": 9122437101,
+        "name": "Business Rationale",
+        "value": "Aligned: Matthew Brown, Nabeel Kassam, Liam Power Cost: $50,000 Additional headcount is needed to support increased volume and ensure consistent global coverage during critical evening and weekend hours, enabling the team to meet service expectations and business demands. Current UPD is over capacity, impacting service levels.",
+        "value_type": "long_text"
+      },
+      {
+        "id": 8796269101,
+        "name": "FLSA Status (US Only)",
+        "value": "Non-Exempt",
+        "value_type": "single_select"
+      },
+      {
+        "id": 9193274101,
+        "name": "Shift Days (If Applicable)",
+        "value": "Sun-Thurs",
+        "value_type": "short_text"
+      },
+      {
+        "id": 8795079101,
+        "name": "Shift Time Hours (If Applicable)",
+        "value": "2pm-11pm ET",
+        "value_type": "short_text"
+      },
+      {
+        "id": 10517914101,
+        "name": "Recruitment Start Date",
+        "value": "2026-10-19",
+        "value_type": "date"
+      }
+    ],
+    "id": 5009120101,
+    "updated_at": "2026-10-29T08:17:21-04:00",
+    "requisition_id": "1499",
+    "title": "Customer Content Specialist",
+    "company_name": "Cision",
+    "first_published": "2026-10-16T15:14:45-04:00",
+    "language": "en",
+    "application_deadline": null,
+    "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div&gt;At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you&#39;ll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate.&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;Join us in shaping the future of communication and building authentic connections that matter. Whether you&#39;re solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow.&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;&lt;strong&gt;Empower your impact at Cision. Be seen, be understood, be you.&amp;nbsp;&lt;/strong&gt;&lt;/div&gt;\n&lt;p&gt;Responsibilities:&lt;/p&gt;\n&lt;p&gt;Our Customer Content Specialist team consists of supportive and goal-driven professionals who are dedicated to helping our client base find success through our diverse portfolio of communications solutions.&lt;/p&gt;\n&lt;p&gt;In this role, specialists will work directly with our clients to ensure their press releases are distributed to their desired target audience to help drive their corporate objectives. Working as a team, our specialists are the primary point of contact for our clients throughout the distribution process and act as product experts and strategists to align service offerings with a client’s communication needs. Specialists also offer recommendations on content best practices to help increase engagement and visibility.&lt;/p&gt;\n&lt;p&gt;PR Newswire supports specialists through career progression and personal growth opportunities as they advance within the role. Together, we encourage growth, celebrate success, and work toward always becoming a better partner for our clients. We take pride in our service and support of one another.&lt;/p&gt;\n&lt;p&gt;What we are looking for:&lt;/p&gt;\n&lt;p&gt;Team player who is self-driven to exceed core metrics and department goals&lt;/p&gt;\n&lt;p&gt;Someone looking to work collaboratively with others within a hybrid work setting&lt;/p&gt;\n&lt;p&gt;An individual with a passion for customer service who finds fulfillment in helping others&lt;/p&gt;\n&lt;p&gt;A professional with a proven ability to master a product portfolio and position solutions to customers to impact revenue generation&lt;/p&gt;\n&lt;p&gt;1+ years of experience in content creation, customer service, or related field required&lt;/p&gt;\n&lt;p&gt;BA degree in a communication-related field required&lt;/p&gt;\n&lt;p&gt;Knowledge of SEO, AEO, GEO and content best practices desired&lt;/p&gt;\n&lt;p&gt;Expertise in PowerPoint, Canva, and public speaking a plus&lt;/p&gt;\n&lt;p&gt;Overtime and holiday coverage may be required based on business needs&lt;/p&gt;\n&lt;p&gt;What we offer:&lt;/p&gt;\n&lt;p&gt;Hybrid work model based on performance and career progression&lt;/p&gt;\n&lt;p&gt;Introductory training program for our proprietary systems&lt;/p&gt;\n&lt;p&gt;Opportunities for career progression and advancement&lt;/p&gt;\n&lt;p&gt;Flexible Time Off&lt;/p&gt;\n&lt;p&gt;Evening and weekend shifts are eligible for pay differentials&lt;/p&gt;\n&lt;p&gt;Hybrid - 2 days a week in our local office&lt;/p&gt;\n&lt;p&gt;Who we are:&lt;/p&gt;\n&lt;p&gt;As a global leader in PR, marketing and social media management technology and intelligence, Cision helps brands and organizations to identify, connect and engage with customers and stakeholders to drive business results. PR Newswire, a network of over 1.1 billion influencers, in-depth monitoring, analytics and its Brandwatch and Falcon.io social media platforms headline a premier suite of solutions. Cision has offices in 24 countries throughout the Americas, EMEA and APAC. For more information about Cision&#39;s award-winning solutions, including its next-gen Cision Communications Cloud®, visit &lt;a href=&quot;http://www.cision.com/&quot; target=&quot;_blank&quot;&gt;www.cision.com&lt;/a&gt; and follow @Cision on Twitter.&lt;/p&gt;\n&lt;p&gt;Cision is committed to fostering an inclusive environment where all employees can be their authentic selves and perform at their best. We believe diversity, equity, and inclusion is vital to driving our culture, sparking innovation and achieving long-term success. Cision is proud to have joined more than 600 companies in signing the CEO Action for Diversity &amp;amp; InclusionTM pledge and named a “Top Diversity Employer” for 2021 by DiversityJobs.com.&lt;/p&gt;\n&lt;p&gt;Cision is proud to be an equal opportunity employer, seeking to create a welcoming and diverse environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity or expression, sexual orientation, national origin, genetics, disability, age, veteran status, or other protected statuses.&lt;/p&gt;\n&lt;p&gt;Please review our Global Candidate Data Privacy Statement to learn about Cision’s commitment to protecting personal data collected during the hiring process.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;span data-teams=&quot;true&quot;&gt;Cision is the global leader in consumer and media intelligence, engagement, and communication solutions. We equip PR and corporate communications, marketing, and social media professionals with the tools they need to excel in today&#39;s data driven world. Our deep expertise, exclusive data partnerships, and award-winning products, including &lt;a id=&quot;menurjlm&quot; class=&quot;fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot; href=&quot;https://edge.prnewswire.com/c/link/?t=0&amp;amp;l=en&amp;amp;o=4588888-1&amp;amp;h=1582545697&amp;amp;u=https%3A%2F%2Fc212.net%2Fc%2Flink%2F%3Ft%3D0%26l%3Den%26o%3D4484633-1%26h%3D279553938%26u%3Dhttps%253A%252F%252Fwww.cision.com%252F%26a%3DCisionOne&amp;amp;a=CisionOne&quot; target=&quot;_blank&quot;&gt;&lt;strong&gt;CisionOne&lt;/strong&gt;&lt;/a&gt;,&amp;nbsp;&lt;a id=&quot;menurjlo&quot; class=&quot;fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot; href=&quot;https://edge.prnewswire.com/c/link/?t=0&amp;amp;l=en&amp;amp;o=4588888-1&amp;amp;h=3012343804&amp;amp;u=https%3A%2F%2Fc212.net%2Fc%2Flink%2F%3Ft%3D0%26l%3Den%26o%3D4484633-1%26h%3D3402596191%26u%3Dhttps%253A%252F%252Fwww.brandwatch.com%252F%26a%3DBrandwatch&amp;amp;a=Brandwatch&quot; target=&quot;_blank&quot;&gt;&lt;strong&gt;Brandwatch&lt;/strong&gt;&lt;/a&gt;, and&amp;nbsp;&lt;a id=&quot;menurjlq&quot; class=&quot;fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot; href=&quot;https://edge.prnewswire.com/c/link/?t=0&amp;amp;l=en&amp;amp;o=4588888-1&amp;amp;h=1961299488&amp;amp;u=https%3A%2F%2Fc212.net%2Fc%2Flink%2F%3Ft%3D0%26l%3Den%26o%3D4484633-1%26h%3D160139869%26u%3Dhttps%253A%252F%252Fwww.cision.com%252Fpr-distribution-and-placement%252Fprnewswire%252F%26a%3DPR%2BNewswire&amp;amp;a=PR+Newswire&quot; target=&quot;_blank&quot;&gt;&lt;strong&gt;PR Newswire&lt;/strong&gt;&lt;/a&gt;, enable over 75,000 companies and organizations, including 84% of the Fortune 500, to see and be seen, understand and be understood by the audiences that matter most to them.&lt;/span&gt;&lt;/p&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;Cision is committed to fostering an inclusive environment where all employees can be their authentic selves and perform at their best. We believe diversity, equity, and inclusion is vital to driving our culture, sparking innovation and achieving long-term success. Cision is proud to have joined more than 600 companies in signing the&amp;nbsp;&lt;a class=&quot;postings-link&quot; href=&quot;https://www.ceoaction.com/ceos/?Page=1&amp;amp;CompanyLetters=C&amp;amp;Sort=Alphabetical&quot;&gt;CEO Action for Diversity &amp;amp; Inclusion™ pledge&lt;/a&gt;&amp;nbsp;and named a “Top Diversity Employer” for 2021 by&amp;nbsp;&lt;a class=&quot;postings-link&quot; href=&quot;https://diversityjobs.com/&quot;&gt;DiversityJobs.com&lt;/a&gt;.&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;Cision is proud to be an equal opportunity employer, seeking to create a welcoming and diverse environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity or expression, sexual orientation, national origin, genetics, disability, age, veteran status, or other protected statuses.&lt;/div&gt;\n&lt;div&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div&gt;Cision is committed to the full inclusion of all qualified individuals. In keeping with our commitment, Cision will take the steps to assure that people with disabilities are provided reasonable accommodations. Accordingly, if reasonable accommodation is required to fully participate in the job application or interview process, to perform the essential functions of the position, and/or to receive all other benefits and privileges of employment, please contact hr.support@cision.com&lt;/div&gt;\n&lt;div&gt;\n&lt;p&gt;Cision, Inc. &quot;the Company&quot; only communicates with candidates and extends job offers through direct channels, not third parties.&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;Please review our&amp;nbsp;&lt;a class=&quot;postings-link&quot; href=&quot;https://www.cision.com/careers/cision-candidate-privacy-notice/&quot;&gt;Global Candidate Data Privacy Statement&lt;/a&gt;&amp;nbsp;to learn about Cision’s commitment&amp;nbsp;to protecting personal data collected during the hiring process.&amp;nbsp;&lt;/div&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;title&quot;&gt;Pay Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$50,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$60,000 CAD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;",
+    "departments": [
+      {
+        "id": 4034876101,
+        "name": "630 - Distribution CCS",
+        "child_ids": [],
+        "parent_id": 4034866101
+      }
+    ],
+    "offices": [
+      {
+        "id": 4016841101,
+        "name": "Albuquerque, New Mexico, USA",
+        "location": "Albuquerque, New Mexico, United States",
+        "child_ids": [],
+        "parent_id": 4016840101
+      },
+      {
+        "id": 4016883101,
+        "name": "Cleveland, Ohio, USA",
+        "location": "Cleveland, Ohio, United States",
+        "child_ids": [],
+        "parent_id": 4016840101
+      },
+      {
+        "id": 4016892101,
+        "name": "Montreal, Quebec, Canada",
+        "location": "Montréal, Quebec, Canada",
+        "child_ids": [],
+        "parent_id": 4016854101
+      },
+      {
+        "id": 4050259101,
+        "name": "Remote - Toronto",
+        "location": "Remote - Toronto",
+        "child_ids": [],
+        "parent_id": 4016854101
+      }
+    ],
+    "ai_disclaimer": null,
+    "include_ai_disclaimer": null,
+    "ai_opt_out_request_url": null,
+    "compliance": [
+      {
+        "type": "eeoc",
+        "questions": [
+          {
+            "required": false,
+            "label": "VeteranStatus",
+            "fields": [
+              {
+                "name": "veteran_status",
+                "type": "multi_value_single_select",
+                "values": [
+                  {
+                    "label": "I don't wish to answer",
+                    "value": "3"
+                  },
+                  {
+                    "label": "I identify as one or more of the classifications of a protected veteran",
+                    "value": "2"
+                  },
+                  {
+                    "label": "I am not a protected veteran",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "description": "&lt;p&gt;\n  If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.\n  As a government contractor subject to the Vietnam Era Veterans&#39; Readjustment Assistance Act (VEVRAA), we request this information in order to measure\n  the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories\n  is as follows:\n&lt;/p&gt;\n&lt;p&gt;A &quot;disabled veteran&quot; is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.&lt;/p&gt;\n&lt;p&gt;A &quot;recently separated veteran&quot; means any veteran during the three-year period beginning on the date of such veteran&#39;s discharge or release from active duty in the U.S. military, ground, naval, or air service.&lt;/p&gt;\n&lt;p&gt;An &quot;active duty wartime or campaign badge veteran&quot; means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.&lt;/p&gt;\n&lt;p&gt;An &quot;Armed forces service medal veteran&quot; means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.&lt;/p&gt;\n"
+      },
+      {
+        "type": "eeoc",
+        "questions": [
+          {
+            "required": false,
+            "label": "Race",
+            "fields": [
+              {
+                "name": "race",
+                "type": "multi_value_single_select",
+                "values": [
+                  {
+                    "label": "Decline To Self Identify",
+                    "value": "8"
+                  },
+                  {
+                    "label": "Two or More Races",
+                    "value": "7"
+                  },
+                  {
+                    "label": "Native Hawaiian or Other Pacific Islander",
+                    "value": "6"
+                  },
+                  {
+                    "label": "White",
+                    "value": "5"
+                  },
+                  {
+                    "label": "Hispanic or Latino",
+                    "value": "4"
+                  },
+                  {
+                    "label": "Black or African American",
+                    "value": "3"
+                  },
+                  {
+                    "label": "Asian",
+                    "value": "2"
+                  },
+                  {
+                    "label": "American Indian or Alaskan Native",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "required": false,
+            "label": "Gender",
+            "fields": [
+              {
+                "name": "gender",
+                "type": "multi_value_single_select",
+                "values": [
+                  {
+                    "label": "Decline To Self Identify",
+                    "value": "3"
+                  },
+                  {
+                    "label": "Female",
+                    "value": "2"
+                  },
+                  {
+                    "label": "Male",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "description": "&lt;h3&gt;&lt;strong&gt;Voluntary Self-Identification&lt;/strong&gt;&lt;/h3&gt;&lt;br/&gt;&lt;p&gt;For government reporting purposes, we ask candidates to respond to the below self-identification survey.\nCompletion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring\nprocess or thereafter. Any information that you do provide will be recorded and maintained in a\nconfidential file.&lt;/p&gt;\n\n&lt;p&gt;As set forth in Cision’s Equal Employment Opportunity policy,\nwe do not discriminate on the basis of any protected group status under any applicable law.&lt;/p&gt;\n"
+      }
+    ],
+    "demographic_questions": null,
+    "questions": [
+      {
+        "description": null,
+        "label": "First Name",
+        "required": true,
+        "fields": [
+          {
+            "name": "first_name",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Last Name",
+        "required": true,
+        "fields": [
+          {
+            "name": "last_name",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Email",
+        "required": true,
+        "fields": [
+          {
+            "name": "email",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Phone",
+        "required": true,
+        "fields": [
+          {
+            "name": "phone",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Resume/CV",
+        "required": true,
+        "fields": [
+          {
+            "name": "resume",
+            "type": "input_file",
+            "values": []
+          },
+          {
+            "name": "resume_text",
+            "type": "textarea",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Cover Letter",
+        "required": false,
+        "fields": [
+          {
+            "name": "cover_letter",
+            "type": "input_file",
+            "values": []
+          },
+          {
+            "name": "cover_letter_text",
+            "type": "textarea",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Where are you currently located?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859337101",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "LinkedIn Profile",
+        "required": false,
+        "fields": [
+          {
+            "name": "question_9859338101",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Are you authorized to work in the US?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859339101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "Yes",
+                "value": 1
+              },
+              {
+                "label": "No",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Will you now or in the future need sponsorship to work in the US?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859340101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "Yes",
+                "value": 1
+              },
+              {
+                "label": "No",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "What are your salary expectations?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859341101",
+            "type": "input_text",
+            "values": []
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "How did you hear about this role?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859342101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "LinkedIn",
+                "value": 73695455101
+              },
+              {
+                "label": "Indeed",
+                "value": 73695456101
+              },
+              {
+                "label": "Glassdoor",
+                "value": 73695457101
+              },
+              {
+                "label": "Stepstone",
+                "value": 73695458101
+              },
+              {
+                "label": "Company Career Page",
+                "value": 73695459101
+              },
+              {
+                "label": "Company Recruitment Event",
+                "value": 73695460101
+              },
+              {
+                "label": "Current or Former Employee (please provide their name)",
+                "value": 73695461101
+              },
+              {
+                "label": "Other (please specify)",
+                "value": 73695462101
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "description": "<p>​If yes, you can always opt-out by replying STOP.</p>",
+        "label": "​If you provided a phone number, do you consent to receiving follow-up communication via text message (or SMS message) regarding your application status?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859343101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "Yes",
+                "value": 1
+              },
+              {
+                "label": "No",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "Are you comfortable with the following shift: 2pm-11pm ET, Sun-Thur",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9859344101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "Yes",
+                "value": 1
+              },
+              {
+                "label": "No",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "description": null,
+        "label": "During the interview process, Cision may have your interviewer take manual notes or (to maintain accuracy) use AI to record and transcribe your interview. The transcript will be available to you for 24 hours and then deleted.  Do you prefer us to take manual or AI notes?",
+        "required": true,
+        "fields": [
+          {
+            "name": "question_9941777101",
+            "type": "multi_value_single_select",
+            "values": [
+              {
+                "label": "Manual notes",
+                "value": 75019221101
+              },
+              {
+                "label": "AI notes",
+                "value": 75019222101
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "location_questions": []
+  },
+  "title": "Customer Content Specialist",
+  "text": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate.\nJoin us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow.\nEmpower your impact at Cision. Be seen, be understood, be you.\nResponsibilities:\nOur Customer Content Specialist team consists of supportive and goal-driven professionals who are dedicated to helping our client base find success through our diverse portfolio of communications solutions.\nIn this role, specialists will work directly with our clients to ensure their press releases are distributed to their desired target audience to help drive their corporate objectives. Working as a team, our specialists are the primary point of contact for our clients throughout the distribution process and act as product experts and strategists to align service offerings with a client’s communication needs. Specialists also offer recommendations on content best practices to help increase engagement and visibility.\nPR Newswire supports specialists through career progression and personal growth opportunities as they advance within the role. Together, we encourage growth, celebrate success, and work toward always becoming a better partner for our clients. We take pride in our service and support of one another.\nWhat we are looking for:\nTeam player who is self-driven to exceed core metrics and department goals\nSomeone looking to work collaboratively with others within a hybrid work setting\nAn individual with a passion for customer service who finds fulfillment in helping others\nA professional with a proven ability to master a product portfolio and position solutions to customers to impact revenue generation\n1+ years of experience in content creation, customer service, or related field required\nBA degree in a communication-related field required\nKnowledge of SEO, AEO, GEO and content best practices desired\nExpertise in PowerPoint, Canva, and public speaking a plus\nOvertime and holiday coverage may be required based on business needs\nWhat we offer:\nHybrid work model based on performance and career progression\nIntroductory training program for our proprietary systems\nOpportunities for career progression and advancement\nFlexible Time Off\nEvening and weekend shifts are eligible for pay differentials\nHybrid - 2 days a week in our local office\nWho we are:\nAs a global leader in PR, marketing and social media management technology and intelligence, Cision helps brands and organizations to identify, connect and engage with customers and stakeholders to drive business results. PR Newswire, a network of over 1.1 billion influencers, in-depth monitoring, analytics and its Brandwatch and Falcon.io social media platforms headline a premier suite of solutions. Cision has offices in 24 countries throughout the Americas, EMEA and APAC. For more information about Cision's award-winning solutions, including its next-gen Cision Communications Cloud®, visit\nwww.cision.com\nand follow @Cision on Twitter.\nCision is committed to fostering an inclusive environment where all employees can be their authentic selves and perform at their best. We believe diversity, equity, and inclusion is vital to driving our culture, sparking innovation and achieving long-term success. Cision is proud to have joined more than 600 companies in signing the CEO Action for Diversity & InclusionTM pledge and named a “Top Diversity Employer” for 2021 by DiversityJobs.com.\nCision is proud to be an equal opportunity employer, seeking to create a welcoming and diverse environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity or expression, sexual orientation, national origin, genetics, disability, age, veteran status, or other protected statuses.\nPlease review our Global Candidate Data Privacy Statement to learn about Cision’s commitment to protecting personal data collected during the hiring process.\nCision is the global leader in consumer and media intelligence, engagement, and communication solutions. We equip PR and corporate communications, marketing, and social media professionals with the tools they need to excel in today's data driven world. Our deep expertise, exclusive data partnerships, and award-winning products, including\nCisionOne\n,\nBrandwatch\n, and\nPR Newswire\n, enable over 75,000 companies and organizations, including 84% of the Fortune 500, to see and be seen, understand and be understood by the audiences that matter most to them.\nCision is committed to fostering an inclusive environment where all employees can be their authentic selves and perform at their best. We believe diversity, equity, and inclusion is vital to driving our culture, sparking innovation and achieving long-term success. Cision is proud to have joined more than 600 companies in signing the\nCEO Action for Diversity & Inclusion™ pledge\nand named a “Top Diversity Employer” for 2021 by\nDiversityJobs.com\n.\nCision is proud to be an equal opportunity employer, seeking to create a welcoming and diverse environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender identity or expression, sexual orientation, national origin, genetics, disability, age, veteran status, or other protected statuses.\nCision is committed to the full inclusion of all qualified individuals. In keeping with our commitment, Cision will take the steps to assure that people with disabilities are provided reasonable accommodations. Accordingly, if reasonable accommodation is required to fully participate in the job application or interview process, to perform the essential functions of the position, and/or to receive all other benefits and privileges of employment, please contact hr.support@cision.com\nCision, Inc. \"the Company\" only communicates with candidates and extends job offers through direct channels, not third parties.\nPlease review our\nGlobal Candidate Data Privacy Statement\nto learn about Cision’s commitment to protecting personal data collected during the hiring process.\nPay Range\n$50,000\n—\n$60,000 CAD"
+}

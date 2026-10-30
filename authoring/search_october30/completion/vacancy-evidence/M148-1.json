@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M148-1",
+    "employer": "Ringball Corporation",
+    "actualEmployer": "Ringball Corporation",
+    "title": "Corporate Marketing Coordinator",
+    "sourcePath": "completion/targeted-second-pass.json",
+    "sourceURL": "",
+    "sourceDepth": "targeted second search; exact full advert unresolved",
+    "sourceStatus": "web search/open checked 2026-10-30",
+    "decision": "Source unavailable",
+    "reason": "Second Ringball Corporate Marketing Coordinator search returned other junior coordinator titles, no exact role.",
+    "essentialCriteria": [],
+    "assets": [],
+    "gaps": [
+      "Second Ringball Corporate Marketing Coordinator search returned other junior coordinator titles, no exact role."
+    ],
+    "location": "unconfirmed",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "marketing/operations",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [],
+    "originalReviewURL": "",
+    "thirdPassPath": "completion/unresolved-third-pass.json",
+    "thirdPassAttempts": [
+      {
+        "uri": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+        "status": "Opened full fresh Ringball Marketing Coordinator $55–65k; original says Corporate Marketing Coordinator. Could be title alias but no req identifier/proven identity; treat separate lead."
+      },
+      {
+        "uri": "https://www.simplyhired.ca/search?l=toronto%2C+on&q=brand+marketing+coordinator",
+        "status": "Current results likewise show only Marketing Coordinator, not the supplied exact title."
+      }
+    ],
+    "separateLeadURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+    "separateLead": {
+      "title": "Marketing Coordinator",
+      "employer": "Ringball Corporation",
+      "identityRelation": "Exact original Corporate Marketing Coordinator title remains unverified; current Marketing Coordinator is a separate lead, possible unproven title alias.",
+      "sourcePath": "completion/remaining207-sources/M148-alt.workopolis.txt",
+      "sourceURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+      "sourceDepth": "full Workopolis JobPosting schema description read",
+      "datePosted": "2026-10-29",
+      "decision": "Selective stretch",
+      "reason": "Permanent full-time in-person Mississauga coordinator role pays CAD 55–65k and covers website updates, content, digital campaigns, research, reports and presentations. Marketing BA and 3+ years client website/PPC work are relevant. Two-to-four years related marketing/communications, Word/Outlook proficiency, social/email channels and occasional visual media assistance need truthful screening. Canva/Adobe and industry background are assets.",
+      "actualApplicationURL": "https://www.workopolis.com/jobsearch/viewjob/avY2wFzOa52rPEX76Y4APEMeGuVWwEFABLE44mKN4wobGSbSckaNh12O98M1TQJB",
+      "applicationRoute": "Workopolis Quick Apply; sign-in likely required; no employer-direct endpoint verified",
+      "pay": "CAD 55,000–65,000 base per year"
+    }
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-fb95e00de6da3189b0c1.json",
+      "sha256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-f9f04ea60f665beb9613.json",
+      "sha256": "f9f04ea60f665beb9613dfa8b6ad4d2bbef05452ea46186c139132f6953ad021"
+    }
+  ],
+  "sourceDepth": "targeted second search; exact full advert unresolved"
+}

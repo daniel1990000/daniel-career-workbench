@@ -1,0 +1,668 @@
+{
+  "schema": 1,
+  "version": "2026-10-30.2",
+  "recordedAt": "2026-10-30",
+  "purpose": "Current candidate facts and application defaults; original sources and historical artifacts remain bound to their original versions.",
+  "sources": [
+    {
+      "id": "settings",
+      "reference": "authoring/candidate-evidence/application-settings-confirmation-20261018.json",
+      "sha256": "f073be58dc5c28b2426611bad5c01869ae4cdada92ce2a2714991b72190de6e9"
+    },
+    {
+      "id": "contact",
+      "reference": "authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+      "sha256": "6378e12b4f4323c3c7b7c3ff8f24f73586dec4bb8d31b82a92f100476fd066d4"
+    },
+    {
+      "id": "saved-profile",
+      "reference": "ops/application-batch-20261018/Daniel_complete_application_backup.original.json",
+      "sha256": "bb5684094d78e8ca0ada06143cafcd0c774c5bd4029ea12decdfebae90f759ed"
+    },
+    {
+      "id": "preferences",
+      "reference": "authoring/current_preferences.md",
+      "sha256": "eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d"
+    },
+    {
+      "id": "v15",
+      "reference": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98"
+    },
+    {
+      "id": "outlook",
+      "reference": "authoring/candidate-evidence/outlook-confirmation-20261017.json",
+      "sha256": "b9a8f53ecf026120a0e5f0bee84fd961861719695a1e42341567af32c1ffc962"
+    },
+    {
+      "id": "experience-20261030",
+      "reference": "authoring/candidate-evidence/experience-confirmation-20261030.json",
+      "sha256": "32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09"
+    },
+    {
+      "id": "linkedin-20261030",
+      "reference": "authoring/candidate-evidence/linkedin-confirmation-20261030.json",
+      "sha256": "fa8353702f91f41db72a1436a87b2e662871b80daf01a8f6b2d15eff9a597c81"
+    }
+  ],
+  "facts": [
+    {
+      "id": "name",
+      "label": "name",
+      "value": "Daniel Spurr",
+      "status": "user-saved",
+      "setting": "profile.name",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "profile",
+          "name"
+        ]
+      }
+    },
+    {
+      "id": "email",
+      "label": "email",
+      "value": "danielspurr60@gmail.com",
+      "status": "confirmed",
+      "setting": "profile.email",
+      "sourceIds": [
+        "contact"
+      ],
+      "binding": {
+        "sourceId": "contact",
+        "path": [
+          "confirmed",
+          "email"
+        ]
+      }
+    },
+    {
+      "id": "phone",
+      "label": "phone",
+      "value": "4374321860",
+      "status": "confirmed",
+      "setting": "profile.phone",
+      "sourceIds": [
+        "contact"
+      ],
+      "binding": {
+        "sourceId": "contact",
+        "path": [
+          "confirmed",
+          "phone"
+        ]
+      }
+    },
+    {
+      "id": "city",
+      "label": "city",
+      "value": "Toronto, ON",
+      "status": "user-saved",
+      "setting": "profile.city",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "profile",
+          "city"
+        ]
+      }
+    },
+    {
+      "id": "portfolio",
+      "label": "portfolio",
+      "value": "https://sciencedaniel.ca",
+      "status": "user-saved",
+      "setting": "profile.portfolio",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "profile",
+          "portfolio"
+        ]
+      }
+    },
+    {
+      "id": "contactConfirmed",
+      "label": "Contact monitoring",
+      "value": true,
+      "status": "confirmed",
+      "setting": "profile.contactConfirmed",
+      "sourceIds": [
+        "contact"
+      ],
+      "binding": {
+        "sourceId": "contact",
+        "path": [
+          "confirmed",
+          "contactMonitoring"
+        ]
+      }
+    },
+    {
+      "id": "workPermitType",
+      "label": "workPermitType",
+      "value": "open",
+      "status": "confirmed",
+      "setting": "profile.workPermitType",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "workPermitType"
+        ]
+      }
+    },
+    {
+      "id": "workPermitExpiryMonth",
+      "label": "Work permit expiry month",
+      "value": "2029-02",
+      "status": "confirmed",
+      "setting": "profile.workPermitExpiryMonth",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "workPermitExpiryMonth"
+        ]
+      },
+      "currentClaims": [
+        "Daniel reports an open Canadian work permit expiring in February 2029, month only; this supersedes the earlier February 2028 value."
+      ],
+      "limits": "Month only; exact expiry day and other printed conditions are unknown."
+    },
+    {
+      "id": "workPermitExpiryDate",
+      "label": "Exact permit expiry day",
+      "value": "",
+      "status": "unknown",
+      "setting": "profile.workPermitExpiryDate",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "profile",
+          "workPermitExpiryDate"
+        ]
+      }
+    },
+    {
+      "id": "permitConditions",
+      "label": "Printed permit conditions",
+      "value": "",
+      "status": "unknown",
+      "setting": "profile.permitConditions",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "profile",
+          "permitConditions"
+        ]
+      }
+    },
+    {
+      "id": "availability",
+      "label": "availability",
+      "value": "immediately",
+      "status": "confirmed",
+      "setting": "profile.availability",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "availability"
+        ]
+      }
+    },
+    {
+      "id": "futureSponsorship",
+      "label": "Future sponsorship answer",
+      "value": "no",
+      "status": "user-saved",
+      "setting": "profile.futureSponsorship",
+      "sourceIds": [
+        "contact"
+      ],
+      "binding": {
+        "sourceId": "contact",
+        "path": [
+          "savedProfileObservations",
+          "futureSponsorship"
+        ]
+      },
+      "limits": "User-saved answer. Check the exact employer question; this does not establish indefinite work authorization."
+    },
+    {
+      "id": "minimumBaseCAD",
+      "label": "Minimum annual CAD base salary",
+      "value": 50000,
+      "status": "confirmed",
+      "setting": "rules.minimumBaseCAD",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "minimumBaseAnnualExclusive"
+        ]
+      }
+    },
+    {
+      "id": "minimumExclusive",
+      "label": "Salary must exceed the minimum",
+      "value": true,
+      "status": "user-saved",
+      "setting": "rules.minimumExclusive",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "minimumExclusive"
+        ]
+      }
+    },
+    {
+      "id": "preferredBaseFromCAD",
+      "label": "Preferred annual base salary from",
+      "value": 55000,
+      "status": "confirmed",
+      "setting": "rules.preferredBaseFromCAD",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "preferredBaseAnnualFrom"
+        ]
+      }
+    },
+    {
+      "id": "preferredBaseTargetCAD",
+      "label": "Preferred annual base salary target",
+      "value": 65000,
+      "status": "confirmed",
+      "setting": "rules.preferredBaseTargetCAD",
+      "sourceIds": [
+        "settings"
+      ],
+      "binding": {
+        "sourceId": "settings",
+        "path": [
+          "confirmed",
+          "preferredBaseAnnualTarget"
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "label": "scope",
+      "value": "Toronto/GTA or Ontario-eligible Canada remote",
+      "status": "user-saved",
+      "setting": "rules.scope",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "scope"
+        ]
+      }
+    },
+    {
+      "id": "employment",
+      "label": "employment",
+      "value": "Full-time employee career roles",
+      "status": "user-saved",
+      "setting": "rules.employment",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "employment"
+        ]
+      }
+    },
+    {
+      "id": "priority",
+      "label": "priority",
+      "value": "Highest ranked first",
+      "status": "user-saved",
+      "setting": "rules.priority",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "priority"
+        ]
+      }
+    },
+    {
+      "id": "outreach",
+      "label": "outreach",
+      "value": false,
+      "status": "user-saved",
+      "setting": "rules.outreach",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "outreach"
+        ]
+      }
+    },
+    {
+      "id": "backgroundSchedule",
+      "label": "backgroundSchedule",
+      "value": false,
+      "status": "user-saved",
+      "setting": "rules.backgroundSchedule",
+      "sourceIds": [
+        "saved-profile"
+      ],
+      "binding": {
+        "sourceId": "saved-profile",
+        "path": [
+          "applicationSettingsRaw",
+          "$json",
+          "rules",
+          "backgroundSchedule"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-AI_experience",
+      "label": "AI_experience",
+      "value": "2 years",
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "AI_experience"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-website_experience",
+      "label": "website_experience",
+      "value": "Over 3 years",
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "website_experience"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-past_advertising",
+      "label": "past_advertising",
+      "value": "CPA marketing / PPC; platforms and exact dates not stated",
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "past_advertising"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-French",
+      "label": "French",
+      "value": "Beginner, unchanged",
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "French"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-full_driving_licence",
+      "label": "full_driving_licence",
+      "value": false,
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "full_driving_licence"
+        ]
+      }
+    },
+    {
+      "id": "experience-20261030-currently_enrolled",
+      "label": "currently_enrolled",
+      "value": false,
+      "status": "user-confirmed",
+      "sourceIds": [
+        "experience-20261030"
+      ],
+      "binding": {
+        "sourceId": "experience-20261030",
+        "path": [
+          "facts",
+          "currently_enrolled"
+        ]
+      }
+    },
+    {
+      "id": "linkedinURL",
+      "label": "LinkedIn profile URL",
+      "value": "https://www.linkedin.com/in/danielspurr",
+      "status": "user-confirmed",
+      "sourceIds": [
+        "linkedin-20261030"
+      ],
+      "binding": {
+        "sourceId": "linkedin-20261030",
+        "path": [
+          "linkedinURL"
+        ]
+      }
+    }
+  ],
+  "defaults": {
+    "schema": 1,
+    "revision": 0,
+    "profile": {
+      "name": "Daniel Spurr",
+      "email": "danielspurr60@gmail.com",
+      "phone": "4374321860",
+      "city": "Toronto, ON",
+      "portfolio": "https://sciencedaniel.ca",
+      "contactConfirmed": true,
+      "workPermitType": "open",
+      "workPermitExpiryMonth": "2029-02",
+      "workPermitExpiryDate": "",
+      "permitConditions": "",
+      "availability": "immediately",
+      "futureSponsorship": "no"
+    },
+    "rules": {
+      "minimumBaseCAD": 50000,
+      "minimumExclusive": true,
+      "preferredBaseFromCAD": 55000,
+      "preferredBaseTargetCAD": 65000,
+      "scope": "Toronto/GTA or Ontario-eligible Canada remote",
+      "employment": "Full-time employee career roles",
+      "priority": "Highest ranked first",
+      "outreach": false,
+      "backgroundSchedule": false
+    },
+    "authority": {
+      "requested": true,
+      "source": "Conversation on 18 October 2026: user requested applications on their behalf and accepted setup.",
+      "scope": "Suitable career applications; truthful answers and reviewed role-specific documents. Pause for missing facts, assessments requiring Daniel, account access or unresolved mandatory gates."
+    },
+    "updatedAt": null
+  },
+  "confirmedFacts": [
+    "Application email and phone monitoring confirmed18October; enter phone4374321860. Employer forms may format the display.",
+    "Uploaded saved profile says no future sponsorship. Check the exact employer question; do not claim indefinite work authorization.",
+    "Open Canadian work permit; expiry month February 2029. Exact day and printed conditions remain unconfirmed.",
+    "Available to start immediately.",
+    "Annual CAD base salary above50,000;55,000\u201365,000+ preferred, with no65,000 cap.",
+    "Current DataAnnotation freelance AI response evaluation/text revision: March 2026\u2013present.",
+    "Past Outlier Tier 3 Earth Science Specialist/Senior Reviewer: November 2024\u2013September 2026; no people-management claim.",
+    "Marketing BA and climate-policy MSc; academic SPSS, NVivo, QGIS/GEE remain distinct from professional tenure.",
+    "Confirmed Excel PivotTables/VLOOKUP, PowerPoint and basic Outlook; do not claim blanket advanced Office or unconfirmed SQL/Python/Power BI.",
+    "Exclude all prior retail/hospitality/casual service employment and anonymous reuse of its duties.",
+    "User reconfirmed beginner French, no full driving licence and not currently enrolled on30October2026.",
+    "User confirmed2years AI experience, over3years website experience and previous CPA/PPC. Include non-senior experience stretches; no invented platforms or dates.",
+    "TinyFish removed at user request; do not use.",
+    "User confirmed LinkedIn profile https://www.linkedin.com/in/danielspurr on30October2026."
+  ],
+  "unknowns": [
+    {
+      "id": "permit-day",
+      "setting": "profile.workPermitExpiryDate",
+      "question": "What is the exact work-permit expiry day?",
+      "when": "Only when an employer requires the full date. February 2029 is confirmed at month precision.",
+      "sourceIds": [
+        "settings"
+      ]
+    },
+    {
+      "id": "permit-conditions",
+      "setting": "profile.permitConditions",
+      "question": "What other conditions are printed on the work permit?",
+      "when": "Before answering a question requiring those conditions or assessing restricted duties.",
+      "sourceIds": [
+        "settings"
+      ]
+    },
+    {
+      "id": "language-test",
+      "question": "Are there current approved immigration language-test results?",
+      "when": "For an individual immigration eligibility assessment; this is not a blanket job-application hold.",
+      "sourceIds": [
+        "preferences"
+      ]
+    },
+    {
+      "id": "advanced-office",
+      "question": "Is there evidence for any advanced Office duties required by this role?",
+      "when": "Only for a role that requires more than the confirmed Excel, PowerPoint and basic Outlook use.",
+      "sourceIds": [
+        "v15",
+        "outlook"
+      ]
+    },
+    {
+      "id": "referral-details",
+      "question": "Which team and office does the WSP referral contact work with?",
+      "when": "When choosing a relevant WSP referral route.",
+      "sourceIds": [
+        "preferences"
+      ]
+    },
+    {
+      "id": "project-specifics",
+      "question": "Are the exact dates and behavioural-example details needed for this role supported?",
+      "when": "Check retained originals first; ask only for details material to the selected role.",
+      "sourceIds": [
+        "v15"
+      ]
+    }
+  ],
+  "supersessions": [
+    {
+      "id": "permit-expiry-correction-20261018",
+      "factId": "workPermitExpiryMonth",
+      "originalSourceId": "preferences",
+      "oldValue": "2028-02",
+      "newValue": "2029-02",
+      "staleText": [
+        "Daniel confirmed his current work permit expires in February 2028.",
+        "permit expires in February 2028",
+        "permit expiring in February 2028",
+        "permit expiry: February 2028",
+        "work permit expiry February 2028",
+        "work permit expires February 2028",
+        "permit expires in 2028-02"
+      ],
+      "reason": "February 2029 (month only) supersedes the older February 2028 permit expiry. Check affected requirements, answers and files before reuse."
+    }
+  ]
+}

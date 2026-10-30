@@ -147,6 +147,268 @@
           "excludedServiceHistoryScanMatches": []
         }
       ]
+    },
+    {
+      "schema": 1,
+      "pairId": "O30C-M067-1",
+      "employer": "TP-Link Canada Inc.",
+      "title": "Marketing Communications Coordinator",
+      "uid": "00fad44fc90be93fa58e",
+      "messageId": "1a18b12667db5599",
+      "threadId": "1a18b12667db5599",
+      "labels": [
+        "SENT"
+      ],
+      "internalDate": "1793334601000",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 00:30:01 -0400"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 00:30:01 -0400"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============0202912674224015907==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Marketing Communications Coordinator"
+        },
+        {
+          "name": "To",
+          "value": "hr.ca@tp-link.com"
+        },
+        {
+          "name": "Date",
+          "value": "Fri, 30 Oct 2026 00:30:01 -0400"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXRKtfxRRaoUFtAWqbgKHXcMoZNB8CneL1wzj_9=n9jzzQ@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Daniel Spurr <danielspurr60@gmail.com>"
+        }
+      ],
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "outcome": "Application email sent; Gmail Sent verified; no employer acknowledgement.",
+      "sentAt": "2026-10-30T04:30:01.000Z",
+      "documents": [
+        {
+          "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_resume.pdf",
+          "sha256": "63bc2f203dd9ab035db330991cd3bf979aa0f52e316bd6e7470dd552efa42aaa"
+        },
+        {
+          "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "893c799d7132421d968a20fac6519d5277d64af115d615abc55e8a4bdbc4f5a1"
+        }
+      ],
+      "sentLabels": [
+        "SENT"
+      ],
+      "doNotResend": true,
+      "employerAcknowledgement": false,
+      "attachments": [
+        {
+          "filename": "Daniel_Spurr_resume.pdf",
+          "bytes": 30268
+        },
+        {
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "bytes": 18359
+        }
+      ]
+    },
+    {
+      "pairId": "O30C-M150-1",
+      "messageId": "1a18b247024e182d",
+      "threadId": "1a18b247024e182d",
+      "sentLabels": [
+        "SENT"
+      ],
+      "sentAt": "2026-10-30T04:49:43.000Z",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:43 +0000"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:43 +0000"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============3188273226535744146==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Marketing & Sales Assistant"
+        },
+        {
+          "name": "To",
+          "value": "marketing@kevro.com"
+        },
+        {
+          "name": "Date",
+          "value": "Fri, 30 Oct 2026 04:49:43 +0000"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXQSGK9bbMUM4LjwkOFvM9od3RKjnKPV+4-UxhS8M-FR_Q@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Daniel Spurr <danielspurr60@gmail.com>"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Daniel_Spurr_resume.pdf",
+          "bytes": 30241
+        },
+        {
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "bytes": 18326
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30C-M150-1/Daniel_Spurr_resume.pdf",
+          "sha256": "c5a8da9bb7f09208e374275b1f9b7fffa09cd37cbd81d5dd1dc1b7ffc364ba3c",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M150-1-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "c5a8da9bb7f09208e374275b1f9b7fffa09cd37cbd81d5dd1dc1b7ffc364ba3c",
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30C-M150-1/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "cc43357b05952613a3a7b5db70de64a16ed8649fe82bd4c85080ce216ea38fa7",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M150-1-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "cc43357b05952613a3a7b5db70de64a16ed8649fe82bd4c85080ce216ea38fa7",
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "outcome": "Application email sent; Gmail Sent readback verified",
+      "employerAcknowledgement": false,
+      "doNotResend": true,
+      "uid": "a8de0ea17081812953db",
+      "employer": "Kevro Inc.",
+      "title": "Marketing & Sales Assistant"
+    },
+    {
+      "pairId": "O30C-M240-2",
+      "messageId": "1a18b24774a5986f",
+      "threadId": "1a18b24774a5986f",
+      "sentLabels": [
+        "SENT"
+      ],
+      "sentAt": "2026-10-30T04:49:44.000Z",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:44 +0000"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Fri, 30 Oct 2026 04:49:44 +0000"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============8444081769737802701==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Digital Marketing Specialist"
+        },
+        {
+          "name": "To",
+          "value": "hr.canada@carltoncards.ca"
+        },
+        {
+          "name": "Date",
+          "value": "Fri, 30 Oct 2026 04:49:44 +0000"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXRZNc67C006tp4xnbzRMvLebpankax-rwrGOky7VDBQzw@mail.gmail.com>"
+        },
+        {
+          "name": "From",
+          "value": "Daniel Spurr <danielspurr60@gmail.com>"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Daniel_Spurr_resume.pdf",
+          "bytes": 30284
+        },
+        {
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "bytes": 17780
+        }
+      ],
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30C-M240-2/Daniel_Spurr_resume.pdf",
+          "sha256": "325ed1f20ad7ab990e099273b40e6df21b593a4f71fa8912a0f376787f11c4da",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M240-2-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "325ed1f20ad7ab990e099273b40e6df21b593a4f71fa8912a0f376787f11c4da",
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30C-M240-2/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "570d37ea3b3aa02084b4cff8df87b0fb76f2843266ddd4381cd7b7c4ff845037",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M240-2-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "570d37ea3b3aa02084b4cff8df87b0fb76f2843266ddd4381cd7b7c4ff845037",
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "outcome": "Application email sent; Gmail Sent readback verified",
+      "employerAcknowledgement": false,
+      "doNotResend": true,
+      "uid": "c6f3af2f6c7bdfba19b7",
+      "employer": "Carlton Cards",
+      "title": "Digital Marketing Specialist"
     }
   ]
 }

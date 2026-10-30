@@ -1,0 +1,84 @@
+{
+  "source": "Sites read-only live D1 career_records; seven rows total, six application records; saved browser edits outside these synced rows remain unknown.",
+  "checkedAt": "2026-10-30",
+  "records": [
+    {
+      "uid": "5178fa82dd58c70c5971",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:45:03.929Z",
+        "applied_at": "2026-10-11T04:45:03.929Z",
+        "applied_timezone": "America/Toronto"
+      }
+    },
+    {
+      "uid": "6af99608564f73257003",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "status": "closed",
+        "applied": false,
+        "closed_at": "2026-10-11T04:45:10.923Z",
+        "updated_at": "2026-10-11T04:45:10.923Z"
+      }
+    },
+    {
+      "uid": "6e134227261fd0f9a9cf",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:41:09.843Z",
+        "applied_at": "2026-10-11T04:41:09.843Z",
+        "applied_timezone": "America/Toronto"
+      }
+    },
+    {
+      "uid": "84327682565df3ee0607",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:21.512Z"
+      }
+    },
+    {
+      "uid": "dd2ebc10d3554765a01e",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "status": "pending",
+        "applied": false,
+        "closed_at": null,
+        "updated_at": "2026-09-23T01:18:13.425Z"
+      }
+    },
+    {
+      "uid": "e2ff33d7b554e485537c",
+      "revision": 1,
+      "updatedAt": "2026-10-19T10:58:57.764Z",
+      "deleted": 0,
+      "record": {
+        "applied": true,
+        "status": "applied",
+        "closed_at": null,
+        "updated_at": "2026-10-11T04:39:43.793Z",
+        "applied_at": "2026-10-11T04:39:43.793Z",
+        "applied_timezone": "America/Toronto"
+      }
+    }
+  ]
+}

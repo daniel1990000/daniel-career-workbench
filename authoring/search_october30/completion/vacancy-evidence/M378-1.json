@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M378-1",
+    "employer": "TBWA Worldwide",
+    "actualEmployer": "TBWA Worldwide",
+    "title": "Data Analyst",
+    "sourcePath": "completion/sources/4c37cedb722d582d.json",
+    "sourceURL": "https://www.jobs.ca/tbwa-worldwide/jobs/data-analyst-toronto-on-c466f533326f",
+    "sourceDepth": "current exact full advert",
+    "sourceStatus": "captured 2026-10-30",
+    "decision": "Closed",
+    "reason": "TBWA Data Analyst source explicitly expired and requires SQL/Python fluency not documented.",
+    "essentialCriteria": [
+      "TBWA Data Analyst source explicitly expired and requires SQL/Python fluency not documented."
+    ],
+    "assets": [],
+    "gaps": [
+      "Posting closed or expired on captured source"
+    ],
+    "location": "not confirmed from captured body",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "research/analysis",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [
+      "https://ca.linkedin.com/jobs/view/data-analyst-at-tbwa-worldwide-4452773170",
+      "https://www.jobs.ca/tbwa-worldwide/jobs/data-analyst-toronto-on-c466f533326f",
+      "https://jobs.cari.ws/jobs?keyword=tbwa-canada",
+      "https://jobs.cari.ws/jobs/amp?keyword=tbwa-canada"
+    ],
+    "originalReviewURL": "https://ca.linkedin.com/jobs/view/data-analyst-at-tbwa-worldwide-4452773170"
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-39d520f2d3c9fe851a75.json",
+      "sha256": "39d520f2d3c9fe851a75b555462dc8ba2fab1744ecf9ccd8eb4a63052c0ec694"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

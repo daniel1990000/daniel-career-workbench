@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M083-1",
+    "employer": "General Mills",
+    "title": "Associate Brand Manager",
+    "decision": "Outside scope",
+    "reason": "General Mills Mississauga snacks associate brand manager req10129822 pays CAD82.1–123.2k, but exact full ad asks 2+ years in CPG/food-beverage or related industry, leading snack commercialization in a large matrix and understanding product P&L/budgets; candidate's website/PPC and policy research do not establish this domain and commercial ownership.",
+    "sourceURL": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Associate-Brand-Manager_10129822",
+    "sourcePath": "completion/remaining207-sources/M083-1.indexed.txt",
+    "sourceDepth": "full_ad_read from indexed exact official text",
+    "sourceTrail": [
+      "completion/deprioritized-reassessment.json",
+      "completion/remaining207-sources/M083-1.indexed.txt"
+    ],
+    "actualApplicationURL": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Associate-Brand-Manager_10129822",
+    "candidateEvidenceLane": "marketing BA, client websites, PPC and AI review",
+    "applicationGate": "",
+    "currentAvailability": "not independently confirmed at live application endpoint"
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-6fdf5e1534a4cd2ddc93.txt",
+      "sha256": "6fdf5e1534a4cd2ddc93575e9ed6ef58b09fe1f9ea7ca28e03765ec4fea4d321"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

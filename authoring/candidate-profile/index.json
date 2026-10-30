@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "2026-10-30.1",
+  "current": "2026-10-30.6",
   "versions": [
     {
       "id": "2026-10-19.1",
@@ -11,6 +11,31 @@
       "id": "2026-10-30.1",
       "reference": "authoring/candidate-profile/versions/2026-10-30.1.json",
       "sha256": "682fd1b8790bf9d4630e0fab36d7f350b24c0aa9b6366118333a6e9605568cca"
+    },
+    {
+      "id": "2026-10-30.2",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.2.json",
+      "sha256": "2b3820d8a9e87e3410e2b79ae3533f9b99aa58dcba5b1e053b0ac1ee61bea056"
+    },
+    {
+      "id": "2026-10-30.3",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.3.json",
+      "sha256": "6aa82c0d2b54a9a48d0fa200d4570591cde61b156ae7cff896986672edbd3e14"
+    },
+    {
+      "id": "2026-10-30.4",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.4.json",
+      "sha256": "d8c64023d6733c343a4e294d92a67a7eaa0482a6d2e2608c60b52fe0034be254"
+    },
+    {
+      "id": "2026-10-30.5",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.5.json",
+      "sha256": "0297ece2c86152cfee3ae5223d4a02a7fc86fe9901aae0f42b1acd872a49bf7b"
+    },
+    {
+      "id": "2026-10-30.6",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.6.json",
+      "sha256": "5d7be5bdace55b571aed644c464c417640a9dc8a5d3088b69b89acf177770854"
     }
   ]
 }

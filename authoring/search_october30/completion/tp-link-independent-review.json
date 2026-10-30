@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-30",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "reviewReceiptId": "O30C-M067-1-independent-review-20261030",
+  "scope": "Independent factual/text review and actual-page visual inspection of both current TP-Link Marketing Communications Coordinator PDFs. This is document QA; it does not submit or email an application.",
+  "candidateProfileRef": {
+    "path": "authoring/candidate-profile/versions/2026-10-30.2.json",
+    "sha256": "2b3820d8a9e87e3410e2b79ae3533f9b99aa58dcba5b1e053b0ac1ee61bea056"
+  },
+  "candidateEvidenceRefs": [
+    {
+      "path": "authoring/candidate-evidence/experience-confirmation-20261030.json",
+      "sha256": "32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "factsUsed": [
+        "Two years AI experience",
+        "Over three years website experience",
+        "Prior CPA/PPC; platforms and exact dates not stated"
+      ]
+    },
+    {
+      "path": "authoring/Daniel_Spurr_Project_Instructions_v15.md",
+      "sha256": "87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "factsUsed": [
+        "Two business WordPress websites; freelance website work includes PPC/CPA campaign management; exclude retail/service history"
+      ]
+    },
+    {
+      "path": "authoring/candidate-profile/versions/2026-10-30.2.json",
+      "sha256": "2b3820d8a9e87e3410e2b79ae3533f9b99aa58dcba5b1e053b0ac1ee61bea056",
+      "factsUsed": [
+        "Exact MSc and BA awards",
+        "Outlier Nov 2024–Sep 2026",
+        "DataAnnotation Mar 2026–present",
+        "current contact details"
+      ]
+    }
+  ],
+  "vacancyEvidenceRefs": [
+    {
+      "path": "/workspace/career-batch-20261030/completion/tp-link-marketing.json",
+      "sha256": "63a031007bed370fe13c609f8e27836bd26fa06d4520e8ab1d4bd11574c46b01",
+      "rawSourcePath": "/workspace/career-batch-20261030/sources/5cc506cd561791ee.raw",
+      "rawSourceSHA256": "891d930be2efaec9a86b6c3b018d72c9fe6b4d97c6d8cab5b1063985c37703d3",
+      "url": "https://www.tp-link.com/ca/about-us/career/201/",
+      "sourceNote": "Exact current employer role block, separated from adjacent vacancy blocks; states 1–3 years related experience; diploma/degree is an asset; Mailchimp or similar and Adobe Creative Cloud working knowledge required; fully onsite at 88 Fulton Way, Richmond Hill; base salary C$50,000–65,000; email hr.ca@tp-link.com."
+    }
+  ],
+  "counts": {
+    "pairs": 1,
+    "documents": 2,
+    "actualPagesInspected": 2,
+    "factualPassPairs": 1,
+    "visualPassPairs": 1,
+    "manifestSha256Matches": 2,
+    "onePagePdfs": 2
+  },
+  "pairs": [
+    {
+      "pairId": "O30C-M067-1",
+      "reviewUnitId": "M067-1",
+      "vacancyUid": "00fad44fc90be93fa58e",
+      "vacancy": {
+        "employer": "TP-Link Canada Inc.",
+        "title": "Marketing Communications Coordinator",
+        "requisition": "M067-1",
+        "applicationUrl": "mailto:hr.ca@tp-link.com?subject=Marketing%20Communications%20Coordinator"
+      },
+      "outcome": "factual_and_visual_review_pass__selective_stretch_retained",
+      "factualReview": "passed",
+      "visualReview": "passed",
+      "reviewedBy": "/root/inventory",
+      "authoredBy": "/root",
+      "documents": [
+        {
+          "kind": "resume",
+          "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_resume.pdf",
+          "sha256": "63bc2f203dd9ab035db330991cd3bf979aa0f52e316bd6e7470dd552efa42aaa",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M067-1-resume-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "63bc2f203dd9ab035db330991cd3bf979aa0f52e316bd6e7470dd552efa42aaa",
+          "excludedServiceHistoryScanMatches": []
+        },
+        {
+          "kind": "cover_letter",
+          "path": "dist/search-october30/O30C-M067-1/Daniel_Spurr_cover_letter.pdf",
+          "sha256": "893c799d7132421d968a20fac6519d5277d64af115d615abc55e8a4bdbc4f5a1",
+          "pageCount": 1,
+          "pdfPagesInspected": [
+            1
+          ],
+          "renderReviewed": "work/search-october30/pdf-pages/O30C-M067-1-cover_letter-page-1.png",
+          "contentAndHashMatchManifest": true,
+          "manifestSHA256": "893c799d7132421d968a20fac6519d5277d64af115d615abc55e8a4bdbc4f5a1",
+          "excludedServiceHistoryScanMatches": []
+        }
+      ],
+      "factualFindings": [
+        "Resume and letter use supported contact, two business websites, >3 years website work, CPA/PPC, 2 years AI, WordPress, Excel PivotTables/VLOOKUP, PowerPoint, exact education and work dates.",
+        "No Mailchimp, Adobe, Canva or CRM proficiency, specific advertising-platform names/dates, budgets or results are claimed.",
+        "Outlier remains past (Nov 2024–Sep 2026); DataAnnotation remains current (Mar 2026–present). Freelance/academic project labels are preserved.",
+        "No excluded retail/service experience appears in either PDF.",
+        "Current exact role block states C$50,000–65,000 (the earlier aggregate listing range was incorrect); docs do not state a salary. Salary fit and mandatory platform experience remain application-level checks, separate from document QA."
+      ],
+      "visualFindings": [
+        "Inspected the actual one-page resume PNG and actual one-page cover-letter PNG at full resolution. Both render cleanly with legible type, intact margins, no clipping or overlap, and balanced whitespace."
+      ],
+      "suitabilityNote": "Selective stretch remains accurately labelled. Candidate evidence supports adjacent campaign/content coordination; exact Mailchimp or similar and Adobe working knowledge remain unconfirmed. The employer source identifies a current vacancy and provides the direct application email; no application was sent as part of this review."
+    }
+  ]
+}

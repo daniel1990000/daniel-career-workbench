@@ -1,0 +1,78 @@
+{
+  "pairId": "O30-MOVABLE",
+  "employer": "Movable Ink",
+  "title": "Content Marketing Coordinator",
+  "receivedAt": "2026-10-30T05:30:29.881437+00:00",
+  "confirmationURL": "https://movableink.com/job-listing?gh_jid=8221933",
+  "onScreenConfirmation": "Thank you for applying.\n\nYour application has been received. If there is a fit, someone will be getting back to you. \n\nYou can also review Recruiting Privacy Notice here.\n\nView more jobs at Movable Ink\nBack to job post\n\nTrack your application\n\nSign in to keep tabs on your application, get status updates and more.\n\nInitial screen\n\nTeam interview\n\nOnsite interview\n\nOffer\n\nTrack your application",
+  "documents": [
+    {
+      "kind": "resume",
+      "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_resume.pdf",
+      "sha256": "127e03451510fe9934b6d9650dce781ffa36883418fc7b5a73e897f4b04b9c03",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-MOVABLE-resume-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "kind": "cover_letter",
+      "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "9a0d2e5d58159e88ea4b617c4204d0873e9d1652b8abcc3b0b077b4ff26e4eac",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "renderReviewed": "work/search-october30/pdf-pages/O30-MOVABLE-cover_letter-page-1.png",
+      "contentAndHashMatchManifest": true,
+      "excludedServiceHistoryScanMatches": []
+    },
+    {
+      "pairId": "O30-MOVABLE",
+      "uid": "2ab53cee9a164f151d41",
+      "kind": "writing_samples",
+      "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+      "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d",
+      "pageCount": 6,
+      "author": "/root",
+      "sourceBindings": [
+        {
+          "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+          "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+          "originalPages": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "reference": "/workspace/career-batch-20261030/completion/Sahel-writing-sample.raw",
+          "sha256": "c0bec6f79db1fb3fe04b178ee881782168865d8c0499c4e570c0b384818ddfca",
+          "url": "https://sahelfutures.org/research/what-a-seizure-map-cannot-prove/",
+          "AIassisted": true
+        }
+      ],
+      "exportRule": "Verbatim academic pages and published method-note paragraphs/table, with clearly labelled source notes; no unaided-writing claim.",
+      "renders": [
+        "work/search-october30/writing-sample-pages/page-1.png",
+        "work/search-october30/writing-sample-pages/page-2.png",
+        "work/search-october30/writing-sample-pages/page-3.png",
+        "work/search-october30/writing-sample-pages/page-4.png",
+        "work/search-october30/writing-sample-pages/page-5.png",
+        "work/search-october30/writing-sample-pages/page-6.png"
+      ],
+      "independentReview": "passed",
+      "independentReceipt": "authoring/search_october30/completion/writing-samples-independent-review.json",
+      "portableSourceCopy": {
+        "reference": "authoring/search_october30/research/Movable-writing-sample-source.raw",
+        "sha256": "c0bec6f79db1fb3fe04b178ee881782168865d8c0499c4e570c0b384818ddfca"
+      }
+    }
+  ],
+  "confirmedSubmitted": true,
+  "doNotRepeat": true,
+  "existingTrackingUID": "2ab53cee9a164f151d41"
+}

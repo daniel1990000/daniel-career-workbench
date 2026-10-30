@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M234-1",
+    "employer": "MaintainX",
+    "title": "ABM Specialist",
+    "decision": "Outside scope",
+    "reason": "MaintainX ABM Specialist expects account-based campaign orchestration, targeting and pipeline metrics; no ABM ownership or martech stack record.",
+    "sourceURL": "https://builtin.com/job/abm-specialist/11875406",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M234-1-deprioritized-opened-sources.jsonl",
+      "sha256": "bc99c8c7b2dd303c714afc03c8eb42dedf7bd6135e7ccc55493a38a3a247f8d3"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

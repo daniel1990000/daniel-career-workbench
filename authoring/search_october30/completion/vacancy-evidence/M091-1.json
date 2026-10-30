@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M091-1",
+    "employer": "Hugel Aesthetics",
+    "actualEmployer": "Hugel Aesthetics",
+    "title": "Junior Product Manager, Hugel Canada",
+    "sourcePath": "completion/targeted-second-pass.json",
+    "sourceURL": "",
+    "sourceDepth": "targeted second search; exact full advert unresolved",
+    "sourceStatus": "web search/open checked 2026-10-30",
+    "decision": "Source unavailable",
+    "reason": "Second Hugel Aesthetics Junior Product Manager search yielded no exact hiring requisition.",
+    "essentialCriteria": [],
+    "assets": [],
+    "gaps": [
+      "Second Hugel Aesthetics Junior Product Manager search yielded no exact hiring requisition."
+    ],
+    "location": "unconfirmed",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "marketing/operations",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [],
+    "originalReviewURL": "",
+    "thirdPassPath": "completion/unresolved-third-pass.json",
+    "thirdPassAttempts": [
+      {
+        "uri": "https://www.hugel-inc.com/en/careers",
+        "status": "Opened Hugel official careers entry; no Canadian junior product manager requisition."
+      },
+      {
+        "uri": "https://www.jobs.ca/hugel-aesthetics",
+        "status": "Hugel Aesthetics jobs; other Canadian marketing/account roles, no exact junior product manager."
+      }
+    ]
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-fb95e00de6da3189b0c1.json",
+      "sha256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-f9f04ea60f665beb9613.json",
+      "sha256": "f9f04ea60f665beb9613dfa8b6ad4d2bbef05452ea46186c139132f6953ad021"
+    }
+  ],
+  "sourceDepth": "targeted second search; exact full advert unresolved"
+}

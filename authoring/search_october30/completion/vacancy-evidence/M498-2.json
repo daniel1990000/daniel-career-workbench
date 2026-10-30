@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M498-2",
+    "employer": "Ontario Teachers' Pension Plan",
+    "title": "Investment Analyst, Natural Resources",
+    "decision": "Outside scope",
+    "reason": "Ontario Teachers natural-resources investment analyst is the same captured investment req as M498-1; do not treat as separate application. Transaction analysis and investment practice absent.",
+    "sourceURL": "https://ca.indeed.com/viewjob?jk=a006e1a865b11ca3",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M498-2-deprioritized-opened-sources.jsonl",
+      "sha256": "e7beb91f1672c2322f78ccfad585c51f81cc209c14149853145cc8599eb4e3c9"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

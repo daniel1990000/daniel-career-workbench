@@ -4,8 +4,8 @@ const rawTracker=T;
 const E={isApplied:(j,r)=>T.isApplied(j,L.reconcileEmails([j],r,T)),record:(j,r)=>T.record(j,L.reconcileEmails([j],r,T))};
 const activity=JSON.parse(fs.readFileSync('authoring/workbench/application-activity.json'));
 test('verified application emails become ticked rows; unconfirmed browser attempts do not',()=>{
- const rows=L.withEmailActivity([],activity);assert.equal(rows.length,activity.records.filter(x=>x.state==='email_sent_receipt_unconfirmed').length);assert.equal(rows.length,9);
- for(const j of rows){assert.equal(E.isApplied(j,{}),true);assert.equal(E.record(j,{}).stage,'Email sent');assert.equal(j.email_activity.confirmedSubmitted,false);}
+ const rows=L.withEmailActivity([],activity);assert.equal(rows.length,activity.records.filter(x=>['email_sent_receipt_unconfirmed','portal_submitted_receipt_confirmed'].includes(x.state)).length);assert(rows.length>=11);
+ for(const j of rows){assert.equal(E.isApplied(j,{}),true);assert.equal(E.record(j,{}).stage,j.email_activity.confirmedSubmitted?'Submitted':'Email sent');}
  assert.equal(rows.filter(j=>j.employer==='Elmer Press').length,1);
 });
 test('sent aliases disappear from To apply while unrelated leads remain',()=>{
@@ -49,3 +49,5 @@ test('real runtime queue excludes every sent identity and exact saved source ali
  assert.equal(queue.filter(j=>L.emailActivity(j,activity)).length,0);
  for(const a of activity.records.filter(a=>a.sentAt))assert.ok(rows.some(j=>j.uid===a.uid&&E.isApplied(j,{})));
 });
+
+test('employer-confirmed portal receipt clears queue and preserves newer edits and unconfirmed attempts',()=>{const j=L.withEmailActivity([],activity).find(j=>j.email_activity.state==='portal_submitted_receipt_confirmed');assert(j);assert.equal(E.record(j,{}).stage,'Submitted');assert.equal(j.email_activity.confirmedSubmitted,true);const newer={[j.uid]:{status:'pending',applied:false,notes:'Keep',updated_at:'2026-10-31T00:00:00Z'}};assert.equal(E.isApplied(j,newer),false);assert.equal(E.record(j,newer).notes,'Keep');assert(!L.withEmailActivity([],activity).some(j=>j.email_activity.state==='submission_unconfirmed'));});

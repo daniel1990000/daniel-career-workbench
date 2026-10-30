@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-30",
+  "reviewerId": "/root/inventory",
+  "authorId": "/root",
+  "packetId": "O30-MOVABLE",
+  "uid": "2ab53cee9a164f151d41",
+  "kind": "writing_samples",
+  "outcome": "factual_and_visual_review_pass_with_page_break_note",
+  "factualReview": "passed",
+  "visualReview": "passed",
+  "document": {
+    "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+    "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d",
+    "pageCount": 6,
+    "pdfPagesInspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "manifestSha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d",
+    "contentAndHashMatchManifest": true,
+    "author": "/root"
+  },
+  "actualPageRenders": [
+    {
+      "page": 1,
+      "path": "work/search-october30/writing-sample-pages/page-1.png",
+      "sha256": "40a7438293216e83139e9f59f116e4f3b7ae35ed424baa3afcb5fbfab42f713f",
+      "inspected": true
+    },
+    {
+      "page": 2,
+      "path": "work/search-october30/writing-sample-pages/page-2.png",
+      "sha256": "38cb4250bc575d56c8478cbf14bc8251ddcb6f9a194f5cb5a872cf936949e168",
+      "inspected": true
+    },
+    {
+      "page": 3,
+      "path": "work/search-october30/writing-sample-pages/page-3.png",
+      "sha256": "b7918dc99f2c1748fcb326f76343a835ddd33ba9a16df2414dce98d8fa0a50d5",
+      "inspected": true
+    },
+    {
+      "page": 4,
+      "path": "work/search-october30/writing-sample-pages/page-4.png",
+      "sha256": "c13e123db4e0755dbeada94aed3d2638368ef0d48fa523cd590639119926f577",
+      "inspected": true
+    },
+    {
+      "page": 5,
+      "path": "work/search-october30/writing-sample-pages/page-5.png",
+      "sha256": "7da540ccadd90d5395d569fd0ee05a80a7630b1d5eca0d3a895d738e7e006107",
+      "inspected": true
+    },
+    {
+      "page": 6,
+      "path": "work/search-october30/writing-sample-pages/page-6.png",
+      "sha256": "24181b40ced64c362242231705f5daed31f0d59ec1fc572a42a59dec491324f0",
+      "inspected": true
+    }
+  ],
+  "sourceBindingsReviewed": [
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "sourcePages": [
+        4,
+        6,
+        7
+      ],
+      "comparison": [
+        {
+          "packetPage": 2,
+          "originalPdfPage": 4,
+          "textExactAfterWhitespaceNormalization": true
+        },
+        {
+          "packetPage": 3,
+          "originalPdfPage": 6,
+          "textExactAfterWhitespaceNormalization": true
+        },
+        {
+          "packetPage": 4,
+          "originalPdfPage": 7,
+          "textExactAfterWhitespaceNormalization": true
+        }
+      ]
+    },
+    {
+      "reference": "/workspace/career-batch-20261030/completion/Sahel-writing-sample.raw",
+      "sha256": "c0bec6f79db1fb3fe04b178ee881782168865d8c0499c4e570c0b384818ddfca",
+      "url": "https://sahelfutures.org/research/what-a-seizure-map-cannot-prove/",
+      "capturedTextReference": "/workspace/career-batch-20261030/completion/Sahel-writing-sample.json",
+      "capturedTextSha256": "35225da5ec671f95477492d0c7d73a0ea6bba8094fed710cf2d8855cacefa3d8",
+      "publishedArticleDate": "6 September 2026",
+      "rewriteDate": "11 September 2026",
+      "AIassistanceDisclosed": true
+    }
+  ],
+  "factualFindings": [
+    "Packet cover identifies both items and the AI-assisted method note, accurately states the dissertation page numbers, and discloses that the full dissertation reference list is outside the excerpt. The three dissertation pages match original PDF pages 4, 6 and 7 exactly after whitespace normalization; those pages contain no student-ID front matter.",
+    "Published method-note text, headings, table values, dates, correction context, source caveats and AI-assistance disclosure were checked against the captured page. Interactive controls/navigation were omitted as labeled. The hypothetical calculation is internally correct: 1,000 kg × 10% = 100 kg and 1,000 kg × 20% = 200 kg; text explicitly states these are invented figures and do not estimate Sahel trafficking. No unaided-writing claim is made."
+  ],
+  "visualFindings": [
+    "Viewed all six actual page PNGs at full resolution. Text is legible; margins and table width are intact; no clipping, overlap, spill or broken characters.",
+    "Page 5 ends with a sentence that continues at the top of page 6 (“needs evidence / connecting the endpoints within a case”). The text remains intact but this page break is slightly awkward; consider reflowing to keep that paragraph together if another render is planned. Page 6 otherwise has clear whitespace; no visual defect blocks use."
+  ],
+  "suitabilityNote": "The advertised form requests two writing samples. This receipt verifies source fidelity and document presentation only; it does not make a hiring or application decision.",
+  "applicationStatus": "not assessed; no claim made"
+}

@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-10-30T05:42:30.883860+00:00",
+  "records": [
+    {
+      "uid": "f70c2038fdb13138a91a",
+      "employer": "Klick Health",
+      "title": "Media Planning Coordinator",
+      "state": "human_verification_required",
+      "label": "Human verification required",
+      "detail": "The application route requires a verification slider. No resume upload or submission completed. Secure profile setup offered.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "ops/application-batch-20261018/klick-result.json"
+    },
+    {
+      "uid": "1caab18f83d863ea0eb4",
+      "employer": "Limina",
+      "title": "Demand Generation Associate",
+      "state": "human_verification_required",
+      "label": "Resume uploaded; human verification required",
+      "detail": "One Submit attempt opened a CAPTCHA. No completion message or employer receipt. Check status before any retry.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": true,
+      "source": "authoring/application-batch-20261018/limina/submission-attempt.json"
+    },
+    {
+      "uid": "c28ab6c218c012604458",
+      "employer": "Ratehub.ca",
+      "title": "Content Strategist",
+      "state": "human_verification_required",
+      "label": "Human Check required; not submitted",
+      "detail": "Application fields and reviewed resume prepared. Salary band70–80k contains the exact75k advertised minimum, clarified in the written answer. Mandatory visible Human Check remains; no Submit action performed.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/Ratehub-human-check-handoff.json",
+      "url": "https://ratehubinc.applytojob.com/apply/OQ9ctM8rRc/Content-Strategist",
+      "checkedAt": "2026-10-30T05:30:32.850479+00:00"
+    },
+    {
+      "uid": "aa2e1bd54c445e2bd70f",
+      "employer": "McCarthy Tétrault",
+      "title": "Coordinator, Clients and Markets (Market Recognition)",
+      "state": "human_verification_required",
+      "label": "Human verification at applicant login; not submitted",
+      "detail": "The iCIMS email-entry step opens a pattern-matching hCaptcha challenge. No application form or submission completed.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/form-access-findings.json",
+      "url": "https://careers-mccarthyca.icims.com/jobs/2649/coordinator%2c-clients-and-markets-%28market-recognition%29/job",
+      "checkedAt": "2026-10-30T05:42:30.883860+00:00"
+    },
+    {
+      "uid": "b40903e2774c4d4b5aff",
+      "employer": "WWF-Canada",
+      "title": "Associate Specialist, Conservation & Shipping",
+      "state": "verification_service_error",
+      "label": "ADP email-verification service error; not submitted",
+      "detail": "Guest details entered and email verification requested. No verification email arrived; resend showed ADP4012 Unexpected system error. No application submitted.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/form-access-findings.json",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f5922ab2-5426-4420-ae94-c7f910e6bffa&ccId=19000101_000001&jobId=592871&source=CC2&lang=en_CA",
+      "checkedAt": "2026-10-30T05:42:30.883860+00:00"
+    },
+    {
+      "uid": "18cfe2976cc6511b3adf",
+      "employer": "CDW",
+      "title": "Marketing Coordinator",
+      "state": "application_route_error",
+      "label": "Employer application launch unresolved; not submitted",
+      "detail": "Exact current CDW role and Jobvite WD-CANADA launcher observed. Normal visible Apply button clicks did not expose an application page. No files or application submitted.",
+      "confirmedSubmitted": false,
+      "doNotRepeat": false,
+      "source": "authoring/search_october30/completion/form-access-findings.json",
+      "url": "https://www.cdwjobs.com/jobs/18373256-marketing-coordinator",
+      "checkedAt": "2026-10-30T05:42:30.883860+00:00"
+    }
+  ]
+}

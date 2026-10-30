@@ -52,7 +52,8 @@ for role in content['roles']:
     if only and role['id']!=only:continue
     folder=OUT/role['id'];folder.mkdir(exist_ok=True)
     prose=json.dumps({k:role[k] for k in ['summary','experience','projects','education','skills','cover_paragraphs']},ensure_ascii=False)
-    assert not re.search(exclude,prose,re.I),role['id']
+    # A target brand in the exact vacancy title is not past employment evidence.
+    assert not re.search(exclude,prose.replace(role['title'],''),re.I),role['id']
     assert '\u2014' not in prose,role['id']
     bottom=resume(folder/'Daniel_Spurr_resume.pdf',role)
     ns['cover'](folder/'Daniel_Spurr_cover_letter.pdf',role)
@@ -73,7 +74,8 @@ for role in content['roles']:
             text='\n'.join(page.get_text() for page in d)
             assert len(d)==1 and text==original,(role['id'],kind,len(d))
             assert 'Toronto, ON' in text and content['contact']['email'] in text
-            assert not re.search(exclude,text,re.I) and '\ufffd' not in text
+            checked_text=re.sub(r'\s+',' ',text).replace(role['title'],'')
+            assert not re.search(exclude,checked_text,re.I) and '\ufffd' not in text
             for page in d:
                 for b in page.get_text('blocks'):assert b[0]>=40 and b[2]<=573 and b[3]<760,(role['id'],kind,b)
             png=QA/f"{role['id']}-{kind}-page-1.png"

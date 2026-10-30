@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M302-1",
+    "employer": "Cineplex",
+    "title": "Paid Media Coordinator (Ad Ops)",
+    "decision": "Outside scope",
+    "reason": "Cineplex paid-media ad-ops coordinator explicitly requires one year ad operations and DSP/pixel ecosystem practice; prior PPC is not documented ad ops.",
+    "sourceURL": "https://ca.indeed.com/viewjob?jk=d7a8cbd8337632eb",
+    "sourceDepth": "full exact advert opened",
+    "sourceTrail": [
+      "completion/deprioritized-opened-sources.jsonl",
+      "completion/deprioritized-reassessment.json"
+    ],
+    "candidateEvidenceLane": "marketing, website, PPC and AI review",
+    "currentAvailability": "not applicable to current shortlist",
+    "applicationGate": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/M302-1-deprioritized-opened-sources.jsonl",
+      "sha256": "78c8e6ccd0de3f8bd81561cd44e96dabbbb00a5434e9df5d6ad62e3fec3f0a7a"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-8dd591a62ff2bc2b94cd.json",
+      "sha256": "8dd591a62ff2bc2b94cd9150ef87659089056d618306026b71118c0c600a9860"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

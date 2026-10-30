@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M137-1",
+    "employer": "UNKNOWN",
+    "actualEmployer": "UNKNOWN",
+    "title": "Marketing Operations Analyst",
+    "sourcePath": "completion/targeted-second-pass.json",
+    "sourceURL": "",
+    "sourceDepth": "targeted second search; exact full advert unresolved",
+    "sourceStatus": "web search/open checked 2026-10-30",
+    "decision": "Source unavailable",
+    "reason": "No employer was supplied. Connor Clark & Lunn has a Marketing Operations Analyst 12-month $65k opening, but common title alone cannot bind it to this unknown-employer entry.",
+    "essentialCriteria": [],
+    "assets": [],
+    "gaps": [
+      "No employer was supplied. Connor Clark & Lunn has a Marketing Operations Analyst 12-month $65k opening, but common title alone cannot bind it to this unknown-employer entry."
+    ],
+    "location": "unknown employer",
+    "pay": [
+      "unbound opportunity $65,000"
+    ],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "research/analysis",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [
+      "https://jobs.workable.com/view/nzcxrP91JkhQXPsMZA2Pou/hybrid-marketing-operations-analyst-in-toronto-at-citylitics",
+      "https://diageo.wd3.myworkdayjobs.com/en-US/Diageo_Careers/job/Toronto-Canada/Manager--Marketing-Operations_JR1127075-1",
+      "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Toronto-Canada/Product-Marketing-Operations-Analyst_R264715",
+      "https://kallidus-careers.kallidusrecruit.com/Download.aspx?ApplicationFormDocumentGuid=ab44c567-9885-4b6f-b963-d6593386e978&PdfConversion=true&SubjectType=Vacancy&VGuid=6715260c-6c2a-450c-b02a-c72577ac29d1"
+    ],
+    "originalReviewURL": "",
+    "thirdPassPath": "completion/unresolved-third-pass.json",
+    "thirdPassAttempts": [
+      {
+        "uri": "https://jobs.workable.com/view/nzcxrP91JkhQXPsMZA2Pou/hybrid-marketing-operations-analyst-in-toronto-at-citylitics",
+        "status": "Different named employer; original row supplies UNKNOWN employer and no requisition."
+      },
+      {
+        "uri": "https://ca.indeed.com/viewjob?jk=d97452e8716d4c8c",
+        "status": "Connor Clark & Lunn $65k analyst is a separate opportunity, not attributable to unknown original row."
+      }
+    ]
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-fb95e00de6da3189b0c1.json",
+      "sha256": "fb95e00de6da3189b0c1d71b989a81f84dcc4e265c86d182656a44b772560e47"
+    },
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-f9f04ea60f665beb9613.json",
+      "sha256": "f9f04ea60f665beb9613dfa8b6ad4d2bbef05452ea46186c139132f6953ad021"
+    }
+  ],
+  "sourceDepth": "targeted second search; exact full advert unresolved"
+}

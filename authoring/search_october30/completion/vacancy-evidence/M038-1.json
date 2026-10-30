@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-10-30",
+  "review": {
+    "id": "M038-1",
+    "employer": "Insight Global",
+    "actualEmployer": "Insight Global",
+    "title": "Brand Marketing Specialist",
+    "sourcePath": "completion/search-004.json",
+    "sourceURL": "https://www.jobs.ca/insight-global/jobs/brand-marketing-specialist-brampton-on-8a1fdc36c43e",
+    "sourceDepth": "current exact full advert",
+    "sourceStatus": "captured 2026-10-30",
+    "decision": "Closed",
+    "reason": "Insight Global source explicitly marks the vacancy expired; its $22–24 hourly rate also falls below the annual salary floor at 40 hours.",
+    "essentialCriteria": [
+      "Insight Global source explicitly marks the vacancy expired"
+    ],
+    "assets": [],
+    "gaps": [
+      "Posting closed or expired on captured source"
+    ],
+    "location": "not confirmed from captured body",
+    "pay": [],
+    "actualApplicationURL": "",
+    "applicationEmail": "",
+    "deadline": "not established",
+    "careerEvidenceLane": "research/analysis",
+    "candidateEvidence": [],
+    "candidateURLsInspected": [
+      "https://jobs.insightglobal.com/find_a_job/ontario/job-447082/",
+      "https://jobs.insightglobal.com/find_a_job/ontario/job-431926/",
+      "https://ca.linkedin.com/jobs/view/brand-marketing-specialist-at-insight-global-4460992332",
+      "https://ca.linkedin.com/jobs/view/brand-marketing-specialist-at-insight-global-4472359188"
+    ],
+    "originalReviewURL": ""
+  },
+  "retainedSources": [
+    {
+      "reference": "authoring/search_october30/completion/vacancy-evidence/shared-70168b53d9f90997622d.json",
+      "sha256": "70168b53d9f90997622d5bfc55a4f558eb11a4444cb4151db9a67b5e73065dc1"
+    }
+  ],
+  "sourceDepth": "Complete advert read"
+}

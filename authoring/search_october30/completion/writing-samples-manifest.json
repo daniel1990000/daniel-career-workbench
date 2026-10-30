@@ -1,0 +1,41 @@
+{
+  "pairId": "O30-MOVABLE",
+  "uid": "2ab53cee9a164f151d41",
+  "kind": "writing_samples",
+  "path": "dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+  "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d",
+  "pageCount": 6,
+  "author": "/root",
+  "sourceBindings": [
+    {
+      "reference": "authoring/application-pilot-20261017/Daniel_Spurr_dissertation_original.pdf",
+      "sha256": "ad18d3c7ce7794ebce23507628c60795c8c9fab84cdff6efedcf547d8c731cd8",
+      "originalPages": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "reference": "/workspace/career-batch-20261030/completion/Sahel-writing-sample.raw",
+      "sha256": "c0bec6f79db1fb3fe04b178ee881782168865d8c0499c4e570c0b384818ddfca",
+      "url": "https://sahelfutures.org/research/what-a-seizure-map-cannot-prove/",
+      "AIassisted": true
+    }
+  ],
+  "exportRule": "Verbatim academic pages and published method-note paragraphs/table, with clearly labelled source notes; no unaided-writing claim.",
+  "renders": [
+    "work/search-october30/writing-sample-pages/page-1.png",
+    "work/search-october30/writing-sample-pages/page-2.png",
+    "work/search-october30/writing-sample-pages/page-3.png",
+    "work/search-october30/writing-sample-pages/page-4.png",
+    "work/search-october30/writing-sample-pages/page-5.png",
+    "work/search-october30/writing-sample-pages/page-6.png"
+  ],
+  "independentReview": "passed",
+  "independentReceipt": "authoring/search_october30/completion/writing-samples-independent-review.json",
+  "portableSourceCopy": {
+    "reference": "authoring/search_october30/research/Movable-writing-sample-source.raw",
+    "sha256": "c0bec6f79db1fb3fe04b178ee881782168865d8c0499c4e570c0b384818ddfca"
+  }
+}
