@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "checks": {
-    "targetedRegressionTests": 10,
+    "targetedRegressionTests": 11,
     "npmTestExit": 0,
     "gitDiffCheck": "passed",
     "finalWritingTestsExit": 0
@@ -10,8 +10,8 @@
   "limits": [
     "No automatic browser/Gmail interlock",
     "Human review and authorization evidence not authenticated by code",
-    "Combined PDF and non-PDF attachments not yet supported by helper; must not be omitted",
-    "Existing TLS, recipient and publication holds unchanged"
+    "Existing TLS, recipient and publication holds unchanged",
+    "Combined PDFs require explicit independently reviewed resume/cover page roles; non-PDF attachments unsupported."
   ],
   "latestCorrection": "strongFit alone does not reinstate owner hold; requiresOwnerApproval represents only a current explicit hold. Advertised hourly-rate phrase covered."
 }

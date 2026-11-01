@@ -960,3 +960,5 @@ Limit: manual truth/visual/consent judgments remain; browser/Gmail tools do not 
 The latest instruction removes the extra strongest-fit owner hold for this workflow. Implemented requiresOwnerApproval as an explicit current-hold input, independent of strongFit. Added regression test that strong fit alone does not reinstate the removed hold. Submission authority, substantive quality and recipient/TLS holds remain separate. Albourne exact approval recognized; no new attempt or code retrieval.
 
 Audit semantic correction: final70/100pay references =62numeric+8nonnumeric. KC HR hourly-rate sentence was missed by prior69keyword count. Manual review of31previous negatives found only this additional case. Historical application records unchanged; preflight pattern/test includes advertised hourly rate.
+
+Combined PDF gap resolved: selected preflight now checks exact combined bytes and explicit, independently reviewed resume/cover page roles covering every page once. Eleven targeted tests and full npm test pass. Operator must still compare actual portal selection; no automatic browser interlock.

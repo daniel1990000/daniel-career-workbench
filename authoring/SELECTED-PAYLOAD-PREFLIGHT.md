@@ -9,9 +9,10 @@ The selection JSON requires `uid`, `employer`, `requisition` (an explicit
 documented no-ID value if none exists), exact `destination`, `channel` (`email`
 or `portal`), explicit `strongFit` and `requiresOwnerApproval` booleans, and `items`. Every item has `kind`,
 `path`, `sha256`. Kinds: `email`, `inline-cover`, `resume`, `cover-letter`,
-`form-answer`. Include ALL selected text/attachments. This bounded helper does
-not yet support combined resume/cover PDFs or other file types; these require
-an equivalent exact-artifact check, not omission from the selection.
+`form-answer`, `combined-packet`. Include ALL selected text/attachments. A combined
+PDF needs explicit `resumePages` (one page) and `coverPages`, covering every page
+once; its independent receipt must confirm the same page roles. Other file types
+require an equivalent exact-artifact check, not omission from the selection.
 
 PDF items require `reviewReceipt`, using the existing verify-artifact.py schema
 and same vacancy UID. The resume must be one page and its independent receipt

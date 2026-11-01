@@ -77,5 +77,18 @@ class SelectedPreflightTests(unittest.TestCase):
         selected.inspect(self.selection);source.write_text('No question')
         with self.assertRaisesRegex(ValueError,'bytes changed'):selected.inspect(self.selection)
 
+    def test_combined_actual_pdf_requires_reviewed_page_roles(self):
+        packet=self.root/'combined.pdf'
+        with fitz.open(self.selection['items'][0]['path']) as doc:
+            page=doc.new_page()
+            font=Path(__file__).resolve().parents[2]/'dist/assets/fonts/LibreFranklin.ttf'
+            page.insert_text((50,50),'Hi team,\nResearch experience.\n'+selected.writing.CLOSING,fontname='FixtureLibre',fontfile=str(font))
+            doc.save(packet)
+        receipt=json.loads(self.receipt.read_text());receipt.update(sha256=selected.digest(packet.read_bytes()),pageCount=2,pdfPagesInspected=[1,2],resumePages=[1],coverPages=[2]);self.receipt.write_text(json.dumps(receipt))
+        self.selection['channel']='portal';self.selection['items']=[{'kind':'combined-packet','path':str(packet),'sha256':receipt['sha256'],'reviewReceipt':str(self.receipt),'resumePages':[1],'coverPages':[2]}]
+        self.assertEqual(selected.preflight(self.selection,self.review())['status'],'preflight-passed')
+        self.selection['items'][0]['coverPages']=[1,2]
+        with self.assertRaisesRegex(ValueError,'exactly once'):selected.inspect(self.selection)
+
 
 if __name__=='__main__':unittest.main()

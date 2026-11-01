@@ -50,26 +50,40 @@ def inspect(selection):
     for item in items:
         path, data = bound_file(item)
         kind = item.get('kind')
-        if kind not in ('email', 'inline-cover', 'resume', 'cover-letter', 'form-answer'):
+        if kind not in ('email', 'inline-cover', 'resume', 'cover-letter', 'combined-packet', 'form-answer'):
             raise ValueError('Only new selected application items may be checked')
-        if kind in ('resume', 'cover-letter'):
+        if kind in ('resume', 'cover-letter', 'combined-packet'):
             with fitz.open(path) as document:
                 text = '\n'.join(page.get_text() for page in document)
                 if kind == 'resume' and len(document) != 1:
                     raise ValueError('Selected resume must be one page')
+                if kind == 'combined-packet':
+                    resume_pages, cover_pages = item.get('resumePages'), item.get('coverPages')
+                    if not isinstance(resume_pages, list) or len(resume_pages) != 1 or not isinstance(cover_pages, list) or not cover_pages:
+                        raise ValueError('Combined packet needs explicit one-page resume and cover pages')
+                    pages = resume_pages + cover_pages
+                    if any(type(n) is not int for n in pages) or sorted(pages) != list(range(1, len(document)+1)):
+                        raise ValueError('Combined page roles must cover every page exactly once')
+                    resume_text = document[resume_pages[0]-1].get_text()
+                    resume_check = writing.check(resume_text, 'form-answer')
+                    if resume_check['status'] != 'passed' or writing.ROUTINE.search(resume_text):
+                        raise ValueError('Combined resume text fails writing checks')
+                    text = '\n'.join(document[n-1].get_text() for n in cover_pages)
             receipt = json.loads(Path(required_text(item, 'reviewReceipt')).read_text())
             artifact.verify(path, receipt)
             if receipt['uid'] != selection['uid']:
                 raise ValueError('Artifact review belongs to another vacancy')
-            if kind == 'resume' and receipt.get('substantiveResumeStatus') != 'passed':
+            if kind in ('resume', 'combined-packet') and receipt.get('substantiveResumeStatus') != 'passed':
                 raise ValueError('Resume completeness/balance review missing')
+            if kind == 'combined-packet' and (receipt.get('resumePages') != item['resumePages'] or receipt.get('coverPages') != item['coverPages']):
+                raise ValueError('Combined page roles do not match independent review')
         else:
             text = data.decode('utf-8')
         exceptions = item.get('exceptions', [])
         for exception in exceptions:
             bound_file({'path': exception.get('source'), 'sha256': exception.get('sourceSHA256')})
         # Resume has no letter closing, but unsolicited terms are still prohibited.
-        check_kind = 'form-answer' if kind == 'resume' else 'cover-letter' if kind == 'inline-cover' else kind
+        check_kind = 'form-answer' if kind == 'resume' else 'cover-letter' if kind in ('inline-cover', 'combined-packet') else kind
         result = writing.check(text, check_kind, exceptions)
         if kind == 'resume' and writing.ROUTINE.search(text):
             raise ValueError('Routine eligibility/pay/start text in resume')
@@ -82,9 +96,9 @@ def inspect(selection):
             raise ValueError(str(path) + ': ' + '; '.join(result['failures']))
         results.append({'kind': kind, 'path': str(path), 'sha256': digest(data), 'warnings': result['warnings']})
     kinds = [r['kind'] for r in results]
-    if kinds.count('resume') != 1 or (selection['channel'] == 'email' and kinds.count('email') != 1):
+    if kinds.count('resume') + kinds.count('combined-packet') != 1 or (selection['channel'] == 'email' and kinds.count('email') != 1):
         raise ValueError('Exactly one resume and, for email, one email body required')
-    if selection['strongFit'] and not any(k in kinds for k in ('cover-letter', 'inline-cover')):
+    if selection['strongFit'] and not any(k in kinds for k in ('cover-letter', 'inline-cover', 'combined-packet')):
         raise ValueError('Strongest-fit selection needs the cover Daniel will review')
     # Bind review to destination, role, classification, all selected bytes AND exception/source settings.
     packet_hash = digest(json.dumps(selection, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode())
