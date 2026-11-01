@@ -57,11 +57,12 @@ new draft and before selecting its final artifact.
   page coverage and vacancy binding required by AGENTS.md. Verify the actual
   submitted body/attachment matches the reviewed selection when sending is
   authorized. Never infer submission from generating or uploading a document.
-- For the strongest-fit roles, Daniel must manually review the exact final resume
-  and cover letter before submission. Present the source posting, evidence against
-  actual requirements and remaining gaps, then wait for his approval for that
-  application. Do not invent hiring probabilities or submit these packets
-  automatically. This gate does not clear other submission, recipient or TLS holds.
+- Latest 1 November correction: Daniel removed the extra strongest-fit owner-review
+  hold for the current workflow and requested occasional samples. Keep source
+  posting, factual fit and gaps available; do not invent hiring probabilities.
+  Respect any remaining explicit packet/recipient hold. This change grants no
+  broader submission authority and does not waive factual, substantive resume,
+  rendered-page, authentication or TLS requirements.
 - Preserve historical sent files and outcomes. Save new reference versions;
   no writing change authorizes resending. Show materially different approaches
   for Daniel's feedback and report major changes, minor fixes and verification.
@@ -799,7 +800,7 @@ Use one existing tracker or a simple table. No new platform is required. Preserv
 
 ## DELIVERY AND COMPLETION CHECK
 
-- 1 November clarification: concise cover letters are acceptable. The resume must be a complete, balanced one page, with truthful relevant work explained sufficiently; do not pad content or manipulate font size to fill space. Follow `authoring/SELECTED-PAYLOAD-PREFLIGHT.md` on the actual selected text and PDF bytes before each separately authorized send. Retain independent substantive/rendered review and Daniel’s exact resume-and-cover approval for strongest-fit roles. A CLI pass is not an automatic browser interlock or permission to submit.
+- 1 November clarification: concise cover letters are acceptable. The resume must be a complete, balanced one page, with truthful relevant work explained sufficiently; do not pad content or manipulate font size to fill space. Follow `authoring/SELECTED-PAYLOAD-PREFLIGHT.md` on the actual selected text and PDF bytes before each separately authorized send. Retain independent substantive/rendered review. Daniel subsequently removed the extra strongest-fit owner-review hold for the current workflow and requested occasional samples; obtain exact-packet approval only where a current explicit hold still requires it. Bounded submission authority and quality gates remain separate. A CLI pass is not an automatic browser interlock or permission to submit.
 
 - Before writing: read the relevant source and Stop Slop guidance; resolve material facts and screen the role.
 - Before delivery: check employer/role names, dates, claims, links, spelling, readability, document format and rendered layout. Confirm that Daniel can defend any behavioural example.

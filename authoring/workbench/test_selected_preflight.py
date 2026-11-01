@@ -23,7 +23,7 @@ class SelectedPreflightTests(unittest.TestCase):
         receipt={'sha256':sha,'pageCount':1,'independent':True,'factualStatus':'passed','visualStatus':'passed','uid':'role1','reviewer':'reviewer','author':'writer','receiptId':'test','candidateEvidenceRef':'fixture','vacancyEvidenceRef':'fixture','pdfPagesInspected':[1],'substantiveResumeStatus':'passed'}
         self.receipt=self.root/'receipt.json';self.receipt.write_text(json.dumps(receipt))
         self.body=self.root/'email.txt';self.body.write_text('Hi team,\nMy resume is attached.\n'+selected.writing.CLOSING)
-        self.selection={'uid':'role1','employer':'Example','requisition':'123','destination':'verified@example.test','channel':'email','strongFit':False,'items':[{'kind':'resume','path':str(pdf),'sha256':sha,'reviewReceipt':str(self.receipt)},{'kind':'email','path':str(self.body),'sha256':selected.digest(self.body.read_bytes())}]}
+        self.selection={'uid':'role1','employer':'Example','requisition':'123','destination':'verified@example.test','channel':'email','strongFit':False,'requiresOwnerApproval':False,'items':[{'kind':'resume','path':str(pdf),'sha256':sha,'reviewReceipt':str(self.receipt)},{'kind':'email','path':str(self.body),'sha256':selected.digest(self.body.read_bytes())}]}
 
     def review(self):
         return {'packetSHA256':selected.inspect(self.selection)['packetSHA256'],'reviewer':'independent','evidenceRef':'fixture','selectedPayloadMatches':True,'roleEvidenceChecked':True,'employerRequestsChecked':True,'resumeCompleteBalanced':True,'allRenderedPagesReviewed':True}
@@ -45,7 +45,7 @@ class SelectedPreflightTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Manual review'):selected.preflight(self.selection,review)
 
     def test_advertised_pay_and_numeric_pay_rejected(self):
-        for sentence in ['Your advertised pay is within my expectations.','I seek CAD55,000 annual base.']:
+        for sentence in ['Your advertised pay is within my expectations.','The advertised hourly rate is within my expectations.','I seek CAD55,000 annual base.']:
             self.body.write_text(sentence+'\n'+selected.writing.CLOSING);self.selection['items'][1]['sha256']=selected.digest(self.body.read_bytes())
             with self.assertRaisesRegex(ValueError,'routine'):selected.inspect(self.selection)
 
@@ -59,11 +59,17 @@ class SelectedPreflightTests(unittest.TestCase):
 
     def test_strong_fit_requires_exact_owner_approval(self):
         cover=self.root/'cover.txt';cover.write_text('Hi team,\nResearch experience supports the duties.\n'+selected.writing.CLOSING)
-        self.selection['items'].append({'kind':'inline-cover','path':str(cover),'sha256':selected.digest(cover.read_bytes())});self.selection['strongFit']=True
+        self.selection['items'].append({'kind':'inline-cover','path':str(cover),'sha256':selected.digest(cover.read_bytes())});self.selection['strongFit']=True;self.selection['requiresOwnerApproval']=True
         review=self.review()
         with self.assertRaisesRegex(ValueError,'Daniel approval'):selected.preflight(self.selection,review)
         approval={'packetSHA256':review['packetSHA256'],'approved':True,'userMessageRef':'fixture explicit packet approval'}
         self.assertEqual(selected.preflight(self.selection,review,approval)['status'],'preflight-passed')
+
+    def test_strong_fit_does_not_reinstate_removed_owner_hold(self):
+        cover=self.root/'cover.txt';cover.write_text('Research evidence.\n'+selected.writing.CLOSING)
+        self.selection['items'].append({'kind':'inline-cover','path':str(cover),'sha256':selected.digest(cover.read_bytes())})
+        self.selection['strongFit']=True
+        self.assertEqual(selected.preflight(self.selection,self.review())['status'],'preflight-passed')
 
     def test_form_answer_requires_bound_question(self):
         answer=self.root/'answer.txt';answer.write_text('55000');source=self.root/'source.txt';source.write_text('Expected annual salary?')

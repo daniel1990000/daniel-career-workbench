@@ -41,8 +41,8 @@ def inspect(selection):
         required_text(selection, key)
     if selection['channel'] not in ('email', 'portal'):
         raise ValueError('Unknown channel')
-    if type(selection.get('strongFit')) is not bool:
-        raise ValueError('Explicit strongFit review classification required')
+    if type(selection.get('strongFit')) is not bool or type(selection.get('requiresOwnerApproval')) is not bool:
+        raise ValueError('Explicit fit classification and current owner-approval requirement required')
     items = selection.get('items')
     if not isinstance(items, list) or not items:
         raise ValueError('No selected artifacts')
@@ -100,9 +100,9 @@ def preflight(selection, manual_review, owner_approval=None):
     for field in ('selectedPayloadMatches', 'roleEvidenceChecked', 'employerRequestsChecked', 'resumeCompleteBalanced', 'allRenderedPagesReviewed'):
         if manual_review.get(field) is not True:
             raise ValueError('Manual review missing: ' + field)
-    if selection['strongFit']:
+    if selection['requiresOwnerApproval']:
         if not isinstance(owner_approval, dict) or owner_approval.get('packetSHA256') != result['packetSHA256'] or owner_approval.get('approved') is not True:
-            raise ValueError('Daniel approval of exact strongest-fit packet required')
+            raise ValueError('Daniel approval of this explicitly held exact packet required')
         required_text(owner_approval, 'userMessageRef')
     result['status'] = 'preflight-passed'
     result['limits'] = 'Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action.'

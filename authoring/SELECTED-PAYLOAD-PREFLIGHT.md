@@ -7,7 +7,7 @@ returns a packet hash and exit2: manual review is still required.
 
 The selection JSON requires `uid`, `employer`, `requisition` (an explicit
 documented no-ID value if none exists), exact `destination`, `channel` (`email`
-or `portal`), explicit `strongFit` boolean and `items`. Every item has `kind`,
+or `portal`), explicit `strongFit` and `requiresOwnerApproval` booleans, and `items`. Every item has `kind`,
 `path`, `sha256`. Kinds: `email`, `inline-cover`, `resume`, `cover-letter`,
 `form-answer`. Include ALL selected text/attachments. This bounded helper does
 not yet support combined resume/cover PDFs or other file types; these require
@@ -33,9 +33,9 @@ the independent reviewer records a JSON file with `packetSHA256`, `reviewer`,
 `selectedPayloadMatches`, `roleEvidenceChecked`, `employerRequestsChecked`,
 `resumeCompleteBalanced`, `allRenderedPagesReviewed`.
 
-Run again with `--review review.json`. For strongest-fit applications also pass
+Run again with `--review review.json`. Only when a current explicit owner-review hold applies, set `requiresOwnerApproval` true and also pass
 `--owner-approval approval.json`: `packetSHA256`, `approved: true` and
-`userMessageRef` to Daniel's actual approval of the exact resume+cover packet.
+`userMessageRef` to Daniel's actual approval of the exact resume+cover packet. Strong fit alone no longer creates an extra owner-review hold in the current workflow; Daniel requested occasional samples instead. This does not expand submission authority or remove substantive quality and recipient-specific holds.
 Cover-only feedback is not packet approval. Changing text, file bytes, recipient,
 role or selection settings invalidates the previous review binding.
 

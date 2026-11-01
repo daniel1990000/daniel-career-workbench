@@ -11,7 +11,7 @@ KINDS = ('email', 'cover-letter', 'form-answer', 'historical', 'source')
 ROUTINE = re.compile(
     r'\b(?:work\s+(?:permit|authori[sz]ation)|(?:authori[sz]ed|eligible|right)\s+to\s+work|'
     r'sponsor(?:ship|ed|ing)?|permit\s+(?:expiry|expires|valid|until|through)|'
-    r'(?:CAD|C\$)\s*\$?\s*\d[\d,.]*|advertised\s+(?:pay|salary)|annual\s+base|'
+    r'(?:CAD|C\$)\s*\$?\s*\d[\d,.]*|advertised\s+(?:pay|salary|hourly\s+rate)|annual\s+base|'
     r'(?:salary|compensation|pay)\s+(?:expectation\w*|requirement\w*)|'
     r'(?:available|availability)\s+(?:to\s+start\s+)?immediately|immediate\s+(?:start|availability)|'
     r'(?:start|begin)\s+immediately)\b', re.I)
