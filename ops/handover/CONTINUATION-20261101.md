@@ -1,3 +1,5 @@
+Latest ownership update — 1 November 2026: both Dot browser workers are confirmed stopped and will not resume. Neither AGCO 1117 nor Altus R0014058 attempted final submission. A new owner may continue after inspecting current draft/authentication/history and resolving required approvals. AGCO attachment presence and Altus authentication state remain unknown. Read `ops/handover/WORKER-STOP-CHECKPOINT-20261101.txt` for the final facts; it supersedes earlier pending-worker status below. Count remains 219 confirmed, 28 uncertain excluded.
+
 # Career continuation — 1 November 2026, 19:50 UTC
 
 ## Startup and source precedence
