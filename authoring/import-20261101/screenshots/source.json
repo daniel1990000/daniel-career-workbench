@@ -1,0 +1,3041 @@
+{
+  "scope": "Parent visual transcription only; no current availability or suitability certification. Capture date unknown; relative dates preserved.",
+  "sourceThread": "01a18c5c-9c34-7668-bf53-44caeeaf80d2",
+  "captureDate": null,
+  "receivedDate": "2026-11-01",
+  "reportedCounts": {
+    "screenshots": 36,
+    "rawObservationsIncludingFragments": 224,
+    "titleBearingCards": 207,
+    "untitledEdgeOrContinuationObservations": 17,
+    "identifiableLeadCandidates": 184,
+    "unresolvedFragmentGroups": 18,
+    "unresolvedTitleOnlyGroups": 3,
+    "mergedDuplicateOrContinuationObservations": 22,
+    "possibleDuplicateGroupsRetainedSeparately": 6
+  },
+  "chunks": [
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-1.json",
+      "sha256": "5e5b7394e21f3c01f2c1e423be712487768e236e4610f70979f354de425b20d5",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-2.json",
+      "sha256": "d30f05ae78f6f9149fd282f72fecdbb31b426fdd6f7115feb992be87abfa173d",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-3.json",
+      "sha256": "aff85bc898ca26bcf61fb8cca8127dd54e7b72a16177b181b5613705d464b0f4",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-4.json",
+      "sha256": "0c3057046e9aac343d9d482873b03459bb920677a0cf9c7129693ceb835fa70a",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-5.json",
+      "sha256": "79890199f5f822af1d25ee73a1549e64281124f0eb18d9b5558b41d2653b88d9",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-6.json",
+      "sha256": "bf47d8b29ca0ebb4435efb2d57be204a085f7d2dc23c595beeaaf19593468190",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-7.json",
+      "sha256": "9ee962c4156e5e1efca647327855fa269226598bad4c88bb5b4ba27492cbfa9f",
+      "records": 25
+    },
+    {
+      "path": "authoring/import-20261101/screenshots/chunk-8.json",
+      "sha256": "af0d79c3f810331649202a8bf82ad4a2dbeccb4fc48d1f185a9a591aaab206bf",
+      "records": 9
+    }
+  ],
+  "leads": [
+    {
+      "id": "SSJ-20261101-001",
+      "employer": "HDR",
+      "role": "Transportation Planning Co-op (PEY)",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-002",
+      "employer": "Arcadis",
+      "role": "Junior Environmental Scientist",
+      "location": "Markham, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "19 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-003",
+      "employer": "Newcomer Women's Services Toronto",
+      "role": "Research Assistant (Temporary)",
+      "location": "North York, ON",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8",
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-004",
+      "employer": "Resource Innovations",
+      "role": "Energy Engineering Intern",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "15 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-005",
+      "employer": "EDF power solutions North America",
+      "role": "Intern - Canada and North East Development -Winter 2027 [Hybrid]",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-006",
+      "employer": "CSA Testing &amp; Certification",
+      "role": "Water Quality Co-op Student",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_c22e98f16d8481919e09229e01460df8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-007",
+      "employer": "Omnicom Media",
+      "role": "Research Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_f3d6885918388191847460481b908df7"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-008",
+      "employer": "UHN Foundation",
+      "role": "Prospect Research Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_f3d6885918388191847460481b908df7"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-009",
+      "employer": "Graham",
+      "role": "Research Analyst - Gracorp",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_f3d6885918388191847460481b908df7"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-010",
+      "employer": "Ipsos in Canada",
+      "role": "Market Research Analyst, Innovation",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_f3d6885918388191847460481b908df7"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-011",
+      "employer": "Albourne",
+      "role": "Operational Due Diligence Associate Analyst (New Grad Opportunity)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "60K CAD/yr - 75K CAD/yr + Bonus"
+      ],
+      "date": null,
+      "sourceIDs": [
+        "libfile_f3d6885918388191847460481b908df7"
+      ],
+      "uncertainty": [
+        "Bottom of card obscured by job-alert banner; posted date not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-012",
+      "employer": "Environics Research",
+      "role": "Senior Research Associate - Public Affairs",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "75K CAD/yr - 90K CAD/yr + Bonus"
+      ],
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_4979fa8638e48191bad74ababf8de936"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-013",
+      "employer": "Intercept",
+      "role": "Strategist",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_4979fa8638e48191bad74ababf8de936"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-014",
+      "employer": "CAA Club Group",
+      "role": "Market Research Specialist (contract)",
+      "location": "Vaughan, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_4979fa8638e48191bad74ababf8de936"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-015",
+      "employer": "Pelmorex",
+      "role": "Marketing Research Analyst - Bilingual (Analyste en recherche marketing)",
+      "location": "Oakville, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_4979fa8638e48191bad74ababf8de936"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-016",
+      "employer": "BMO",
+      "role": "Climate Risk Analytics &amp; Reporting, Analyst ( New or Recent Graduate Opportunity) Immediate Start Date",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_4979fa8638e48191bad74ababf8de936"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-017",
+      "employer": "Fitch Ratings",
+      "role": "Sustainability Analyst (TOR)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-018",
+      "employer": "Suslop Inc.",
+      "role": "Senior Consultant",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-019",
+      "employer": "CAA Club Group",
+      "role": "Product Analyst",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-020",
+      "employer": "PTAG",
+      "role": "Workforce Intelligence Analyst",
+      "location": "Markham, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-021",
+      "employer": "FirstService Residential Canada",
+      "role": "Sustainability Specialist",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-022",
+      "employer": "Kensington",
+      "role": "Marketing Insights &amp; Reporting Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09",
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [
+        "Top-edge age fragment, consistent with Kensington card at bottom of 29336.png"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-023",
+      "employer": "OMD",
+      "role": "Business Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_f1e8f039b3088191b7359d27fbb20d09",
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [
+        "Bottom-edge title visible; other fields obscured. Same title and red logo as next screenshot's OMD card"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-024",
+      "employer": "Echelon Insurance",
+      "role": "Product Analyst",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-025",
+      "employer": "PepsiCo",
+      "role": "Customer Service Asst Analyst",
+      "location": "Mississauga, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_148f73b723d48191a269ec297d5a1219",
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-026",
+      "employer": "Fidelity Canada",
+      "role": "Equity Research Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-027",
+      "employer": "QuadReal Property Group",
+      "role": "Analyst, Sustainability",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-028",
+      "employer": "The Alcohol and Gaming Commission of Ontario",
+      "role": "Advisor, Strategic Planning",
+      "location": "North York, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_148f73b723d48191a269ec297d5a1219"
+      ],
+      "uncertainty": [
+        "Bottom of card obscured; posted date not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-029",
+      "employer": "NVA Canada",
+      "role": "Pricing Analyst",
+      "location": "Oakville, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [
+        "Top of title clipped by header; visible text reads Pricing Analyst"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-030",
+      "employer": "Cushman &amp; Wakefield",
+      "role": "Research Analyst - Valuation &amp; Advisory",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-031",
+      "employer": "Aon",
+      "role": "Early Careers: Associate, Investment Consulting",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-032",
+      "employer": "Marsh",
+      "role": "Talent &amp; Rewards Consulting Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-033",
+      "employer": "Siemens",
+      "role": "Strategic Pricing Analyst, New Grad Opportunity, (12 months contract)",
+      "location": "Oakville, ON (On-site)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_8adfc8376b348191b8b628f0ab611ec3"
+      ],
+      "uncertainty": [
+        "Bottom of card obscured; posted date not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-034",
+      "employer": "Newmark",
+      "role": "Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-035",
+      "employer": "Mosaic North America",
+      "role": "Analytics and Insights Analyst (CPG)",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-036",
+      "employer": "WCG Services",
+      "role": "Labour Market Information Specialist",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-037",
+      "employer": "BDO Canada",
+      "role": "Funding Analyst (BDO GrantMatch)",
+      "location": "Oakville, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-038",
+      "employer": "BDO Canada",
+      "role": "Funding Analyst (BDO GrantMatch)",
+      "location": "Barrie, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-039",
+      "employer": "United Way Greater Toronto",
+      "role": "Manager, Research and Evaluation",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "75K CAD/yr - 85K CAD/yr"
+      ],
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-040",
+      "employer": "eCampusOntario",
+      "role": "Data Scientist, Research and Foresight",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "67.9K CAD/yr - 84.9K CAD/yr"
+      ],
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_350ae69d3f8481918ddadc03741b41e2",
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [
+        "Bottom-edge title and logo visible; employer and other fields obscured. Continued card at top of 29340.png",
+        "Top-edge card: title above crop; continuation of Data Scientist, Research and Foresight card in 29339.png (matching logo and sequence)"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-041",
+      "employer": "Bell",
+      "role": "2027 Graduate Program - Corporate Strategy, Value Creation &amp; Business Transformation Analyst",
+      "location": "Mississauga, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-042",
+      "employer": "Ferrero",
+      "role": "CSU Specialist",
+      "location": "North York, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-043",
+      "employer": "Workplace Safety and Insurance Board (WSIB)",
+      "role": "People Reporting &amp; Analytics Specialist",
+      "location": "Greater Toronto Area, Canada",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-044",
+      "employer": "The Kitchen North America",
+      "role": "Insights Analyst, Social Listening",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_d1378c3edc708191a1adcd02b66499c0"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-045",
+      "employer": "ZS",
+      "role": "Commercial Strategy Associate Consultant- Non- Life Sciences",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-046",
+      "employer": "Stok",
+      "role": "Carbon Services, Embodied Carbon Analyst",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-047",
+      "employer": "ZS",
+      "role": "Strategy Insights &amp; Planning Associate",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-048",
+      "employer": "Kroll",
+      "role": "Associate, Investigation Diligence &amp; Compliance (Core)",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-049",
+      "employer": "Porter Airlines Inc.",
+      "role": "CX Intelligence Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+      ],
+      "uncertainty": [
+        "Bottom of card obscured; posted date clipped and unreadable"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-050",
+      "employer": "BCU Financial Group",
+      "role": "Business Insights Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [
+        "Actively reviewing applicants; Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-051",
+      "employer": "King International Advisory Group",
+      "role": "Intelligence Analyst (OSINT)",
+      "location": "Richmond Hill, ON (On-site)",
+      "pay": null,
+      "date": [
+        "4 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-052",
+      "employer": "EY",
+      "role": "Consultant, Strategy &amp; Value Creation (Toronto)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-053",
+      "employer": "Canadian Blood Services",
+      "role": "Analyst - Donor &amp; Business Intelligence (DECR)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-054",
+      "employer": "Kinross Gold Corporation",
+      "role": "Analyst Intern - Sustainability Engineering (12 - 18 months)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [
+        "Viewed"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-055",
+      "employer": "HOOPP (Healthcare of Ontario Pension Plan)",
+      "role": "Analyst, Real Estate",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_392d2f7b586c8191a7f1736876ff9233",
+        "libfile_4a14d2762d4c8191a1ac786b75a16d78"
+      ],
+      "uncertainty": [
+        "Bottom of card obscured; posted date not visible",
+        "Bottom clipped"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-056",
+      "employer": "Acosta",
+      "role": "Category Analyst - CPG Grocery",
+      "location": "Markham, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [
+        "Title partially clipped at top; readable; Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-057",
+      "employer": "ZS",
+      "role": "Decision Analytics Associate",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-058",
+      "employer": "Altus Group",
+      "role": "Real Estate Valuation Analyst (Toronto, ON)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "14 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-059",
+      "employer": "University Health Network",
+      "role": "Research Analyst I",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-060",
+      "employer": "Northland Power Inc.",
+      "role": "Analyst, Market Operations and Optimization",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-061",
+      "employer": "Fidelity Canada",
+      "role": "Data &amp; Visual Insights Analyst",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-062",
+      "employer": "Porter Airlines Inc.",
+      "role": "Analyst, Sales Performance",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-063",
+      "employer": "The Magnum Ice Cream Company",
+      "role": "Ice Cream Canada Associate Category Insights Manager",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-064",
+      "employer": "Winchesters",
+      "role": "Investment Associate",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "105K CAD/yr - 125K CAD/yr"
+      ],
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5"
+      ],
+      "uncertainty": [
+        "Actively reviewing applicants; Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-065",
+      "employer": "HR Associates",
+      "role": "Senior Data Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-066",
+      "employer": "Essity",
+      "role": "Senior Insights Analyst - Consumer, Shopper &amp; Market",
+      "location": "Oakville, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "10 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-067",
+      "employer": "Point72",
+      "role": "Entry-Level Quantitative Researcher",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_a72e04b791d88191b5617ef5ce407dc5",
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [
+        "Bottom clipped; complete continuation in 29346.png"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-068",
+      "employer": "EVERSANA",
+      "role": "Associate Manager, Market Access &amp; Pricing",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [
+        "Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-069",
+      "employer": "CEM",
+      "role": "Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-070",
+      "employer": "Mosaic North America",
+      "role": "Client Data Analyst II",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-071",
+      "employer": "BDO Canada",
+      "role": "Bilingual Funding Analyst (BDO GrantMatch)",
+      "location": "Barrie, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-072",
+      "employer": "SS&amp;C Technologies",
+      "role": "Analyst, Risk Analytics &amp; Performance",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_dbd785fd3aa88191aab1601d692e328c"
+      ],
+      "uncertainty": [
+        "Bottom clipped"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-073",
+      "employer": "Raymond James Ltd.",
+      "role": "Portfolio Associate, Advisory",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62"
+      ],
+      "uncertainty": [
+        "Actively reviewing applicants; Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-074",
+      "employer": "Durham Community Health Centre",
+      "role": "Data Analyst - EPESI (Enterprise Performance Evaluation &amp; Strategic Initiative)",
+      "location": "Pickering, ON (On-site)",
+      "pay": null,
+      "date": [
+        "5 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62"
+      ],
+      "uncertainty": [
+        "Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-075",
+      "employer": "Guidehouse",
+      "role": "Senior Consultant – Energy Providers",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-076",
+      "employer": "Pattern Energy",
+      "role": "Senior Analyst, Finance",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-077",
+      "employer": "DNV",
+      "role": "Senior Solar Energy Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62",
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-078",
+      "employer": "CAA Club Group",
+      "role": "Bilingual Analyst - Special Investigations Unit (ON)",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_981fe7ede4508191a07887b9429e8b62",
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [
+        "Bottom clipped title; continuation in 29348.png"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-079",
+      "employer": "Agilent Technologies",
+      "role": "CX Data &amp; Intelligence Analyst",
+      "location": "Mississauga, ON (Remote)",
+      "pay": null,
+      "date": [
+        "7 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-080",
+      "employer": "BMO Capital Markets",
+      "role": "Equity Research Associate – Metals &amp; Mining",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-081",
+      "employer": "Fiscal AI",
+      "role": "Equity Research Analyst",
+      "location": "Toronto, ON (Remote)",
+      "pay": [
+        "95K CAD/yr - 125K CAD/yr"
+      ],
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [
+        "Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-082",
+      "employer": "Agentis Capital",
+      "role": "Analyst - Principal Investments",
+      "location": "Toronto, ON (On-site)",
+      "pay": [
+        "125K CAD/yr - 125K CAD/yr"
+      ],
+      "date": null,
+      "sourceIDs": [
+        "libfile_a776a3504f0c8191b6432c9152f3358b"
+      ],
+      "uncertainty": [
+        "Bottom clipped; salary visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-083",
+      "employer": "Bimbo Canada",
+      "role": "Analyst, Revenue Growth Management",
+      "location": "Etobicoke, ON (On-site)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-084",
+      "employer": "Fidelity Canada",
+      "role": "Analyst Advanced Analytics",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-085",
+      "employer": "Durham Community Health Centre",
+      "role": "Data Analyst - EPESI (Enterprise Performance Evaluation &amp; Strategic Initiative)",
+      "location": "Oshawa, ON (On-site)",
+      "pay": null,
+      "date": [
+        "5 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [
+        "Easy Apply; different visible location from Pickering entry; do not silently merge"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-086",
+      "employer": "PHD",
+      "role": "Senior Analyst, Marketing Science",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-087",
+      "employer": "Mattr",
+      "role": "International Business Strategy and Planning Analyst - Canada or US based",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-088",
+      "employer": "Sagard",
+      "role": "Associate, Portfolio &amp; Market Intelligence",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "10 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_f740438d90208191ad70cabe81a7ec41"
+      ],
+      "uncertainty": [
+        "Bottom clipped; date readable"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-089",
+      "employer": "Metrolinx",
+      "role": "Senior Advisor, GO Market Development",
+      "location": "Greater Toronto Area, Canada (On-site)",
+      "pay": [
+        "$93.8K/yr - $127.5K/yr"
+      ],
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_d9565694e85c8191b266788e8e1de0b5"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-090",
+      "employer": "Autodesk",
+      "role": "AI Market and Competitive Intelligence Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_d9565694e85c8191b266788e8e1de0b5"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-091",
+      "employer": "FinDev Canada",
+      "role": "Analyst, Investments",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": [
+        "65.2K CAD/yr - 86.9K CAD/yr"
+      ],
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_d9565694e85c8191b266788e8e1de0b5"
+      ],
+      "uncertainty": [
+        "Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-092",
+      "employer": "Lyft",
+      "role": "Analytics Lead, SCC",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_d9565694e85c8191b266788e8e1de0b5",
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-093",
+      "employer": "McCarthy Tétrault",
+      "role": "Legal Research Specialist",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "16 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_d9565694e85c8191b266788e8e1de0b5",
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [
+        "Bottom clipped; continuation in 29351.png",
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-094",
+      "employer": "Canadian Tire Corporation",
+      "role": "Senior Analyst",
+      "location": "Oakville, ON",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-095",
+      "employer": "CIRO / OCRI",
+      "role": "Intelligence Analyst, Investigations",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-096",
+      "employer": "University Health Network",
+      "role": "Business Analyst, Transformation and Innovation",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-097",
+      "employer": "BMO",
+      "role": "Canadian Fundamental Equities - Analyst – Resources, Global Asset Management",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_e12624f4a8848191b8c61702062f231d"
+      ],
+      "uncertainty": [
+        "Bottom clipped"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-098",
+      "employer": "Exiger",
+      "role": "Associate, Research &amp; Delivery (Arabic)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-099",
+      "employer": "WTW",
+      "role": "Senior Analyst, Affinity",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-100",
+      "employer": "Metrolinx",
+      "role": "Senior Advisor,Rapid Transit Insights",
+      "location": "Greater Toronto Area, Canada (On-site)",
+      "pay": [
+        "$93.8K/yr - $127.5K/yr"
+      ],
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6"
+      ],
+      "uncertainty": [
+        "Title displayed without space after comma"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-101",
+      "employer": "Porter Airlines Inc.",
+      "role": "Analyst, Ancillary Revenue Optimization",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "4 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-102",
+      "employer": "PwC Canada",
+      "role": "Real Estate Valuations Associate",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-103",
+      "employer": "People Corporation",
+      "role": "Investment Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_32bb77c2f908819192ef67249f4c13b6",
+        "libfile_fc5f21fa99d0819184abe5eeb251f904"
+      ],
+      "uncertainty": [
+        "Bottom clipped; location/date not readable",
+        "Top title slightly clipped but readable"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-104",
+      "employer": "Deloitte",
+      "role": "Senior Specialist, Client &amp; Market Analytics",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_fc5f21fa99d0819184abe5eeb251f904"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-105",
+      "employer": "RAPP",
+      "role": "Senior Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_fc5f21fa99d0819184abe5eeb251f904"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-106",
+      "employer": "Raymond James Ltd.",
+      "role": "Portfolio Advisory Associate",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_fc5f21fa99d0819184abe5eeb251f904"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-107",
+      "employer": "Charles River Associates",
+      "role": "(2027 PhD/ABD graduates) Economic Consulting Senior Associate - Canada",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_fc5f21fa99d0819184abe5eeb251f904"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-108",
+      "employer": "Scotiabank",
+      "role": "Equity Research Associate Gold and Precious Metals and Minerals Toronto",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_fc5f21fa99d0819184abe5eeb251f904",
+        "libfile_be5e7f9f8f608191b029761d23357626"
+      ],
+      "uncertainty": [
+        "Bottom clipped; repeated in 29354"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-109",
+      "employer": "IPEX by Aliaxis",
+      "role": "Market Strategy Insights Manager***Gestionnaire des analyses stratégiques de marché",
+      "location": "Oakville, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_be5e7f9f8f608191b029761d23357626"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-110",
+      "employer": "North York General Hospital",
+      "role": "Analytics Consultant, Decision Support, Business Intelligence - FT (J0426-0587)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_be5e7f9f8f608191b029761d23357626"
+      ],
+      "uncertainty": [],
+      "jobIDs": [
+        "J0426-0587"
+      ]
+    },
+    {
+      "id": "SSJ-20261101-111",
+      "employer": "goeasy Ltd.",
+      "role": "Collections Strategy Analyst (Analytics)",
+      "location": "Mississauga, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_be5e7f9f8f608191b029761d23357626"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-112",
+      "employer": "Deloitte",
+      "role": "Senior Specialist, Market Model",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_be5e7f9f8f608191b029761d23357626"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-113",
+      "employer": "CI Financial",
+      "role": "Investment Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_be5e7f9f8f608191b029761d23357626",
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [
+        "Bottom clipped; repeated in 29355"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-114",
+      "employer": "Northbridge Financial Corporation",
+      "role": "Senior Analyst, Strategy &amp; Corporate Development (18-Month Contract)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-115",
+      "employer": "TBWA\\Worldwide",
+      "role": "Data Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-116",
+      "employer": "Freudenberg Home and Cleaning Solutions",
+      "role": "Category Insights Manager - Canada (GTA)",
+      "location": "Greater Toronto Area, Canada (Remote)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-117",
+      "employer": "Capital Project Management, Inc.® (CPMI)",
+      "role": "Construction Forensic Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [
+        "Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-118",
+      "employer": "Deloitte",
+      "role": "Spécialiste principale ou spécialiste principal, Analytique de données de clients et du marché",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_d5b80d298f44819180b5c3ce240e7b62"
+      ],
+      "uncertainty": [
+        "Be an early applicant; bottom card clipped"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-119",
+      "employer": "CI Financial",
+      "role": "Investment Analyst",
+      "location": "North York, ON",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_d99020539954819196652fdfe8b63553"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-120",
+      "employer": "Ontario Health | Santé Ontario",
+      "role": "Senior Analyst, Clinical Analytics (Data Analysis, Reporting and Methodology)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_d99020539954819196652fdfe8b63553"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-121",
+      "employer": "TMX Group",
+      "role": "Senior Information Analyst, Investigative Services (12 Months Contract)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_d99020539954819196652fdfe8b63553"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-122",
+      "employer": "IQVIA",
+      "role": "Consultant associé, Services de conseil et d’analyse / Associate Consultant, Consulting &amp; Analytics Services",
+      "location": "Mississauga, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_d99020539954819196652fdfe8b63553"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-123",
+      "employer": "Secretariat",
+      "role": "Associate, Damages and Valuations",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_d99020539954819196652fdfe8b63553"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-124",
+      "employer": "Flexpipe",
+      "role": "International Business Strategy and Planning Analyst - Canada based",
+      "location": "Concord, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-125",
+      "employer": "Affirm",
+      "role": "Analytics Lead, Full Stack",
+      "location": "Oshawa, ON (Remote)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-126",
+      "employer": "The Home Depot Canada",
+      "role": "ECommerce Brand Advocate Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-127",
+      "employer": "Empire Life",
+      "role": "Investment Analyst - US Equities",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [
+        "Actively reviewing applicants; Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-128",
+      "employer": "Bloomberg",
+      "role": "Bloomberg Economics Canada Economist",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-129",
+      "employer": "University Pension Plan Ontario",
+      "role": "Senior Analyst, Infrastructure",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_b6b68162a74c81918f8a115035bf242c"
+      ],
+      "uncertainty": [
+        "Bottom clipped"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-130",
+      "employer": "MNP",
+      "role": "Analyst, Transfer Pricing",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_a6f57aef648c8191928a14ff17732819"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-131",
+      "employer": "Morningstar",
+      "role": "Senior Analyst, Private Corporate Credit",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_a6f57aef648c8191928a14ff17732819"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-132",
+      "employer": "IQVIA",
+      "role": "Consultant, Services de conseil et d’analyse / Consultant, Consulting &amp; Analytics Services",
+      "location": "Mississauga, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_a6f57aef648c8191928a14ff17732819"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-133",
+      "employer": "Kinross Gold Corporation",
+      "role": "Analyst Intern - Technical Services (16 months)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_a6f57aef648c8191928a14ff17732819"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-134",
+      "employer": "Intercept",
+      "role": "Senior Strategist",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_a6f57aef648c8191928a14ff17732819"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-135",
+      "employer": "Stifel Financial Corp.",
+      "role": "Analyst, Investment Banking - Diversified Industries",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-136",
+      "employer": "NSUS Group",
+      "role": "Associate Poker Analyst",
+      "location": "North York, ON (On-site)",
+      "pay": [
+        "55K CAD/yr - 70K CAD/yr"
+      ],
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-137",
+      "employer": "Acosta",
+      "role": "Category Analyst - CPG Grocery",
+      "location": "Georgetown, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-138",
+      "employer": "BST Canada Ltd",
+      "role": "ACQUISITION ANALYST - REAL ESTATE",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d"
+      ],
+      "uncertainty": [
+        "Actively reviewing applicants; Easy Apply"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-139",
+      "employer": "Deloitte",
+      "role": "Spécialiste principale ou spécialiste principal, Modèle de marché",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-140",
+      "employer": "Affirm",
+      "role": "Senior Analyst",
+      "location": "Oshawa, ON (Remote)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_b17d20902be8819196ba5f30f7824a6d",
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [
+        "Bottom clipped; repeated in 29360"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-141",
+      "employer": "Porter Airlines Inc.",
+      "role": "Analyst, Revenue Management - Inventory",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-142",
+      "employer": "Acosta",
+      "role": "Category Analyst - CPG Grocery",
+      "location": "North York, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [
+        "Be an early applicant"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-143",
+      "employer": "Ontario Teachers' Pension Plan",
+      "role": "Investment Associate, Risk - Models (18-months contract)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-144",
+      "employer": "HOOPP (Healthcare of Ontario Pension Plan)",
+      "role": "Principal, Sustainable Investing",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 month ago"
+      ],
+      "sourceIDs": [
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-145",
+      "employer": "Affirm",
+      "role": "Senior Analyst",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_cc9714f01b5c81918e0eed72bed800c8"
+      ],
+      "uncertainty": [
+        "Bottom clipped; next screenshot continuation shows 1 week ago"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-146",
+      "employer": "Toronto Pearson International Airport",
+      "role": "Senior Capacity Planning Analyst",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_c11986807f988191a5a2810cc870e1a4"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-147",
+      "employer": "BMO",
+      "role": "Investment Analyst, Fixed Income &amp; Credit Strategies, Burgundy Asset Management",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_c11986807f988191a5a2810cc870e1a4"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-148",
+      "employer": "Scotiabank",
+      "role": "Manager, Portfolio Analytics &amp; Insights",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_c11986807f988191a5a2810cc870e1a4"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-149",
+      "employer": "Norton Rose Fulbright",
+      "role": "Senior Client Insights Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_c11986807f988191a5a2810cc870e1a4"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-150",
+      "employer": "Fitch Ratings",
+      "role": "Senior Credit Analyst - Funds &amp; Asset Management - Toronto",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_c11986807f988191a5a2810cc870e1a4"
+      ],
+      "uncertainty": [
+        "Date at bottom edge but readable"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-151",
+      "employer": "Takeda Canada Inc.",
+      "role": "Insights &amp; Analytics Manager",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_ab181d8879d08191b6b8f63f02a7b4bd",
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [
+        "Full-time; 83 people clicked apply; Promoted by hirer; Responses managed off LinkedIn; description loading/not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-152",
+      "employer": "FSi (Fresh Squeezed Ideas)",
+      "role": "Commercial Intelligence Lead",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-153",
+      "employer": "Lakeridge Health",
+      "role": "260002833 - Decision Support Analyst",
+      "location": "Whitby, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [],
+      "jobIDs": [
+        "260002833"
+      ]
+    },
+    {
+      "id": "SSJ-20261101-154",
+      "employer": "Canadian Tire Corporation",
+      "role": "Senior Analyst, Market Intelligence",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-155",
+      "employer": "Lyft",
+      "role": "Analytics Lead, Central Market Management",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-156",
+      "employer": "Lightspeed Commerce",
+      "role": "Enterprise Strategy Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_5934c3ee60048191aca04d23afc05582"
+      ],
+      "uncertainty": [
+        "Bottom of card clipped; posting age not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-157",
+      "employer": "Reach3 Insights",
+      "role": "Senior Research Consultant",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-158",
+      "employer": "BMO",
+      "role": "Investment Banking Analyst, Merger and Acquisitions (M&amp;A)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-159",
+      "employer": "DNV",
+      "role": "Senior Wind Energy Analyst",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-160",
+      "employer": "Fitch Ratings",
+      "role": "US Corporates - Credit Analyst, Director - Legal - Leveraged Finance - Toronto",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "12 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-161",
+      "employer": "Murchison",
+      "role": "junior financial analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-162",
+      "employer": "CIRO / OCRI",
+      "role": "Analyste de l’information",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_c64c38f35b508191bffa659297c053e3"
+      ],
+      "uncertainty": [
+        "Bottom of card clipped; posting age not legible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-163",
+      "employer": "BLAZESOFT",
+      "role": "Senior Data Analyst (Gaming)",
+      "location": "Vaughan, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-164",
+      "employer": "Connor, Clark &amp; Lunn Financial Group (CC&amp;L)",
+      "role": "Associate, Investment Solutions",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-165",
+      "employer": "Tangerine",
+      "role": "Manager, Client Insights - 18-month contract - Tangerine",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-166",
+      "employer": "EverCommerce",
+      "role": "EverPro - Senior Associate, Planning and Insights (Remote, Ontario/Canada)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "4 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-167",
+      "employer": "VGW",
+      "role": "Senior Insights Analyst (Player Analytics and Economy)",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-168",
+      "employer": "Viral Nation",
+      "role": "Analytics Lead",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-169",
+      "employer": "Autodesk",
+      "role": "Principal People Insights Partner",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "1 day ago"
+      ],
+      "sourceIDs": [
+        "libfile_bbc24cea852881919a8fd168c1948d7c",
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [
+        "Bottom of card clipped; posting age not visible"
+      ],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-170",
+      "employer": "Fitch Ratings",
+      "role": "Structured Finance - Structured Credit &amp; CLOs, Associate Director (Toronto)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_bbc24cea852881919a8fd168c1948d7c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-171",
+      "employer": "Autodesk",
+      "role": "AI Capability &amp; Value Strategy Lead",
+      "location": "Toronto, ON (On-site)",
+      "pay": null,
+      "date": [
+        "1 week ago"
+      ],
+      "sourceIDs": [
+        "libfile_bbc24cea852881919a8fd168c1948d7c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-172",
+      "employer": "Affirm",
+      "role": "Analytics Lead, Full Stack (Strategic Revenue Insights)",
+      "location": "Toronto, ON (Remote)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_bbc24cea852881919a8fd168c1948d7c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-173",
+      "employer": "Affirm",
+      "role": "Analytics Lead, Full Stack (Strategic Revenue Insights)",
+      "location": "Oshawa, ON (Remote)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_bbc24cea852881919a8fd168c1948d7c"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-174",
+      "employer": "Lyft",
+      "role": "Senior Analyst, Executive Chauffeur (Alcove)",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "12 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-175",
+      "employer": "Ventum Financial",
+      "role": "Investment Banking Analyst",
+      "location": "Toronto, ON (On-site)",
+      "pay": [
+        "70K CAD/yr - 80K CAD/yr"
+      ],
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-176",
+      "employer": "High Liner Foods",
+      "role": "Senior Manager, Insights &amp; Analytics",
+      "location": "Mississauga, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-177",
+      "employer": "Fiera Capital",
+      "role": "Analyste, Revenu fixe intégré",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-178",
+      "employer": "WP Osborne Executive Search Inc.",
+      "role": "Senior Investment Analyst",
+      "location": "Greater Toronto Area, Canada (On-site)",
+      "pay": null,
+      "date": [
+        "3 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-179",
+      "employer": "dentsu",
+      "role": "Senior Analyst, Media Effectiveness",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "5 days ago"
+      ],
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-180",
+      "employer": "Morningstar",
+      "role": "Senior Analyst, North American Corporate Real Estate Ratings - Toronto",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "3 months ago"
+      ],
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-181",
+      "employer": "Viral Nation",
+      "role": "Sr. Analyst, Business Intelligence",
+      "location": "Toronto, ON (Hybrid)",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-182",
+      "employer": "Scribd, Inc.",
+      "role": "Lead Product Analyst, Content Supply &amp; Understanding",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "2 weeks ago"
+      ],
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-183",
+      "employer": "Altus Group",
+      "role": "Real Estate Valuation Advisory, Analyst",
+      "location": "Toronto, ON",
+      "pay": null,
+      "date": [
+        "14 hours ago"
+      ],
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [],
+      "jobIDs": null
+    },
+    {
+      "id": "SSJ-20261101-184",
+      "employer": "Arterra Wines Canada",
+      "role": "Senior Go-To-Market Analyst",
+      "location": "Mississauga, ON",
+      "pay": null,
+      "date": null,
+      "sourceIDs": [
+        "libfile_6ad53a0e86788191af98ba3eeea6c760"
+      ],
+      "uncertainty": [
+        "Bottom of card clipped; posting age not visible"
+      ],
+      "jobIDs": null
+    }
+  ],
+  "unresolvedObservationGroups": [
+    [
+      "b1_29335_1"
+    ],
+    [
+      "b1_29339_1"
+    ],
+    [
+      "b1_29342_1"
+    ],
+    [
+      "b2-fragment-1"
+    ],
+    [
+      "b2-fragment-2"
+    ],
+    [
+      "b2-fragment-3"
+    ],
+    [
+      "b2-fragment-4"
+    ],
+    [
+      "b3-035"
+    ],
+    [
+      "b3-fragment-1"
+    ],
+    [
+      "b3-fragment-2"
+    ],
+    [
+      "b3-fragment-3"
+    ],
+    [
+      "b3-fragment-4"
+    ],
+    [
+      "b3-fragment-5"
+    ],
+    [
+      "b3-fragment-6"
+    ],
+    [
+      "batch4-3-7"
+    ],
+    [
+      "batch4-4-6"
+    ],
+    [
+      "b4-fragment-1"
+    ],
+    [
+      "b4-fragment-2"
+    ]
+  ],
+  "possibleDuplicateGroups": [
+    {
+      "ids": [
+        "SSJ-20261101-074",
+        "SSJ-20261101-085"
+      ],
+      "reason": "Durham EPESI Pickering/Oshawa; no requisition ID proves same posting"
+    },
+    {
+      "originalRows": [
+        "b3-025",
+        "b3-035"
+      ],
+      "reason": "Same title/partial Affirm logo; clipped-card location missing"
+    },
+    {
+      "ids": [
+        "SSJ-20261101-104",
+        "SSJ-20261101-118"
+      ],
+      "reason": "Possible English/French versions; retain separately"
+    },
+    {
+      "ids": [
+        "SSJ-20261101-112",
+        "SSJ-20261101-139"
+      ],
+      "reason": "Possible English/French versions; retain separately"
+    },
+    {
+      "ids": [
+        "SSJ-20261101-095",
+        "SSJ-20261101-162"
+      ],
+      "reason": "CIRO English/French titles may relate; no posting identifier proves same role"
+    },
+    {
+      "ids": [
+        "SSJ-20261101-125",
+        "SSJ-20261101-173"
+      ],
+      "reason": "Affirm Oshawa title suffix differs; do not merge without proof"
+    }
+  ]
+}

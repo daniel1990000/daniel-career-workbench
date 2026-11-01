@@ -55,16 +55,25 @@ qualification. Source import is separate from live Site publication; publication
 requires the existing exact-commit release gate and verified deployment receipt.
 No Site publication was performed for this import.
 
-## Screenshot batch pending
+## Screenshot batch reconciled
 
-The parent reported184 identifiable lead candidates from36screenshots, with224
-observations/207title-bearing cards. The received JSON was truncated between
-SSJ-20261101-071 and SSJ-20261101-102 and cannot be parsed as a complete source.
-No screenshot records were imported, filled from guesses or marked submitted.
-Recover the complete JSON as a file or smaller messages, retaining all source
-Library IDs, clipped fields, relative dates, fragments and possible duplicates.
-Then reconcile against the same current history before adding unverified leads.
-Do not ask Daniel to retranscribe screenshots already supplied to the parent.
+All eight replacement chunks were received and validated: 184 consecutive IDs
+and 36 source Library IDs. The initially truncated message was not used to fill
+missing fields. Raw chunks and their hashes are retained under `screenshots/`.
+
+Reconciliation against the current 219 verified applications, 28 uncertain
+attempts and prepared/saved history produced 157 new unverified leads, 7 matching
+observations and 20 possible matches held for identity checks. The itemized JSON
+and CSV retain existing record IDs and reasons. Matching title/location is not
+proof that two requisitions are identical. Eighteen unresolved fragment groups
+remain audit-only; the source also reports three title-only groups.
+
+All prior 1,313 saved leads are structurally preserved. The list now has 1,470
+records and 1,309 HTTPS posting URLs. No URL or capture date was invented for
+screenshots. The 157 additions comprise 95 Verify first, 60 Deprioritize and two
+Archive entries based only on visible title flags. None is application-ready.
+Actual requirements, availability and fit still require verification. No
+submission state, historical PDF or live Site was changed.
 
 Later OAGO route observation: parent clicked Apply, reached the Privacy Policy
 Consent & Continue / Decline & Close dialog, and chose Decline & Close. No terms

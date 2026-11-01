@@ -939,6 +939,13 @@ with the reconciled219confirmed/28uncertain checkpoint and prior saved/prepared
 history. Exclusions, exact matches and possible identities stay itemized; no
 application state was inferred. Strongest-fit packets now require Daniel's exact
 resume/cover review and application-specific approval before submission.
-See authoring/import-20261101/README.md for counts, evidence limits and the still
-truncated screenshot source. Completion check: import preservation tests, full
+See authoring/import-20261101/README.md for counts, evidence limits and the recovered eight-chunk screenshot source. Completion check: import preservation tests, full
 npm test, exact source-only GitHub push; separate release gate for any live Site.
+
+1 November 2026 — Screenshot import completed
+Validated all 184 IDs and 36 Library sources. Added 157 unverified leads; linked
+7 matching observations and held 20 possible matches. Preserved all 1,313 prior
+saved leads and the active 219 confirmed/28 uncertain checkpoint. Missing posting
+URLs and capture dates stay missing; UI now labels them without empty links.
+Exact follow-up reconciliation identifies Ipsos 9924 as already submitted.
+No new application, PDF, email or live publication performed.

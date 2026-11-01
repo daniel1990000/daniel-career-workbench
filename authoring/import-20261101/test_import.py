@@ -21,7 +21,7 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(result['records']), 55)
         self.assertEqual(result['applicationStatesWritten'], 0)
         self.assertEqual(result['readyApplications'], 0)
-        added = new['leads'][len(old['leads']):]
+        added = [r for r in new['leads'][len(old['leads']):] if r.get('batch') == 'goodwork-20261101']
         self.assertEqual(len(added), 38)
         self.assertEqual(len({r['key'] for r in new['leads']}), len(new['leads']))
         for r in added:
