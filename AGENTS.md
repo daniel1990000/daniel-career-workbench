@@ -1,3 +1,13 @@
+# Current continuation checkpoint — 1 November 2026, 19:50 UTC
+
+This checkpoint supersedes conflicting older status, count and review-hold notes below. Read `ops/handover/CONTINUATION-20261101.md` first, then the complete root `PROJECT_INSTRUCTIONS_V15.md`, `authoring/WRITING-CHECKLIST.md`, `authoring/SELECTED-PAYLOAD-PREFLIGHT.md`, current sourced candidate facts and the Stop Slop skill before authoring or applying. The existing paste-in prompt is `ops/handover/NEXT-CHAT-PROMPT.txt`.
+
+Last confirmed total: **219 (119 portals + 100 Gmail Sent); 28 uncertain attempts excluded. No new confirmed submissions in this continuation.** Reconcile current private evidence before changing counts. AGCO 1117 and Altus R0014058 are owned by pending Dot browser tasks: do not start concurrent attempts. Establish an explicit single-writer handover and check their actual outcomes first.
+
+Daniel removed the extra per-packet strongest-fit review hold and requested occasional samples. This does not remove factual, document-quality, security, recipient-specific or pending-operation holds. The bounded screenshot/GoodWork authorization and its limits are recorded in the continuation checkpoint. Preserve historical sent files and the existing dashboard; repository changes do not establish live publication.
+
+## Earlier dated notes (historical where superseded above)
+
 1 November later review correction: Daniel removed the extra strongest-fit owner-review hold for the current workflow and requested occasional samples. Do not reinstate it from older notes below. Validate current bounded submission permission separately. In selected preflight, requiresOwnerApproval records only a remaining explicit hold; strongFit alone does not trigger it. Exact Albourne approval is recognized, but substantive quality and secure authentication remain unresolved. No new attempt or authentication-code retrieval follows from this update.
 
 1 November actual-payload control: read authoring/SELECTED-PAYLOAD-PREFLIGHT.md. Before any separately authorized send, validate selected text and PDF hashes, retain independent substantive one-page resume review and exact strongest-fit owner approval. Concise cover letters are acceptable. No automatic browser interlock is implemented. Historical sent files remain preserved.

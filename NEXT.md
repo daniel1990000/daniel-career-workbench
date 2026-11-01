@@ -1,3 +1,13 @@
+# Current continuation checkpoint — 1 November 2026, 19:50 UTC
+
+This checkpoint supersedes conflicting older status, count and review-hold notes below. Read `ops/handover/CONTINUATION-20261101.md` first, then the complete root `PROJECT_INSTRUCTIONS_V15.md`, `authoring/WRITING-CHECKLIST.md`, `authoring/SELECTED-PAYLOAD-PREFLIGHT.md`, current sourced candidate facts and the Stop Slop skill before authoring or applying. The existing paste-in prompt is `ops/handover/NEXT-CHAT-PROMPT.txt`.
+
+Last confirmed total: **219 (119 portals + 100 Gmail Sent); 28 uncertain attempts excluded. No new confirmed submissions in this continuation.** Reconcile current private evidence before changing counts. AGCO 1117 and Altus R0014058 are owned by pending Dot browser tasks: do not start concurrent attempts. Establish an explicit single-writer handover and check their actual outcomes first.
+
+Daniel removed the extra per-packet strongest-fit review hold and requested occasional samples. This does not remove factual, document-quality, security, recipient-specific or pending-operation holds. The bounded screenshot/GoodWork authorization and its limits are recorded in the continuation checkpoint. Preserve historical sent files and the existing dashboard; repository changes do not establish live publication.
+
+## Earlier dated notes (historical where superseded above)
+
 1 November manual review gate: Daniel must review the exact final resume and cover letter for strongest-fit roles, with source posting, factual fit rationale and gaps, and approve that application before submission. No automatic submissions for those packets; all other holds remain. Give detailed changelog updates covering major and minor changes.
 
 1 November 2026 writing update: read the full root PROJECT_INSTRUCTIONS_V15.md and authoring/WRITING-CHECKLIST.md before new application writing. Plain resume; short emails; concise duty-specific letters; no routine eligibility/start/salary paragraph; Daniel's exact closing. Run npm run writing:check on the selected new text and retain factual/every-page PDF review. Preserve historical files and all submission holds. Reconcile the latest private Drive handover before application work: this GitHub snapshot's older application counts are not current. This source-only update does not deploy the dashboard or authorize a send.

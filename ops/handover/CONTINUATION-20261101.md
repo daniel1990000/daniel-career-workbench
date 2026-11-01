@@ -1,0 +1,42 @@
+# Career continuation — 1 November 2026, 19:50 UTC
+
+## Startup and source precedence
+
+Use only daniel1990000/daniel-career-workbench, not the sales project. Fetch current source and read AGENTS.md, CURRENT.md, NEXT.md, this checkpoint, the COMPLETE root PROJECT_INSTRUCTIONS_V15.md, authoring/WRITING-CHECKLIST.md and authoring/SELECTED-PAYLOAD-PREFLIGHT.md. Read the available Stop Slop skill and current sourced candidate facts with later explicit corrections. Do not substitute the frozen October 13 guide for the working root guide. A fresh chat does not automatically inherit conversation, private files, pending tool state or credentials.
+
+## Writing and actual-file quality
+
+- Use a substantive, balanced ONE-PAGE resume in the established dashboard style. Explain relevant supported duties and research; do not fill space with padding, invented achievements or oversized type.
+- Short human cover letters are acceptable. Email notes are distinct from attached letters: aim around 75–100 words for notes unless required employer content needs more.
+- Use plain “resume”. Keep paid AI work, academic research and client website work distinct. Verify claims against original evidence and actual role duties; exclude the service-employment history specified by v15.
+- Do not add routine salary, work authorization, visa, permit, expiry, sponsorship or availability paragraphs. Answer these topics truthfully when the employer explicitly asks; preserve the request evidence and do not invent missing answers or future certainty.
+- End emails and covers with the exact user-selected closing:
+
+  I’m really interested in the role and I’d love to hear back.
+
+  Kind regards,
+  Daniel
+
+- Bind the final selected text and attachment hashes/versions to the actual employer, requisition and destination. Run writing checks and selected-payload preflight. Independently check factual content, extracted text and every rendered final PDF page; re-review changed bytes and verify any Library transformation before upload. A technical render pass does not prove good composition or truthful content. The CLI is not an enforced browser interlock.
+- Daniel removed the extra strongest-fit per-packet approval hold and requested occasional samples. Respect remaining explicit holds and employer-specific required content. Do not infer approval from a successful check.
+
+## Current count, queue and private recovery
+
+Last confirmed count is 219: 119 portal confirmations and 100 Gmail Sent applications. Keep 28 uncertain attempts excluded. No newly confirmed submission is established by this checkpoint. All 184 screenshot observations have assessment records; 55 GoodWork assessments are retained. Assessment includes unresolved verification/access/qualification gaps and does NOT mean every role is verified, suitable, open or submitted.
+
+The active private workspace was /workspace/career-continuation-20261101/career-review. Its canonical ledger is authoring/workbench/application-activity.json; last preservation SHA256 bcab7bc0273966c65087a86dee87cdd5267a843cd2307336eca2399e2791bdb4. Latest private queue files are authoring/manual-review-20261101/QUEUE-COVERAGE-20261101.json and VERIFICATION-GAP-CLOSURES-20261101.json. These paths are recovery hints, not a promise they exist in a new environment. GitHub's historical October 30 application snapshot is not the current 219 ledger.
+
+Use ops/handover/PORTABLE-HANDOVER-20261030.txt to locate the existing private Drive handover. Verify its actual version and reconcile later private queue/receipts with the previous owner; do not assume the ZIP contains all November 1 changes. If current private evidence is unavailable, report the exact missing checkpoint and continue preparation only. Do not recreate a competing ledger, publish sensitive evidence to GitHub, overwrite original submitted PDFs, resend or withdraw historical applications.
+
+## Authorization and ownership
+
+Daniel answered “Yuh” at 16:59 UTC on November 1 to the explicit question authorizing resume, tailored covers and truthful answers to suitable, previously unsent employers in the screenshot and GoodWork lists without reviewing each packet. Private evidence is QUEUE-AUTHORIZATION-20261101-1659.json. Scope remains existing location/pay criteria; annual CAD base above 50,000, with 55–65k+ preferred, according to the current guide. Do not invent a minimum advertised range rule or enter a conflicting salary answer automatically. This is not unrestricted permission for other lists, recipients, commitments or security changes.
+
+Before a new chat becomes submission owner, reconcile the previous owner's pending operations and establish a single writer. At this checkpoint:
+
+- AGCO Advisor Strategic Planning, req1117: independent Dot browser worker owns the guest application; manager approval pending. Do not act concurrently.
+- Altus Real Estate Valuation Analyst, R0014058: independent Dot browser worker owns the application/login route; approval pending. Do not act concurrently.
+- Lightspeed: upload cancelled/not executed; fluent-language answer unresolved. OAGO 1023 and Albourne VN10597: codes expired, parent-owned routes. Do not retrieve withheld authentication codes through another channel.
+- Aon: official 403 twice, no further attempts. Sonepar: unresolved certificate issue; denied trust-store change must not be retried or bypassed. Preserve other recorded access denials and recipient-specific holds, including Entro/Summit.
+
+No certificate bypass, ignored warnings, trust changes or routing around denied actions. Reconcile an uncertain action before any retry. Increment only after an actual confirmed receipt/Sent readback tied to exact role and used artifacts. Authentication, drafts, uploads, imports and prepared PDFs are not submissions. Preserve the existing owner-private dashboard identity and release/privacy gates; a Git push is not a published dashboard update.

@@ -1,3 +1,5 @@
+Current startup checkpoint: read `ops/handover/CONTINUATION-20261101.md` alongside this complete guide. Later sourced user corrections override older defaults; historical sent artifacts remain unchanged.
+
 # Project Instructions v15: Job Search, Resumes, Cover Letters & Application Content for Daniel Spurr
 
 Updated 1 November 2026. Official working revision of v15; full replacement for v14. Excludes all prior retail, fast-food and hospitality employment from application documents; preserves professional, academic and independent-project evidence.
