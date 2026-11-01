@@ -1,0 +1,25 @@
+{
+  "status": "not_published",
+  "siteProject": "appgprj_6aa4df2a84fc819195baef27de76738c",
+  "verifiedLiveVersion": 73,
+  "sharing": "owner-only custom policy; no external visitors; unchanged",
+  "sourceCommitBeforeBuild": "b90fa8c3b66956e0c578e373e4b47fb460fb1991",
+  "blocker": "Required Sites source-workflow helper absent from this environment; both supplied skill resource paths failed to read. No native source push/save/deploy attempted.",
+  "releaseGate": "Initial missing browser executable resolved using repository CAREER_BROWSER_EXECUTABLE=/usr/bin/chromium. Full retry passed startup/tests/browser/build, stopped at Wrangler config directory creation. Local storage retry uses XDG_CONFIG_HOME=/tmp/career-wrangler-config. Final exact-commit gate must be rerun after generated asset commit; no gate bypass. Storage retry passed all eight tests. No exact-commit final gate or publication claimed.",
+  "checked": {
+    "browserJourneys": 5,
+    "runtimeSecurityTests": 26,
+    "activePageLinks": 151,
+    "rootAuditHighCritical": 0,
+    "runtimeAuditHighCritical": 0,
+    "runtimeAuditModerate": 10,
+    "storageTests": 8
+  },
+  "preservation": {
+    "verifiedSent": 219,
+    "uncertainExcluded": 28,
+    "activeLedgerSHA256": "bcab7bc0273966c65087a86dee87cdd5267a843cd2307336eca2399e2791bdb4"
+  },
+  "nativeLibraryReviewPacket": "libfile_6b0ea896a2808191b155280914bae917",
+  "driveArchiveUpdated": false
+}
