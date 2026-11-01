@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": {
+    "targetedRegressionTests": 9,
+    "npmTestExit": 0,
+    "gitDiffCheck": "passed"
+  },
+  "scope": "Source-only CLI and durable instructions; no actual application approved or sent",
+  "limits": [
+    "No automatic browser/Gmail interlock",
+    "Human review and authorization evidence not authenticated by code",
+    "Combined PDF and non-PDF attachments not yet supported by helper; must not be omitted",
+    "Existing TLS, recipient and publication holds unchanged"
+  ]
+}

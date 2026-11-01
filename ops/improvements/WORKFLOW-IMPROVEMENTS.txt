@@ -949,3 +949,9 @@ saved leads and the active 219 confirmed/28 uncertain checkpoint. Missing postin
 URLs and capture dates stay missing; UI now labels them without empty links.
 Exact follow-up reconciliation identifies Ipsos 9924 as already submitted.
 No new application, PDF, email or live publication performed.
+
+1 November 2026 — Actual selected application payload preflight (implemented locally; no send interlock)
+Observed: actual Sent-body audit found routine terms in 96/100 emails; 69 pay mentions after advertised-pay correction. Template checks alone did not prevent selected-body regressions. Historical files remain unchanged.
+Implemented: read-only selected text/PDF SHA gate, exact role/destination binding, independent substantive resume review, employer-question source binding and strongest-fit exact-packet owner approval record. See authoring/SELECTED-PAYLOAD-PREFLIGHT.md.
+Verification: mutation, missing-review, wrong-role, pay-pattern and owner-gate regression tests; full npm test passed (exit 0) before commit.
+Limit: manual truth/visual/consent judgments remain; browser/Gmail tools do not automatically invoke this CLI. No real application has passed this new gate yet. Combined PDFs need equivalent support before using this CLI for them.

@@ -799,6 +799,8 @@ Use one existing tracker or a simple table. No new platform is required. Preserv
 
 ## DELIVERY AND COMPLETION CHECK
 
+- 1 November clarification: concise cover letters are acceptable. The resume must be a complete, balanced one page, with truthful relevant work explained sufficiently; do not pad content or manipulate font size to fill space. Follow `authoring/SELECTED-PAYLOAD-PREFLIGHT.md` on the actual selected text and PDF bytes before each separately authorized send. Retain independent substantive/rendered review and Daniel’s exact resume-and-cover approval for strongest-fit roles. A CLI pass is not an automatic browser interlock or permission to submit.
+
 - Before writing: read the relevant source and Stop Slop guidance; resolve material facts and screen the role.
 - Before delivery: check employer/role names, dates, claims, links, spelling, readability, document format and rendered layout. Confirm that Daniel can defend any behavioural example.
 - For a batch: count unique roles and required files; verify naming, folder separation and the manifest. Report inaccessible postings, missing attachments and unresolved counts accurately.

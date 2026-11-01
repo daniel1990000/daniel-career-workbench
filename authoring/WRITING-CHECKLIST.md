@@ -83,3 +83,7 @@ Reconcile that handover before application work. This writing update does not
 replace the live ledger, resolve browser access, or clear recipient-specific holds.
 Show Daniel materially different writing approaches for feedback; give concise
 updates with major changes, grouped minor fixes, verification and the next step.
+
+## Selected payload gate
+
+Follow [the exact selected-payload preflight](SELECTED-PAYLOAD-PREFLIGHT.md) for each new application. A full, balanced one-page resume needs substantive factual and visual review; short cover letters are acceptable. Do not use whitespace alone as a quality score or pad content. The CLI binds selected bytes and review records; it is not an automatic browser interlock or send authorization.

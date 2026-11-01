@@ -38,8 +38,9 @@
     "benchmark:page": "python authoring/workbench/page-performance.py",
     "dev": "node authoring/workbench/preview-static.mjs",
     "writing:check": "python authoring/workbench/check-writing.py",
-    "test:writing": "python authoring/workbench/test_writing.py",
-    "test:imports": "python authoring/import-20261101/test_import.py && python authoring/import-20261101/test_screenshots.py"
+    "test:writing": "python authoring/workbench/test_writing.py && python authoring/workbench/test_selected_preflight.py",
+    "test:imports": "python authoring/import-20261101/test_import.py && python authoring/import-20261101/test_screenshots.py",
+    "application:preflight": "python authoring/workbench/preflight-selected.py"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",
