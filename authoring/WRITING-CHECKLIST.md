@@ -37,7 +37,11 @@ startup reminder, not a replacement for the guide or evidence.
    receipt to the file hash, vacancy UID, page count and source references. Check
    the actual submitted artifact/body against that selection when submission is
    authorized; retain the receipt, not an assumption from document creation.
-8. Preserve original sent files and previous references. Revise into new versions.
+8. For the strongest-fit roles, show Daniel the exact final resume and cover
+   letter, source posting, evidence against requirements and gaps. Wait for his
+   approval for that application before submission. Do not estimate hiring odds.
+   Other submission, recipient and TLS holds still apply.
+9. Preserve original sent files and previous references. Revise into new versions.
    No rewrite authorizes a resend, recipient change or application submission.
 
 ## Deterministic check

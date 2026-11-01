@@ -57,6 +57,11 @@ new draft and before selecting its final artifact.
   page coverage and vacancy binding required by AGENTS.md. Verify the actual
   submitted body/attachment matches the reviewed selection when sending is
   authorized. Never infer submission from generating or uploading a document.
+- For the strongest-fit roles, Daniel must manually review the exact final resume
+  and cover letter before submission. Present the source posting, evidence against
+  actual requirements and remaining gaps, then wait for his approval for that
+  application. Do not invent hiring probabilities or submit these packets
+  automatically. This gate does not clear other submission, recipient or TLS holds.
 - Preserve historical sent files and outcomes. Save new reference versions;
   no writing change authorizes resending. Show materially different approaches
   for Daniel's feedback and report major changes, minor fixes and verification.

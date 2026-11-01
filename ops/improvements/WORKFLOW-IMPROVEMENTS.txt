@@ -932,3 +932,13 @@ unchanged historical PDFs/activity/profile, and reviewed diff before source push
 See ops/writing-rules-20261101/ for exact validation and browser limitations.
 Human tone, truth and rendered PDF inspection remain review work, not test claims.
 No dashboard publication or employer action follows from this source update.
+
+1 November 2026 — Imported-source provenance and strongest-fit review gate
+GoodWork observations now join the existing saved-lead workflow after comparison
+with the reconciled219confirmed/28uncertain checkpoint and prior saved/prepared
+history. Exclusions, exact matches and possible identities stay itemized; no
+application state was inferred. Strongest-fit packets now require Daniel's exact
+resume/cover review and application-specific approval before submission.
+See authoring/import-20261101/README.md for counts, evidence limits and the still
+truncated screenshot source. Completion check: import preservation tests, full
+npm test, exact source-only GitHub push; separate release gate for any live Site.
