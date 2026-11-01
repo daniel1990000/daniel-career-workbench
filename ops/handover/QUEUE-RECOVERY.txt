@@ -1,0 +1,7 @@
+Private queue recovery supplement v1
+
+Extract career-queue-recovery-supplement.zip into a staging directory and read READ_FIRST.txt and WORKER-STOP-CHECKPOINT-20261101.txt. Verify MANIFEST.json before reconciling the 16 original queue records into the existing career-review workspace. Do not rerun the source import or replace canonical history. The archive includes queue assessments and authorization, not cleared final application packets. Existing packet Library references are retained where available; do not assume the PDFs themselves are in this ZIP.
+
+Both Dot workers stopped; neither attempted submission. Ownership hold resolved. Later direct-owner inspection reported AGCO fresh live form blank with no attachment filename visible; old guest draft did not transfer and upload was not repeated. Altus authentication/application history remain unverified; absent Gmail receipts do not establish failure. Inspect account/history before applying.
+
+Count remains 219 confirmed, 28 uncertain excluded. Preserve historical PDFs and ledger. This repository is private as verified at upload; sharing settings were not changed. The supplement is now recoverable from Git without relying on Library context.
