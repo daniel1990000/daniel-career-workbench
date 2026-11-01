@@ -1,3 +1,5 @@
+Latest direct continuation — 1 November 2026, 23:17 UTC: read ops/handover/DIRECT-CONTINUATION-20261101.txt and recover the updated same-ID private Drive archive before older checkpoints. Queue supplement v1 is reconciled. Count 219 confirmed; 29 uncertain excluded after one UHN55234 Submit returned Invalid reCaptcha. AGCO1117 draft/review held for its exact family-employment answer, no final Submit. AltusR0014058 authenticated history remains unverified. Historical submissions/PDFs preserved; no live deployment.
+
 Private queue recovery supplement v1
 
 Extract career-queue-recovery-supplement.zip into a staging directory and read READ_FIRST.txt and WORKER-STOP-CHECKPOINT-20261101.txt. Verify MANIFEST.json before reconciling the 16 original queue records into the existing career-review workspace. Do not rerun the source import or replace canonical history. The archive includes queue assessments and authorization, not cleared final application packets. Existing packet Library references are retained where available; do not assume the PDFs themselves are in this ZIP.
