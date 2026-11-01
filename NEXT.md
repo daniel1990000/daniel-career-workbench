@@ -1,3 +1,5 @@
+1 November 2026 writing update: read the full root PROJECT_INSTRUCTIONS_V15.md and authoring/WRITING-CHECKLIST.md before new application writing. Plain resume; short emails; concise duty-specific letters; no routine eligibility/start/salary paragraph; Daniel's exact closing. Run npm run writing:check on the selected new text and retain factual/every-page PDF review. Preserve historical files and all submission holds. Reconcile the latest private Drive handover before application work: this GitHub snapshot's older application counts are not current. This source-only update does not deploy the dashboard or authorize a send.
+
 Current next-chat handover: [30 October job applications](ops/handover/JOB-APPLICATIONS-20261030.txt). Read it before the historical instructions below. The readable status list and167-row CSV are in ops/handover/job-applications-20261030/.
 
 # Continue from CURRENT.md

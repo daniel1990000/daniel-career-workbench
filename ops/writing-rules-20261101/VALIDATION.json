@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-01",
+  "baseCommit": "24906f036455ef2c194ea9e3b1b9cee36bbb3fa6",
+  "npmTest": {
+    "exitCode": 0,
+    "nodeTests": 103,
+    "nodePassed": 103,
+    "nodeFailed": 0,
+    "logSha256": "dcadb59609372f906acf5d9c7f8d125128788f41be6b2ee8f1d36c0ff0456d51"
+  },
+  "writingTests": {
+    "passed": 7
+  },
+  "startup": "passed",
+  "diffWhitespace": "passed",
+  "historicalReviews": {
+    "records": 230,
+    "aliasesPreserved": true,
+    "change": "Only documented evidence path relocation; original bytes/hash preserved."
+  },
+  "referenceDraftChecks": [
+    {
+      "file": "super-proper-email-reference-v3.txt",
+      "status": "passed",
+      "totalWords": 90
+    },
+    {
+      "file": "humanbranding-email-cover-letter-reference-v2.txt",
+      "status": "passed",
+      "totalWords": 115
+    },
+    {
+      "file": "glass-lewis-cover-letter-reference-v2.txt",
+      "status": "passed",
+      "totalWords": 118
+    },
+    {
+      "file": "uhn-prospect-research-cover-reference-v1.txt",
+      "status": "passed",
+      "totalWords": 101
+    },
+    {
+      "file": "element-product-enablement-cover-reference-v1.txt",
+      "status": "passed",
+      "totalWords": 101
+    }
+  ],
+  "pdfsCreated": 0,
+  "historicalPdfsEdited": 0,
+  "applicationActivityEdited": false,
+  "candidateProfileEdited": false,
+  "dashboardPublished": false,
+  "applicationsSent": 0,
+  "limits": [
+    "Pattern tests do not prove human tone or factual review.",
+    "No live browser, TLS repair or new PDF visual review claimed.",
+    "Screenshot import pending complete untruncated source."
+  ]
+}

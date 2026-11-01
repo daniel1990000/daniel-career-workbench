@@ -1,6 +1,6 @@
 # Project Instructions v15: Job Search, Resumes, Cover Letters & Application Content for Daniel Spurr
 
-Updated 20 October 2026. Official working revision of v15; full replacement for v14. Excludes all prior retail, fast-food and hospitality employment from application documents; preserves professional, academic and independent-project evidence.
+Updated 1 November 2026. Official working revision of v15; full replacement for v14. Excludes all prior retail, fast-food and hospitality employment from application documents; preserves professional, academic and independent-project evidence.
 
 
 ## OFFICIAL WORKING COPY AND SOURCE PRECEDENCE
@@ -17,6 +17,49 @@ read `authoring/candidate-profile/index.json` and its selected immutable version
 then reconcile any newer confirmed facts or owner edits. Apply this document's
 writing and workflow rules to new work. Old instructions and the October 20 audit
 do not override later sourced facts.
+
+## DATED UPDATE: 1 NOVEMBER 2026 — DANIEL'S WRITING CORRECTIONS
+
+These instructions apply to new application emails and cover letters and supersede
+older closing, length and routine eligibility wording below. Read the full guide
+and current sourced facts, then use `authoring/WRITING-CHECKLIST.md` before every
+new draft and before selecting its final artifact.
+
+- Use plain `resume`, without accents.
+- Keep email notes around 75–100 body words. An attached cover letter is a separate
+  document; an employer-requested letter in the email body is a cover letter.
+- Keep letters concise and specific to actual duties, usually two or three short
+  paragraphs with the strongest supported evidence. Required employer content
+  takes priority over word targets. Do not pad a short letter to hit a minimum.
+- Use Stop Slop and natural connected prose. Cut filler, apologetic training
+  paragraphs and generic relevance statements. No em dashes, invented metrics,
+  software tenure, experience or company enthusiasm. Distinguish paid AI work,
+  academic work and client website work; retain the guide's employment exclusions.
+- Remove the routine closing paragraph about work authorization/permit expiry,
+  sponsorship, immediate availability and salary. Include these topics only where
+  the employer explicitly asks, and answer truthfully from confirmed facts.
+- End each new application email and cover letter exactly as follows. Daniel's
+  chosen wording overrides generic advice against stock enthusiasm or adverbs:
+
+  ```text
+  I’m really interested in the role and I’d love to hear back.
+
+  Kind regards,
+  Daniel
+  ```
+
+- Run `npm run writing:check -- FILE --kind email` (or `cover-letter`) on the
+  selected text, including extracted PDF text. Use the checklist's scoped
+  exceptions for mandatory employer answers and preserved source/history text.
+  Automated checks do not prove human tone, factual accuracy or suitability.
+- Review each claim against its original evidence and the actual role. Inspect
+  every rendered page of a new PDF and retain the independent review, file hash,
+  page coverage and vacancy binding required by AGENTS.md. Verify the actual
+  submitted body/attachment matches the reviewed selection when sending is
+  authorized. Never infer submission from generating or uploading a document.
+- Preserve historical sent files and outcomes. Save new reference versions;
+  no writing change authorizes resending. Show materially different approaches
+  for Daniel's feedback and report major changes, minor fixes and verification.
 
 ## DATED UPDATE: 20 OCTOBER 2026
 
@@ -340,7 +383,7 @@ Same header as resume:
 ### Body Strategy — USE DANIEL'S VOICE (see daniels_voice_guide.md)
 
 - Read `daniels_voice_guide.md` if supplied or available in the project. It was referenced by v12 but is not contained in the uploaded instruction file. Do not claim to have read a missing guide. Use the voice rules and confirmed examples here, plus Daniel's own messages, while continuing the task.
-- Target length: 100-200 words for the professional content. Extra words are fine when they add personality, a specific memory, a current events reference, or a link to something Daniel found. Length from substance and personality is good. Length from padding and structure is bad
+- Keep cover letters concise, usually two or three short paragraphs. Use only the evidence needed for the actual duties and required employer content. Do not pad to a minimum word count. Short email notes target roughly 75–100 body words; see the November 1 update.
 - 2-3 short body paragraphs max. Some letters can be just two paragraphs. Let them flow into each other rather than staying in neat topic boxes
 - Pick the two or three strongest duties for the letter. Check the remaining essential requirements elsewhere in the application. Do not imply that unmentioned requirements are met.
 - A current event can strengthen a letter when it connects to the job and Daniel can discuss it. Verify the source and date if used. Do not require a this-week news hook for every application or call researched trivia proof of personal engagement.
@@ -358,8 +401,7 @@ Same header as resume:
 ### Closing
 
 - Keep it short. One sentence
-- Suitable closings include "Thanks for your time," "Happy to chat more about any of this," "Thanks," or "Cheers" when the tone fits. No forced rotation.
-- Sign off with just "Daniel Spurr"
+- Use the exact November 1 closing: "I’m really interested in the role and I’d love to hear back." Then a blank line, "Kind regards," and "Daniel" on the next line. This applies to application emails and cover letters; standalone required form answers keep the employer’s format.
 
 ### Tone (see daniels_voice_guide.md for full guide)
 

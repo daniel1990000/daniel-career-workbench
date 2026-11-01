@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "private": true,
   "scripts": {
-    "test": "npm run runtime:check && node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/*.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py && node authoring/search_october22/test.mjs && node authoring/search_october24/test.mjs && node authoring/search_october30/test.mjs && node authoring/linkedin_october30/test.mjs",
+    "test": "npm run test:writing && npm run runtime:check && node authoring/career-ops/test.mjs && node authoring/search_october17/test.mjs && python authoring/search_october17/test_documents.py && node --test authoring/workbench/*.test.cjs authoring/workbench/benchmark-semantics.test.mjs authoring/career-ops/*.test.mjs && python authoring/workbench/test_artifact.py && node authoring/workbench/verify-preservation.mjs && npm run test:quality && python authoring/workbench/test_document_checks.py && node authoring/search_october22/test.mjs && node authoring/search_october24/test.mjs && node authoring/search_october30/test.mjs && node authoring/linkedin_october30/test.mjs",
     "handoff": "node authoring/workbench/handoff.mjs",
     "upstream:check": "node authoring/workbench/upstream-check.mjs",
     "check:preservation": "node authoring/workbench/verify-preservation.mjs",
@@ -36,7 +36,9 @@
     "hosting:build": "node runtime/scripts/assets.mjs && npm --prefix runtime run build",
     "test:storage": "python authoring/workbench/storage-checks.py",
     "benchmark:page": "python authoring/workbench/page-performance.py",
-    "dev": "node authoring/workbench/preview-static.mjs"
+    "dev": "node authoring/workbench/preview-static.mjs",
+    "writing:check": "python authoring/workbench/check-writing.py",
+    "test:writing": "python authoring/workbench/test_writing.py"
   },
   "devDependencies": {
     "js-yaml": "^4.1.0",

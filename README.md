@@ -11,7 +11,9 @@ Private source: https://github.com/daniel1990000/daniel-career-workbench
 ## Official authoring instructions
 
 Read [Project Instructions v15](PROJECT_INSTRUCTIONS_V15.md) for current writing
-and application-workflow rules. The full October 20 revision preserves the
+and application-workflow rules. The working revision includes Daniel’s November 1 writing corrections. Use the
+[pre-send writing checklist](authoring/WRITING-CHECKLIST.md) and `npm run writing:check`
+for selected new drafts. The full guide preserves the
 experience bank and adds the audit improvements. See [editable revisions and
 refinement checklist](authoring/audit-refinements-20261020/README.md). The older
 October 13 instruction file stays unchanged for original evidence hashes.
