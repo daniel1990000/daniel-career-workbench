@@ -33,17 +33,19 @@ def matches(job, records):
         if not same_org:
             continue
         req_match = any(str(x).casefold() == str(r.get('requisition', '')).casefold() for x in job['jobIDs'] or [])
+        req_conflict = bool(job['jobIDs'] and r.get('requisition') and not req_match)
         similar = difflib.SequenceMatcher(None, title, prior).ratio() >= .72 or set(title.split()) == set(prior.split())
         if not (req_match or similar):
             continue
         locality_match = bool(city(job['location']) and city(job['location']) == city(r.get('location')))
-        exact = org == employer and (req_match or title == prior and locality_match)
+        exact = not req_conflict and org == employer and (req_match or title == prior and locality_match)
         found.append({'recordId': r.get('uid') or r.get('key'), 'collection': r['_collection'],
                       'employer': r.get('employer'), 'title': r.get('title'), 'location': r.get('location'),
                       'requisition': r.get('requisition'), 'state': r.get('state'),
                       'confirmedSubmitted': r.get('confirmedSubmitted'), 'doNotRepeat': r.get('doNotRepeat'),
                       'match': 'matched' if exact else 'possible',
-                      'rationale': 'Exact employer/requisition' if req_match and org == employer else
+                      'rationale': 'Conflicting requisition IDs; retain separately for identity review.' if req_conflict else
+                      'Exact employer/requisition' if req_match and org == employer else
                       'Exact employer/title/locality observation; screenshot lacks proof of requisition identity.' if exact else
                       'Similar employer/title or missing/different locality; hold for exact requisition reconciliation.'})
     return found

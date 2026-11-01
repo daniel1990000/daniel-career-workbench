@@ -61,6 +61,16 @@ class ScreenshotTests(unittest.TestCase):
         record['title'] = 'Senior Research Analyst'
         self.assertEqual(screenshots.matches(job, [record])[0]['match'], 'possible')
 
+    def test_conflicting_requisition_ids_never_exact_match(self):
+        job = dict(employer='Example', role='Research Analyst', location='Toronto, ON', jobIDs=['NEW123'])
+        record = dict(uid='old', employer='Example', title='Research Analyst', location='Toronto, ON', requisition='OLD123', _collection='fixture')
+        self.assertEqual(screenshots.matches(job, [record])[0]['match'], 'possible')
+        self.assertIn('Conflicting requisition', screenshots.matches(job, [record])[0]['rationale'])
+        record['requisition'] = 'new123'
+        self.assertEqual(screenshots.matches(job, [record])[0]['match'], 'matched')
+        record['requisition'] = None
+        self.assertEqual(screenshots.matches(job, [record])[0]['match'], 'matched')
+
 
 if __name__ == '__main__':
     unittest.main()
