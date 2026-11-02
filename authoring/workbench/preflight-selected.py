@@ -50,9 +50,9 @@ def inspect(selection):
     for item in items:
         path, data = bound_file(item)
         kind = item.get('kind')
-        if kind not in ('email', 'inline-cover', 'resume', 'cover-letter', 'combined-packet', 'form-answer'):
+        if kind not in ('email', 'inline-cover', 'resume', 'cover-letter', 'combined-packet', 'form-answer', 'preserved-sample'):
             raise ValueError('Only new selected application items may be checked')
-        if kind in ('resume', 'cover-letter', 'combined-packet'):
+        if kind in ('resume', 'cover-letter', 'combined-packet', 'preserved-sample'):
             with fitz.open(path) as document:
                 text = '\n'.join(page.get_text() for page in document)
                 if kind == 'resume' and len(document) != 1:
@@ -73,6 +73,19 @@ def inspect(selection):
             artifact.verify(path, receipt)
             if receipt['uid'] != selection['uid']:
                 raise ValueError('Artifact review belongs to another vacancy')
+            if kind == 'preserved-sample':
+                original, _ = bound_file(item.get('preservedSource', {}))
+                source_pages = item.get('sourcePages')
+                with fitz.open(original) as source_doc, fitz.open(path) as sample_doc:
+                    if not isinstance(source_pages, list) or len(source_pages) != len(sample_doc) or any(type(n) is not int or n < 1 or n > len(source_doc) for n in source_pages):
+                        raise ValueError('Preserved sample needs one valid source page per selected page')
+                    for page, number in zip(sample_doc, source_pages):
+                        prior = source_doc[number - 1]
+                        if page.rect != prior.rect or page.get_text() != prior.get_text() or page.get_pixmap().samples != prior.get_pixmap().samples:
+                            raise ValueError('Preserved sample differs from the bound source page')
+                # Preserve original work, citations and disclosures. New prose must use a writing-checked kind.
+                results.append({'kind': kind, 'path': str(path), 'sha256': digest(data), 'warnings': ['Original source pages preserved; new-prose writing rules not applied.']})
+                continue
             if kind in ('resume', 'combined-packet') and receipt.get('substantiveResumeStatus') != 'passed':
                 raise ValueError('Resume completeness/balance review missing')
             if kind == 'combined-packet' and (receipt.get('resumePages') != item['resumePages'] or receipt.get('coverPages') != item['coverPages']):

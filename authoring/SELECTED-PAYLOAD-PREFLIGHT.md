@@ -9,10 +9,16 @@ The selection JSON requires `uid`, `employer`, `requisition` (an explicit
 documented no-ID value if none exists), exact `destination`, `channel` (`email`
 or `portal`), explicit `strongFit` and `requiresOwnerApproval` booleans, and `items`. Every item has `kind`,
 `path`, `sha256`. Kinds: `email`, `inline-cover`, `resume`, `cover-letter`,
-`form-answer`, `combined-packet`. Include ALL selected text/attachments. A combined
+`form-answer`, `combined-packet`, `preserved-sample`. Include ALL selected text/attachments. A combined
 PDF needs explicit `resumePages` (one page) and `coverPages`, covering every page
 once; its independent receipt must confirm the same page roles. Other file types
 require an equivalent exact-artifact check, not omission from the selection.
+
+A `preserved-sample` PDF requires independent factual/every-page visual review,
+a hash-bound `preservedSource` (`path`, `sha256`) and one-based `sourcePages`.
+The checker compares every selected page's dimensions, text and rendered pixels
+against that source. It preserves original writing, citations and disclosures
+without applying new-letter prose rules. New or revised prose cannot use this kind.
 
 PDF items require `reviewReceipt`, using the existing verify-artifact.py schema
 and same vacancy UID. The resume must be one page and its independent receipt

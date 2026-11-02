@@ -91,4 +91,26 @@ class SelectedPreflightTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'exactly once'):selected.inspect(self.selection)
 
 
+    def test_preserved_sample_requires_exact_source_pages_and_independent_review(self):
+        source=self.root/'original.pdf'
+        with fitz.open() as doc:
+            doc.new_page().insert_text((50,50),'Historical academic excerpt; original wording and citations.')
+            doc.new_page().insert_text((50,50),'AI-assisted historical work. Disclosure retained.')
+            doc.save(source)
+        sample=self.root/'sample.pdf'
+        with fitz.open(source) as original, fitz.open() as doc:
+            doc.insert_pdf(original,from_page=1,to_page=1);doc.save(sample)
+        receipt=json.loads(self.receipt.read_text());receipt['sha256']=selected.digest(sample.read_bytes())
+        receipt_path=self.root/'sample-review.json';receipt_path.write_text(json.dumps(receipt))
+        item={'kind':'preserved-sample','path':str(sample),'sha256':receipt['sha256'],'reviewReceipt':str(receipt_path),'preservedSource':{'path':str(source),'sha256':selected.digest(source.read_bytes())},'sourcePages':[2]}
+        self.selection['items'].append(item)
+        self.assertEqual(selected.preflight(self.selection,self.review())['status'],'preflight-passed')
+        item['sourcePages']=[1]
+        with self.assertRaisesRegex(ValueError,'differs'):selected.inspect(self.selection)
+        item['sourcePages']=[2];item['preservedSource']['sha256']='wrong'
+        with self.assertRaisesRegex(ValueError,'bytes changed'):selected.inspect(self.selection)
+        item['preservedSource']['sha256']=selected.digest(source.read_bytes());receipt['visualStatus']='failed';receipt_path.write_text(json.dumps(receipt))
+        with self.assertRaisesRegex(ValueError,'review'):selected.inspect(self.selection)
+
+
 if __name__=='__main__':unittest.main()
