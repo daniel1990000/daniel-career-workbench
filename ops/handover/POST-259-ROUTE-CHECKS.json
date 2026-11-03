@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-03T18:58:00Z",
+  "confirmedTotal": 259,
+  "canonicalRecords": 431,
+  "pdfs": 486,
+  "ledgerChanged": false,
+  "applicationOrAccountActions": false,
+  "archive": "PRIVATE-ARCHIVE-259-PREP1-VERIFIED.json",
+  "purpose": "Small source-check supplement after the complete private backup; read before retrying these routes.",
+  "entries": [
+    {
+      "sourceEntry": "SSJ-20261101-031",
+      "employer": "Aon",
+      "requisition": "2590829; current public index110535",
+      "url": "https://jobs.aon.com/jobs/110535?lang=en-us",
+      "status": "exact_primary_403_no_retry",
+      "evidence": [
+        "Internal Error ()\n【turn686513view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://jobs.aon.com/jobs/110535?lang=en-us\",\"lineno\":null}); \nFailed to fetch https://jobs.aon.com/jobs/110535?lang=en-us: (403) Forbidden"
+      ],
+      "note": "Prior note said document QA passed / ATS route pending, but actual PDFs are not recovered in current archive. Do not describe packet as upload-ready without recovered bytes and independent receipts. No account/email/applicant values/uploads/Submit."
+    },
+    {
+      "sourceEntry": "SSJ-20261101-062",
+      "employer": "Porter Airlines",
+      "requisition": "4907",
+      "url": "https://careers.flyporter.com/jobs/4907?lang=en-us",
+      "status": "exact_primary_403_no_retry",
+      "evidence": [
+        "Internal Error ()\n【turn287348view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://careers.flyporter.com/jobs/4907?lang=en-us\",\"lineno\":null}); \nFailed to fetch https://careers.flyporter.com/jobs/4907?lang=en-us: (403) Forbidden"
+      ],
+      "note": "Indexed primary describes FullTime/Toronto and basic SQL/Python/R/SAS alternative, not mandatory proficiency in all languages. Direct primary open denied; stop without browser retry/alternate ATS route. No applicant/account/upload/Submit."
+    },
+    {
+      "sourceEntry": "SSJ-20261101-093",
+      "employer": "McCarthy Tetrault",
+      "requisition": "2026-2648",
+      "url": "https://careers-mccarthyca.icims.com/jobs/2648/legal-research-specialist/job?in_iframe=1",
+      "status": "primary_and_normal_email_entry_read_specialist_qualification_and_schedule_unresolved",
+      "note": "Full employer source read via web tool and normal same-origin provided iframe. Toronto4days-office,90000–100000annual currencylabelnotexplicit. Source says successful candidate must have2years legalresearch; idealprofile lists library/information-studiesMaster or lawBachelor,5years,law/libraries/legalresearchplatforms. Candidate climateMSc/MarketingBA and AIpolicyreview do not establish those specialist qualifications. No bar-licence requirement was found; do not mislabel preferred/ideal criteria as a legally required licence. Fulltime not primary-verified. Normal actual Applyonline clicked once, current form shows Enteryouremail and ProtectedbyhCaptchafooter. No email/applicant values/accountrequest/upload/Submit/challengeinteraction. hCaptcha footer does NOT prove an actual challenge blocked this application. Prior2649MarketRecognition humanverification and2384BusinessDevelopmentnetworkerror are different identities; no history merging."
+    }
+  ],
+  "searchBoundary": "Normal Google search showed a human-verification page; stopped without challenge interaction or retry. Independent public web search located employer job URLs; no Google-protected result/session was accessed.",
+  "newSubmissions": 0
+}
