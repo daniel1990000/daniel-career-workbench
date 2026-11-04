@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-11-04T20:49:00.629482+00:00",
+  "confirmedTotal": 267,
+  "newSubmissions": 0,
+  "canonicalRecords": 437,
+  "pdfs": 509,
+  "canonicalLedgerBytesUnchanged": true,
+  "all509ArchivedPDFHashesUnchanged": true,
+  "candidateProfile": "2026-11-04.2",
+  "browser": "Previous runtime lost process; Chromium restarted with the retained native profile through configured proxy/TLS verification. Only stale singleton symlinks removed after verifying no browser process. No cookies/storage extraction, credential reads, CAPTCHA or TLS bypass. Old target IDs no longer authoritative.",
+  "authentication": {
+    "OAGO1023": {
+      "targetId": "D49F698F79D8E1C36FEDF9DA50513F35",
+      "source": "employer-provided ADP board; exact current req1023 inspected",
+      "request": {
+        "at": "2026-11-04T20:41:36.472462+00:00",
+        "action": "One normal Send to candidate email after native EMAIL selection; fresh identity authentication only, no application Submit.",
+        "codeStored": false
+      },
+      "state": "VERIFY field empty, fresh code requested once; user asked. No resend, upload, application form or finalSubmit.",
+      "notes": "Same candidate contact entered normally; phone readback +1 437 432 1860 correctly formats confirmed number. Native fill helper exact-string assertion on formatting did not cause a repeat Continue or code request."
+    },
+    "AlbourneVN10597": {
+      "targetId": "27E2CD557B1BDFB63A186D6A8541127C",
+      "source": "Exact current public VN10597 primary read, normal Apply navigation to existing-account login",
+      "request": {
+        "at": "2026-11-04T20:42:29.237207+00:00",
+        "action": "One existing-account email Log in; no registration or new application Submit.",
+        "codeStored": false
+      },
+      "state": "Six-digit authentication screen says valid15minutes; empty field, user asked. No new registration, resume upload, account/profile edit or finalSubmit."
+    }
+  },
+  "otherChecks": {
+    "receipts": "Fresh Nov4 query for protected pending employers returned zero; no new count.",
+    "GlassLewisRFPWriter": "Earlier separate canonical UID2c5c8d746c2bb4db59a9 public full ad/form reopened. Native Add file remains unresponsive: no chooser event/native input/selection/upload or finalApply. Existing hold preserved. No new packet prepared or applicant fields entered.",
+    "Sonepar51523": "Earlier separate canonical public ad rechecked only. Warehouse/logistics experience is an asset; no SX/TWL claim. Current public employment-hours metadata not recovered. No account, applicant values or upload/Submit.",
+    "DNV077": "Full Canadian official primary7832 confirms central solar/technical experience gap, now skipped. No substitution or application.",
+    "Affirm125": "Multiple full-stack variants still identified; original requisition identity unresolved. No qualifications merged or new Apply.",
+    "QuadRealSustainability": "Normal public R0006873 reopened for prior-history reconciliation; actual advert still open. Candidate portal is signed out. Existing prior verified credential directory did not survive this runtime; no password guess, reset, account creation or application action. Prior same-title September receipt/history hold preserved; no count change."
+  },
+  "sourceDispositions": {
+    "skip_not_credible_under_current_filter": 58,
+    "verification_or_access_hold_not_approved_as_fit": 39,
+    "skip_closed_scope_or_unavailable_role": 17,
+    "uncertain_attempt_protected": 11,
+    "confirmed_or_prior_application_protected": 60,
+    "candidate_or_possible_match_required_answer_hold": 5,
+    "prior_history_unverified_do_not_repeat": 1,
+    "candidate_match_authentication_hold": 1,
+    "skip_scope_closed_or_poor_match": 47
+  },
+  "criticalRules": "Canadian eligibilityYes and sponsorshipnow/futureNo remain sourced; new selections require criticalFactsRequired, bound checks and independent review; no actual new selected packet certified in this pass.",
+  "backupScope": "Verified same-ID267-FOLLOWTHROUGH private archive remains the unchanged ledger/profile/PDF baseline. This newer restart/authentication/source checkpoint and DNV source are in latest private Git. No claim that this new checkpoint is in the earlier Drive ZIP.",
+  "noMessagesSent": true,
+  "VGWCorrectionDraft": "Still unsent; work-answer confirmation did not authorize Send.",
+  "HomeDepot": "No reset/contact/reapplication; employer-specific reset permission pending.",
+  "validation": {
+    "npmTestExitCode": 0,
+    "logSHA256": "b0bc8a5ff9efb547781d3916577731b18ff76db0422b085ffc9e2dd297347212",
+    "gitDiffCheck": "passed",
+    "noCodeOrPDFChange": true
+  }
+}
