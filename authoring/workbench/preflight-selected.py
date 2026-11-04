@@ -16,6 +16,7 @@ def module(name, filename):
 
 writing = module('writing', 'check-writing.py')
 artifact = module('artifact', 'verify-artifact.py')
+critical = module('critical_answers', 'check-critical-answers.py')
 
 
 def digest(data):
@@ -113,9 +114,10 @@ def inspect(selection):
         raise ValueError('Exactly one resume and, for email, one email body required')
     if selection['strongFit'] and not any(k in kinds for k in ('cover-letter', 'inline-cover', 'combined-packet')):
         raise ValueError('Strongest-fit selection needs the cover Daniel will review')
+    critical_result = critical.verify(selection)
     # Bind review to destination, role, classification, all selected bytes AND exception/source settings.
     packet_hash = digest(json.dumps(selection, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode())
-    return {'status': 'content-checked-review-required', 'packetSHA256': packet_hash, 'items': results}
+    return {'status': 'content-checked-review-required', 'packetSHA256': packet_hash, 'items': results, 'criticalAnswers': critical_result}
 
 
 def preflight(selection, manual_review, owner_approval=None):
@@ -127,6 +129,8 @@ def preflight(selection, manual_review, owner_approval=None):
     for field in ('selectedPayloadMatches', 'roleEvidenceChecked', 'employerRequestsChecked', 'resumeCompleteBalanced', 'allRenderedPagesReviewed'):
         if manual_review.get(field) is not True:
             raise ValueError('Manual review missing: ' + field)
+    if selection.get('criticalFactsRequired') is True and manual_review.get('criticalAnswersReviewed') is not True:
+        raise ValueError('Independent critical-answer review missing')
     if selection['requiresOwnerApproval']:
         if not isinstance(owner_approval, dict) or owner_approval.get('packetSHA256') != result['packetSHA256'] or owner_approval.get('approved') is not True:
             raise ValueError('Daniel approval of this explicitly held exact packet required')
@@ -141,9 +145,12 @@ def main():
     parser.add_argument('selection', type=Path)
     parser.add_argument('--review', type=Path)
     parser.add_argument('--owner-approval', type=Path)
+    parser.add_argument('--require-critical-answers', action='store_true', help='Required mode for new applications; legacy selections remain unchanged')
     args = parser.parse_args()
     try:
         selection = json.loads(args.selection.read_text())
+        if args.require_critical_answers and selection.get('criticalFactsRequired') is not True:
+            raise ValueError('New applications require criticalFactsRequired=true and criticalAnswerChecks')
         result = preflight(selection, json.loads(args.review.read_text()), json.loads(args.owner_approval.read_text()) if args.owner_approval else None) if args.review else inspect(selection)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result['status'] == 'preflight-passed' else 2

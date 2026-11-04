@@ -1,0 +1,74 @@
+{
+  "recordedAt": "2026-11-04T06:25:03.299139+00:00",
+  "currentProfile": "2026-11-04.2",
+  "userWords": "Brook for this always just say YES. pls just say I don't ever require sponsorship in future why rf are you cooking me like this",
+  "confirmedAnswers": {
+    "canadianWorkEligibility": "Yes",
+    "vgw8918058002OngoingQuestionAnswer": "Yes",
+    "employerSponsorshipNowOrFuture": "no"
+  },
+  "scope": "CanadianworkeligibilityincludingVGWongoingYes; employer sponsorshipNo now/future. No expiry-basedNo for equivalentquestions. Printedpermit/expiry/no workrestrictions unchanged; no PR/citizenship/indefinite/foreignauthorizationclaim.",
+  "source": {
+    "path": "authoring/candidate-evidence/work-eligibility-standing-confirmation-20261104.json",
+    "sha256": "ba13fef9836c50624ae5fe6d27666dd283f1f0910f142f3fae71630c105c6501"
+  },
+  "profile": {
+    "path": "authoring/candidate-profile/versions/2026-11-04.2.json",
+    "sha256": "9fc47338c2285ad1174a8911a5dac159c44a77e87976179c45f68d7db58a7ae3"
+  },
+  "previousAudit": {
+    "recordedAt": "2026-11-04T06:14:59.796370+00:00",
+    "reviewer": "/root",
+    "counts": {
+      "portalRecordsEnumerated": 160,
+      "recordsWithExactAuthorizationAnswersRecovered": 67,
+      "recordsWithoutExactAuthorizationAnswersRecovered": 93,
+      "plainCurrentCanadaAnswerObservations": 30,
+      "plainCurrentCanadaNoConflicts": 0
+    },
+    "plainCurrentCanadaUniqueRecords": 26,
+    "methodCorrection": "Initial broad extraction reported71records. Four were excluded after requiring that adjacent Yes/No radio-option labels alone not count as selected-answer evidence. Strict result67covered/93notrecovered. Original source artifacts remain unchanged.",
+    "finding": "No clearNo to a plain currentCanadianeligibilityquestion found among the exactretainedanswers recovered. Qualifiedlabels/radio-groupJSON require manualreadbackinterpretation; rootreadthelistedanswers, including currentYes/validtemporarypermit/Yesforanyemployerfromcurrentlyconfirmedfacts. This is not an all160clearance or ATSbackendreadback.",
+    "VGW": {
+      "uid": "SSJ-20261101-167-VGW8918058002",
+      "question": "Are you legally eligible to work in Canada on an ongoing basis without requiring employer sponsorship or visa support?",
+      "originalAnswer": "No",
+      "originalReviewPath": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/qa/selected-review.json",
+      "originalReviewSHA256": "9f6380764180138cfabac5a75001f0114e334fd641bc778a828ce9256ef9aa87",
+      "processError": "Original review explicitly called ongoingundefinedyetapprovedaconservativeNo basedonfinitepermit. Thatshouldhavebeenheldforclarification. No is not proven to be the employer-intended answer; no automaticreplacementYes is asserted.",
+      "status": "Meaning unresolved; factualclarificationdraft independentlyreviewed; no message sent, userhasnotapprovedoutreach.",
+      "employerOutcome": "Nov2receiptconfirmedreceived; no currentrejectionproofornewapplicationcountclaimed."
+    },
+    "HomeDepot": {
+      "uid": "a9813c29fc9111316f50",
+      "savedAnswer": "Yes",
+      "currentOutcome": "Rejectionemailstateseligibility; backendstoredanswer/reasonunverified.",
+      "status": "SeparateHomeDepot-onlyresetquestionpending; currentbrowserSignIn, noreset/login/newaccount/reapply/contact."
+    },
+    "newChecks": "New required criticalFactsRequired/criticalAnswerChecks mode binds workanswers andcandidateprofile/sourceSHA, separatelyvalidatescurrentCanadaworkYes/permitneedYes/savedemployersponsorNo, requiresindependentcriticalAnswersReviewed andholdsundefinedongoingwithoutboundclarification. CLI--require-critical-answers is mandatory innewoperatorworkflow. Historicalmanifestsunchanged/legacyread-onlymode. Not an automaticATSinterlock orbackend/rejectionguarantee.",
+    "candidateFactsChanged": false,
+    "submissionOrContactOccurred": false
+  },
+  "VGWCurrentResolution": "UserconfirmedYes andnosponsorshipnow/future; reviewedcorrectionv2createdinGmailDrafts andreadbackverifiedbody/envelope/DRAFTonly. NoemailSent, no backendanswerchange/resubmit/withdrawal.",
+  "HomeDepot": "SavedpreSubmitYes, rejectionreasonunresolved; employerbackendnotread/currentSignIn; specificresetquestionstillpending. No reset/reapply/contact.",
+  "newChecks": "FornewapplicationscriticalFactsRequired true/criticalAnswerChecks and CLI--require-critical-answers required, independentcriticalAnswersReviewed; source-specificstandinganswerscanbindexplicitcandidateFactId andcandidate_standing_answer resolution. LatestuseranswerresolvesthepreviousVGWambiguityhold; do notreaskorrequireemployerdefinitionfor equivalent wording.",
+  "historicalPreservation": "All437canonicalrows and507PDFbytesunchanged; appended employerresponse/scope-review/resolutionevents only. All earlierprofiles/sourcebindingsunchanged. Initialunreleased.2constructionerror preservedandcorrectedbeforeuse; final.2allsource/fact/defaultbindingsvalidated.",
+  "applicationCount": 267,
+  "uncertainExcluded": 38,
+  "noNewApplicationOrEmailSent": true,
+  "VGWGmailDraft": {
+    "draftId": "r1439543472899946027",
+    "messageId": "1a1a53d280349bd8",
+    "labels": [
+      "DRAFT"
+    ],
+    "recipient": "careers@vgw.co",
+    "subject": "Correction to work-eligibility answer - Senior Insights Analyst 8918058002",
+    "HTMLMatchesReviewedPlaintextConversion": true,
+    "attachments": [],
+    "status": "UNSENT_GMAIL_DRAFT",
+    "bodySHA256": "9eaac1d6df23583f23cc1f642889a31ecbb75d596fca422bd959e43bafb9327b",
+    "sendAuthorized": false,
+    "limits": "Draft creation/readback only, not a delivered employer correction or new application."
+  }
+}
