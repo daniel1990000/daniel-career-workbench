@@ -1,3 +1,5 @@
+Latest: 265 confirmed. Read ops/handover/CONTINUATION-20261104.txt and the verified265 private archive proof when present. New user filter: credible evidence-backed matches only; preserve history and all fact/access/uncertain-attempt holds.
+
 Latest: read ops/handover/CONTINUATION-20261104.txt before earlier checkpoints.
 
 Latest: read ops/handover/CONTINUATION-20261103.txt before earlier checkpoints.
