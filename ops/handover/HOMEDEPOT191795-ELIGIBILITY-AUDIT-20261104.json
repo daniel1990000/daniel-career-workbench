@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-11-04T05:46:26.511302+00:00",
+  "uid": "a9813c29fc9111316f50",
+  "employer": "The Home Depot Canada",
+  "requisition": "Req191795",
+  "role": "ECommerce Brand Advocate Analyst",
+  "submittedAt": "2026-10-30T09:21:09.849873+00:00",
+  "savedPreSubmitQuestion": "Are you legally eligible to work in Canada?*",
+  "savedPreSubmitAnswer": "Yes",
+  "evidence": [
+    {
+      "path": "authoring/search_october30/completion/HOMEDEPOT-ECOMMERCE-submit-attempt.json",
+      "sha256": "fb899e9b34343749125f51581001809f6c5ec0c21a0b0ffe84b06f4a5f1951c9"
+    },
+    {
+      "path": "ops/continue-20261104/HomeDepot191795-eligibility-audit/original-pre-submit-review.txt",
+      "sha256": "775cd7f084d6a880173c6710b0030df89741e5a6b2c9809aa5b2e106c13d2932"
+    },
+    {
+      "path": "authoring/search_october30/completion/HOMEDEPOT-ECOMMERCE-questions.json",
+      "sha256": "211f62588a4da1190518dbc1017f4449d861c7a185d4805f83d1a456f4879099"
+    },
+    {
+      "path": "authoring/search_october30/completion/HOMEDEPOT-ECOMMERCE-confirmation-receipt.json",
+      "sha256": "65ed02bc399d9fe1605a58d41b3bdc8a257b37326056d238e3498988af0495a8"
+    },
+    {
+      "path": "ops/continue-20261104/HomeDepot191795-eligibility-audit/employer-response.json",
+      "sha256": "3276cec7fb0bc448e79307e7737f17d0c8a521929da9cfa2ff6fe2e98bc9eb44"
+    },
+    {
+      "path": "ops/continue-20261104/HomeDepot191795-eligibility-audit/user-provided-rejection.jpg",
+      "sha256": "f0d8feb675ae6d9570e92c6be9841266d7df2e75d67ca1273ae1b612d1fc2fca"
+    }
+  ],
+  "candidateFacts": "Currently eligible to work in Canada on an open work permit; expiry2029-02-23; no printed work restrictions confirmed. No change to candidate facts is inferred from the rejection.",
+  "currentOutcome": "Rejected; employer email attributes decision to response regarding eligibility to work for Home Depot in Canada.",
+  "finding": "The saved final pre-submit Review text explicitly shows Yes for current Canadian legal work eligibility; the separate historical question-answer record also says Yes. The employer confirmed receipt. The rejection reason conflicts with that saved evidence. This does not establish which value the employer backend stored or why the rejection used this reason. No employer-system error or different screening mechanism is asserted as fact.",
+  "currentPortalCheck": "Normal public employer portal opened November4; Sign In and no authenticatedCandidateHome. Current stored application/answers not independently reverified. No login/password guess/reset/newaccount/application edit/resubmission/contact.",
+  "nextStep": "HomeDepot-only officialpassword-resetpermission askedonce; answerpending. If approved, preserveexistingReq191795andReq196866 and inspectactualsubmittedapplication/history before any correction. Do not reply to the no-reply rejection, withdraw or resubmit.",
+  "recordPreservation": "Keep original submitted record/PDFs/answers unchanged. Append rejection as a subsequent employer-response event; it remains a confirmed historical application."
+}
