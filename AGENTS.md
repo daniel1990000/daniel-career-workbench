@@ -1,3 +1,5 @@
+Latest: 267 confirmed (160 portals +107 Gmail Sent), 38 uncertain excluded. Read ops/handover/CONTINUATION-20261104.txt and PRIVATE-ARCHIVE-267-VERIFIED.json when present. Altus R0014058 and Fidelity J70698 are confirmed; do not repeat. Echelon account/history is recovered, with new required release and full-time-condition questions pending; OAGO code pending. Continue credible matches across all184+55, preserving history.
+
 Latest: 265 confirmed. Read ops/handover/CONTINUATION-20261104.txt and the verified265 private archive proof when present. New user filter: credible evidence-backed matches only; preserve history and all fact/access/uncertain-attempt holds.
 
 Latest: read ops/handover/CONTINUATION-20261104.txt before earlier checkpoints.
