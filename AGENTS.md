@@ -1,3 +1,5 @@
+Latest: read ops/handover/CONTINUATION-20261104.txt before earlier checkpoints.
+
 Latest: read ops/handover/CONTINUATION-20261103.txt before earlier checkpoints.
 
 Latest continuation: read ops/handover/POST-255-CONDITIONAL-PACKETS.txt before earlier checkpoints.
