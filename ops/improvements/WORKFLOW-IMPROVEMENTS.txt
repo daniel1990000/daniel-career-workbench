@@ -1011,3 +1011,15 @@ email, never generic pre-existing text; retain phase-specific payload reviews.
 SS&C R45965 saved global relativesNo and separately sourced priorInterviewNo
 cleared exact questions without asking again. Existing NotSubmitted draft and
 original reviewed PDFs preserved; employer confirmed one final Submit.
+
+4 November2026 — Delayed form fields and validation
+IPEX initially rendered empty Application Questions/Voluntary headings, then
+loaded required controls. The operator guard found those controls before any
+empty-stage continuation. Wait for actual expected fields and settled values;
+a heading and missing Loading text alone do not establish a complete form.
+A native dropdown choice briefly appeared selected then reset; the required-field
+error was corrected and the final Review confirmed the saved value. Canadian
+postal formatting needed the space (M9N 1K3); this was a format correction, not
+a different address. Status: operator checks used; no automatic interlock added.
+Completion check: final actual summary, all selected controls and PDF bytes match
+the independent review immediately before one final Submit; preserve receipts.
