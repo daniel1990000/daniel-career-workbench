@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-11-04T06:57:50.363095+00:00",
+  "confirmedTotal": 267,
+  "newSubmissions": 0,
+  "newPackets": [
+    "authoring/manual-review-20261104/packets/AlbourneVN10597-v1"
+  ],
+  "sourceDispositionChanges": [
+    {
+      "entryId": "SSJ-20261101-063",
+      "priorPursuitDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "currentPursuitDisposition": "skip_not_credible_under_current_filter",
+      "reason": "Full retained exact R944 primary requires 3–5 years of CPG/category analytics using POS, panel and syndicated data; not established. Toronto location also conflicts with a US work-eligibility clause, which remains unresolved. Do not answer a US authorization question with Canadian eligibility. No new application.",
+      "source": "ops/continue-20261104/MagnumR944-current-native.txt",
+      "sourceSHA256": "0d74de83aaa79753695735ac61d1936f1b91b59b646b3f3ac0c375330dd2ad25"
+    },
+    {
+      "entryId": "SSJ-20261101-067",
+      "priorPursuitDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "currentPursuitDisposition": "skip_not_credible_under_current_filter",
+      "reason": "Full current official CSS-0012600 advert recovered through the normal public employer detail page. Requires a quantitative degree and Python/comparable-language programming plus SQL for predictive models, alpha research and backtesting. AI-assisted projects and basic SQL use do not establish the required independent programming or quantitative research. Prior failed Apply route not retried.",
+      "source": "ops/continue-20261104/remaining-source-followthrough/Point72-current-primary-web.json",
+      "sourceSHA256": "4393df83b4d3ee46bd9f3511186a17f9d0b91ea501fea10df4827a47c1f78848"
+    },
+    {
+      "entryId": "SSJ-20261101-081",
+      "priorPursuitDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "currentPursuitDisposition": "skip_not_credible_under_current_filter",
+      "reason": "Full retained Fiscal.ai F64D318309 primary requires deep finance/investing knowledge and multi-jurisdiction accounting/data expertise to own financial-disclosure transformation rules. Paid AI review/academic research do not establish this central finance capability. CPA/CFA is only an asset; its unanswered designation question is not the main fit issue. Preserve prepared packet and prior unanswered facts; no upload/Submit.",
+      "source": "ops/target250-20261102/fiscalai-current.txt",
+      "sourceSHA256": "4f4df1979bc45137813314c5d6a042f9d51f771439b0dd79c1ac5cf39f4a9108"
+    },
+    {
+      "entryId": "SSJ-20261101-095",
+      "priorPursuitDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "currentPursuitDisposition": "skip_not_credible_under_current_filter",
+      "reason": "Current employer-provided board resolved Toronto INTEL002647, opportunity739f10d8-f075-4a5e-aca0-e0438eb6e9ef. Full actual primary lists 3–5 years of related investment-industry data work, OSINT investigation skills and Power BI/i2 competence as must-haves. Those requirements are not established. Do not treat paid scientific AI review as investment-industry investigations. No Apply/account/upload/Submit.",
+      "source": "ops/continue-20261104/remaining-source-followthrough/CIRO-intelligence-current-primary.txt",
+      "sourceSHA256": "baa4636b63fc4d78f7f9956f74c1ca9586169dd14fd59f65a835e01ab7e21650"
+    }
+  ],
+  "counts": {
+    "skip_not_credible_under_current_filter": 57,
+    "verification_or_access_hold_not_approved_as_fit": 40,
+    "skip_closed_scope_or_unavailable_role": 17,
+    "uncertain_attempt_protected": 11,
+    "confirmed_or_prior_application_protected": 60,
+    "candidate_or_possible_match_required_answer_hold": 5,
+    "prior_history_unverified_do_not_repeat": 1,
+    "candidate_match_authentication_hold": 1,
+    "skip_scope_closed_or_poor_match": 47
+  },
+  "authentication": {
+    "OAGO1023": "Actual existing VERIFY/RESEND CODE screen read; no resend or verification attempted. Fresh-code readiness asked once, awaiting response.",
+    "AlbourneVN10597": "No current native tab; original October31 authentication hold preserved. New registration/code not initiated."
+  },
+  "receiptReconciliation": {
+    "query": "after:2026/11/01 -in:sent -in:drafts -subject:\"security code\" -subject:\"verification code\" -subject:\"authentication code\" -subject:\"password\" {UHN Intercept QuadReal Secretariat Affirm Reach3 \"Viral Nation\" Scribd Evergreen \"Farmers for Climate\"}",
+    "result": "Two existing confirmations for UHN Business Analyst REF13403X and QuadReal Administrative Assistant Real Estate Debt; neither establishes receipt of the protected pending applications. No count or history changes.",
+    "evidence": "ops/continue-20261104/remaining-source-followthrough/uncertain-receipt-reconciliation-mail.json"
+  },
+  "standingAnswers": "Canadian eligibility Yes; employer sponsorship now/future No, profile2026-11-04.2. Passport and US business entry Yes are separately sourced user facts, not Canadian permit inferences or US work authorization.",
+  "limits": "239 screened/dispositioned is not239submitted. Four skipped roles reflect current targeting, not employer rejection/withdrawal. All prior records/PDFs preserved. VGW correction draft remains unsent; HomeDepot reset permission pending.",
+  "newPacketStatus": "Independent factual/substantive/every-PDF-page and root QA passed; not uploaded or submitted.",
+  "preservation": {
+    "checkedAt": "2026-11-04T06:58:53.424705+00:00",
+    "historicalRecordRows": 437,
+    "historicalRecordRowsUnchanged": true,
+    "priorAmendmentsPreserved": 145,
+    "newReferenceAmendments": 1,
+    "historicalPDFsUnchanged": 507,
+    "currentPDFs": 509,
+    "confirmedTotal": 267,
+    "newSubmissions": 0,
+    "profileVersionsUnchanged": 40
+  },
+  "validation": {
+    "npmTestExitCode": 0,
+    "log": "ops/continue-20261104/remaining-source-followthrough/npm-test.txt",
+    "logSHA256": "59b36744a265d902ff40cbce13b261ee9acd2c7f2c3fcf0ee52d7f3ce7574c60",
+    "bothIndependentArtifactValidators": "passed",
+    "rootViewedEveryPDFPage": true,
+    "newCoverSourceAndExtractedPDFWritingChecks": "passed"
+  }
+}
