@@ -1,3 +1,5 @@
+Post-backup public-source follow-through: read ops/handover/POST-269-PUBLIC-SOURCE-CHECKS-20261104.json. Aon2590829 exact publicroute110535 returns403 in normal web/native browser; no Apply/account/uploads. ZS63837 full primary403 with conflicting indexed final-year rule. NVA original35183 and newlyfoundCanada35460 must stay separate; Canada35460fullprimary404. Newmark earlier exact row retains403. No submissions or candidate facts changed. These later public checks are Git-only; verified269 private ZIP remains unchanged.
+
 Latest continuation — 4 November 2026, 269 confirmed
 
 Read ops/handover/BROADER-RESEARCH-CONTINUATION-20261104.json and PRIVATE-ARCHIVE-269-BROADER-VERIFIED.json once present before earlier checkpoints. New Esprit Orchestra Administrative Coordinator and Entro Marketing Coordinator application emails were sent once; exact Sent bodies and all three actual sent attachments were read back and byte-verified against independently/root reviewed selections. No employer acknowledgement claimed. Total269=160portals+109GmailSent;38uncertainexcluded;440canonicalrows including new ISS draft. Preserve all historical submissions and PDFs.

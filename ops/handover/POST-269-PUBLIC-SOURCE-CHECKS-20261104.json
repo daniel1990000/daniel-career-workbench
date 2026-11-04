@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-11-04T22:14:02.819847+00:00",
+  "countUnchanged": 269,
+  "privateArchive": "PRIVATE-ARCHIVE-269-BROADER-VERIFIED.json remains unchanged and verified; these subsequent public-source checks are Git-only.",
+  "checks": [
+    {
+      "employer": "Aon",
+      "requisition": "2590829 / publicsite110535",
+      "result": "Exact employer public URL located, but normal public web read and normal visible browser navigation both return403Forbidden. No Apply action, account/password/form/upload/finalSubmit or alternate route. Existing source/access hold preserved. Prior library packet provenance retained; not assumed currently selected.",
+      "url": "https://jobs.aon.com/jobs/110535?lang=en-us"
+    },
+    {
+      "employer": "ZS",
+      "role": "Strategy Insights & Planning Associate",
+      "requisition": "63837",
+      "result": "Search index recovers potential final-year degree restriction conflicting with graduate-friendly secondary copy. Exact full current public source returns403. No eligibility clearance or alternative route; source/identity hold preserved.",
+      "url": "https://jobs.zs.com/jobs/63837?lang=en-us"
+    },
+    {
+      "employer": "NVA",
+      "requisition": "Original source35183 vs discovered Canada35460",
+      "result": "Do not merge US35183 with Canada35460. Discovered Canadian35460 primary is404 despite current indexed body; secondary requirements include2+years pricing/financial/data analytics andcomplexcommercialdatasets notestablished. No application or alternate route; original identity/access hold preserved.",
+      "url": "https://careers.nvacanada.ca/job/remote/pricing-analyst/49795/101284155344"
+    },
+    {
+      "employer": "Newmark",
+      "role": "Analyst land valuation",
+      "result": "Original queue-screening row explicitly saysofficial403/payandrequirementsunverified, despite generic later source_review label. No access retry or application."
+    }
+  ],
+  "noNewSubmission": true,
+  "noPrivateCandidateFactsChanged": true,
+  "noHistoricalRowsOrDocumentsChanged": true,
+  "noLiveDeployment": true
+}
