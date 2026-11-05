@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-05T16:25:06.254293+00:00",
+  "checkedAt": "2026-11-05T16:27:25.987259+00:00",
   "authorization": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/SUITABILITY-FILTER-USER-AUTHORIZATION.json",
   "candidateProfile": "2026-11-04.2",
   "confirmedTotal": 270,
   "method": "Rootreviewofall239retaineditem-levelsourceassessmentsandcurrentcanonicaloutcomes, plusfreshFiera/Altus/Lightspeedfullprimary/formchecksandtargetedretainedfullprimaryreadforcentralgaps. Not239newliveavailabilitychecks. No hiringprobabilities. Applicationoutcomesandhistoricaldocumentsuntouched. CurrentNov4Altus/FidelityoneSubmitreceipts andEchelon/OAGOactualauth/formstatesreconciled. Sixretainedsourceholdschecked; boundedKinrosssecondaryrecheckdidnotrecoverofficialidentity. Subsequent bounded public employer-source recovery for Point72/CIRO/Albourne, retained FiscalAI/Magnum full-primary review, and fresh receipt-only Gmail search. Four poor-fit source holds dispositioned without changing actual application outcomes. CIRO Web Specialist discovered separately; not substituted for screenshot item095, no application because in-depth JS/HTML/CSS and accessibility-remediation requirements unestablished. Subsequent restart: Canadian DNV7832 full primary recovered; poor-fit disposition added, actual historical outcomes unchanged.",
   "counts": {
-    "skip_not_credible_under_current_filter": 61,
-    "verification_or_access_hold_not_approved_as_fit": 36,
+    "skip_not_credible_under_current_filter": 62,
+    "verification_or_access_hold_not_approved_as_fit": 35,
     "skip_closed_scope_or_unavailable_role": 17,
     "uncertain_attempt_protected": 11,
     "confirmed_or_prior_application_protected": 60,
@@ -517,15 +517,17 @@
       "list": "screenshots",
       "employer": "Siemens",
       "role": "Strategic Pricing Analyst, New Grad Opportunity, (12 months contract)",
-      "currentPursuitDisposition": "verification_or_access_hold_not_approved_as_fit",
-      "currentPursuitReason": "Full current requirements, posting identity, application route or access remain unresolved. This is not a verified suitable lead. Respect the retained access/security hold.",
+      "currentPursuitDisposition": "skip_not_credible_under_current_filter",
+      "currentPursuitReason": "Latest degree awardJanuary2025 and coursecompletionMay2024, both morethan12months beforeNovember2026. Does not meet explicit program graduation window. No application or original restricted Siemens route retry.",
       "preservedApplicationStage": "official406_grad_window_and_salary_unverified",
-      "retainedSourceReason": "official406_grad_window_and_salary_unverified",
+      "retainedSourceReason": "Nov5full employer-posted current advert establishes12monthgraduationwindow; candidate outside. Original restrictedroute retained, no requisitionalias.",
       "evidenceRefs": [
-        "authoring/manual-review-20261101/QUEUE-SCREENING-PASS-20261101.json"
+        "authoring/manual-review-20261101/QUEUE-SCREENING-PASS-20261101.json",
+        "ops/handover/POST-270-SOURCE-DECISIONS-20261105.json"
       ],
       "doesNotAuthorizeRetry": true,
-      "pursuitFilterSource": "ops/continue-20261104/SUITABILITY-DISPOSITIONS-267-RESUMED.json"
+      "pursuitFilterSource": "ops/continue-20261104/SUITABILITY-DISPOSITIONS-267-RESUMED.json",
+      "previousDisposition": "verification_or_access_hold_not_approved_as_fit"
     },
     {
       "entryId": "SSJ-20261101-034",
@@ -3582,6 +3584,6 @@
       "pursuitFilterSource": "ops/continue-20261104/SUITABILITY-DISPOSITIONS-267-RESUMED.json"
     }
   ],
-  "limits": "Three source holds resolved against full employer-posted adverts; no application actions. These are239 assessed observations, not239 submissions. Latest disposition follow-through is Git-only after verified270 ZIP.",
+  "limits": "Four source holds resolved against full employer-posted adverts. No application actions or identity merges. These are239assessed observations, not239submissions. Latest public-source follow-through is Git-only after verified270ZIP.",
   "priorVersion": "ops/handover/SUITABILITY-DISPOSITIONS-267-RESUMED.json"
 }

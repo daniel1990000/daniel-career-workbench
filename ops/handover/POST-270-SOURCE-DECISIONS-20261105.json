@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-05T16:25:19.297291+00:00",
+  "checkedAt": "2026-11-05T16:27:25.987259+00:00",
   "baselinePrivateArchive": "PRIVATE-ARCHIVE-270-VERIFIED.json",
   "gitOnlyFollowthrough": true,
   "doesNotClaimInEarlierZIP": true,
@@ -18,7 +18,8 @@
       ],
       "decision": "skip_not_credible_under_current_filter",
       "reason": "Saved qualifications are business/marketing and climate-policy research; no economics graduate degree or seven years of professional economic analysis. No application.",
-      "readableSourceLines": "76–118; entire job description read, including requirements and responsibilities."
+      "readableSourceLines": "76–118; entire job description read, including requirements and responsibilities.",
+      "identityLimit": "Original retained Avature route used internal22172 and remains restricted; currently employer-posted same-title Toronto advert uses public ref10053966. No claim that these numeric IDs are equivalent, and no historical rows merged. Candidate gap established for the current same-title advert."
     },
     {
       "entryId": "SSJ-20261101-133",
@@ -51,9 +52,55 @@
       "decision": "skip_not_credible_under_current_filter",
       "reason": "Saved SQL and Power BI use does not establish expert SQL, multi-year health-information systems or hospital datasets/standards. No application.",
       "readableSourceLines": "64–119; full employer advert read. No salary inferred from aggregator."
+    },
+    {
+      "entryId": "SSJ-20261101-033",
+      "employer": "Siemens",
+      "role": "Strategic Pricing Analyst, New Grad Opportunity, (12 months contract)",
+      "sourceURL": "https://ca.linkedin.com/jobs/view/strategic-pricing-analyst-new-grad-opportunity-12-months-contract-at-siemens-4481389081",
+      "sourceKind": "Employer-posted full public LinkedIn advert; ordinary web open read",
+      "requirements": [
+        "Post-secondary graduation within last12months",
+        "Related engineering/business analytics discipline",
+        "Excel and Python or similar coding proficiency",
+        "Electrical/industrial product foundational knowledge"
+      ],
+      "decision": "skip_not_credible_under_current_filter",
+      "reason": "Latest degree awardJanuary2025 and coursecompletionMay2024, both morethan12months beforeNovember2026. Does not meet explicit program graduation window. No application or original restricted Siemens route retry.",
+      "readableSourceLines": "75–152; full duties, requirements and33–44CADhourpay read.",
+      "identityLimit": "Original screenshot has no requisition; same-title employer-posted current program used to screen current pursuit, no requisition alias claimed."
     }
   ],
   "applicationsSubmitted": 0,
   "confirmedTotalUnchanged": 270,
-  "accessLimits": "No employer login, LinkedIn account action, Apply, upload, CAPTCHA interaction, denied route retry or alternate private API. A search also surfaced unrelated Radware blocks for a different Shannex requisition; those are not NYGH sources and were not followed or saved."
+  "accessLimits": "No employer login, LinkedIn account action, Apply, upload, CAPTCHA interaction, denied route retry or alternate private API. A search also surfaced unrelated Radware blocks for a different Shannex requisition; those are not NYGH sources and were not followed or saved.",
+  "additionalChecks": [
+    {
+      "entryId": "SSJ-20261101-125",
+      "employer": "Affirm",
+      "unchangedDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "currentSources": [
+        {
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7872398003",
+          "location": "RemoteUS",
+          "requirements": "6+years crossfunctionalanalytics/advancedSQLandPython/lendingexpertise"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8003170003",
+          "location": "RemoteCanada",
+          "team": "GrowthAnalyticsInternational",
+          "requirements": "5+yearsanalytics/SQL/Pythonstatistics/ABtesting/lendingexpertise/mentoring"
+        }
+      ],
+      "finding": "Both full current primary adverts read; neither establishes original unqualified FullStack screenshot identity. Do not substitute US, GrowthInternational, StrategicRevenue, Consumer, Collections or MerchantPricing variants or change historical uncertain application7804955003. No Apply."
+    },
+    {
+      "entryId": "SSJ-20261101-122",
+      "employer": "IQVIA",
+      "unchangedDisposition": "verification_or_access_hold_not_approved_as_fit",
+      "sourceURL": "https://www.jobs.ca/iqvia/jobs/consultant-associe-services-de-conseil-et-d-analyse-associate-consultant-consulting-analytics-services-mississauga-on-ed2969a02d26",
+      "sourceKind": "Full secondary bilingual advert read, no official restricted route retry",
+      "finding": "Secondary reports bachelors/1–3relatedyears; PowerBI/R/Python assets; Excel/PowerPoint required; healthcareknowledgeasset. This can support a possible adjacent research fit, not verified primary clearance. French text asks CV inEnglishandFrench; English functional requirement explicit, no fluentFrench requirement invented from title. Official route access/identity remains held. No packet/account/upload/Submit."
+    }
+  ]
 }
