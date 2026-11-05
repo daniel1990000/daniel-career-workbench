@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-11-05T16:44:37.465139+00:00",
+  "counts": {
+    "historicalConfirmed": 271,
+    "portalOrEmployerReceipt": 162,
+    "gmailSentOnly": 109,
+    "uncertainExcluded": 38,
+    "canonicalRows": 443,
+    "newApplicationsSubmittedNov5": 1,
+    "newlyRecoveredHistoricalSubmissionsNov5": 1
+  },
+  "newConfirmed": {
+    "uid": "DISC-20261105-Omnicom-28427-KP",
+    "role": "Research Analyst, Consumer Insights",
+    "requisition": "28427-KP",
+    "receipt": "ops/continue-20261105/Omnicom28427KP-submission-receipt.json",
+    "originalSourceAssociation": "SSJ-20261101-007 currentcandidate; originalrequisitionunproved, oldclosedreferencepreserved",
+    "finalSubmitClicks": 1,
+    "exactSelectedIndependentCriticalGatePassed": true,
+    "actualPreSubmitCanadaAnswer": "Yes",
+    "storedAnswerLimit": "ViewApplication doesnotexposeapplicationquestions; storedwork/contact/attachmentnames/sizeschecked. No backendquestionvalue orattachmentbyteclaim.",
+    "priorHistory": "All6oldOmnicomApplied rowsretained,7active/0inactive aftersubmission."
+  },
+  "candidateProfile": "2026-11-05.1",
+  "newCandidateInstruction": "Explicit Include$50,000roles; minimum annual CADbase50000inclusive. Preferred55–65k/no65kcap andallotherboundaries unchanged. No historicalsalaryanswerschanged.",
+  "original239Counts": {
+    "skip_not_credible_under_current_filter": 62,
+    "verification_or_access_hold_not_approved_as_fit": 35,
+    "skip_closed_scope_or_unavailable_role": 16,
+    "confirmed_or_prior_application_protected": 61,
+    "uncertain_attempt_protected": 11,
+    "candidate_or_possible_match_required_answer_hold": 5,
+    "prior_history_unverified_do_not_repeat": 1,
+    "candidate_match_authentication_hold": 1,
+    "skip_scope_closed_or_poor_match": 47
+  },
+  "holds": {
+    "OAGO": "Usercodeonce4012systemerror; one replacement16:29UTC, pendingnewcode; no finalSubmit.",
+    "Albourne": "Lateknownexpiredusercode nottried; one replacement16:29UTC, pendingnewcode; no registration/upload/finalSubmit.",
+    "ISS": "ExistingdraftNotSubmitted/2PDF+2work2education saved. Relativeanswerblank. QuestionchoicesrestorednotSaveContinued; nofinalReview/Submit.",
+    "ACP": "Resume-onlyreviewed, original non-AIcover employerrequired/userownwordingmissing. NoAIletter/combinedPDF/send.",
+    "VGW": "CorrectiondraftUNSENT, nooutreachSendapproval.",
+    "HomeDepot": "Onlyresetpermissionpending, noreset/contact/reapply.",
+    "AGCO": "Exactfamilyemploymentinregulatedindustriesfactpending.",
+    "Altus": "ConfirmedhistoricalR0014058; doNOTrepeat."
+  },
+  "earlierNov5Work": "RecoveredhistoricalGraham31808Sep4receipt/Sep29rejectionandNovistorejection; fourprimaryemployerpostedfulladvertqualificationexclusions; sourceevidenceinPOST-270-SOURCE-DECISIONS.",
+  "preservation": "All442rows/allamendmentsfromverified270baselinepreserved; newOmnicomrow appended,2authamendments appended, currentprofileversion41 added andindexpointerupdated. All515previousPDFhashes/all40oldprofiles unchanged. Two newreviewedOmnicomPDFs=>517total.",
+  "verification": "npmtestpassed thissession; Omnicom finalpreflightwithrequiredcriticalanswers passed, exactpacket0337b1a3fd728bad74317abc393a5af4526e39337a6cccfcadddacb863eda23a. New271privatearchiveproofmustbefullyreadbackverifiedbeforeclaimingportable."
+}
