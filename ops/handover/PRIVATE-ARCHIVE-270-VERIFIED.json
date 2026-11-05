@@ -1,0 +1,26 @@
+{
+  "bytes": 102022892,
+  "sha256": "a2391b0400d95e43440bba723a13149c50744751cbe3a5bda4e7274a6d0daabb",
+  "files": 10252,
+  "pdfs": 515,
+  "batchTotals": {
+    "sent": 270,
+    "portalConfirmed": 161,
+    "emailSent": 109,
+    "unconfirmed": 38,
+    "activityRecords": 442
+  },
+  "latestInstructionsCommit": "239a9c0489b1be6528f6aa63228f62a531363800",
+  "historicalPreservation": "All440priorcanonicalrows/allprioramendments/all514priorPDFhashes/all40profileversions unchanged. Grahamhistoricalreceipt newlyadded, ACPunsubmittedrow andresume added; no newapplicationNov5.",
+  "verifiedAt": "2026-11-05T16:23:27.479315+00:00",
+  "verifiedFiles": 10252,
+  "fileId": "11XAFOPHJGAH-pJUTF3u25odOuo-6jWA4",
+  "stage": "270-historical-Graham-recovery-ACP-resume-ISS-auth-draft-holds",
+  "newApplicationsSubmittedNov5": 0,
+  "newlyRecoveredHistoricalSubmissions": 1,
+  "passwordsOrBrowserStateIncluded": false,
+  "OTPValuesOrAuthenticationTokenOrSignedDownloadURLStored": false,
+  "modifiedTime": "2026-11-05T16:21:42.971Z",
+  "shared": false,
+  "tests": "npm test passed; Nov5 private log retained"
+}

@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-11-05T16:25:19.297291+00:00",
+  "baselinePrivateArchive": "PRIVATE-ARCHIVE-270-VERIFIED.json",
+  "gitOnlyFollowthrough": true,
+  "doesNotClaimInEarlierZIP": true,
+  "decisions": [
+    {
+      "entryId": "SSJ-20261101-128",
+      "employer": "Bloomberg",
+      "role": "Bloomberg Economics Canada Economist",
+      "sourceURL": "https://ca.linkedin.com/jobs/view/bloomberg-economics-canada-economist-at-bloomberg-4475233870",
+      "employerRequisition": "10053966",
+      "sourceKind": "Employer-posted full public LinkedIn advert; ordinary web open read",
+      "requirements": [
+        "Graduate degree in economics",
+        "At least seven years of economic analysis",
+        "Established Canadian economic data and policy expertise"
+      ],
+      "decision": "skip_not_credible_under_current_filter",
+      "reason": "Saved qualifications are business/marketing and climate-policy research; no economics graduate degree or seven years of professional economic analysis. No application.",
+      "readableSourceLines": "76–118; entire job description read, including requirements and responsibilities."
+    },
+    {
+      "entryId": "SSJ-20261101-133",
+      "employer": "Kinross Gold Corporation",
+      "role": "Analyst Intern - Technical Services (16 months)",
+      "sourceURL": "https://ca.linkedin.com/jobs/view/analyst-intern-technical-services-16-months-at-kinross-gold-corporation-4470991402",
+      "sourceKind": "Employer-posted full public LinkedIn advert; ordinary web open read",
+      "requirements": [
+        "Third-year engineering student",
+        "Excel analytical skills and communication",
+        "May 2027–August 2028; Toronto hybrid"
+      ],
+      "salary": "61000–63000 CAD annual base; employer-posted advert, not contradictory Jobs.ca estimate",
+      "decision": "skip_not_credible_under_current_filter",
+      "reason": "Candidate is not enrolled and has no engineering degree/studies. Required third-year engineering-student status absent. No application.",
+      "readableSourceLines": "37–108; full role duties, education, salary and blind-resume instruction read."
+    },
+    {
+      "entryId": "SSJ-20261101-110",
+      "employer": "North York General Hospital",
+      "role": "Analytics Consultant, Decision Support, Business Intelligence - FT (J0426-0587)",
+      "sourceURL": "https://www.linkedin.com/jobs/view/4475136054",
+      "sourceKind": "Exact employer-posted full public LinkedIn advert reached via normal job link; ordinary web open read",
+      "requirements": [
+        "Three to five years working with databases and health information systems",
+        "Hospital reporting datasets and clinical classification expertise",
+        "Expert SQL and advanced Excel",
+        "Hospital clinical and corporate information-system reporting"
+      ],
+      "decision": "skip_not_credible_under_current_filter",
+      "reason": "Saved SQL and Power BI use does not establish expert SQL, multi-year health-information systems or hospital datasets/standards. No application.",
+      "readableSourceLines": "64–119; full employer advert read. No salary inferred from aggregator."
+    }
+  ],
+  "applicationsSubmitted": 0,
+  "confirmedTotalUnchanged": 270,
+  "accessLimits": "No employer login, LinkedIn account action, Apply, upload, CAPTCHA interaction, denied route retry or alternate private API. A search also surfaced unrelated Radware blocks for a different Shannex requisition; those are not NYGH sources and were not followed or saved."
+}
