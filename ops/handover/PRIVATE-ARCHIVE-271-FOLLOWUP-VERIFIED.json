@@ -1,0 +1,31 @@
+{
+  "bytes": 102465005,
+  "sha256": "351b3996ca5d0cb17c8197bc943202ab652d3783bea8108c781b8906aa0c1b13",
+  "files": 10326,
+  "pdfs": 517,
+  "profileVersions": 41,
+  "batchTotals": {
+    "sent": 271,
+    "portalConfirmed": 162,
+    "emailSent": 109,
+    "unconfirmed": 38,
+    "activityRecords": 443
+  },
+  "latestInstructionsCommit": "c199eac4d2df54dbbcc0540750f367461181fc48",
+  "historicalPreservation": "All443priorcanonicalrows/allprioramendments/all517PDFhashes/all41profileversions unchanged from verified271baseline. Five subsequent-response events appended only. No oldsentbytes altered.",
+  "verifiedAt": "2026-11-05T16:56:12.845957+00:00",
+  "verifiedFiles": 10326,
+  "fileId": "11XAFOPHJGAH-pJUTF3u25odOuo-6jWA4",
+  "stage": "271-followup-Omnicom-confirmed-inclusive-salary-five-later-employer-events",
+  "newApplicationsSubmittedNov5": 1,
+  "newlyRecoveredHistoricalSubmissions": 1,
+  "passwordsOrBrowserStateIncluded": false,
+  "OTPValuesOrAuthenticationTokenOrSignedDownloadURLStored": false,
+  "modifiedTime": "2026-11-05T16:54:02.842Z",
+  "shared": false,
+  "tests": "npm test passed this session; Omnicom actualPDF writing/factual/substantive/everypage and18itemselectedcritical-answer preflight passed. Later Git changes document checkpoints only.",
+  "recentActionQuery": "after:2026/11/04 -in:sent -in:drafts -category:promotions {subject:interview subject:assessment subject:\"next steps\" subject:\"action required\" subject:scheduling subject:\"phone screen\" subject:invitation}",
+  "recentActionQueryResults": 0,
+  "recentActionQueryLimits": "Bounded subject search only; not complete inbox/task clearance.",
+  "authenticationRequestTimes": "One replacement each: OAGO2026-11-05T16:28:26Z andAlbourne16:28:36Z, questiontimesrounded16:29. No furtherresend/Verify since. Albourne15minute window mustbechecked before any late answer use."
+}
