@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-11-02T15:42:11.044951+00:00",
+  "controlLabels": [
+    "UPLOAD RESUME",
+    "UPLOAD COVER LETTER"
+  ],
+  "controls": [
+    "input#attachment-upload-2",
+    "input#attachment-upload-3"
+  ],
+  "files": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "d40746713f6dd1142b0ccb77dc87b0f129c54c5187c5fa82d9cf96f61c50b95f",
+      "bytes": 33103
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a5104d44c641a8472d39e5537f21a9b877885a339021d30bc13121f147206b89",
+      "bytes": 20746
+    }
+  ],
+  "remoteByteIdentityClaimed": false
+}

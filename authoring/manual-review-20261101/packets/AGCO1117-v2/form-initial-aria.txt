@@ -1,0 +1,124 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "Candidate Info":
+    - img
+    - text: Candidate Info
+  - img
+  - text: Questionnaire
+  - img
+  - text: Submit
+  - separator
+  - heading "Candidate Info" [level=1]
+  - text: Click Import Resume to add this information from your resume. You can also enter the information manually in the fields below.
+  - button "Import Resume"
+  - separator
+  - heading "Personal Information" [level=2]
+  - text: Email Address *
+  - textbox "Email Address *"
+  - text: Confirm Email Address *
+  - textbox "Confirm Email Address *"
+  - text: Prefix
+  - combobox "Prefix"
+  - text: First Name *
+  - textbox "First Name *"
+  - text: Middle Name
+  - textbox "Middle Name"
+  - text: Last Name *
+  - textbox "Last Name *"
+  - text: Suffix
+  - combobox "Suffix"
+  - text: LinkedIn Profile
+  - textbox "LinkedIn Profile"
+  - text: Mobile Phone Number *
+  - combobox "Country dialing code"
+  - textbox "Mobile Phone Number *"
+  - text: Preferred Contact Method *
+  - combobox "Preferred Contact Method *"
+  - text: Country
+  - combobox "Country"
+  - text: State/Province
+  - combobox "State/Province" [disabled]
+  - text: Address Line 1
+  - textbox "Address Line 1"
+  - text: Address Line 2
+  - textbox "Address Line 2"
+  - text: City
+  - textbox "City"
+  - text: Zip / Postal Code
+  - textbox "Zip / Postal Code"
+  - text: How did you hear about this job? *
+  - combobox "How did you hear about this job? *"
+  - button "Update"
+  - button "Cancel"
+  - separator
+  - heading "Resume Upload" [level=2]
+  - text: "Attachment:"
+  - button "Import Resume"
+  - separator
+  - heading "Cover Letter" [level=2]
+  - button "Add Cover Letter"
+  - separator
+  - heading "Additional Documents" [level=2]
+  - button "Add Additional Documents"
+  - separator
+  - heading "Education History" [level=2]
+  - button "Add Education History"
+  - text: Degree *
+  - textbox "Degree *"
+  - text: Not Completed
+  - checkbox "Not Completed"
+  - text: Major
+  - textbox "Major"
+  - text: Minor
+  - textbox "Minor"
+  - text: Start Date
+  - textbox "Start Date"
+  - text: End Date
+  - textbox "End Date"
+  - text: School *
+  - textbox "School *"
+  - button "Update"
+  - button "Cancel"
+  - separator
+  - heading "Employment History" [level=2]
+  - button "Add Employment History"
+  - text: Position Title *
+  - textbox "Position Title *"
+  - text: Current Job
+  - checkbox "Current Job"
+  - text: Employer Name *
+  - textbox "Employer Name *"
+  - text: Start Date
+  - textbox "Start Date"
+  - text: End Date
+  - textbox "End Date"
+  - text: Division / Dept.
+  - textbox "Division / Dept."
+  - text: Reason For Leaving?
+  - textbox "Reason For Leaving?"
+  - text: Duties and Responsibilities
+  - textbox "Duties and Responsibilities"
+  - button "Update"
+  - button "Cancel"
+  - separator
+  - text: "-"
+  - button "Cancel"
+  - button "Next"
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- alert

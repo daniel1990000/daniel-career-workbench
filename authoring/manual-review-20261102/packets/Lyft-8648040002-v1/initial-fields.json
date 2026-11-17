@@ -1,0 +1,606 @@
+[
+  {
+    "tag": "INPUT",
+    "id": "first_name",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "First Name",
+    "labels": [
+      "First Name*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "last_name",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Last Name",
+    "labels": [
+      "Last Name*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "email",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Email",
+    "labels": [
+      "Email*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "country",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Country*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "phone",
+    "type": "tel",
+    "role": null,
+    "text": null,
+    "aria": "Phone",
+    "labels": [
+      "Phone*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "candidate-location",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Location (City)*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Locate me",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Attach",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "resume",
+    "type": "file",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Attach"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Dropbox",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Enter manually",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "company-name-0",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Company name",
+    "labels": [
+      "Company name*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "title-0",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Title",
+    "labels": [
+      "Title*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "start-date-month-0",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Start date month*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "start-date-year-0",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Start date year",
+    "labels": [
+      "Start date year*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "end-date-month-0",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "End date month*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "end-date-year-0",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "End date year",
+    "labels": [
+      "End date year*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "current-role-0_1",
+    "type": "checkbox",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Current role"
+    ],
+    "name": "current-role-0"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Add another",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "school--0",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "School"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "degree--0",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Degree"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "discipline--0",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Discipline"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "Add another",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449324002",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Please describe any need for a reasonable accommodation for this hiring process (no documentation required).",
+    "labels": [
+      "Please describe any need for a reasonable accommodation for this hiring process (no documentation required)."
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449325002",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "May we contact your current employer?*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449326002",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Work Authorization*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449327002",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Please review the linked document:*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449328002[]",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Please share your gender pronouns."
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449329002",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "LinkedIn Profile",
+    "labels": [
+      "LinkedIn Profile"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449330002",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "Have you been employed by Lyft, or any subsidiary, affiliate, or business unit of Lyft, in the past (whether on a full-time or part-time basis)?*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449331002",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "Zip / postal code",
+    "labels": [
+      "Zip / postal code*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449332002",
+    "type": "text",
+    "role": "combobox",
+    "text": null,
+    "aria": null,
+    "labels": [
+      "This position is required to work out of a Lyft Office in Toronto, if you do not reside within the country and within commutable proximity to the office, are you open to relocating?*"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "role": null,
+    "text": "",
+    "aria": "Toggle flyout",
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": null,
+    "labels": [],
+    "name": ""
+  },
+  {
+    "tag": "INPUT",
+    "id": "question_37449333002",
+    "type": "text",
+    "role": null,
+    "text": null,
+    "aria": "I certify that the facts set forth in this Application for Employment are true and complete to the best of my knowledge. I understand that if I am employed, false statements, omissions or misrepresentations may result in my dismissal. I authorize the Employer to make an investigation of any of the facts set forth in this application and release the Employer from any liability. The employer may contact any provided references. ",
+    "labels": [
+      "I certify that the facts set forth in this Application for Employment are true and complete to the best of my knowledge. I understand that if I am employed, false statements, omissions or misrepresentations may result in my dismissal. I authorize the Employer to make an investigation of any of the facts set forth in this application and release the Employer from any liability. The employer may contact any provided references. *"
+    ],
+    "name": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "submit",
+    "role": null,
+    "text": "Submit application",
+    "aria": null,
+    "labels": [],
+    "name": ""
+  }
+]

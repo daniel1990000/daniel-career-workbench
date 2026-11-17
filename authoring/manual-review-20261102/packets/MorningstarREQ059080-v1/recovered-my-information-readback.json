@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gjq34",
+    "type": "radio",
+    "value": "true",
+    "checked": false,
+    "labels": [
+      "Yes"
+    ]
+  },
+  {
+    "id": "gjq35",
+    "type": "radio",
+    "value": "false",
+    "checked": true,
+    "labels": [
+      "No"
+    ]
+  },
+  {
+    "id": "name--legalName--firstName",
+    "type": "text",
+    "value": "Daniel",
+    "checked": false,
+    "labels": [
+      "First Name*"
+    ]
+  },
+  {
+    "id": "name--legalName--lastName",
+    "type": "text",
+    "value": "Spurr",
+    "checked": false,
+    "labels": [
+      "Last Name*"
+    ]
+  },
+  {
+    "id": "address--addressLine1",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "checked": false,
+    "labels": [
+      "Address Line 1"
+    ]
+  },
+  {
+    "id": "address--city",
+    "type": "text",
+    "value": "Toronto",
+    "checked": false,
+    "labels": [
+      "City"
+    ]
+  },
+  {
+    "id": "address--postalCode",
+    "type": "text",
+    "value": "M9N 1K3",
+    "checked": false,
+    "labels": [
+      "Postal Code"
+    ]
+  },
+  {
+    "id": "phoneNumber--countryPhoneCode",
+    "type": "text",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Country Phone Code*"
+    ]
+  },
+  {
+    "id": "phoneNumber--phoneNumber",
+    "type": "text",
+    "value": "(437) 432-1860",
+    "checked": false,
+    "labels": [
+      "Phone Number*"
+    ]
+  },
+  {
+    "id": "phoneNumber--extension",
+    "type": "text",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Phone Extension"
+    ]
+  }
+]

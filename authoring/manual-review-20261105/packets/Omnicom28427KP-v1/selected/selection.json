@@ -1,0 +1,209 @@
+{
+  "uid": "DISC-20261105-Omnicom-28427-KP",
+  "employer": "Omnicom Media Group",
+  "requisition": "28427-KP",
+  "destination": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/Toronto-Ontario-Canada/Director--Consumer-Insights_28427-KP/apply",
+  "channel": "portal",
+  "strongFit": true,
+  "requiresOwnerApproval": false,
+  "criticalFactsRequired": true,
+  "criticalAnswerChecks": [
+    {
+      "answerPath": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/canada-work.txt",
+      "answerSHA256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "kind": "current_canada_work_eligibility",
+      "country": "Canada",
+      "candidateProfile": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-05.1.json",
+        "sha256": "5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf"
+      }
+    }
+  ],
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "bfc75e98961ceaeb053be51f274bf9dad225ce097ddc814882e2868f4c6fb317",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "6f79bc75ce905ffde6e6eb8978f86f5bb215ef3379895dbd9a248ff3f41719d4",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/source.txt",
+      "sha256": "8014e9134d096b68dba47874ecff90b727038c4281fd5609998585d5bd8a2984",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "How Did You Hear About Us?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/previous-employment.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Have you ever been employed by Omnicom Media Group or Omnicom?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/name.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Legal Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/preferred-name.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "I have a preferred name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/address.txt",
+      "sha256": "b944b5de31b55faa22d97ed9c3f06885dfb88f2f1fdec7dd19e0bf706fa6abea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/phone.txt",
+      "sha256": "429668a00e62312a3dfb7c2a95d4bff0ab8277f4d3331c9c0603785955828917",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/work-current.txt",
+      "sha256": "64a213fa66c6aac297e08f17dcea2465f3efa7447cbf5de117bace2d7f9a970a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Work Experience 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/work-outlier.txt",
+      "sha256": "a33cf2e23ae19f9b2b65ef34b3630dc62677ebd0e037563d337e143b6b01b46b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Work Experience 2"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/structured-education.txt",
+      "sha256": "1de58ea2f96e1056ce48aefa492ef444c8b39d13b97768c15333018c55dc060f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Education"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/portfolio.txt",
+      "sha256": "f337212254c4a1dc47b376b9e3540b6beca8c4b937a0c115962859e688a335cb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "URL"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/canada-work.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Are you legally eligible to work in Canada?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/arrangement.txt",
+      "sha256": "76fde1c7a9f1cbece218f48caca7544ba729a1dab80e3f31c496e6d92c8a4a84",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "What is your preferred work arrangement?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/previous-interview.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Have you previously interviewed with our organization?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/known-contacts.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "Do you currently know anyone working at Omnicom or Subsidiaries?* "
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261105/packets/Omnicom28427KP-v1/selected/answers/salary.txt",
+      "sha256": "4035faeeb66ea70756d95e493b058bab1d3c539458cbe3c357b8d1f7b9e1d583",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+        "sha256": "f7944480aae487efa1e879ca06dfe9ca8bbe87a2167ec496d5723ad57fa44251",
+        "question": "What are your total compensation expectations for this role? (Please provide a range.)*"
+      }
+    }
+  ],
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-current-primary.txt",
+    "actualReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-controls.json",
+    "authenticatedHistoryPages": [
+      "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom-existing-candidate-history.txt",
+      "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom-existing-candidate-history-page2.txt"
+    ],
+    "candidateProfile": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-05.1.json",
+    "salaryScopeSource": "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/salary-minimum-inclusive-confirmation-20261105.json",
+    "educationPickerLimitation": "/workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-education-picker-limitation.txt"
+  },
+  "limits": "2PDF+16actualanswergroups. All6priorportalapplications absent28427KP, historicaloldclosedreference-onlyResearchAnalystnotmerged. CurrentCanadaeligibilityYes explicitactualReview. No sponsorshipquestion presented, no extra answer invented. Compensationrange required,50000–55000 uses newlyconfirmedminimum50000 andsavedpreferred55000; no advertised55000 claim. OptionalstructuredEducationNoResponse dueNoItems nativepicker; actualdegrees/institutions/grades/awarddates fullypresentinselectedPDF. No employedmarketresearch/advancedtools/fieldwork/vendor/focusgroup/metricsclaims. No extraownerreviewhold underlatestv15Nov1update. OrdinaryportalApply only; no additionaltermscheckbox orrelease present on4step flow. ActualfinalSubmit notyetclicked."
+}

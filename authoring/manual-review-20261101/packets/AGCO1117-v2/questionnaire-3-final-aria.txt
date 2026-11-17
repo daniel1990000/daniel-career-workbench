@@ -1,0 +1,118 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "check-circle Candidate Info":
+    - img "check-circle"
+    - text: Candidate Info
+  - button "Questionnaire":
+    - img
+    - text: Questionnaire
+  - button "Submit":
+    - img
+    - text: Submit
+  - separator
+  - heading "Questionnaire" [level=1]
+  - text: Questionnaire 3 of 3
+  - heading "Candidate Diversity Survey (Optional) - Questionnaire" [level=2]
+  - list:
+    - listitem:
+      - group:
+        - text: What is your gender identity? What is your gender identity?
+        - radio "Man"
+        - text: Man
+        - radio "Woman"
+        - text: Woman
+        - radio "Non-binary and/or gender non-conforming"
+        - text: Non-binary and/or gender non-conforming
+        - radio "Two Spirit"
+        - text: Two Spirit
+        - radio "A gender identity not listed"
+        - text: A gender identity not listed
+        - radio "Prefer not to answer"
+        - text: Prefer not to answer
+    - listitem:
+      - text: If you selected “a gender identity not listed”, please specify in the box below (optional).
+      - textbox "If you selected “a gender identity not listed”, please specify in the box below (optional)."
+    - listitem:
+      - group:
+        - text: Do you identify as Indigenous, First Nations, Métis, and/or Inuk/Inuit? Do you identify as Indigenous, First Nations, Métis, and/or Inuk/Inuit?
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No"
+        - text: "No"
+        - radio "Prefer not to answer"
+        - text: Prefer not to answer
+    - listitem:
+      - group:
+        - text: Do you identify as a racialized person / visible minority? Do you identify as a racialized person / visible minority?
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No"
+        - text: "No"
+        - radio "Prefer not to answer"
+        - text: Prefer not to answer
+    - listitem:
+      - group:
+        - text: What is your racial/ethnic identity? What is your racial/ethnic identity?
+        - radio "Black"
+        - text: Black
+        - radio "East Asian or Southeast Asian"
+        - text: East Asian or Southeast Asian
+        - radio "Latino/Latina/Latinx"
+        - text: Latino/Latina/Latinx
+        - radio "Middle Eastern or West Asian"
+        - text: Middle Eastern or West Asian
+        - radio "South Asian"
+        - text: South Asian
+        - radio "White"
+        - text: White
+        - radio "A racial/ethnic group not listed"
+        - text: A racial/ethnic group not listed
+        - radio "Multi-racial"
+        - text: Multi-racial
+        - radio "Prefer not to answer"
+        - text: Prefer not to answer
+    - listitem:
+      - text: If you selected “a racial/ethnic group not listed” above, please specify it in the box below (optional).
+      - textbox "If you selected “a racial/ethnic group not listed” above, please specify it in the box below (optional)."
+    - listitem:
+      - group:
+        - text: Regarding your sexual orientation, do you identify as asexual, bisexual, gay, lesbian, pansexual, queer, questioning, Two Spirit and/or as a member of the 2SLGBTQ+ community? Regarding your sexual orientation, do you identify as asexual, bisexual, gay, lesbian, pansexual, queer, questioning, Two Spirit and/or as a member of the 2SLGBTQ+ community?
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No"
+        - text: "No"
+        - radio "Prefer not to Answer"
+        - text: Prefer not to Answer
+    - listitem:
+      - group:
+        - text: Do you identify as a person with an apparent or non-apparent disability? Disability related accommodation during the recruitment process is available upon request. Do you identify as a person with an apparent or non-apparent disability? Disability related accommodation during the recruitment process is available upon request.
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No"
+        - text: "No"
+        - radio "Prefer not to Answer"
+        - text: Prefer not to Answer
+  - text: "-"
+  - button "Cancel"
+  - button "Previous"
+  - button "loading Next":
+    - img "loading"
+    - text: Next
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- alert: Manual Application | Dayforce Jobs

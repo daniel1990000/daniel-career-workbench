@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "84034191bcda3a624b0853a1be74edfd92b3d3bf74d8e80b8f1c7e2d4908d2b7",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Affirm7804955003-v1/final-field-readback.json",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Reviewed all 17 selected items against the actual final field readback/current form, Affirm's current primary posting and privacy notice, profile/evidence, and exact-payload PDF receipts. Final readback values match the selected answers: Daniel Spurr, danielspurr60@gmail.com, Canada +1 (normal-menu Canada selection recorded), phone (437) 432-1860 with the confirmed digits, LinkedIn and portfolio, DataAnnotation (freelance), preferred name Daniel, pronouns I prefer not to say, sponsorship No from the saved answer for this exact future-sponsorship question, Ontario, source Other for the user's supplied job list, and prior employment 'I have not previously been employed at Affirm.' The privacy notice was read; consent is implicit on Submit and no separate checkbox or all-qualifications attestation is present. Both current form filenames match the exact locally hash-checked PDFs in native-upload-provenance.json; upload controls were removed after upload, so no server-byte hash is claimed. The unchanged one-page resume and cover letter each have existing independent factual/substantive/visual receipts and their actual rendered pages were reviewed. The role has material consumer-credit/fintech, advanced analytics, SQL/Python, modeling, regulatory and leadership requirements not claimed in the documents; this is a truthful experience-stretch application, not a qualification certification. No submit action was taken."
+}

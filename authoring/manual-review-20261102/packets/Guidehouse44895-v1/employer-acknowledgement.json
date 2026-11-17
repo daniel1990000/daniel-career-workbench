@@ -1,0 +1,120 @@
+{
+  "id": "1a19b87e2cb07a0a",
+  "headers": [
+    {
+      "name": "Delivered-To",
+      "value": "danielspurr60@gmail.com"
+    },
+    {
+      "name": "Received",
+      "value": "by 2002:a05:7412:190d:b0:20b:80ec:fefb with SMTP id fi13csp5209022rdb;        Mon, 2 Nov 2026 01:12:16 -0800 (PST)"
+    },
+    {
+      "name": "X-Received",
+      "value": "by 2002:a05:620a:6483:b0:93e:c12c:4408 with SMTP id af79cd13be357-944217cd92fmr1330236485a.68.1793610736467;        Mon, 02 Nov 2026 01:12:16 -0800 (PST)"
+    },
+    {
+      "name": "ARC-Seal",
+      "value": "i=1; a=rsa-sha256; t=1793610736; cv=none;        d=google.com; s=arc-20260327;        b=O2rSbD6ozbCjwP3/2Ladx+OOG/1Xn6WY6olPx0HRjY8tHHtM7G1XahrAb0v539KWKM         Ue5kwNVkDmFyIkzmZGbXVpyy/1IdhAeHUpdSFOHd/h4249BVge3quipeJgata8u4NAby         lt8oscw6M1pr+f5WHmPr5nxwCrmufVZCCxXD3ErjrV2B/qR1HuiGERvp1Gp/oK4xO44F         LV5cf8WjPI5/ZRnsE5eKFJZEDpVmpn4Djn32S5330cvmgcfC09gpbeidTWoFa18sQh1f         TlKQ2Dfm+tz7EjFOG45+0mNq0ueMuGOQ3+heelTYegvSCbs/hihqXLimbf7AyEL29hUj         Aflg=="
+    },
+    {
+      "name": "ARC-Message-Signature",
+      "value": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;        h=feedback-id:list-unsubscribe:list-unsubscribe-post:mime-version         :subject:message-id:to:reply-to:from:date:dkim-signature         :dkim-signature;        bh=yoRBnEIvKwda1CMwRqxR5LQTk6ToqVCtX/gT9kjXd+Y=;        fh=9AJr+qww/2spL3hlCqb6W9YUTUKZto6ufPkUPRC060U=;        b=J1spDQvHkq5lLwyim9qQhmfcXjoKTHSfYB4rgpEyt/tLed8S/ivn2KzFnOFzpL5Gak         3+9Cilf9UqCBszhZylUk3fReTDOLFa2YrZrKImO6cKVp/8RalR9XGffCmv7X6MFR+kK/         Gpa2C0lULcZvdkRQikfcAkyeq5ipCZc42l8nF7vpQg+/tLHByNifm5X+kAJ5MD8UxVBH         XgKXemjvQI70AG3YjQ2Sp0NIf2ycQRTFWRBZk2/Q8NE2hCoWYxj/602yRCdclJdmDhlY         J77hwDJsi+1ea2mRIgdIWI6XC73X5hljc5ACaFNDLiEExHehBXfDOY25yxPh/EsC+cXt         GOjQ==;        dara=google.com"
+    },
+    {
+      "name": "ARC-Authentication-Results",
+      "value": "i=1; mx.google.com;       dkim=pass header.i=@myworkday.com header.s=jvi7mrps3c7l4m5tojfsrjmjeqfgdqob header.b=HQ71O5Qi;       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=n9fXynDN;       spf=pass (google.com: domain of 010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com designates 54.240.11.3 as permitted sender) smtp.mailfrom=010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com;       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=myworkday.com"
+    },
+    {
+      "name": "Return-Path",
+      "value": "<010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com>"
+    },
+    {
+      "name": "Received",
+      "value": "from a11-3.smtp-out.amazonses.com (a11-3.smtp-out.amazonses.com. [54.240.11.3])        by mx.google.com with ESMTPS id 6a1803df08f44-91ca80b1a38si93584406d6.314.2026.11.02.01.12.16        for <danielspurr60@gmail.com>        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);        Mon, 02 Nov 2026 01:12:16 -0800 (PST)"
+    },
+    {
+      "name": "Received-SPF",
+      "value": "pass (google.com: domain of 010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com designates 54.240.11.3 as permitted sender) client-ip=54.240.11.3;"
+    },
+    {
+      "name": "Authentication-Results",
+      "value": "mx.google.com;       dkim=pass header.i=@myworkday.com header.s=jvi7mrps3c7l4m5tojfsrjmjeqfgdqob header.b=HQ71O5Qi;       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=n9fXynDN;       spf=pass (google.com: domain of 010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com designates 54.240.11.3 as permitted sender) smtp.mailfrom=010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@us-east-1.bounce.myworkday.com;       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=myworkday.com"
+    },
+    {
+      "name": "DKIM-Signature",
+      "value": "v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple; s=jvi7mrps3c7l4m5tojfsrjmjeqfgdqob; d=myworkday.com; t=1793610736; h=Date:From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:List-Unsubscribe-Post:List-Unsubscribe; bh=itppMt+3QexpCVlG68nZrRBdtsSh4doL7k/NsgKPXus=; b=HQ71O5QijnApEy+lL2Z7WSMNE/g00NaHdmjzGNRLwXyDshxz1aQV00oPyWZ+8dKt zqUdhMlq627Wc9TlVPcyQJsxuIs8tama/YXLgDsS68kWE5+XakhEsZvj0jK1tZqO7xu T3SCWLlNyibZusdz/DkH6YWWIEn1In2kDqPe0rIroRZAH+bfi+ncNdVaCy6fMQRz45W IeXLdkgY/13jR7FrS1ZCPOD6cjBMKpiIVlFVkoDONOkebrFvmiJbI+EWNxB1MDBs5zE uYG5BCIub0bJpIQ7Vz4BO4btayzYbwpWl1wOutQbGWo80y63dzaw4bOJicRsUZqVTj1 /ENg8j4Kbw=="
+    },
+    {
+      "name": "DKIM-Signature",
+      "value": "v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple; s=224i4yxa5dv7c2xz3womw6peuasteono; d=amazonses.com; t=1793610736; h=Date:From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:List-Unsubscribe-Post:List-Unsubscribe:Feedback-ID; bh=itppMt+3QexpCVlG68nZrRBdtsSh4doL7k/NsgKPXus=; b=n9fXynDN95Mw3CKMuGrdDa5xW0ERG/7ui/BkmFliexgLQouul5UGIM27mfxbJa+i mBFsys20W5472diFQ4HIBk3qw0MSsnZVggjpT5bEzwewYa/cdKk1Vm5EizlD5DbJP9B R3Q0adTzyNilK8vs4hwALFS3Hmhy8ISFhFzX24tI="
+    },
+    {
+      "name": "Date",
+      "value": "Mon, 2 Nov 2026 09:12:16 +0000"
+    },
+    {
+      "name": "From",
+      "value": "Guidehouse Workday Notification <guidehouse@myworkday.com>"
+    },
+    {
+      "name": "Reply-To",
+      "value": "donotreply@guidehouse.com"
+    },
+    {
+      "name": "To",
+      "value": "danielspurr60@gmail.com"
+    },
+    {
+      "name": "Message-ID",
+      "value": "<010001a19b87e1c4-63bb4922-cca6-432e-8ebe-bbacbd083016-000000@email.amazonses.com>"
+    },
+    {
+      "name": "Subject",
+      "value": "Thank You For Your Recent Submission to Guidehouse"
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0"
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"----=_Part_4520174_1768357122.1793610736061\""
+    },
+    {
+      "name": "X-Workday-Security",
+      "value": "false"
+    },
+    {
+      "name": "X-Workday-System",
+      "value": "false"
+    },
+    {
+      "name": "X-Workday-Static-BP-Address",
+      "value": "false"
+    },
+    {
+      "name": "List-Unsubscribe-Post",
+      "value": "List-Unsubscribe=One-Click"
+    },
+    {
+      "name": "List-Unsubscribe",
+      "value": "<https://cust-drogon-unsubscribe.us-west-2.myworkdaymessaging.com/drogon/unsubscribe/guidehouse/drogon-wd1-prod/a2b194bb781910000476d4558ec20013/f22729f279449000a4aac3977b490000/ZGFuaWVsc3B1cnI2MEBnbWFpbC5jb20=>"
+    },
+    {
+      "name": "Feedback-ID",
+      "value": "guidehouse:a2b194bb781910000476d4558ec20013:1.us-east-1.Y1FoVVuOlFHZZVWUj8EIXloXFbgqMOcQt0AZuwDY0fU=:AmazonSES"
+    },
+    {
+      "name": "X-SES-Outgoing",
+      "value": "2026.11.02-54.240.11.3"
+    }
+  ],
+  "labelIds": [
+    "UNREAD",
+    "IMPORTANT",
+    "CATEGORY_UPDATES",
+    "INBOX"
+  ],
+  "bodyText": "Dear Daniel, Thank you for your taking the time to apply with us here at Guidehouse. Your application for the Senior Consultant \u2013 Energy Providers position has been received. If you are selected to move forward, a member of the Talent Acquisition Team will reach out to you to discuss next steps. Any updates to your status can also be found in your Candidate Portal. Your Candidate Portal will always show real-time status as well as any task(s)/information that we may need throughout the process. You can use the link below to access your Candidate Portal at any time: [link omitted] We encourage you to continue exploring other career opportunities with us by setting up job alerts (via your Candidate Portal) so that you will receive emails when new positions that meet your criteria become available. Thank You, Guidehouse Talent Acquisition Team NOTE: Replies to this email inbox are not monitored. This email was intended for danielspurr60@gmail.com Guidehouse, Inc. &#8226; Washington, D.C."
+}

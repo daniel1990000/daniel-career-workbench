@@ -1,0 +1,38 @@
+{
+  "uid": "DISC-20261104-Entro-MarketingCoordinator",
+  "employer": "Entro",
+  "requisition": "No employer ID; official /careers/marketing-coordinator/ vacancy checked November4,2026",
+  "destination": "careers@entro.com",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "criticalFactsRequired": true,
+  "criticalAnswerChecks": [],
+  "criticalScope": "No work-authorization/sponsorship/immigration questions requested in designated email application. No such answers selected. Fulltimeemployee preference is not immigration authorization.",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/email.txt",
+      "sha256": "1c4557c6b91de7d829aa33e369d11afbeb57f18fd6dd9a00abbe58297dc780cc"
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "7f6615c3203e3a9b26ec90571bc78403bc8799fc4da613f02dc33e85ee45317a",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fcf28bdb924de03456e49ba6142392801a9344716da090013b84861a711b6c0e",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/qa/independent-review-cover_letter.json"
+    }
+  ],
+  "actualEmailPayload": {
+    "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/selected/exact-gmail-payload.json",
+    "sha256": "ccb605a6700a2e71b9d26f0e7091aa796c8218eb2463e9b597f50d85b38e5b4d"
+  },
+  "subject": "Application - Marketing Coordinator - Daniel Spurr",
+  "employmentScope": "Conditional application for FTemployee work explicitly stated; employer exact primary omits hours, matchingsecondarycopies listFulltime. No confirmed-hours or employeroffer claim.",
+  "authority": "Standing suitable-career-application email authorization; no extra packet-owner hold. Separate discovery from239 supplied observations."
+}

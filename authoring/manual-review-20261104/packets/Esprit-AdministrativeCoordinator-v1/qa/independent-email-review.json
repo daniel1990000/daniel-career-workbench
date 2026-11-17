@@ -1,0 +1,21 @@
+{
+  "uid": "DISC-20261104-Esprit-AdministrativeCoordinator-20261021",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-04T21:36:44Z",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/broader-research-editorial/Esprit-full-published-vacancy.txt SHA-256 7d58200fbad4c93cb20577432304977fbcd3d94c92f08f93ca23d65bd2ce06a9",
+  "candidateEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.2.json SHA-256 9fc47338c2285ad1174a8911a5dac159c44a77e87976179c45f68d7db58a7ae3",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/experience-confirmation-20261030.json SHA-256 32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/homeequity-projects-20261101.json SHA-256 fb79982995ef27a5cb39b03f384ca4dcbf77b8292641d6e1602ce34c506dc685"
+  ],
+  "emailTextSha256": "fc17f826b965454bb9160532c17e95156ba43287c76c06964ae19746c5ee63e6",
+  "answersSha256": "8a4d8c9ef00bade5b0b410cf01988f0b655d2671aca48aa3906cbbcce736a91a",
+  "factualStatus": "passed",
+  "writingStatus": "passed",
+  "employerQuestionsChecked": true,
+  "aiDisclosureStatus": "passed",
+  "notes": "The three responses answer the employer\u2019s exact questions and use supported examples. Q1 and Q2 draw on documented concurrent Outlier assignments and source/citation checking without inventing a named incident, date, feedback, metric or result. Q3 describes the AI-assisted browser-game project as directed iterations and review, not unaided coding or a dated recent learning event. The email includes all three answers and the requested AI-use disclosure, attaches only the required resume, and retains the required closing. No unsupported claims identified. The normalized email source now matches the structured HTML body exactly.",
+  "payloadSha256": "b8d4b27b097f6accac77fda6b0c5e59cef5e6b9aa71328312c1b4cd188bd368d",
+  "selectedPacketSHA256": "6bfd3270cd155915eaf9108e4369bd56f427390a71029e798d555e2356cd3985"
+}

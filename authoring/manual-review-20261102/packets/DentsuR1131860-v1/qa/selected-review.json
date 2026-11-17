@@ -1,0 +1,12 @@
+{
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T18:34:00Z",
+  "packetSHA256": "cdffc854ea4d90af4efcaa043059c98be1ac0e498f23cce35ddbdaf774b86b40",
+  "evidenceRef": "final-review-source.txt; final-review-controls.json; final-review-screen.png",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Independently checked the exact 14 selected items against the full final review capture, current controls/screenshot, selected answer files and question bindings, native upload provenance, current Dentsu R1131860 primary posting, profile/scoped facts, and exact-hash factual/substantive/visual receipts for both PDFs. This is Senior Analyst, Media Effectiveness, requisition R1131860, Toronto. Both selected filenames match the exact reviewed PDFs and native upload provenance; no server-byte hash is claimed. Contact and address values match saved facts. Source Other is the captured answer. Prior Dentsu employment No is the supported saved answer; the expanded existing account history’s three old roles are applications, not evidence of prior employment, and remain preserved. Work eligibility Yes, English communication, and LinkedIn URL match saved facts. Minimum salary 65000 CAD matches the posting’s 65000 lower bound and saved salary floor. Optional work/education/skills/portfolio remain blank; the complete reviewed CV is attached. The CV and cover do not claim 3–5 years of marketing/media analytics, strong/advanced SQL, cloud warehouse proficiency, causal/regression/MMM/attribution expertise, production dashboard/ETL delivery, or unconfirmed platform experience; academic SPSS/NVivo, paid scientific AI review, client web work, and generic SQL/BI use are kept distinct. The required Privacy Notice answer is Yes; I read the provided official Canada-specific Dentsu notice, saved at `ops/target250-20261102/source-batch-next/dentsu-candidate-privacy-review-20261102.json` and its linked full PDF/text. It states a six-month candidate talent-pool period and general recruitment processing; no applicant fee or payment is stated. The screen shows Submit visible but untouched. No application action was taken."
+}

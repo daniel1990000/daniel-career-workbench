@@ -1,0 +1,326 @@
+[
+  {
+    "id": "",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": null,
+    "selected": [
+      "Choose a resume..."
+    ]
+  },
+  {
+    "id": "FirstName",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "Daniel",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "PreferredName",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "MiddleName",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "FamilyName",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "Spurr",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "FormerName",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "Phone",
+    "tag": "INPUT",
+    "type": "tel",
+    "value": "4374321860",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "SecondaryPhone",
+    "tag": "INPUT",
+    "type": "tel",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "Country",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "20365c6e-dc72-4ca2-b353-67178ef32da5",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "Country",
+    "checked": null,
+    "selected": [
+      "Canada"
+    ]
+  },
+  {
+    "id": "AddressLine1",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "AddressLine2",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "City",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "Toronto",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "State",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "ON",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": null,
+    "selected": [
+      "Ontario"
+    ]
+  },
+  {
+    "id": "PostalCode",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "checkbox",
+    "value": "[object Object]",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": true,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "Resume",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": null,
+    "selected": [
+      "Resume"
+    ]
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "checkbox",
+    "value": "[object Object]",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": true,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "Cover Letter",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": null,
+    "selected": [
+      "Cover Letter"
+    ]
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "ApplicantSource",
+    "tag": "SELECT",
+    "type": "select-one",
+    "value": "4e960881-aed8-4b22-b53d-dfc7e405b922",
+    "required": true,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "",
+    "checked": null,
+    "selected": [
+      "EN \u2013 Job Board \u2013 LinkedIn"
+    ]
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "radio",
+    "value": "true",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "employeereferral",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "radio",
+    "value": "false",
+    "required": false,
+    "ariaRequired": null,
+    "aria": null,
+    "name": "employeereferral",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "11",
+    "required": false,
+    "ariaRequired": "true",
+    "aria": "Month",
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "02",
+    "required": false,
+    "ariaRequired": "true",
+    "aria": " Day",
+    "name": "",
+    "checked": false,
+    "selected": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "type": "text",
+    "value": "2026",
+    "required": false,
+    "ariaRequired": "true",
+    "aria": "Year",
+    "name": "",
+    "checked": false,
+    "selected": null
+  }
+]

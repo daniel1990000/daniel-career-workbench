@@ -1,0 +1,132 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a1a881c0a8ffeab",
+    "thread_id": "1a1a881c0a8ffeab",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi Esprit team, I&#39;m applying for the Administrative Coordinator role. My resume is attached, and my responses to your three questions are below. 1. Tell us about a time you kept track of a lot of",
+    "history_id": "722442",
+    "internal_date": "1793828437000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Wed, 4 Nov 2026 16:40:37 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Wed, 4 Nov 2026 16:40:37 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============1659736827167838164==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application - Administrative Coordinator - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "jobs@espritorchestra.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Wed, 4 Nov 2026 16:40:37 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXTwzOK=kZPRcAKM9DVVVfQ=Hcy-cbi+qVzBh6NBO7q7bg@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            }
+          ],
+          "body": {
+            "size": 1982,
+            "base64_url_content": null,
+            "content": "<p>Hi Esprit team,</p><p>I’m applying for the Administrative Coordinator role. My resume is attached, and my responses to your three questions are below.</p><p>1. Tell us about a time you kept track of a lot of moving pieces at once. How did you do it?<br>At Outlier, I handled concurrent AI review projects with different specifications and deadlines. I checked each assignment against its project criteria and recorded errors and corrections for project leads. I kept the findings tied to the relevant task so the leads could see what needed changing. That work required me to keep separate instructions and deadlines in view while completing the reviews.</p><p>2. Tell us about a time you made a mistake at work or school or noticed someone else’s. What did you do next?<br>An example from my Outlier review work is finding unsupported claims and citation errors in scientific AI answers. I checked the source evidence, flagged the problem and explained the correction to the project lead. I used the project criteria to assess the answer and document what needed to change.</p><p>3. What’s something you taught yourself to do recently? How did you learn it, what were your challenges in the process and how did you overcome them?<br>I’ve been learning to direct and review AI-assisted application development through my browser-game project at sciencedaniel.ca/play. I used AI for coding assistance and worked through iterations and review. I had to check whether the generated work matched what I wanted, then direct further revisions. I learned through developing the project and reviewing the results; I do not present this as unaided software-engineering experience.</p><p>AI assistance: I used AI to help draft and edit these answers from my documented work and project history. I also used AI for coding assistance on the browser-game project described above.</p><p>I’m really interested in the role and I’d love to hear back.</p><p>Kind regards,<br>Daniel</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 33373,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ8UA5W2J6-Y4ja9JYSLohhuuyLidUeG8OEHAGtW1inE-fC1nEyUp-K-5YwUiK2RnqRyUBiF5UX1o5m9w4t931BhW4K0BEblQJcL3juKcks7AABdj5gy3k0xJ3VBwYZx14eFI4SAHmEl5I7lUpf0AZ0i4jlAByINHZ39qFXp7hfHhERyrADhiebPxZjwhSKfHgIs9Jv1EU510IPpWR-dclPwgN__p4B3Ht15OGwfKX6Gch1uURmkZWQn4XfPLU7BNSBcjhTid_cx5ztcgk94PXHErUQsbeInzT2GWlsLrCEw3YHXS1yuA4mP9-pi4NXQkA-UWgTCyWTM2zqZ4BWIMWgutHA7r-aFauMnA7oEhCuKLkufWcA0nJY7_b4iCuWlrnXzj31iQ59Gh2Tw"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 48717,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

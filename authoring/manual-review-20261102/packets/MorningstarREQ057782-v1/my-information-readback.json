@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dlyx7",
+    "value": "true",
+    "checked": false,
+    "labels": [
+      "Yes"
+    ]
+  },
+  {
+    "id": "dlyx8",
+    "value": "false",
+    "checked": true,
+    "labels": [
+      "No"
+    ]
+  },
+  {
+    "id": "name--legalName--firstName",
+    "value": "Daniel",
+    "checked": false,
+    "labels": [
+      "First Name*"
+    ]
+  },
+  {
+    "id": "name--legalName--lastName",
+    "value": "Spurr",
+    "checked": false,
+    "labels": [
+      "Last Name*"
+    ]
+  },
+  {
+    "id": "address--addressLine1",
+    "value": "35 Little Avenue",
+    "checked": false,
+    "labels": [
+      "Address Line 1"
+    ]
+  },
+  {
+    "id": "address--city",
+    "value": "Toronto",
+    "checked": false,
+    "labels": [
+      "City"
+    ]
+  },
+  {
+    "id": "address--postalCode",
+    "value": "M9N 1K3",
+    "checked": false,
+    "labels": [
+      "Postal Code"
+    ]
+  },
+  {
+    "id": "phoneNumber--countryPhoneCode",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Country Phone Code*"
+    ]
+  },
+  {
+    "id": "phoneNumber--phoneNumber",
+    "value": "(437) 432-1860",
+    "checked": false,
+    "labels": [
+      "Phone Number*"
+    ]
+  },
+  {
+    "id": "phoneNumber--extension",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Phone Extension"
+    ]
+  }
+]

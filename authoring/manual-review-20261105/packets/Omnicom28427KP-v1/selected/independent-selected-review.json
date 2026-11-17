@@ -1,0 +1,13 @@
+{
+  "packetSHA256": "0337b1a3fd728bad74317abc393a5af4526e39337a6cccfcadddacb863eda23a",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-05T16:40:16Z",
+  "evidenceRef": "Actual final Review text /workspace/career-recovery-20261101/career-review/ops/continue-20261105/Omnicom28427KP-final-review.txt and controls.json; current ad and profile 2026-11-05.1; previous authenticated history pages; selected answer files and independent PDF receipts.",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "criticalAnswersReviewed": true,
+  "notes": "Reviewed all selected items and actual Review readback. The Canada eligibility question explicitly asks current eligibility; selected Yes is supported by current profile standing confirmation and is distinct from future sponsorship. Role/title/location and Hybrid selection match the posting. Salary range 50000\u201355000 reflects the user-confirmed inclusive floor and preferred 55000; it is not represented as an advertised range. Prior employment/interview/contacts answers, current DataAnnotation and former Outlier rows, contact details, website and selected files were checked. Structured education shows No Response because the employer picker returned no items; the degrees and dates are in the reviewed resume and cover. Six prior applications remain preserved and this req was absent from the inspected history. PDF hashes match the passed independent receipts. No Submit action."
+}

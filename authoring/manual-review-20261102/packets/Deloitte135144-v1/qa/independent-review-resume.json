@@ -1,0 +1,22 @@
+{
+  "receiptId": "Deloitte135144-v1-resume-independent-20261102",
+  "uid": "SSJ-20261101-112-Deloitte135144",
+  "sourceEntryIds": [
+    "SSJ-20261101-112",
+    "SSJ-20261101-139"
+  ],
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-02T13:51:00Z",
+  "sha256": "ad643b0b550ec142975587bc8edf899bd6794b35c18689710937cbbf69386274",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/deloitte135144-current-visible.txt",
+  "substantiveResumeStatus": "passed"
+}

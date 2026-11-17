@@ -1,0 +1,25 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "5dc31f323cdce7fab1bc9ea1d698dac6731055edf394587d0791b5641bf5d282",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/email.txt",
+      "sha256": "d3d887086fd63127703dc47016c53026995dcd1e8e3f61ebc4f59546a9a090d0",
+      "warnings": []
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "e69e37351e468cb7d007d6d31651af9c050c67c8cb1b706b7f6f9416f2cde80f",
+      "warnings": []
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "e7ed15847c785b467c1a938198063d8ae6ae257ae92abc83a92eff1be596fb60",
+      "warnings": []
+    }
+  ],
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

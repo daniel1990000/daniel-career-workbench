@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TMXR6518-v1/qa/cover_letter.txt --kind cover-letter
+
+{
+  "kind": "cover-letter",
+  "totalWords": 166,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TMXR6518-v1/qa/cover_letter.txt",
+  "sha256": "fc502e368e1216095ea21cdae85994589d09b2a8030628eca0dab2abee25feb5"
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "source--source",
+    "type": "text",
+    "label": "How Did You Hear About Us?*",
+    "value": ""
+  },
+  {
+    "id": "zhg08",
+    "type": "radio",
+    "label": "Yes",
+    "value": false
+  },
+  {
+    "id": "zhg09",
+    "type": "radio",
+    "label": "No",
+    "value": true
+  },
+  {
+    "id": "country--country",
+    "type": "button",
+    "label": "Country / Territory*",
+    "value": "Canada"
+  },
+  {
+    "id": "name--legalName--firstName",
+    "type": "text",
+    "label": "First Name*",
+    "value": "Daniel"
+  },
+  {
+    "id": "name--legalName--middleName",
+    "type": "text",
+    "label": "Middle Name",
+    "value": ""
+  },
+  {
+    "id": "name--legalName--lastName",
+    "type": "text",
+    "label": "Last Name*",
+    "value": "Spurr"
+  },
+  {
+    "id": "name--preferredCheck",
+    "type": "checkbox",
+    "label": "I have a preferred name",
+    "value": false
+  },
+  {
+    "id": "address--addressLine1",
+    "type": "text",
+    "label": "Address Line 1",
+    "value": "35 Little Avenue"
+  },
+  {
+    "id": "address--addressLine2",
+    "type": "text",
+    "label": "Address Line 2",
+    "value": ""
+  },
+  {
+    "id": "address--city",
+    "type": "text",
+    "label": "City*",
+    "value": "Toronto"
+  },
+  {
+    "id": "address--countryRegion",
+    "type": "button",
+    "label": "Province or Territory*",
+    "value": "Ontario"
+  },
+  {
+    "id": "address--postalCode",
+    "type": "text",
+    "label": "Postal Code",
+    "value": "M9N 1K3"
+  },
+  {
+    "id": "phoneNumber--phoneType",
+    "type": "button",
+    "label": "Phone Device Type*",
+    "value": "Mobile"
+  },
+  {
+    "id": "phoneNumber--countryPhoneCode",
+    "type": "text",
+    "label": "Country / Territory Phone Code*",
+    "value": ""
+  },
+  {
+    "id": "phoneNumber--phoneNumber",
+    "type": "text",
+    "label": "Phone Number*",
+    "value": "4374321860"
+  },
+  {
+    "id": "phoneNumber--extension",
+    "type": "text",
+    "label": "Phone Extension",
+    "value": ""
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pdf": "Daniel_Spurr_resume.pdf",
+  "sha256": "ec6786c485d3704436c65867d563e1f8b4ba57c32feb5d9e79c020624b952d44",
+  "pageCount": 1,
+  "expectedPageCount": 1,
+  "extractor": "pypdf",
+  "automatedChecks": "passed",
+  "failures": [],
+  "warnings": [],
+  "independentReview": {
+    "status": "passed",
+    "sha256": "ec6786c485d3704436c65867d563e1f8b4ba57c32feb5d9e79c020624b952d44",
+    "pageCount": 1,
+    "receiptId": "UHN55234-v2-resume-20261101-uhn-final-review",
+    "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+  },
+  "deliveryReady": true,
+  "limits": [
+    "v15 template retained; no moderncv geometry or two-page default.",
+    "Whitespace fill thresholds are not acceptance rules.",
+    "Factual support, dates across documents and exact form answers require independent review.",
+    "The receipt validator checks binding and page coverage, not whether inspection occurred."
+  ]
+}

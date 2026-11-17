@@ -1,0 +1,380 @@
+[
+  {
+    "role": "combobox",
+    "name": "Language",
+    "tag": "A",
+    "id": "16:",
+    "type": null,
+    "value": "English US \u200e(English US)\u200e \ue1ef",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Legal First Name",
+    "tag": "INPUT",
+    "id": "210:_txtFld",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Legal Middle Name",
+    "tag": "INPUT",
+    "id": "214:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Legal Last Name",
+    "tag": "INPUT",
+    "id": "218:_txtFld",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred First Name",
+    "tag": "INPUT",
+    "id": "222:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Second Last Name",
+    "tag": "INPUT",
+    "id": "226:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 1",
+    "tag": "INPUT",
+    "id": "230:_txtFld",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 2",
+    "tag": "INPUT",
+    "id": "234:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "238:_txtFld",
+    "type": "text",
+    "value": "Toronto",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Postal Code",
+    "tag": "INPUT",
+    "id": "256:_txtFld",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Phone Number (Include country code if separate field for country code is not available)",
+    "tag": "INPUT",
+    "id": "261:_txtFld",
+    "type": "text",
+    "value": "4374321860",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Email",
+    "tag": "INPUT",
+    "id": "265:_txtFld",
+    "type": "text",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Prefix",
+    "tag": "INPUT",
+    "id": "204:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country/Region",
+    "tag": "INPUT",
+    "id": "243:_input",
+    "type": "text",
+    "value": "CANADA",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "State/Province",
+    "tag": "INPUT",
+    "id": "250:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Are you an EY Alumni?",
+    "tag": "INPUT",
+    "id": "270:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "If Yes Which Country Were You Last Assigned to?",
+    "tag": "INPUT",
+    "id": "277:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Company Name",
+    "tag": "INPUT",
+    "id": "288:_txtFld",
+    "type": "text",
+    "value": "Outlier.AI",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Title",
+    "tag": "INPUT",
+    "id": "292:_txtFld",
+    "type": "text",
+    "value": "Tier 3 Earth Science Specialist / Senior Reviewer",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Company Name",
+    "tag": "INPUT",
+    "id": "329:_txtFld",
+    "type": "text",
+    "value": "DataAnnotation",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0Title",
+    "tag": "INPUT",
+    "id": "333:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0School",
+    "tag": "INPUT",
+    "id": "372:_txtFld",
+    "type": "text",
+    "value": "King's College London",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "\u00a0School",
+    "tag": "INPUT",
+    "id": "402:_txtFld",
+    "type": "text",
+    "value": "University of Greenwich",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "To help create the best experience during the recruitment process, please describe any disability-related adjustments or accommodations you may need.",
+    "tag": "TEXTAREA",
+    "id": "441:_txtArea",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Present Employer",
+    "tag": "INPUT",
+    "id": "297:_input",
+    "type": "text",
+    "value": "No",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Type of Business",
+    "tag": "INPUT",
+    "id": "314:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country",
+    "tag": "INPUT",
+    "id": "321:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Present Employer",
+    "tag": "INPUT",
+    "id": "338:_input",
+    "type": "text",
+    "value": "Yes",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Type of Business",
+    "tag": "INPUT",
+    "id": "355:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country",
+    "tag": "INPUT",
+    "id": "362:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Degree",
+    "tag": "INPUT",
+    "id": "377:_input",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Major",
+    "tag": "INPUT",
+    "id": "384:_input",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Degree",
+    "tag": "INPUT",
+    "id": "407:_input",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Major",
+    "tag": "INPUT",
+    "id": "414:_input",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "From Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": "11/01/2024",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "End Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": "09/30/2026",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "From Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": "03/01/2026",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "End Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "From Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "End Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": "01/01/2025",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "From Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "End Date",
+    "tag": "INPUT",
+    "id": "inner",
+    "type": "text",
+    "value": "06/30/2023",
+    "required": false
+  }
+]

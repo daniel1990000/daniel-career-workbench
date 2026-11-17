@@ -1,0 +1,97 @@
+{
+  "instruction_version": "Root v15, updated 1 November 2026",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "roles": [
+    {
+      "id": "BTC76884-v1",
+      "employer": "Bruce Trail Conservancy",
+      "title": "Land Securement Coordinator",
+      "requisition": "76884",
+      "url": "https://brucetrail.org/employment-opportunity-land-securement-coordinator/",
+      "subtitle": "Conservation Research & Project Support",
+      "summary": "Climate-policy MSc graduate with conservation-governance research, academic geospatial analysis and paid scientific AI review. Checks source evidence, documents corrections and handles concurrent assignments with different specifications and deadlines.",
+      "projects": [
+        {
+          "org": "St Helena Blue Belt governance",
+          "role": "MSc dissertation | Academic research",
+          "date": "2024",
+          "bullets": [
+            "Conducted semi-structured stakeholder interviews and analysed material in NVivo for a 9,850-word dissertation on marine conservation governance."
+          ]
+        },
+        {
+          "org": "Conservation geospatial analysis",
+          "role": "MSc coursework | Academic projects",
+          "date": "2024",
+          "bullets": [
+            "Combined weighted criteria into a suitability surface in an academic QGIS multicriteria analysis of Virunga.",
+            "Compared October 2021 and October 2022 Sentinel-2 imagery in Google Earth Engine using NDVI and NBR; prepared QGIS vegetation-change maps for Halytsyniv Forest."
+          ]
+        },
+        {
+          "org": "Business website projects",
+          "role": "Client projects",
+          "date": "",
+          "bullets": [
+            "Built WordPress websites for two business clients, working from briefs through content revisions and launch."
+          ]
+        }
+      ],
+      "skills": [
+        [
+          "Research and analysis",
+          "NVivo; QGIS and Google Earth Engine academic projects; IBM SPSS; Excel PivotTables and VLOOKUP; PowerPoint."
+        ]
+      ],
+      "decision": "Selective stretch",
+      "projects_label": "Projects",
+      "author": "/root",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency.",
+            "Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit",
+          "date": "Awarded January 2025"
+        },
+        {
+          "org": "University of Greenwich",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "date": "2023"
+        }
+      ],
+      "section_order": [
+        "experience",
+        "projects",
+        "education",
+        "skills"
+      ],
+      "uid": "GW-20261101-76884"
+    }
+  ]
+}

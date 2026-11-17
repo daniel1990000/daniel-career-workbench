@@ -1,0 +1,65 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "check-circle Candidate Info":
+    - img "check-circle"
+    - text: Candidate Info
+  - button "Questionnaire":
+    - img
+    - text: Questionnaire
+  - button "Submit":
+    - img
+    - text: Submit
+  - separator
+  - heading "Questionnaire" [level=1]
+  - text: Questionnaire 1 of 3
+  - heading "Additional Questions - NEW - 2026" [level=2]
+  - list:
+    - listitem:
+      - text: Are you legally entitled to work in Canada and the job for which you are applying at the AGCO? To be legally entitled to work in Canada, you must have a Social Insurance Number (SIN). If your SIN begins with a "9" you must also have a valid work or study permit that allows you to work for the AGCO in the type of work for which you are applying. *
+      - combobox "Are you legally entitled to work in Canada and the job for which you are applying at the AGCO? To be legally entitled to work in Canada, you must have a Social Insurance Number (SIN). If your SIN begins with a \"9\" you must also have a valid work or study permit that allows you to work for the AGCO in the type of work for which you are applying. *"
+      - text: "Yes"
+    - listitem:
+      - text: Are you at least 18 years of age as of today? *
+      - combobox "Are you at least 18 years of age as of today? *"
+      - text: "Yes"
+    - listitem:
+      - group:
+        - text: "Are you a family member of a current AGCO employee? (A family member is defined as any of the following: spouse or common-law partner, child, father, mother, brother, sister, father-in-law, mother-in-law, son, daughter, stepson, stepdaughter, son-in-law, daughter-in-law, sister-in-law, brother-in-law, grandparent, grandchild, ward, or guardian.). If yes, please enter your family member’s full name and explain your relationship to them below. Are you a family member of a current AGCO employee? (A family member is defined as any of the following: spouse or common-law partner, child, father, mother, brother, sister, father-in-law, mother-in-law, son, daughter, stepson, stepdaughter, son-in-law, daughter-in-law, sister-in-law, brother-in-law, grandparent, grandchild, ward, or guardian.). If yes, please enter your family member’s full name and explain your relationship to them below. *"
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No" [checked]
+        - text: "No"
+    - listitem:
+      - group:
+        - text: Were you previously employed by AGCO? If yes, please indicate employment period and last job held. Were you previously employed by AGCO? If yes, please indicate employment period and last job held. *
+        - radio "Yes"
+        - text: "Yes"
+        - radio "No" [checked]
+        - text: "No"
+  - text: "-"
+  - button "Cancel"
+  - button "Previous"
+  - button "loading Next":
+    - img "loading"
+    - text: Next
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- link "Back to top":
+  - /url: "#main-content"
+  - img "arrow-up"
+- alert: Manual Application | Dayforce Jobs

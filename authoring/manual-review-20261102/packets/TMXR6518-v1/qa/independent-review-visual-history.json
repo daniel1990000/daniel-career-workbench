@@ -1,0 +1,10 @@
+{
+  "uid": "SSJ-20261101-121-TMXR6518",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-03T18:16:40Z",
+  "initialResumeSha256": "5f2db15b154a2dbcf32d29e62c8c34151f3594cc26da450144bad63b46a47969",
+  "initialFinding": "Actual initial resume render showed the SELECTED RESEARCH section label overlapping the first project heading, St Helena Blue Belt governance. The initial visual review did not pass.",
+  "correction": "Author changed only the section label to RESEARCH and rerendered the final resume.",
+  "finalResumeSha256": "d5d5d465a7061c06b0f9fded5cf108874fcbb46862021d08c12bec9a308207fb",
+  "finalFinding": "Reviewed the corrected actual resume PNG; label and project heading no longer overlap. Final resume and unchanged cover pass factual, substantive and visual review."
+}

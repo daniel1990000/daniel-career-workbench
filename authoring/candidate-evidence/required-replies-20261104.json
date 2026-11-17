@@ -1,0 +1,28 @@
+{
+  "recordedAt": "2026-11-04T01:12:49.638544+00:00",
+  "source": "User structured question replies received during November4 continuation",
+  "answers": {
+    "ciReset": {
+      "questionItemId": "call_7ec71bacff49476eba927deb69c24986:0",
+      "question": "CI Financial’s Investment Analyst JR5966 now has a reviewed resume and cover ready. Its saved password was rejected previously, and I have not retried it. May I reset only the CI Financial candidate-account password through its official email process, preserving your submitted Digital Marketing Coordinator JR6071 application? Your earlier reset approvals covered other employers.",
+      "userReply": "Yes — reset CI Financial only",
+      "approved": true,
+      "limits": "CI candidateaccountofficialemailresetonly; preserveJR6071andotherhistory. NotapprovalforFidelity/CAA/otheremployers."
+    },
+    "cfa": {
+      "questionItemId": "call_c1d09c27bc18488e86de639d93ecf075:0",
+      "question": "Fiera Capital and the Raymond James roles in your list ask for CFA progress or active enrolment. Are you currently enrolled in the CFA Program, or have you passed any CFA levels?",
+      "userReply": "No — neither",
+      "currentlyEnrolled": false,
+      "levelsPassed": 0,
+      "limits": "No currentCFAenrolmentorpassedlevels; do notclaimCFAprogress/charter."
+    },
+    "permitWorkRestrictions": {
+      "questionItemId": "call_7ac6e8416afb498388a6cd74b027440e:0",
+      "question": "HR Associates asks whether you are legally eligible to work in Canada “with no restrictions.” Does your open work permit list any restrictions on the work you may do? Its February 2029 expiry is already saved.",
+      "userReply": "No work restrictions listed",
+      "workRestrictions": "none",
+      "limits": "Printedworkrestrictionsonly. Permitstillfiniteexpires2029-02-23; startandothernon-workprintedconditionsnotanswered."
+    }
+  }
+}

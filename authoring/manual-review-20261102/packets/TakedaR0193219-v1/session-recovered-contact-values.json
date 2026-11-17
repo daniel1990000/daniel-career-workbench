@@ -1,0 +1,201 @@
+[
+  {
+    "tag": "BUTTON",
+    "id": "languageSelectorButton",
+    "auto": "utilityMenuButton",
+    "type": "submit",
+    "value": "",
+    "text": "English"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "settingsSelectorButton",
+    "auto": "utilityMenuButton",
+    "type": "submit",
+    "value": "",
+    "text": "Settings"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "accountSettingsButton",
+    "auto": "utilityMenuButton",
+    "type": "submit",
+    "value": "",
+    "text": "danielspurr60@gmail.com"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "hammyMenuIcon",
+    "auto": "hammyMenuIcon",
+    "type": "submit",
+    "value": "",
+    "text": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "source--source",
+    "auto": null,
+    "type": "button",
+    "value": "304c9845ddf301868bb4b38451012d18",
+    "text": "Online Job Board (Indeed, Monster, StepStone)"
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "auto": null,
+    "type": "text",
+    "value": "304c9845ddf301868bb4b38451012d18",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "BUTTON",
+    "id": "country--country",
+    "auto": null,
+    "type": "button",
+    "value": "a30a87ed25634629aa6c3958aa2b91ea",
+    "text": "Canada"
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "auto": null,
+    "type": "text",
+    "value": "a30a87ed25634629aa6c3958aa2b91ea",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "name--legalName--firstName",
+    "auto": null,
+    "type": "text",
+    "value": "Daniel",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "name--legalName--lastName",
+    "auto": null,
+    "type": "text",
+    "value": "Spurr",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "name--preferredCheck",
+    "auto": null,
+    "type": "checkbox",
+    "value": "on",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "address--addressLine1",
+    "auto": null,
+    "type": "text",
+    "value": "35 Little Avenue",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "address--addressLine2",
+    "auto": null,
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "address--city",
+    "auto": null,
+    "type": "text",
+    "value": "Toronto",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "BUTTON",
+    "id": "address--countryRegion",
+    "auto": null,
+    "type": "button",
+    "value": "218a720b28a74c67b5c6d42c00bdadfa",
+    "text": "Ontario"
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "auto": null,
+    "type": "text",
+    "value": "218a720b28a74c67b5c6d42c00bdadfa",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "address--postalCode",
+    "auto": null,
+    "type": "text",
+    "value": "M9N 1K3",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "BUTTON",
+    "id": "phoneNumber--phoneType",
+    "auto": null,
+    "type": "button",
+    "value": "d721aa0ea36510804b7fd6da1a6014aa",
+    "text": "Mobile"
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "auto": null,
+    "type": "text",
+    "value": "d721aa0ea36510804b7fd6da1a6014aa",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "phoneNumber--countryPhoneCode",
+    "auto": null,
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "phoneNumber--phoneNumber",
+    "auto": null,
+    "type": "text",
+    "value": "(437) 432-1860",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "phoneNumber--extension",
+    "auto": null,
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": false
+  },
+  {
+    "tag": "INPUT",
+    "id": "ap2q7",
+    "auto": "phone-sms-opt-in",
+    "type": "checkbox",
+    "value": "on",
+    "text": "",
+    "checked": false
+  }
+]

@@ -1,0 +1,355 @@
+{
+  "checkedDate": "2026-11-01",
+  "scope": "Read-only eight screenshot records. No sends/forms or historical edits. LinkedIn hold preserved.",
+  "counts": {
+    "rows": 8,
+    "ready": 0
+  },
+  "rows": [
+    {
+      "id": "SSJ-20261101-071",
+      "sourceObservation": {
+        "id": "SSJ-20261101-071",
+        "employer": "BDO Canada",
+        "role": "Bilingual Funding Analyst (BDO GrantMatch)",
+        "location": "Barrie, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_dbd785fd3aa88191aab1601d692e328c"
+        ],
+        "uncertainty": [
+          "Be an early applicant"
+        ],
+        "jobIDs": null
+      },
+      "status": "language_gap_partial_source",
+      "officialURL": "https://bdo.wd3.myworkdayjobs.com/fr-CA/BDO/job/Bilingual-Funding-Analyst--BDO-GrantMatch-_JR7227",
+      "requisition": "JR7227",
+      "pay": null,
+      "requirements": "Official index identifies 13 locations and says one position requires professional English and French. Full page returned zero readable lines.",
+      "candidateGaps": "Professional French not documented. Barrie location applicability and other requirements/pay still need verification.",
+      "verificationNotes": "Different requisition from submitted non-bilingual JR7208; do not merge or resend JR7208.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [
+          {
+            "uid": "b21411ad0bbfb23681c7",
+            "employer": "BDO Canada",
+            "title": "Funding Analyst (BDO GrantMatch)",
+            "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Funding-Analyst--BDO-GrantMatch-_JR7208",
+            "state": "portal_submitted_receipt_confirmed"
+          },
+          {
+            "uid": "efa8eeb34db4d55bd9f2",
+            "employer": "BDO Canada",
+            "title": "Marketing Specialist, Assurance Services",
+            "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Marketing-Specialist--Assurance-Services_JR7162",
+            "state": "portal_submitted_receipt_confirmed"
+          },
+          {
+            "uid": "cf5d6df07ee68363f6bd",
+            "employer": "BDO Canada",
+            "title": "Coordinator, CPA Program",
+            "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Coordinator--CPA-Program_JR7217",
+            "state": "portal_submitted_receipt_confirmed"
+          },
+          {
+            "uid": "042e56417b7b7740ff79",
+            "employer": "BDO Canada",
+            "title": "Specialist, Corporate Communications",
+            "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Specialist--Corporate-Communications_JR7182",
+            "state": "portal_submitted_receipt_confirmed"
+          }
+        ],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-074",
+      "sourceObservation": {
+        "id": "SSJ-20261101-074",
+        "employer": "Durham Community Health Centre",
+        "role": "Data Analyst - EPESI (Enterprise Performance Evaluation &amp; Strategic Initiative)",
+        "location": "Pickering, ON (On-site)",
+        "pay": null,
+        "date": [
+          "5 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_981fe7ede4508191a07887b9429e8b62"
+        ],
+        "uncertainty": [
+          "Easy Apply"
+        ],
+        "jobIDs": null
+      },
+      "status": "identity_and_requirements_unresolved",
+      "officialURL": "https://jobs.workable.com/view/bbGQFVfovM7c8Y2m5YSKGd/data-analyst---epesi-%28enterprise-performance-evaluation-%26-strategic-initiative%29-in-oshawa-at-durham-community-health-centre",
+      "requisition": null,
+      "pay": null,
+      "requirements": "Official Workable indexed Oshawa role supports multisite Durham operations, with minimum two years database management/business-data analysis and query/report work in JReports, SQL and/or Cognos.",
+      "candidateGaps": "Database/business analytics experience and listed query platforms not established.",
+      "verificationNotes": "Pickering screenshot retained separately: no exact requisition proving it equals Oshawa. Workable search index shows a Pickering listing with truncated DCHC VR6 identifier; not sufficient to merge. No redirect-loop retry.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-085",
+      "sourceObservation": {
+        "id": "SSJ-20261101-085",
+        "employer": "Durham Community Health Centre",
+        "role": "Data Analyst - EPESI (Enterprise Performance Evaluation &amp; Strategic Initiative)",
+        "location": "Oshawa, ON (On-site)",
+        "pay": null,
+        "date": [
+          "5 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [
+          "Easy Apply; different visible location from Pickering entry; do not silently merge"
+        ],
+        "jobIDs": null
+      },
+      "status": "technical_gap_partial_source",
+      "officialURL": "https://jobs.workable.com/view/bbGQFVfovM7c8Y2m5YSKGd/data-analyst---epesi-%28enterprise-performance-evaluation-%26-strategic-initiative%29-in-oshawa-at-durham-community-health-centre",
+      "requisition": null,
+      "pay": "Official index begins annual salary 65,000; upper bound not primary-verified",
+      "requirements": "Official Workable index identifies Oshawa EPESI: minimum two years database management/business data analysis; reporting using JReports, SQL and/or Cognos; BI dashboards/scorecards.",
+      "candidateGaps": "Candidate does not have established database/reporting-platform experience.",
+      "verificationNotes": "Normal official Workable read failed with redirect loop; full qualifications unavailable. Secondary sources show 65–75k but retain pay verification limit. Separate from Pickering pending exact ID.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-077",
+      "sourceObservation": {
+        "id": "SSJ-20261101-077",
+        "employer": "DNV",
+        "role": "Senior Solar Energy Analyst",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_981fe7ede4508191a07887b9429e8b62",
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "canadian_detail_unverified",
+      "officialURL": "https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7832",
+      "requisition": "7832 (Canadian candidate identity; detail not opened)",
+      "pay": null,
+      "requirements": "Official DNV index lists Toronto/Montreal permanent full-time Senior Solar role. US role 7831 full official text requires five similar North American years, solar modeling, Python packages and industry modeling tools.",
+      "candidateGaps": "Solar assessment, Python and five similar years unsupported; Canadian requirements still not fully primary-verified, so US details are context only.",
+      "verificationNotes": "Do not substitute US7831 or its USD110–170k for Canadian7832. Official Canadian index conflicts with secondary closed notice; current application availability unconfirmed. No protected route accessed.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-078",
+      "sourceObservation": {
+        "id": "SSJ-20261101-078",
+        "employer": "CAA Club Group",
+        "role": "Bilingual Analyst - Special Investigations Unit (ON)",
+        "location": "Mississauga, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_981fe7ede4508191a07887b9429e8b62",
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [
+          "Bottom clipped title; continuation in 29348.png"
+        ],
+        "jobIDs": null
+      },
+      "status": "requirements_gap",
+      "officialURL": "https://jobs.caaclubgroup.ca/echelon/job/Mississauga-Bilingual-Analyst-Special-Investigations-Unit-%28ON%29-ON-L4W-5N1/1290291447/",
+      "requisition": "SAP posting1290291447; internal req not shown",
+      "pay": "CAD58,000–89,200 salary, excludes total compensation",
+      "requirements": "Official Echelon posting Oct16: minimum eight years personal/commercial multiline claims or directly related experience; national provincial-policy work; OSINT; English and French fluency required. CFE/OSINT certificates preferred; CIP asset; provincial licence where required.",
+      "candidateGaps": "No claims-handling eight years, national insurance legislation or professional French established.",
+      "verificationNotes": "Current Apply now visible in indexed official page. Different from submitted Underwriting Assistant8703. No form/send.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [
+          {
+            "uid": "eaf68ac5e1411ccd43f3",
+            "employer": "Echelon Insurance / CAA Club Group",
+            "title": "Underwrtiting Assistant - Commercial Auto IRCA (ECH-ON)",
+            "url": "https://jobs.caaclubgroup.ca/echelon/job/Mississauga-Underwrtiting-Assistant-Commercial-Auto-IRCA-(ECH-ON)-ON-L4W-5N1/1291679847/",
+            "state": "submitted_confirmed"
+          }
+        ],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-089",
+      "sourceObservation": {
+        "id": "SSJ-20261101-089",
+        "employer": "Metrolinx",
+        "role": "Senior Advisor, GO Market Development",
+        "location": "Greater Toronto Area, Canada (On-site)",
+        "pay": [
+          "$93.8K/yr - $127.5K/yr"
+        ],
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_d9565694e85c8191b266788e8e1de0b5"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "partial_source_fit_unresolved",
+      "officialURL": "https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117531",
+      "requisition": "117531",
+      "pay": "Screenshot93.8–127.5k; not independently primary-verified",
+      "requirements": "Official indexed requirements include degree in Urban/Regional Planning, Geography (remaining alternatives clipped) and experience/training in transportation planning/land (remainder clipped).",
+      "candidateGaps": "No verified transport planning background. Do not determine hard degree exclusion from clipped alternatives.",
+      "verificationNotes": "Exact role official page returned zero readable lines. Current deadline and complete duties/qualifications not established.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-094",
+      "sourceObservation": {
+        "id": "SSJ-20261101-094",
+        "employer": "Canadian Tire Corporation",
+        "role": "Senior Analyst",
+        "location": "Oakville, ON",
+        "pay": null,
+        "date": [
+          "5 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_e12624f4a8848191b8c61702062f231d"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "technical_gap_partial_source",
+      "officialURL": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Senior-Insights---Modelling-Analyst_JR162204",
+      "requisition": "JR162204",
+      "pay": null,
+      "requirements": "Official index confirms Senior Analyst, Oakville FT; customer/financial analytics; SQL and advanced analytical software SAS/Python/R.",
+      "candidateGaps": "No established SQL, SAS/Python/R or financial-modeling capability.",
+      "verificationNotes": "Direct page empty. Do not conflate JR165941 Customer Insights & Analytics with generic screenshot role. Secondary postings have conflicting old/new dates, so live availability unresolved.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [
+          {
+            "uid": "fd867437b6cbacc9a8e8",
+            "employer": "Canadian Tire Corporation",
+            "title": "Category Business Analyst (Evergreen)",
+            "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Toronto-ON/Category-Business-Analyst---Canadian-Tire-Corporation_JR100656",
+            "state": "portal_submitted_receipt_confirmed"
+          }
+        ],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-097",
+      "sourceObservation": {
+        "id": "SSJ-20261101-097",
+        "employer": "BMO",
+        "role": "Canadian Fundamental Equities - Analyst – Resources, Global Asset Management",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": null,
+        "sourceIDs": [
+          "libfile_e12624f4a8848191b8c61702062f231d"
+        ],
+        "uncertainty": [
+          "Bottom clipped"
+        ],
+        "jobIDs": null
+      },
+      "status": "closed_official",
+      "officialURL": "https://jobs.bmo.com/global/en/job/R260026242/Canadian-Fundamental-Equities-Analyst-Resources-Global-Asset-Management",
+      "requisition": "R260026242",
+      "pay": null,
+      "requirements": "Official indexed page now says job no longer available. Cached requirements snippet mentions typically five–seven relevant years.",
+      "candidateGaps": "Closed; no application preparation. Relevant investment experience additionally unestablished.",
+      "verificationNotes": "Earlier indexed listings and external Nov5deadline do not override current official unavailable notice. No alternate application path attempted.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger only; exact identities unresolved where noted."
+      },
+      "gmailDedup": {
+        "query": "{\"JR7227\" \"EPESI\" \"Senior Solar Energy Analyst\" \"GO Market Development\" \"JR162204\" \"R260026242\" \"Bilingual Analyst\"}",
+        "messageIDs": [],
+        "limit": "No hits for bounded query; not proof never applied."
+      },
+      "submitted": false
+    }
+  ]
+}

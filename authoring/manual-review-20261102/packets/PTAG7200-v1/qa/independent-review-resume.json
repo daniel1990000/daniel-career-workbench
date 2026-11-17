@@ -1,0 +1,18 @@
+{
+  "receiptId": "PTAG7200-v1-resume-independent-20261102",
+  "uid": "SSJ-20261101-020-PTAG7200",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-02T14:01:00Z",
+  "sha256": "5470cfa70088e3985d7cdbf3bbd9efc3b7d4ad7ab801651a443e15a22bfaa5c6",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/ptag-7200-current-native-primary.txt",
+  "substantiveResumeStatus": "passed"
+}

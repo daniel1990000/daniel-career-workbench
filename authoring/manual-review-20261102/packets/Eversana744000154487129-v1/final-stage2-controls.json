@@ -1,0 +1,127 @@
+[
+  {
+    "role": "checkbox",
+    "name": "You declare that you have read and agree to the job applications privacy notice of EVERSANA.",
+    "tag": "INPUT",
+    "id": "spl-form-element_126",
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_128",
+    "type": null,
+    "value": null,
+    "question": "Have you entered into an agreement with any former employer or other parties (such as a non-competition agreement) that might, in any way restrict your ability to work for our company?",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_129",
+    "type": null,
+    "value": null,
+    "question": "Have you entered into an agreement with any former employer or other parties (such as a non-competition agreement) that might, in any way restrict your ability to work for our company?",
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_131",
+    "type": null,
+    "value": null,
+    "question": "Are you legally eligible to work in Canada?",
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_132",
+    "type": null,
+    "value": null,
+    "question": "Are you legally eligible to work in Canada?",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_134",
+    "type": null,
+    "value": null,
+    "question": "Have you previously worked for EVERSANA, or any of its affiliates?",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_135",
+    "type": null,
+    "value": null,
+    "question": "Have you previously worked for EVERSANA, or any of its affiliates?",
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_137",
+    "type": null,
+    "value": null,
+    "question": "Were you referred by a current EVERSANA employee?",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "SPL-RADIO",
+    "id": "spl-form-element_138",
+    "type": null,
+    "value": null,
+    "question": "Were you referred by a current EVERSANA employee?",
+    "checked": "true"
+  },
+  {
+    "role": "textbox",
+    "name": "If you were referred by a current EVERSANA employee, please list their name. If you were not referred by a current EVERSANA employee, please enter N/A.",
+    "tag": "INPUT",
+    "id": "question_183aafc9-3a3a-42e9-9b5b-93f1968f7600",
+    "type": "text",
+    "value": "N/A",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Please provide your complete physical mailing address (no P.O. Box entries).",
+    "tag": "TEXTAREA",
+    "id": "question_4b67405f-5b6f-4d0c-bae3-c530a3ca8dde",
+    "type": null,
+    "value": "35 Little Avenue, Toronto, ON M9N 1K3, Canada",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Please confirm your highest level of education completed.",
+    "tag": "INPUT",
+    "id": "question_fb867a92-a555-4f9e-9742-1b14666ddc32",
+    "type": "text",
+    "value": "Master's Degree (e.g. MA, MS, MBA)",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "What is your annual salary requirement? Please select the applicable values below (values shown are in Canadian dollars).",
+    "tag": "INPUT",
+    "id": "question_74fff016-f42e-406d-97c6-88c52e0ae877",
+    "type": "text",
+    "value": null,
+    "required": true
+  }
+]

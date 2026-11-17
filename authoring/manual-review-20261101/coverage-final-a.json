@@ -1,0 +1,870 @@
+{
+  "checkedDate": "2026-11-01",
+  "scope": "All24 assigned screenshot observations reviewed read-only. No applications/forms/sends; no canonical history edits. Existing access holds preserved.",
+  "counts": {
+    "rows": 24,
+    "ready": 0,
+    "statusCounts": {
+      "unresolved": 4,
+      "unavailable": 6,
+      "assessed_gap": 9,
+      "unavailable_access_hold": 2,
+      "partial_gap": 3
+    }
+  },
+  "gmailDedup": {
+    "query": "{\"202601878\" \"134850\" \"135144\" \"R-6518\" \"R109759\" \"REQ-059080\" \"J0426-0587\" \"117637\" \"R5137\" \"R-58455\" \"22172\" \"277313\" \"8648040002\" \"Senior Analyst Affinity\" \"Market Access Pricing\"}",
+    "messageIDs": [],
+    "limit": "Bounded query returned no hits; not exhaustive proof of unsent status, particularly unidentified roles."
+  },
+  "rows": [
+    {
+      "id": "SSJ-20261101-065",
+      "sourceObservation": {
+        "id": "SSJ-20261101-065",
+        "employer": "HR Associates",
+        "role": "Senior Data Analyst",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_a72e04b791d88191b5617ef5ce407dc5"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unresolved",
+      "sourceLevel": "secondary_index_only",
+      "evidenceURL": "https://www.itjobs.ca/hr-associates",
+      "requisition": null,
+      "pay": null,
+      "requirements": "Current secondary index describes Python, SQL and Power BI data analysis. Exact current primary posting not found.",
+      "candidateAssessment": "Technical evidence absent, but no final rejection from secondary snippet. Old 2020 HCRA PDF is not this vacancy.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [
+          {
+            "uid": "7ccc437b8e5c291eab50",
+            "employer": "KCI Philanthropy",
+            "title": "Project Coordinator, Search + Talent",
+            "state": "email_sent_receipt_unconfirmed",
+            "url": null
+          },
+          {
+            "uid": "6b0e7110a2e116dc3504",
+            "employer": "AGILE STAFFING HR",
+            "title": "Marketing Specialist",
+            "state": "email_sent_verified",
+            "url": "https://allstarjobs.ca/marketing-advertising-pr-jobs/marketing-specialist-4eac3325-0fbc-45fb-b1ff-735c398b1d1d"
+          },
+          {
+            "uid": "b4f723ca17dcb8762196",
+            "employer": "Easy Outsource / EasyHR Group",
+            "title": "Marketing Coordinator",
+            "state": "human_verification_hold",
+            "url": "https://easyhrgroup.zohorecruit.com/jobs/Careers/656168000018631058/Marketing-Coordinator"
+          },
+          {
+            "uid": "3907e9584c618befe325",
+            "employer": "KC HR Services Inc.",
+            "title": "Administrative Officer",
+            "state": "email_sent_verified",
+            "url": "https://youthjobbank.ca/job/administrative-officer-3/"
+          },
+          {
+            "uid": "56b3ee1f4b28201488b3",
+            "employer": "CI Assante Wealth Management Ltd. / Tina Tehranchian",
+            "title": "Administrative Assistant",
+            "state": "email_sent_verified",
+            "url": "https://www.cifinancial.com/ci-assante/ca/en/careers/branch-opportunities/administrative-assistant-oct-2026.html"
+          }
+        ],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-066",
+      "sourceObservation": {
+        "id": "SSJ-20261101-066",
+        "employer": "Essity",
+        "role": "Senior Insights Analyst - Consumer, Shopper &amp; Market",
+        "location": "Oakville, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "10 hours ago"
+        ],
+        "sourceIDs": [
+          "libfile_a72e04b791d88191b5617ef5ce407dc5"
+        ],
+        "uncertainty": [
+          "Be an early applicant"
+        ],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_index_only",
+      "evidenceURL": "https://www.essity.de/karriere/jobs/JOB_POSTING-3-102410",
+      "requisition": "JOB_POSTING-3-102410",
+      "pay": null,
+      "requirements": "Exact title indexed on official site; normal open returned 404.",
+      "candidateAssessment": "Canadian location, full requirements, salary and current availability unverified; US Philadelphia version/pay not substituted.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-068",
+      "sourceObservation": {
+        "id": "SSJ-20261101-068",
+        "employer": "EVERSANA",
+        "role": "Associate Manager, Market Access &amp; Pricing",
+        "location": "Toronto, ON (Remote)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_dbd785fd3aa88191aab1601d692e328c"
+        ],
+        "uncertainty": [
+          "Easy Apply"
+        ],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://jobs.smartrecruiters.com/EVERSANA1/744000154487129-associate-manager-market-access-pricing",
+      "requisition": "744000154487129",
+      "pay": "CAD70,000–80,000 base",
+      "requirements": "Toronto remote full-time37.5h. Specified degree fields health services research/public health/epidemiology/economics/pharmacy; masters asset. Canadian market access/pricing and HTA submission competence; in-depth Excel. French is asset.",
+      "candidateAssessment": "Marketing BA/Climate MSc do not clearly satisfy degree fields. No Canadian reimbursement/HTA experience; academic research cannot be relabelled market-access delivery.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-092",
+      "sourceObservation": {
+        "id": "SSJ-20261101-092",
+        "employer": "Lyft",
+        "role": "Analytics Lead, SCC",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_d9565694e85c8191b266788e8e1de0b5",
+          "libfile_e12624f4a8848191b8c61702062f231d"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_shell",
+      "evidenceURL": "https://job-boards.greenhouse.io/lyft/jobs/8648040002",
+      "requisition": "8648040002",
+      "pay": null,
+      "requirements": "Official route redirects to employer CareerPuck shell with no readable job body.",
+      "candidateAssessment": "Core qualifications/pay not primary verified; no title-only exclusion or assumed lead-level tenure.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-098",
+      "sourceObservation": {
+        "id": "SSJ-20261101-098",
+        "employer": "Exiger",
+        "role": "Associate, Research &amp; Delivery (Arabic)",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_32bb77c2f908819192ef67249f4c13b6"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "employer_text_on_investor_portfolio_board",
+      "evidenceURL": "https://jobs.insightpartners.com/companies/exiger/jobs/42275504-associate-research-delivery-arabic-speaking",
+      "requisition": null,
+      "pay": "CAD50,000–60,000 base",
+      "requirements": "Toronto or Vancouver; primary/secondary public-records research and reports. Professional Arabic Fusha and 1–3years due-diligence research/review/management required.",
+      "candidateAssessment": "Professional Arabic and due-diligence tenure not established. Not interchangeable with English-language Exiger vacancy. Current direct ATS ID/route unverified.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-099",
+      "sourceObservation": {
+        "id": "SSJ-20261101-099",
+        "employer": "WTW",
+        "role": "Senior Analyst, Affinity",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_32bb77c2f908819192ef67249f4c13b6"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://careers.wtwco.com/jobs/senior-analyst-affinity-toronto-ontario-canada",
+      "requisition": "202601878",
+      "pay": "CAD80,000–95,000 base plus bonus",
+      "requirements": "Toronto full-time; approximately3+years relevant experience; insurance-product-line knowledge and hands-on financial-services/insurance/loyalty experience. MSOffice power user. French, AI and PowerBI/Tableau assets.",
+      "candidateAssessment": "Insurance/financial-services experience not established; PowerBI must not be misclassified as mandatory.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-100",
+      "sourceObservation": {
+        "id": "SSJ-20261101-100",
+        "employer": "Metrolinx",
+        "role": "Senior Advisor,Rapid Transit Insights",
+        "location": "Greater Toronto Area, Canada (On-site)",
+        "pay": [
+          "$93.8K/yr - $127.5K/yr"
+        ],
+        "date": [
+          "2 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_32bb77c2f908819192ef67249f4c13b6"
+        ],
+        "uncertainty": [
+          "Title displayed without space after comma"
+        ],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_index_only",
+      "evidenceURL": "https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117637/",
+      "requisition": "117637",
+      "pay": "Screenshot CAD93.8–127.5k only; not primary verified",
+      "requirements": "Official index confirms Senior Advisor,Rapid Transit Insights; comprehensive technical rapid-transit analysis. Normal full-page open inaccessible.",
+      "candidateAssessment": "Full qualification alternatives and tenure unresolved; not rejected by senior title.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-104",
+      "sourceObservation": {
+        "id": "SSJ-20261101-104",
+        "employer": "Deloitte",
+        "role": "Senior Specialist, Client &amp; Market Analytics",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_fc5f21fa99d0819184abe5eeb251f904"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://careers.deloitte.ca/job/Senior-Specialist%2C-Client-%26-Market-Analytics/134850-en_US/",
+      "requisition": "134850",
+      "pay": "CAD69,000–114,000 salary plus bonus",
+      "requirements": "Hybrid Toronto/other Canada permanent;5+years, statistical/predictive modeling and ML; Python/R/SQL/PowerBI proficiency, complex datasets/dashboards; quantitative degree or equivalent.",
+      "candidateAssessment": "Professional analytics tenure and programming/modeling absent. French requirement is Quebec-specific. Same requisition as screenshot118.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-105",
+      "sourceObservation": {
+        "id": "SSJ-20261101-105",
+        "employer": "RAPP",
+        "role": "Senior Analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_fc5f21fa99d0819184abe5eeb251f904"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_board_only",
+      "evidenceURL": "https://www.rapp.com/careers/",
+      "requisition": null,
+      "pay": null,
+      "requirements": "Official board lists Toronto roles; Toronto link returned404. Exact Senior Analyst body/ID not recovered.",
+      "candidateAssessment": "Do not conflate Senior Media Analyst or adopt secondary salary75–85k as verified.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-107",
+      "sourceObservation": {
+        "id": "SSJ-20261101-107",
+        "employer": "Charles River Associates",
+        "role": "(2027 PhD/ABD graduates) Economic Consulting Senior Associate - Canada",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_fc5f21fa99d0819184abe5eeb251f904"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8164609",
+      "requisition": "8164609",
+      "pay": "CAD140,000–200,000 base",
+      "requirements": "Toronto 2027 PhD/ABD Economic Consulting Senior Associate; economics PhD expected December2026/Summer2027, quantitative specialization; economic models/regression using Stata/SAS/Python/R.",
+      "candidateAssessment": "Candidate has MSc, not required PhD/ABD; no advanced econometrics/coding.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-108",
+      "sourceObservation": {
+        "id": "SSJ-20261101-108",
+        "employer": "Scotiabank",
+        "role": "Equity Research Associate Gold and Precious Metals and Minerals Toronto",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_fc5f21fa99d0819184abe5eeb251f904",
+          "libfile_be5e7f9f8f608191b029761d23357626"
+        ],
+        "uncertainty": [
+          "Bottom clipped; repeated in 29354"
+        ],
+        "jobIDs": null
+      },
+      "status": "unresolved",
+      "sourceLevel": "secondary_identity_only",
+      "evidenceURL": "https://www.eluta.ca/spl/equity-research-associate-gold-and-precious-metals-and-minerals-toronto-job-details-scotiabank-3d58606c4144d8af1d876064f18df04a",
+      "requisition": "277313 (secondary identity)",
+      "pay": null,
+      "requirements": "Exact title/requisition surfaced in indexed external listings; official job page not established.",
+      "candidateAssessment": "Financial qualifications and live route unresolved; do not reject on title or claim unsent/ready.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-109",
+      "sourceObservation": {
+        "id": "SSJ-20261101-109",
+        "employer": "IPEX by Aliaxis",
+        "role": "Market Strategy Insights Manager***Gestionnaire des analyses stratégiques de marché",
+        "location": "Oakville, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_be5e7f9f8f608191b029761d23357626"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_index_shell",
+      "evidenceURL": "https://aliaxis.wd3.myworkdayjobs.com/en-US/IPEX/job/Market-Strategy-Insights-Manager---Gestionnaire-des-analyses-stratgiques-de-march_R-58455",
+      "requisition": "R-58455",
+      "pay": null,
+      "requirements": "Official index identifies Oakville hybrid and reporting to VPTransformation; normal page empty.",
+      "candidateAssessment": "Full qualifications/pay unresolved. Bilingual title alone does not establish mandatory French.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-110",
+      "sourceObservation": {
+        "id": "SSJ-20261101-110",
+        "employer": "North York General Hospital",
+        "role": "Analytics Consultant, Decision Support, Business Intelligence - FT (J0426-0587)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_be5e7f9f8f608191b029761d23357626"
+        ],
+        "uncertainty": [],
+        "jobIDs": [
+          "J0426-0587"
+        ]
+      },
+      "status": "unavailable_access_hold",
+      "sourceLevel": "official_index_access_block",
+      "evidenceURL": "https://clients.njoyn.com/cl4/xweb/xweb.asp?Jobid=J0426-0587&Page=JobDetails&clid=77108&lang=1",
+      "requisition": "J0426-0587",
+      "pay": null,
+      "requirements": "Official Njoyn indexed exact requisition but returned access/anti-bot text. No retry/alternate access.",
+      "candidateAssessment": "Full requirements/pay unverified. Secondary hourly range/deadline not treated as primary evidence.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [
+          {
+            "uid": "ce67bf7060c50b7536c5",
+            "employer": "Northland Power Inc.",
+            "title": "Digital & Social Media Specialist",
+            "state": "submitted_confirmed",
+            "url": "https://northlandpower.wd3.myworkdayjobs.com/ExternalCS/job/Careers-Toronto-ON-Canada/Digital---Social-Media-Specialist_R-26123"
+          },
+          {
+            "uid": "42f943d41360c6c593c5",
+            "employer": "Mosaic North America",
+            "title": "Account Manager",
+            "state": "portal_submitted_receipt_confirmed",
+            "url": "https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42535"
+          }
+        ],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-111",
+      "sourceObservation": {
+        "id": "SSJ-20261101-111",
+        "employer": "goeasy Ltd.",
+        "role": "Collections Strategy Analyst (Analytics)",
+        "location": "Mississauga, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 month ago"
+        ],
+        "sourceIDs": [
+          "libfile_be5e7f9f8f608191b029761d23357626"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://goeasy.talentnest.com/en/posting/243557",
+      "requisition": "243557",
+      "pay": "CAD70,125–82,500 includes base AND bonus",
+      "requirements": "Mississauga3office days; business/economics/math or related degree; quantitative risk/statistical modeling, SQL/SAS, advancedExcel and dashboard experience.",
+      "candidateAssessment": "No SQL/SAS/risk-modeling evidence. Do not treat total compensation as guaranteed base or invent minimum years.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-112",
+      "sourceObservation": {
+        "id": "SSJ-20261101-112",
+        "employer": "Deloitte",
+        "role": "Senior Specialist, Market Model",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_be5e7f9f8f608191b029761d23357626"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "full_official",
+      "evidenceURL": "https://careers.deloitte.ca/job/Senior-Specialist%2C-Market-Model/135144-en_US/",
+      "requisition": "135144",
+      "pay": "CAD69,000–114,000 salary plus bonus",
+      "requirements": "Permanent hybrid Toronto;5+years; quantitative degree/equivalent; econometrics, market-sizing/forecasting, Python/R/SQL/Excel/PowerBI; model pipeline ownership.",
+      "candidateAssessment": "No professional model-building/programming/forecasting tenure established.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-114",
+      "sourceObservation": {
+        "id": "SSJ-20261101-114",
+        "employer": "Northbridge Financial Corporation",
+        "role": "Senior Analyst, Strategy &amp; Corporate Development (18-Month Contract)",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_d5b80d298f44819180b5c3ce240e7b62"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unavailable",
+      "sourceLevel": "official_index_only",
+      "evidenceURL": "https://northbridgefinancial.wd3.myworkdayjobs.com/en-US/NBFC/job/Toronto-ON/Senior-Analyst--Strategy---Corporate-Development--18-Month-Contract-_R5137-1",
+      "requisition": "R5137",
+      "pay": null,
+      "requirements": "Official index identifies Toronto18month contract. Normal job-detail open inaccessible; no form opened.",
+      "candidateAssessment": "Full requirements/pay unverified; secondary80–100k not primary confirmed.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-116",
+      "sourceObservation": {
+        "id": "SSJ-20261101-116",
+        "employer": "Freudenberg Home and Cleaning Solutions",
+        "role": "Category Insights Manager - Canada (GTA)",
+        "location": "Greater Toronto Area, Canada (Remote)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_d5b80d298f44819180b5c3ce240e7b62"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unresolved",
+      "sourceLevel": "official_possible_variant_shell",
+      "evidenceURL": "https://freudenberg.wd3.myworkdayjobs.com/en-US/freudenberg-group/job/Category-Manager--GTA-_R_00106022",
+      "requisition": "R_00106022 (possible variant)",
+      "pay": null,
+      "requirements": "Official indexed Category Manager GTA differs from screenshot Category Insights Manager; direct body empty.",
+      "candidateAssessment": "Cannot equate variants without stronger identity evidence; full duties/pay/requirements unknown.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-118",
+      "sourceObservation": {
+        "id": "SSJ-20261101-118",
+        "employer": "Deloitte",
+        "role": "Spécialiste principale ou spécialiste principal, Analytique de données de clients et du marché",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_d5b80d298f44819180b5c3ce240e7b62"
+        ],
+        "uncertainty": [
+          "Be an early applicant; bottom card clipped"
+        ],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "official_french_index_linked_exact_id",
+      "evidenceURL": "https://careers.deloitte.ca/job/Sp%C3%A9cialiste-principale-ou-sp%C3%A9cialiste-principal%2C-Analytique-de-donn%C3%A9es-de-clients-et-du-march%C3%A9/134850-fr_CA/",
+      "requisition": "134850",
+      "pay": "CAD69,000–114,000 (same requisition English full text)",
+      "requirements": "Exact requisition proves English104/French118 are language versions. English full source requires5+years, predictive/statistical/ML modeling and Python/R/SQL/PowerBI.",
+      "candidateAssessment": "Keep screenshot observation separate but link same vacancy. Coding/modeling/tenure gaps; do not infer French mandatory for Toronto.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-120",
+      "sourceObservation": {
+        "id": "SSJ-20261101-120",
+        "employer": "Ontario Health | Santé Ontario",
+        "role": "Senior Analyst, Clinical Analytics (Data Analysis, Reporting and Methodology)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_d99020539954819196652fdfe8b63553"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "partial_gap",
+      "sourceLevel": "official_index_shell",
+      "evidenceURL": "https://oh.wd3.myworkdayjobs.com/en-US/OH/job/Senior-Analyst--Clinical-Analytics--Data-Analysis--Reporting-and-Methodology-_R109759",
+      "requisition": "R109759",
+      "pay": null,
+      "requirements": "Official index names SAS/R/Python/Excel and clinical analytics/reporting; full page empty.",
+      "candidateAssessment": "No SAS/R/Python capability established; exact mandatory versus alternatives wording and complete requirements unresolved.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [
+          {
+            "uid": "80d56eefa4e4b3291c97",
+            "employer": "Ontario Tech University",
+            "title": "Special Projects Coordinator - Limited Term",
+            "state": "portal_submitted_receipt_confirmed",
+            "url": "https://ontariotechu.csod.com/ux/ats/careersite/4/home/requisition/2282?c=ontariotechu"
+          },
+          {
+            "uid": "ef836044813fec05ddb2",
+            "employer": "City South Pizza (2249082 Ontario Inc.)",
+            "title": "Marketing Specialist",
+            "state": "email_sent_verified",
+            "url": "https://www.jobforcanadian.com/1556716/jobsearch/marketing-specialist-job-postings-brampton-on-canada"
+          },
+          {
+            "uid": "aed088bb07c6d95b44ee",
+            "employer": "College of Kinesiologists of Ontario",
+            "title": "Practice Coordinator",
+            "state": "email_sent_verified",
+            "url": "https://www.charityvillage.com/job/practice-coordinator-354371"
+          },
+          {
+            "uid": "d3d8148d1d793e18c235",
+            "employer": "AUZ Mechanical Contracting Services (1570823 Ontario Inc.)",
+            "title": "Administrative Officer",
+            "state": "email_sent_verified",
+            "url": "https://allstarjobs.ca/administrative-jobs/administration-officer-c2ef2445-7ea7-4a4a-b546-ad4222551e6b"
+          }
+        ],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-121",
+      "sourceObservation": {
+        "id": "SSJ-20261101-121",
+        "employer": "TMX Group",
+        "role": "Senior Information Analyst, Investigative Services (12 Months Contract)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_d99020539954819196652fdfe8b63553"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "partial_gap",
+      "sourceLevel": "official_index_shell",
+      "evidenceURL": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Senior-Information-Analyst--Investigative-Services--12-Months-Contract-_R-6518",
+      "requisition": "R-6518",
+      "pay": null,
+      "requirements": "Toronto12month. Official index describes extensive database/print research and experience in financial due-diligence research. Full page empty.",
+      "candidateAssessment": "Research/writing transferable; financial due-diligence experience absent. Exact years, salary and remaining screening unresolved; not application-ready.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-125",
+      "sourceObservation": {
+        "id": "SSJ-20261101-125",
+        "employer": "Affirm",
+        "role": "Analytics Lead, Full Stack",
+        "location": "Oshawa, ON (Remote)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_b6b68162a74c81918f8a115035bf242c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unresolved",
+      "sourceLevel": "official_board_only",
+      "evidenceURL": "https://www.affirm.com/careers/",
+      "requisition": null,
+      "pay": null,
+      "requirements": "Multiple Full Stack Analytics Lead variants exist. Exact Oshawa generic screenshot not mapped to a requisition.",
+      "candidateAssessment": "Do not merge Merchant Pricing, Consumer Analytics, Collections or Strategic Revenue variants. No qualifications borrowed from a different role.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-128",
+      "sourceObservation": {
+        "id": "SSJ-20261101-128",
+        "employer": "Bloomberg",
+        "role": "Bloomberg Economics Canada Economist",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_b6b68162a74c81918f8a115035bf242c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unavailable_access_hold",
+      "sourceLevel": "official_index_406",
+      "evidenceURL": "https://bloomberg.avature.net/careers/JobDetail/Bloomberg-Economics-Canada-Economist/22172",
+      "requisition": "22172",
+      "pay": null,
+      "requirements": "Official index identifies Toronto economist; normal direct open406. Stopped; no alternate route.",
+      "candidateAssessment": "Full qualifications/pay unresolved. No title-only rejection.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-129",
+      "sourceObservation": {
+        "id": "SSJ-20261101-129",
+        "employer": "University Pension Plan Ontario",
+        "role": "Senior Analyst, Infrastructure",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": null,
+        "sourceIDs": [
+          "libfile_b6b68162a74c81918f8a115035bf242c"
+        ],
+        "uncertainty": [
+          "Bottom clipped"
+        ],
+        "jobIDs": null
+      },
+      "status": "assessed_gap",
+      "sourceLevel": "employer_authored_pdf_on_industry_association",
+      "evidenceURL": "https://www.aima.org/asset/00725CC6-F423-4165-AB315A9FAFD27433/",
+      "requisition": null,
+      "pay": "CAD105,000–130,000 base",
+      "requirements": "Employer-authored PDF Senior Analyst Infrastructure; Toronto2office days;2–3years private-markets/related-industry experience, Finance/BusinessAdmin/Economics or related degree; financial-modeling/accounting/transaction duties. Excel modeling and CFA are assets.",
+      "candidateAssessment": "No private-market/transaction experience established. PDF metadata title differs but actual body matches; current ATS availability and requisition not verified.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [
+          {
+            "uid": "80d56eefa4e4b3291c97",
+            "employer": "Ontario Tech University",
+            "title": "Special Projects Coordinator - Limited Term",
+            "state": "portal_submitted_receipt_confirmed",
+            "url": "https://ontariotechu.csod.com/ux/ats/careersite/4/home/requisition/2282?c=ontariotechu"
+          }
+        ],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    },
+    {
+      "id": "SSJ-20261101-131",
+      "sourceObservation": {
+        "id": "SSJ-20261101-131",
+        "employer": "Morningstar",
+        "role": "Senior Analyst, Private Corporate Credit",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_a6f57aef648c8191928a14ff17732819"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "partial_gap",
+      "sourceLevel": "official_index_shell",
+      "evidenceURL": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Senior-Analyst--Private-Corporate-Credit_REQ-059080",
+      "requisition": "REQ-059080",
+      "pay": null,
+      "requirements": "Official Toronto index requests2–4years relevant professional financial experience and related finance/economics/business/data-analytics degree; direct page empty.",
+      "candidateAssessment": "Relevant financial experience absent. Do not substitute ChicagoREQ-058991 or its compensation; full details/live route unresolved.",
+      "ledgerDedup": {
+        "relatedEmployerRecords": [],
+        "limit": "Read active ledger only; absence is not proof never applied. Unresolved identities require full historical check before any preparation/submission."
+      },
+      "submitted": false,
+      "ready": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "BUTTON",
+    "id": "languageSelectorButton",
+    "type": "submit",
+    "text": "English",
+    "automation": "utilityMenuButton"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "settingsSelectorButton",
+    "type": "submit",
+    "text": "Settings",
+    "automation": "utilityMenuButton"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "accountSettingsButton",
+    "type": "submit",
+    "text": "danielspurr60@gmail.com",
+    "automation": "utilityMenuButton"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "submit",
+    "text": "Search for Jobs",
+    "automation": "navigationItem-Search for Jobs"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "submit",
+    "text": "Candidate Home",
+    "automation": "navigationItem-Candidate Home"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "hammyMenuIcon",
+    "type": "submit",
+    "text": "",
+    "automation": "hammyMenuIcon"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "text": "Back to Job Posting",
+    "automation": "backToJobPosting"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "submit",
+    "text": "Back",
+    "automation": "pageFooterBackButton"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "submit",
+    "text": "Submit",
+    "automation": "pageFooterNextButton"
+  }
+]

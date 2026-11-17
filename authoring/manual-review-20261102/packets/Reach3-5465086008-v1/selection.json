@@ -1,0 +1,143 @@
+{
+  "uid": "SSJ-20261101-157-Reach35465086008",
+  "employer": "Reach3 Insights",
+  "requisition": "5465086008",
+  "destination": "https://job-boards.greenhouse.io/reach3insights/jobs/5465086008",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "7101f5e752d7970acab28e95f47dfe411086e05b6cc958077669920463ad0e92",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "836a805514e5c09e5da1961e8212b75a3644cd0e9e58801feca3b88edf55d5ed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/first_name.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/last_name.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/phone.txt",
+      "sha256": "0b0b468fc73a3b6ac4a252cf3137cb7e649d298aee3b7ff05e78a382180603ca",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/country.txt",
+      "sha256": "5fee30c138b78ff1d31eb518a13b4352a66d8a18f0015d1af5582ad0e381e58f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Country"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106435008.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Are you legally entitled to work in Canada?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106436008.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Are you based in Ontario?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106437008.txt",
+      "sha256": "9178574314dbd66c19f1112b58cf563db58d6dc2901256bdca38dc98313e33f4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Why Reach3? Tell us why you'd like to join our team!"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106438008.txt",
+      "sha256": "1406afa96d58c827424a879d79039c0ded29702252927c6dc47d59df581a4ecf",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Do you have experience working on a supplier side organization?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106439008.txt",
+      "sha256": "57811d5585d3f689460b5c1209187c5ef55680ad689f9cc4a68db367d291484a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "Do you have experience in supplier side Consumer Health or Pharma research?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106440008.txt",
+      "sha256": "94e5712722e520d7a7e285465e39a27dc576bb85479990efd968504c7ece509b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "What are your salary expectations for the role?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/answers/question_19106441008.txt",
+      "sha256": "bbf637397d7d9fb75e40a78c4cf26ca2c693a7a25c4792bb2670398a8c682add",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/reach3-5465086008-current.txt",
+        "sha256": "45f6d281a13ae960266569280ee9d02f9ef78085aaa3f23802840bdf38085878",
+        "question": "What date are you available to start from the point of offer?"
+      }
+    }
+  ]
+}

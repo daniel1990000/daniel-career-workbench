@@ -1,0 +1,12 @@
+{
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T18:56:00Z",
+  "packetSHA256": "6f145aa2b74d1e29192bcbee2901c3c5009510ec480a8564a7452ae4ad491694",
+  "evidenceRef": "final-form-source.txt; final-form-controls.json; final-form-screen.png",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Independently checked the exact 31 selected items against the fresh final form source, controls and screenshot; selected answer files and question bindings; current Deloitte 135144 primary source; candidate profile/scoped facts; current-correction-decision.json; authenticated history; and exact-hash factual/substantive/visual receipt for the reviewed one-page resume. This is Senior Specialist, Market Model, req 135144. The existing 2025 application history is preserved; authenticated history showed this current requisition absent before the current draft. Resume-only upload is the sole actual selected attachment and matches the reviewed local PDF hash; no separate cover attachment control exists, and the reference cover was not selected. Contact/address corrections match saved facts. The form records the user-supported Outlier role with Present Employer No; the current DataAnnotation freelance role is accurately shown in the attached CV, so this structured row does not assert that Outlier is current. The work-description answer is the corrected evidence-checking summary and does not repeat unsupported rankings or numeric impact claims. KCL MSc and Greenwich BA details match actual degrees; unsupported full-day dates were cleared while the CV preserves supported month/year chronology. Salary 69000 in both requested fields equals the lower edge of the advertised 69000–114000 range. Referral N/A is consistent with the scoped no-referral answer. Eligibility is Yes for any employer in Canada; French bilingual is No. Deloitte prior-employment No is distinct from the preserved prior application. The user selected the survey opt-out; this is not treated as a demographic response. Demographic fields and broad international relocation are left blank. Accuracy statement Yes matches the document contents; no current SIN, DOB, financial detail or all-qualifications statement was added. No unsupported finance, forecasting/econometrics, advanced SQL/Python/R, client strategy tenure or modeling expertise is claimed. The current screenshot shows Apply visible but untouched. No application action was taken."
+}

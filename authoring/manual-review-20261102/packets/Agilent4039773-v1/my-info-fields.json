@@ -1,0 +1,242 @@
+[
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "languageSelectorButton",
+    "label": "",
+    "text": "English",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "settingsSelectorButton",
+    "label": "",
+    "text": "Settings",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "accountSettingsButton",
+    "label": "",
+    "text": "danielspurr60@gmail.com",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "",
+    "label": "",
+    "text": "Search for Jobs",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "",
+    "label": "",
+    "text": "Candidate Home",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "",
+    "label": "",
+    "text": "Job Alerts",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "hammyMenuIcon",
+    "label": "",
+    "text": "",
+    "aria": "main menu"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "",
+    "label": "",
+    "text": "Back to Job Posting",
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "source--source",
+    "label": "How Did You Hear About Us?*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "id": "zhg08",
+    "label": "Yes",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "id": "zhg09",
+    "label": "No",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "country--country",
+    "label": "Country / Territory*",
+    "text": "United States of America",
+    "aria": "Country / Territory United States of America Required"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "",
+    "label": "",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "name--legalName--firstName",
+    "label": "First Name*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "name--legalName--middleName",
+    "label": "Middle Name",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "name--legalName--lastName",
+    "label": "Last Name*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "id": "name--preferredCheck",
+    "label": "I have a preferred name",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "address--addressLine1",
+    "label": "Address Line 1",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "address--addressLine2",
+    "label": "Address Line 2",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "address--city",
+    "label": "City*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "address--countryRegion",
+    "label": "State*",
+    "text": "Select One",
+    "aria": "State Select One Required"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "",
+    "label": "",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "address--postalCode",
+    "label": "Postal Code",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "phoneNumber--phoneType",
+    "label": "Phone Device Type*",
+    "text": "Select One",
+    "aria": "Phone Device Type Select One Required"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "",
+    "label": "",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "phoneNumber--countryPhoneCode",
+    "label": "Country / Territory Phone Code*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "phoneNumber--phoneNumber",
+    "label": "Phone Number*",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "phoneNumber--extension",
+    "label": "Phone Extension",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "checkbox",
+    "id": "zhg07",
+    "label": "",
+    "text": null,
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "",
+    "label": "",
+    "text": "Save and Continue",
+    "aria": null
+  }
+]

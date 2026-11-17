@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-04T02:21:08.447142+00:00",
+  "uid": "SSJ-20261101-156-LightspeedStrategy",
+  "packetSHA256": "63f6ba73b98d72ec5a05cf8a3b2fa130041f495a1f0f08adb359bc67193e23e3",
+  "selectedItems": 14,
+  "rootImmediatePreflight": "passed",
+  "actualFormAllControlsFilesMatch": true,
+  "requiredInputValidities": [
+    {
+      "id": "_systemfield_name",
+      "valid": true
+    },
+    {
+      "id": "_systemfield_email",
+      "valid": true
+    },
+    {
+      "id": "_systemfield_resume",
+      "valid": true
+    },
+    {
+      "id": "82fa32e6-b6c9-4c6e-b0ef-81448c366c48",
+      "valid": true
+    },
+    {
+      "id": "f3d861bf-90c5-422f-a912-c9df42d5bc0c",
+      "valid": true
+    },
+    {
+      "id": "4988aafa-7113-4d62-be18-0ab23d78302f",
+      "valid": true
+    },
+    {
+      "id": "202f063e-00cb-4da6-a931-d154dd0c929f",
+      "valid": true
+    },
+    {
+      "id": "0f0c847a-f53c-4b01-94bc-f5f3e4a5e1d3",
+      "valid": true
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/SUITABILITY-FILTER-USER-AUTHORIZATION.json",
+  "confirmedBefore": 264,
+  "oneFinalSubmitIntent": true,
+  "securityGatesBypassed": false,
+  "normalActualControl": "Submit Application button"
+}

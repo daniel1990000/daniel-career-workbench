@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "pdf": "Daniel_Spurr_resume.pdf",
+  "sha256": "4b125ca8e5ec1d16bdcd27608890ecde3dbe47e3193784b423479a44097ed70c",
+  "pageCount": 1,
+  "expectedPageCount": 1,
+  "extractor": "pypdf",
+  "automatedChecks": "passed",
+  "failures": [],
+  "warnings": [],
+  "independentReview": "missing",
+  "deliveryReady": false,
+  "limits": [
+    "v15 template retained; no moderncv geometry or two-page default.",
+    "Whitespace fill thresholds are not acceptance rules.",
+    "Factual support, dates across documents and exact form answers require independent review.",
+    "The receipt validator checks binding and page coverage, not whether inspection occurred."
+  ]
+}

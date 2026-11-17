@@ -1,0 +1,28 @@
+{
+  "uid": "GW-20261101-76857",
+  "employer": "Ontario Land Trust Alliance Inc.",
+  "requisition": "76857",
+  "destination": "recruitment@olta.ca",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/email.txt",
+      "sha256": "13adbe7d4abb0fb3c4ea928d10532a3dbdb435ec48e0d9bc91e92588ee9ae0c9"
+    },
+    {
+      "kind": "combined-packet",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/Daniel_Spurr_application.pdf",
+      "sha256": "1003e164227988762837dd99ea13e6981468d6bc2a96bb7d47df33e1af1b8815",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/independent-review-combined-packet.json",
+      "resumePages": [
+        2
+      ],
+      "coverPages": [
+        1
+      ]
+    }
+  ]
+}

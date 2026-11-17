@@ -1,0 +1,430 @@
+[
+  {
+    "role": "StaticText",
+    "name": "Toronto, ON, Canada",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Associate Manager, Market Access & Pricing",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "link",
+    "name": "Privacy Notice, opens in new tab",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Associate Manager, Market Access & Pricing",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Preliminary questions",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Privacy Notice",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "button",
+    "name": "Cookie Settings",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Here you can find details of our ",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "link",
+    "name": "privacy notice",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": ".",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "You declare that you have read and understand the privacy notice of EVERSANA and agree to receive text/SMS messages for job applications and/or future career opportunities.",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "In addition",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Cookie Settings",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "privacy notice",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "checkbox",
+    "name": "You declare that you have read and agree to the job applications privacy notice of EVERSANA.",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "value": null,
+    "properties": [
+      {
+        "name": "checked",
+        "value": {
+          "type": "tristate",
+          "value": "false"
+        }
+      }
+    ]
+  },
+  {
+    "role": "textbox",
+    "name": "If you were referred by a current EVERSANA employee, please list their name. If you were not referred by a current EVERSANA employee, please enter N/A.",
+    "value": null,
+    "properties": [
+      {
+        "name": "required",
+        "value": {
+          "type": "boolean",
+          "value": true
+        }
+      }
+    ]
+  },
+  {
+    "role": "StaticText",
+    "name": "0",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "/",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "200",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "textbox",
+    "name": "Please provide your complete physical mailing address (no P.O. Box entries).",
+    "value": null,
+    "properties": [
+      {
+        "name": "required",
+        "value": {
+          "type": "boolean",
+          "value": true
+        }
+      }
+    ]
+  },
+  {
+    "role": "StaticText",
+    "name": "0",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "/",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "1440",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "button",
+    "name": "Back",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "button",
+    "name": "Submit",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Have you entered into an agreement with any former employer or other parties (such as a non-competition agreement) that might, in any way restrict your ability to work for our company?",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Are you legally eligible to work in Canada?",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Have you previously worked for EVERSANA, or any of its affiliates?",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Were you referred by a current EVERSANA employee?",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "If you were referred by a current EVERSANA employee, please list their name. If you were not referred by a current EVERSANA employee, please enter N/A.",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Please provide your complete physical mailing address (no P.O. Box entries).",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "You declare that you have read and agree to the job applications privacy notice of EVERSANA.",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Back",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Submit",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "What is your annual salary requirement? Please select the applicable values below (values shown are in Canadian dollars).",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Yes",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "No",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Yes",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "No",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Yes",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "No",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "Yes",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "StaticText",
+    "name": "No",
+    "value": null,
+    "properties": []
+  },
+  {
+    "role": "combobox",
+    "name": "Please confirm your highest level of education completed.",
+    "value": null,
+    "properties": [
+      {
+        "name": "required",
+        "value": {
+          "type": "boolean",
+          "value": true
+        }
+      }
+    ]
+  },
+  {
+    "role": "combobox",
+    "name": "What is your annual salary requirement? Please select the applicable values below (values shown are in Canadian dollars).",
+    "value": null,
+    "properties": [
+      {
+        "name": "required",
+        "value": {
+          "type": "boolean",
+          "value": true
+        }
+      }
+    ]
+  },
+  {
+    "role": "StaticText",
+    "name": "Please confirm your highest level of education completed.",
+    "value": null,
+    "properties": []
+  }
+]

@@ -1,0 +1,243 @@
+{
+  "uid": "GW-20261101-76865",
+  "employer": "Evergreen",
+  "requisition": "281",
+  "destination": "https://jobs.dayforcehcm.com/en-US/evergreen/CANDIDATEPORTAL/jobs/2019",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "5fc7db0301c138abb85076c6f271475ba4a94031e0c97b984210817843a0d001",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "6dca4aae354fc4a7d93e84b25e15ad35fd32778bb4f603996645d0718fd04ef5",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/email.txt",
+      "sha256": "46c74683be2f7f1c1aa41d0876c76af559c16ce945f208e694240f51ca42f12a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/confirmemail.txt",
+      "sha256": "46c74683be2f7f1c1aa41d0876c76af559c16ce945f208e694240f51ca42f12a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Confirm Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/first.txt",
+      "sha256": "7297db81c2f7916e25b9593f8c8785e1aa1487fa9f3961c50b7cc5f1a541bc82",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/last.txt",
+      "sha256": "0a1d62bf91af09441a49406727cc507785532c92206a1d088c27ead664bddf22",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/linkedin.txt",
+      "sha256": "31de077e00c19e00ff9c015b1b37b36197f22f5fe2f54b0a9bc76869ec797d89",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "LinkedIn Profile"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/phone.txt",
+      "sha256": "48867aebeb70f5cf6f265987a1f8f6d2795c6961419ffcfe651df9f47b77997f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Mobile Phone Number"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/contact.txt",
+      "sha256": "969ccbd3cf6300ecd5c880459d81ae9027df7517563184a1b8b15282db230621",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Preferred Contact Method"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/country.txt",
+      "sha256": "be55ef3f4c4e6c2d9c2afe2a33ac90ad0f50d4de7f9163999877e2a9ca5a54f8",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Country"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/province.txt",
+      "sha256": "eedbe6d96c36d76741be4fcacf11bc2a1a6239536c089d623ab1007494ba997b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "State/Province"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/address1.txt",
+      "sha256": "c145332aaf3f8d72588f4aceadeeca3fd88ba203f6522c62cca7d7a891faa2c7",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Address Line 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/address2.txt",
+      "sha256": "e2f79e5b60330bba4c289962231b6ba2957d0b14e7deb3110417003c79dea635",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Address Line 2"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/city.txt",
+      "sha256": "121730bd619d2df5d68a6e9fb85a0591b0db2c94e70d9ab2edce0246aa1d2624",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "City"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/county.txt",
+      "sha256": "121730bd619d2df5d68a6e9fb85a0591b0db2c94e70d9ab2edce0246aa1d2624",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "County"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/postcode.txt",
+      "sha256": "d174de11ec00ec3db50b4d3ac442932312a461676fef8614739f9450ce449932",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "Zip / Postal Code"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/source.txt",
+      "sha256": "f97e9da0e3b879f0a9df979ae260a5f7e1371edb127c1862d4f861981166cdc1",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-form-current.txt",
+        "sha256": "156104340ebb4a9f00431cf6795750fb21c36bf3bf6a56fead5f46de2a767c98",
+        "question": "How did you hear about this job?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/sourcedetails.txt",
+      "sha256": "5efd7f00ed3622274160e4e63a8ce42105cdc8659d5e58d34aabad9eab26cbbd",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/candidate-info-readback.txt",
+        "sha256": "e0b6d093397ea1ea7b8df44ae684b4b336ac81d680b70cba5ea39da29b167850",
+        "question": "Additional Details"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/demographic0.txt",
+      "sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-questionnaire-current.txt",
+        "sha256": "3d0f53f495f154675b37694fcf152bc9f6f186935088a7ebbe5ed1b40c4320d8",
+        "question": "Do you self-identify as a member of the 2SLGBTQ+ community?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/demographic1.txt",
+      "sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-questionnaire-current.txt",
+        "sha256": "3d0f53f495f154675b37694fcf152bc9f6f186935088a7ebbe5ed1b40c4320d8",
+        "question": "Do you consider yourself a person with a disability?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/demographic2.txt",
+      "sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-questionnaire-current.txt",
+        "sha256": "3d0f53f495f154675b37694fcf152bc9f6f186935088a7ebbe5ed1b40c4320d8",
+        "question": "Do you consider yourself to be a racialized (non-Caucasian) person?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/demographic3.txt",
+      "sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-questionnaire-current.txt",
+        "sha256": "3d0f53f495f154675b37694fcf152bc9f6f186935088a7ebbe5ed1b40c4320d8",
+        "question": "Do you consider yourself to be Indigenous/Aboriginal?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/demographic4.txt",
+      "sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/evergreen2019-questionnaire-current.txt",
+        "sha256": "3d0f53f495f154675b37694fcf152bc9f6f186935088a7ebbe5ed1b40c4320d8",
+        "question": "Do you self-identify as a woman?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/answers/acknowledgement.txt",
+      "sha256": "04f207a9a0f0b6b7b9aa034f5c79759b2db1d018af1280b60de4f7fb7512dd5c",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Evergreen2019-v1/final-form-readback.txt",
+        "sha256": "b677dbb3f74007766b27f16c02a3da54e56276f17195caf695893884ffff27f6",
+        "question": "I agree to the Candidate Acknowledgement"
+      }
+    }
+  ]
+}

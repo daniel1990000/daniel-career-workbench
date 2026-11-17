@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "9f632caaddbf8b631c9b9cbf15717b6582cee8dd7071489a2a02ca1615b171c4",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Reach3-5465086008-v1/final-form-readback.json",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Reviewed all 14 selected items against the actual final readback/current form, current Reach3 primary posting, current profile and cited evidence, and the exact-payload PDF review receipts. Final readback has Canada flag iti__ca/+1 selected; the React-controlled question inputs' raw value is empty but displayed selected value is Yes for both Canada work entitlement and Ontario residence, matching the current readback. Phone formats to (437) 432-1860 and is bound to the phone answer. The supplier answer is the complete actual 215-character text: it states no market-research supplier experience, describes paid AI review and two client website projects, and locates quantitative/qualitative research methods in the MSc. The Consumer Health/Pharma answer begins No and gives the supported academic climate-attitudes/interview and paid AI-review background. Salary 85000 is the role's exact advertised lower bound; immediate/no-notice answer matches the profile. Final current form shows the two selected PDF filenames, and native-upload-selected.json binds both local paths and hashes to the independently reviewed files; no employer-server hash is claimed. PDF factual/substantive/visual receipts cover all rendered pages. No application-submit action was taken."
+}

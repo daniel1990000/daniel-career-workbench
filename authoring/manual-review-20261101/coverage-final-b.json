@@ -1,0 +1,629 @@
+{
+  "checked_at_utc": "2026-11-01T18:50:37.306675+00:00",
+  "scope": "24 assigned IDs read-only. No sends/forms/securitychanges/historychanges. No LinkedInopened;previousdeniedpathsnotretried.",
+  "counts": {
+    "unverified": 6,
+    "access_blocked": 2,
+    "qualification_gap": 15,
+    "closed": 1
+  },
+  "ready_packets": 0,
+  "records": [
+    {
+      "id": "SSJ-20261101-132",
+      "source_observation": {
+        "id": "SSJ-20261101-132",
+        "employer": "IQVIA",
+        "role": "Consultant, Services de conseil et d’analyse / Consultant, Consulting &amp; Analytics Services",
+        "location": "Mississauga, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_a6f57aef648c8191928a14ff17732819"
+        ],
+        "uncertainty": [
+          "Be an early applicant"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "unverified",
+      "requisition": null,
+      "source_url": "https://jobs.iqvia.com/en/jobs/R1567043-0",
+      "pay": null,
+      "evidence_and_gaps": "Exact Consultant identity unresolved: search returned Senior Consultant R1567043 and already-known Associate R1542004; do not substitute either. Previous IQVIA403 respected, no direct retry. Qualifications/pay unknown.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-134",
+      "source_observation": {
+        "id": "SSJ-20261101-134",
+        "employer": "Intercept",
+        "role": "Senior Strategist",
+        "location": "Toronto, ON (Remote)",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_a6f57aef648c8191928a14ff17732819"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "access_blocked",
+      "requisition": "44",
+      "source_url": "https://intercept.bamboohr.com/careers/44",
+      "pay": null,
+      "evidence_and_gaps": "Exact Senior Strategist source identified. Normal page empty; public detail endpoint403. No retry. Full requirements and pay unverified, not excluded by title.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-135",
+      "source_observation": {
+        "id": "SSJ-20261101-135",
+        "employer": "Stifel Financial Corp.",
+        "role": "Analyst, Investment Banking - Diversified Industries",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_b17d20902be8819196ba5f30f7824a6d"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "access_blocked",
+      "requisition": "10009",
+      "source_url": "https://join.stifel.com/jobs/10009?lang=en-us",
+      "pay": null,
+      "evidence_and_gaps": "Employer link from BayStreetOracle exact role returned403; no retry. Secondary says CAD100000 base, undergraduate business with finance focus;1–2years relevant internships/work beneficial rather than mandatory. Strong financial analysis required, not established. Primary requirements not verified.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-138",
+      "source_observation": {
+        "id": "SSJ-20261101-138",
+        "employer": "BST Canada Ltd",
+        "role": "ACQUISITION ANALYST - REAL ESTATE",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_b17d20902be8819196ba5f30f7824a6d"
+        ],
+        "uncertainty": [
+          "Actively reviewing applicants; Easy Apply"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "unverified",
+      "requisition": null,
+      "source_url": "https://ca.expertini.com/job/acquisition-analyst-real-estate-toronto-bst-canada-ltd-4703-9190644/",
+      "pay": null,
+      "evidence_and_gaps": "Secondary only: investment analysis, financial modelling, due diligence. Exact official requisition/pay/mandatory years not found. Do not exclude solely from title. LinkedIn4476808026 discovered but not opened.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-139",
+      "source_observation": {
+        "id": "SSJ-20261101-139",
+        "employer": "Deloitte",
+        "role": "Spécialiste principale ou spécialiste principal, Modèle de marché",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_b17d20902be8819196ba5f30f7824a6d"
+        ],
+        "uncertainty": [
+          "Be an early applicant"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "135144",
+      "source_url": "https://careers.deloitte.ca/job/Spécialiste-principale-ou-spécialiste-principal,-Modèle-de-marché/135144-fr_CA/",
+      "pay": "CAD69000–114000",
+      "evidence_and_gaps": "Official requires5+years relevant experience, econometrics/predictive modelling, complex datasets and Python/R/SQL/PowerBI-type tools; unsupported. French/English requirement expressly Quebec only; do not reject Toronto for French title. Potential English variant112 retained separately.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-140",
+      "source_observation": {
+        "id": "SSJ-20261101-140",
+        "employer": "Affirm",
+        "role": "Senior Analyst",
+        "location": "Oshawa, ON (Remote)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_b17d20902be8819196ba5f30f7824a6d",
+          "libfile_cc9714f01b5c81918e0eed72bed800c8"
+        ],
+        "uncertainty": [
+          "Bottom clipped; repeated in 29360"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "JR104103;Greenhouse7804955003",
+      "source_url": "https://job-boards.greenhouse.io/affirm/jobs/7804955003",
+      "pay": "CAD112000–172000 base",
+      "evidence_and_gaps": "Official RemoteCanada Senior Analyst:2–5years consumer lending/credit/fintech analytical role; advancedSQL/Python/scripting and ML/statistical modelling. Unsupported. Candidate match to Oshawa screenshot plausible but screenshot has no req; retain140 and145 separately.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-143",
+      "source_observation": {
+        "id": "SSJ-20261101-143",
+        "employer": "Ontario Teachers' Pension Plan",
+        "role": "Investment Associate, Risk - Models (18-months contract)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_cc9714f01b5c81918e0eed72bed800c8"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "7213",
+      "source_url": "https://otppb.wd3.myworkdayjobs.com/en-US/OntarioTeachers_Careers/job/Investment-Associate--Risk---Models--18-months-contract-_7213",
+      "pay": "CAD105000–155000 base",
+      "evidence_and_gaps": "Official18monthFTToronto: quantitative-finance masters plus relatedundergrad and minimum2years quantitativefinance/risk required; unsupported. SQL/MATLAB/VBA are assets, not hard requirements.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-144",
+      "source_observation": {
+        "id": "SSJ-20261101-144",
+        "employer": "HOOPP (Healthcare of Ontario Pension Plan)",
+        "role": "Principal, Sustainable Investing",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 month ago"
+        ],
+        "sourceIDs": [
+          "libfile_cc9714f01b5c81918e0eed72bed800c8"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "JR102232",
+      "source_url": "https://hoopp.wd10.myworkdayjobs.com/en-US/HOOPP/job/Principal--Sustainable-Investing_JR102232",
+      "pay": null,
+      "evidence_and_gaps": "Official requires7–10years related role with direct multiasset climate-pathway analysis. Multivariable environmental/financial data modelling. ClimateMSc relevant but no required professional experience.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-145",
+      "source_observation": {
+        "id": "SSJ-20261101-145",
+        "employer": "Affirm",
+        "role": "Senior Analyst",
+        "location": "Toronto, ON (Remote)",
+        "pay": null,
+        "date": null,
+        "sourceIDs": [
+          "libfile_cc9714f01b5c81918e0eed72bed800c8"
+        ],
+        "uncertainty": [
+          "Bottom clipped; next screenshot continuation shows 1 week ago"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "JR104103;Greenhouse7804955003",
+      "source_url": "https://job-boards.greenhouse.io/affirm/jobs/7804955003",
+      "pay": "CAD112000–172000 base",
+      "evidence_and_gaps": "Official RemoteCanada Senior Analyst requires2–5years fintech/credit analytics, advancedSQL/Python and ML/statistical modelling. Unsupported. Toronto screenshot retained separately fromOshawa140, exact screenshot-to-req identity not proven.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-146",
+      "source_observation": {
+        "id": "SSJ-20261101-146",
+        "employer": "Toronto Pearson International Airport",
+        "role": "Senior Capacity Planning Analyst",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_c11986807f988191a5a2810cc870e1a4"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "unverified",
+      "requisition": null,
+      "source_url": "https://www.jobs.ca/greater-toronto-airports-authority/jobs/senior-capacity-planning-analyst-toronto-on-6e458debc4d3",
+      "pay": null,
+      "evidence_and_gaps": "Secondary identifies Toronto fulltime38hours,53.06/hour,5+years and statistical modelling/simulation. No exact official ID or complete primary requirements retrieved; not a verified exclusion. LinkedIn4471907925 not opened.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-147",
+      "source_observation": {
+        "id": "SSJ-20261101-147",
+        "employer": "BMO",
+        "role": "Investment Analyst, Fixed Income &amp; Credit Strategies, Burgundy Asset Management",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_c11986807f988191a5a2810cc870e1a4"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "R260028727",
+      "source_url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Investment-Analyst--Fixed-Income---Credit-Strategies--Burgundy-Asset-Management_R260028727-1",
+      "pay": "CAD65000–140000 salaried range",
+      "evidence_and_gaps": "Official4+years professionalinvestmentresearch; fixedincome/credit/valuation knowledge required. Unsupported. Torontoonsite,deadlineNov20. Requires250word investment-mistake answer explicitly withoutAI: must be user-authored if ever pursued.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-148",
+      "source_observation": {
+        "id": "SSJ-20261101-148",
+        "employer": "Scotiabank",
+        "role": "Manager, Portfolio Analytics &amp; Insights",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_c11986807f988191a5a2810cc870e1a4"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "274774",
+      "source_url": "https://jobs.scotiabank.com/job/Toronto-Manager%2C-Portfolio-Analytics-%26-Insights-ON-M5H1B6/606451017/",
+      "pay": null,
+      "evidence_and_gaps": "Official3–5years portfolio/credit/financialanalytics; SQL/SAS orPython REQUIRED andBIexperience. Unsupported. Businessdegreealigns; graduateassetdoesnotreplaceexperience.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-149",
+      "source_observation": {
+        "id": "SSJ-20261101-149",
+        "employer": "Norton Rose Fulbright",
+        "role": "Senior Client Insights Analyst",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_c11986807f988191a5a2810cc870e1a4"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "JR-327",
+      "source_url": "https://nrfcanada.wd10.myworkdayjobs.com/fr-CA/NRFC/job/Senior-Client-Insights-Analyst_JR-327",
+      "pay": "TorontoCAD81500–100700",
+      "evidence_and_gaps": "Official3–5yearssimilarrole;quantitativebachelor/diploma;visualizationTableauPowerBI knowledge. Unsupportedprofessionalexperience/tools; MScsubstitutionnotestablished. Frenchbilingualassetonly. MultiCanadianoffices hybrid. canApplytrue.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-150",
+      "source_observation": {
+        "id": "SSJ-20261101-150",
+        "employer": "Fitch Ratings",
+        "role": "Senior Credit Analyst - Funds &amp; Asset Management - Toronto",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "5 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_c11986807f988191a5a2810cc870e1a4"
+        ],
+        "uncertainty": [
+          "Date at bottom edge but readable"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "48205",
+      "source_url": "https://careers.fitch.group/job/Toronto-Senior-Credit-Analyst-Funds-%26-Asset-Management-Toronto-ON/1208835501/",
+      "pay": null,
+      "evidence_and_gaps": "Official3yearsfinanceexperience required,unsupported. Bachelorpreferredfinance/etc;Excelrequired;SQL/VBAassets. Portfolioanalysis,funddiligence,ratings,financialmodels. Differentfromalready-submittedFitchSustainabilityAnalyst.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-151",
+      "source_observation": {
+        "id": "SSJ-20261101-151",
+        "employer": "Takeda Canada Inc.",
+        "role": "Insights &amp; Analytics Manager",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_ab181d8879d08191b6b8f63f02a7b4bd",
+          "libfile_5934c3ee60048191aca04d23afc05582"
+        ],
+        "uncertainty": [
+          "Full-time; 83 people clicked apply; Promoted by hirer; Responses managed off LinkedIn; description loading/not visible"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "R0193219",
+      "source_url": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Insights---Analytics-Manager_R0193219",
+      "pay": "CAD115000–158400 base",
+      "evidence_and_gaps": "Official5–7+yearspharma/healthcarecommercialanalytics,CanadianIQVIAdata,patientforecasting,salesforceeffectiveness,advancedExcelPowerBI. Unsupported. SQL/Python/Rassets;Frenchasset. TorontoFT2daysminimumoffice,10%travel. canApplytrue.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-152",
+      "source_observation": {
+        "id": "SSJ-20261101-152",
+        "employer": "FSi (Fresh Squeezed Ideas)",
+        "role": "Commercial Intelligence Lead",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_5934c3ee60048191aca04d23afc05582"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": null,
+      "source_url": "https://freshsqueezedideas.com/careers/commercial-intelligence-lead",
+      "pay": "CAD250000–270000",
+      "evidence_and_gaps": "Official10–12+yearshealthcare/pharmaanalyticsplusclaims/Rxdataexperience. Unsupported. PermanentFTremotehybrid. Collegeuniversityasset;do notclaimdegreedisqualifier.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-153",
+      "source_observation": {
+        "id": "SSJ-20261101-153",
+        "employer": "Lakeridge Health",
+        "role": "260002833 - Decision Support Analyst",
+        "location": "Whitby, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_5934c3ee60048191aca04d23afc05582"
+        ],
+        "uncertainty": [],
+        "jobIDs": [
+          "260002833"
+        ]
+      },
+      "assessment": "unverified",
+      "requisition": "260002833 from screenshot",
+      "source_url": "https://www.eluta.ca/spl/decision-support-analyst-35d09f652dc78b4dfcb0a291a01dd26f",
+      "pay": null,
+      "evidence_and_gaps": "Secondarybody:42.64–58.05/hourWhitbyFT,PowerBI/SQL/IntelliHealth,provincialdatasets;3yearsorexperience+graduateeducation. Epiccertificationorabilitytoobtainrequired,existingEpicexperiencepreferred. Primaryexactreqanddeadlineunverified:snippetOct29versuscurrentbodyNov5. SQL/BIgapbutprimarynotconfirmed.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-154",
+      "source_observation": {
+        "id": "SSJ-20261101-154",
+        "employer": "Canadian Tire Corporation",
+        "role": "Senior Analyst, Market Intelligence",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_5934c3ee60048191aca04d23afc05582"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "JR161095",
+      "source_url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/Toronto-ON/Senior-Analyst--Market-Intelligence_JR161095",
+      "pay": "CAD64000–106000 broadband;typicalhiring64000–75000",
+      "evidence_and_gaps": "Official3+yearsanalytics/pricing/marketintelligence andBItoolsPowerBI/ThoughtSpot/SQL proficiency. Unsupportedexperience/tools;businessdegreefits. KNIMEassetonly. canApplytrue.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-155",
+      "source_observation": {
+        "id": "SSJ-20261101-155",
+        "employer": "Lyft",
+        "role": "Analytics Lead, Central Market Management",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_5934c3ee60048191aca04d23afc05582"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "Greenhouse8856440002",
+      "source_url": "https://job-boards.greenhouse.io/lyft/jobs/8856440002",
+      "pay": "CAD102000–127500 base",
+      "evidence_and_gaps": "OfficialToronto3dayhybrid,3–5+yearshighgrowthdata/financialanalyticsandSQLproficiency required. Unsupported. ExactAPIread;notdifferentNYrole.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-157",
+      "source_observation": {
+        "id": "SSJ-20261101-157",
+        "employer": "Reach3 Insights",
+        "role": "Senior Research Consultant",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "Greenhouse5465086008",
+      "source_url": "https://job-boards.greenhouse.io/reach3insights/jobs/5465086008",
+      "pay": "CAD85000–110000",
+      "evidence_and_gaps": "OfficialToronto5+yearshands-onresearch,seniorresearcherexperience,end-to-endprojectsandmentoring. Unsupportedprofessionalleveldespiteacademicmethodoverlap. Supplier-sidepreferred;currentformasksconsumerhealth/pharmaexperience. Old5251697008redirected;newcurrentIDretainedwithoutassuminghistoricalidentity.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-158",
+      "source_observation": {
+        "id": "SSJ-20261101-158",
+        "employer": "BMO",
+        "role": "Investment Banking Analyst, Merger and Acquisitions (M&amp;A)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "closed",
+      "requisition": "R260024682",
+      "source_url": "https://jobs.bmo.com/global/en/job/R260024682/Investment-Banking-Analyst-Merger-and-Acquisitions-M-A",
+      "pay": null,
+      "evidence_and_gaps": "Officialpagestatesnolongeravailable. Indexed100000basehistoricalnotcurrentoffer. Noapplication.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-159",
+      "source_observation": {
+        "id": "SSJ-20261101-159",
+        "employer": "DNV",
+        "role": "Senior Wind Energy Analyst",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "unverified",
+      "requisition": "7759",
+      "source_url": "https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7759",
+      "pay": null,
+      "evidence_and_gaps": "OfficialSeniorWindEnergyAnalystidentified,butpublicpageempty. NormalpublicJSONrequest400BadRequest;notsecuritydenial,retrynotattempted. FullrequirementsandTorontoCADpayunverified;secondary90–163knotadopted. No title-only rejection.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-160",
+      "source_observation": {
+        "id": "SSJ-20261101-160",
+        "employer": "Fitch Ratings",
+        "role": "US Corporates - Credit Analyst, Director - Legal - Leveraged Finance - Toronto",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "12 hours ago"
+        ],
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "assessment": "qualification_gap",
+      "requisition": "49817",
+      "source_url": "https://careers.fitch.group/job/Toronto-US-Corporates-Credit-Analyst%2C-Director-Legal-Leveraged-Finance-Toronto-ON/1392562333/",
+      "pay": "CAD170000–200000 base",
+      "evidence_and_gaps": "Officiallawfirmpracticeexperienceand5–10yearsrelatedrequired;unsupported. Legalcovenant/loan/bondresearch.MBA/CFA/CPAassetsnotrequirements. TorontoHybrid.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    },
+    {
+      "id": "SSJ-20261101-162",
+      "source_observation": {
+        "id": "SSJ-20261101-162",
+        "employer": "CIRO / OCRI",
+        "role": "Analyste de l’information",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": null,
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [
+          "Bottom of card clipped; posting age not legible"
+        ],
+        "jobIDs": null
+      },
+      "assessment": "unverified",
+      "requisition": null,
+      "source_url": "https://www.ciro.ca/about-ciro/careers",
+      "pay": null,
+      "evidence_and_gaps": "OfficialcareersindexreadbutexactFrenchTorontoIDnotresolved. SecondaryFrenchbodyrequires3–5yearsinvestmentindustrydata,OSINTskillsandBI/i2knowledge;unsupportedifconfirmed. Do notassumemandatoryFrenchfromtitle ormergeEnglish095withoutreqproof.",
+      "ready_for_packet": false,
+      "history": "No exact matching role found in current application-activity ledger. Fitch Sustainability Analyst is submitted but distinct. Gmail not searched; no complete historical-unsent claim."
+    }
+  ]
+}

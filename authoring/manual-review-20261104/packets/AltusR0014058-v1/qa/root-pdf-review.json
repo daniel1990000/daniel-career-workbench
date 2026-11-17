@@ -1,0 +1,38 @@
+{
+  "reviewer": "/root",
+  "reviewedAt": "2026-11-04T02:12:15.218429+00:00",
+  "uid": "SSJ-20261101-183-Altus-R0014058",
+  "actualPagesViewed": {
+    "resume": [
+      1
+    ],
+    "cover_letter": [
+      1
+    ]
+  },
+  "files": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "cd6588bc553d92be64c012885bcf499806006b618ac5e4adf6f1a95205bb54cf",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/qa/independent-review-resume.json",
+      "reviewedAt": "2026-11-04T02:08:00Z"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fcad77158313da060e4da9cc5c5711375a62c22c57b4d2c801757eb9a0df9727",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/qa/independent-review-cover_letter.json",
+      "reviewedAt": "2026-11-04T02:08:00Z"
+    }
+  ],
+  "factualFinding": "Actualfullprimary/readsource/profilechecked. MarketingBAandclimateMSc, paidAIreview, academicSPSS/NVivo, documentedExcel. No inventedARGUS/DCF/valuation/realestateexpertise. Noexcludedserviceemployment. Conciseletter/exactclosing.",
+  "visualFinding": "RootactuallyviewedbothactualPNGs. CompletebalancedlegibleonepageCV; onepageletterreadablenoclip/overlap.",
+  "status": "passed"
+}

@@ -1,0 +1,45 @@
+{
+  "uid": "SSJ-20261101-104-Deloitte134850",
+  "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_resume_and_cover_letter.pdf",
+  "sha256": "82060e812b4fb3d7b58eb3186c8f37f575d1ecf60b3a4bec90722cb81d522130",
+  "pageCount": 2,
+  "resumePages": [
+    1
+  ],
+  "coverPages": [
+    2
+  ],
+  "author": "/root",
+  "independentReview": "passed",
+  "sourceArtifacts": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "a8776b20ab9a5b599012f1e6fd7604740204b717188fa853f4d269885de7aa11",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "24d2e441a33bf1b157712f8240599deab29e87c71c6e5316207a6623a3af8aa6",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/qa/independent-review-cover_letter.json"
+    }
+  ],
+  "employerInstructions": "For all other roles, please upload your resume only; a cover letter is optional. Single provided Resume/Application control; optional cover is allowed. No transcript or unrelated material included.",
+  "scopeInterpretation": "Routine pursuit of permanent Toronto employee role within already-authorized184+55; source does not state hours. Applicant clearly requires full-time employee work in optionalcover. User latest apply-anyway preference for analogous five omitted-hours roles is recorded exactly, not mislabelled as specificDeloitteapproval. No hours or employment guarantee asserted.",
+  "source": "ops/continue-20261103/Deloitte134850-expanded-current-form.txt",
+  "historyReconciled": "ops/continue-20261103/Deloitte-expanded-applied-and-saved-history.txt",
+  "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/qa/independent-review-combined.json",
+  "reviewedAt": "2026-11-03T05:08:14Z",
+  "reviewedPages": [
+    1,
+    2
+  ],
+  "pageTextMatchedSourceArtifacts": true
+}

@@ -1,0 +1,29 @@
+{
+  "packetSHA256": "9bded90d190fb1e5fa4c032fa7e12e1a4efab237eb30925235eda26f5152163c",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T05:15:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/email.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/submission-envelope.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/selection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/resume.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/cover_letter.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/btc-official-ad-current.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/btc-goodwork-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/form-preferences-20261030.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "Envelope destination/subject/body/attachment names and hashes match the exact selection. The official Bruce Trail Conservancy posting confirms hr@brucetrail.org and directs attention to Jackie Randle; the full GoodWork ad additionally requests mention of GoodWork.ca. The email addresses Jackie and mentions GoodWork.ca. The exact salary answer is required by the saved posting and matches the candidate’s confirmed lowest-advertised-range rule at the $65,000 range minimum. Selection exception is source-bound and exact to the line breaks in the extracted cover PDF.",
+    "The one-page resume is complete, balanced and readable. Academic GIS, conservation-governance research, Outlier and DataAnnotation duties remain clearly labelled. No land transaction, legal-process or municipal approval experience is claimed. The letter explicitly says that transaction and municipal approval experience would need development. The three-to-five-year requirement remains unestablished; this is a deliberate truthful experience stretch, not an eligibility certification.",
+    "All rendered pages inspected. Resume and cover letter each contain one page; no clipping, overlap or readability issue. Exact selected files match the hash-bound independent receipts. The email body matches the envelope exactly and passes preflight’s writing checks, including the employer-required salary exception. No message was sent."
+  ]
+}

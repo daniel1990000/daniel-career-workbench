@@ -1,0 +1,86 @@
+[
+  {
+    "id": "i5wo3",
+    "type": "radio",
+    "label": "Yes",
+    "value": false
+  },
+  {
+    "id": "i5wo4",
+    "type": "radio",
+    "label": "No",
+    "value": true
+  },
+  {
+    "id": "country--country",
+    "type": "button",
+    "label": "Country*",
+    "value": "Canada"
+  },
+  {
+    "id": "name--legalName--firstName",
+    "type": "text",
+    "label": "First Name*",
+    "value": "Daniel"
+  },
+  {
+    "id": "name--legalName--lastName",
+    "type": "text",
+    "label": "Last Name*",
+    "value": "Spurr"
+  },
+  {
+    "id": "address--addressLine1",
+    "type": "text",
+    "label": "Address Line 1*",
+    "value": "35 Little Avenue"
+  },
+  {
+    "id": "address--city",
+    "type": "text",
+    "label": "City*",
+    "value": "Toronto"
+  },
+  {
+    "id": "address--countryRegion",
+    "type": "button",
+    "label": "Province or Territory*",
+    "value": "Ontario"
+  },
+  {
+    "id": "address--postalCode",
+    "type": "text",
+    "label": "Postal Code*",
+    "value": "M9N 1K3"
+  },
+  {
+    "id": "emailAddress--emailAddress",
+    "type": "text",
+    "label": "Email*",
+    "value": "danielspurr60@gmail.com"
+  },
+  {
+    "id": "phoneNumber--phoneType",
+    "type": "button",
+    "label": "Phone Device Type*",
+    "value": "Mobile"
+  },
+  {
+    "id": "phoneNumber--countryPhoneCode",
+    "type": "text",
+    "label": "Country Phone Code*",
+    "value": ""
+  },
+  {
+    "id": "phoneNumber--phoneNumber",
+    "type": "text",
+    "label": "Phone Number*",
+    "value": "4374321860"
+  },
+  {
+    "id": "phoneNumber--extension",
+    "type": "text",
+    "label": "Phone Extension",
+    "value": ""
+  }
+]

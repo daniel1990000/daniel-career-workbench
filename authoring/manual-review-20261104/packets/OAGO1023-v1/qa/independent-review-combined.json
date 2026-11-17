@@ -1,0 +1,27 @@
+{
+  "receiptId": "OAGO1023-v1-combined-independent-20261104",
+  "uid": "GW-20261101-76890",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-04T04:16:56Z",
+  "sha256": "b4d3ae7182e4ca93f72a9131387cf51f6a926decc728d8c3c4c0fe7d55a4d9e9",
+  "pageCount": 2,
+  "pdfPagesInspected": [
+    1,
+    2
+  ],
+  "resumePages": [
+    2
+  ],
+  "coverPages": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.1.json SHA-256 0cfef286b6d7f73593466ee1b901158aa6e26ef6954448f48a4ec5d107e9e824; PROJECT_INSTRUCTIONS_V15.md SHA-256 8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/OAGO1023-current-native-primary.txt SHA-256 edd5048bc49c6b5c9f6e666b4f4cc7aad2bb1dbed560f0aa706c8de8ea59047e",
+  "textComparison": "Normalized extracted page 1 and page 2 each match the separately reviewed standalone cover and resume PDF text, respectively.",
+  "notes": "The requested single-document arrangement is satisfied: cover letter is page 1 and the complete one-page resume is page 2. All four final actual page renderings were reviewed; page 1 matches the standalone letter and page 2 matches the standalone resume. The resume section-label collision was corrected from SELECTED RESEARCH to RESEARCH before this review; the final combined pages are legible with no overlap or clipping. This combined artifact contains no unsupported professional audit, Ontario EBR, environmental-bachelor, CPA/CFE or government-process claim.",
+  "substantiveResumeStatus": "passed"
+}

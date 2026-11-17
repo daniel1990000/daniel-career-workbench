@@ -1,0 +1,299 @@
+[
+  {
+    "role": "textbox",
+    "name": "If yes, what is your VISA status?",
+    "tag": "INPUT",
+    "id": "tor__fvisa",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred First Name",
+    "tag": "INPUT",
+    "id": "tor__ffirstName",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Middle Name",
+    "tag": "INPUT",
+    "id": "tor__fmiddleName",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred Last Name",
+    "tag": "INPUT",
+    "id": "tor__flastName",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Email Address",
+    "tag": "INPUT",
+    "id": "tor__fcontactEmail",
+    "type": "text",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Personal Cell Number",
+    "tag": "INPUT",
+    "id": "tor__fcellPhone",
+    "type": "text",
+    "value": "4374321860",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Home Phone Number",
+    "tag": "INPUT",
+    "id": "tor__fhomePhone",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address line 1",
+    "tag": "INPUT",
+    "id": "tor__faddress",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 2",
+    "tag": "INPUT",
+    "id": "tor__faddress2",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "tor__fcity",
+    "type": "text",
+    "value": "Toronto",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "State",
+    "tag": "INPUT",
+    "id": "tor__fstate",
+    "type": "text",
+    "value": "ON",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Zip",
+    "tag": "INPUT",
+    "id": "tor__fzip",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "If Other, please provide details",
+    "tag": "INPUT",
+    "id": "tor__freferralSourceOther",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "If Employee Referral, Provide Name",
+    "tag": "INPUT",
+    "id": "tor__freferralName",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "If yes, please specify:",
+    "tag": "TEXTAREA",
+    "id": "tor__fcust_adjustYes",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "checkbox",
+    "name": "It is voluntary to disclose your demographical information, which will be treated in confidence, securely stored in our HR system and only accessible to authorized employees. This data will only be reported anonymized in aggregate and can be removed at any time upon request. Disclosing your demographical information helps us better understand the demographical make up of our applicant pool and monitor progress against our Diversity objectives. By ticking this box, you confirm you understand the purpose of providing this data, and consent to its processing.",
+    "tag": "INPUT",
+    "id": "tor__fcust_EthnicityAcc",
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "textbox",
+    "name": "Current Employer",
+    "tag": "INPUT",
+    "id": "tor__fcurrentCompany",
+    "type": "text",
+    "value": "DataAnnotation",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Current Title",
+    "tag": "INPUT",
+    "id": "tor__fcurrentTitle",
+    "type": "text",
+    "value": "AI Response Evaluator (Freelance)",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Current Salary",
+    "tag": "INPUT",
+    "id": "tor__fcurrentSalary",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Desired Salary Required",
+    "tag": "INPUT",
+    "id": "tor__fdesireSalary",
+    "type": "text",
+    "value": "55,000.00",
+    "required": true
+  },
+  {
+    "role": "checkbox",
+    "name": "I declare that, to the best of my knowledge, the information provided in this application is correct. I understand that if any false information is given, or any material fact suppressed, I will not be employed, or, if I am already employed when the information becomes known, my employment may be terminated.",
+    "tag": "INPUT",
+    "id": "tor__finstrDisclaimer",
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "combobox",
+    "name": "English US \u200e(English US)\u200e",
+    "tag": "A",
+    "id": "80:",
+    "type": null,
+    "value": "English US \u200e(English US)\u200e \ue1ef",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Do you currently or will you in the future require sponsorship for the country to which you are applying?",
+    "tag": "INPUT",
+    "id": "9:_input",
+    "type": "text",
+    "value": "No",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Country Code",
+    "tag": "INPUT",
+    "id": "13:_input",
+    "type": "text",
+    "value": "1",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Country",
+    "tag": "INPUT",
+    "id": "17:_input",
+    "type": "text",
+    "value": "Canada",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "How did you hear about this position?",
+    "tag": "INPUT",
+    "id": "32:_input",
+    "type": "text",
+    "value": "LinkedIn",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Do you require any reasonable adjustments to the recruitment process?",
+    "tag": "INPUT",
+    "id": "36:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "What is your self identified gender?",
+    "tag": "INPUT",
+    "id": "40:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "What is your ethnic origin?",
+    "tag": "INPUT",
+    "id": "44:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Do you consider yourself to have a disability, impairment, learning difference or long-term condition?",
+    "tag": "INPUT",
+    "id": "48:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Have you ever previously been employed by a company within The Fitch Group?",
+    "tag": "INPUT",
+    "id": "52:_input",
+    "type": "text",
+    "value": "No",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Currency",
+    "tag": "INPUT",
+    "id": "56:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Currency",
+    "tag": "INPUT",
+    "id": "60:_input",
+    "type": "text",
+    "value": "CAD",
+    "required": true
+  }
+]

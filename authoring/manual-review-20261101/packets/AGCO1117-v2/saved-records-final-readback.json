@@ -1,0 +1,233 @@
+{
+  "checkedAt": "2026-11-01T23:05:58.268058+00:00",
+  "records": [
+    {
+      "record": "Greenwich",
+      "fields": [
+        {
+          "id": "jobPostingApplication_educationHistory_1_degreeName",
+          "type": "text",
+          "value": "BA (Hons) Marketing Management",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_notCompleted",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_majorName",
+          "type": "text",
+          "value": "Marketing Management",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_minorName",
+          "type": "text",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_effectiveStart",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_effectiveEnd",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_1_schoolName",
+          "type": "text",
+          "value": "University of Greenwich",
+          "checked": null
+        }
+      ]
+    },
+    {
+      "record": "KCL",
+      "fields": [
+        {
+          "id": "jobPostingApplication_educationHistory_0_degreeName",
+          "type": "text",
+          "value": "Master of Science (MSc)",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_notCompleted",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_majorName",
+          "type": "text",
+          "value": "Climate Change: Environment, Science & Policy",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_minorName",
+          "type": "text",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_effectiveStart",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_effectiveEnd",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_educationHistory_0_schoolName",
+          "type": "text",
+          "value": "King's College London",
+          "checked": null
+        }
+      ]
+    },
+    {
+      "record": "Outlier",
+      "fields": [
+        {
+          "id": "jobPostingApplication_workHistory_1_title",
+          "type": "text",
+          "value": "Tier 3 Earth Science Specialist / Senior Reviewer (Freelance)",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_isCurrent",
+          "type": "checkbox",
+          "value": "on",
+          "checked": false
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_companyName",
+          "type": "text",
+          "value": "Outlier.AI",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_effectiveStart",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_effectiveEnd",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_department",
+          "type": "text",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_reasonForLeaving",
+          "type": "textarea",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_1_description",
+          "type": "textarea",
+          "value": "Reviewed scientific and policy AI outputs against sources and project criteria; checked citations and numerical consistency, explained corrections and handled concurrent assignments with different specifications and deadlines.",
+          "checked": null
+        }
+      ]
+    },
+    {
+      "record": "DataAnnotation",
+      "fields": [
+        {
+          "id": "jobPostingApplication_workHistory_0_title",
+          "type": "text",
+          "value": "Freelance AI Response Evaluation and Text Revision",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_isCurrent",
+          "type": "checkbox",
+          "value": "on",
+          "checked": true
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_companyName",
+          "type": "text",
+          "value": "DataAnnotation",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_effectiveStart",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_effectiveEnd",
+          "type": "date",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_department",
+          "type": "text",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_reasonForLeaving",
+          "type": "textarea",
+          "value": "",
+          "checked": null
+        },
+        {
+          "id": "jobPostingApplication_workHistory_0_description",
+          "type": "textarea",
+          "value": "Evaluate AI responses and revise text.",
+          "checked": null
+        }
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "name": "Daniel_Spurr_resume.pdf",
+      "status": "ant-upload-list-item ant-upload-list-item-done"
+    },
+    {
+      "name": "Daniel_Spurr_resume.pdf",
+      "status": "ant-upload-list-item ant-upload-list-item-done"
+    },
+    {
+      "name": "Daniel_Spurr_cover_letter.pdf",
+      "status": "ant-upload-list-item ant-upload-list-item-done"
+    }
+  ],
+  "sourceFileSelections": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261101/packets/AGCO1117-v2/Daniel_Spurr_resume.pdf",
+      "sha256": "4b125ca8e5ec1d16bdcd27608890ecde3dbe47e3193784b423479a44097ed70c",
+      "method": "one native file chooser set_files call; displayed upload success; file input cleared after import"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261101/packets/AGCO1117-v2/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "e2e96bd8a595fd3c7991588af175387eba2cb970fc3e8d3e2f76c3a9691607f1",
+      "method": "one native file chooser set_files call; displayed upload success; file input cleared after import"
+    }
+  ],
+  "serverAttachmentBytesDownloaded": false,
+  "educationCompletionCorrected": true
+}

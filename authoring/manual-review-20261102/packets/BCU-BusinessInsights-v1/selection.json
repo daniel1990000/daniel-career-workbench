@@ -1,0 +1,28 @@
+{
+  "uid": "SSJ-20261101-050-BCU-BusinessInsights",
+  "employer": "BCU Financial",
+  "requisition": "business-insights-analyst-sept2026",
+  "destination": "hr@bcufinancial.com",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/email.txt",
+      "sha256": "262bb2c702a00a34c855c2ca1a0cf6e3c8b417b2c00a4ddf06a85b50a714ddc2"
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "a0eec9af96b7fe5c10aad6a6dbd9d804bf0b3e0b0e7be43b0882a116ac8a58b4",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a8c8d186adf532ad81e5da5b81d871b2f11fbb26b241bd868a4f7a587c3b7ef1",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/qa/independent-review-cover_letter.json"
+    }
+  ]
+}

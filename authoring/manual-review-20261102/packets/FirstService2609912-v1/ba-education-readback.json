@@ -1,0 +1,68 @@
+[
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "2019",
+    "selected": "2019"
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "9",
+    "selected": "September"
+  },
+  {
+    "type": "checkbox",
+    "label": "Current",
+    "value": false,
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "2023",
+    "selected": "2023"
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "5",
+    "selected": "May"
+  },
+  {
+    "type": "text",
+    "label": "Degree\u2009*",
+    "value": "BA (Hons)",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "Major",
+    "value": "Marketing Management",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "School\u2009*",
+    "value": "University of Greenwich",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "City",
+    "value": "",
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Country\u2009*",
+    "value": "GB",
+    "selected": "United Kingdom"
+  },
+  {
+    "type": "select-one",
+    "label": "County",
+    "value": "",
+    "selected": ""
+  }
+]

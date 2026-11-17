@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",
-    "next": "16.4.3",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.49.0",
@@ -22,7 +22,7 @@
     "@vitejs/plugin-rsc": "0.5.35",
     "braces": "file:vendor/braces",
     "drizzle-kit": "0.31.11",
-    "react-server-dom-webpack": "19.2.8",
+    "react-server-dom-webpack": "19.2.9",
     "typescript": "5.9.3",
     "vinext": "1.0.1",
     "vite": "8.3.5",

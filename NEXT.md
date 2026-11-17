@@ -1,3 +1,19 @@
+Latest restart refresh — 17 November 2026
+
+Read authoring/search_november16/summary.json, integration.json, preservation.json
+and independent-review.json before historical checkpoints. 34 new candidates,
+35 prepared roles including one possible-duplicate reference,69 reviewed PDFs.
+The100-new-strong-fit target remains unmet by66; do not count discovery leads or
+prior applications as new fits. Three environmental roles lead the restart page.
+443 canonical historical records,517 archived PDFs and41 profile versions were
+recovered from the verified5November private archive and remain unchanged.
+Four amendments record JuniperSquare/CDW rejections,Maple rolefilled and Daniel's
+completed Kensington video interview with significant lag; outcome still pending.
+Current profile2026-11-05.1: inclusiveCAD50000minimum,permitexpiry23February2029.
+No new application,employer contact,current browser write or schedule/audience
+change. Existing OAGO/Albourne/ISS/ACP/VGW and uncertain-attempt holds persist.
+Publication status belongs to the exact release/deployment receipts.
+
 Latest work-answer instruction — 4 November2026: Daniel explicitly says Yes for Canadian work eligibility, including the discussed VGW ongoing-eligibility question, and No to employer sponsorship now or in the future. Use private profile2026-11-04.2 and its verbatim work-eligibility-standing-confirmation-20261104 source. Do not infer No from permit expiry, reinstate the resolved ongoing-answer hold, or ask again for equivalent wording. The open permit still expires23February2029 and has no printed work restrictions. This is not a citizenship, PR, indefinite-permit or foreign-country authorization claim.
 
 New application selections must use criticalFactsRequired=true, criticalAnswerChecks, independent criticalAnswersReviewed and preflight-selected.py --require-critical-answers. Read authoring/SELECTED-PAYLOAD-PREFLIGHT.md; preserve historical sent manifests and use their legacy read-only checks without retroactive certification. This local gate is not an ATS/backend interlock.

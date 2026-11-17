@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pdf": "Daniel_Spurr_cover_letter.pdf",
+  "sha256": "54dc650c374275074cf1061bc95c8d50ce19571a18f020d59fca18b3240cfb6c",
+  "pageCount": 1,
+  "expectedPageCount": 1,
+  "extractor": "pypdf",
+  "automatedChecks": "passed",
+  "failures": [],
+  "warnings": [],
+  "independentReview": {
+    "status": "passed",
+    "sha256": "54dc650c374275074cf1061bc95c8d50ce19571a18f020d59fca18b3240cfb6c",
+    "pageCount": 1,
+    "receiptId": "UHN55234-v2-cover-20261101-uhn-final-review",
+    "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+  },
+  "deliveryReady": true,
+  "limits": [
+    "v15 template retained; no moderncv geometry or two-page default.",
+    "Whitespace fill thresholds are not acceptance rules.",
+    "Factual support, dates across documents and exact form answers require independent review.",
+    "The receipt validator checks binding and page coverage, not whether inspection occurred."
+  ]
+}

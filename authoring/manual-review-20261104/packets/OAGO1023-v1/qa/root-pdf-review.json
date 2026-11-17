@@ -1,0 +1,62 @@
+{
+  "reviewer": "/root",
+  "reviewedAt": "2026-11-04T04:22:31.550413+00:00",
+  "uid": "GW-20261101-76890",
+  "actualPagesViewed": {
+    "resume": [
+      1
+    ],
+    "cover_letter": [
+      1
+    ],
+    "combined": [
+      1,
+      2
+    ]
+  },
+  "findings": "Root viewed actual generated standalone and combined pages after the Research label correction. Paid AI review, academic interviews/NVivo/SPSS and formal MSc/BA remain accurate and separately labelled. One-page CV is readable and balanced; concise cover mentions GoodWork and exact closing. No overlap after the label fix.",
+  "combinedComparison": "Both combined pages have the same extracted text and rendered pixels as the respective standalone pages; independent actual-page review also retained.",
+  "files": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "2f5831285769890e9b1567898e607df28818ce336e54e5ec60bcefb594f75415",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/qa/independent-review-resume.json",
+      "reviewedAt": "2026-11-04T04:16:56Z"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "c69dbe832b4061eb8aa6b772a29bc7aacb28744b0fb733233fc74f53ea2b1973",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/qa/independent-review-cover_letter.json",
+      "reviewedAt": "2026-11-04T04:16:56Z"
+    }
+  ],
+  "combined": {
+    "uid": "GW-20261101-76890",
+    "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_OAGO_1023_application.pdf",
+    "sha256": "b4d3ae7182e4ca93f72a9131387cf51f6a926decc728d8c3c4c0fe7d55a4d9e9",
+    "pageCount": 2,
+    "coverPages": [
+      1
+    ],
+    "resumePages": [
+      2
+    ],
+    "independentReview": "passed",
+    "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/qa/independent-review-combined.json",
+    "reviewedAt": "2026-11-04T04:16:56Z",
+    "reviewedPages": [
+      1,
+      2
+    ],
+    "pageTextMatchedSourceArtifacts": true
+  },
+  "status": "passed"
+}

@@ -1,0 +1,18 @@
+{
+  "receiptId": "DurhamEPESI-v1-cover-independent-20261103",
+  "uid": "SSJ-20261101-085-DurhamEPESI",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-03T18:33:43Z",
+  "sha256": "0ce8680df861186994357f0b919d58a9fdd2e6644573e73444890cdad1588548",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261103/DurhamEPESI-Oshawa-current-native.txt; actual apply-panel requirements: /workspace/career-recovery-20261101/career-review/ops/continue-20261103/DurhamEPESI-apply-entry.txt",
+  "notes": "Concise, role-specific cover letter connects the actual data-quality/reporting duties to supported academic survey analysis and paid source checking. It does not imply clinical, health-database, advanced BI, or similar professional experience. Claims of SPSS, SQL/Power BI use, Excel PivotTables/VLOOKUP, and stakeholder interviews are consistent with the candidate evidence. It retains the required November 1 closing from PROJECT_INSTRUCTIONS_V15.md, which explicitly overrides generic advice against stock enthusiasm or adverbs. The one-page render is clean and legible with no clipping or overlap; the writing-pattern check passed. The application panel separately asks vaccination, VSS, and community-service questions, which remain personal-answer dependencies and are not presumed by these documents."
+}

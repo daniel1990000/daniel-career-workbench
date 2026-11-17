@@ -1,0 +1,89 @@
+{
+  "instruction_version": "Root v15, updated 1 November 2026",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "roles": [
+    {
+      "id": "FirstService2609912-v1",
+      "employer": "FirstService Residential",
+      "title": "Sustainability Specialist",
+      "requisition": "2609912",
+      "url": "https://careers.fsresidential.com/jobs/18427390-sustainability-specialist",
+      "subtitle": "Environmental Research & Data Review",
+      "summary": "Climate-policy MSc graduate with paid scientific AI review and academic survey and geospatial analysis. Checks sources, citations and numerical consistency, documents corrections and handles concurrent assignments. Uses Excel PivotTables and VLOOKUP and has experience with SQL and Power BI.",
+      "projects": [
+        {
+          "org": "Environmental geospatial analysis",
+          "role": "MSc coursework | Academic projects",
+          "date": "2024",
+          "bullets": [
+            "Compared October 2021 and October 2022 Sentinel-2 imagery in Google Earth Engine using NDVI and NBR; prepared QGIS maps of vegetation change in Halytsyniv Forest.",
+            "Combined weighted criteria into a suitability surface in an academic QGIS multicriteria analysis of Virunga."
+          ]
+        },
+        {
+          "org": "Public perceptions survey analysis",
+          "role": "MSc coursework | Academic research",
+          "date": "2024",
+          "bullets": [
+            "Analysed climate-attitudes survey data in IBM SPSS using cross-tabulations and Pearson Chi-Square tests; reviewed survey design and response exclusions."
+          ]
+        }
+      ],
+      "skills": [
+        [
+          "Analysis tools",
+          "SQL and Power BI experience; Excel PivotTables and VLOOKUP; IBM SPSS; NVivo; QGIS and Google Earth Engine academic projects; PowerPoint."
+        ]
+      ],
+      "decision": "Selective stretch",
+      "projects_label": "Projects",
+      "author": "/root",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency.",
+            "Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit",
+          "date": "Awarded January 2025"
+        },
+        {
+          "org": "University of Greenwich",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "date": "2023"
+        }
+      ],
+      "section_order": [
+        "experience",
+        "projects",
+        "education",
+        "skills"
+      ],
+      "uid": "SSJ-20261101-021-FirstService2609912"
+    }
+  ]
+}

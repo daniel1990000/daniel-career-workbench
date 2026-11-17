@@ -1,0 +1,57 @@
+{
+  "uid": "SSJ-20261101-020-PTAG7200",
+  "employer": "PTAG",
+  "requisition": "7200",
+  "destination": "https://www.ptaginc.com/wp-content/plugins/bullhorn-oscp/#/jobs/7200",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "5470cfa70088e3985d7cdbf3bbd9efc3b7d4ad7ab801651a443e15a22bfaa5c6",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/answers/firstName.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/final-modal-source.txt",
+        "sha256": "d3af0ef904724ab8e635970e215b06e52cc6bc20e35d8647f9446b7cc1e5ea93",
+        "question": "FIRST NAME"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/answers/lastName.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/final-modal-source.txt",
+        "sha256": "d3af0ef904724ab8e635970e215b06e52cc6bc20e35d8647f9446b7cc1e5ea93",
+        "question": "LAST NAME"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/final-modal-source.txt",
+        "sha256": "d3af0ef904724ab8e635970e215b06e52cc6bc20e35d8647f9446b7cc1e5ea93",
+        "question": "EMAIL"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/answers/phone.txt",
+      "sha256": "02c86f3b404bb8710e91e929c322854ed2ac77e0be22cf48c4f7f7ef801f185c",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/final-modal-source.txt",
+        "sha256": "d3af0ef904724ab8e635970e215b06e52cc6bc20e35d8647f9446b7cc1e5ea93",
+        "question": "MOBILE PHONE"
+      }
+    }
+  ]
+}

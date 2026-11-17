@@ -1,0 +1,37 @@
+{
+  "reportedBy": "/root/packet_qa",
+  "reportedAt": "2026-11-04T04:15:22.686405+00:00",
+  "finding": "Long SELECTED RESEARCH label overlaps first project title in standalone CV and combined page2. No review receipts passed/written for affected files.",
+  "priorPDFManifest": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "f0b5f2bb0bfdcdbff84f17de6ade77f7da810001ea1636daab13eb808c68606f",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "pending"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "c69dbe832b4061eb8aa6b772a29bc7aacb28744b0fb733233fc74f53ea2b1973",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "pending"
+    }
+  ],
+  "priorCombined": {
+    "uid": "GW-20261101-76890",
+    "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/OAGO1023-v1/Daniel_Spurr_OAGO_1023_application.pdf",
+    "sha256": "aad6c1d10a53bb3a7c05fe9f29171c14c1f7e21fb48f2c37075591018eb2c406",
+    "pageCount": 2,
+    "coverPages": [
+      1
+    ],
+    "resumePages": [
+      2
+    ],
+    "independentReview": "pending"
+  },
+  "fix": "Shorten section label to Research; retain template/font sizes and substantive content."
+}

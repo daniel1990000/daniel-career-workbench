@@ -1,0 +1,74 @@
+[
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "2024",
+    "selected": "2024"
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "11",
+    "selected": "November"
+  },
+  {
+    "type": "checkbox",
+    "label": "Current",
+    "value": false,
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "2026",
+    "selected": "2026"
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "9",
+    "selected": "September"
+  },
+  {
+    "type": "text",
+    "label": "Company Name\u2009*",
+    "value": "Outlier.AI",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "Job Title\u2009*",
+    "value": "Tier 3 Earth Science Specialist / Senior Reviewer",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "City",
+    "value": "",
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Country\u2009*",
+    "value": "CA",
+    "selected": "Canada"
+  },
+  {
+    "type": "select-one",
+    "label": "Province\u2009*",
+    "value": "ON",
+    "selected": "Ontario"
+  },
+  {
+    "type": "textarea",
+    "label": "Description",
+    "value": "Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency. Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines. Freelance remote work. The location fields refer to the end of the assignment, after my move to Toronto in February 2026.",
+    "selected": null
+  },
+  {
+    "type": "textarea",
+    "label": "",
+    "value": "x",
+    "selected": null
+  }
+]

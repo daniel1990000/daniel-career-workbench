@@ -1,0 +1,98 @@
+[
+  {
+    "record": "Greenwich",
+    "completed": true,
+    "visibleFields": [
+      {
+        "id": "jobPostingApplication_educationHistory_1_degreeName",
+        "type": "text",
+        "value": "BA (Hons) Marketing Management",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_notCompleted",
+        "type": "checkbox",
+        "value": "on",
+        "checked": false
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_majorName",
+        "type": "text",
+        "value": "Marketing Management",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_minorName",
+        "type": "text",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_effectiveStart",
+        "type": "date",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_effectiveEnd",
+        "type": "date",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_1_schoolName",
+        "type": "text",
+        "value": "University of Greenwich",
+        "checked": null
+      }
+    ]
+  },
+  {
+    "record": "KCL",
+    "completed": true,
+    "visibleFields": [
+      {
+        "id": "jobPostingApplication_educationHistory_0_degreeName",
+        "type": "text",
+        "value": "Master of Science (MSc)",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_notCompleted",
+        "type": "checkbox",
+        "value": "on",
+        "checked": false
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_majorName",
+        "type": "text",
+        "value": "Climate Change: Environment, Science & Policy",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_minorName",
+        "type": "text",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_effectiveStart",
+        "type": "date",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_effectiveEnd",
+        "type": "date",
+        "value": "",
+        "checked": null
+      },
+      {
+        "id": "jobPostingApplication_educationHistory_0_schoolName",
+        "type": "text",
+        "value": "King's College London",
+        "checked": null
+      }
+    ]
+  }
+]

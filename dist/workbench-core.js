@@ -43,7 +43,7 @@
       if(job.access_blocked||audit.state==='unverified')issues.push('Vacancy availability is unresolved.');
       if(age===null||age<0||age>freshDays)issues.push(checked?'Recheck the employer posting; last saved check '+checked+'.':'Record a dated employer-posting check.');
       if(job.duplicate_records?.length)issues.push('Check the linked duplicate records and any earlier submission.');
-      if(!job.packet||!job.resume_path||!job.letter_path)issues.push('Read the full advert and prepare the required documents.');
+      if(!job.packet||!job.resume_path||(!job.no_cover&&!job.letter_path))issues.push('Read the full advert and prepare the required documents.');
       const item={job,checked,age,deadline,urgent:!!deadline&&daysBetween(asOf,deadline)<=3,issues,task:issues.length?'Resolve before applying':'Review application',reason:issues[0]||'Review the existing documents, essential requirements and live submission form.',gap:job.gap||job.cec_note||'Confirm all essential requirements against the full advert.'};
       result[issues.length?'verify':'review'].push(item);
     }

@@ -1,3 +1,19 @@
+Latest restart refresh — 17 November 2026
+
+Read authoring/search_november16/summary.json, integration.json, preservation.json
+and independent-review.json before historical checkpoints. 34 new candidates,
+35 prepared roles including one possible-duplicate reference,69 reviewed PDFs.
+The100-new-strong-fit target remains unmet by66; do not count discovery leads or
+prior applications as new fits. Three environmental roles lead the restart page.
+443 canonical historical records,517 archived PDFs and41 profile versions were
+recovered from the verified5November private archive and remain unchanged.
+Four amendments record JuniperSquare/CDW rejections,Maple rolefilled and Daniel's
+completed Kensington video interview with significant lag; outcome still pending.
+Current profile2026-11-05.1: inclusiveCAD50000minimum,permitexpiry23February2029.
+No new application,employer contact,current browser write or schedule/audience
+change. Existing OAGO/Albourne/ISS/ACP/VGW and uncertain-attempt holds persist.
+Publication status belongs to the exact release/deployment receipts.
+
 Latest email follow-through — 5 November2026: read ops/handover/RECENT-EMPLOYER-RESPONSES-20261105.json and PRIVATE-ARCHIVE-271-FOLLOWUP-VERIFIED.json once present before the earlier271proof. Four explicit rejections(Nous/CCL SalesClientEnablement/Turo/Mastercard) and genericOmnicomnetworkack appended as subsequent-response events. No new submission or count change:271=162portal/employerreceipts+109GmailSent,38uncertainexcluded,443rows. All443canonicalrows/517PDFs/41profileversions preserved. Omnicom28427KP remains newconfirmedNov5submission; profile2026-11-05.1 includes50000base. No furtherOTPaction; OAGO/Albournecodeanswerspending. Earlier checkpoints below retain their dated states.
 
 Latest — 5 November2026, 271 confirmed: read ops/handover/CONTINUATION-271-20261105.json, SUITABILITY-DISPOSITIONS-271-20261105.json and PRIVATE-ARCHIVE-271-VERIFIED.json when present. OmnicomResearchAnalyst28427-KP newlysubmittedONCE/employerconfirmedAppliedNov5; all6priorOmnicomapplications retained. Total271=162portals/employerreceipts+109GmailSent;38uncertainexcluded;443rows;1newsubmissionNov5 plus1recoveredhistoricalGrahamreceipt. Currentprofile2026-11-05.1 explicitlyincludes50000annualCADbase minimum; otherfacts unchanged. Original239 now61prior/confirmedassociations+125skipped+35source/access/identityholds+5candidateholds+1OAGOauthhold+11uncertainobservations+1priorhistoryhold, not239submissions. Original007currentOmnicomcandidateconnectedwithoutclaimingoriginalreqidentity. OAGOusercodeonce4012error andAlbournelateexpiredcodenottried; ONEnormalResendOAGO16:28:26/Albourne16:28:36UTCNov5(questiontimesrounded16:29),newcodespending. NoOAGO/AlbournefinalSubmit, no furtherresendswithoutreconciliation. ISSrelativeblank/draftNotSubmitted; ACPoriginalnonAIcoverneedsuserwording; VGWdraftUNSENT/HomeDepotresetpending/AGCOexactfamilyhold/Altusconfirmedpreserved. Previous270strictsalary/codecheckpointbelow is historical. No live deployment.

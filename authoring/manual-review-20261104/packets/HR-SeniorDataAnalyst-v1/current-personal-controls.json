@@ -1,0 +1,49 @@
+[
+  {
+    "tag": "INPUT",
+    "id": "resume-upload",
+    "name": "files[]",
+    "type": "file"
+  },
+  {
+    "tag": "INPUT",
+    "id": "documents-upload",
+    "name": "files[]",
+    "type": "file"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "name": "",
+    "type": "submit",
+    "text": "Remove"
+  },
+  {
+    "tag": "INPUT",
+    "id": "formly_1_input_app_first_name_0",
+    "name": "formly_1_input_app_first_name_0",
+    "type": "text",
+    "value": "Daniel"
+  },
+  {
+    "tag": "INPUT",
+    "id": "formly_1_input_app_last_name_1",
+    "name": "formly_1_input_app_last_name_1",
+    "type": "text",
+    "value": "Spurr"
+  },
+  {
+    "tag": "INPUT",
+    "id": "formly_1_input_app_email_2",
+    "name": "formly_1_input_app_email_2",
+    "type": "email",
+    "value": "danielspurr60@gmail.com"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "name": "",
+    "type": "submit",
+    "text": "Continue"
+  }
+]

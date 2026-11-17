@@ -1,0 +1,332 @@
+[
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "submit",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "lastName-11",
+    "tag": "INPUT",
+    "name": "lastName",
+    "type": "text",
+    "value": "Spurr",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "firstName-12",
+    "tag": "INPUT",
+    "name": "firstName",
+    "type": "text",
+    "value": "Daniel",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "Doctor",
+    "checked": "false",
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "Miss",
+    "checked": "false",
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "Mr.",
+    "checked": "false",
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "Mrs.",
+    "checked": "false",
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "Ms.",
+    "checked": "false",
+    "pressed": null
+  },
+  {
+    "id": "middleNames-14",
+    "tag": "INPUT",
+    "name": "middleNames",
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "email-15",
+    "tag": "INPUT",
+    "name": "email",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-codes-dropdownphoneNumber",
+    "tag": "INPUT",
+    "name": "phoneNumber",
+    "type": "text",
+    "value": "+1",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-codes-dropdownphoneNumber-reset-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-codes-dropdownphoneNumber-toggle-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "INPUT",
+    "name": "",
+    "type": "tel",
+    "value": "(437) 432-1860",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-10",
+    "tag": "INPUT",
+    "name": "country",
+    "type": "text",
+    "value": "Canada",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-10-reset-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "country-10-toggle-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "addressLine1-17",
+    "tag": "INPUT",
+    "name": "addressLine1",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "addressLine2-18",
+    "tag": "INPUT",
+    "name": "addressLine2",
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "addressLine3-19",
+    "tag": "INPUT",
+    "name": "addressLine3",
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "addressLine4-20",
+    "tag": "INPUT",
+    "name": "addressLine4",
+    "type": "text",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "region3-21",
+    "tag": "INPUT",
+    "name": "region3",
+    "type": "text",
+    "value": "ON",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "region3-21-reset-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "region3-21-toggle-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "postalCode-22",
+    "tag": "INPUT",
+    "name": "postalCode",
+    "type": "text",
+    "value": "M9N 1K3",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "postalCode-22-reset-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "postalCode-22-toggle-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "city-23",
+    "tag": "INPUT",
+    "name": "city",
+    "type": "text",
+    "value": "York",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "city-23-reset-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "city-23-toggle-button",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "BACK",
+    "checked": null,
+    "pressed": null
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "type": "button",
+    "value": "",
+    "text": "NEXT",
+    "checked": null,
+    "pressed": null
+  }
+]

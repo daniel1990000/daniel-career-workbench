@@ -1,3 +1,19 @@
+Latest restart refresh — 17 November 2026
+
+Read authoring/search_november16/summary.json, integration.json, preservation.json
+and independent-review.json before historical checkpoints. 34 new candidates,
+35 prepared roles including one possible-duplicate reference,69 reviewed PDFs.
+The100-new-strong-fit target remains unmet by66; do not count discovery leads or
+prior applications as new fits. Three environmental roles lead the restart page.
+443 canonical historical records,517 archived PDFs and41 profile versions were
+recovered from the verified5November private archive and remain unchanged.
+Four amendments record JuniperSquare/CDW rejections,Maple rolefilled and Daniel's
+completed Kensington video interview with significant lag; outcome still pending.
+Current profile2026-11-05.1: inclusiveCAD50000minimum,permitexpiry23February2029.
+No new application,employer contact,current browser write or schedule/audience
+change. Existing OAGO/Albourne/ISS/ACP/VGW and uncertain-attempt holds persist.
+Publication status belongs to the exact release/deployment receipts.
+
 Latest restart checkpoint — 4 November 2026, 20:41–20:42 UTC authentication requests
 
 267 confirmed unchanged; all 437 canonical records and 509 archived PDFs verified unchanged. Read ops/handover/AUTHENTICATION-CHECKPOINT-20261104-2041.json and SUITABILITY-DISPOSITIONS-267-RESUMED.json before older checkpoints. Browser process was restored with the retained native profile; old target IDs are stale. OAGO1023 requested ONE fresh ADP email code at20:41:36UTC. AlbourneVN10597 used existing-account Log in, requesting ONE fresh six-digit code at20:42:29UTC; its screen states15minute validity. Both fields remain blank, user asked separately. No resend, registration, new uploads or final Submit. Do not repeat requests without reconciling current UI and user replies.

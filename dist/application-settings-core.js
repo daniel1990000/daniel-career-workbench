@@ -1,12 +1,14 @@
 (function(root,factory){const api=factory(typeof module==='object'&&module.exports?require('./candidate-profile-core.js'):root.CareerCandidateProfile,typeof module==='object'&&module.exports?require('./candidate-profile-data.js'):root.CAREER_CANDIDATE_PROFILE);if(typeof module==='object'&&module.exports)module.exports=api;else root.CareerApplicationSettings=api;})(typeof window!=='undefined'?window:this,function(Profile,profile){
 'use strict';const KEY='daniel-career-application-settings-v1',clone=v=>JSON.parse(JSON.stringify(v));
 const profileKeys=['name','email','phone','city','portfolio','contactConfirmed','workPermitType','workPermitExpiryMonth','workPermitExpiryDate','permitConditions','availability','futureSponsorship'];
+const laterProfileFields={workPermitWorkRestrictions:'string',cfaCurrentlyEnrolled:'boolean',cfaLevelsPassed:'number',canadianWorkEligibility:'string',vgw8918058002OngoingQuestionAnswer:'string'};
 function validate(value){
  if(!value||value.schema!==1||!Number.isInteger(value.revision)||value.revision<0||!value.profile||!value.rules||!value.authority)throw Error('Invalid application settings.');
  if(Object.keys(value).some(k=>!['schema','revision','profile','rules','authority','updatedAt'].includes(k)))throw Error('Unexpected application-settings field.');
  if(Object.keys(value.rules).some(k=>!['minimumBaseCAD','minimumExclusive','preferredBaseFromCAD','preferredBaseTargetCAD','scope','employment','priority','outreach','backgroundSchedule'].includes(k)))throw Error('Unexpected application rule.');
  if(Object.keys(value.authority).some(k=>!['requested','source','scope'].includes(k)))throw Error('Unexpected authority field.');
- const p=value.profile;if(Object.keys(p).some(k=>!profileKeys.includes(k)))throw Error('Only application-profile fields are accepted; credentials are not stored here.');
+ const p=value.profile;if(Object.keys(p).some(k=>!profileKeys.includes(k)&&!Object.hasOwn(laterProfileFields,k)))throw Error('Only application-profile fields are accepted; credentials are not stored here.');
+ for(const [key,type]of Object.entries(laterProfileFields))if(Object.hasOwn(p,key)&&(typeof p[key]!==type||(type==='string'&&p[key].length>2000)||(type==='number'&&(!Number.isInteger(p[key])||p[key]<0||p[key]>3))))throw Error('Invalid profile field: '+key);
  for(const key of profileKeys)if(key!=='contactConfirmed'&&(typeof p[key]!=='string'||p[key].length>2000))throw Error('Invalid profile field: '+key);
  if(typeof p.contactConfirmed!=='boolean')throw Error('Invalid contact confirmation.');
  if(!['open','restricted','unknown'].includes(p.workPermitType))throw Error('Invalid permit type.');

@@ -1,0 +1,26 @@
+{
+  "packetSHA256": "bc99740996cfde2b51d1fbdabad18b5d6e38eb02d2dca23ec9e695d0392bd761",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T04:28:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/email.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/suslop-posting-source.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/suslop-company-current.txt"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "The exact envelope body equals email.txt; email.json and selection.json agree on destination info@suslop.com and the subject; both attachment filenames and SHA256 values match the selected one-page PDFs. The role-specific mirrored advert (jobs.ca, also mirrored on BeBee) asks applicants to email a resume and cover letter to info@suslop.com; Suslop\u2019s current official site independently lists that same address as its contact. No form answer is selected.",
+    "The official company site currently has no vacancy page. The saved mirrored posting has conflicting deadline/currentness signals, and neither source proves that the vacancy remains open or that Suslop will accept a new application. This review validates document quality and the specifically solicited contact route, not current vacancy status or employer receipt.",
+    "Resume facts checked against current immutable profile 2026-11-02.2 and the saved role source. Academic coursework/dissertation are labelled; GEE/QGIS, NVivo, SPSS, degree titles, Outlier and DataAnnotation claims are supported. No Indigenous engagement, seven years, natural-science bachelor degree, Canadian regulatory consulting, RPP or driver licence is claimed. Selection review does not certify qualification; the advert\u2019s essential Indigenous experience and seven-year requirement remain unestablished.",
+    "Both actual one-page PNG renders were inspected. The resume is readable, complete and balanced for this deliberate environmental research stretch, with specific methods and paid review work; its open lower-page space does not impair readability or justify padding. Cover letter and 90-body-word email are concise, specific, natural and use the required closing. Writing checks pass for exact email and PDF-extracted cover text.",
+    "No email was sent and no employer acceptance or current opening was established by this review."
+  ]
+}

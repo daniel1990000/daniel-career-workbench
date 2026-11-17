@@ -1,0 +1,23 @@
+{
+  "receiptId": "HR-SeniorDataAnalyst-v1-cover_letter-independent-20261104",
+  "uid": "SSJ-20261101-065-HRASeniorDataAnalyst",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-04T00:30:18Z",
+  "sha256": "ead1396f0df7f04f7f15ff8ff79acd803c71b82203346198aa89be923cf33d6f",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json; /workspace/daniel-career-workbench/PROJECT_INSTRUCTIONS_V15.md GIS confirmed details SHA-256 8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/HR-SeniorDataAnalyst-current-native.txt SHA-256 09ee3e1fe805a351ea73706e7e8c29a254971b90fedc075d969e654f0bf2dbfc",
+  "notes": "Concise cover explains the candidate’s full-time employee assignment preference in Toronto while the source does not verify weekly hours or employment classification. It links actual academic SPSS and GIS coursework and paid source checking to the posting without claiming advanced tooling, professional analytics tenure, or Indigenous-community expertise. It preserves the required November 1 closing. Render is legible and free of clipping/overlap.",
+  "metadataCorrection": {
+    "correctedAt": "2026-11-04T00:30:18Z",
+    "priorValue": "2026-11-04T00:30:00Z",
+    "reason": "The prior timestamp was hard-coded as 00:30Z before that time had elapsed. This metadata correction records the actual correction time; it does not assert an exact earlier review time."
+  }
+}

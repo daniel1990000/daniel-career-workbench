@@ -1,0 +1,19 @@
+{
+  "receiptId": "TMXR6518-v1-resume-independent-20261103",
+  "uid": "SSJ-20261101-121-TMXR6518",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-03T18:16:40Z",
+  "sha256": "d5d5d465a7061c06b0f9fded5cf108874fcbb46862021d08c12bec9a308207fb",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json; /workspace/daniel-career-workbench/PROJECT_INSTRUCTIONS_V15.md (GIS factual notes, PROJECT_INSTRUCTIONS_V15.md SHA-256 8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000)",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261103/TMX-R6518-current-native-258.txt",
+  "notes": "One-page resume accurately distinguishes paid scientific AI review from academic research. The MSc interviews, NVivo, SPSS survey methods, BA/MSc titles and dates are supported; the GIS source is not used in this version. It does not claim financial due-diligence, Canadian capital-markets/TMX listing knowledge, LexisNexis, investment analysis, staff training or professional analytics tenure. The final actual render is legible with no clipping or overlap. The initial rendered resume had the \u201cSELECTED RESEARCH\u201d left-column label overlapping the first project heading; the author changed the section label to \u201cRESEARCH\u201d and rerendered. This receipt covers only the corrected final PDF hash.",
+  "substantiveResumeStatus": "passed"
+}

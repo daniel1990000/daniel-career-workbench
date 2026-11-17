@@ -1,0 +1,255 @@
+{
+  "checked_at_utc": "2026-11-01T18:44:38.086030+00:00",
+  "scope": "Read-only eight new screenshot records. No forms/sends/submissions or security changes. No LinkedIn opened. Public JSON read only where normal page was empty, not after denial. Agentis API403 not retried.",
+  "counts": {
+    "records": 8,
+    "qualification_gap": 6,
+    "closed": 1,
+    "access_unresolved": 1,
+    "ready_packets": 0
+  },
+  "records": [
+    {
+      "id": "SSJ-20261101-075",
+      "source_observation": {
+        "id": "SSJ-20261101-075",
+        "employer": "Guidehouse",
+        "role": "Senior Consultant – Energy Providers",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "2 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_981fe7ede4508191a07887b9429e8b62"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "requisition": "44895",
+      "official_source": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/Senior-Consultant---Energy-Providers_44895",
+      "assessment": "qualification_gap",
+      "pay": null,
+      "requirements_and_gaps": [
+        "Bachelor required; three-plus years post-graduation related experience required, not established by academic research and two years AI evaluation.",
+        "Office/client attendance and travel up to10% required.",
+        "Masters and SPSS are assets, not substitutes for required experience."
+      ],
+      "notes": "Energy modelling, engineering reviews, field energy-system measurement, market/policy research. Official Workday canApply=true. No current/future sponsorship available; do not reopen settled personal permit facts.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-076",
+      "source_observation": {
+        "id": "SSJ-20261101-076",
+        "employer": "Pattern Energy",
+        "role": "Senior Analyst, Finance",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_981fe7ede4508191a07887b9429e8b62"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "requisition": "2026-3344",
+      "official_source": "https://careers-patternenergy.icims.com/jobs/3344/senior-analyst%2C-finance/job?in_iframe=1",
+      "assessment": "qualification_gap",
+      "pay": "USD90000–122000 stated in multinational listing; Toronto CAD base unverified",
+      "requirements_and_gaps": [
+        "Bachelor Finance/Math/Engineering/Economics or related plus2–4years project-finance analytical/modelling experience in financial firm or energy operator required.",
+        "Advanced spreadsheets and relevant financial mathematical modelling required; not supported."
+      ],
+      "notes": "Toronto/SanFrancisco hybrid. Renewable transaction modelling, tax-equity structures, valuation, credit risk. CFA/advanceddegree optional.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-079",
+      "source_observation": {
+        "id": "SSJ-20261101-079",
+        "employer": "Agilent Technologies",
+        "role": "CX Data &amp; Intelligence Analyst",
+        "location": "Mississauga, ON (Remote)",
+        "pay": null,
+        "date": [
+          "7 hours ago"
+        ],
+        "sourceIDs": [
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [
+          "Be an early applicant"
+        ],
+        "jobIDs": null
+      },
+      "requisition": "4039773",
+      "official_source": "https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/canada-ontario-mississauga/cx-data---intelligence-analyst_4039773-1",
+      "assessment": "qualification_gap",
+      "pay": "CAD110186–194381 annual plus bonus/stock",
+      "requirements_and_gaps": [
+        "Five-plus years customer insights/BI/analytics/CX required.",
+        "Qualtrics programs/reporting/dashboard experience required.",
+        "Predictive modelling, clustering, multivariate analytics expertise required; not supported."
+      ],
+      "notes": "Full-time indefinite, remote option, occasionaltravel. Business/Marketing degree fits. SQL/Python/BI tools PREFERRED rather than mandatory. Official canApply=true.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-080",
+      "source_observation": {
+        "id": "SSJ-20261101-080",
+        "employer": "BMO Capital Markets",
+        "role": "Equity Research Associate – Metals &amp; Mining",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "requisition": "R260028990",
+      "official_source": "https://jobs.bmo.com/ca/fr/job/BOMOGLOBALR260028990EXTERNALFRCA/Equity-Research-Associate-Metals-Mining",
+      "assessment": "closed",
+      "pay": null,
+      "requirements_and_gaps": [
+        "Official employer page explicitly says position filled."
+      ],
+      "notes": "Exact Toronto metals/mining role. Do not use other BMO roles as identity substitute.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-081",
+      "source_observation": {
+        "id": "SSJ-20261101-081",
+        "employer": "Fiscal AI",
+        "role": "Equity Research Analyst",
+        "location": "Toronto, ON (Remote)",
+        "pay": [
+          "95K CAD/yr - 125K CAD/yr"
+        ],
+        "date": [
+          "1 month ago"
+        ],
+        "sourceIDs": [
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [
+          "Easy Apply"
+        ],
+        "jobIDs": null
+      },
+      "requisition": "F64D318309; Workable6165153",
+      "official_source": "https://apply.workable.com/fiscal-ai/j/F64D318309/",
+      "assessment": "qualification_gap",
+      "pay": "CAD95000–125000 plus equity",
+      "requirements_and_gaps": [
+        "Deep finance/investing understanding required.",
+        "2–5years accounting/finance/investing/data roles plus awareness of multiple accounting standards and jurisdictions.",
+        "No verified financial-disclosure/accounting expertise; paid scientificAI review does not establish it."
+      ],
+      "notes": "Official Workable published/full-time remoteCanada. Own disclosure classifications and structured datasets; LLM prompting/QA overlap exists. CPA/CFA assets, not required.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-082",
+      "source_observation": {
+        "id": "SSJ-20261101-082",
+        "employer": "Agentis Capital",
+        "role": "Analyst - Principal Investments",
+        "location": "Toronto, ON (On-site)",
+        "pay": [
+          "125K CAD/yr - 125K CAD/yr"
+        ],
+        "date": null,
+        "sourceIDs": [
+          "libfile_a776a3504f0c8191b6432c9152f3358b"
+        ],
+        "uncertainty": [
+          "Bottom clipped; salary visible"
+        ],
+        "jobIDs": null
+      },
+      "requisition": "e90d3f15-2181-47b7-9e73-055575507265",
+      "official_source": "https://jobs.ashbyhq.com/Agentis-Capital-Advisors/e90d3f15-2181-47b7-9e73-055575507265",
+      "assessment": "access_blocked_requirements_unverified",
+      "pay": "ScreenshotCAD125000; not independently verified official compensation",
+      "requirements_and_gaps": [
+        "Full official qualifications not readable."
+      ],
+      "notes": "Official page identifies Toronto/Vancouver full-time onsite but JS-only; normal public posting API then returned403. No retry/alternate access. Do not label unsuitable solely from title.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-084",
+      "source_observation": {
+        "id": "SSJ-20261101-084",
+        "employer": "Fidelity Canada",
+        "role": "Analyst Advanced Analytics",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "requisition": "J70433",
+      "official_source": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Analyst-Advanced-Analytics_J70433",
+      "assessment": "qualification_gap",
+      "pay": "CAD85000–107000 TOTAL annual cash including targetbonus; base unverified",
+      "requirements_and_gaps": [
+        "Engineering/MathStatistics/CS degree or equivalent experience; not established.",
+        "Over2–3years relevant experience and regression/decisiontrees/clustering/time-series modelling required.",
+        "Python,SQL,BI tools,KNIME/coding and advancedExcel/Access not supported."
+      ],
+      "notes": "Official canApply=true. Permanentfulltime hybrid; Toronto moving toMississauga late2026. AcademicSPSS crosstabs/chisquare not advancedmodel expertise.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    },
+    {
+      "id": "SSJ-20261101-086",
+      "source_observation": {
+        "id": "SSJ-20261101-086",
+        "employer": "PHD",
+        "role": "Senior Analyst, Marketing Science",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "requisition": "R16827",
+      "official_source": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Toronto-Ontario-Canada/Senior-Analyst--Marketing-Science_R16827",
+      "assessment": "substantial_desired_qualification_gaps",
+      "pay": "Official body displays60000.00 without explicit currency/period label",
+      "requirements_and_gaps": [
+        "Qualifications headed DESIRED: at least3years analytics/media; analyst leadership; ability to build/explain linearregression; BIvisualizations.",
+        "Those capabilities not established; PivotTables alone insufficient."
+      ],
+      "notes": "Official canApply=true activevacancy,fulltimeTorontohybrid minimum3days. Leadsmallanalystteam,measurementpartneroversight,clientreporting/data integrations.",
+      "history_check": "No exact role match in current application-activity.json. Fidelity has other submitted roles J69975 and J72570, preserved; they are not J70433. Gmail not searched this pass. Absence in active ledger does not prove complete historical absence.",
+      "ready_for_packet": false
+    }
+  ]
+}

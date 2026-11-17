@@ -1,0 +1,20 @@
+{
+  "messageId": "1a19afc113cea509",
+  "labels": [
+    "UNREAD",
+    "CATEGORY_UPDATES",
+    "INBOX"
+  ],
+  "headers": {
+    "Authentication-Results": "mx.google.com;       dkim=pass header.i=@jobvite.com header.s=vtdxyj3z6hbbkoajakf2s3ljp3smzsae header.b=r8swLBRE;       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=cFALDKxp;       spf=pass (google.com: domain of 010001a19afc0f9d-c5ef8a85-e974-432c-9023-396cd610ffc0-000000@mail-from.jobvite.com designates 54.240.14.169 as permitted sender) smtp.mailfrom=010001a19afc0f9d-c5ef8a85-e974-432c-9023-396cd610ffc0-000000@mail-from.jobvite.com;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=jobvite.com",
+    "Date": "Mon, 2 Nov 2026 06:39:32 +0000",
+    "From": "FirstService Residential Recruiting Team <notification@jobvite.com>",
+    "To": "Daniel Spurr <danielspurr60@gmail.com>",
+    "Message-ID": "<010001a19afc0f9d-c5ef8a85-e974-432c-9023-396cd610ffc0-000000@email.amazonses.com>",
+    "Subject": "Your application for Sustainability Specialist at FirstService Residential"
+  },
+  "bodyText": "Dear Daniel,\n\nThank you for your interest in a career at FirstService Residential. We have received your application for Sustainability Specialist (2609912). Our Talent Acquisition team will review your application and will contact you if there is a good match.\n\nIn the meantime, to view the status of your application, please go to the following link:\n\n Application Status \n\nSincerely,\n\nFirstService Residential -*_____ You can reply directly to this message or click here to reply via your Jobvite user account. Email Preferences | Powered by Jobvite *______*",
+  "employerReceived": true,
+  "matchedRequisition": "2609912",
+  "securityLinksRetained": false
+}

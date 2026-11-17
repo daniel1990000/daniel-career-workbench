@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "8b8450655ab41498ea1addedcc540b0d61f47e7150fd2b48044bc634236e6687",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/PTAG7200-v1/final-modal-source.txt",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Independently reviewed all five selected items against the actual PTAG 7200 application modal, current official posting, candidate profile and resume receipts. The only selected document is the exact reviewed one-page resume (SHA-256 5470cfa70088e3985d7cdbf3bbd9efc3b7d4ad7ab801651a443e15a22bfaa5c6); native upload provenance records matching filename, byte count and local file hash. The four selected contact answers are Daniel / Spurr / danielspurr60@gmail.com / 4374321860; each matches the actual field readback and the saved candidate contact facts. The modal source exposes only these four contact fields and a resume upload. It contains no cover-letter control, so the prepared cover PDF is correctly absent from this exact selection. Current employer posting is PTAG Workforce Intelligence Analyst req 7200, full-time direct hire Markham. Resume facts are supported and do not claim the posting\u2019s 5-year workforce analytics/BI, Python/R, advanced SQL/Excel, ETL/data-lake or predictive-analysis requirements. The unrelated footer instruction and separate reveal form are outside the selected modal and were not used. This review confirms payload consistency, not that the candidate meets all role requirements. No final Apply action was taken."
+}

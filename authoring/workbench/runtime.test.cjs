@@ -7,7 +7,7 @@ test('daily index preserves exact current evidence and every historical identity
  for(const j of actual){const r=byId.get(j.uid);assert(r);for(const key of ['uid','url','requisition','initial_record','initial_stage','legacy_pr_id'])assert.equal(JSON.stringify(j[key]),JSON.stringify(r[key]),j.uid+': '+key);
  if(window.CAREER_DATA.meta.runtime.fullUIDs.includes(j.uid))for(const key of ['requirements','duties','evidence','gap','employment','location','form_note','resume_path','letter_path'])assert.equal(JSON.stringify(j[key]),JSON.stringify(r[key]),j.uid+': '+key);}
  assert.equal(fs.readFileSync('dist/workbench-data.js','utf8'),built.output);
- const dentsu=actual.find(j=>j.requisition==='R1131685'),before=JSON.stringify(dentsu);assert(R.assess(dentsu).holds.some(h=>/Outlook/.test(h)));assert(P.inheritedHolds(dentsu).some(h=>/Outlook/.test(h)));assert(W.plan(actual,window.CAREER_SCOPE,{},T).verify.some(x=>x.job.uid===dentsu.uid));assert.equal(JSON.stringify(dentsu),before);
+ const dentsu=actual.find(j=>j.requisition==='R1131685'),before=JSON.stringify(dentsu);assert(R.assess(dentsu).holds.some(h=>/Outlook/.test(h)));assert(P.inheritedHolds(dentsu).some(h=>/Outlook/.test(h)));const plan=W.plan(actual,window.CAREER_SCOPE,{},T);assert.equal(plan.verify.some(x=>x.job.uid===dentsu.uid),dentsu.vacancy_audit?.state!=='expired','Fresh closure removes the action while retaining its evidence holds');assert.equal(JSON.stringify(dentsu),before);
  for(const [uid,seed]of Object.entries(window.CAREER_PREPARATION_SEEDS))P.validate(seed,actual.find(j=>j.uid===uid));
 });
 test('promotion is idempotent, keeps aliases, rejects inaccessible adverts and preserves the held lead',async()=>{

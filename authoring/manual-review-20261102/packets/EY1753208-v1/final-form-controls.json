@@ -1,0 +1,164 @@
+[
+  {
+    "role": "combobox",
+    "name": "Language",
+    "tag": "A",
+    "id": "16:",
+    "type": null,
+    "value": "English US ‎(English US)‎ ",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": " Legal First Name",
+    "tag": "INPUT",
+    "id": "210:_txtFld",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Legal Middle Name",
+    "tag": "INPUT",
+    "id": "214:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": " Legal Last Name",
+    "tag": "INPUT",
+    "id": "218:_txtFld",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred First Name",
+    "tag": "INPUT",
+    "id": "222:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Second Last Name",
+    "tag": "INPUT",
+    "id": "226:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 1",
+    "tag": "INPUT",
+    "id": "230:_txtFld",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 2",
+    "tag": "INPUT",
+    "id": "234:_txtFld",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "238:_txtFld",
+    "type": "text",
+    "value": "Toronto",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Postal Code",
+    "tag": "INPUT",
+    "id": "256:_txtFld",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": " Phone Number (Include country code if separate field for country code is not available)",
+    "tag": "INPUT",
+    "id": "261:_txtFld",
+    "type": "text",
+    "value": "+14374321860",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": " Email",
+    "tag": "INPUT",
+    "id": "265:_txtFld",
+    "type": "text",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Prefix",
+    "tag": "INPUT",
+    "id": "204:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country/Region",
+    "tag": "INPUT",
+    "id": "243:_input",
+    "type": "text",
+    "value": "CANADA",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "State/Province",
+    "tag": "INPUT",
+    "id": "250:_input",
+    "type": "text",
+    "value": "Ontario",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Are you an EY Alumni?",
+    "tag": "INPUT",
+    "id": "270:_input",
+    "type": "text",
+    "value": "No",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "If Yes Which Country Were You Last Assigned to?",
+    "tag": "INPUT",
+    "id": "277:_input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "To help create the best experience during the recruitment process, please describe any disability-related adjustments or accommodations you may need.",
+    "tag": "TEXTAREA",
+    "id": "441:_txtArea",
+    "type": null,
+    "value": null,
+    "required": false
+  }
+]

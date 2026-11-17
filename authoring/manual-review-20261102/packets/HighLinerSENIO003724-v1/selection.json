@@ -1,0 +1,233 @@
+{
+  "uid": "SSJ-20261101-176-HighLinerSENIO003724",
+  "employer": "High Liner Foods",
+  "requisition": "SENIO003724",
+  "destination": "https://recruiting.ultipro.com/HIG5000/JobBoard/1759e4e9-be78-e7e5-a0d6-292be61bb45e/OpportunityDetail?opportunityId=bc148ad0-e494-4d97-8366-fc4f27ebf255",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "1129c18b48249b4712c1d5a22ced2bb3facc5ea1f144d1a61262f27f5ba48ffd",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a8f5084d2d7b278b75f8b721a8b56b10f5cce0c77c8a97c96111ba8e711becf0",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/first.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/last.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/phone.txt",
+      "sha256": "02c86f3b404bb8710e91e929c322854ed2ac77e0be22cf48c4f7f7ef801f185c",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Primary Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/country.txt",
+      "sha256": "68ed9eb7f6c5973ed46f3c15cbc48607501042bf4a85e675d563ef1759fbcf80",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Country"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/address.txt",
+      "sha256": "604ce66c88de871d64b8b7634d73e2b2e7e39962be4ee4121229930036d30cc8",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Address 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/city.txt",
+      "sha256": "ff7eb0afaf878ff5a29c94a62eace53ec5c4dfe76afd3470cc4d7c54c3e12f41",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "City"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/province.txt",
+      "sha256": "72d26310062e275b73ea37f236f22fee52ee83a77b4479d5f8574c91a6440413",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "State"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/postal.txt",
+      "sha256": "9c30d98d38ae44903115e2638096405a4abe31b0b13710f2e26d23dff379dd60",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Zip / Postal Code"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/source.txt",
+      "sha256": "8014e9134d096b68dba47874ecff90b727038c4281fd5609998585d5bd8a2984",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "How did you hear about this opportunity?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/start.txt",
+      "sha256": "200844347181846924374aff76838999aea531a0e46eb9e34adfc6f0f4e8a265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "When can you start? (MM/DD/YYYY)"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/employeereferral.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Were you referred by a current employee?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/MultipleChoiceResponse0.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Are you currently legally eligible to work for any employer in the country specified in this posting? Successful candidates are required to show proof of eligibility."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/MultipleChoiceResponse1.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "High Liner Foods offers a hybrid-friendly work environment for eligible positions, allowing employees to spend 3 days in the office and 2 days working remotely. Would this schedule work for you?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/MultipleChoiceResponse2.txt",
+      "sha256": "b18f3198963292eaf91e18327698b7c8ca53a482b510c18793d16ae25e83b7f1",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Please indicate the highest level of education completed."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/MultipleChoiceResponse3.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Can you travel if required by this position?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/MultipleChoiceResponse4.txt",
+      "sha256": "7f5bde813f6999f846731f6788815e560ec0767f7588ce62a0b50cef0c2cd83b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Please indicate number of years experience in analytics and insights,"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/resumeDocumentType.txt",
+      "sha256": "13d91ab02e9afb18cd13e764e3ac106ca8db1a2c064406e64e7cefb511023957",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Daniel_Spurr_resume.pdf Document Type"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/coverDocumentType.txt",
+      "sha256": "e676aeb2b25539dbd9c549fbcbaf56584cf123b35911af1660bcdcef05ff5df3",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Daniel_Spurr_cover_letter.pdf Document Type"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/includeResume.txt",
+      "sha256": "2ef046c2aaa0a2212546b908710a6347c30413199ca9edd77b3474097ae8b90d",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Include documents with your application:"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/answers/includeCover.txt",
+      "sha256": "741644782de584b3808072997033c94b3c2312c493e52b0363a2c5ed4f34fadf",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/HighLinerSENIO003724-v1/final-form-readback.txt",
+        "sha256": "50d171bf45bb83093865e27d04a9594d4553ccc1e161073e2d68cb4ef3b9c75c",
+        "question": "Include documents with your application:"
+      }
+    }
+  ]
+}

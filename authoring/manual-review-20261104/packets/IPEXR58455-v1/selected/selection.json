@@ -1,0 +1,195 @@
+{
+  "uid": "SSJ-20261101-109-IPEXR58455",
+  "employer": "IPEX",
+  "requisition": "R-58455",
+  "destination": "https://aliaxis.wd3.myworkdayjobs.com/en-US/IPEX/job/Market-Strategy-Insights-Manager---Gestionnaire-des-analyses-stratgiques-de-march_R-58455",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "b465c279f4464b197add7f5aec25a230f60a25c60d9d646dae2ad8af8467e764",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/qa/independent-review-resume.json",
+      "kind": "resume"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "1d24924f8438272c2cb3215f5dd64c4633f01b2802f61b88a8215acb8f6733ed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/qa/independent-review-cover_letter.json",
+      "kind": "cover-letter"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/source.txt",
+      "sha256": "e8235e6c1cfe137db182b6747754b2e30ed1444fea780ef13f3370c72e12862f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "How Did You Hear About Us?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/prior.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Have you worked for us in the past?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/name.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/address.txt",
+      "sha256": "b944b5de31b55faa22d97ed9c3f06885dfb88f2f1fdec7dd19e0bf706fa6abea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/phone.txt",
+      "sha256": "429668a00e62312a3dfb7c2a95d4bff0ab8277f4d3331c9c0603785955828917",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/school1.txt",
+      "sha256": "ee81d0cc3bcf27ed69ea9f7a4ba30de9bf6b0279093fe718eb5516c416170781",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Education 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/school2.txt",
+      "sha256": "46844515109c855b03d0efe491251fba0b244193a033ade0464422741c7e97fb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Education 2"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/website.txt",
+      "sha256": "f337212254c4a1dc47b376b9e3540b6beca8c4b937a0c115962859e688a335cb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "URL"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/authorized.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Are you authorized to work in the country for which you have applied? If hired, you will be required to submit verification of your legal right to work in that country.*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/former.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Please indicate if you are a previous employee of IPEX or any of our affiliates.  If so, please provide your previous position and legal entity.*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/language.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Do you meet the language requirements for the role for which you are applying*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/salary.txt",
+      "sha256": "f48dcceab2cb4c035521743f56f24bb29871cf1d053060206f1e6728faaec88a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "What are your salary expectations?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/criminal.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Have you ever been convicted of a criminal offence for which a pardon has not been granted?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/gender.txt",
+      "sha256": "9f1311f3bd46e2213d9e4941c4284c7346e0811eb882bb2882448ecfc82ce0ac",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Gender"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/selected/answers/terms.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+        "sha256": "e88d20bb6c31f0de5e2023b92c5347b300f60c31ba6fe623dafbab967b945892",
+        "question": "Yes, I have read and consent to the terms and conditions."
+      }
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/CONTINUED-PURSUIT-AUTHORIZATION.json",
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-current-native.txt",
+    "actualReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-review.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-final-controls.json",
+    "nativeFiles": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/IPEXR58455-v1/native-upload-selected.json",
+    "candidateProfile": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json",
+    "privacy": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEX-provided-privacy-sources.txt",
+    "actualConsentStage": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-voluntary-current.txt",
+    "authenticatedHistory": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/IPEXR58455-candidate-home-history-expanded.txt"
+  },
+  "limits": "18selecteditems includes2nativeuploadedreviewedPDFs and16answergroups. CanadiancurrentworkauthorizationYes/currentEnglishnativeYes, noIndefiniteauthorization/French/advancedskillsinferred. Optionalrelevantyearsblank, WorkExperience/languages/skillsblank; fullactualcareerhistory/formaldegrees/academiclabelsareinCV. CurrentexactroleFT, Oakvillehybrid,93000advertisedminimumfigureasrequestednotinventedCADlabel. Master/Bachelornativecategories, actualattendyearsandgrades; formaldegreeandJan25awarddateinCV. Gendermalefromexplicituserguyselfdescription, notnameinference. PrioremploymentNoandunpardonedconvictionNoexplicitglobalprofilefacts. Ordinaryprivacy/applicationdataprocessingconsentreadincludingprovidedgeneral,globalWorkdayaccountandIPEXnotices; nofee/liabilitywaiver/offeracceptanceobserved. Currentcandidatehome0applicationsafteroneofficialCreateAccount,noreset; accountsecretoutsidearchive. Original109exactR58455identityfromoriginalsource preserved. No8–10strategyyears/advancedBI/marketmodels/financialdutiesclaimed."
+}

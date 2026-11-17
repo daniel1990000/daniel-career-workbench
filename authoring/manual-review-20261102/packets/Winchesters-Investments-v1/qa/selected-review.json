@@ -1,0 +1,22 @@
+{
+  "packetSHA256": "e2bbe889b9a45fe68cf9e05d609f55d6811bab68707f1fb2adc1c1a07adb8dfc",
+  "reviewer": "/root/uhn_final_review",
+  "reviewedAt": "2026-11-02T04:13:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Winchesters-Investments-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Winchesters-Investments-v1/email.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Winchesters-Investments-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/winchesters-current.txt"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "Proposed email envelope destination, subject, exact body, attachment filename and local attachment SHA256 match email.json, selected email.txt, selection.json and the independently reviewed resume PDF. The root operator must recheck the actual email tool payload before any send; no sent-message readback exists yet.",
+    "The current official recruiter posting asks for resumes directly to eric@winchesters.ca. Selected payload contains one resume and a short email note; no cover PDF was requested or selected.",
+    "The recruiter asks for 3\u20135 years of relevant finance/real-estate/investment experience, strong financial modelling, advanced Excel and understanding of financial statements/corporate finance. Those are unestablished. The email candidly states Daniel is moving into investment research and needs to develop underwriting and modelling. This truthful selective-stretch review does not certify that he meets the qualifications.",
+    "No email was sent or employer acceptance established by this review."
+  ]
+}

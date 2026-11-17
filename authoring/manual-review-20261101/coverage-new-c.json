@@ -1,0 +1,330 @@
+{
+  "checkedDate": "2026-11-01",
+  "scope": "Eight assigned screenshot observations only. Research, not application-ready certification. No sends or forms.",
+  "counts": {
+    "rows": 8,
+    "requirementsGap": 2,
+    "verificationOrAccessLimited": 6,
+    "ready": 0
+  },
+  "rows": [
+    {
+      "id": "SSJ-20261101-015",
+      "sourceObservation": {
+        "id": "SSJ-20261101-015",
+        "employer": "Pelmorex",
+        "role": "Marketing Research Analyst - Bilingual (Analyste en recherche marketing)",
+        "location": "Oakville, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_4979fa8638e48191bad74ababf8de936"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "requirements_gap",
+      "officialURL": "https://jobs.lever.co/pelmorex/99b2074a-7c21-429a-8b22-f1e7697d37c5/apply",
+      "requisition": "99b2074a-7c21-429a-8b22-f1e7697d37c5",
+      "pay": null,
+      "requirements": "Official indexed form explicitly requires professional English and French fluency; asks for end-to-end market research, early concept/user testing, primary/secondary/syndicated research and two employment references.",
+      "candidateGaps": "Professional French, product testing and syndicated research not established.",
+      "verificationNotes": "Official board timed out; search independently returned indexed official form. No form opened or filled. Salary expectation options 75–105k are questions, NOT an advertised pay range.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-018",
+      "sourceObservation": {
+        "id": "SSJ-20261101-018",
+        "employer": "Suslop Inc.",
+        "role": "Senior Consultant",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_f1e8f039b3088191b7359d27fbb20d09"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unverified_requirements",
+      "officialURL": "https://www.suslop.com/",
+      "requisition": null,
+      "pay": null,
+      "requirements": "Official website is a coming-soon company/contact page; no role requirements available there.",
+      "candidateGaps": "Cannot assess exact mandatory experience or salary from official source; do not reject based on Senior title.",
+      "verificationNotes": "Employer-posted LinkedIn search result identifies Senior Consultant and info@suslop.com application instruction, but LinkedIn not opened due existing 429 hold. General official contact does not establish current vacancy.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-026",
+      "sourceObservation": {
+        "id": "SSJ-20261101-026",
+        "employer": "Fidelity Canada",
+        "role": "Equity Research Analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_148f73b723d48191a269ec297d5a1219"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unreadable_official_detail",
+      "officialURL": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Equity-Research-Associate---Analyst_J60801",
+      "requisition": "J60801",
+      "pay": null,
+      "requirements": "Official search index identifies Equity Research Analyst, Toronto Office, full-time.",
+      "candidateGaps": "Full official qualifications unreadable; financial analysis experience not established, but not enough evidence for a definitive exclusion.",
+      "verificationNotes": "Normal official open returned zero readable lines. No alternate access attempted.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [
+          {
+            "uid": "065d09a1eb15d04f2172",
+            "employer": "Fidelity Canada",
+            "title": "Digital Product Analyst, Marketing Automation",
+            "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Digital-Product-Analyst--Marketing-Automation_J69975",
+            "confirmedSubmitted": true
+          },
+          {
+            "uid": "a62b877039cdd43005f9",
+            "employer": "Fidelity Canada",
+            "title": "Advertising Specialist",
+            "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Mississauga-Office/Advertising-Specialist_J72570",
+            "confirmedSubmitted": true
+          }
+        ],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-045",
+      "sourceObservation": {
+        "id": "SSJ-20261101-045",
+        "employer": "ZS",
+        "role": "Commercial Strategy Associate Consultant- Non- Life Sciences",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_9ee2e28fef8081918a0d3e13aaa93f17"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "existing_access_hold",
+      "officialURL": null,
+      "requisition": null,
+      "pay": null,
+      "requirements": "Not reverified because prior ZS access restriction remains.",
+      "candidateGaps": "Unknown exact requirements; no title-only exclusion.",
+      "verificationNotes": "No direct ZS retry or alternate access. Exact requisition unresolved.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-060",
+      "sourceObservation": {
+        "id": "SSJ-20261101-060",
+        "employer": "Northland Power Inc.",
+        "role": "Analyst, Market Operations and Optimization",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_8482ab5fc72c8191ba171c9a49d1a982"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "unreadable_official_detail",
+      "officialURL": "https://northlandpower.wd3.myworkdayjobs.com/externalcs/job/Analyst--Market-Operations-and-Optimization_R-26133",
+      "requisition": "R-26133",
+      "pay": null,
+      "requirements": "Official indexed role concerns generation/storage portfolio commercial optimization.",
+      "candidateGaps": "Full mandatory technical/experience requirements unavailable; no assumed coding skills.",
+      "verificationNotes": "Normal official read returned zero readable lines. Secondary salary estimates not used.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [
+          {
+            "uid": "ce67bf7060c50b7536c5",
+            "employer": "Northland Power Inc.",
+            "title": "Digital & Social Media Specialist",
+            "url": "https://northlandpower.wd3.myworkdayjobs.com/ExternalCS/job/Careers-Toronto-ON-Canada/Digital---Social-Media-Specialist_R-26123",
+            "confirmedSubmitted": true
+          }
+        ],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-063",
+      "sourceObservation": {
+        "id": "SSJ-20261101-063",
+        "employer": "The Magnum Ice Cream Company",
+        "role": "Ice Cream Canada Associate Category Insights Manager",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_a72e04b791d88191b5617ef5ce407dc5"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "status": "official_tool_unavailable",
+      "officialURL": "https://tmicc.wd502.myworkdayjobs.com/en-US/Magnum_External_Career_Site/job/Ice-Cream-Canada-Associate-Category-Insights-Manager_R-944",
+      "requisition": "R-944",
+      "pay": null,
+      "requirements": "Official index identifies Toronto Corporate HQ, full-time, exact role.",
+      "candidateGaps": "Full mandatory qualifications and pay not verified.",
+      "verificationNotes": "Official open inaccessible via tool. No alternate target route attempted. Magnum Protective Services is a DIFFERENT employer, not a duplicate.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-064",
+      "sourceObservation": {
+        "id": "SSJ-20261101-064",
+        "employer": "Winchesters",
+        "role": "Investment Associate",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": [
+          "105K CAD/yr - 125K CAD/yr"
+        ],
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_a72e04b791d88191b5617ef5ce407dc5"
+        ],
+        "uncertainty": [
+          "Actively reviewing applicants; Easy Apply"
+        ],
+        "jobIDs": null
+      },
+      "status": "requirements_gap",
+      "officialURL": "https://www.winchesters.ca/accounting-finance",
+      "requisition": null,
+      "pay": "CAD 105,000–125,000 base plus bonus/benefits",
+      "requirements": "Official recruiter listing Associate, Investments: Toronto four office days; 3–5 years relevant real estate, banking, private equity, corporate finance or management consulting; business-related degree; advanced Excel, financial modeling and financial statements knowledge. CFA/CPA and coding are assets. Work includes underwriting, investment models and investor reporting.",
+      "candidateGaps": "Relevant years, financial models and finance knowledge not established; AI experience alone insufficient.",
+      "verificationNotes": "Exact screenshot role matched by title/employer/location/pay. Official instruction sends resumes to eric@winchesters.ca. No outreach performed.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    },
+    {
+      "id": "SSJ-20261101-067",
+      "sourceObservation": {
+        "id": "SSJ-20261101-067",
+        "employer": "Point72",
+        "role": "Entry-Level Quantitative Researcher",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_a72e04b791d88191b5617ef5ce407dc5",
+          "libfile_dbd785fd3aa88191aab1601d692e328c"
+        ],
+        "uncertainty": [
+          "Bottom clipped; complete continuation in 29346.png"
+        ],
+        "jobIDs": null
+      },
+      "status": "official_detail_route_unavailable",
+      "officialURL": "https://careers.point72.com/CSJobDetail?jobCode=CSS-0012600&jobName=entry-level-quantitative-researcher&locale=English",
+      "requisition": "CSS-0012600 / Greenhouse 7045936002",
+      "pay": null,
+      "requirements": "Official current page confirms early-career Cubist systematic investing role with Toronto among locations.",
+      "candidateGaps": "Full official qualifications not readable; do not label suitable merely because entry-level.",
+      "verificationNotes": "Official Apply link redirect to Greenhouse 7045936002 failed with non-retryable 500/inaccessible error. No retry or alternate access. No application created.",
+      "ledgerDedup": {
+        "exactMatchFound": false,
+        "relatedEmployerRecords": [],
+        "limit": "Active ledger checked by employer and exact requisition/title; candidate portal history not accessed."
+      },
+      "gmailDedup": {
+        "query": "{Pelmorex Suslop \"J60801\" \"R-26133\" \"R-944\" Winchesters \"Point72\"}",
+        "messageIDs": [],
+        "limit": "Zero results does not prove never applied. ZS not included in this query; no Gmail-only assurance."
+      },
+      "submitted": false
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "id": "1a1a888a65602a6b",
+    "thread_id": "1a1a888a65602a6b",
+    "label_ids": [
+      "SENT"
+    ],
+    "snippet": "Hi Entro team, Please find my resume and cover letter for the Marketing Coordinator role in Toronto. I&#39;m seeking full-time employee work. My experience includes WordPress projects for two business",
+    "history_id": "722469",
+    "internal_date": "1793828890000",
+    "payload": {
+      "part_id": "",
+      "mime_type": "multipart/mixed",
+      "filename": "",
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Wed, 4 Nov 2026 16:48:10 -0500"
+        },
+        {
+          "name": "Received",
+          "value": "from 77377267392 named unknown by gmailapi.google.com with HTTPREST; Wed, 4 Nov 2026 16:48:10 -0500"
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0"
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============4836245850497234857==\""
+        },
+        {
+          "name": "Subject",
+          "value": "Application - Marketing Coordinator - Daniel Spurr"
+        },
+        {
+          "name": "To",
+          "value": "careers@entro.com"
+        },
+        {
+          "name": "From",
+          "value": "danielspurr60@gmail.com"
+        },
+        {
+          "name": "Date",
+          "value": "Wed, 4 Nov 2026 16:48:10 -0500"
+        },
+        {
+          "name": "Message-Id",
+          "value": "<CAJHXbXR7-434UrZu6q6s3s9CrcKNvt=azo6oKf6Fge3wKFjD3w@mail.gmail.com>"
+        }
+      ],
+      "body": {
+        "size": 0,
+        "base64_url_content": null,
+        "content": null,
+        "attachment_id": null
+      },
+      "read_attachment_supported": null,
+      "parts": [
+        {
+          "part_id": "0",
+          "mime_type": "text/html",
+          "filename": "",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=\"UTF-8\""
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            }
+          ],
+          "body": {
+            "size": 622,
+            "base64_url_content": null,
+            "content": "<p>Hi Entro team,</p><p>Please find my resume and cover letter for the Marketing Coordinator role in Toronto. I’m seeking full-time employee work. My experience includes WordPress projects for two business clients, paid AI response review and academic research. I’ve outlined how client briefs, content revisions and evidence checking could support your Growth team’s marketing resources and coordination work. I hold a BA in Marketing Management and an MSc in Climate Change: Environment, Science &amp; Policy.</p><p>I’m really interested in the role and I’d love to hear back.</p><p>Kind regards,<br>Daniel</p>",
+            "attachment_id": null
+          },
+          "read_attachment_supported": null,
+          "parts": null
+        },
+        {
+          "part_id": "1",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_resume.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_resume.pdf\""
+            }
+          ],
+          "body": {
+            "size": 33262,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ8E6rZORzupcLsE0ykYfqmPsulfU0oLWN4agwSiqXmwvOTtnVhmndRo1QBnKHDOue-21bLIj4uZj_lXNqyNnMmk3C4sJwC9IO30SxUJ9fjpHHsrt-yXdGCd_RbLGwz7RMSFqh4ixlFIMYyc4ZTNSOijqFLCTGpra3qFPY3SfWQpKs7DpIV_0FpmUBJI2j7otn9TripyXkeUhU-rrz-lKF3KVeVh9IfjhDJbXrIsHmBtyCvZDajR_N1i8RxE03-uyxXpgpPq-X-m_RVX4h81ZODAbuEE3V4c0tdXY6ZFexTeJW3Z82H-_8clMKwz0vOBL46TqIGtaV52w6e2QBeMOvxgTSe28HPsUGtAW6P7ydTzDfqAcNSHKZLBLE6NsuLgj0L_rFsDTPj1QARS"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        },
+        {
+          "part_id": "2",
+          "mime_type": "application/pdf",
+          "filename": "Daniel_Spurr_cover_letter.pdf",
+          "headers": [
+            {
+              "name": "MIME-Version",
+              "value": "1.0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/pdf"
+            },
+            {
+              "name": "Content-Transfer-Encoding",
+              "value": "base64"
+            },
+            {
+              "name": "Content-Disposition",
+              "value": "attachment; filename=\"Daniel_Spurr_cover_letter.pdf\""
+            }
+          ],
+          "body": {
+            "size": 19847,
+            "base64_url_content": null,
+            "content": null,
+            "attachment_id": "ANGjdJ9a_XQtFHiBs8PZc-bz-q3SRk8__p1Gl_Y7xwxkyNaOEQZnRDAVAE5RNo12zvfpMt7cZ6UzklXGjQATtrzb6UtnR6aiCLakQmREwvq9txY209CYm5G7zPwWd9QbuY6qMRv7v07oPSNJ7GoZzXrZ_pmyWgs3bjck-Z_LYbHGZzRtkwl16WYOY_ghmLJRNxLQ-V4KJI8b-vggSvLBW7vdsVlItLH9GTLc94DR6oflQqHc-FOkUtBzZX1SRAC34xwMCuM0OwPW0QwoDPzHjx22q_7KPItnEHKjrcLr6KjHT4IGUgaUUDfNGn_yj18qIlujw1-7BLmFPw60mShneQOZoYdFJqSfqu6kAGrsREXEIeFUhG1lCDcM_FzQxkWNaGf36rTeU8USU0tiKS7-"
+          },
+          "read_attachment_supported": true,
+          "parts": null
+        }
+      ]
+    },
+    "size_estimate": 73729,
+    "classification_label_values": null,
+    "raw": null
+  },
+  "isError": false
+}

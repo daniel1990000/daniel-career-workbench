@@ -1,0 +1,23 @@
+{
+  "packetSHA256": "a7dcde513787a32194557d1fba0450835a98b31f2eef62edc54f1a9c6a9af36d",
+  "reviewer": "/root/uhn_final_review",
+  "reviewedAt": "2026-11-02T03:31:16Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/application-route.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/email.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/qa/resume-page-1.png"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "The proposed Gmail envelope's exact body equals selected email.txt; destination equals selection.json; attachment filename and local SHA256 equal the reviewed one-page resume. The operator must recheck the actual structured Gmail send payload immediately before sending; no Gmail composer or sent-message readback exists yet.",
+    "Employer's public Apply Now route is recorded as mailto:victoria.sicilia@Environics.ca. The selected address differs only in domain capitalization. No protected/failed email route was used.",
+    "Employer asks for resume, short experience/fit paragraph and portfolio/examples. The email contains the paragraph and a working ScienceDaniel portfolio link; no separate cover PDF was requested or selected.",
+    "The employer says applicants must have four or more years relevant work, including survey and qualitative insights; that tenure and agency/client-management experience are unestablished. The email explicitly says the candidate is earlier in his research career and the resume labels academic methods. Review passes truthfulness and completeness under the user's deliberate selective-stretch scope, not full qualification.",
+    "No email was sent and no employer acceptance or historical-submission absence was established by this review."
+  ]
+}

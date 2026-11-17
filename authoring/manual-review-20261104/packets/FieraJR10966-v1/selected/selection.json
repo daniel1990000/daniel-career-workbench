@@ -1,0 +1,145 @@
+{
+  "uid": "SSJ-20261101-177-FieraJR10966",
+  "employer": "Fiera Capital",
+  "requisition": "JR-10966",
+  "destination": "https://fieracapital.wd3.myworkdayjobs.com/Career/job/Montreal/Analyst--Integrated-Fixed-Income_JR-10966-1",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "d936ce2318fd25960443760ce3f7825800e051116dce86b3c3a4235244a5e46a",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/qa/independent-review-resume.json",
+      "kind": "resume"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "285a78b03d9fbd11c97672d9bad6e80f2534e538630b084690e4373fce2724b2",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/qa/independent-review-cover_letter.json",
+      "kind": "cover-letter"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/source.txt",
+      "sha256": "8014e9134d096b68dba47874ecff90b727038c4281fd5609998585d5bd8a2984",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "How Did You Hear About Us?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/prior.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Have you previously been employed by Fiera Capital? CURRENT EMPLOYEES: Please log into your Workday employee account and apply via the Internal Career Site."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/name.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Legal Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/preferred.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "I have a preferred name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/address.txt",
+      "sha256": "b944b5de31b55faa22d97ed9c3f06885dfb88f2f1fdec7dd19e0bf706fa6abea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/phone.txt",
+      "sha256": "429668a00e62312a3dfb7c2a95d4bff0ab8277f4d3331c9c0603785955828917",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/website.txt",
+      "sha256": "7e52c464a4f0b74eca6b5190d43bf9b98af00cd1c55dfab92a378beeaacfe935",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "URL"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/authorized.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Are you legally permitted to work in the country where this job is located?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/permit.txt",
+      "sha256": "c8fd74a2962bfeedd146517a4cee6e1b257470c2e15d5bf5694f4c89a9f52eff",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "Please choose the answer below which most accurately fits your situation.*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/selected/answers/terms.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+        "sha256": "26ee830d3b5cf65342560511a78d3604c1386e3b269982cc2108e0dc15c4d059",
+        "question": "I accept the Privacy Policy."
+      }
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/SUITABILITY-FILTER-USER-AUTHORIZATION.json",
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-current-native-Nov4.txt",
+    "actualReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-current.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-review-controls.json",
+    "nativeFiles": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FieraJR10966-v1/native-upload-selected.json",
+    "candidateProfile": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.1.json",
+    "providedPrivacyReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Fiera-privacy-review.json",
+    "actualConsentStage": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-disclosures-current.txt",
+    "authenticatedHistory": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/FieraJR10966-authenticated-history-settled.txt"
+  },
+  "limits": "13selecteditems:2reviewednativeuploadedPDFs/11answergroups. CurrentfulltimeTorontojunioranalystopeningexplicitlyconfirmedwithinmultilocationJR10966; coverexpresslyToronto. Notallcriteriaexpected/deepinvestmentexperienceNOTrequired/STEMrelatedwelcomedsupportsselectiveadjacentmatch. CFAneitherenrollednorpassed; no finance/bond/credit/portfoliotech/independentprogramming/advancedBIclaims. Nativeexperiencehasoptionalcertificationsblank andnoworkhistory/educationcontrols; fullCVcontainscareer/educationfacts. Optionalsexassignedatbirth/raceblank. LegalauthorizationYesPLUSactivetemporaryworkpermittruthfullydisclosed, no indefiniteworkauthorization. Normalaccountcreatedonce, authenticatedexpandedCandidateHomeYouhavenoapplicationsverifiedbeforeform. Noexistingpasswordguess/reset. LastNamevisiblelabelnativeIDmiddleNameconfigurationquirk; actualfinalReviewcorrectlyDanielSpurr. Providedordinaryapplicationprivacypolicyreviewed; nofee/liabilityrelease/offeracceptance. Screenshot177probablecurrentpostingassociationonly, notexactoriginalrequisitionproof."
+}

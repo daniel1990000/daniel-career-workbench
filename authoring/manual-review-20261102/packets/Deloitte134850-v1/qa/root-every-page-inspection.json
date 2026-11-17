@@ -1,0 +1,31 @@
+{
+  "reviewer": "/root",
+  "independent": false,
+  "at": "2026-11-03T05:11:43.544824+00:00",
+  "uid": "SSJ-20261101-104-Deloitte134850",
+  "artifacts": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "a8776b20ab9a5b599012f1e6fd7604740204b717188fa853f4d269885de7aa11",
+      "pdfPagesInspected": [
+        1
+      ]
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "24d2e441a33bf1b157712f8240599deab29e87c71c6e5316207a6623a3af8aa6",
+      "pdfPagesInspected": [
+        1
+      ]
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte134850-v1/Daniel_Spurr_resume_and_cover_letter.pdf",
+      "sha256": "82060e812b4fb3d7b58eb3186c8f37f575d1ecf60b3a4bec90722cb81d522130",
+      "pdfPagesInspected": [
+        1,
+        2
+      ]
+    }
+  ],
+  "result": "Author personally viewed every actual rendered page; clear complete onepage resume and optionalcover, no clipping/overlap. Facts and PDFpage role separation confirmed."
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "nickname_hpcsaf",
+    "label": "Please leave this field blank",
+    "value": "",
+    "placeholder": "Enter your text here"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "firstName",
+    "label": "First Name *",
+    "value": "Daniel",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "lastName",
+    "label": "Last Name *",
+    "value": "Spurr",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "email",
+    "label": "Email *",
+    "value": "danielspurr60@gmail.com",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "phone",
+    "label": "Phone *",
+    "value": "4374321860",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "FabricTextField-376",
+    "label": "Address *",
+    "value": "35 Little Avenue",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "FabricTextField-377",
+    "label": "City *",
+    "value": "Toronto",
+    "placeholder": null
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "id": "fab-select381",
+    "label": "Province *",
+    "value": "60",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "FabricTextField-379",
+    "label": "Postal Code *",
+    "value": "M9N1K3",
+    "placeholder": null
+  },
+  {
+    "tag": "SELECT",
+    "type": "select-one",
+    "id": "fab-select380",
+    "label": "Country *",
+    "value": "2",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "FabricTextField-383",
+    "label": "Date Available",
+    "value": "02/11/2026",
+    "placeholder": "dd/mm/yyyy"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "desiredPay",
+    "label": "Desired Pay *",
+    "value": "65000",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "websiteUrl",
+    "label": "Website, Blog or Portfolio",
+    "value": "https://sciencedaniel.ca",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "linkedinUrl",
+    "label": "LinkedIn URL",
+    "value": "https://www.linkedin.com/in/danielspurr",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "id": "",
+    "label": "Yes",
+    "value": true,
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "radio",
+    "id": "",
+    "label": "No",
+    "value": false,
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_177",
+    "label": "How many years of professional experience do you have in marketing strategy, research, strategic planning, or a similar role? *",
+    "value": "About two years of paid scientific and policy AI review at Outlier (November 2024 to September 2026), plus current freelance AI evaluation and website projects for two business clients. This is related review and client-delivery experience; I am not claiming four to five years in a marketing-strategy role.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_178",
+    "label": "Please describe your experience working with B2B or technology brands. Include how many years of experience you have, whether it was agency-side or in-house, and the types of clients or industries you supported. *",
+    "value": "I built WordPress websites for two business clients, working from briefs through content revisions and launch. My other paid experience has been scientific and policy AI review. I do not have an agency-side or in-house B2B technology-brand role to report, or a period of employment in one.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_179",
+    "label": "Please describe the types of strategy or research work you have been involved in. This could include competitive audits, market or audience research, messaging and positioning, content audits, ABM, buyer journeys, GTM strategy, SEO/GEO, or campaign strategy. Please indicate your level of involvement. *",
+    "value": "I conducted academic stakeholder research for my MSc dissertation on St Helena’s Blue Belt Programme, using semi-structured interviews, policy documents and NVivo analysis. In separate coursework, I analysed climate-attitudes survey data in SPSS using cross-tabulations and Pearson Chi-Square tests. I carried out the analysis and wrote the findings. My client website work covered briefs, content revisions and launch. My research methods work was academic; I have not led an ABM or GTM strategy programme.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_180",
+    "label": "Tell us about a time you were given a research or marketing problem that wasn't clearly defined. How did you approach it, and what insights or recommendations did you develop? *",
+    "value": "An academic example is my MSc dissertation on St Helena’s Blue Belt Programme. I broke the governance question into research questions about power relations, local economic needs and implementation challenges. I conducted semi-structured stakeholder interviews and analysed them alongside policy documents, using NVivo. I identified resource constraints, limited local capacity and uncertainty in long-term funding, while stakeholders sought greater local autonomy. I argued for context-specific governance that balances local decision-making with external support. I wrote the findings in a 9,850-word dissertation.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_181",
+    "label": "Please describe how you currently use AI tools in your research, marketing, or strategy workflow. Include the tools you use, what you use them for, and how you review or validate the output. *",
+    "value": "My current paid AI work is freelance response evaluation and text revision through DataAnnotation. At Outlier, I reviewed scientific and policy AI outputs against source evidence and project criteria. I checked citations and numerical consistency, then explained corrections to project leads. My hands-on experience centres on evaluating and correcting AI outputs.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_182",
+    "label": "Describe your experience preparing research findings, strategic recommendations, or presentations for clients or internal stakeholders. What was your role in developing the final deliverable? *",
+    "value": "I wrote a 9,850-word MSc dissertation on Blue Belt governance, drawing on stakeholder interviews and policy documents. I conducted the interviews and used NVivo to analyse the material before developing the written findings. In paid Outlier review work, I explained source, citation and numerical corrections to project leads. For two business website clients, I worked from their briefs through content revisions and launch.",
+    "placeholder": null
+  },
+  {
+    "tag": "TEXTAREA",
+    "type": "textarea",
+    "id": "customQuestionAnswers.long_183",
+    "label": "This role involves supporting multiple research, audit, and strategy projects simultaneously. How do you organize your workload, meet deadlines, and maintain accuracy? *",
+    "value": "At Outlier, I handled concurrent assignments with different specifications and deadlines. I worked to the criteria for each assignment, checked claims against sources and reviewed citations and numerical consistency before explaining corrections to project leads. I would use the same brief-by-brief checks for your research and content work, with agreed priorities and deadlines for each workstream.",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "FabricTextField-65",
+    "label": "Link to This Job",
+    "value": "https://intercept.bamboohr.com/careers/45",
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "",
+    "label": "",
+    "value": "",
+    "placeholder": "Search..."
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "",
+    "label": "",
+    "value": "",
+    "placeholder": "Search..."
+  }
+]

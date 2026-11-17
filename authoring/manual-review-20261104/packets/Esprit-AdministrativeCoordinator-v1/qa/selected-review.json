@@ -1,0 +1,13 @@
+{
+  "packetSHA256": "6bfd3270cd155915eaf9108e4369bd56f427390a71029e798d555e2356cd3985",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-04T21:42:00Z",
+  "evidenceRef": "Structured MIME review of selected/exact-gmail-payload.json (SHA-256 b8d4b27b097f6accac77fda6b0c5e59cef5e6b9aa71328312c1b4cd188bd368d), exact source email.txt (SHA-256 fc17f826b965454bb9160532c17e95156ba43287c76c06964ae19746c5ee63e6), and independently reviewed resume PDF; not a native Gmail draft/composer inspection. To and application instructions checked against Esprit-full-published-vacancy.txt SHA-256 7d58200fbad4c93cb20577432304977fbcd3d94c92f08f93ca23d65bd2ce06a9.",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "criticalAnswersReviewed": true,
+  "notes": "Exact recipient jobs@espritorchestra.com, candidate From address, role-specific subject, no CC/BCC, one attachment only. Decoded attachment SHA matches the independently reviewed resume. HTML body is the exact escaped paragraph/BR conversion of the normalized email source; it contains all three employer questions/answers and explicit AI-use disclosure. Source requests resume and short answers, permits AI with disclosure, and asks no work-authorization/sponsorship facts; no unsolicited eligibility text appears. strongFit remains false: credible adjacent admin role rather than strongest research lane. No native Gmail draft/composer exists; no send performed."
+}

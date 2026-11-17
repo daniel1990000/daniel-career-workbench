@@ -1,0 +1,19 @@
+{
+  "receiptId": "Deloitte134850-v1-resume-independent-20261103",
+  "uid": "SSJ-20261101-104-Deloitte134850",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-03T05:30:00Z",
+  "sha256": "a8776b20ab9a5b599012f1e6fd7604740204b717188fa853f4d269885de7aa11",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261103/Deloitte134850-current-native.txt",
+  "notes": "One-page, balanced resume accurately separates paid AI review from academic research and client website projects. It reports general SQL/Power BI experience only; no advanced modelling, enterprise analytics, executive dashboard or management claims.",
+  "substantiveResumeStatus": "passed"
+}

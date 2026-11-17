@@ -1,0 +1,22 @@
+{
+  "roleUID": "SSJ-20261101-140-Affirm7804955003",
+  "method": "Native #resume and #cover_letter DOM file-input upload controls, exact local files hashchecked before actual upload. Controls disappeared after upload; actual current form displays both filenames. No independent remote-byte download claimed.",
+  "files": [
+    {
+      "control": "#resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Affirm7804955003-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "b5c65c1dcab536ddd3600ce46d14d2f6a1902918ee75b4334ef715d064094a15",
+      "bytes": 32759,
+      "observedFilename": "Daniel_Spurr_resume.pdf"
+    },
+    {
+      "control": "#cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Affirm7804955003-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "0e95742e4eec0ddc0f88fe52bf97b3086104272e3f6b3ebb55108fd271f9437a",
+      "bytes": 19377,
+      "observedFilename": "Daniel_Spurr_cover_letter.pdf"
+    }
+  ],
+  "finalFormSource": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Affirm7804955003-v1/final-form-current.txt",
+  "finalFormSHA256": "f9c6513c451cfb964d37872cf227ea44e4947f85048947ec059481ef5719cb2f"
+}

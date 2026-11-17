@@ -1,0 +1,243 @@
+[
+  {
+    "id": "first_name",
+    "value": "Daniel",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "First Name*"
+    ]
+  },
+  {
+    "id": "last_name",
+    "value": "Spurr",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Last Name*"
+    ]
+  },
+  {
+    "id": "email",
+    "value": "danielspurr60@gmail.com",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Email*"
+    ]
+  },
+  {
+    "id": "country",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Country*"
+    ],
+    "selectedDisplay": "+1"
+  },
+  {
+    "id": "phone",
+    "value": "(437) 432-1860",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Phone*"
+    ]
+  },
+  {
+    "id": "candidate-location",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Location (City)*"
+    ],
+    "selectedDisplay": "Toronto, Ontario, Canada"
+  },
+  {
+    "id": "company-name-0",
+    "value": "DataAnnotation",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Company name*"
+    ]
+  },
+  {
+    "id": "title-0",
+    "value": "Freelance",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Title*"
+    ]
+  },
+  {
+    "id": "start-date-month-0",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Start date month*"
+    ],
+    "selectedDisplay": "March"
+  },
+  {
+    "id": "start-date-year-0",
+    "value": "2026",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Start date year*"
+    ]
+  },
+  {
+    "id": "end-date-month-0",
+    "value": "",
+    "checked": false,
+    "disabled": true,
+    "labels": [
+      "End date month*"
+    ]
+  },
+  {
+    "id": "end-date-year-0",
+    "value": "",
+    "checked": false,
+    "disabled": true,
+    "labels": [
+      "End date year*"
+    ]
+  },
+  {
+    "id": "current-role-0_1",
+    "value": "1",
+    "checked": true,
+    "disabled": false,
+    "labels": [
+      "Current role"
+    ]
+  },
+  {
+    "id": "school--0",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "School"
+    ]
+  },
+  {
+    "id": "degree--0",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Degree"
+    ]
+  },
+  {
+    "id": "discipline--0",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Discipline"
+    ]
+  },
+  {
+    "id": "question_37449324002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Please describe any need for a reasonable accommodation for this hiring process (no documentation required)."
+    ]
+  },
+  {
+    "id": "question_37449325002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "May we contact your current employer?*"
+    ]
+  },
+  {
+    "id": "question_37449326002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Work Authorization*"
+    ],
+    "selectedDisplay": "I am authorized to work for any employer in the country in which this position is based."
+  },
+  {
+    "id": "question_37449327002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Please review the linked document:*"
+    ],
+    "selectedDisplay": "I acknowledge that I have read and understood the terms of the Lyft Candidate Privacy Notice."
+  },
+  {
+    "id": "question_37449328002[]",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Please share your gender pronouns."
+    ]
+  },
+  {
+    "id": "question_37449329002",
+    "value": "https://www.linkedin.com/in/danielspurr",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "LinkedIn Profile"
+    ]
+  },
+  {
+    "id": "question_37449330002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Have you been employed by Lyft, or any subsidiary, affiliate, or business unit of Lyft, in the past (whether on a full-time or part-time basis)?*"
+    ],
+    "selectedDisplay": "No"
+  },
+  {
+    "id": "question_37449331002",
+    "value": "M9N 1K3",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "Zip / postal code*"
+    ]
+  },
+  {
+    "id": "question_37449332002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "This position is required to work out of a Lyft Office in Toronto, if you do not reside within the country and within commutable proximity to the office, are you open to relocating?*"
+    ],
+    "selectedDisplay": "I already reside within commutable distance to Toronto and am able to work at an On-site Office."
+  },
+  {
+    "id": "question_37449333002",
+    "value": "",
+    "checked": false,
+    "disabled": false,
+    "labels": [
+      "I certify that the facts set forth in this Application for Employment are true and complete to the best of my knowledge. I understand that if I am employed, false statements, omissions or misrepresentations may result in my dismissal. I authorize the Employer to make an investigation of any of the facts set forth in this application and release the Employer from any liability. The employer may contact any provided references. *"
+    ]
+  }
+]

@@ -1,0 +1,223 @@
+{
+  "uid": "SSJ-20261101-043-WSIB1203",
+  "employer": "Workplace Safety and Insurance Board (WSIB)",
+  "requisition": "1203",
+  "destination": "https://wsib-iaepup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1203",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "d40746713f6dd1142b0ccb77dc87b0f129c54c5187c5fa82d9cf96f61c50b95f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "a5104d44c641a8472d39e5537f21a9b877885a339021d30bc13121f147206b89",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/lastName.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/firstName.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/phone.txt",
+      "sha256": "0b0b468fc73a3b6ac4a252cf3137cb7e649d298aee3b7ff05e78a382180603ca",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Phone Number"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/phoneCode.txt",
+      "sha256": "2be5b899a1b7fe4a747baeb088f0b554b89c67772af1a62dbb8b6b890e5e85aa",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Country code"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/country.txt",
+      "sha256": "68ed9eb7f6c5973ed46f3c15cbc48607501042bf4a85e675d563ef1759fbcf80",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Country *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/address.txt",
+      "sha256": "604ce66c88de871d64b8b7634d73e2b2e7e39962be4ee4121229930036d30cc8",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Address Line 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/province.txt",
+      "sha256": "5c9ae84a3d43a44106c0c72f09882269521baee565fe7119fb776494e5465027",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Province *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/postal.txt",
+      "sha256": "9c30d98d38ae44903115e2638096405a4abe31b0b13710f2e26d23dff379dd60",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "Postal Code *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/city.txt",
+      "sha256": "1c2caf9490b4e296c9ab37221a0fcbfbc6b9b62e3a554fbfdad6d7252a0bd622",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage1-source.txt",
+        "sha256": "b7e9c2889a54500a8788679c72c5c580e83d9f07cb237e4f8ca49f4f435a022d",
+        "question": "City *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/CanadaEligible.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Are you legally allowed to work in Canada?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/location.txt",
+      "sha256": "ff7eb0afaf878ff5a29c94a62eace53ec5c4dfe76afd3470cc4d7c54c3e12f41",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Please enter preferred geographic locations. You must enter at least one location."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/salary.txt",
+      "sha256": "5b3f51e287785d5bf4f1d2b4b35c60bd52e11edffe7d3a4a4bf7f98b1627abbe",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "What are your salary expectations?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/LinkedIn.txt",
+      "sha256": "db80e058c4c6a0bd268d9321538f74af948103aeda3e3a2df5edd9a1296bc1e4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage3-source.txt",
+        "sha256": "302f12319f4d1f137a1999ef5e85a565741b5e4ff47b67b4715b75f536a1536f",
+        "question": "Link 1"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/jobUpdates.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage3-source.txt",
+        "sha256": "302f12319f4d1f137a1999ef5e85a565741b5e4ff47b67b4715b75f536a1536f",
+        "question": "I agree to receive updates about new job opportunities."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/signature.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage3-source.txt",
+        "sha256": "302f12319f4d1f137a1999ef5e85a565741b5e4ff47b67b4715b75f536a1536f",
+        "question": "Please sign below with your first and last name."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/work-DataAnnotation.txt",
+      "sha256": "346973af691f153504390b05e3a843bcffd8905a204a0360d24e1bc804a3a913",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Please enter details about your work experience and education."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/work-Outlier.txt",
+      "sha256": "a87d9ce6b49e7072cf58977199535a1402c03d6a8e1fd89b4bbaf0ef825f5978",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Please enter details about your work experience and education."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/education-KCL.txt",
+      "sha256": "20dd29ff6af84d525536f6a137d3154e165389a0bd37da0b5bd8a38fbbfa5613",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Please enter details about your work experience and education."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/answers/education-Greenwich.txt",
+      "sha256": "914b7ae7fcc76fb3ee57bd211b7adb64f5eba41c9bed287afc01a3a1a1ebc313",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/WSIB1203-v1/final-stage2-source.txt",
+        "sha256": "c4c73a72f64a6e976896103df1fd2122e42306e54e9338c925d518c0a0877a43",
+        "question": "Please enter details about your work experience and education."
+      }
+    }
+  ]
+}

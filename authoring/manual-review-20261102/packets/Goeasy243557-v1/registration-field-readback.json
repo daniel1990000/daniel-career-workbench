@@ -1,0 +1,49 @@
+[
+  {
+    "id": "candidate_email",
+    "type": "text",
+    "value": "danielspurr60@gmail.com"
+  },
+  {
+    "id": "candidate_first_name",
+    "type": "text",
+    "value": "Daniel"
+  },
+  {
+    "id": "candidate_last_name",
+    "type": "text",
+    "value": "Spurr"
+  },
+  {
+    "id": "candidate_primary_phone",
+    "type": "text",
+    "value": "4374321860"
+  },
+  {
+    "id": "",
+    "type": "text",
+    "value": ""
+  },
+  {
+    "id": "autocomplete",
+    "type": "text",
+    "value": "35 Little Avenue, York, Toronto, ON, Canada"
+  },
+  {
+    "id": "candidate_is_internal_true",
+    "type": "radio",
+    "value": "true",
+    "checked": false
+  },
+  {
+    "id": "candidate_is_internal_false",
+    "type": "radio",
+    "value": "false",
+    "checked": true
+  },
+  {
+    "id": "candidate_submit",
+    "type": "submit",
+    "value": "Create Account"
+  }
+]

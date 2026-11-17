@@ -1,0 +1,162 @@
+[
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "app-header-icon-button app-header__close"
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "Yes",
+    "value": "",
+    "pressed": null,
+    "checked": "true",
+    "cls": "cx-select-pill-section cx-select-pill-section--selected\n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "No",
+    "value": "",
+    "pressed": null,
+    "checked": "false",
+    "cls": "cx-select-pill-section \n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "Toronto",
+    "value": "",
+    "pressed": "true",
+    "checked": null,
+    "cls": "cx-select-pill-section cx-select-pill-section--selected\n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "Hamilton",
+    "value": "",
+    "pressed": "false",
+    "checked": null,
+    "cls": "cx-select-pill-section \n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "Ottawa",
+    "value": "",
+    "pressed": "false",
+    "checked": null,
+    "cls": "cx-select-pill-section \n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "Waterloo",
+    "value": "",
+    "pressed": "false",
+    "checked": null,
+    "cls": "cx-select-pill-section \n                                        "
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "London",
+    "value": "",
+    "pressed": "false",
+    "checked": null,
+    "cls": "cx-select-pill-section \n                                        "
+  },
+  {
+    "id": "300000005286714-9",
+    "tag": "TEXTAREA",
+    "name": "300000005286714",
+    "text": "",
+    "value": "80000",
+    "pressed": null,
+    "checked": null,
+    "cls": "input-row__control input-row__control--autoheight"
+  },
+  {
+    "id": "",
+    "tag": "TEXTAREA",
+    "name": "",
+    "text": "",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "input-row__control input-row__control--autoheight input-row__control--helper"
+  },
+  {
+    "id": "",
+    "tag": "TEXTAREA",
+    "name": "",
+    "text": "",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "input-row__control input-row__control--autoheight input-row__control--helper"
+  },
+  {
+    "id": "",
+    "tag": "TEXTAREA",
+    "name": "",
+    "text": "",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "input-row__control input-row__control--helper"
+  },
+  {
+    "id": "timeline-add-experience-button",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "ADD EXPERIENCE",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "work-and-education-timeline-add-button timeline-work-add-button apply-flow-profile-item-button apply-flow-profile-item-button--add"
+  },
+  {
+    "id": "timeline-add-education-button",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "ADD EDUCATION",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "work-and-education-timeline-add-button timeline-education-add-button apply-flow-profile-item-button apply-flow-profile-item-button--add"
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "BACK",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "button apply-flow-pagination__button text-color-secondary"
+  },
+  {
+    "id": "",
+    "tag": "BUTTON",
+    "name": "",
+    "text": "NEXT",
+    "value": "",
+    "pressed": null,
+    "checked": null,
+    "cls": "button apply-flow-pagination__button theme-color-1 focused-tooltip"
+  }
+]

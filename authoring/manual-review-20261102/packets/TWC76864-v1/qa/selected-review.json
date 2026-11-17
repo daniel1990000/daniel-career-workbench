@@ -1,0 +1,30 @@
+{
+  "packetSHA256": "5dc31f323cdce7fab1bc9ea1d698dac6731055edf394587d0791b5641bf5d282",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T05:15:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/email.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/submission-envelope.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/selection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/qa/resume.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TWC76864-v1/qa/cover_letter.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/twc-official-jobs-current.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/twc-goodwork-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/marketing-platforms-20261031.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/cira-tools-brc-overtime-20261101.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "Envelope destination, exact subject Development Manager, body, attachment names and hashes agree with the official current jobs page, selection and actual files. The GoodWork listing asks applicants to mention GoodWork.ca, which the email and cover letter do. Body matches the envelope exactly.",
+    "Resume facts checked against profile 2026-11-02.2 and its evidence: WordPress client website work; CRM, email-automation and web-analytics experience; Salesforce personal use; academic dissertation; and paid AI review. No platform tenure, donor fundraising, donor portfolio or staff-management claim appears. The letter and email disclose that fundraising and staff-management experience is still needed. The five-year requirements remain unestablished under the deliberate stretch authorization; this is not a qualification certification.",
+    "Both one-page PDFs are readable and complete, with balanced relevant evidence and no clipping. Every actual rendered page was inspected and each exact PDF hash matches its independent receipt. The email is concise and specific and preflight writing checks pass. No message was sent."
+  ]
+}

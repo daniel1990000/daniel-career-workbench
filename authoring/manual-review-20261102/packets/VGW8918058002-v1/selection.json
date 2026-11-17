@@ -1,0 +1,133 @@
+{
+  "uid": "SSJ-20261101-167-VGW8918058002",
+  "employer": "VGW Canada",
+  "requisition": "8918058002",
+  "destination": "https://job-boards.greenhouse.io/vgw-canada/jobs/8918058002",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "0f46be44485141ec7b9cf5966fb8e76ab4b4bfea21cd0aff48a3c30c38936554",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "24f8a45f6f54a0b2819589d697bbb8c9e0b86a837f80fdaf97955f26ce2cbe26",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/first_name.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/last_name.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/country.txt",
+      "sha256": "5fee30c138b78ff1d31eb518a13b4352a66d8a18f0015d1af5582ad0e381e58f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Country"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/phone.txt",
+      "sha256": "0b0b468fc73a3b6ac4a252cf3137cb7e649d298aee3b7ff05e78a382180603ca",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/candidate-location.txt",
+      "sha256": "cc10408a1bb5bf5d7c32e9e5dabd53ef3c3841eafb58c34227e10b29114d5eaa",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Location (City)"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/question_39012272002.txt",
+      "sha256": "db80e058c4c6a0bd268d9321538f74af948103aeda3e3a2df5edd9a1296bc1e4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "LinkedIn Profile"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/question_39012273002.txt",
+      "sha256": "f337212254c4a1dc47b376b9e3540b6beca8c4b937a0c115962859e688a335cb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Website"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/question_39012274002.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Are you legally eligible to work in Canada on an ongoing basis without requiring employer sponsorship or visa support?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/question_39012275002.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Our team follows a hybrid schedule requiring one day a week in our downtown Toronto office. Are you comfortable with this arrangement?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/answers/question_39012276002.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/VGW8918058002-v1/form-filled-before-review.txt",
+        "sha256": "4581c7b4bbd45b0291331f07bc3dcc6e8b94ad85281892cd3a3aa360472a37a4",
+        "question": "Do you have a proven track record in data science or analytics with a focus on player or user behavior analysis within the gaming, mobile or digital tech sectors?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "uid": "GW-20261101-76857",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-02T05:06:31Z",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/olta-official-work-current.txt",
+  "receiptId": "OLTA76857-v1-resume-20261102-packet-qa",
+  "sha256": "b7159ef197ee0292d0ee51045f9dc5b2de75388cb0dc0e1166fef4748cb8e29f",
+  "substantiveResumeStatus": "passed",
+  "limits": "Standalone resume page was compared directly with reviewed combined-packet page 2. Page dimensions, extracted text and rendered pixels are identical. The earlier independent review assessed content against the current profile and vacancy. Standalone rendering is legible, with no clipping or overlap."
+}

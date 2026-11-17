@@ -1,0 +1,920 @@
+{
+  "schema": "private-role-coverage-v1",
+  "checkedAt": "2026-11-01T19:09:04.422346+00:00",
+  "scope": "Read-only research of assigned 24 screenshot observations. Historical evidence retained from prior research, completed after limits reset. No submissions, forms, browser or tracker changes.",
+  "candidateFactsSource": "/workspace/career-continuation-20261101/career-review/authoring/candidate-profile/versions/2026-11-01.9.json",
+  "sourceBindings": {
+    "/workspace/career-guidelines-20261101/authoring/import-20261101/screenshots/source.json": "32b40dd745d50fff46dc4e89494e56262ff3bd86a7515c9d05eeafe02bd4ae0d",
+    "/workspace/career-continuation-20261101/career-review/authoring/workbench/application-activity.json": "bcab7bc0273966c65087a86dee87cdd5267a843cd2307336eca2399e2791bdb4"
+  },
+  "coverageMeaning": "All 24 researched, not all 24 fully verified. Partial indexed evidence and inaccessible sources explicitly distinguished. No numerical hiring odds or title-only exclusions.",
+  "counts": {
+    "qualification_gap": 16,
+    "unresolved_source": 6,
+    "material_duty_gap": 1,
+    "conditional_review": 1
+  },
+  "covered": 24,
+  "readyEligible": 0,
+  "bestConditionalReview": "SSJ-20261101-183: Altus R0014058. Resolve degree wording, above-CAD50000 salary and exact prior-history identity before packet/action. Distinct from R0013964 screenshot058.",
+  "preservedVariants": [
+    [
+      "SSJ-20261101-172",
+      "SSJ-20261101-173"
+    ],
+    [
+      "SSJ-20261101-113",
+      "SSJ-20261101-119"
+    ]
+  ],
+  "restrictions": "No LinkedIn429 retries or denied/inaccessible route retries; no trust/CA changes, authentication, forms, sends or submissions. Parent owns browser.",
+  "results": [
+    {
+      "screenshotId": "SSJ-20261101-163",
+      "originalObservation": {
+        "id": "SSJ-20261101-163",
+        "employer": "BLAZESOFT",
+        "role": "Senior Data Analyst (Gaming)",
+        "location": "Vaughan, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_indexed_partial",
+      "assessment": "Indexed employer text asks 4–5 years and SQL/complex queries. SQL and this specialized experience are not established. Full career page returned an empty JavaScript shell; other requirements and pay remain unverified.",
+      "primarySources": [
+        "https://jobs.blazesoft.ca/jobs/careers/731784000017750353/Senior-Data-Analyst-Gaming-?source=CareerSite"
+      ],
+      "candidateRequisition": "731784000017750353",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "4b7d6c5746d562909f4e",
+          "employer": "BLAZESOFT",
+          "title": "Social Media Manager",
+          "state": "human_verification_required",
+          "confirmedSubmitted": false,
+          "doNotRepeat": false
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-165",
+      "originalObservation": {
+        "id": "SSJ-20261101-165",
+        "employer": "Tangerine",
+        "role": "Manager, Client Insights - 18-month contract - Tangerine",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Requires three years hands-on client insights, banking/retail-credit knowledge, SQL/BigQuery/SAS data mining, dashboard tools and expert Excel/PowerPoint automation. These are not established. A secondary closed label conflicts with current employer LinkedIn Apply display; no closure conclusion.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/manager-client-insights-18-month-contract-tangerine-at-tangerine-4474612945"
+      ],
+      "candidateRequisition": "268504",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-166",
+      "originalObservation": {
+        "id": "SSJ-20261101-166",
+        "employer": "EverCommerce",
+        "role": "EverPro - Senior Associate, Planning and Insights (Remote, Ontario/Canada)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "4 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Requires 5+ years startup operations/finance/strategy/consulting, expert financial modelling, SaaS metrics, BI and SQL/Python/R. Paid AI evaluation and academic research do not establish these requirements. Remote Ontario explicitly stated.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/everpro-senior-associate-planning-and-insights-remote-ontario-canada-at-evercommerce-4482194370"
+      ],
+      "candidateRequisition": "R-106405",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-167",
+      "originalObservation": {
+        "id": "SSJ-20261101-167",
+        "employer": "VGW",
+        "role": "Senior Insights Analyst (Player Analytics and Economy)",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "5 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Requires six or more years working with SQL/Python and large databases, analytics/player-behaviour experience and BI skills. Work concerns player retention, virtual economies and experiments. These technical and experience requirements are not established.",
+      "primarySources": [
+        "https://job-boards.greenhouse.io/vgw-canada/jobs/8918058002"
+      ],
+      "candidateRequisition": "8918058002",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD125000–138500",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-168",
+      "originalObservation": {
+        "id": "SSJ-20261101-168",
+        "employer": "Viral Nation",
+        "role": "Analytics Lead",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_ccdb2d5a65f881919c859b26e9c921ff"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Requires 7–10+ years research/analytics/measurement, regression and marketing modelling, Python/SQL/cloud data skills and leadership. These requirements are not established. Canada posting is distinct from US 5083660007.",
+      "primarySources": [
+        "https://job-boards.greenhouse.io/viralnation/jobs/5083011007"
+      ],
+      "candidateRequisition": "5083011007",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD110000–140000 base",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-169",
+      "originalObservation": {
+        "id": "SSJ-20261101-169",
+        "employer": "Autodesk",
+        "role": "Principal People Insights Partner",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "1 day ago"
+        ],
+        "sourceIDs": [
+          "libfile_bbc24cea852881919a8fd168c1948d7c",
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [
+          "Bottom of card clipped; posting age not visible"
+        ],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_indexed_partial",
+      "assessment": "Official indexed posting states minimum 8+ years in a related role. This people-insights experience is not established. Full requirements and compensation were not captured; decision is based on stated experience, not title.",
+      "primarySources": [
+        "https://jobs.autodesk.com/careers/job/1443153611341-principal-people-insights-partner-amer-canada-ontario-toronto-university-ave?domain=autodesk.com"
+      ],
+      "candidateRequisition": "26WD101077",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-170",
+      "originalObservation": {
+        "id": "SSJ-20261101-170",
+        "employer": "Fitch Ratings",
+        "role": "Structured Finance - Structured Credit &amp; CLOs, Associate Director (Toronto)",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_bbc24cea852881919a8fd168c1948d7c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Requires four or more years financial-industry experience and relevant quantitative education. CLO/structured-finance experience preferred; programming is only an asset. Duties include credit modelling and ratings committees. Required financial experience is not established.",
+      "primarySources": [
+        "https://careers.fitch.group/job/Toronto-Structured-Finance-Structured-Credit-%26-CLOs%2C-Associate-Director-%28Toronto%29-ON/1426154933/"
+      ],
+      "candidateRequisition": "50429",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "85f81bda6f1bfe79b0e5",
+          "employer": "Fitch Ratings",
+          "title": "Sustainability Analyst (TOR)",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-171",
+      "originalObservation": {
+        "id": "SSJ-20261101-171",
+        "employer": "Autodesk",
+        "role": "AI Capability &amp; Value Strategy Lead",
+        "location": "Toronto, ON (On-site)",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_bbc24cea852881919a8fd168c1948d7c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_indexed_partial",
+      "assessment": "Official indexed text states minimum seven years across strategy-related work. This experience is not established. Direct employer page was inaccessible; no retry. Other criteria not fully verified.",
+      "primarySources": [
+        "https://jobs.autodesk.com/careers/job/1443154068067-ai-capability-value-strategy-lead-amer-canada-ontario-toronto-university-ave?domain=autodesk.com"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD129000–189200 base; primary indexed",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-172",
+      "originalObservation": {
+        "id": "SSJ-20261101-172",
+        "employer": "Affirm",
+        "role": "Analytics Lead, Full Stack (Strategic Revenue Insights)",
+        "location": "Toronto, ON (Remote)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_bbc24cea852881919a8fd168c1948d7c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Canada-remote posting requires five years analytical work and strong SQL/data visualization. Python is a plus, not a mandatory requirement. SQL and stated tenure are not established. Toronto screenshot identity is a probable mapping, not requisition proof.",
+      "primarySources": [
+        "https://job-boards.greenhouse.io/affirm/jobs/7871458003"
+      ],
+      "candidateRequisition": "7871458003",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD145000–205000 base",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-173",
+      "originalObservation": {
+        "id": "SSJ-20261101-173",
+        "employer": "Affirm",
+        "role": "Analytics Lead, Full Stack (Strategic Revenue Insights)",
+        "location": "Oshawa, ON (Remote)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_bbc24cea852881919a8fd168c1948d7c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Same current Canada-remote candidate posting as Toronto observation, requiring five years analytical work and strong SQL/data visualization. Neither is established. Keep Oshawa observation separate until screenshot-to-requisition identity is proved.",
+      "primarySources": [
+        "https://job-boards.greenhouse.io/affirm/jobs/7871458003"
+      ],
+      "candidateRequisition": "7871458003",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD145000–205000 base",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-174",
+      "originalObservation": {
+        "id": "SSJ-20261101-174",
+        "employer": "Lyft",
+        "role": "Senior Analyst, Executive Chauffeur (Alcove)",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "12 hours ago"
+        ],
+        "sourceIDs": [
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_access_blocked",
+      "assessment": "Employer LinkedIn returned 429 and was not retried. Exact duties, mandatory requirements and salary remain unverified; no exclusion from senior title alone. Secondary differently titled Global Expansion role was not merged.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/senior-analyst-executive-chauffeur-alcove-at-lyft-4404914735"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-175",
+      "originalObservation": {
+        "id": "SSJ-20261101-175",
+        "employer": "Ventum Financial",
+        "role": "Investment Banking Analyst",
+        "location": "Toronto, ON (On-site)",
+        "pay": [
+          "70K CAD/yr - 80K CAD/yr"
+        ],
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_full",
+      "assessment": "Requires at least one year capital-markets work, financial modelling/valuation proficiency and Bloomberg/Capital IQ/FactSet familiarity. DCF, comparables and transaction analysis are core duties. These are not established. Persistent employer posting dates September 2025; live application was not tested.",
+      "primarySources": [
+        "https://ventumfinancial.com/career/investment-banking-analyst/"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-176",
+      "originalObservation": {
+        "id": "SSJ-20261101-176",
+        "employer": "High Liner Foods",
+        "role": "Senior Manager, Insights &amp; Analytics",
+        "location": "Mississauga, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_access_blocked",
+      "assessment": "Employer LinkedIn returned 429 and was not retried. Official index surfaced a differently titled Commercial Insights role that cannot safely be merged. Exact requirements and primary pay remain unverified; no title-only exclusion.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/senior-manager-insights-analytics-at-high-liner-foods-4441645408"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-177",
+      "originalObservation": {
+        "id": "SSJ-20261101-177",
+        "employer": "Fiera Capital",
+        "role": "Analyste, Revenu fixe intégré",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_partial_access_blocked",
+      "assessment": "Official Workday inaccessible; employer LinkedIn returned 429, neither retried. Indexed finance-master wording is incomplete and secondary text admits other fields; no mandatory-degree exclusion. French title does not prove French required. Toronto versus Montreal variant and full requirements remain unresolved.",
+      "primarySources": [
+        "https://fieracapital.wd3.myworkdayjobs.com/fr-CA/Career/job/Analyst--Integrated-Fixed-Income_JR-10966-1"
+      ],
+      "candidateRequisition": "JR-10966",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-178",
+      "originalObservation": {
+        "id": "SSJ-20261101-178",
+        "employer": "WP Osborne Executive Search Inc.",
+        "role": "Senior Investment Analyst",
+        "location": "Greater Toronto Area, Canada (On-site)",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_daa0efcb0c408191a6f148ad2d33bb6a"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "material_duty_gap",
+      "evidenceLevel": "primary_recruiter_post_full",
+      "assessment": "For Starlight Investments: two years relevant analysis-intensive work, commerce/finance/related degree and Office skills. Core work is financial underwriting, modelling, acquisitions and debt/capital financing. General analysis may transfer, but these finance duties are not established. Salary only market-competitive; not a categorical senior-title exclusion.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/senior-investment-analyst-at-wp-osborne-executive-search-inc-4476312224"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-179",
+      "originalObservation": {
+        "id": "SSJ-20261101-179",
+        "employer": "dentsu",
+        "role": "Senior Analyst, Media Effectiveness",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "5 days ago"
+        ],
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Requires 3–5+ years marketing/media analytics or BI, strong SQL, cloud-data tools, regression, digital measurement and dashboards. Python/R preferred, not mandatory. These core skills are not established. Different from submitted Analyst R1132622 and bilingual Montreal R1129845.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/senior-analyst-media-effectiveness-at-dentsu-4475119851"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD65000–77000",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "5b86c1d33fee0d6d82c2",
+          "employer": "Dentsu Creative",
+          "title": "Account Coordinator",
+          "state": "account_access_required",
+          "confirmedSubmitted": false,
+          "doNotRepeat": false
+        },
+        {
+          "uid": "4cdbd30b343357bda14a",
+          "employer": "dentsu",
+          "title": "Coordinator, Client Operations",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        },
+        {
+          "uid": "5fc073343f1736feff39",
+          "employer": "dentsu",
+          "title": "Buyer, Digital",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        },
+        {
+          "uid": "3d204c642ffdcbf7ec2e",
+          "employer": "dentsu",
+          "title": "Analyst, Media Effectiveness",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-180",
+      "originalObservation": {
+        "id": "SSJ-20261101-180",
+        "employer": "Morningstar",
+        "role": "Senior Analyst, North American Corporate Real Estate Ratings - Toronto",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_indexed_partial",
+      "assessment": "Exact Workday identity found and indexed minimum three years visible, but full qualifying experience wording was not captured from primary text. Secondary credit/real-estate descriptions suggest a gap but do not justify a definitive primary-based exclusion. Full criteria/pay remain unresolved.",
+      "primarySources": [
+        "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Toronto/Senior-Analyst--North-American-Corporate-Real-Estate-Ratings---Toronto_REQ-057782"
+      ],
+      "candidateRequisition": "REQ-057782",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-181",
+      "originalObservation": {
+        "id": "SSJ-20261101-181",
+        "employer": "Viral Nation",
+        "role": "Sr. Analyst, Business Intelligence",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_ats_full",
+      "assessment": "Requires five years marketing/data analytics and proficiency in Python/R/SQL or similar scripting. Marketing degree is acceptable and masters preferred; media/cloud/brand-lift experience preferred. Required programming and specialized tenure are not established. Canada posting distinct from US 5172630007.",
+      "primarySources": [
+        "https://job-boards.greenhouse.io/viralnation/jobs/5172133007"
+      ],
+      "candidateRequisition": "5172133007",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD80000–95000",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-182",
+      "originalObservation": {
+        "id": "SSJ-20261101-182",
+        "employer": "Scribd, Inc.",
+        "role": "Lead Product Analyst, Content Supply &amp; Understanding",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_indexed_partial_shell",
+      "assessment": "Official Ashby returned a JavaScript shell. Indexed text describes SQL-backed metrics and ambiguous analytical questions but full mandatory requirements, Toronto eligibility and pay were not verified. Do not infer disqualification solely from Lead title or treat as eligible.",
+      "primarySources": [
+        "https://jobs.ashbyhq.com/ScribdInc/466ac6e8-3738-4fc0-ba55-1975dd89ae70"
+      ],
+      "candidateRequisition": "466ac6e8-3738-4fc0-ba55-1975dd89ae70",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "b238f87235df995115e1",
+          "employer": "BD",
+          "title": "Marketing Operations Associate MMS",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-183",
+      "originalObservation": {
+        "id": "SSJ-20261101-183",
+        "employer": "Altus Group",
+        "role": "Real Estate Valuation Advisory, Analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "14 hours ago"
+        ],
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "conditional_review",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Toronto hybrid role asks related real-estate/finance/economics degree or diploma, Excel VLOOKUP/pivot tables and clear writing; previous commercial real-estate work is an asset. Supported Excel/writing evidence aligns. Marketing degree equivalence remains unresolved. Cash-flow modelling/ARGUS are duties, not stated prior proficiency requirements; do not invent them. Base range spans below the above-50k floor. Strongest conditional review lead, not ready.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/real-estate-valuation-advisory-analyst-at-altus-group-4475255977"
+      ],
+      "candidateRequisition": "R0014058",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD45000–75000 base",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-184",
+      "originalObservation": {
+        "id": "SSJ-20261101-184",
+        "employer": "Arterra Wines Canada",
+        "role": "Senior Go-To-Market Analyst",
+        "location": "Mississauga, ON",
+        "pay": null,
+        "date": null,
+        "sourceIDs": [
+          "libfile_6ad53a0e86788191af98ba3eeea6c760"
+        ],
+        "uncertainty": [
+          "Bottom of card clipped; posting age not visible"
+        ],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Requires university degree, three years similar work, financial planning/pricing/promotion analysis, Excel/Power BI power-user skills and syndicated retail data knowledge. SQL is an asset in one bullet, not sole rejection reason. Required Power BI and pricing experience are not established.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/senior-go-to-market-analyst-at-arterra-wines-canada-4478165973"
+      ],
+      "candidateRequisition": "R-13622",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD75072–103224 budgeted base range",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-106",
+      "originalObservation": {
+        "id": "SSJ-20261101-106",
+        "employer": "Raymond James Ltd.",
+        "role": "Portfolio Advisory Associate",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_fc5f21fa99d0819184abe5eeb251f904"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "Requires 1–3 years financial-services/investment research or portfolio support, finance/economics degree and CFA enrollment/completion. Fundamental/quantitative analysis and Office expected. French/Bloomberg/Python are assets, not mandatory. CFA and financial experience are not established.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/portfolio-advisory-associate-at-raymond-james-ltd-4479881480"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD68000–73000 plus bonus",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "9a51d578792fe4db276b",
+          "employer": "TD",
+          "title": "Corporate Communications Associate II",
+          "state": "current_exact_vacancy_unavailable",
+          "confirmedSubmitted": false,
+          "doNotRepeat": false
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-113",
+      "originalObservation": {
+        "id": "SSJ-20261101-113",
+        "employer": "CI Financial",
+        "role": "Investment Analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 month ago"
+        ],
+        "sourceIDs": [
+          "libfile_be5e7f9f8f608191b029761d23357626",
+          "libfile_d5b80d298f44819180b5c3ce240e7b62"
+        ],
+        "uncertainty": [
+          "Bottom clipped; repeated in 29355"
+        ],
+        "jobIDs": null
+      },
+      "decision": "unresolved_source",
+      "evidenceLevel": "primary_indexed_partial",
+      "assessment": "Toronto Investment Analyst candidate Workday JR6115 located, but complete primary requirements and exact mapping were not captured. North York employer posting has same title and plausible related content, not enough to merge screenshot variants. Investment expertise appears required in indexed text; exact tenure/pay for this Toronto record remain unverified.",
+      "primarySources": [
+        "https://ci.wd3.myworkdayjobs.com/en-US/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Investment-Analyst_JR6115"
+      ],
+      "candidateRequisition": "JR6115",
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": null,
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "9458411b40db8c873ef0",
+          "employer": "CI Financial",
+          "title": "Digital Marketing Coordinator",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    },
+    {
+      "screenshotId": "SSJ-20261101-119",
+      "originalObservation": {
+        "id": "SSJ-20261101-119",
+        "employer": "CI Financial",
+        "role": "Investment Analyst",
+        "location": "North York, ON",
+        "pay": null,
+        "date": [
+          "2 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_d99020539954819196652fdfe8b63553"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "decision": "qualification_gap",
+      "evidenceLevel": "primary_employer_post_full",
+      "assessment": "North York employer post requires business-related four-year degree or equivalent, 2–5 years investment-market expertise, financial statements/valuation knowledge, advanced Excel and market-data platforms. CFA and Python/SQL/VBA/Power BI are assets. Core investment expertise is not established. Four days onsite. Exact mapping to Toronto JR6115 remains unproved.",
+      "primarySources": [
+        "https://ca.linkedin.com/jobs/view/investment-analyst-at-ci-financial-4461304468"
+      ],
+      "candidateRequisition": null,
+      "requisitionMapping": "Current public posting candidate; screenshot has no requisition, so identity is not proved solely by title/location.",
+      "verifiedCompensation": "CAD115000–140000 base",
+      "screenshotCompensationIsNotPrimaryVerified": true,
+      "relatedExistingRecords": [
+        {
+          "uid": "9458411b40db8c873ef0",
+          "employer": "CI Financial",
+          "title": "Digital Marketing Coordinator",
+          "state": "portal_submitted_receipt_confirmed",
+          "confirmedSubmitted": true,
+          "doNotRepeat": true
+        }
+      ],
+      "exactExistingMatch": "No exact requisition match established in canonical records; not independent Gmail verification and not proof unsent.",
+      "applicationReady": false,
+      "submitted": false,
+      "liveApplicationScreening": "Not inspected; no form actions."
+    }
+  ]
+}

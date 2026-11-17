@@ -1,0 +1,27 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "6bfd3270cd155915eaf9108e4369bd56f427390a71029e798d555e2356cd3985",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/email.txt",
+      "sha256": "fc17f826b965454bb9160532c17e95156ba43287c76c06964ae19746c5ee63e6",
+      "warnings": [
+        "Review email length against the 75–100-word target; retain required content."
+      ]
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "1813e5f859f710d3291a59e0f6de6b8c5bc7bea441456723cffa78c8f392e639",
+      "warnings": []
+    }
+  ],
+  "criticalAnswers": {
+    "status": "passed",
+    "checkedAnswers": 0,
+    "answers": [],
+    "limits": "Checks declared meaning, selected bytes and bound facts. Human review must verify question polarity, country and source applicability. It cannot read ATS-stored answers or prevent employer rejection."
+  },
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

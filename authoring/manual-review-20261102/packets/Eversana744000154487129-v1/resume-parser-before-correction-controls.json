@@ -1,0 +1,299 @@
+[
+  {
+    "role": "textbox",
+    "name": "LinkedIn",
+    "tag": "INPUT",
+    "id": "linkedin-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Facebook",
+    "tag": "INPUT",
+    "id": "facebook-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "X (fka Twitter)",
+    "tag": "INPUT",
+    "id": "twitter-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Website",
+    "tag": "INPUT",
+    "id": "website-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "First name",
+    "tag": "INPUT",
+    "id": "first-name-input",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Last name",
+    "tag": "INPUT",
+    "id": "last-name-input",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Email",
+    "tag": "INPUT",
+    "id": "email-input",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Confirm your email",
+    "tag": "INPUT",
+    "id": "confirm-email-input",
+    "type": "email",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Let the company know about your interest working there",
+    "tag": "TEXTAREA",
+    "id": "hiring-manager-message-input",
+    "type": null,
+    "value": "Dear Hiring Team,\n\nI\u2019m applying for Associate Manager, Market Access & Pricing. At Outlier, I reviewed scientific and policy AI outputs against source evidence and project criteria, checked citations and numerical consistency, and explained corrections to project leads. I handled concurrent assignments with different specifications and deadlines. Your emphasis on critically appraising literature and data sources, then summarizing findings for project leads, interests me.\n\nI hold a climate-policy MSc and a Marketing Management BA. For my 9,850-word St Helena Blue Belt dissertation, I conducted stakeholder interviews and analysed the material in NVivo alongside policy documents. In separate survey coursework, I used SPSS demographic tables, cross-tabulations and Pearson Chi-Square tests, assessing survey design and response exclusions. I also built WordPress websites for two business clients, working from briefs through content revisions and launch. I have used Excel PivotTables and VLOOKUP, along with PowerPoint.\n\nI\u2019m really interested in the role and I\u2019d love to hear back.\n\nKind regards,\nDaniel",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Description",
+    "tag": "TEXTAREA",
+    "id": "exp-desc-b46ef338-8ae9-4e31-b2e2-1c427a346f98",
+    "type": null,
+    "value": "Freelance                    * Evaluate AI responses and revise text.",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Description",
+    "tag": "TEXTAREA",
+    "id": "exp-desc-e6dcda22-d0d8-4c8e-98bb-0c08b3ff1f2c",
+    "type": null,
+    "value": "PROJECTS           St Helena Blue Belt governance                                                      2024                    MSc dissertation | Academic research                    * Investigated governance and stakeholder perspectives in St Helena's Blue Belt                      Programme for a 9,850-word dissertation.                    * Conducted semi-structured stakeholder interviews and analysed interview material in                      NVivo alongside policy documents.",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Description",
+    "tag": "TEXTAREA",
+    "id": "exp-desc-b596aa2a-71dd-421b-b0f4-b232fd60532e",
+    "type": null,
+    "value": "MSc coursework | Academic research                    * Analysed climate-attitudes survey data in IBM SPSS using demographic tables,                      cross-tabulations and Pearson Chi-Square tests assessed survey design and response                      exclusions.                    Business website projects                    Freelance Client Experience                    * Built WordPress websites for two business clients, working from briefs through                      content revisions and launch.",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Phone number",
+    "tag": "INPUT",
+    "id": "spl-form-element_5",
+    "type": "tel",
+    "value": "437 432 1860",
+    "required": true
+  },
+  {
+    "role": "checkbox",
+    "name": "I currently work here",
+    "tag": "INPUT",
+    "id": "",
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "checkbox",
+    "name": "I currently work here",
+    "tag": "INPUT",
+    "id": "",
+    "type": "checkbox",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "checkbox",
+    "name": "I currently work here",
+    "tag": "INPUT",
+    "id": "",
+    "type": "checkbox",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "combobox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "spl-form-element_10",
+    "type": "text",
+    "value": "Toronto",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Country code",
+    "tag": "BUTTON",
+    "id": "spl-form-element_12",
+    "type": null,
+    "value": "Canada +1",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "From",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "03/2026",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "To",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "From",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "01/2024",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "To",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "From",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "01/2024",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "To",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Office location",
+    "tag": "INPUT",
+    "id": "spl-form-element_26",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Office location",
+    "tag": "INPUT",
+    "id": "spl-form-element_33",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Office location",
+    "tag": "INPUT",
+    "id": "spl-form-element_40",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Title",
+    "tag": "INPUT",
+    "id": "spl-form-element_25",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Company",
+    "tag": "INPUT",
+    "id": "spl-form-element_24",
+    "type": "text",
+    "value": "DataAnnotation",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Title",
+    "tag": "INPUT",
+    "id": "spl-form-element_32",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Company",
+    "tag": "INPUT",
+    "id": "spl-form-element_31",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Title",
+    "tag": "INPUT",
+    "id": "spl-form-element_39",
+    "type": "text",
+    "value": null,
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Company",
+    "tag": "INPUT",
+    "id": "spl-form-element_38",
+    "type": "text",
+    "value": null,
+    "required": false
+  }
+]

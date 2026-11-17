@@ -1,0 +1,74 @@
+[
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "2026",
+    "selected": "2026"
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "3",
+    "selected": "March"
+  },
+  {
+    "type": "checkbox",
+    "label": "Current",
+    "value": true,
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Year",
+    "value": "",
+    "selected": ""
+  },
+  {
+    "type": "select-one",
+    "label": "Month",
+    "value": "",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "Company Name\u2009*",
+    "value": "DataAnnotation",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "Job Title\u2009*",
+    "value": "Freelance",
+    "selected": null
+  },
+  {
+    "type": "text",
+    "label": "City",
+    "value": "",
+    "selected": null
+  },
+  {
+    "type": "select-one",
+    "label": "Country\u2009*",
+    "value": "CA",
+    "selected": "Canada"
+  },
+  {
+    "type": "select-one",
+    "label": "Province\u2009*",
+    "value": "ON",
+    "selected": "Ontario"
+  },
+  {
+    "type": "textarea",
+    "label": "Description",
+    "value": "Evaluate AI responses and revise text. Freelance remote work in Ontario, Canada.",
+    "selected": null
+  },
+  {
+    "type": "textarea",
+    "label": "",
+    "value": "x",
+    "selected": null
+  }
+]

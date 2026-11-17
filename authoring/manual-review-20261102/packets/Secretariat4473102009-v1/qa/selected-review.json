@@ -1,0 +1,33 @@
+{
+  "packetSHA256": "4a06e539ebd63273a901c6b5f965f4c983ab1b9224f334c35b0ade783a739e4e",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T04:45:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/final-form-readback.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/form-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/native-upload-selected.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/selection-notes.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/qa/final-form-top.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Secretariat4473102009-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/secretariat4473102009-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/continuation-sixth-confirmations-20261030.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/education-sin-confirmation-20261030.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/address-preferences-20261030.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/application-contact-confirmation-20261018.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "All 21 selected form-answer files match their exact questions and selected values in form-current.txt/final-form-readback.json; preflight confirms all 23 selected item hashes. The two native upload filenames are visible and match the exact reviewed local PDFs and existing one-page independent PDF receipts. Upload file input objects were removed after selection and server-side bytes were not verified, so no server-byte hash is claimed. Parent must recheck the final live form state before any separately authorized submission.",
+    "Required and optional fields were checked against the actual saved form. Preferred first name and referral are blank because optional; no No Referral answer was invented. Canada +1 was explicitly selected and recorded in selection notes; the control rendered +1. The employer asks whether future sponsorship will be required; the No answer matches the current user-saved futureSponsorship answer, with the profile limit that it does not establish indefinite work authorization. No all-qualifications attestation or designation-progress question is present. No financial modelling, valuation, finance experience or designation progress is claimed.",
+    "Education entries use the actual school names and closest available degree and discipline options without renaming the formal degrees: KCL, Master\u2019s Degree, Environmental Studies, attendance years 2023\u20132024; Greenwich, Bachelor\u2019s Degree, Business, years 2019\u20132023. The formal resume retains MSc Climate Change: Environment, Science & Policy, awarded January 2025, and BA (Hons) Marketing Management. Selected dates match sourced attendance years and do not imply the MSc award year.",
+    "Prior Secretariat employment No matches the saved global user response for prior target-employer employment. Job Board is the selected source; current application source is LinkedIn, and no referral is stated. Contact, address, LinkedIn and website values match current profile/candidate evidence.",
+    "The current Greenhouse posting describes a role in valuation and damages and requires relevant professional experience, progress toward a professional designation, financial statement interpretation and financial modelling. Those material fit gaps remain unestablished; documents disclose the need to develop financial modelling/valuation and make no false qualification claim. User authorized truthful experience stretches. The form selection does not assert that all qualifications are met.",
+    "I reinspected both actual rendered PDF page PNGs and the saved form-top PNG. Both PDFs are one page, legible and bound to the same exact hashes as their independent receipts. The resume retains balanced, clearly labelled academic research and paid AI evidence; the cover letter accurately frames transferable research and the finance/valuation gaps. This review is not a submission or eligibility certification."
+  ]
+}

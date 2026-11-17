@@ -1078,3 +1078,54 @@ clearoutreachinstruction; HomeDepotaccountinspectionstillneedsaccess.
 5 November2026 — Unsaved fields and historical receipt recovery | Applied operator controls | Workday CandidateHome showed ISS NotSubmitted and saved uploads, but question choices from the prior unsaved required-question step were blank after restart. Read actual controls, restore sourced choices, retain required unknown blank; do not claim persisted answers or final review. Graham31808 was protected in original screenshot dispositions but absent from canonical ledger; exact Gmail receipt+rejection recovered and deduplicated across all fields before adding one historical row. Fresh aggregator dates did not establish a new requisition. ACP required original non-AI cover: prepare truthful reviewed resume, keep letter unsent pending user wording. Priority high; completion check explicit draft-state and historical-preservation receipts retained, no duplicate submission or count of preparation as new submission.
 
 5 November2026 — Application and backup order | Applied operator controls | Omnicom fullfinalReview and independent18-item critical-answer preflight bound actualCanadaYes, correct2workentries and2PDFs. OptionalEducation schoolpicker returnedNoItems for exactandboundedsearches; removed only newlyaddedoptionalemptyentry throughnormalDelete, degreesremaincompleteinPDFs. FinalSubmit once led to explicitreceipt/Applied28427KP and all6priorAppliedrowsretained. NormalViewApplication omitsquestionanswers/downloadcontrols: recordstoredcontact/work/filenames/sizes but neverclaimbackendCanadaanswer orPDFbytesverified. Run recentmessagecheck before freezingnextbackup toavoid another fullupload/readback when subsequentemployerresponses are found afterward. Prioritymedium; completioncheck unchangedhistoricalrows/PDFs and allnewresponseamendments in verifiedlatestarchive; no application-code change claimed.
+
+
+IMP-037 | 2026-11-17 | High | Implemented; publication verification pending
+Problem: native Sites source lagged GitHub, while the newer verified private
+5 November archive held 443 activity records, 517 PDFs and 41 profile versions.
+Change: reconciled Git history, restored missing immutable evidence and files,
+and validated every archived PDF/profile version and all canonical records.
+Evidence: authoring/search_november16/recovery.json and preservation.json.
+Completion: all 517 PDF hashes, 443 records and 41 profiles remain unchanged;
+four explicit subsequent-response amendments are appended, not replacements.
+Limit: a source snapshot cannot read newer owner browser/D1 application edits.
+
+IMP-038 | 2026-11-17 | High | Implemented; regression and browser checks
+Problem: recovered canonical IDs include non-browser SSJ/DISC identifiers and
+new historical state labels. Old code could omit sent applications or retry holds.
+Change: derive stable browser IDs without rewriting canonical IDs; understand
+verified-email/portal labels; keep missing submission dates unknown; preserve
+newer owner edits; show sourced employer responses/interview completion.
+Repeated URL normalization is cached with a bounded map. No hiring probability
+is inferred. Exact inclusive CAD50,000 floor now agrees with profile2026-11-05.1.
+Completion: email-activity and salary boundary tests, isolated browser journeys
+and runtime identity validation pass. No current owner application write occurs.
+
+IMP-039 | 2026-11-17 | High | Source correction retained; collector hardening proposed
+Problem: six queue API captures combined an entire job board in a single advert
+body. Title matching alone could attach another role's requirements.
+Change: independent review extracted exact requisition objects and quarantined
+mismatched/shell bodies; no unreviewed board body was promoted as a qualified job.
+Evidence: queue-exact-api.json.gz and queue-semantic-final.json.gz in the restart
+authoring directory. Future refinement: require exact requisition/body binding in
+the generic collector. Completion: an injected multi-role board can produce only
+the selected requisition's complete text. That generic hardening is not claimed done.
+
+IMP-040 | 2026-11-17 | High | Search and truthful shortfall reporting implemented
+Problem: the requested100new strong fits were not established after extensive
+source acquisition; old applications, elapsed deadlines, bilingual/licence gates,
+professional tenure and low pay remove many apparently relevant title matches.
+Change: add34new individually screened candidates and one possible-duplicate
+reference; retain69exact independently reviewed PDF pages and role-specific gates.
+Three environmental roles lead the restart page. Show the66-role target shortfall
+explicitly and keep applications/preparation/source observations distinct.
+Completion: exact document receipts, manifest/source links, desktop/mobile filters
+and counts agree. Unreviewed discoveries do not count as qualified new roles.
+
+IMP-041 | 2026-11-17 | High | Patched; release audit required
+Problem: runtime dependency audit identified an existing critical RSC vulnerability
+and associated Next/fast-uri advisories.
+Change: pinned Next16.4.6, React/ReactDOM/RSC19.2.9 and updated fast-uri3.1.9.
+Evidence: committed runtime package manifests and final release audit logs.
+Completion: production build, runtime security tests and both dependency audits
+pass against the exact committed release. No audit suppression or bypass added.

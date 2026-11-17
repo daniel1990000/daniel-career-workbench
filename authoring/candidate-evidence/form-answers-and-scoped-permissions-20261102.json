@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-11-02T17:17:41.605585+00:00",
+  "source": "User question-reply messages in current conversation,2November2026",
+  "answers": {
+    "acostaResend": {
+      "question": "Acosta42977 send again",
+      "exactAnswer": "send again",
+      "interpretedValue": {
+        "authorizedOnce": true,
+        "executed": "17:01:53 UTC",
+        "laterUserCodeVerified": true
+      }
+    },
+    "eyReset": {
+      "question": "May reset only EY candidate account for1753208 preserving3submitted applications?",
+      "exactAnswer": "Yes — reset EY only",
+      "interpretedValue": true
+    },
+    "uhnCheck": {
+      "question": "Authorize and pay for third party Criminal Record Check prior to employment if considered?",
+      "exactAnswer": "Yes, I agree",
+      "interpretedValue": true
+    },
+    "uhnLicence": {
+      "question": "Registered profession licence revoked/reduced/restricted/limited/suspended or regulator inquiry?",
+      "exactAnswer": "No, none of those apply",
+      "interpretedValue": false
+    },
+    "permitExpiry": {
+      "question": "CC&L asks printed start and exact expiry dates",
+      "exactAnswer": "Feb 23 2029",
+      "interpretedValue": "2029-02-23"
+    },
+    "stokLca": {
+      "question": "OneClick LCA expertise and assessments contributed/owned?",
+      "exactAnswer": "idk man",
+      "interpretedValue": null
+    },
+    "deloitteReset": {
+      "question": "May reset only Deloitte Canada for135144 preserving account and2025history?",
+      "exactAnswer": "Yes — reset Deloitte only",
+      "interpretedValue": true
+    },
+    "listReferrals": {
+      "question": "Were any184+55 list roles referred by current employee?",
+      "exactAnswer": "no",
+      "interpretedValue": false
+    },
+    "ventumResend": {
+      "question": "ADP1043 send again",
+      "exactAnswer": "send again",
+      "interpretedValue": {
+        "authorizedOnce": true,
+        "executed": "17:01:54 UTC",
+        "laterUserReportedOnlyWSIBCode": true,
+        "ADPCodeUnavailable": true
+      }
+    },
+    "takedaCoi": {
+      "question": "Outside activity/secondary employment, financial/personal relationships/gifts hospitality conflict?",
+      "exactAnswer": "No conflict to disclose",
+      "interpretedValue": false
+    },
+    "peopleRelationships": {
+      "question": "PeopleCorp subsidiaries family extended/step/inlaw/household or personal relationships?",
+      "exactAnswer": "No",
+      "interpretedValue": false
+    },
+    "highlinerYears": {
+      "question": "Number of years analytics and insights band?",
+      "exactAnswer": "1–3 years",
+      "interpretedValue": "1–3 years"
+    },
+    "wsibResend": {
+      "question": "WSIB1203 send again",
+      "exactAnswer": "send again",
+      "interpretedValue": {
+        "authorizedOnce": true,
+        "executed": "17:01:55 UTC",
+        "laterUserCodeVerified": true,
+        "portalAppliedUnderConsideration": true
+      }
+    },
+    "bmoMistake": {
+      "question": "Own biggest investment mistake and lesson <=250words; posting explicitly says no AI",
+      "exactAnswer": "idk man use ai make it human like",
+      "interpretedValue": null
+    },
+    "dentsuReset": {
+      "question": "May reset only dentsu candidate account R1131860 preserving3historic submissions?",
+      "exactAnswer": "Yes — reset dentsu only",
+      "interpretedValue": true
+    }
+  },
+  "limits": [
+    "Permit start date remains unknown. No OTP values stored. Acosta and WSIB codes used once successfully; WSIB code not used for ADP.",
+    "Stok uncertain answer establishes neither zero nor any OneClick/LCA expertise. BMO reply supplies no actual personal investment mistake.",
+    "1–3 analytics years does not establish advanced Power BI/SQL experience or project facts.",
+    "UHN future conditional check-cost consent is not a payment action or specified amount.",
+    "Resets scoped only to employer named; preserve historical submissions and existing account."
+  ]
+}

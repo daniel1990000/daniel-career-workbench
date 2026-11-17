@@ -1,0 +1,36 @@
+[
+  {
+    "tag": "SELECT",
+    "id": "",
+    "name": "",
+    "type": "select-one",
+    "value": "string:Yes",
+    "selectedText": "Yes",
+    "text": "Yes\nNo\nYes, with restrictions"
+  },
+  {
+    "tag": "SELECT",
+    "id": "",
+    "name": "",
+    "type": "select-one",
+    "value": "string:Yes, I am open to temporary full-time opportunities.",
+    "selectedText": "Yes, I am open to temporary full-time opportunities.",
+    "text": "Yes, I am open to temporary full-time opportunities.\nNo, I am only looking for permanent opportunities."
+  },
+  {
+    "tag": "SELECT",
+    "id": "",
+    "name": "",
+    "type": "select-one",
+    "value": "string:I acknowledge and agree",
+    "selectedText": "I acknowledge and agree",
+    "text": "I acknowledge and agree"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "name": "",
+    "type": "button",
+    "text": "Save and Continue"
+  }
+]

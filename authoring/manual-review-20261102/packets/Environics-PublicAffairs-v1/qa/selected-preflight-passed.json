@@ -1,0 +1,19 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "a7dcde513787a32194557d1fba0450835a98b31f2eef62edc54f1a9c6a9af36d",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/email.txt",
+      "sha256": "223130dc27f8e3005256c650d3f942842c5039dee91eb5b00cc694674eb141e9",
+      "warnings": []
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Environics-PublicAffairs-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "9d9d7aaffa68c556167997cd8a25c18feca89df51aeaa930f7022277b2e1de68",
+      "warnings": []
+    }
+  ],
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

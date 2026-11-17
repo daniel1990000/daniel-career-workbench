@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_ddlDBTitle",
+    "type": "select-one",
+    "value": "Select Title",
+    "labels": [
+      "Title"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBFirstname",
+    "type": "text",
+    "value": "Daniel",
+    "labels": [
+      "First Name"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBSurname2",
+    "type": "text",
+    "value": "Spurr",
+    "labels": [
+      "Surname"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBPreferredname",
+    "type": "text",
+    "value": "",
+    "labels": [
+      "Preferred Name"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBAddress1",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "labels": [
+      "Address"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBAddress2",
+    "type": "text",
+    "value": "",
+    "labels": [
+      "Address Line 2"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBCity",
+    "type": "text",
+    "value": "Toronto",
+    "labels": [
+      "City"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBPostalCode",
+    "type": "text",
+    "value": "M9N 1K3",
+    "labels": [
+      "Postal Code (T9T 9T9)"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_ddlDBCountry",
+    "type": "select-one",
+    "value": "Canada",
+    "labels": [
+      "Country"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_ddlDBProvince",
+    "type": "select-one",
+    "value": "Ontario",
+    "labels": [
+      "Province"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBDayPhone",
+    "type": "text",
+    "value": "4374321860",
+    "labels": [
+      "Daytime phone (1231231234)"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBWorkExtension",
+    "type": "text",
+    "value": "",
+    "labels": [
+      "Ext."
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBEveningPhone",
+    "type": "text",
+    "value": "",
+    "labels": [
+      "Evening phone (1231231234)"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_txtDBEmail",
+    "type": "text",
+    "value": "danielspurr60@gmail.com",
+    "labels": [
+      "Email"
+    ]
+  },
+  {
+    "id": "ctl00_cphContent_ucCandidate_Details_fvwCandidateDetails_ddlEmployeeCheck",
+    "type": "select-one",
+    "value": "No",
+    "labels": [
+      "Are you currently employed by Lakeridge Health?"
+    ]
+  }
+]

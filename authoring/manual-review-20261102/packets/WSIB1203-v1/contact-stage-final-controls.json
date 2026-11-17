@@ -1,0 +1,178 @@
+[
+  {
+    "role": "textbox",
+    "name": "Last Name",
+    "tag": "INPUT",
+    "id": "lastName-11",
+    "type": null,
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "First Name",
+    "tag": "INPUT",
+    "id": "firstName-12",
+    "type": null,
+    "value": "Daniel",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Middle Name",
+    "tag": "INPUT",
+    "id": "middleNames-14",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "radio",
+    "name": "Doctor",
+    "tag": "BUTTON",
+    "id": null,
+    "type": "button",
+    "value": null,
+    "question": "Title",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Miss",
+    "tag": "BUTTON",
+    "id": null,
+    "type": "button",
+    "value": null,
+    "question": "Title",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Mr.",
+    "tag": "BUTTON",
+    "id": null,
+    "type": "button",
+    "value": null,
+    "question": "Title",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Mrs.",
+    "tag": "BUTTON",
+    "id": null,
+    "type": "button",
+    "value": null,
+    "question": "Title",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Ms.",
+    "tag": "BUTTON",
+    "id": null,
+    "type": "button",
+    "value": null,
+    "question": "Title",
+    "checked": "false"
+  },
+  {
+    "role": "textbox",
+    "name": "Email Address",
+    "tag": "INPUT",
+    "id": "email-15",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Phone Number",
+    "tag": "INPUT",
+    "id": null,
+    "type": "tel",
+    "value": "(437) 432-1860",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 1",
+    "tag": "INPUT",
+    "id": "addressLine1-17",
+    "type": null,
+    "value": "35 Little Avenue",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 2",
+    "tag": "INPUT",
+    "id": "addressLine2-18",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 3",
+    "tag": "INPUT",
+    "id": "addressLine3-19",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Address Line 4",
+    "tag": "INPUT",
+    "id": "addressLine4-20",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country code",
+    "tag": "INPUT",
+    "id": "country-codes-dropdownphoneNumber",
+    "type": "text",
+    "value": "+1",
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country",
+    "tag": "INPUT",
+    "id": "country-10",
+    "type": "text",
+    "value": "Canada",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Province",
+    "tag": "INPUT",
+    "id": "region3-21",
+    "type": "text",
+    "value": "ON",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Postal Code",
+    "tag": "INPUT",
+    "id": "postalCode-22",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "city-23",
+    "type": "text",
+    "value": "York",
+    "required": true
+  }
+]

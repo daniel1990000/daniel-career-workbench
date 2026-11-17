@@ -1,0 +1,40 @@
+{
+  "messageId": "1a19a926858b649b",
+  "labels": [
+    "SENT"
+  ],
+  "headers": [
+    {
+      "name": "Subject",
+      "value": "Development Manager"
+    },
+    {
+      "name": "To",
+      "value": "recruitment@torontowildlifecentre.com"
+    },
+    {
+      "name": "From",
+      "value": "danielspurr60@gmail.com"
+    },
+    {
+      "name": "Date",
+      "value": "Mon, 2 Nov 2026 04:44:08 +0000"
+    }
+  ],
+  "exactBody": "Dear Hiring Team,\n\nI’m applying for Development Manager, which I saw on GoodWork.ca. My background combines a Marketing Management BA, climate-policy MSc, client website projects and paid scientific AI review. I’ve worked from business briefs through revisions and launch, and have used CRM and email automation tools. The connection between donor communications and conservation is what interests me about the position. My attached resume and cover letter set out those examples and make clear the fundraising and staff-management experience I have not yet gained.\n\nI’m really interested in the role and I’d love to hear back.\n\nKind regards,\nDaniel\n",
+  "bodyMatchesReviewed": true,
+  "attachments": [
+    {
+      "filename": "Daniel_Spurr_resume.pdf",
+      "bytes": 32361,
+      "sha256": "e69e37351e468cb7d007d6d31651af9c050c67c8cb1b706b7f6f9416f2cde80f",
+      "matchesReviewed": true
+    },
+    {
+      "filename": "Daniel_Spurr_cover_letter.pdf",
+      "bytes": 19580,
+      "sha256": "e7ed15847c785b467c1a938198063d8ae6ae257ae92abc83a92eff1be596fb60",
+      "matchesReviewed": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "9bded90d190fb1e5fa4c032fa7e12e1a4efab237eb30925235eda26f5152163c",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/email.txt",
+      "sha256": "55638b2caa4d83966177167514344994e4164bb22b677725dda6e10472553181",
+      "warnings": []
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "5c5a57d46c51a075d66d207e7e13fdfa5a23196195052bca34a9c8a34587fd8b",
+      "warnings": []
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "0eec4ea8a95ceb63c48ce45f1d27d30b82842360cca32455773cf6b6cb2e06fc",
+      "warnings": []
+    }
+  ],
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

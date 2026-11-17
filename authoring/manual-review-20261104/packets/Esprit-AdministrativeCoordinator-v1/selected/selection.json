@@ -1,0 +1,50 @@
+{
+  "uid": "DISC-20261104-Esprit-AdministrativeCoordinator-20261021",
+  "employer": "Esprit Orchestra",
+  "requisition": "No employer ID; employer-posted October 21, 2026 vacancy, closing November 15, 2026",
+  "destination": "jobs@espritorchestra.com",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "criticalFactsRequired": true,
+  "criticalAnswerChecks": [],
+  "criticalScope": "Email application asks resume and3work/project examples/AI disclosure only; no work-authorization, citizenship or sponsorship question selected. No unsolicited eligibility text.",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/email.txt",
+      "sha256": "fc17f826b965454bb9160532c17e95156ba43287c76c06964ae19746c5ee63e6"
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "1813e5f859f710d3291a59e0f6de6b8c5bc7bea441456723cffa78c8f392e639",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/qa/independent-review-resume.json"
+    }
+  ],
+  "employerQuestionSource": {
+    "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/broader-research-editorial/Esprit-full-published-vacancy.txt",
+    "sha256": "7d58200fbad4c93cb20577432304977fbcd3d94c92f08f93ca23d65bd2ce06a9"
+  },
+  "requiredAnswersIncludedInEmail": [
+    {
+      "question": "Tell us about a time you kept track of a lot of moving pieces at once. How did you do it?",
+      "answer": "At Outlier, I handled concurrent AI review projects with different specifications and deadlines. I checked each assignment against its project criteria and recorded errors and corrections for project leads. I kept the findings tied to the relevant task so the leads could see what needed changing. That work required me to keep separate instructions and deadlines in view while completing the reviews."
+    },
+    {
+      "question": "Tell us about a time you made a mistake at work or school or noticed someone else’s. What did you do next?",
+      "answer": "An example from my Outlier review work is finding unsupported claims and citation errors in scientific AI answers. I checked the source evidence, flagged the problem and explained the correction to the project lead. I used the project criteria to assess the answer and document what needed to change."
+    },
+    {
+      "question": "What’s something you taught yourself to do recently? How did you learn it, what were your challenges in the process and how did you overcome them?",
+      "answer": "I’ve been learning to direct and review AI-assisted application development through my browser-game project at sciencedaniel.ca/play. I used AI for coding assistance and worked through iterations and review. I had to check whether the generated work matched what I wanted, then direct further revisions. I learned through developing the project and reviewing the results; I do not present this as unaided software-engineering experience."
+    }
+  ],
+  "actualEmailPayload": {
+    "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/selected/exact-gmail-payload.json",
+    "sha256": "b8d4b27b097f6accac77fda6b0c5e59cef5e6b9aa71328312c1b4cd188bd368d"
+  },
+  "HTMLTransformation": "Plaintext paragraphs escaped with html.escape, newline->br, p wrappers. Actual HTML body saved in email.html; no hidden content. One attachment only.",
+  "subject": "Application - Administrative Coordinator - Daniel Spurr",
+  "authority": "User requested continued suitable career applications; standing authorized application-email workflow; no added packet owner hold. New discovery separately tracked from239 source observations."
+}

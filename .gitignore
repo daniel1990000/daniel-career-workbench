@@ -115,3 +115,11 @@ authoring/career-ops/runs/2026-10-24T02-29-09-520Z/*
 !authoring/career-ops/runs/2026-10-24T02-29-09-520Z/screening-decisions.json.gz
 !authoring/career-ops/runs/2026-10-24T02-29-09-520Z/result.json
 !authoring/career-ops/runs/2026-10-24T02-29-09-520Z/checkpoint.json
+
+# Completed November restart scan; preserve lossless normalized evidence only.
+authoring/career-ops/runs/2026-11-17T00-16-24-097Z/
+authoring/career-ops/runs/2026-11-17T00-17-06-085Z/*
+!authoring/career-ops/runs/2026-11-17T00-17-06-085Z/boards.json.gz
+!authoring/career-ops/runs/2026-11-17T00-17-06-085Z/screening-decisions.json.gz
+!authoring/career-ops/runs/2026-11-17T00-17-06-085Z/result.json
+!authoring/career-ops/runs/2026-11-17T00-17-06-085Z/checkpoint.json

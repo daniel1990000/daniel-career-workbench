@@ -1,0 +1,12 @@
+{
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T18:08:00Z",
+  "packetSHA256": "20e3218c1d1e052a203f99c8414b36c27ae0e886ac76293ebd7aa894b4244f19",
+  "evidenceRef": "final-form-source.txt; final-form-controls.json; final-form-screen.png",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Independently checked the exact 12 selected items against the fresh final form source, controls, screenshot, selected values, native-upload provenance, current EY 1753208 source, profile/scoped facts, and exact-hash factual/visual receipts for both reviewed PDFs. The live form is Consultant, Strategy & Value Creation (Toronto), req 1753208; the saved earlier EY application history remains preserved and this exact current requisition has no matching prior application in the evidence. Exact contact/address/phone, Canada/Ontario/Toronto, and alumni No match saved facts. Resume and cover filenames are the exact independently reviewed files and their native provenance hashes match; no remote-byte claim is made. Parser-created optional work and education rows were removed through the normal UI; current screenshot shows no invented structured work/education/language history, while the complete CV remains attached. Accommodation response is blank, and the conditional former-name/country field is not filled. The application contains no claim of finance/cash-flow/financial-statement expertise, advanced Excel modeling, consulting/strategy tenure, or executive-client communication experience. Generic SQL/Power BI use, academic survey methods, paid AI review, and client web work are accurately distinguished. No unsupported degree or license is asserted. Submit remains visible but untouched; no application action was taken."
+}

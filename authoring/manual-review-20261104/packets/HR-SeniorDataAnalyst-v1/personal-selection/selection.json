@@ -1,0 +1,63 @@
+{
+  "uid": "SSJ-20261101-065-HRASeniorDataAnalyst",
+  "employer": "HR Associates",
+  "requisition": "No public requisition shown; employer-provided rpid1750913/postid6F4ePdw6PFc",
+  "destination": "https://hire.myavionte.com/app/careers/#/jobs/XL-UDYwVudY/R0VUptAWZls/6F4ePdw6PFc/",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "b8949d4ac3f8096a2f0e5a3ea607afb582b4da176c598e860f6ab61e1e37711f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/qa/independent-review-resume.json",
+      "kind": "resume"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "ead1396f0df7f04f7f15ff8ff79acd803c71b82203346198aa89be923cf33d6f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/qa/independent-review-cover_letter.json",
+      "kind": "cover-letter"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/first.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "First Name *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/last.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "Last Name *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "Email *"
+      }
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/CONTINUED-PURSUIT-AUTHORIZATION.json",
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/HR-SeniorDataAnalyst-current-native.txt",
+    "route": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/HR-SeniorDataAnalyst-actual-apply.txt",
+    "currentStage": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-controls.json",
+    "nativeUpload": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/native-file-stage.json",
+    "candidateEvidence": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/evidence.json"
+  },
+  "limits": "Both reviewed PDFs COMPLETE; three visible parsed fields exact confirmed identity. This review binds PERSONAL stage Continue, potentially final; if further questions appear review them separately before final action. Pre-existing public generic Thankyou is NOT a receipt. Weekly hours/pay/employee terms provisional; cover states full-time employee condition. Screenshot065 probable association only. No Python/advanced SQL/BI or professional data-analyst tenure claims."
+}

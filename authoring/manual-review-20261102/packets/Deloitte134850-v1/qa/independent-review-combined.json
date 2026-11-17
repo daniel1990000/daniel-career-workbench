@@ -1,0 +1,27 @@
+{
+  "receiptId": "Deloitte134850-v1-combined-independent-20261103",
+  "uid": "SSJ-20261101-104-Deloitte134850",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-03T05:08:14Z",
+  "sha256": "82060e812b4fb3d7b58eb3186c8f37f575d1ecf60b3a4bec90722cb81d522130",
+  "pageCount": 2,
+  "pdfPagesInspected": [
+    1,
+    2
+  ],
+  "resumePages": [
+    1
+  ],
+  "coverPages": [
+    2
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.4.json",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261103/Deloitte134850-current-native.txt",
+  "textComparison": "Page 1 and page 2 extracted text each match their independently reviewed standalone source PDF exactly.",
+  "notes": "Viewed both actual rendered pages. Page 1 is the complete balanced one-page CV; page 2 is the concise optional role-specific cover letter. Each page is legible with no clipping or layout defects. The letter truthfully states Toronto and the applicant’s full-time employee preference, and the exact required closing remains intact. No unsupported advanced analytics, finance or tenure claim appears.",
+  "substantiveResumeStatus": "passed"
+}

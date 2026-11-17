@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "41cab4460ab41437d53e59341214b139ae8995798ab1545507dc56359cc37b78",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Agilent4039773-v1/final-review-current.txt",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Reviewed all 13 selected items against the refreshed final review page, current Agilent posting/evidence, current candidate profile and the unchanged exact-hash PDF review receipts. The latest final page records How Did You Hear About Us? as Other; this matches the user-supplied joblist source, while the older My Info transcript is pre-change and is not relied on for that answer. It also records prior Agilent/HP employment No, Daniel Spurr, preferred name No, the supported Toronto address/email/phone, work authorization Yes, optional one-year retention No, gender Male and application data-transfer consent Yes. The candidate is 28, so age 18+ is supported; authorized-to-work and contact facts match the current profile. Both uploaded filenames match the selected, independently reviewed PDFs and native-upload-selected.json binds their exact local paths and hashes; no employer-server hash is claimed. Resume and cover factual, substantive, writing and visual reviews cover their rendered pages. No submission action was taken."
+}

@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte135144-v1/answers/selected-49.txt --kind form-answer
+
+{
+  "kind": "form-answer",
+  "totalWords": 31,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Deloitte135144-v1/answers/selected-49.txt",
+  "sha256": "4885cf1b3af985e77a9c887c6a9b3fb3edf523b6dffdd15be303dee536fab451"
+}

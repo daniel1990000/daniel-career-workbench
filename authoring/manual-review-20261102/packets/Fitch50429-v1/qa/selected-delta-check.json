@@ -1,0 +1,16 @@
+{
+  "packetSHA256": "6496081888e5f1c46f4c799941fdb709c5044ba1a8537551c49cf677f3f41f23",
+  "reviewer": "/root/packet_qa",
+  "checkedAt": "2026-11-03T06:22:00Z",
+  "selectionPath": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/selection-20261103.json",
+  "selectionFileSha256": "36fee427ae873ac153495c7c0bb050738b687f701749a86dd5d277b75491cde4",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/final-validation-reconciliation.json; /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/root-settled-validation-current.txt; /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/root-settled-validation-controls.json; /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/root-current-delta-body.txt; /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/root-current-delta-controls.json; /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Fitch50429-v1/root-immediate-before-submit-20261103.txt",
+  "selectedPayloadStillMatches": true,
+  "currentControlsMatchReviewedSelection": true,
+  "controlComparison": "All 33 controls keyed by DOM id in the original and both settled/current delta snapshots are identical, including answers, labels, required flags, and checkbox states.",
+  "sourceDelta": "Only the stale ordinary-accuracy validation message stating the declaration is required was removed; the actual checked state remains true. No selected question, answer, file binding, or selection byte changed.",
+  "currentState": "Latest captured body has no validation message; it shows the exact two reviewed filenames and Apply control. Reconciliation states Apply is enabled and no current error. No submit-attempt.json exists.",
+  "pdfsRechecked": false,
+  "pdfsRecheckedReason": "No PDF or selection binding changed; exact PDF hashes and independent page receipts remain those checked in the original selected-payload review.",
+  "limits": "This delta check does not authorize clicking Apply or submitting. Root remains sole browser writer and must perform any live final comparison."
+}

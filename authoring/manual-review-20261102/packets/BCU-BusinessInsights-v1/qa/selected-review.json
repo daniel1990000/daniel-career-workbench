@@ -1,0 +1,24 @@
+{
+  "packetSHA256": "b908b373211f5c3cc561435219af203e0c02d71fb55ea39193242f8c25000ed7",
+  "reviewer": "/root/uhn_final_review",
+  "reviewedAt": "2026-11-02T03:42:37Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/application-route.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/email.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BCU-BusinessInsights-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/sql-powerbi-both-confirmation-20261102.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "The proposed email envelope body equals selected email.txt exactly; destination and subject agree with email.json and selection.json. Both attachment names, selected source paths and local SHA256 hashes agree with the independently reviewed one-page PDF files. The root operator must recheck the actual email tool payload immediately before sending; no sent-message readback exists yet.",
+    "The current employer HTML posting was fully read and its visible Apply for this job link resolves to mailto:hr@bcufinancial.com. A separate detailed PDF returned HTTP 403 and was not read; this review does not claim its contents or establish that email was sent.",
+    "The posting requests three or more years of analytics/BI/reporting, advanced Excel and practical production dashboard/report development. Those qualifications are unestablished. The application claims only SQL and Power BI experience confirmed directly by the user and discloses an earlier BI career in the cover letter. Passing factual/selection review is not a hiring-fit certification.",
+    "No email was sent or employer acceptance established by this review."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "reviewer": "/root",
+  "reviewedAt": "2026-11-04T02:17:52.029944+00:00",
+  "uid": "SSJ-20261101-156-LightspeedStrategy",
+  "actualPagesViewed": {
+    "resume": [
+      1
+    ],
+    "cover_letter": [
+      1
+    ]
+  },
+  "files": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/LightspeedStrategy-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "931bb2d188afaf534dbdf391ca82f610991a9ff1ea410e9ee6f38c446514522f",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/LightspeedStrategy-v1/qa/independent-review-resume.json",
+      "reviewedAt": "2026-11-04T02:20:00Z"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/LightspeedStrategy-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "90289543b8b6e045b33959d581a64bb7570f1df5d58ea197f5e299ffc112f25a",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/LightspeedStrategy-v1/qa/independent-review-cover_letter.json",
+      "reviewedAt": "2026-11-04T02:20:00Z"
+    }
+  ],
+  "factualFinding": "Originalprofile/v15/actualfullprimarychecked. BA/MSc/paidAIreview/academicSPSS/NVivo/businessclientwebprojects. No businesscase/model/financial/SaaS/advancedtool/tenureinvented.",
+  "visualFinding": "RootviewedactualrenderedPNGs; balancedreadableCV/conciseonepageletter/exactclosing; nooverflow oroverlap.",
+  "status": "passed"
+}

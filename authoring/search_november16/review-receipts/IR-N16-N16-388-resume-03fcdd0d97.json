@@ -1,0 +1,28 @@
+{
+  "uid": "0f290f3101d18fce878d",
+  "sha256": "03fcdd0d97ee54d6cf74ada49b3aa2dcebecb3bb21692f2061097a7a972c737d",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "independent": true,
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "substantiveResumeStatus": "passed",
+  "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+  "vacancyEvidenceRef": "authoring/search_november16/sources/N16-388.json#sha256:f4b8652f56df4b3f2f6730498a69f377e57f65a473cd53ea7efa73f8535b9cda",
+  "reviewer": "/root/queue_adverts",
+  "author": "/root",
+  "receiptId": "IR-N16-N16-388-resume-03fcdd0d97",
+  "uidRole": "N16-388",
+  "documentKind": "resume",
+  "employer": "FTY Lab",
+  "title": "Marketing & Content Specialist",
+  "renderedPageRefs": [
+    "work/search-november16/pdf-pages/N16-388-resume-page-1.png"
+  ],
+  "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+  "findings": [
+    "Application packet conditional on required video examples."
+  ]
+}

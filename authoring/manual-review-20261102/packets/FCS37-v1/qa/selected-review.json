@@ -1,0 +1,34 @@
+{
+  "packetSHA256": "a0913439b14479b27707a35c575be62bbf071d3afb7d0e006fa61d173b964d39",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T04:49:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/final-form-readback.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/selection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/final-form-readback.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/final-form.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/extra-field-inspection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/sample-selection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-resume.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-cover_letter.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-Daniel_Spurr_dissertation_excerpt.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-Daniel_Spurr_methods_note.json",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/application-contact-confirmation-20261018.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/sql-powerbi-both-confirmation-20261102.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "All seven selected answers match the exact form values and questions. Contact, date available (11/02/2026, matching confirmed immediate availability), website and GoodWork source are consistent with saved profile/source evidence. The employer form has no all-essential-qualifications attestation.",
+    "The four selected PDFs match the exact paths and hashes in final-form-readback.json and selection.json; the current screenshot shows the cover letter, resume and both writing samples in their required upload sections. The readback records upload validation cleared and remaining file input valid. The unlabeled readback field FabricTextField-30 is read-only, hidden and part of the “Link to This Job” share control; it is not an application answer. Root’s current DOM inspection confirmed the employer honeypot field is blank, selected sample files are present, validity is true, and validation message count is zero. No employer-server byte hash is asserted.",
+    "The resume and cover letter exact hashes match independent one-page receipts and the earlier seven-page visual review. Each preserved sample exact PDF matches its bound original Movable Ink pages in page dimensions, extracted text and rendered pixels: dissertation source pages 2–4 and methods source pages 5–6. All selected items pass hash and question-binding content preflight.",
+    "The role requires five to seven years in a professional related field and agricultural/climate policy understanding. The letter explicitly says the candidate has not accumulated five to seven years of agricultural-policy work. It makes no claim of meeting every requirement; no application attestations about eligibility are selected. This is a truthful experience stretch, not a qualification certification.",
+    "The normal saved form state appears complete and the upload validation message is cleared, based on the captured screenshot/readback and root’s contemporaneous normal-DOM check. No Submit was clicked; this review provides no submission receipt or final employer-server verification."
+  ]
+}

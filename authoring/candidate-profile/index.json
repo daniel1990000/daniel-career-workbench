@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "2026-10-30.16",
+  "current": "2026-11-05.1",
   "versions": [
     {
       "id": "2026-10-19.1",
@@ -86,6 +86,126 @@
       "id": "2026-10-30.16",
       "reference": "authoring/candidate-profile/versions/2026-10-30.16.json",
       "sha256": "950af7e5807235f25df4f67dc9c7237a7b64ddb4479f7f14078e5222edb31f56"
+    },
+    {
+      "id": "2026-10-30.17",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.17.json",
+      "sha256": "0328b9b74d3ef302022ae3fc16e26ce4c66f03238e461e040c8283be778ab2fe"
+    },
+    {
+      "id": "2026-10-30.18",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.18.json",
+      "sha256": "b309c1f0c39b0e47e965d4ed7939442059239630e6eef59751d57b34d28317eb"
+    },
+    {
+      "id": "2026-10-30.19",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.19.json",
+      "sha256": "6e706be194e296798a61b09f5ed97ab189e992460d470be57eb4f9269c74eca8"
+    },
+    {
+      "id": "2026-10-30.20",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.20.json",
+      "sha256": "0e68d1a8d548afa82aa18e2783fb92a829b1d98b5c4940c6b085c8887e5a6038"
+    },
+    {
+      "id": "2026-10-30.21",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.21.json",
+      "sha256": "d2bc8107da2a611597b8d632f87749a8e6a7acf8ada4a98ef079f2c9181a163c"
+    },
+    {
+      "id": "2026-10-30.22",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.22.json",
+      "sha256": "feb837100fb47de251bce8603cd14cbbfe4c16e00dafcf0f64cfeaddb70fa22c"
+    },
+    {
+      "id": "2026-10-30.23",
+      "reference": "authoring/candidate-profile/versions/2026-10-30.23.json",
+      "sha256": "a5561fe97eaf227cf49c2197a1e75913f0a27f139c435b312d068e677d630f5f"
+    },
+    {
+      "id": "2026-10-31.1",
+      "reference": "authoring/candidate-profile/versions/2026-10-31.1.json",
+      "sha256": "1fdacff1b62f018fa9546bf7db1560a842784634a5f6f520186f4158951fbd05"
+    },
+    {
+      "id": "2026-10-31.2",
+      "reference": "authoring/candidate-profile/versions/2026-10-31.2.json",
+      "sha256": "f160df0270b45adbe8c6b80eb4fe0d41588c469a939d92d7c4e6934e31c6db01"
+    },
+    {
+      "id": "2026-10-31.3",
+      "reference": "authoring/candidate-profile/versions/2026-10-31.3.json",
+      "sha256": "69a5e981b63e01d8f74ff2b21c915ee91c0dbe590e730c3a336683c9bd465599"
+    },
+    {
+      "id": "2026-10-31.4",
+      "reference": "authoring/candidate-profile/versions/2026-10-31.4.json",
+      "sha256": "92e841b02935b863ac9c95a452253a0c89b3e4757636aaabd0e385cb17b9307a"
+    },
+    {
+      "id": "2026-10-31.5",
+      "reference": "authoring/candidate-profile/versions/2026-10-31.5.json",
+      "sha256": "3b1453002ccec42454900df7049d8cf21d434881365bc436a2aca19f49934cc3"
+    },
+    {
+      "id": "2026-11-01.6",
+      "reference": "authoring/candidate-profile/versions/2026-11-01.6.json",
+      "sha256": "a09495eb2bf1b7494f5e56b182417c94f07184e17481f7a81f0d44f30952dc03"
+    },
+    {
+      "id": "2026-11-01.7",
+      "reference": "authoring/candidate-profile/versions/2026-11-01.7.json",
+      "sha256": "b04820d85538425d3165d2dfb2a92dcfb2c2fa0c18e8e0b0f76f60beedd25449"
+    },
+    {
+      "id": "2026-11-01.8",
+      "reference": "authoring/candidate-profile/versions/2026-11-01.8.json",
+      "sha256": "148c2781076f37b956e353dd7197495b6f63a17a49cc5993844128908600545d"
+    },
+    {
+      "id": "2026-11-01.9",
+      "reference": "authoring/candidate-profile/versions/2026-11-01.9.json",
+      "sha256": "4c36f99663c73b7eae130d3126d083de90a98a89d4171252e240d3062084fb1f"
+    },
+    {
+      "id": "2026-11-01.10",
+      "reference": "authoring/candidate-profile/versions/2026-11-01.10.json",
+      "sha256": "60fdb1b0284360579604f58b5150f0d26653838f54bddd035bc4fd82067d8291"
+    },
+    {
+      "id": "2026-11-02.1",
+      "reference": "authoring/candidate-profile/versions/2026-11-02.1.json",
+      "sha256": "9b9df0d4724c7b5d0b240a8f2a6f8d9e5d216277ecf20d0a537a012ea2331f0b"
+    },
+    {
+      "id": "2026-11-02.2",
+      "reference": "authoring/candidate-profile/versions/2026-11-02.2.json",
+      "sha256": "c05f94a78dc7dc8f0be60ad4e7b763925abdeee17f15bf92bfa8a292f2095170"
+    },
+    {
+      "id": "2026-11-02.3",
+      "reference": "authoring/candidate-profile/versions/2026-11-02.3.json",
+      "sha256": "38627e64fb8f4a4a3f69c214c031b6f119fdf7a08f386262877eb4094042bc11"
+    },
+    {
+      "id": "2026-11-02.4",
+      "reference": "authoring/candidate-profile/versions/2026-11-02.4.json",
+      "sha256": "df39cc3b5d203b575a858077741dd066c82671dd1d71cf177c6ac008fa7e1c35"
+    },
+    {
+      "id": "2026-11-04.1",
+      "reference": "authoring/candidate-profile/versions/2026-11-04.1.json",
+      "sha256": "0cfef286b6d7f73593466ee1b901158aa6e26ef6954448f48a4ec5d107e9e824"
+    },
+    {
+      "id": "2026-11-04.2",
+      "reference": "authoring/candidate-profile/versions/2026-11-04.2.json",
+      "sha256": "9fc47338c2285ad1174a8911a5dac159c44a77e87976179c45f68d7db58a7ae3"
+    },
+    {
+      "id": "2026-11-05.1",
+      "reference": "authoring/candidate-profile/versions/2026-11-05.1.json",
+      "sha256": "5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf"
     }
   ]
 }

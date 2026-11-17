@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+
+
+
+
+<style nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+    @font-face {
+        font-family: "Poppins";
+        src: url("/fonts/Poppins-Regular.woff") format("woff"), url("/fonts/Poppins-Regular.ttf") format("ttf");
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    body {
+        margin: 0;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        box-shadow: 0px 0px 2px 3px #002B4910;
+        height: 65px;
+    }
+
+    .header>a {
+        padding-left: 13px;
+        padding-bottom: 12px;
+    }
+
+    .micrositeLink a {
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 28px;
+        color: #111723;
+    }
+
+    .logo {
+        height: 120px;
+        width: auto;
+    }
+
+    .logo img {
+        max-height: 120px;
+    }
+
+    .pageWrap {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .mainInner {
+        max-width: 800px;
+        padding: 24px;
+        margin: 0 auto;
+        overflow-wrap: break-word;
+    }
+
+    .jobTitle {
+        font-size: 52px;
+        font-weight: 500;
+        color: #111723;
+        padding: 16px 0;
+        line-height: 100%;
+    }
+
+    .detailsSection {
+        padding: 24px 0;
+    }
+
+    .detailsSection ul {
+        padding-left: 0;
+        list-style-type: none;
+    }
+
+    .detailsSection li {
+        margin-bottom: 8px;
+    }
+
+    .detailsSection li strong {
+        color: #434D60;
+    }
+
+    .postDate {
+        font-size: 16px;
+        color: #5E687C;
+    }
+
+    .CTAColumn {
+      background-color: #002b49;
+        flex-basis: 33%;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .introSection {
+        margin-top: 44px;
+        padding: 12px 48px;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .introSection ul {
+        font-size: 18px;
+        line-height: 150%;
+        color: #FFFFFF;
+        margin: 8px 0;
+    }
+
+    .applyCard, .confirmEmailAddressCard {
+        background-color: #ffffff;
+        border-radius: 8px;
+        margin: 12px 48px;
+        padding: 26px 32px;
+        display: flex;
+        flex-direction: column;
+        color: rgb(51, 51, 51);
+        width: calc(100% - 96px);
+    }
+
+    .applyCard.hidden,
+    .introSection.hidden {
+        display: none;
+    }
+
+    .confirmEmailAddressCard.hidden {
+        display: none;
+    }
+
+    .applyCard label, .confirmEmailAddressCard label {
+        padding-top: 12px;
+    }
+
+    .confirmEmailAddressCard {
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .confirmEmailAddressCard > h3 {
+        color: var(--primaryLightNavy);
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 30px;
+        padding-top: 12px;
+    }
+
+    .confirmEmailAddressCard > p {
+        color: var(--primaryBlack);
+        font-size: 15px;
+        line-height: 25px;
+        padding: 12px 0 24px 0;
+    }
+
+    .confirmEmailAddressCard > .confirmationCode {
+        border-radius: 5px;
+        border: 1px solid var(--primaryLightBlue2);
+        padding: 12px;
+        font-size: 20px;
+    }
+
+    .confirmEmailAddressCard > .confirmationCode.error {
+        border: 1px solid var(--errorsLightRed2);
+    }
+
+    .confirmEmailAddressCard > .buttonRow > button {
+        background-color: var(--primaryLightBlue2);
+        color: white;
+        border: none;
+        font-family: 'Poppins', sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .confirmEmailAddressCard > .reenterEmailCTA {
+        color: var(--primaryLightBlue2);
+        font-size: 15px;
+        padding-top: 40px;
+        cursor: pointer;
+        text-align: right;
+    }
+
+    .confirmEmailAddressCard > p.error {
+        color: var(--errorsLightRed2);
+        display: none;
+    }
+
+    .confirmEmailAddressCard > p.error.error-visible {
+        display: block;
+    }
+
+    .buttonRow {
+        padding-top: 24px;
+        align-self: flex-end;
+    }
+
+    .sectionTitle {
+        font-size: 32px;
+        color: #111723;
+        margin-bottom: 28px;
+    }
+
+    .smallMargin {
+        margin-bottom: 14px;
+    }
+
+    .jobDescription p,
+    .jobDescription ul,
+    .jobDescription li {
+        color: #343434;
+        font-size: 18px;
+        line-height: 150%;
+    }
+
+    .jobDescription>h1 {
+        color: #343434;
+        font-size: 26px;
+        font-weight: 500;
+        padding-bottom: 18px;
+    }
+
+    .jobDescription>h2 {
+        color: #343434;
+        font-size: 20px;
+        font-weight: 500;
+        margin: 40px 0 20px 0;
+        padding-bottom: 12px;
+    }
+
+    .jobDescription>h3 {
+        color: #343434;
+        font-size: 18px;
+        font-weight: 500;
+        padding-bottom: 12px;
+    }
+
+    .jobDescription a {
+        color: #131a29;
+        text-decoration: underline;
+    }
+
+    .jobDescription p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 32px;
+    }
+
+    .emailInput {
+        min-height: 60px;
+        padding: 16px 24px;
+    }
+
+    .footer-block {
+        margin-top: 0 !important;
+    }
+
+    .footer-block p {
+        color: #ffffff;
+    }
+
+    .mobileApplySection {
+        display: none;
+        overflow: auto;
+        z-index: 1;
+    }
+
+    .mobileCTA {
+        display: none;
+    }
+
+    #mobileApplySectionCloseSection {
+        color: white;
+        font-size: 58px;
+        cursor: pointer;
+    }
+
+    .emailImage {
+        width: 20px;
+        height: auto;
+        margin-right: 5px;
+    }
+
+    .emailButton {
+        background-color: #F1B434;
+        border-radius: 5px;
+        color: #000;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 3px 13px 3px 10px;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        text-decoration: none !important;
+    }
+
+    .emailButton {
+        color: #000 !important;
+        display: flex;
+        cursor: pointer;
+        text-decoration: none !important;
+    }
+
+    .shareSection {
+        margin-bottom: 24px;
+    }
+
+    .shareButtons {
+        padding-top: 18px;
+        display: flex;
+        align-items: center;
+    }
+
+    .shareButtons div {
+        padding-left: 12px;
+    }
+
+    .perksSection {
+        margin-bottom: 32px;
+    }
+
+    .rowWrap {
+        display: flex;
+        align-items: center;
+    }
+
+    .rowWrap p {
+        padding: 0;
+        margin-left: 24px;
+    }
+
+    .stars {
+        font-size: 28px;
+        margin: 10px 0;
+    }
+
+    .stars path,
+    .stars .fa-star {
+        fill: #ccc;
+        color: #ccc;
+    }
+
+    .stars .yes path,
+    .stars .yes.fa-star {
+        fill: #F1B434;
+        color: #F1B434;
+    }
+
+    @media only screen and (min-width: 768px) {
+      .appliedLogo {
+          margin-left: 24px;
+          max-width: 160px;
+          width: 100%
+      }
+    }
+
+    @media only screen and (max-width: 767px) {
+      .appliedLogo {
+          max-width: 160px;
+          width: 100%;
+          padding-top: 9px;
+          margin-left: 14px;
+      }
+    }
+
+    @media only screen and (max-device-width: 1024px) {
+      .CTAColumn {
+          display: none;
+      }
+
+      .mobileCTA {
+          height: 80px;
+          position: fixed;
+          bottom: 0%;
+          width: 100%;
+          background-color: #F1F4F7;
+          opacity: 1;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2;
+      }
+
+      .mobileApplySection {
+          display: none;
+          height: 100%;
+          position: fixed;
+          bottom: 0%;
+          width: 100%;
+          background-color: #002B49;
+          opacity: 1;
+          flex-direction: column;
+          justify-content: flex-start;
+          align-items: center;
+      }
+
+      .main {
+          display: block;
+      }
+
+      .header {
+          display: flex;
+          align-items: center;
+          box-shadow: 0px 0px 2px 3px #002B4910;
+          height: 55px;
+      }
+  }
+
+  .mobileCTAHidden {
+    display: none;
+  }
+</style>
+<html lang="en">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=EDGE" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5" />
+  <link rel="icon" type="image/png" href="https://beapplied.global.ssl.fastly.net/static/img/favicon.png" integrity="sha384-ig2jVTHGmKHvgrEMt6M9lxujWIgXM9IlccvZkfXGz1HHJulkUk3RG+ABNf8EuR6T" crossorigin="anonymous" />
+  
+  <script
+    type="text/javascript"
+    src="https://www.datadoghq-browser-agent.com/us1/v7/datadog-logs.js"
+    integrity="sha384-LWF32tNFV93l80az8CyNRTz9XB3ZymFYJO5+uzkk3nAyrdosWr37goEme/RJh7Ts"
+    crossorigin="anonymous"
+></script>
+<script nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+    // Set your client token
+    window.DD_LOGS && DD_LOGS.init({
+        clientToken: 'pub29e641a0de29f0ab34ee6b4c763f0bdd',
+        forwardErrorsToLogs: true,
+    });
+    window.DD_LOGS && DD_LOGS.logger.setHandler('http')
+
+    //   // OPTIONAL
+    //   // add global metadata attribute--one attribute can be added at a time
+    //   window.DD_LOGS && DD_LOGS.addLoggerGlobalContext('<META_KEY>', <META_VALUE>);
+</script>
+
+  
+  <title>Research &amp; Innovation Analyst - The Atmospheric Fund - Applied</title>
+  
+  <link rel="canonical" href="https://app.beapplied.com/apply/tjq7q6e7od" />
+   
+  <meta name="description" content="About TAF TAF is a regional climate agency that invests in low-carbon solutions for the Greater Toronto and Hamilton Area (GTHA) and helps scale them up for broad implementation. We are experienced leaders and collaborate with stakeholders in the private, public and non-profit sectors who have ideas and opportunities for reducing carbon emissions. We advance the most promising concepts by investing, providing grants, influencing policies and running programs. We’re particularly interested in ideas that offer benefits beyond carbon reduction such as improving people’s health, creating new jobs, boosting urban resiliency, and contributing to a fairer society. TAF is a proud member of the Low Carbon Cities Canada (LC3) network. For the GTHA to be carbon neutral by 2050, much needs to be done, and quickly. TAF staff are focused on enabling the acceleration and scale-up of low-carbon solutions so that we reach that goal. We’re on the leading edge of urban climate change solutions and our work makes a tangible difference. We build meaningful relationships with all kinds of stakeholders – from thought leaders advancing concepts to the people who implement change on the ground. Join our dedicated and collaborative team to contribute to the value and impact of our work. Applying to work at TAF We know that strong candidates bring a range of experiences that may not line up perfectly with every requirement. If this role excites you and you believe you’d be a great fit, we encourage you to apply. Indigenous applicants are encouraged to apply. Our application process includes a few short job‑related questions through a platform that anonymizes responses so we can focus on skills and approach rather than on-paper credentials. If you require accommodations at any stage of the process, please contact jobs@taf.ca. This posting reflects an existing vacancy. We use limited AI‑enabled tools to help organize applications and to screen for AI‑generated content, but human reviewers read and assess all submissions and make every hiring decision. About TAF’s Research and Innovation Analyst Climate action depends on good information. At TAF, the Research &amp;amp; Innovation team helps us understand where emissions can be reduced, how climate solutions are performing, and how we can maximize the impact of our grants, programs, investments, and policy initiatives. As a Research &amp;amp; Innovation Analyst, you&#39;ll help measure and evaluate the outcomes of TAF&#39;s work. You&#39;ll conduct research, analyze data, develop and apply methodologies, and translate complex information into practical insights that support decision-making. From estimating greenhouse gas emissions reductions to assessing broader environmental and community benefits, your work will help TAF understand what works and where we can have the greatest impact. This role is ideal for someone who enjoys working with data, tackling complex questions, and using evidence to advance climate action. What you’ll do: Quantification and Analysis Develop and improve greenhouse gas emissions reduction and co-benefit methodologies, models, tools, and data sources.Conduct quantitative and qualitative emissions reduction and co-benefit assessments for grants, investments, programs, and policy initiatives.Review and verify quality and accuracy of emissions estimates, data, assumptions, methodologies, and model outputs.Track and report on greenhouse gas reductions, co-benefits, and other key performance indicators, contributing to impact reporting and analytical publications.Research and Advisory Conduct research and quantitative analysis to support TAF&#39;s strategic priorities, programs, investments, and policy initiatives.Support climate planning, electricity and emissions analysis, forecasting, and transportation-related analysis.Analyze and interpret data to inform decision-making, policy development, program evaluation, and impact measurement.Communications Prepare reports, briefing notes, presentations, and other materials that communicate research findings and analytical results.Translate technical analysis and quantitative results into clear, accessible language and compelling data visualizations.Share research findings and analytical insights in internal and external meetings, contributing to discussions as appropriate.Organizational Excellence  Contribute to TAF&#39;s culture of collaboration, innovation, and impact.Collaborate across teams to support alignment, knowledge sharing, and coordination on cross-functional initiatives.Participate in staff-wide initiatives, including meetings, working groups, planning sessions, professional development activities, and external collaborations.Knowledge, skills and abilities we’re looking for: Skills: Research and Analysis: Ability to conduct qualitative and quantitative research, analyze complex information, evaluate evidence and uncertainty, and draw well-supported conclusions. Quantitative Analysis: Ability to work with large and complex data, apply appropriate analytical methods, and interpret results to support decision making. Data Management: Experience collecting, validating, organizing, and maintaining datasets to support accurate analysis and reporting. Communication: Ability to translate complex technical concepts and results into clear, compelling information for a range of audiences.  Attention to Detail: Ability to produce accurate, high-quality work and identify errors, data gaps, and inconsistencies in the data and results. Planning and Organization: Ability to manage multiple priorities and meet deadlines. Collaboration: Ability to work effectively with colleagues, consultants, partners, and stakeholders. Experience &amp;amp; Qualifications: Essential to have: Undergraduate degree in engineering, environmental studies, environmental science, economics, statistics, data science, or a related field, or an equivalent combination of education and experience.At least three years of relevant professional experience, or a graduate degree combined with relevant research, analytical, or evaluation experience. Experience conducting quantitative analysis and working with large, complex datasets. Experience researching, analyzing, and synthesizing technical information. Helpful to have: Experience with carbon quantification, electricity emissions analysis, climate action planning, transportation analysis, program evaluation, or impact measurement are considered an asset. Candidates with strong research, analytical, or evaluation experience and an interest in climate action and sustainability are also encouraged to apply.Experience working with municipalities, consultants, utilities, not-for-profit organizations, or other organizations involved in climate action. Experience using analytical tools such as GIS, SQL, Python, R, Power BI, or Tableau. What we offer: The starting annual salary range for this role is $68,000 to $72,000. We use an established pay grid and follow a consistent an equitable approach to compensation to ensure fairness across our team and equal pay for equal work. Candidates whose experience and qualifications exceed the listed requirements may be offered a starting salary at the higher end of the posted range. Beyond salary, TAF offers rewards that support your well-being and success: Other cash compensation Quarterly retirement savings contributions after three months. Home office setup support. $1,040 stipend ($40 bi-weekly) to support cellphone and internet costs. Paid time off: 15 vacation days per year to start. Up to 15 personal leave days per year for your well-being, including physical and mental health, family responsibilities, cultural observances, and important appointments. TAF-wide office closures on 14 City-designated and statutory holidays (includes Easter Monday, National Day for Truth and Reconciliation, and Remembrance Day), plus a winter break between Boxing Day and New Years’ Day (3 business days). Health &amp;amp; wellness benefits (begins after completion of three-month probationary period): Comprehensive, employer-paid extended health, vision, and dental coverage for you and your dependants. Employer-paid life insurance with optional enhanced coverage. Employee-paid long term disability insurance with optional enhanced coverage. Confidential access to an Employee Assistance Program (EAP) for mental health and well-being support and resources. Professional development support Access financial support and paid time off to pursue relevant learning and professional development opportunities. Engage in team-wide training sessions and learning opportunities that support professional development and personal growth.  Why you’ll love being a part of the TAF team: Hybrid, flexible work model: Spend an average of two days per week in our downtown Toronto office, making the most of in-person time to connect with your team, solve problems together, and build shared understanding. Work from your virtual office – whether that’s your home or another quiet, reliable space – on days that you’re not in the TAF office. Follow a regular Monday to Friday, 9am – 5pm schedule, with flexibility to adjust hours in consultation with your supervisor to support personal needs and responsibilities Occasional travel-based remote work is possible, within limits that support fairness and ensure team coverage. Purpose-driven work: Contribute directly to reducing carbon emissions, improving public health, creating green jobs, boosting urban resiliency, and advancing social equity in the GTHA. Gain direct exposure and opportunity to advance climate action with partners and stakeholders across sectors and municipalities in the GTHA. Impact &amp;amp; inclusion: Contribute to the future direction of TAF by having a voice in annual and strategic planning processes. Work in an environment that values openness and inclusivity, supported by a staff-led Equity, Diversity and Inclusion (EDI) Working Group. Participate in staff socials and lunches, picnics, and many other activities. Application process: Click the “Apply” button at the top right of this page. You’ll upload your résumé (no cover letter required) and answer a few short questions about your experience and approach. You’ll receive a link to return and edit your responses before submitting. We also collect optional demographic information to help us understand applicant diversity. These responses are confidential, not linked to your application, and will not be seen by the hiring team. Once the posting closes, we’ll use a de‑biased sift process: responses are anonymized, randomized, and scored by multiple reviewers.  Please avoid using AI to write your application responses. While AI tools can produce polished answers, they often result in many applicants submitting nearly identical content. Our reviewers read every application, and repeated AI generated phrasing is both frustrating and unhelpful for assessing candidates. Our screening tools also detect fully AI generated submissions, and applications that appear AI written may not move forward. Our questions aren’t designed to trick you — they’re meant to help us understand your own thinking. Your ideas, in your own words, are what we’re looking for. If your responses rank in the top 10–20% of applicants, we’ll review your resume. While we value your background, we place greater emphasis on your answers to the sift questions than on your formal credentials. Shortlisted candidates will be invited to an in-person interview at our Toronto office (virtual accommodations available). Finalists will complete a technical assessment and participate in a second interview. Before making an offer, we’ll connect with your professional references to learn more about your working style and contributions. We aim to complete the process within six weeks of the posting close date. Regardless of the outcome, you’ll hear back from us once the process is complete. Thanks for your interest in joining TAF! ">
+
+  <!-- Facebook Meta Tags -->
+  <meta property="og:url" content="https://app.beapplied.com/apply/tjq7q6e7od">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research &amp;amp; Innovation Analyst">
+  <meta property="og:description" content="About TAF TAF is a regional climate agency that invests in low-carbon solutions for the Greater Toronto and Hamilton Area (GTHA) and helps scale them up for broad implementation. We are experienced leaders and collaborate with stakeholders in the private, public and non-profit sectors who have ideas and opportunities for reducing carbon emissions. We advance the most promising concepts by investing, providing grants, influencing policies and running programs. We’re particularly interested in ideas that offer benefits beyond carbon reduction such as improving people’s health, creating new jobs, boosting urban resiliency, and contributing to a fairer society. TAF is a proud member of the Low Carbon Cities Canada (LC3) network. For the GTHA to be carbon neutral by 2050, much needs to be done, and quickly. TAF staff are focused on enabling the acceleration and scale-up of low-carbon solutions so that we reach that goal. We’re on the leading edge of urban climate change solutions and our work makes a tangible difference. We build meaningful relationships with all kinds of stakeholders – from thought leaders advancing concepts to the people who implement change on the ground. Join our dedicated and collaborative team to contribute to the value and impact of our work. Applying to work at TAF We know that strong candidates bring a range of experiences that may not line up perfectly with every requirement. If this role excites you and you believe you’d be a great fit, we encourage you to apply. Indigenous applicants are encouraged to apply. Our application process includes a few short job‑related questions through a platform that anonymizes responses so we can focus on skills and approach rather than on-paper credentials. If you require accommodations at any stage of the process, please contact jobs@taf.ca. This posting reflects an existing vacancy. We use limited AI‑enabled tools to help organize applications and to screen for AI‑generated content, but human reviewers read and assess all submissions and make every hiring decision. About TAF’s Research and Innovation Analyst Climate action depends on good information. At TAF, the Research &amp;amp; Innovation team helps us understand where emissions can be reduced, how climate solutions are performing, and how we can maximize the impact of our grants, programs, investments, and policy initiatives. As a Research &amp;amp; Innovation Analyst, you&#39;ll help measure and evaluate the outcomes of TAF&#39;s work. You&#39;ll conduct research, analyze data, develop and apply methodologies, and translate complex information into practical insights that support decision-making. From estimating greenhouse gas emissions reductions to assessing broader environmental and community benefits, your work will help TAF understand what works and where we can have the greatest impact. This role is ideal for someone who enjoys working with data, tackling complex questions, and using evidence to advance climate action. What you’ll do: Quantification and Analysis Develop and improve greenhouse gas emissions reduction and co-benefit methodologies, models, tools, and data sources.Conduct quantitative and qualitative emissions reduction and co-benefit assessments for grants, investments, programs, and policy initiatives.Review and verify quality and accuracy of emissions estimates, data, assumptions, methodologies, and model outputs.Track and report on greenhouse gas reductions, co-benefits, and other key performance indicators, contributing to impact reporting and analytical publications.Research and Advisory Conduct research and quantitative analysis to support TAF&#39;s strategic priorities, programs, investments, and policy initiatives.Support climate planning, electricity and emissions analysis, forecasting, and transportation-related analysis.Analyze and interpret data to inform decision-making, policy development, program evaluation, and impact measurement.Communications Prepare reports, briefing notes, presentations, and other materials that communicate research findings and analytical results.Translate technical analysis and quantitative results into clear, accessible language and compelling data visualizations.Share research findings and analytical insights in internal and external meetings, contributing to discussions as appropriate.Organizational Excellence  Contribute to TAF&#39;s culture of collaboration, innovation, and impact.Collaborate across teams to support alignment, knowledge sharing, and coordination on cross-functional initiatives.Participate in staff-wide initiatives, including meetings, working groups, planning sessions, professional development activities, and external collaborations.Knowledge, skills and abilities we’re looking for: Skills: Research and Analysis: Ability to conduct qualitative and quantitative research, analyze complex information, evaluate evidence and uncertainty, and draw well-supported conclusions. Quantitative Analysis: Ability to work with large and complex data, apply appropriate analytical methods, and interpret results to support decision making. Data Management: Experience collecting, validating, organizing, and maintaining datasets to support accurate analysis and reporting. Communication: Ability to translate complex technical concepts and results into clear, compelling information for a range of audiences.  Attention to Detail: Ability to produce accurate, high-quality work and identify errors, data gaps, and inconsistencies in the data and results. Planning and Organization: Ability to manage multiple priorities and meet deadlines. Collaboration: Ability to work effectively with colleagues, consultants, partners, and stakeholders. Experience &amp;amp; Qualifications: Essential to have: Undergraduate degree in engineering, environmental studies, environmental science, economics, statistics, data science, or a related field, or an equivalent combination of education and experience.At least three years of relevant professional experience, or a graduate degree combined with relevant research, analytical, or evaluation experience. Experience conducting quantitative analysis and working with large, complex datasets. Experience researching, analyzing, and synthesizing technical information. Helpful to have: Experience with carbon quantification, electricity emissions analysis, climate action planning, transportation analysis, program evaluation, or impact measurement are considered an asset. Candidates with strong research, analytical, or evaluation experience and an interest in climate action and sustainability are also encouraged to apply.Experience working with municipalities, consultants, utilities, not-for-profit organizations, or other organizations involved in climate action. Experience using analytical tools such as GIS, SQL, Python, R, Power BI, or Tableau. What we offer: The starting annual salary range for this role is $68,000 to $72,000. We use an established pay grid and follow a consistent an equitable approach to compensation to ensure fairness across our team and equal pay for equal work. Candidates whose experience and qualifications exceed the listed requirements may be offered a starting salary at the higher end of the posted range. Beyond salary, TAF offers rewards that support your well-being and success: Other cash compensation Quarterly retirement savings contributions after three months. Home office setup support. $1,040 stipend ($40 bi-weekly) to support cellphone and internet costs. Paid time off: 15 vacation days per year to start. Up to 15 personal leave days per year for your well-being, including physical and mental health, family responsibilities, cultural observances, and important appointments. TAF-wide office closures on 14 City-designated and statutory holidays (includes Easter Monday, National Day for Truth and Reconciliation, and Remembrance Day), plus a winter break between Boxing Day and New Years’ Day (3 business days). Health &amp;amp; wellness benefits (begins after completion of three-month probationary period): Comprehensive, employer-paid extended health, vision, and dental coverage for you and your dependants. Employer-paid life insurance with optional enhanced coverage. Employee-paid long term disability insurance with optional enhanced coverage. Confidential access to an Employee Assistance Program (EAP) for mental health and well-being support and resources. Professional development support Access financial support and paid time off to pursue relevant learning and professional development opportunities. Engage in team-wide training sessions and learning opportunities that support professional development and personal growth.  Why you’ll love being a part of the TAF team: Hybrid, flexible work model: Spend an average of two days per week in our downtown Toronto office, making the most of in-person time to connect with your team, solve problems together, and build shared understanding. Work from your virtual office – whether that’s your home or another quiet, reliable space – on days that you’re not in the TAF office. Follow a regular Monday to Friday, 9am – 5pm schedule, with flexibility to adjust hours in consultation with your supervisor to support personal needs and responsibilities Occasional travel-based remote work is possible, within limits that support fairness and ensure team coverage. Purpose-driven work: Contribute directly to reducing carbon emissions, improving public health, creating green jobs, boosting urban resiliency, and advancing social equity in the GTHA. Gain direct exposure and opportunity to advance climate action with partners and stakeholders across sectors and municipalities in the GTHA. Impact &amp;amp; inclusion: Contribute to the future direction of TAF by having a voice in annual and strategic planning processes. Work in an environment that values openness and inclusivity, supported by a staff-led Equity, Diversity and Inclusion (EDI) Working Group. Participate in staff socials and lunches, picnics, and many other activities. Application process: Click the “Apply” button at the top right of this page. You’ll upload your résumé (no cover letter required) and answer a few short questions about your experience and approach. You’ll receive a link to return and edit your responses before submitting. We also collect optional demographic information to help us understand applicant diversity. These responses are confidential, not linked to your application, and will not be seen by the hiring team. Once the posting closes, we’ll use a de‑biased sift process: responses are anonymized, randomized, and scored by multiple reviewers.  Please avoid using AI to write your application responses. While AI tools can produce polished answers, they often result in many applicants submitting nearly identical content. Our reviewers read every application, and repeated AI generated phrasing is both frustrating and unhelpful for assessing candidates. Our screening tools also detect fully AI generated submissions, and applications that appear AI written may not move forward. Our questions aren’t designed to trick you — they’re meant to help us understand your own thinking. Your ideas, in your own words, are what we’re looking for. If your responses rank in the top 10–20% of applicants, we’ll review your resume. While we value your background, we place greater emphasis on your answers to the sift questions than on your formal credentials. Shortlisted candidates will be invited to an in-person interview at our Toronto office (virtual accommodations available). Finalists will complete a technical assessment and participate in a second interview. Before making an offer, we’ll connect with your professional references to learn more about your working style and contributions. We aim to complete the process within six weeks of the posting close date. Regardless of the outcome, you’ll hear back from us once the process is complete. Thanks for your interest in joining TAF! ">
+  <meta property="og:image" content="https://bit-misc.s3.eu-west-1.amazonaws.com/hiringShareImage.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://app.beapplied.com/apply/tjq7q6e7od">
+  <meta name="twitter:title" content="Research &amp;amp; Innovation Analyst">
+  <meta name="twitter:description" content="About TAF TAF is a regional climate agency that invests in low-carbon solutions for the Greater Toronto and Hamilton Area (GTHA) and helps scale them up for broad implementation. We are experienced leaders and collaborate with stakeholders in the private, public and non-profit sectors who have ideas and opportunities for reducing carbon emissions. We advance the most promising concepts by investing, providing grants, influencing policies and running programs. We’re particularly interested in ideas that offer benefits beyond carbon reduction such as improving people’s health, creating new jobs, boosting urban resiliency, and contributing to a fairer society. TAF is a proud member of the Low Carbon Cities Canada (LC3) network. For the GTHA to be carbon neutral by 2050, much needs to be done, and quickly. TAF staff are focused on enabling the acceleration and scale-up of low-carbon solutions so that we reach that goal. We’re on the leading edge of urban climate change solutions and our work makes a tangible difference. We build meaningful relationships with all kinds of stakeholders – from thought leaders advancing concepts to the people who implement change on the ground. Join our dedicated and collaborative team to contribute to the value and impact of our work. Applying to work at TAF We know that strong candidates bring a range of experiences that may not line up perfectly with every requirement. If this role excites you and you believe you’d be a great fit, we encourage you to apply. Indigenous applicants are encouraged to apply. Our application process includes a few short job‑related questions through a platform that anonymizes responses so we can focus on skills and approach rather than on-paper credentials. If you require accommodations at any stage of the process, please contact jobs@taf.ca. This posting reflects an existing vacancy. We use limited AI‑enabled tools to help organize applications and to screen for AI‑generated content, but human reviewers read and assess all submissions and make every hiring decision. About TAF’s Research and Innovation Analyst Climate action depends on good information. At TAF, the Research &amp;amp; Innovation team helps us understand where emissions can be reduced, how climate solutions are performing, and how we can maximize the impact of our grants, programs, investments, and policy initiatives. As a Research &amp;amp; Innovation Analyst, you&#39;ll help measure and evaluate the outcomes of TAF&#39;s work. You&#39;ll conduct research, analyze data, develop and apply methodologies, and translate complex information into practical insights that support decision-making. From estimating greenhouse gas emissions reductions to assessing broader environmental and community benefits, your work will help TAF understand what works and where we can have the greatest impact. This role is ideal for someone who enjoys working with data, tackling complex questions, and using evidence to advance climate action. What you’ll do: Quantification and Analysis Develop and improve greenhouse gas emissions reduction and co-benefit methodologies, models, tools, and data sources.Conduct quantitative and qualitative emissions reduction and co-benefit assessments for grants, investments, programs, and policy initiatives.Review and verify quality and accuracy of emissions estimates, data, assumptions, methodologies, and model outputs.Track and report on greenhouse gas reductions, co-benefits, and other key performance indicators, contributing to impact reporting and analytical publications.Research and Advisory Conduct research and quantitative analysis to support TAF&#39;s strategic priorities, programs, investments, and policy initiatives.Support climate planning, electricity and emissions analysis, forecasting, and transportation-related analysis.Analyze and interpret data to inform decision-making, policy development, program evaluation, and impact measurement.Communications Prepare reports, briefing notes, presentations, and other materials that communicate research findings and analytical results.Translate technical analysis and quantitative results into clear, accessible language and compelling data visualizations.Share research findings and analytical insights in internal and external meetings, contributing to discussions as appropriate.Organizational Excellence  Contribute to TAF&#39;s culture of collaboration, innovation, and impact.Collaborate across teams to support alignment, knowledge sharing, and coordination on cross-functional initiatives.Participate in staff-wide initiatives, including meetings, working groups, planning sessions, professional development activities, and external collaborations.Knowledge, skills and abilities we’re looking for: Skills: Research and Analysis: Ability to conduct qualitative and quantitative research, analyze complex information, evaluate evidence and uncertainty, and draw well-supported conclusions. Quantitative Analysis: Ability to work with large and complex data, apply appropriate analytical methods, and interpret results to support decision making. Data Management: Experience collecting, validating, organizing, and maintaining datasets to support accurate analysis and reporting. Communication: Ability to translate complex technical concepts and results into clear, compelling information for a range of audiences.  Attention to Detail: Ability to produce accurate, high-quality work and identify errors, data gaps, and inconsistencies in the data and results. Planning and Organization: Ability to manage multiple priorities and meet deadlines. Collaboration: Ability to work effectively with colleagues, consultants, partners, and stakeholders. Experience &amp;amp; Qualifications: Essential to have: Undergraduate degree in engineering, environmental studies, environmental science, economics, statistics, data science, or a related field, or an equivalent combination of education and experience.At least three years of relevant professional experience, or a graduate degree combined with relevant research, analytical, or evaluation experience. Experience conducting quantitative analysis and working with large, complex datasets. Experience researching, analyzing, and synthesizing technical information. Helpful to have: Experience with carbon quantification, electricity emissions analysis, climate action planning, transportation analysis, program evaluation, or impact measurement are considered an asset. Candidates with strong research, analytical, or evaluation experience and an interest in climate action and sustainability are also encouraged to apply.Experience working with municipalities, consultants, utilities, not-for-profit organizations, or other organizations involved in climate action. Experience using analytical tools such as GIS, SQL, Python, R, Power BI, or Tableau. What we offer: The starting annual salary range for this role is $68,000 to $72,000. We use an established pay grid and follow a consistent an equitable approach to compensation to ensure fairness across our team and equal pay for equal work. Candidates whose experience and qualifications exceed the listed requirements may be offered a starting salary at the higher end of the posted range. Beyond salary, TAF offers rewards that support your well-being and success: Other cash compensation Quarterly retirement savings contributions after three months. Home office setup support. $1,040 stipend ($40 bi-weekly) to support cellphone and internet costs. Paid time off: 15 vacation days per year to start. Up to 15 personal leave days per year for your well-being, including physical and mental health, family responsibilities, cultural observances, and important appointments. TAF-wide office closures on 14 City-designated and statutory holidays (includes Easter Monday, National Day for Truth and Reconciliation, and Remembrance Day), plus a winter break between Boxing Day and New Years’ Day (3 business days). Health &amp;amp; wellness benefits (begins after completion of three-month probationary period): Comprehensive, employer-paid extended health, vision, and dental coverage for you and your dependants. Employer-paid life insurance with optional enhanced coverage. Employee-paid long term disability insurance with optional enhanced coverage. Confidential access to an Employee Assistance Program (EAP) for mental health and well-being support and resources. Professional development support Access financial support and paid time off to pursue relevant learning and professional development opportunities. Engage in team-wide training sessions and learning opportunities that support professional development and personal growth.  Why you’ll love being a part of the TAF team: Hybrid, flexible work model: Spend an average of two days per week in our downtown Toronto office, making the most of in-person time to connect with your team, solve problems together, and build shared understanding. Work from your virtual office – whether that’s your home or another quiet, reliable space – on days that you’re not in the TAF office. Follow a regular Monday to Friday, 9am – 5pm schedule, with flexibility to adjust hours in consultation with your supervisor to support personal needs and responsibilities Occasional travel-based remote work is possible, within limits that support fairness and ensure team coverage. Purpose-driven work: Contribute directly to reducing carbon emissions, improving public health, creating green jobs, boosting urban resiliency, and advancing social equity in the GTHA. Gain direct exposure and opportunity to advance climate action with partners and stakeholders across sectors and municipalities in the GTHA. Impact &amp;amp; inclusion: Contribute to the future direction of TAF by having a voice in annual and strategic planning processes. Work in an environment that values openness and inclusivity, supported by a staff-led Equity, Diversity and Inclusion (EDI) Working Group. Participate in staff socials and lunches, picnics, and many other activities. Application process: Click the “Apply” button at the top right of this page. You’ll upload your résumé (no cover letter required) and answer a few short questions about your experience and approach. You’ll receive a link to return and edit your responses before submitting. We also collect optional demographic information to help us understand applicant diversity. These responses are confidential, not linked to your application, and will not be seen by the hiring team. Once the posting closes, we’ll use a de‑biased sift process: responses are anonymized, randomized, and scored by multiple reviewers.  Please avoid using AI to write your application responses. While AI tools can produce polished answers, they often result in many applicants submitting nearly identical content. Our reviewers read every application, and repeated AI generated phrasing is both frustrating and unhelpful for assessing candidates. Our screening tools also detect fully AI generated submissions, and applications that appear AI written may not move forward. Our questions aren’t designed to trick you — they’re meant to help us understand your own thinking. Your ideas, in your own words, are what we’re looking for. If your responses rank in the top 10–20% of applicants, we’ll review your resume. While we value your background, we place greater emphasis on your answers to the sift questions than on your formal credentials. Shortlisted candidates will be invited to an in-person interview at our Toronto office (virtual accommodations available). Finalists will complete a technical assessment and participate in a second interview. Before making an offer, we’ll connect with your professional references to learn more about your working style and contributions. We aim to complete the process within six weeks of the posting close date. Regardless of the outcome, you’ll hear back from us once the process is complete. Thanks for your interest in joining TAF! ">
+  <meta name="twitter:image" content="https://bit-misc.s3.eu-west-1.amazonaws.com/hiringShareImage.png">
+  <link href="https://beapplied.global.ssl.fastly.net/styles/css/min-standard.css" rel="stylesheet" integrity="sha384-82NkgWN7Twm/MSxEgBUQUO0Lt+iECNPZVXwg6RybLxo2zUX4VGtYMZ6mhTzfEDFS" crossorigin="anonymous">
+  <link href="https://beapplied.global.ssl.fastly.net/styles/css/colors.css" rel="stylesheet" type="text/css" integrity="sha384-pSFiAIVr9HZYjR1ywVCf8TlAP8U0dozV6vViYjrUtBGusbKE/WIdQa/6OrGHk051" crossorigin="anonymous">
+  <script src="https://beapplied.global.ssl.fastly.net/static/js/jquery-3.6.3.min.js" integrity="sha384-Ft/vb48LwsAEtgltj7o+6vtS2esTU9PCpDqcXs4OCVQFZu5BqprHtUCZ4kjK+bpE" crossorigin="anonymous"></script>
+  <script src="https://beapplied.global.ssl.fastly.net/static/js/jquery-ui.min.js" integrity="sha384-mpiutqs/ajsXBa8p2MXECfAVGmWpkVOEN5VXbhFEQKmNiXeUAf5VNRu2HQWtpVV5" crossorigin="anonymous"></script>
+  <script defer src="https://use.fontawesome.com/releases/v5.6.3/js/all.js" integrity="sha384-EIHISlAOj4zgYieurP0SdoiBYfGJKkgWedPHH4jCzpCXLmzVsw1ouK59MuUtP4a1" crossorigin="anonymous"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js" type="text/javascript" integrity="sha384-j2BVfhFirIfIfLA3XlWy+TMlVQTr3QGEo7cvvKse2sOOe9rUxHjtEjz5HV4denAF" crossorigin="anonymous"></script>
+  <script nonce="EGBiNrtl5bUpVrQaD9sxcg==" type="text/javascript">
+    WebFont.load({
+      google: {
+        families: ["Maven Pro:regular,400,500,700,900"]
+      }
+    });
+  </script>
+  <script nonce="EGBiNrtl5bUpVrQaD9sxcg==" type="application/javascript">
+    $.ajaxSetup({
+        headers: {
+            'x-csrf-token': '558a452c7340b625e7a1fb29be5653cd204d50336b03bfff99afa7628ed43081fceec38abf57ce219adb865b125d1cb75cfa29319f3fb75137aff07a2b505c8e'
+        }
+    })
+  </script>
+</head>
+
+<body>
+  <div class="pageWrap">
+    <div class="header">
+      <a href="/">
+        <img class="appliedLogo" alt="go to the applied homepage"
+          src='https://beapplied.global.ssl.fastly.net/static/images/applied_logo_master_gray.svg' /></a>
+    </div>
+      
+          <style nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+    .main {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        color: #111723;
+    }
+    .mainColumn {
+        flex-basis: 66%;
+    }
+    .headerText {
+        font-size: 20px;
+        text-transform: uppercase;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: #ffffff;
+    }
+
+	.mobile-button-row-padded {
+		padding: 0 48px;
+	}
+
+	.mobile-intro-no-top-margin {
+		margin-top: 0;
+	}
+</style>
+
+<main class="main" vocab="http://schema.org/" typeof='JobPosting'>
+    
+        <meta property="validThrough" content="Wed Nov 25 2026 04:59:00 GMT+0000 (Coordinated Universal Time)" />
+        <meta property="datePosted" content="Wed Nov 04 2026 22:16:07 GMT+0000 (Coordinated Universal Time)" />
+    
+
+<div class="mainColumn">
+    <div class="mainInner">
+        <style nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+    body {
+        margin: 0;
+    }
+    .micrositeLink {
+        padding-bottom: 24px;
+    }
+    .micrositeLink a {
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 28px;
+        color: #111723;
+    }
+    .logo {
+        height: 120px;
+        width: auto;
+    }
+    .logo img {
+        max-height: 120px;
+    }
+    .jobTitle {
+        font-size: 52px;
+        font-weight: 500;
+        color: #111723;
+        padding: 16px 0;
+        line-height: 100%;
+    }
+
+    .detailsSection {
+        padding: 24px 0;
+    }
+    .detailsSection ul {
+        padding-left: 0;
+        list-style-type: none;
+    }
+    .detailsSection li {
+        margin-bottom: 8px;
+    }
+    .detailsSection li strong {
+        color: #434D60;
+    }
+    .introSection ul {
+        font-size: 18px;
+        line-height: 150%;
+        color: #FFFFFF;
+        margin: 8px 0;
+    }
+
+    .applyCard label {
+        padding-top: 12px;
+    }
+    .applyCard p {
+        font-weight: bold;
+        font-size: 18px;
+        line-height: 144%;
+        color: #000000;
+    }
+    .sectionTitle {
+        font-size: 32px;
+        color: #111723;
+        margin-bottom: 28px;
+    }
+    .smallMargin {
+        margin-bottom: 14px;
+    }
+    .jobDescription p,
+    .jobDescription ul,
+    .jobDescription li {
+        color: #343434;
+        font-size: 18px;
+        line-height: 150%;
+    }
+
+    .jobDescription > h1 {
+        color: #343434;
+        font-size: 26px;
+        font-weight: 500;
+        padding-bottom: 18px;
+    }
+
+    .jobDescription > h2 {
+        color: #343434;
+        font-size: 20px;
+        font-weight: 500;
+        margin: 40px 0 20px 0;
+        padding-bottom: 12px;
+    }
+
+    .jobDescription > h3 {
+        color: #343434;
+        font-size: 18px;
+        font-weight: 500;
+        padding-bottom: 12px;
+    }
+
+    .jobDescription a {
+        color: #131a29;
+        text-decoration: underline;
+    }
+    .jobDescription p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 32px;
+    }
+    .emailImage {
+        width: 20px;
+        height: auto;
+        margin-right: 5px;
+    }
+
+    .emailButton {
+        background-color: #F1B434;
+        border-radius: 5px;
+        color: #000;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 3px 13px 3px 10px;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        text-decoration: none !important;
+    }
+    .emailButton {
+        color: #000 !important;
+        display: flex;
+        cursor: pointer;
+        text-decoration: none !important;
+    }
+
+    .linkedinShareButton {
+        background-color: #0a66c2;
+        border: 1px solid #0a66c2;
+        color: #fff !important;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 20px;
+        border-radius: 3px;
+        min-height: 24px;
+        padding: 2px 10px 2px 8px;
+    }
+
+    .linkedinShareButton .emailImage, .socialShareIcon {
+        width: 18px;
+        margin-right: 4px;
+    }
+
+    .twitterShareButton {
+        background-color: #1d9bf0;
+        color: #fff !important;
+    }
+
+    .facebookShareButton {
+        background-color: #1877f2;
+        color: #fff !important;
+    }
+    
+    .shareSection {
+        margin-bottom: 24px;
+    }
+    .shareButtons {
+        padding-top: 18px;
+        display: flex;
+        align-items: center;
+    }
+    .shareButtons div {
+        padding-left: 12px;
+    }
+    .perksSection {
+        margin-bottom: 32px;
+    }
+    .rowWrap {
+        display: flex;
+        align-items: center;
+    }
+    .rowWrap p {
+        padding: 0;
+        margin-left: 24px;
+    }
+    .stars {
+        font-size:28px;
+        margin: 10px 0;
+    }
+    .stars path,
+    .stars .fa-star {
+        fill: #ccc;
+        color: #ccc;
+    }
+    .stars .yes path,
+    .stars .yes.fa-star {
+        fill: #F1B434;
+        color: #F1B434;
+    }
+    .jobDetails, .jobDetailEntry, .jobDetailDescription {
+        display: flex;
+    }
+    .jobDetails {
+        margin-top: 1.5rem;
+    }
+    .jobDetailCol {
+        max-width: 50%;
+    }
+    .jobDetailCol:last-of-type {
+        margin-left: 4rem;
+    }
+    .jobDetailEntry svg.svg-inline--fa,
+    .jobDetailEntry > i[class*="fa-"] {
+        height: 24px;
+        width: 24px;
+        min-width: 24px;
+        margin-right: 20px;
+        color: #002B49
+    }
+    .jobDetailEntry > i[class*="fa-"] {
+        font-size: 24px;
+        line-height: 24px;
+        text-align: center;
+    }
+    .jobDetailEntry {
+        margin-top: 1.5rem;
+    }
+    .jobDetailDescription {
+        flex-direction: column;
+    }
+    .jobDetailTitle {
+        font-weight: 600;
+    }
+    .jobDetailTitle, .jobDetailValue {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .jobDetailExtra {
+        font-size: 13px;
+        line-height: 16px;
+        padding-top: 5px;
+    }
+
+    .more-details-card h3 {
+        font-weight: bold;
+        color: var(--primaryLightBlue2);
+        font-size: 16px;
+    }
+
+    .more-details-card ul {
+        margin: 0;
+        padding: inherit;
+    }
+
+    .more-details-card li {
+        font-size: 14px;
+    }
+
+    @media screen and (max-width: 850px) {
+        .jobDetails {
+            flex-direction: column;
+        }
+        .jobDetailCol {
+            max-width: initial;
+        }
+        .jobDetailCol:last-of-type {
+            margin-left: 0;
+        }
+    }
+</style>
+    
+    <div class="logo">
+        <img
+            alt=""
+            src="https://beapplied.global.ssl.fastly.net/org/1135/logo.png"
+            property="logo"
+        />
+    </div>
+    <h2 class="jobTitle" property="title">Research &amp; Innovation Analyst</h2>
+    <h2 class="orgName" property="hiringOrganization" typeof="Organization"><span property="name">The Atmospheric Fund</span></h2>
+
+    <div class="jobDetails">
+        <div class="jobDetailCol">
+            
+                <div class="jobDetailEntry">
+                    <i class="fas fa-briefcase"></i>
+                    <div class="jobDetailDescription">
+                        <span class="jobDetailTitle">Employment Type</span>
+                        <span class="jobDetailValue">Full time</span>
+                        
+                    </div>
+                </div>
+            
+            
+                <div class="jobDetailEntry">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="jobDetailDescription">
+                        <span class="jobDetailTitle">Location</span>
+                        <span class="jobDetailValue">
+                            Hybrid · 
+                            Toronto, Canada
+                            
+                        </span>
+                        <span class="jobDetailExtra">
+                            
+                        </span>
+                        
+                            <span class="jobDetailExtra">TAF staff work an average of 2 days/week in our downtown Toronto office, with the balance from home.</span>
+                        
+                    </div>
+                </div>
+            
+            
+                <div class="jobDetailEntry">
+                    <i class="fas fa-money-bill"></i>
+                    <div class="jobDetailDescription">
+                        <span class="jobDetailTitle">Salary</span>
+                        <span class="jobDetailValue">$68,000 - $72,000 (CAD)</span>
+                        
+                        <span class="jobDetailExtra"></span>
+                        
+                    </div>
+                </div>
+            
+        </div>
+        <div class="jobDetailCol">
+            
+                <div class="jobDetailEntry">
+                    <i class="fas fa-users"></i>
+                    <div class="jobDetailDescription">
+                        <span class="jobDetailTitle">Team</span>
+                        <span class="jobDetailValue">Research &amp; Innovation</span>
+                    </div>
+                </div>
+            
+            
+                <div class="jobDetailEntry">
+                    <i class="fas fa-sort-amount-up"></i>
+                    <div class="jobDetailDescription">
+                        <span class="jobDetailTitle">Seniority</span>
+                        <span class="jobDetailValue">Junior</span>
+                    </div>
+                </div>
+            
+        </div>
+    </div>
+    <div class="detailsSection">
+        <ul>
+            <li>
+                <strong>Closing:</strong>
+                
+                 11:59pm, 24th Nov 2026 EST
+                
+            </li>
+        </ul>
+    </div>
+    
+    
+    <div>
+        <h3 class="sectionTitle">
+            Job Description
+        </h3>
+        
+            <div class="jobDescription" property="description">
+                <h2><strong>About TAF </strong></h2><p>TAF is a regional climate agency that invests in low-carbon solutions for the Greater Toronto and Hamilton Area (GTHA) and helps scale them up for broad implementation. We are experienced leaders and collaborate with stakeholders in the private, public and non-profit sectors who have ideas and opportunities for reducing carbon emissions. We advance the most promising concepts by investing, providing grants, influencing policies and running programs. We’re particularly interested in ideas that offer benefits beyond carbon reduction such as improving people’s health, creating new jobs, boosting urban resiliency, and contributing to a fairer society. TAF is a proud member of the <a href="https://lc3.ca/">Low Carbon Cities Canada (LC3) network</a>. </p><p>For the GTHA to be carbon neutral by 2050, much needs to be done, and quickly. TAF staff are focused on enabling the acceleration and scale-up of low-carbon solutions so that we reach that goal. We’re on the leading edge of urban climate change solutions and our work makes a tangible difference. We build meaningful relationships with all kinds of stakeholders – from thought leaders advancing concepts to the people who implement change on the ground. Join our dedicated and collaborative team to contribute to the value and impact of our work. </p><h2><strong>Applying to work at TAF </strong></h2><p>We know that strong candidates bring a range of experiences that may not line up perfectly with every requirement. If this role excites you and you believe you’d be a great fit, we encourage you to apply. </p><p>Indigenous applicants are encouraged to apply. </p><p>Our application process includes a few short job‑related questions through a platform that anonymizes responses so we can focus on skills and approach rather than on-paper credentials. If you require accommodations at any stage of the process, please contact <a href="mailto:jobs@taf.ca"><strong>jobs@taf.ca</strong></a>. </p><p>This posting reflects an existing vacancy. We use limited AI‑enabled tools to help organize applications and to screen for AI‑generated content, but human reviewers read and assess all submissions and make every hiring decision. </p><p><strong>About TAF’s Research and Innovation Analyst </strong></p><p>Climate action depends on good information. At TAF, the Research &amp; Innovation team helps us understand where emissions can be reduced, how climate solutions are performing, and how we can maximize the impact of our grants, programs, investments, and policy initiatives. </p><p>As a Research &amp; Innovation Analyst, you'll help measure and evaluate the outcomes of TAF's work. You'll conduct research, analyze data, develop and apply methodologies, and translate complex information into practical insights that support decision-making. From estimating greenhouse gas emissions reductions to assessing broader environmental and community benefits, your work will help TAF understand what works and where we can have the greatest impact. </p><p>This role is ideal for someone who enjoys working with data, tackling complex questions, and using evidence to advance climate action. </p><h2><strong>What you’ll do: </strong></h2><p><strong>Quantification and Analysis</strong> </p><ul><li><p>Develop and improve greenhouse gas emissions reduction and co-benefit methodologies, models, tools, and data sources.</p></li><li><p>Conduct quantitative and qualitative emissions reduction and co-benefit assessments for grants, investments, programs, and policy initiatives.</p></li><li><p>Review and verify quality and accuracy of emissions estimates, data, assumptions, methodologies, and model outputs.</p></li><li><p>Track and report on greenhouse gas reductions, co-benefits, and other key performance indicators, contributing to impact reporting and analytical publications.</p></li></ul><p><strong>Research and Advisory</strong> </p><ul><li><p>Conduct research and quantitative analysis to support TAF's strategic priorities, programs, investments, and policy initiatives.</p></li><li><p>Support climate planning, electricity and emissions analysis, forecasting, and transportation-related analysis.</p></li><li><p>Analyze and interpret data to inform decision-making, policy development, program evaluation, and impact measurement.</p></li></ul><p><strong>Communications</strong> </p><ul><li><p>Prepare reports, briefing notes, presentations, and other materials that communicate research findings and analytical results.</p></li><li><p>Translate technical analysis and quantitative results into clear, accessible language and compelling data visualizations.</p></li><li><p>Share research findings and analytical insights in internal and external meetings, contributing to discussions as appropriate.</p></li></ul><p><strong>Organizational Excellence </strong> </p><ul><li><p>Contribute to TAF's culture of collaboration, innovation, and impact.</p></li><li><p>Collaborate across teams to support alignment, knowledge sharing, and coordination on cross-functional initiatives.</p></li><li><p>Participate in staff-wide initiatives, including meetings, working groups, planning sessions, professional development activities, and external collaborations.</p></li></ul><h2><strong>Knowledge, skills and abilities we’re looking for: </strong></h2><p><strong>Skills:</strong> </p><ul><li><p>Research and Analysis: Ability to conduct qualitative and quantitative research, analyze complex information, evaluate evidence and uncertainty, and draw well-supported conclusions. </p></li></ul><ul><li><p>Quantitative Analysis: Ability to work with large and complex data, apply appropriate analytical methods, and interpret results to support decision making. </p></li></ul><ul><li><p>Data Management: Experience collecting, validating, organizing, and maintaining datasets to support accurate analysis and reporting. </p></li></ul><ul><li><p>Communication: Ability to translate complex technical concepts and results into clear, compelling information for a range of audiences.  </p></li></ul><ul><li><p>Attention to Detail: Ability to produce accurate, high-quality work and identify errors, data gaps, and inconsistencies in the data and results. </p></li></ul><ul><li><p>Planning and Organization: Ability to manage multiple priorities and meet deadlines. </p></li></ul><ul><li><p>Collaboration: Ability to work effectively with colleagues, consultants, partners, and stakeholders. </p></li></ul><p><strong>Experience &amp; Qualifications: </strong></p><p><em>Essential to have: </em></p><ul><li><p>Undergraduate degree in engineering, environmental studies, environmental science, economics, statistics, data science, or a related field, or an equivalent combination of education and experience.</p></li></ul><ul><li><p>At least three years of relevant professional experience, or a graduate degree combined with relevant research, analytical, or evaluation experience. </p></li></ul><ul><li><p>Experience conducting quantitative analysis and working with large, complex datasets. </p></li></ul><ul><li><p>Experience researching, analyzing, and synthesizing technical information. </p></li></ul><p><em>Helpful to have: </em></p><ul><li><p>Experience with carbon quantification, electricity emissions analysis, climate action planning, transportation analysis, program evaluation, or impact measurement are considered an asset. Candidates with strong research, analytical, or evaluation experience and an interest in climate action and sustainability are also encouraged to apply.</p></li></ul><ul><li><p>Experience working with municipalities, consultants, utilities, not-for-profit organizations, or other organizations involved in climate action. </p></li></ul><ul><li><p>Experience using analytical tools such as GIS, SQL, Python, R, Power BI, or Tableau. </p></li></ul><h2><strong>What we offer: </strong></h2><p>The starting annual salary range for this role is <strong>$68,000 to $72,000</strong>. We use an established pay grid and follow a consistent an equitable approach to compensation to ensure fairness across our team and equal pay for equal work. Candidates whose experience and qualifications exceed the listed requirements may be offered a starting salary at the higher end of the posted range. </p><p><strong><em>Beyond salary, TAF offers rewards that support your well-being and success:</em></strong><em> </em></p><p><strong>Other cash compensation</strong> </p><ul><li><p>Quarterly retirement savings contributions after three months. </p></li></ul><ul><li><p>Home office setup support. </p></li></ul><ul><li><p>$1,040 stipend ($40 bi-weekly) to support cellphone and internet costs. </p></li></ul><p><strong>Paid time off:</strong> </p><ul><li><p>15 vacation days per year to start. </p></li></ul><ul><li><p>Up to 15 personal leave days per year for your well-being, including physical and mental health, family responsibilities, cultural observances, and important appointments. </p></li></ul><ul><li><p>TAF-wide office closures on 14 City-designated and statutory holidays (includes Easter Monday, National Day for Truth and Reconciliation, and Remembrance Day), plus a winter break between Boxing Day and New Years’ Day (3 business days). </p></li></ul><p><strong>Health &amp; wellness benefits (begins after completion of three-month probationary period):</strong> </p><ul><li><p>Comprehensive, employer-paid extended health, vision, and dental coverage for you and your dependants. </p></li></ul><ul><li><p>Employer-paid life insurance with optional enhanced coverage. </p></li></ul><ul><li><p>Employee-paid long term disability insurance with optional enhanced coverage. </p></li></ul><ul><li><p>Confidential access to an Employee Assistance Program (EAP) for mental health and well-being support and resources. </p></li></ul><p><strong>Professional development support</strong> </p><ul><li><p>Access financial support and paid time off to pursue relevant learning and professional development opportunities. </p></li></ul><ul><li><p>Engage in team-wide training sessions and learning opportunities that support professional development and personal growth. </p></li></ul><p> </p><p><strong>Why you’ll love being a part of the TAF team:</strong> </p><p><strong>Hybrid, flexible work model:</strong> </p><ul><li><p>Spend an average of two days per week in our downtown Toronto office, making the most of in-person time to connect with your team, solve problems together, and build shared understanding. </p></li></ul><ul><li><p>Work from your virtual office – whether that’s your home or another quiet, reliable space – on days that you’re not in the TAF office. </p></li></ul><ul><li><p>Follow a regular Monday to Friday, 9am – 5pm schedule, with flexibility to adjust hours in consultation with your supervisor to support personal needs and responsibilities </p></li></ul><ul><li><p>Occasional travel-based remote work is possible, within limits that support fairness and ensure team coverage. </p></li></ul><p><strong>Purpose-driven work:</strong> </p><ul><li><p>Contribute directly to reducing carbon emissions, improving public health, creating green jobs, boosting urban resiliency, and advancing social equity in the GTHA. </p></li></ul><ul><li><p>Gain direct exposure and opportunity to advance climate action with partners and stakeholders across sectors and municipalities in the GTHA. </p></li></ul><p><strong>Impact &amp; inclusion:</strong> </p><ul><li><p>Contribute to the future direction of TAF by having a voice in annual and strategic planning processes. </p></li></ul><ul><li><p>Work in an environment that values openness and inclusivity, supported by a staff-led Equity, Diversity and Inclusion (EDI) Working Group. </p></li></ul><ul><li><p>Participate in staff socials and lunches, picnics, and many other activities. </p></li></ul><h2><strong>Application process:</strong> </h2><p>Click the “Apply” button at the top right of this page. You’ll upload your résumé (no cover letter required) and answer a few short questions about your experience and approach. You’ll receive a link to return and edit your responses before submitting. We also collect optional demographic information to help us understand applicant diversity. These responses are confidential, not linked to your application, and will not be seen by the hiring team. </p><p>Once the posting closes, we’ll use a de‑biased sift process: responses are anonymized, randomized, and scored by multiple reviewers.  </p><p><strong>Please avoid using AI to write your application responses. </strong>While AI tools can produce polished answers, they often result in many applicants submitting nearly identical content. Our reviewers read every application, and repeated AI generated phrasing is both frustrating and unhelpful for assessing candidates. Our screening tools also detect fully AI generated submissions, and applications that appear AI written may not move forward. Our questions aren’t designed to trick you — they’re meant to help us understand your own thinking. Your ideas, in your own words, are what we’re looking for. </p><p>If your responses rank in the top 10–20% of applicants, we’ll review your resume. While we value your background, we place greater emphasis on your answers to the sift questions than on your formal credentials. </p><p>Shortlisted candidates will be invited to an in-person interview at our Toronto office (virtual accommodations available). Finalists will complete a technical assessment and participate in a second interview. Before making an offer, we’ll connect with your professional references to learn more about your working style and contributions. </p><p>We aim to complete the process within six weeks of the posting close date. Regardless of the outcome, you’ll hear back from us once the process is complete. Thanks for your interest in joining TAF! </p>
+            </div>
+        
+    </div>
+        
+            <div class="shareSection">
+                <h2>Know someone great for this? </h2>
+                <div class="shareButtons">
+                    
+                        <div>
+                            <a class="emailButton twitterShareButton" target="_blank" rel="noopener noreferrer"
+                                href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fapp.beapplied.com%2Fapply%2Ftjq7q6e7od&text=Check%20out%20this%20great%20job...">
+                                <img src="/images/social-twitter.png" alt="share on Twitter" class="socialShareIcon" /> Share
+                            </a>
+                        </div>
+                        <div>
+                            <a class="emailButton facebookShareButton" target="_blank" rel="noopener noreferrer"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapp.beapplied.com%2Fapply%2Ftjq7q6e7od">
+                                <img src="/images/social-facebook.png" alt="share on Facebook" class="socialShareIcon" /> Share
+                            </a>
+                        </div>
+                    
+                    <div>
+                        <a class="emailButton" href="mailto:?to=&body=https://app.beapplied.com/apply/tjq7q6e7od&subject=The Atmospheric Fund is hiring: Research &amp; Innovation Analyst">
+                            <img src="/images/ios7-email-outline.png" alt="share by email" class="emailImage" /> Email
+                        </a>
+                    </div>
+                    
+                        <div>
+                            <a class="emailButton linkedinShareButton" target="_blank" rel="noopener noreferrer"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fapp.beapplied.com%2Fapply%2Ftjq7q6e7od">
+                                <img src="/images/social-linkedin.png" alt="share on LinkedIn" class="socialShareIcon" /> Share
+                            </a>
+                        </div>
+                    
+                </div>
+            </div>
+        
+
+    </div>
+</div>
+<div class="CTAColumn">
+    <div class="introSection">
+        <h3 class="headerText">
+            Removing bias from the hiring process
+        </h3>
+    </div>
+    
+        <form class="applyCard" role="form">
+            <p>Start your de-biased application</p>
+            
+            
+            <input
+                    type="text"
+                    class="emailInput"
+                    id="startWithYourEmail"
+                    name="email"
+                    required
+                    aria-required="true"
+                    heap-ignore='true'
+                    aria-invalid="true"
+                    aria-label="Enter your email address"
+                    placeholder="Enter your email address"
+                    value=""
+            />
+            <label>
+                <input
+                        class="icheck"
+                        type="checkbox"
+                        name="terms"
+                        value="true"
+                        required
+                        aria-required="true"
+                        aria-invalid="true"
+                />
+                
+                    I accept the
+                    <a
+                            class="clarify-link"
+                            href="https://www.beapplied.com/privacy"
+                            target="_blank"
+                    >privacy policy</a
+                    >
+                    of using beapplied.com
+
+                
+            </label>
+            
+                <label>
+                    <input
+                            class="icheck"
+                            type="checkbox"
+                            name="orgTerms"
+                            value="true"
+                            required
+                            aria-required="true"
+                            aria-invalid="true"
+                    />
+                    I have read and accept the
+                    <a
+                            class="clarify-link"
+                            href="https://taf.ca/privacy-terms-use/"
+                            target="_blank"
+                    >
+                        privacy policy of The Atmospheric Fund
+                    </a>
+                    
+                </label>
+            
+            <div class="buttonRow">
+                <button type="submit" class="marmotButton submitButton">
+                    Start your application
+                </button>
+            </div>
+        </form>
+        <form class="confirmEmailAddressCard hidden" role="form">
+    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+        <path d="M36.4167 19C36.4167 28.619 28.619 36.4167 19 36.4167C9.38106 36.4167 1.58337 28.619 1.58337 19C1.58337 9.38101 9.38106 1.58333 19 1.58333C28.619 1.58333 36.4167 9.38101 36.4167 19ZM16.9855 28.222L29.9075 15.2999C30.3463 14.8611 30.3463 14.1497 29.9075 13.7109L28.3185 12.1218C27.8797 11.683 27.1682 11.683 26.7293 12.1218L16.1909 22.6602L11.2708 17.74C10.832 17.3012 10.1205 17.3012 9.68163 17.74L8.09257 19.3291C7.65379 19.7679 7.65379 20.4794 8.09257 20.9181L15.3963 28.2219C15.8352 28.6608 16.5466 28.6608 16.9855 28.222Z" fill="#60CC54"/>
+    </svg>
+    <h3>We’ve sent you an email to verify your email</h3>
+    <p>Check your inbox to verify your email and start your application to The Atmospheric Fund.</p>
+    <p>If the ‘verify email’ button does not work, you can copy and paste the code below.</p>
+    <input type="text" class="confirmationCode" />
+    <p class="error">Code does not match any application</p>
+    <div class="buttonRow">
+        <button type="submit" class="marmotButton submitButton">
+            Start application
+        </button>
+    </div>
+    <p class="reenterEmailCTA">Didn't receive it? Reenter email</p>
+</form>
+    
+</div>
+<div class="mobileCTA">
+    <button class="marmotButton" id="mobileStartApply">
+        Apply
+    </button>
+</div>
+<div class="mobileApplySection">
+    <div class="buttonRow mobile-button-row-padded">
+        <div id="mobileApplySectionCloseSection" role="button">x</div>
+    </div>
+    <div class="introSection mobile-intro-no-top-margin">
+        <h3 class="headerText">
+            Removing bias from the hiring process
+        </h3>
+        <ul>
+            <li>
+                Your application will be anonymously reviewed by our hiring team to ensure fairness
+            </li>
+            
+                <li>
+                    You’ll need a CV/résumé, but it’ll only be considered if you score well on the anonymous review
+                </li>
+            
+        </ul>
+    </div>
+    
+        <form class="applyCard" role="form">
+            <p>Start your de-biased application</p>
+            
+            
+            <input
+                    type="text"
+                    class="emailInput"
+                    id="startWithYourEmail"
+                    name="email"
+                    required
+                    aria-required="true"
+                    heap-ignore='true'
+                    aria-invalid="true"
+                    aria-label="Enter your email address"
+                    placeholder="Enter your email address"
+                    value=""
+            />
+            <label>
+                <input
+                        class="icheck"
+                        type="checkbox"
+                        name="terms"
+                        value="true"
+                        required
+                        aria-required="true"
+                        aria-invalid="true"
+                />
+                
+                    I accept the
+                    <a
+                            class="clarify-link"
+                            href="https://www.beapplied.com/privacy"
+                            target="_blank"
+                    >privacy policy</a
+                    >
+                    of using beapplied.com
+
+                
+            </label>
+            
+                <label>
+                    <input
+                            class="icheck"
+                            type="checkbox"
+                            name="orgTerms"
+                            value="true"
+                            required
+                            aria-required="true"
+                            aria-invalid="true"
+                    />
+                    I have read and accept the
+                    <a
+                            class="clarify-link"
+                            href="https://taf.ca/privacy-terms-use/"
+                            target="_blank"
+                    >
+                        privacy policy of The Atmospheric Fund
+                    </a>
+                    
+                </label>
+            
+            <div class="buttonRow">
+                <button type="submit" class="marmotButton submitButton">
+                    Start your application
+                </button>
+            </div>
+        </form>
+        <form class="confirmEmailAddressCard hidden" role="form">
+    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+        <path d="M36.4167 19C36.4167 28.619 28.619 36.4167 19 36.4167C9.38106 36.4167 1.58337 28.619 1.58337 19C1.58337 9.38101 9.38106 1.58333 19 1.58333C28.619 1.58333 36.4167 9.38101 36.4167 19ZM16.9855 28.222L29.9075 15.2999C30.3463 14.8611 30.3463 14.1497 29.9075 13.7109L28.3185 12.1218C27.8797 11.683 27.1682 11.683 26.7293 12.1218L16.1909 22.6602L11.2708 17.74C10.832 17.3012 10.1205 17.3012 9.68163 17.74L8.09257 19.3291C7.65379 19.7679 7.65379 20.4794 8.09257 20.9181L15.3963 28.2219C15.8352 28.6608 16.5466 28.6608 16.9855 28.222Z" fill="#60CC54"/>
+    </svg>
+    <h3>We’ve sent you an email to verify your email</h3>
+    <p>Check your inbox to verify your email and start your application to The Atmospheric Fund.</p>
+    <p>If the ‘verify email’ button does not work, you can copy and paste the code below.</p>
+    <input type="text" class="confirmationCode" />
+    <p class="error">Code does not match any application</p>
+    <div class="buttonRow">
+        <button type="submit" class="marmotButton submitButton">
+            Start application
+        </button>
+    </div>
+    <p class="reenterEmailCTA">Didn't receive it? Reenter email</p>
+</form>
+    
+</div>
+</main>
+
+<script nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+    $(document).ready(function() {
+        const showHiddenElement = ($el) => $el.removeClass('hidden')
+        const hideHiddenElement = ($el) => $el.addClass('hidden')
+        const tokenCode = 'tjq7q6e7od'
+        const params = new URLSearchParams(window.location.search);
+        const verificationCodeFromParams = params.get('verificationCode');
+
+        const submitAndProceed = ({email, code}) => {
+            $.post(`/apply/${tokenCode}/check-email-verification`, { email, code})
+                .then((response) => {
+                    if (response.redirectUrl) {
+                        window.location.href = response.redirectUrl
+                    }
+                })
+                .catch((error) => {
+                    $('.confirmEmailAddressCard > p.error').each(function () {
+                        const errorText = error.responseText[0] === '<' ? 'An error occurred - please try again' : error.responseText
+                        $(this).text(errorText).addClass('error-visible')
+                    })
+                    $('.confirmationCode').addClass('error')
+                })
+                .finally(() => {
+                    verificationSubmit.prop('disabled', false)
+                })
+        }
+
+        if (verificationCodeFromParams) {
+            const email = params.get('email')
+            if (email) {
+                submitAndProceed({ email, code: verificationCodeFromParams })
+            } else {
+                $('.confirmEmailAddressCard > p.error').addClass('error-visible')
+                verificationSubmit.prop('disabled', false)
+            }
+
+        }
+
+        $('form.applyCard').on('submit', (e) => {
+            e.preventDefault()
+
+            const email = $('.emailInput').eq(0).val() || $('.emailInput').eq(1).val()
+            const terms = $('input[name="terms"]').eq(0).val() || $('input[name="terms"]').eq(1).val()
+
+            const orgTerms = $('input[name="orgTerms"]').eq(0).val() || $('input[name="orgTerms"]').eq(0).val()
+            const tokenCode = 'tjq7q6e7od'
+
+            $.post(`/apply/${tokenCode}/send-email-verification`, { email, terms, orgTerms })
+                .then((response) => {
+                    if(response.alreadyVerified) {
+                        window.location.href = response.redirectUrl
+                    } else {
+                        hideHiddenElement($('form.applyCard, .headerText, .introSection'))
+                        showHiddenElement($('.confirmEmailAddressCard'))
+                    }
+                })
+                .catch(() => {
+                    $('.confirmEmailAddressCard > p.error').addClass('error-visible')
+                })
+        })
+
+        $('form.confirmEmailAddressCard').on('submit', (e) => {
+            e.preventDefault()
+            const verificationSubmit = $(this).find(':input[type=submit]')
+            verificationSubmit.prop('disabled', true)
+
+            $('.confirmEmailAddressCard > p.error').removeClass('error-visible')
+            $('.confirmationCode').removeClass('error')
+
+            const email = $('.emailInput').eq(0).val() || $('.emailInput').eq(1).val()
+            const code = $('.confirmationCode').eq(0).val().trim() || $('.confirmationCode').eq(1).val().trim()
+
+            if (code) {
+                submitAndProceed({ email, code })
+            } else{
+                $('.confirmEmailAddressCard > p.error').addClass('error-visible')
+                verificationSubmit.prop('disabled', false)
+            }
+        })
+
+        $('.reenterEmailCTA').on('click', () => {
+            hideHiddenElement($('.confirmEmailAddressCard'))
+            showHiddenElement($('form.applyCard, .headerText, .introSection'))
+
+            $('.confirmationCode').removeClass('error').val('')
+            $('.confirmEmailAddressCard > p.error').removeClass('error-visible')
+        })
+    })
+</script>
+
+      
+      <script nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-68240800-1', 'auto');
+  ga('send', 'pageview');
+
+  //
+  // Wrapper function to abtract GA tracking, exposes: trackEvent({ object:'', action:'', label:'' })
+  //
+  function trackEvent( fields ){
+    ga('send', {
+      hitType : 'event',
+      eventCategory : fields.object,
+      eventAction : fields.action,
+      eventLabel : fields.label
+    });
+  }
+</script>
+
+      <style nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+
+	footer{
+		color: white;
+	}
+  footer a{
+		color: white;
+	}
+	
+	.footer-block .w-inline-block {
+		max-width: 100%;
+		display: inline-block;
+  }
+  
+  .footer-block .blog-link {
+      display: block;
+      padding-top: 5px;
+      float: none;
+      opacity: 0.7;
+      /* color: #fff; */
+  }
+
+	.footer-block p {
+		margin: 10px 0;
+		font-size:18px;
+	}
+	.submit-button{
+		color:black;
+	}
+
+	.footer-block .submit-button {
+		width:100%;
+		font-size: 24px;
+		font-weight:bold;
+		padding: 15px;
+
+		text-align:left;
+	}
+
+	.footer-block .form-control {
+		margin: 20px 0;
+		border: 1px solid #999;
+		font-size: 24px;
+		height: 60px;
+		padding: 20px;
+	}
+
+	.footer-block .arrow-right {
+		right: 35px;
+	}
+
+	.footer-block .submit-button:hover {
+		color:#000;
+	}
+
+	.footer-block ul, .footer-block ol {
+		margin: 20px 0;
+	}
+
+	.footer-block ul li, .footer-block ol li {
+		font-size:18px;
+		margin-bottom:20px;
+	}
+
+	.footer-block h4 {
+		margin: 30px 0;
+	}
+
+	.footer-block p > img {
+		max-width:100%;
+	}
+
+	.footer-block ul li:last-child {
+		margin-bottom: 0;
+	}
+
+	.footer-block label { font-size:inherit }
+
+	.footer-block p a, .footer-block label a {
+		font-size: inherit;
+		text-decoration:underline;
+	}
+
+	.footer-block .apply-landing.container {
+		max-width: 1200px;
+		margin-top: 200px;
+	}
+
+	.footer-block {
+		margin-top: 300px;
+		width: 100%;
+		min-height: 125px;
+		float: none;
+		background-color: #101829;
+		clear: both;
+	}
+
+  .footer-intro .content-block {
+    width: 100%;
+    max-width: 1280px;
+    min-height: auto;
+    margin: 300px auto 0 auto;
+    padding: 50px 35px;
+    text-align: left;
+  }
+
+  .footer-block .content-block {
+    width: 100%;
+    max-width: 1280px;
+    min-height: auto;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+    padding: 50px 35px 20px;
+    text-align: left;
+  }
+
+	.footer-block .w-row { 
+		clear:both
+	}
+
+	.footer-block .w-row:after {
+		content: "";
+		display: table;
+		clear: both;
+	}
+
+	.footer-block .row-52 {
+		margin-bottom: 25px;
+		padding-bottom: 40px;
+		border-bottom: 1px solid hsla(0, 0%, 100%, .15);
+	}
+
+	.footer-block .w-col {
+		position: relative;
+		float: left;
+		width: 100%;
+		min-height: 1px;
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.footer-block .w-col-1 {
+		width: 8.33333333%;
+	}
+
+	.footer-block .w-col-4 {
+		width: 33.33333333%;
+	}
+
+	.footer-block .w-col-5 {
+		width: 41.66666667%;
+	}
+
+	.footer-block .col-empty {
+		height: 35px;
+	}
+
+
+	.footer-block h4 {
+		margin-top: 10px;
+		margin-bottom: 10px;
+		font-size: 24px;
+		line-height: 1.4em;
+		font-weight: 700;
+	}
+
+	.footer-block .footer-h4 {
+		margin-bottom: 15px;
+
+	}
+
+	.footer-block a {
+		text-decoration: none;
+		transition: all 0.25s;
+
+	}
+
+	.footer-block a:hover {
+		color: #009def;
+	}
+
+	.footer-block .link-6 {
+		opacity: 0.7;
+		color: #fff;
+		text-decoration: none;
+	}
+
+	.footer-block .link-6:hover {
+		border-bottom: 2px solid #fff;
+		opacity: 1;
+	}
+
+	.footer-block .footer-copyright {
+		color: #fff;
+		text-align: right;
+	}
+
+	.footer-block .footer-link {
+		margin-right: 20px;
+		color: #fff;;
+	}
+
+	.footer-block .footer-link:hover {
+		margin-right: 20px;
+		color: #0097a9;
+	}
+
+	.footer-block .social-media-link {
+		display: block;
+		padding-bottom: 20px;
+		float: none;
+		opacity: 0.7;
+		color: #fff;
+	}
+
+	.footer-block img {
+		max-width: 100%;
+		vertical-align: middle;
+		display: inline-block;
+		border: 0;
+	}
+
+	.footer-block .social-media-icon {
+		margin-right: 7px;
+		float: left;
+	}
+
+	.footer-block .paragraph-10 {
+		opacity: 0.7;
+		font-size: 16px;
+		line-height: 1.4em;
+	}
+
+	.footer-block .posted-date {
+		margin-bottom: 100px;
+	}
+
+	.footerRow {
+		display: flex;
+		width: 100%;
+		justify-content: space-between;
+	}
+
+	.footerBlock {
+		display: flex;
+		align-items: center;
+	}
+
+	.heapButtonPush {
+		padding-right: 20px;
+	}
+
+	.footer-job-help-bg {
+		background-color: #5E687C;
+	}
+
+	.footer-job-help-content {
+		padding: 50px 35px;
+	}
+
+	.footer-logo-link {
+		margin-right: 70px;
+	}
+
+	.heap-badge {
+		width: 108px;
+		height: 41px;
+	}
+
+@media screen and (max-width: 850px) {
+	.footerRow {
+			flex-direction: column;
+	}
+	.w-col.w-col-4 a{
+		width: auto;
+		display: inline-block !important;
+	}
+	.w-col.w-col-4 img {
+		margin-bottom: 7px;
+	}
+	.content-block div {
+		width: 100% !important;
+	}
+	.footerBlock {
+		margin-bottom: 12px;
+	}
+}
+
+.footer-block img.appliedLogo {
+	padding-right: 16px;
+	max-width: 160px;
+	width: 100%;
+}
+
+</style>
+<footer class="footer-block">
+	
+	<div class="footer-job-help-bg">
+		<div class="content-block footer-job-help-content">
+			<div class="w-row">
+				<div class="w-col w-col-4">
+					<h4 class="footer-h4">Need help with this job?</h4>
+					<p class="paragraph-10">
+						To contact someone at The Atmospheric Fund about this job, just reply to the confirmation
+						email that you were sent when you started your application.
+					</p>
+				</div>
+				
+				<div class="w-col w-col-4">
+					<h4 class="footer-h4">Equal opportunity</h4>
+					<p class="paragraph-10">
+						Building an inclusive team with a shared purpose is essential to our work and mandate. As proud Equal by 30 signatories, we believe equity, diversity, and inclusion make climate action more just, durable, and effective.
+
+We’re committed to providing equal opportunities in employment and advancement. Decisions are based on merit, qualifications, and business needs—without discrimination on any characteristic protected by law.
+
+We value teams that bring varied backgrounds, experiences, and perspectives. If you need any support during the hiring process, please let us know.
+					</p>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+	
+    <div class="content-block">
+      <div class="row-52 w-row">
+        <div class="w-col w-col-4">
+          <h4 class="footer-h4">Community</h4>
+          <a href="https://www.facebook.com/beapplied/" target="_blank" class="social-media-link w-inline-block w-clearfix">
+            <img src="/images/social-facebook.png" alt="Visit us on Facebook" width="20" height="20" srcset="/images/social-facebook.png 500w, images/social-facebook.png 512w" sizes="20px" class="social-media-icon">
+            <div class="social-media-title">Facebook</div>
+          </a>
+          <a href="https://twitter.com/beapplied" target="_blank" class="social-media-link w-inline-block w-clearfix">
+            <img src="/images/social-twitter.png" width="20" alt="Visit us on Twitter" height="20" srcset="/images/social-twitter.png 500w, images/social-twitter.png 512w" sizes="20px" class="social-media-icon">
+            <div class="social-media-title">Twitter</div>
+          </a>
+          <a href="https://www.linkedin.com/company/beapplied/" target="_blank" class="social-media-link w-inline-block w-clearfix">
+            <img src="/images/social-linkedin.png" alt="Visit us on LinkedIn" width="20" height="20" srcset="/images/social-linkedin.png 500w, images/social-linkedin.png 512w" sizes="20px" class="social-media-icon">
+            <div class="social-media-title">LinkedIn</div>
+          </a>
+        </div>
+        <div class="column-144 w-col w-col-4">
+		  <h4 class="footer-h4">Contact Applied</h4>
+          <p class="paragraph-10">
+			Applied helps teams hire accurately and without bias.
+		  </p>
+          <p class="paragraph-10">
+            Be Applied Ltd, <br />Public Hall,<br />1 Horse Guards
+            Ave, Westminster,<br />London,<br />SW1A 2HU
+          </p>
+        </div>
+        <div class="column-145 w-col w-col-4">
+            <h4 class="footer-h4">Read more from Applied</h4>
+            <a href="/job-boards" target="_blank" class="blog-link w-inline-block w-clearfix">
+              <div class="social-media-title">Our job site leaderboard</div>
+			</a>
+			<a href="https://www.beapplied.com/post/what-is-blind-hiring" target="_blank" class="blog-link w-inline-block w-clearfix">
+			<div class="social-media-title">What is blind hiring?</div>
+			</a>
+            <a href="https://www.beapplied.com/post/is-my-recruitment-process-biased" target="_blank" class="blog-link w-inline-block w-clearfix">
+              <div class="social-media-title">Is my recruitment process biased?</div>
+            </a>
+            <a href="https://www.beapplied.com/post/how-do-i-remove-bias-from-my-recruitment-process" target="_blank" class="blog-link w-inline-block w-clearfix">
+              <div class="social-media-title">How do I remove bias from my recruitment process?</div>
+            </a>
+            <a href="https://www.beapplied.com/post/9-reasons-your-job-ads-dont-work" target="_blank" class="blog-link w-inline-block w-clearfix">
+              <div class="social-media-title">9 reasons your job ads don't work</div>
+            </a>
+        </div>
+      </div>
+      <div class="footerRow">
+        <div class="footerBlock">
+					<a href="https://www.beapplied.com/" class="footer-link footer-logo-link"><img alt="Applied logo: redirects to Applied home page" class="appliedLogo" src="/images/applied_logo_master_white.svg"/></a>
+          <a href="https://www.beapplied.com/about" class="footer-link">About</a>
+          <a href="https://www.beapplied.com/privacy" class="footer-link">Privacy </a>
+          <a href="https://www.beapplied.com/terms-of-use" class="footer-link">Terms </a>
+          <a href="https://www.beapplied.com/security" class="footer-link">Security</a>
+          <a href="/job-board/" class="footer-link">Job Board</a>
+        </div>
+        <div class="footerBlock">
+            <div class="footer-copyright">Copyright © 2023 Be Applied Ltd.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+</body>
+
+</html>
+
+<script nonce="EGBiNrtl5bUpVrQaD9sxcg==">
+  $("#mobileStartApply").click(function() {
+    $(".mobileCTA").addClass('mobileCTAHidden');
+    $(".mobileApplySection").slideToggle()
+    $(".mobileApplySection").css('display', 'flex')
+  });
+
+  $("#mobileApplySectionCloseSection").click(function() {
+    $(".mobileCTA").removeClass('mobileCTAHidden');
+    $(".mobileApplySection").slideToggle()
+    $(".mobileApplySection").css('display', 'none')
+  });
+
+  
+</script>

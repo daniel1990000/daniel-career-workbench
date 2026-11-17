@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/cover_letter.txt --kind cover-letter
+
+{
+  "kind": "cover-letter",
+  "totalWords": 148,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/cover_letter.txt",
+  "sha256": "955b889f77fe0cfb31ad9bbe6c9bffc13cdf88b8caab84336d856f12d2c9b561"
+}

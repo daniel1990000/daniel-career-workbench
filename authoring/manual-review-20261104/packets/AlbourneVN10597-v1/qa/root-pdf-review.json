@@ -1,0 +1,45 @@
+{
+  "reviewer": "/root",
+  "reviewedAt": "2026-11-04T06:58:53.424705+00:00",
+  "uid": "740483ed65c9c2ccae80",
+  "actualPagesViewed": {
+    "Daniel_Spurr_resume.pdf": [
+      1
+    ],
+    "Daniel_Spurr_cover_letter.pdf": [
+      1
+    ]
+  },
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "substantiveResumeStatus": "passed",
+  "pdfs": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AlbourneVN10597-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "2ad3fea944e6224eb41b6fd21f2b6f9b3e3330fb38d721e4ce1ca6c603ca23d5",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewedAt": "2026-11-04T06:57:17Z",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AlbourneVN10597-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AlbourneVN10597-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "e68d06e8107377fc283ea5132a32eb2703ce14d48340648a4ebe8a43da43ad52",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewedAt": "2026-11-04T06:57:17Z",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AlbourneVN10597-v1/qa/independent-review-cover_letter.json"
+    }
+  ],
+  "notes": "Root viewed both rendered pages and read full source/cover, currentprofile and relevant original evidence. Balanced legible one-page resume with adequate paidreview and academicmethods detail; no clipping or overlap. Concise two-paragraph role-specific cover with exact closing. No fund/GAAP/designation/advanced coding claim. Document QA only; no actual application-form, selected payload or critical-answer certification yet.",
+  "travelEvidence": {
+    "path": "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/us-business-travel-20261031.json",
+    "sha256": "e34127cd8024c22bcf4828de3d7bc515582501021273acb65326c72e8e89c1b9",
+    "quote": "Yes, both",
+    "limits": "User confirmation only; no document number, citizenship change, US work authorization, indefinite entry permission or exact document expiry established. Travel willingness any required amount previously saved."
+  }
+}

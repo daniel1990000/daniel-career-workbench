@@ -1,0 +1,25 @@
+{
+  "reviewer": "/root",
+  "checkedAt": "2026-11-04T00:20:47.575104+00:00",
+  "uid": "SSJ-20261101-113-CI-JR5966",
+  "files": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/CIJR5966-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "99820b8603cc1782670044542a520799451428c42a6408c7fee1527111fd0423",
+      "pagesInspected": [
+        1
+      ]
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/CIJR5966-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "7c7a125a59b7155907ff3aacfa5d39d90d9bc2a4639f4be18ef7891dea1c75d6",
+      "pagesInspected": [
+        1
+      ]
+    }
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "substantiveResumeStatus": "passed",
+  "noSubmissionYet": true
+}

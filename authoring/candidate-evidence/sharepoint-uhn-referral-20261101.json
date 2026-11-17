@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-11-01T22:46:06.299533+00:00",
+  "source": "Direct user replies in this continuation",
+  "answers": [
+    {
+      "employer": "AGCO",
+      "requisition": "1117",
+      "question": "AGCO lists SharePoint proficiency as a required qualification. Have you used SharePoint, and for what tasks? The saved Office experience does not establish this.",
+      "rawAnswer": "yh",
+      "confirmed": {
+        "SharePointExperience": true
+      },
+      "limits": "Confirms use only. Tasks, duration and proficiency level not supplied; do not invent advanced proficiency."
+    },
+    {
+      "employer": "UHN Foundation",
+      "requisition": "55234",
+      "uid": "0f5ad7bfd1768d4e1014",
+      "question": "UHN Foundation’s application asks whether an employee referred you. Were you referred for Prospect Research Analyst 55234? If yes, please give their name.",
+      "rawAnswer": "No employee referral",
+      "confirmed": {
+        "UHN55234EmployeeReferral": false
+      }
+    }
+  ]
+}

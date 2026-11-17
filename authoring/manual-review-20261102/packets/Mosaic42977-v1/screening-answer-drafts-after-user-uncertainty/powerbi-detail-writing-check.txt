@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Mosaic42977-v1/screening-answer-drafts-after-user-uncertainty/powerbi-detail.txt --kind form-answer
+
+{
+  "kind": "form-answer",
+  "totalWords": 25,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Mosaic42977-v1/screening-answer-drafts-after-user-uncertainty/powerbi-detail.txt",
+  "sha256": "75be485e8c12df02c8cd3a2624557e318c33d279c768d9b74c971afb18420eb1"
+}

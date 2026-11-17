@@ -140,6 +140,7 @@ class Journeys(unittest.TestCase):
         expect(self.page.locator('#profile-version')).to_contain_text('Sourced version')
         self.assertEqual(self.page.locator('#setting-workPermitExpiryMonth').input_value(), '2029-02')
         self.page.locator('#setting-workPermitExpiryMonth').fill('2028-02')
+        self.page.locator('#setting-workPermitExpiryDate').fill('2028-02-23')
         self.page.locator('#settings-form button[type="submit"]').click()
         expect(self.page.locator('#profile-differences')).to_contain_text('Work permit expiry month')
         expect(self.page.locator('#setup-holds')).to_contain_text('Reconcile')
@@ -151,6 +152,7 @@ class Journeys(unittest.TestCase):
         self.page.locator('#profile-questions').screenshot(path=str(ROOT / 'work/qa/profile-mobile.png'))
         self.visit('/index.html')
         self.assertIn('February 2029', self.page.locator('[data-candidate-guidance]').text_content())
+        self.assertIn('2029-02-23', self.page.locator('[data-candidate-guidance]').text_content())
         self.assertNotIn('February 2028', self.page.locator('[data-candidate-guidance]').text_content())
         self.assertEqual(self.errors, [])
 

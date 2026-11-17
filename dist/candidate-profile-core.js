@@ -3,11 +3,12 @@
  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),unique=values=>[...new Set(values)];
  function differences(settings,profile){return profile.facts.filter(f=>f.setting).flatMap(f=>{const [group,key]=f.setting.split('.'),value=settings?.[group]?.[key];return value!==undefined&&!same(value,f.value)?[{factId:f.id,setting:f.setting,label:f.label,savedValue:value,retainedValue:f.value,status:'browser edit; reconcile before reuse',sourceIds:f.sourceIds}]:[];});}
  function unknowns(settings,profile){return profile.unknowns.filter(item=>{if(!item.setting)return true;const [group,key]=item.setting.split('.');return !settings?.[group]?.[key];});}
- function obsolete(text,change){return typeof text==='string'&&change.staleText.some(value=>text.toLowerCase().includes(value.toLowerCase()));}
+ function obsolete(text,change){return typeof text==='string'&&(change.staleText||[]).some(value=>text.toLowerCase().includes(value.toLowerCase()));}
  function impacts(record,profile){
   if(!record)return [];
   return profile.supersessions.flatMap(change=>{
-   const fact=profile.facts.find(f=>f.id===change.factId);
+   const factId=change.factId||({UHNimmunizationfuturecommitment:'uhnImmunizationCompliance'}[change.field]||change.field),fact=profile.facts.find(f=>f.id===factId);
+   if(!fact)return [];
    const currentEvidence=e=>e.verification==='supported'&&(fact.currentClaims||[]).includes(e.claim)&&e.sourceIds.some(id=>{const s=record.sources.find(s=>s.id===id);return fact.sourceIds.some(sourceId=>{const original=profile.sources.find(x=>x.id===sourceId);return s?.reference===original.reference&&s?.sha256===original.sha256;});});
    const evidenceIds=(record.evidence||[]).filter(e=>!currentEvidence(e)&&obsolete(e.claim,change)).map(e=>e.id),uses=ids=>(ids||[]).some(id=>evidenceIds.includes(id));
    const requirementIds=(record.requirements||[]).filter(r=>uses(r.evidenceIds)).map(r=>r.id);

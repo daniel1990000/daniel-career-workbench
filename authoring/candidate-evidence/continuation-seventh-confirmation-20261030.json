@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-10-30T21:49:24.661650+00:00",
+  "source": "Current user reply to remaining-job-account reset request",
+  "userWords": "Yes, remaining job accounts",
+  "confirmed": {
+    "remainingPreparedCandidateAccountPasswordResetsAuthorized": true,
+    "includeVerifiedRecoveredLoginsInBitwardenTransfer": true
+  },
+  "scope": "Existing candidate accounts needed for remaining prepared applications. Does not authorize resetting Gmail, Bitwarden or unrelated services; no application resubmission without reconciliation."
+}

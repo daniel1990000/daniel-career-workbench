@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-01T23:06:20.236901+00:00",
+  "purpose": "Append source gap closures to recovered queue; not an application ledger",
+  "rows": [
+    {
+      "sourceId": "SSJ-20261101-055",
+      "employer": "HOOPP",
+      "requisition": "JR102604",
+      "source": "https://hoopp.wd10.myworkdayjobs.com/en-US/HOOPP/job/Analyst--Real-Estate_JR102604",
+      "status": "official_full_advert_qualification_gap",
+      "pay": "CAD76000–124000 base",
+      "gap": "Typically at least two years relevant CRE/investment/development/asset-management/lending work; advanced Excel and financial modelling, underwriting/valuation knowledge not established. Other degrees may be considered; Argus only preferred.",
+      "evidence": "ops/recovery-20261101/hoopp-JR102604-advert.txt",
+      "sourceSHA256": "f865ea1dfe4841ec1225d2cf434651d25b94c7e9d5e283a013810d7fc4ecf697",
+      "submitted": false
+    },
+    {
+      "sourceId": "SSJ-20261101-072",
+      "employer": "SS&C Technologies",
+      "requisition": "R45965",
+      "source": "https://ssctech.wd1.myworkdayjobs.com/en-US/SSCTechnologies/job/Analyst--Risk-Analytics---Performance_R45965",
+      "status": "official_full_advert_qualification_gap",
+      "pay": "CAD60000–97000 base",
+      "gap": "Requires1–3 years financial services/investment operations/risk reporting/performance analytics/alternative investments and related concepts. Unsupported. Python/SQL/basic scripting are assets, not mandatory; no false technical knockout.",
+      "evidence": "ops/recovery-20261101/ssctech-R45965-advert.txt",
+      "sourceSHA256": "450420d3aed9db8e24b06c4e19b8505f1804665474eda80c9f73c395b26d10ce",
+      "submitted": false
+    }
+  ],
+  "newConfirmedSubmissions": 0
+}

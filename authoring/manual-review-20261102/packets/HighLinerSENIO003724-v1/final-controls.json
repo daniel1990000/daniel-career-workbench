@@ -1,0 +1,392 @@
+[
+  {
+    "role": "combobox",
+    "name": "Choose a file that you have already uploaded.",
+    "tag": "SELECT",
+    "id": null,
+    "type": null,
+    "value": "Choose a resume..."
+  },
+  {
+    "role": "combobox",
+    "name": "Title",
+    "tag": "SELECT",
+    "id": "Prefix",
+    "type": null,
+    "value": "Choose..."
+  },
+  {
+    "role": "textbox",
+    "name": "*First Name",
+    "tag": "INPUT",
+    "id": "FirstName",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred Name",
+    "tag": "INPUT",
+    "id": "PreferredName",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Middle",
+    "tag": "INPUT",
+    "id": "MiddleName",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "*Last Name",
+    "tag": "INPUT",
+    "id": "FamilyName",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Suffix",
+    "tag": "SELECT",
+    "id": "Suffix",
+    "type": null,
+    "value": "Choose..."
+  },
+  {
+    "role": "textbox",
+    "name": "Former Name",
+    "tag": "INPUT",
+    "id": "FormerName",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Primary Phone",
+    "tag": "INPUT",
+    "id": "Phone",
+    "type": "tel",
+    "value": "4374321860",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Secondary Phone",
+    "tag": "INPUT",
+    "id": "SecondaryPhone",
+    "type": "tel",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "*Country",
+    "tag": "SELECT",
+    "id": "Country",
+    "type": null,
+    "value": "Canada"
+  },
+  {
+    "role": "textbox",
+    "name": "*Address 1",
+    "tag": "INPUT",
+    "id": "AddressLine1",
+    "type": "text",
+    "value": "35 Little Avenue",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Address 2",
+    "tag": "INPUT",
+    "id": "AddressLine2",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "*City",
+    "tag": "INPUT",
+    "id": "City",
+    "type": "text",
+    "value": "Toronto",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "*State / Province",
+    "tag": "SELECT",
+    "id": "State",
+    "type": null,
+    "value": "Ontario"
+  },
+  {
+    "role": "textbox",
+    "name": "*Zip / Postal Code",
+    "tag": "INPUT",
+    "id": "PostalCode",
+    "type": "text",
+    "value": "M9N 1K3",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "*How did you hear about this opportunity?",
+    "tag": "SELECT",
+    "id": "ApplicantSource",
+    "type": null,
+    "value": "LinkedIn"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "question": "Were you referred by a current employee?",
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "question": "Were you referred by a current employee?",
+    "checked": "true"
+  },
+  {
+    "role": "checkbox",
+    "name": "Willing to relocate",
+    "tag": "INPUT",
+    "id": "WillingToRelocate",
+    "type": "checkbox",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "None",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "High School",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "College",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "University",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "Yes",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "No",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "None",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "1-3 years",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "radio",
+    "name": "4-6 years",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "7 - 10 years",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "radio",
+    "name": "10+ years",
+    "tag": "INPUT",
+    "id": null,
+    "type": "radio",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "textbox",
+    "name": "Month",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "11",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": " Day",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "02",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Year",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": "2026",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Daniel_Spurr_resume.pdf Document Type",
+    "tag": "SELECT",
+    "id": null,
+    "type": null,
+    "value": "Resume"
+  },
+  {
+    "role": "textbox",
+    "name": "Daniel_Spurr_resume.pdf Description",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Daniel_Spurr_cover_letter.pdf Document Type",
+    "tag": "SELECT",
+    "id": null,
+    "type": null,
+    "value": "Cover Letter"
+  },
+  {
+    "role": "textbox",
+    "name": "Daniel_Spurr_cover_letter.pdf Description",
+    "tag": "INPUT",
+    "id": null,
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "checkbox",
+    "name": "Daniel_Spurr_resume.pdf",
+    "tag": "INPUT",
+    "id": null,
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  },
+  {
+    "role": "checkbox",
+    "name": "Daniel_Spurr_cover_letter.pdf",
+    "tag": "INPUT",
+    "id": null,
+    "type": "checkbox",
+    "value": null,
+    "checked": "true"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "education-86--schoolName",
+    "label": "School or University*",
+    "value": "",
+    "aria": null
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "education-86--degree",
+    "label": "Degree*",
+    "value": "Select One",
+    "aria": "Degree Select One Required"
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "education-86--fieldOfStudy",
+    "label": "Field of Study",
+    "value": "",
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "education-86--gradeAverage",
+    "label": "Overall Result (GPA)",
+    "value": "",
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "skills--skills",
+    "label": "Type to Add Skills",
+    "value": "",
+    "aria": null
+  },
+  {
+    "tag": "INPUT",
+    "type": "text",
+    "id": "socialNetworkAccounts--linkedInAccount",
+    "label": "Please provide your LinkedIn URL (Optional)",
+    "value": "",
+    "aria": null
+  }
+]

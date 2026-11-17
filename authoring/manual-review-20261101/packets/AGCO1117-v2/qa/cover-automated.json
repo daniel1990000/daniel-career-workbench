@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "pdf": "Daniel_Spurr_cover_letter.pdf",
+  "sha256": "e2e96bd8a595fd3c7991588af175387eba2cb970fc3e8d3e2f76c3a9691607f1",
+  "pageCount": 1,
+  "expectedPageCount": 1,
+  "extractor": "pypdf",
+  "automatedChecks": "passed",
+  "failures": [],
+  "warnings": [],
+  "independentReview": "missing",
+  "deliveryReady": false,
+  "limits": [
+    "v15 template retained; no moderncv geometry or two-page default.",
+    "Whitespace fill thresholds are not acceptance rules.",
+    "Factual support, dates across documents and exact form answers require independent review.",
+    "The receipt validator checks binding and page coverage, not whether inspection occurred."
+  ]
+}

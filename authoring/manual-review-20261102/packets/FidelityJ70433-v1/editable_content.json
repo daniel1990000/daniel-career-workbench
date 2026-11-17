@@ -1,0 +1,93 @@
+{
+  "instruction_version": "Root v15, updated 1 November 2026",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "roles": [
+    {
+      "id": "FidelityJ70433-v1",
+      "employer": "Fidelity Canada",
+      "title": "Analyst Advanced Analytics",
+      "requisition": "J70433",
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Analyst-Advanced-Analytics_J70433",
+      "subtitle": "Research & Data Analysis",
+      "summary": "Marketing Management BA and climate-policy MSc graduate with academic survey and geospatial analysis and paid scientific AI review. Experience includes SPSS, Google Earth Engine, QGIS, SQL and Power BI. Checks source evidence, citations and numerical consistency and explains corrections to project leads.",
+      "projects": [
+        {
+          "org": "Public perceptions survey analysis",
+          "role": "MSc coursework | Academic research",
+          "date": "2024",
+          "bullets": [
+            "Analysed climate-attitudes survey data in IBM SPSS using demographic tables, cross-tabulations and Pearson Chi-Square tests; assessed survey design and response exclusions."
+          ]
+        },
+        {
+          "org": "Satellite imagery comparison",
+          "role": "Academic GIS coursework",
+          "date": "",
+          "bullets": [
+            "Compared October 2021 and October 2022 Sentinel-2 median composites for Halytsyniv Forest, Ukraine in Google Earth Engine, using NDVI and NBR.",
+            "Produced map outputs in QGIS."
+          ]
+        }
+      ],
+      "skills": [
+        [
+          "Analysis & tools",
+          "SQL and Power BI experience; IBM SPSS; Excel PivotTables and VLOOKUP; PowerPoint."
+        ],
+        [
+          "Mapping & marketing",
+          "Google Earth Engine and QGIS coursework; GA4; Google Search Console; prior CPA/PPC marketing."
+        ]
+      ],
+      "decision": "Truthful stretch; advanced models/programming/quantdegree-or-equivalent criterion not claimed met",
+      "projects_label": "Projects",
+      "author": "/root",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency.",
+            "Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit",
+          "date": "Awarded January 2025"
+        },
+        {
+          "org": "University of Greenwich",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "date": "2023"
+        }
+      ],
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "uid": "SSJ-20261101-084-FidelityJ70433"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "role": "textbox",
+    "name": "LinkedIn",
+    "tag": "INPUT",
+    "id": "linkedin-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Facebook",
+    "tag": "INPUT",
+    "id": "facebook-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "X (fka Twitter)",
+    "tag": "INPUT",
+    "id": "twitter-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Website",
+    "tag": "INPUT",
+    "id": "website-input",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "First name",
+    "tag": "INPUT",
+    "id": "first-name-input",
+    "type": "text",
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Last name",
+    "tag": "INPUT",
+    "id": "last-name-input",
+    "type": "text",
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Email",
+    "tag": "INPUT",
+    "id": "email-input",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Confirm your email",
+    "tag": "INPUT",
+    "id": "confirm-email-input",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Let the company know about your interest working there",
+    "tag": "TEXTAREA",
+    "id": "hiring-manager-message-input",
+    "type": null,
+    "value": "Dear Hiring Team,\n\nI’m applying for Associate Manager, Market Access & Pricing. At Outlier, I reviewed scientific and policy AI outputs against source evidence and project criteria, checked citations and numerical consistency, and explained corrections to project leads. I handled concurrent assignments with different specifications and deadlines. Your emphasis on critically appraising literature and data sources, then summarizing findings for project leads, interests me.\n\nI hold a climate-policy MSc and a Marketing Management BA. For my 9,850-word St Helena Blue Belt dissertation, I conducted stakeholder interviews and analysed the material in NVivo alongside policy documents. In separate survey coursework, I used SPSS demographic tables, cross-tabulations and Pearson Chi-Square tests, assessing survey design and response exclusions. I also built WordPress websites for two business clients, working from briefs through content revisions and launch. I have used Excel PivotTables and VLOOKUP, along with PowerPoint.\n\nI’m really interested in the role and I’d love to hear back.\n\nKind regards,\nDaniel",
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Phone number",
+    "tag": "INPUT",
+    "id": "spl-form-element_87",
+    "type": "tel",
+    "value": "437 432 1860",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "spl-form-element_92",
+    "type": "text",
+    "value": "Toronto, Ontario, Canada",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Country code",
+    "tag": "BUTTON",
+    "id": "spl-form-element_94",
+    "type": null,
+    "value": "Canada +1",
+    "required": false
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-11-01T22:46:07.463295+00:00",
+  "uid": "0f5ad7bfd1768d4e1014",
+  "requisition": "55234",
+  "url": "https://login.hrwize.com/hr/recruitment/application/b27d7832557c7fa829af5b46031aeec3/55234",
+  "fields": [
+    {
+      "name": "title",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "name": "lastName",
+      "type": "text",
+      "value": "Spurr"
+    },
+    {
+      "name": "firstName",
+      "type": "text",
+      "value": "Daniel"
+    },
+    {
+      "name": "address",
+      "type": "text",
+      "value": "35 Little Avenue"
+    },
+    {
+      "name": "address2",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "name": "town",
+      "type": "text",
+      "value": "Toronto"
+    },
+    {
+      "name": "country",
+      "type": "text",
+      "value": "Canada"
+    },
+    {
+      "name": "postalCode",
+      "type": "text",
+      "value": "M9N 1K3"
+    },
+    {
+      "name": "mobile",
+      "type": "text",
+      "value": "4374321860"
+    },
+    {
+      "name": "email",
+      "type": "text",
+      "value": "danielspurr60@gmail.com"
+    },
+    {
+      "name": "comments",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "areYouLegallyAllowedToWorkInCanada",
+      "type": "text",
+      "value": "Yes"
+    },
+    {
+      "name": "doYouHaveFamilyMemberSCurrentlyWorkingForTheFoundationIfYesPleaseIdentify",
+      "type": "text",
+      "value": "No"
+    },
+    {
+      "name": "ourOfficesAreLocatedInsideAHospitalEnvironmentAtTorontoGeneralHospitalAsPartOfOur0",
+      "type": "select-one",
+      "value": "0"
+    },
+    {
+      "name": "didAnyFoundationEmployeeReferYouToThisJobOpeningIfYesPleaseIdentify",
+      "type": "text",
+      "value": "No"
+    },
+    {
+      "name": "howSoonCanYouStartOrHowMuchNoticeDoYouNeedToGiveToYourCurrentEmployer",
+      "type": "text",
+      "value": "Immediately"
+    }
+  ],
+  "files": [
+    {
+      "field": "cvUpload",
+      "files": [
+        {
+          "name": "Daniel_Spurr_resume.pdf",
+          "size": 32379,
+          "sha256": "ec6786c485d3704436c65867d563e1f8b4ba57c32feb5d9e79c020624b952d44"
+        }
+      ]
+    },
+    {
+      "field": "coverLetter",
+      "files": [
+        {
+          "name": "Daniel_Spurr_cover_letter.pdf",
+          "size": 19378,
+          "sha256": "54dc650c374275074cf1061bc95c8d50ce19571a18f020d59fca18b3240cfb6c"
+        }
+      ]
+    }
+  ],
+  "referralAnswerPending": false,
+  "submissionAttempted": false,
+  "selectMappings": [
+    {
+      "name": "ourOfficesAreLocatedInsideAHospitalEnvironmentAtTorontoGeneralHospitalAsPartOfOur0",
+      "value": "0",
+      "selectedLabel": "No",
+      "options": [
+        {
+          "value": "",
+          "text": "Please choose"
+        },
+        {
+          "value": "1",
+          "text": "Yes"
+        },
+        {
+          "value": "0",
+          "text": "No"
+        }
+      ]
+    }
+  ]
+}

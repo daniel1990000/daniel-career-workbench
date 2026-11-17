@@ -1,0 +1,31 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "77c3fa81dfdc0ae9a500b96d8564c8353183a43ef1a973060838510257853b45",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/email.txt",
+      "sha256": "1c4557c6b91de7d829aa33e369d11afbeb57f18fd6dd9a00abbe58297dc780cc",
+      "warnings": []
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "7f6615c3203e3a9b26ec90571bc78403bc8799fc4da613f02dc33e85ee45317a",
+      "warnings": []
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Entro-MarketingCoordinator-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fcf28bdb924de03456e49ba6142392801a9344716da090013b84861a711b6c0e",
+      "warnings": []
+    }
+  ],
+  "criticalAnswers": {
+    "status": "passed",
+    "checkedAnswers": 0,
+    "answers": [],
+    "limits": "Checks declared meaning, selected bytes and bound facts. Human review must verify question polarity, country and source applicability. It cannot read ATS-stored answers or prevent employer rejection."
+  },
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

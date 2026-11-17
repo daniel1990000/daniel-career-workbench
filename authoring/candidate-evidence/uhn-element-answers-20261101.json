@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-11-01T05:44:03.190657+00:00",
+  "source": "Daniel reply relayed as trusted transcript evidence by parent thread",
+  "rawReply": "No and no",
+  "questionOrder": [
+    "UHN55234",
+    "ElementR105942"
+  ],
+  "answers": [
+    {
+      "employer": "UHN Foundation",
+      "role": "Prospect Research Analyst",
+      "requisition": "55234",
+      "uid": "0f5ad7bfd1768d4e1014",
+      "question": "As part of our onboarding process, there are Occupational Health and safety vaccinations that will be a requirement such as TB, tetanus etc. Do you have any issue with this before we move further with your application?",
+      "answer": "No",
+      "meaning": "No issue with the specified occupational-health requirements.",
+      "factId": "UHN55234OccupationalHealthIssue",
+      "value": false
+    },
+    {
+      "employer": "Element Fleet Management",
+      "role": "Digital Product Enablement Specialist",
+      "requisition": "R105942",
+      "uid": "134d96241990224b7690",
+      "question": "If you are invited to interview with Element, do you require any assistance or accommodation to attend or to participate in an in-person interview at our office?",
+      "answer": "No",
+      "meaning": "No assistance or accommodation required for the specified in-person interview.",
+      "factId": "ElementR105942InterviewAssistanceRequired",
+      "value": false
+    }
+  ],
+  "limits": "Only these exact named employer questions. No generalized medical, vaccination, disability or accommodation claim. No employer form entered or submitted. TLS restriction remains."
+}

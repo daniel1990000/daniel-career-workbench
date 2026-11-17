@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-10-31T00:07:09.532456+00:00",
+  "source": "Direct user reply",
+  "question": "Mastercard requires disclosures about family ties to its contracting customers or regulators, close personal relationships with its employees, and paid side work you plan to keep after hiring. Are all three No? Your records currently show DataAnnotation freelance work.",
+  "answer": "All No, including no paid side work after hiring",
+  "confirmed": {
+    "mastercardContractingCustomerFamilyTies": false,
+    "mastercardRegulatorFamilyTies": false,
+    "mastercardEmployeeClosePersonalRelationship": false,
+    "outsideEmploymentOrActivityToContinueAfterHiring": false
+  },
+  "scope": "Mastercard contracting customer/regulator family ties and close personal employee relationships No. No outside employment/activity to continue after hiring, including paid freelance; current DataAnnotation freelance remains current until hiring. No blanket historical denial."
+}

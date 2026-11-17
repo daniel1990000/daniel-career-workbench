@@ -1,0 +1,146 @@
+[
+  {
+    "role": "checkbox",
+    "name": "Save my answers for future applications",
+    "tag": "INPUT",
+    "id": "dxzzplj",
+    "type": "checkbox",
+    "value": null,
+    "checked": "false"
+  },
+  {
+    "role": "textbox",
+    "name": "Email",
+    "tag": "INPUT",
+    "id": "Contact_Information_email",
+    "type": null,
+    "value": "danielspurr60@gmail.com",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "First Name",
+    "tag": "INPUT",
+    "id": "Contact_Information_firstname",
+    "type": null,
+    "value": "Daniel",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Last Name",
+    "tag": "INPUT",
+    "id": "Contact_Information_lastname",
+    "type": null,
+    "value": "Spurr",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred First Name",
+    "tag": "INPUT",
+    "id": "Contact_Information_preferredfirstname",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "Preferred Last Name",
+    "tag": "INPUT",
+    "id": "Contact_Information_preferredlastname",
+    "type": null,
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "textbox",
+    "name": "City",
+    "tag": "INPUT",
+    "id": "Contact_Information_city",
+    "type": null,
+    "value": "Toronto",
+    "required": true
+  },
+  {
+    "role": "textbox",
+    "name": "Phone number",
+    "tag": "INPUT",
+    "id": "Contact_Information_phone",
+    "type": "tel",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Country",
+    "tag": "INPUT",
+    "id": "input-12",
+    "type": "text",
+    "value": "Canada",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "State",
+    "tag": "INPUT",
+    "id": "input-33",
+    "type": "text",
+    "value": "Ontario",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Legal Gender",
+    "tag": "INPUT",
+    "id": "input-15",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Ethnicity",
+    "tag": "INPUT",
+    "id": "input-18",
+    "type": "text",
+    "value": null,
+    "required": false
+  },
+  {
+    "role": "combobox",
+    "name": "Are you eligible to work in the country in which this position is located?",
+    "tag": "INPUT",
+    "id": "input-21",
+    "type": "text",
+    "value": "Yes",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Will you now or in the future require sponsorship for employment visa status?",
+    "tag": "INPUT",
+    "id": "input-24",
+    "type": "text",
+    "value": "No",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "I would like to be part of the Autodesk, Inc. Talent Community, and receive information about opportunities with Autodesk.",
+    "tag": "INPUT",
+    "id": "input-27",
+    "type": "text",
+    "value": "No",
+    "required": true
+  },
+  {
+    "role": "combobox",
+    "name": "Country code picker",
+    "tag": "INPUT",
+    "id": "Contact_Information_phone-country-code-picker",
+    "type": "text",
+    "value": "\ud83c\udde8\ud83c\udde6 (+1 437) Canada",
+    "required": false
+  }
+]

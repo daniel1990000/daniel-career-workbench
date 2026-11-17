@@ -1,0 +1,12 @@
+{
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T17:24:00Z",
+  "packetSHA256": "324472ebe746cb3495d0a0fd4990d8d20b4ca8455dfa760aea8ff51b2e3a01fa",
+  "evidenceRef": "final-form-readback.txt",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Independently reviewed the exact 13 selected items against the updated selection/preflight content, final-controls.json, final-form-readback.txt, the current final-form screenshot, native-upload-provenance.json, the exact Autodesk 26WD101077 primary posting and public JobPosting metadata, candidate profile/evidence, and the exact-hash independent factual/substantive/visual receipt for the one-page resume. The role is Principal People Insights Partner, Toronto hybrid; public JobPosting metadata identifies it as FULL_TIME. The required form entries match the actual state: Daniel Spurr, confirmed email, Country Canada, State Ontario, City Toronto, work eligibility Yes, sponsorship No. The Canadian open work permit is valid through the updated exact date February 23, 2029; No to future sponsorship is the saved answer and does not claim permanent or indefinite authorization. The selected resume-only upload and visible filename match the locally reviewed resume (SHA256 ed2d06212716359776c4a322c58e66e184c14e5cd2a5dd7490156da66be9af60); the cover PDF is not uploaded or selected. Talent Community is No, Save answers for future is unchecked, preferred names and voluntary demographics are blank. Phone number remains blank; a Canadian country-code prefix (+1 / 437) is visible/selected without subscriber digits, so no phone number was supplied for SMS/WhatsApp contact. The required upload Data Privacy Agreement was accepted to complete the resume upload; its captured text includes agreement to receive job recommendations by email. Root's consent-scope decision explicitly accepts this ordinary upload clause under the active application authorization. No separate recommendations checkbox was available. This is distinct from Talent Community No and Save answers false; this review does not assert a global email opt-out or a backend preference change. The candidate-data agreement/no-fee scope and public candidate privacy materials were reviewed; no fee/payment is requested. The final screenshot shows Submit application visible but unclicked. No application action was taken."
+}

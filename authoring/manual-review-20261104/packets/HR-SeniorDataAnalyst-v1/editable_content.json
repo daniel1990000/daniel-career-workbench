@@ -1,0 +1,101 @@
+{
+  "instruction_version": "Root v15, updated 1 November 2026",
+  "contact": {
+    "name": "Daniel Spurr",
+    "location": "Toronto, ON",
+    "phone": "(437) 432-1860",
+    "email": "danielspurr60@gmail.com",
+    "website": "sciencedaniel.ca"
+  },
+  "roles": [
+    {
+      "id": "HR-SeniorDataAnalyst-v1",
+      "employer": "HR Associates",
+      "title": "Senior Data Analyst",
+      "requisition": "No public requisition shown; employer-provided application rpid1750913/postid6F4ePdw6PFc",
+      "url": "https://jobs.hrassociates.ca/job/senior-data-analyst",
+      "subtitle": "Research & GIS Analysis",
+      "summary": "Marketing Management BA and climate-policy MSc graduate with academic survey analysis and geospatial research and paid scientific AI review. Used SPSS, Google Earth Engine and QGIS in academic projects. Checks source evidence, citations and numerical consistency and explains corrections to project leads.",
+      "projects": [
+        {
+          "org": "Public perceptions survey analysis",
+          "role": "MSc coursework | Academic research",
+          "date": "2024",
+          "bullets": [
+            "Analysed climate-attitudes survey data in IBM SPSS using demographic tables, cross-tabulations and Pearson Chi-Square tests; assessed survey design and response exclusions."
+          ]
+        },
+        {
+          "org": "Satellite imagery comparison",
+          "role": "Academic GIS coursework",
+          "date": "",
+          "bullets": [
+            "Compared October 2021 and October 2022 Sentinel-2 median composites for Halytsyniv Forest, Ukraine in Google Earth Engine using NDVI and NBR.",
+            "Produced map outputs in QGIS."
+          ]
+        },
+        {
+          "org": "St Helena Blue Belt governance",
+          "role": "MSc dissertation | Academic research",
+          "date": "2024",
+          "bullets": [
+            "Conducted semi-structured stakeholder interviews and analysed material in NVivo for a 9,850-word dissertation on governance in St Helena’s Blue Belt Programme."
+          ]
+        }
+      ],
+      "skills": [
+        [
+          "Analysis & tools",
+          "IBM SPSS; Google Earth Engine and QGIS coursework; Excel PivotTables and VLOOKUP; PowerPoint."
+        ],
+        [
+          "Research & data",
+          "SQL and Power BI experience; source and citation checks; academic stakeholder interviews and NVivo analysis."
+        ]
+      ],
+      "decision": "Truthful all-list research/GIS stretch; strong Python/SQL/BI proficiency and professional modelling tenure not claimed",
+      "projects_label": "Research",
+      "author": "/root",
+      "experience": [
+        {
+          "org": "Outlier.AI",
+          "role": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+          "date": "November 2024 - September 2026",
+          "bullets": [
+            "Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency.",
+            "Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines."
+          ]
+        },
+        {
+          "org": "DataAnnotation",
+          "role": "Freelance",
+          "date": "March 2026 - present",
+          "bullets": [
+            "Evaluate AI responses and revise text."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "org": "King's College London",
+          "degree": "MSc Climate Change: Environment, Science & Policy",
+          "grade": "Merit",
+          "date": "Awarded January 2025"
+        },
+        {
+          "org": "University of Greenwich",
+          "degree": "BA (Hons) Marketing Management",
+          "grade": "2:1",
+          "date": "2023"
+        }
+      ],
+      "section_order": [
+        "projects",
+        "experience",
+        "education",
+        "skills"
+      ],
+      "uid": "SSJ-20261101-065-HRASeniorDataAnalyst"
+    }
+  ]
+}

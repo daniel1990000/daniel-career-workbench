@@ -1,0 +1,37 @@
+{
+  "reviewer": "/root",
+  "reviewedAt": "2026-11-04T04:31:00.557497+00:00",
+  "uid": "SSJ-20261101-061-FidelityJ70698",
+  "actualPagesViewed": {
+    "resume": [
+      1
+    ],
+    "cover_letter": [
+      1
+    ]
+  },
+  "files": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FidelityJ70698-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "321119a11c726600c91447c21b7bd0bd760fb3df10176674dd71f78cb0689c53",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FidelityJ70698-v1/qa/independent-review-resume.json",
+      "reviewedAt": "2026-11-04T04:29:17Z"
+    },
+    {
+      "kind": "cover_letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FidelityJ70698-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "184e4015ca6b179142dca6710b4ad621484932ce1ebb40b14a83d5bc04ed8e93",
+      "pages": 1,
+      "author": "/root",
+      "independentReview": "passed",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/FidelityJ70698-v1/qa/independent-review-cover_letter.json",
+      "reviewedAt": "2026-11-04T04:29:17Z"
+    }
+  ],
+  "findings": "Root read bothactualrenderedpages. BalancedonepageCVretainspaidAIreviewandsubstantiveSPSSsurvey/qualitativeresearch/businessclientprojects; BA/MScformalnamesandgradesaccurate. GeneralSQLPowerBIuseonly. Coverconnectssupportedsource/numericalcorrectionsandacademicmethodstocurrentfoundationalreportingduties, exactclosing. Readable/nooverlap/clipping.",
+  "status": "passed"
+}

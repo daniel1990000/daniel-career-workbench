@@ -1,0 +1,45 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "check-circle Candidate Info":
+    - img "check-circle"
+    - text: Candidate Info
+  - button "check-circle Questionnaire":
+    - img "check-circle"
+    - text: Questionnaire
+  - button "Submit":
+    - img
+    - text: Submit
+  - separator
+  - text: Please review the Candidate Acknowledgement statement below and confirm your acceptance using the displayed checkbox. When you're done, click the Submit button to complete your application.
+  - heading "Candidate Acknowledgement" [level=2]
+  - paragraph: I am confirming that all of the information submitted in my application is true, accurate and complete to the best of my knowledge and that I may be asked to provide proof thereof in a form satisfactory to the Alcohol and Gaming Commission of Ontario (“AGCO”). I understand that any inaccuracy or misrepresentation in any information provided, excluding responses provided in the candidate diversity survey, may disqualify my application and, if I am employed, may impact my employment (such as termination of employment) with the AGCO.
+  - paragraph: I acknowledge that my personal information is being collected for the purposes of employment-related matters, including reviewing my application for employment with the AGCO. The AGCO will also use the personal information collected for the purposes of determining my suitability for the posted position (or other positions) and/or eligibility for employment with the agency to which I submitted my application. This collection of personal information is necessary for the proper administration of each agency’s recruitment and employment-related activities.
+  - paragraph: By providing my information, I consent to the AGCO retaining this application in their files for 6 years. In the event that I should be employed by the AGCO, I agree that my application and all information gathered as part of the application process will be retained as part of my employee record.
+  - paragraph:
+    - text: Any questions with respect to the collection, use, disclosure, or retention of this personal information by the AGCO may be directed to
+    - link "HRSupport@agco.ca":
+      - /url: mailto:HRSupport@agco.ca
+    - text: .
+  - checkbox "I agree to the Candidate Acknowledgement" [checked]
+  - text: I agree to the Candidate Acknowledgement
+  - button "Cancel"
+  - button "Previous"
+  - button "Submit"
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- alert: Manual Application | Dayforce Jobs

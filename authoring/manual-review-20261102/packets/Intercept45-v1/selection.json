@@ -1,0 +1,227 @@
+{
+  "uid": "SSJ-20261101-013-Intercept45",
+  "employer": "Intercept",
+  "requisition": "45",
+  "destination": "https://intercept.bamboohr.com/careers/45",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "000d1c4ec70eaddc9ef9e6ff8d6abed86e32a7d2235345deb1a27e2409156df6",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-firstName.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-lastName.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-phone.txt",
+      "sha256": "02c86f3b404bb8710e91e929c322854ed2ac77e0be22cf48c4f7f7ef801f185c",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-FabricTextField-376.txt",
+      "sha256": "604ce66c88de871d64b8b7634d73e2b2e7e39962be4ee4121229930036d30cc8",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-FabricTextField-377.txt",
+      "sha256": "ff7eb0afaf878ff5a29c94a62eace53ec5c4dfe76afd3470cc4d7c54c3e12f41",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "City"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-FabricTextField-379.txt",
+      "sha256": "bdd3b56a0a00319d9f46178117442f97c366521b20809ec7a29e5d0660a66bb0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Postal Code"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-FabricTextField-383.txt",
+      "sha256": "781815333cc1c4e9bc37ec799c11fd0e45ce7cc9a95d00e057073705ed2c01ea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Date Available"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-desiredPay.txt",
+      "sha256": "8557ad9a9d3aec4f9010a5cd13c3cd7f6e4a71ed8edeb4f959499559d1683feb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Desired Pay"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-websiteUrl.txt",
+      "sha256": "f337212254c4a1dc47b376b9e3540b6beca8c4b937a0c115962859e688a335cb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Website, Blog or Portfolio"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/contact-linkedinUrl.txt",
+      "sha256": "db80e058c4c6a0bd268d9321538f74af948103aeda3e3a2df5edd9a1296bc1e4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "LinkedIn URL"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_177.txt",
+      "sha256": "afd33242ad73806f3f4a2b33bc7f0c00343dc102fdd4e5669926907c04c1a33a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "How many years of professional experience do you have in marketing strategy, research, strategic planning, or a similar role?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_178.txt",
+      "sha256": "f070ed445cf23b5f06cc537f1442fefc1419d574e187a9e94bae1166841bfb1a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Please describe your experience working with B2B or technology brands. Include how many years of experience you have, whether it was agency-side or in-house, and the types of clients or industries you supported."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_179.txt",
+      "sha256": "5b4b23d02dc99adb98b55cbda3ef181207a53f7c8934e72fa0814c2940a0eb4f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Please describe the types of strategy or research work you have been involved in. This could include competitive audits, market or audience research, messaging and positioning, content audits, ABM, buyer journeys, GTM strategy, SEO/GEO, or campaign strategy. Please indicate your level of involvement."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_180.txt",
+      "sha256": "d604bd06655005ffbdbebdd2baf9bed57937d5cbba1101488e4414b608777087",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Tell us about a time you were given a research or marketing problem that wasn't clearly defined. How did you approach it, and what insights or recommendations did you develop?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_181.txt",
+      "sha256": "e3de57b931b6d94eac641db449d0632a80bc25bd213ebd497ca283dd733a7263",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Please describe how you currently use AI tools in your research, marketing, or strategy workflow. Include the tools you use, what you use them for, and how you review or validate the output."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_182.txt",
+      "sha256": "3b6724f58dde874716e6ba0449aab34950ee0792d5e247248856d7711aacc353",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Describe your experience preparing research findings, strategic recommendations, or presentations for clients or internal stakeholders. What was your role in developing the final deliverable?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/customQuestionAnswers.long_183.txt",
+      "sha256": "8c27e3ed201c38d58fbb5b814dbd937e6f362f46de7bfb2fca120f10ae464ee6",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "This role involves supporting multiple research, audit, and strategy projects simultaneously. How do you organize your workload, meet deadlines, and maintain accuracy?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/province.txt",
+      "sha256": "72d26310062e275b73ea37f236f22fee52ee83a77b4479d5f8574c91a6440413",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Province"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/country.txt",
+      "sha256": "68ed9eb7f6c5973ed46f3c15cbc48607501042bf4a85e675d563ef1759fbcf80",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Country"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/answers/basedCanada.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-current.txt",
+        "sha256": "8aa234a9fbd1a1b8188db2ba25d31d013fa9c335b577111dd638410901fedde3",
+        "question": "Are you currently based in Canada?"
+      }
+    }
+  ]
+}

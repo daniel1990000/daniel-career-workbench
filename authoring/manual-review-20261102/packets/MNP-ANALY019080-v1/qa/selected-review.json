@@ -1,0 +1,23 @@
+{
+  "packetSHA256": "0f9c0a68c64faac52ba2176b10bc8c3f821d35ed471cc46aea6fefbb9e08667c",
+  "reviewer": "/root/uhn_final_review",
+  "reviewedAt": "2026-11-02T02:49:52Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/qa/current-form.png",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/form-readback.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/selected-documents-readback.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/native-upload-selected.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "The two document rows show checked filenames and correct Resume/Cover Letter types; no server-side attachment bytes or SHA256 were downloaded.",
+    "Employee-referral Yes/No radios are both blank and each has required=false; no referral answer was inferred.",
+    "Optional work/education/licence sections are blank; the reviewed one-page resume supplies relevant work and formal degrees, and no full-history request was displayed.",
+    "The application remains a weak speculative stretch. Corporate employment, financial-statement analysis and financial modelling are unproven and not claimed.",
+    "This is a pre-submit selected-payload review, not evidence of employer acceptance or submission."
+  ]
+}

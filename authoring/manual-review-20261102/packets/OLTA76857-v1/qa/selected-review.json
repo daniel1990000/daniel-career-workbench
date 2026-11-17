@@ -1,0 +1,30 @@
+{
+  "packetSHA256": "54e93303dcdf2289d0ad1ca37d25ae5bd082c17b4ab1588df3374299a1d29b1d",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-02T05:15:00Z",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/submission-envelope.json",
+  "reviewEvidenceRefs": [
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/email.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/submission-envelope.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/selection.json",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/cover_letter-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/resume-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/combined-page-1.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/combined-page-2.png",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/cover_letter.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/qa/resume.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/olta-goodwork-current.txt",
+    "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/olta-official-work-current.txt",
+    "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-02.2.json"
+  ],
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "limits": [
+    "Envelope recipient, exact title subject, body, single attachment filename and hash match the selection. Full GoodWork advert explicitly requests one combined cover-letter/resume PDF, the exact subject, a GoodWork mention, the preferred work arrangement in the cover letter and email to recruitment@olta.ca. The current official work listing independently corroborates this job title, November 8 deadline and $60,000–$70,000 salary. The observed “View More” link referenced a PDF that returned HTTP 403; that PDF was not read or relied upon. The application route comes from the complete GoodWork advert.",
+    "The combined PDF has exactly two pages with cover letter page 1 and complete resume page 2. Both page roles are visually readable and are explicitly bound in selection and receipt. The letter states full-time remote work from Toronto with occasional Ontario travel as requested. It accurately says Daniel has not completed land transactions, easement review or Indigenous land-trust work; no unsupported transaction, Indigenous engagement, appraisal or mentoring experience appears. These core gaps remain under the deliberate experience-stretch authorization; this is not a qualification certification.",
+    "Resume facts were checked against candidate profile 2026-11-02.2 and evidence; academic QGIS and NVivo work is labelled, paid Outlier/ DataAnnotation work remains distinct, and the formal degree descriptions are accurate. Every actual rendered page was inspected. The selected exact combined PDF and email pass preflight content checks. No message was sent."
+  ]
+}

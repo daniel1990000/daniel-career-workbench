@@ -1,0 +1,9 @@
+{
+  "recordedAt": "2026-11-04T21:43:26Z",
+  "correctionType": "timestamp-entry-error",
+  "receiptPath": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/Esprit-AdministrativeCoordinator-v1/qa/selected-review.json",
+  "originalReceiptReviewedAt": "2026-11-04T21:42:00Z",
+  "correction": "The recorded review time was entered incorrectly. My independent selected-payload review and pass message to /root preceded the actual email send at 2026-11-04T21:40:37Z. The receipt's 21:42:00Z value is not the review time.",
+  "packetSHA256": "6bfd3270cd155915eaf9108e4369bd56f427390a71029e798d555e2356cd3985",
+  "preservation": "The original selected-review.json, selection, PDFs, and sent payload remain unchanged. This note corrects provenance only; it records no new review and no new employer action."
+}

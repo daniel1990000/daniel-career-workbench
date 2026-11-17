@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "6d53c9a4a4a66ebe5049f872fb7895b0cbf5946c73633d786e79f482918fe33c",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Intercept45-v1/final-form-readback.json",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Reviewed all 22 selected items against the current form, final labeled-value readback, exact employer questions, current Intercept Strategist req. 45 posting, current candidate profile/source evidence, screening-answer review, and the independent PDF receipt. Final text shows Strategist in Toronto, Ontario, remote, with one selected reviewed resume filename; native-upload-selected.json binds the exact local resume path/hash. No cover-letter input exists, and the cover remains an unselected reference. Province select value 60 is visibly labelled Ontario; Country value 2 is visibly labelled Canada. Date Available reads 02/11/2026 and the actual placeholder is dd/mm/yyyy, so this is 2 November 2026 and matches immediate availability. Desired pay 65000 is the bottom of the advertised $65,000–$80,000 range. Phone, Toronto contact details, web and LinkedIn values match the profile. Both yes/no questions show Yes. All seven custom responses match the reviewed answer set; the supplier response distinguishes related paid AI/client work from professional marketing strategy experience, the B2B response does not claim an agency/in-house technology role, and the research examples and findings are supported by the MSc work/dissertation excerpt. The AI workflow response describes DataAnnotation/Outlier use and validation but does not name a specific model product; current candidate evidence does not establish one, so none is invented. The readback also shows the honeypot blank, and the read-only Link to This Job helper is not a candidate response; no hidden unlabeled editor text is selected. No server hash is claimed. No submission action was taken."
+}

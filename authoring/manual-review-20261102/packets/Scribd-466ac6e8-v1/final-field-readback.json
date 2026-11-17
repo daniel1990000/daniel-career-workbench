@@ -1,0 +1,497 @@
+[
+  {
+    "id": "",
+    "name": "",
+    "type": "file",
+    "value": null,
+    "checked": false,
+    "labels": [],
+    "files": []
+  },
+  {
+    "id": "_systemfield_resume",
+    "name": "",
+    "type": "file",
+    "value": null,
+    "checked": false,
+    "labels": [
+      "Resume Upload"
+    ],
+    "files": [
+      {
+        "name": "Daniel_Spurr_resume.pdf",
+        "size": 32768
+      }
+    ],
+    "fieldPath": "_systemfield_resume"
+  },
+  {
+    "id": "d67b2b50-1d5f-4d53-82ca-4121d45b6fe8",
+    "name": "",
+    "type": "file",
+    "value": null,
+    "checked": false,
+    "labels": [
+      "Optional Upload"
+    ],
+    "files": [
+      {
+        "name": "Daniel_Spurr_cover_letter.pdf",
+        "size": 21015
+      }
+    ],
+    "fieldPath": "d67b2b50-1d5f-4d53-82ca-4121d45b6fe8"
+  },
+  {
+    "id": "_systemfield_name",
+    "name": "_systemfield_name",
+    "type": "text",
+    "value": "Daniel Spurr",
+    "checked": false,
+    "labels": [
+      "Full Legal Name (First & Last Name)"
+    ],
+    "files": null,
+    "fieldPath": "_systemfield_name"
+  },
+  {
+    "id": "4457c14e-7600-46dc-bbf4-2ea4da72a9fb",
+    "name": "4457c14e-7600-46dc-bbf4-2ea4da72a9fb",
+    "type": "text",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Preferred Name"
+    ],
+    "files": null,
+    "fieldPath": "4457c14e-7600-46dc-bbf4-2ea4da72a9fb"
+  },
+  {
+    "id": "9f4f8f74-468f-490f-b2b4-a8d764a3d1a6",
+    "name": "9f4f8f74-468f-490f-b2b4-a8d764a3d1a6",
+    "type": "text",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Name Pronunciation (Optional)"
+    ],
+    "files": null,
+    "fieldPath": "9f4f8f74-468f-490f-b2b4-a8d764a3d1a6"
+  },
+  {
+    "id": "bd2cdff9-36f1-4dc0-8fa9-f9ebf30b70d6",
+    "name": "bd2cdff9-36f1-4dc0-8fa9-f9ebf30b70d6",
+    "type": "text",
+    "value": "",
+    "checked": false,
+    "labels": [
+      "Gender Pronouns"
+    ],
+    "files": null,
+    "fieldPath": "bd2cdff9-36f1-4dc0-8fa9-f9ebf30b70d6"
+  },
+  {
+    "id": "_systemfield_email",
+    "name": "_systemfield_email",
+    "type": "email",
+    "value": "danielspurr60@gmail.com",
+    "checked": false,
+    "labels": [
+      "Email"
+    ],
+    "files": null,
+    "fieldPath": "_systemfield_email"
+  },
+  {
+    "id": "9af6d8f7-57c1-4797-8e51-837327aca670",
+    "name": "9af6d8f7-57c1-4797-8e51-837327aca670",
+    "type": "tel",
+    "value": "+1 4374321860",
+    "checked": false,
+    "labels": [
+      "Phone"
+    ],
+    "files": null,
+    "fieldPath": "9af6d8f7-57c1-4797-8e51-837327aca670"
+  },
+  {
+    "id": "",
+    "name": "",
+    "type": "text",
+    "value": "Toronto, Ontario, Canada",
+    "checked": false,
+    "labels": [],
+    "files": null,
+    "fieldPath": "_systemfield_location"
+  },
+  {
+    "id": "40037bf5-d521-43d7-b8d7-93880dcdd9da",
+    "name": "40037bf5-d521-43d7-b8d7-93880dcdd9da",
+    "type": "text",
+    "value": "DataAnnotation (freelance)",
+    "checked": false,
+    "labels": [
+      "Current Company"
+    ],
+    "files": null,
+    "fieldPath": "40037bf5-d521-43d7-b8d7-93880dcdd9da"
+  },
+  {
+    "id": "e662de16-b27a-4e13-a2fd-eaaad54a7413",
+    "name": "e662de16-b27a-4e13-a2fd-eaaad54a7413",
+    "type": "textarea",
+    "value": "I use AI to help prepare application materials from my own work and academic records. For example, I\u2019ve used it to tailor a resume around my scientific AI review work and SPSS coursework. I keep the descriptions tied to those records and leave out skills or achievements I cannot support.",
+    "labels": [
+      "In 3\u20134 sentences, describe how you use (or choose not to use) AI tools in your work."
+    ],
+    "files": null,
+    "fieldPath": "e662de16-b27a-4e13-a2fd-eaaad54a7413"
+  },
+  {
+    "id": "db5e2d65-6a3a-4231-8414-e5fb0e8b8521",
+    "name": "db5e2d65-6a3a-4231-8414-e5fb0e8b8521",
+    "type": "text",
+    "value": "https://www.linkedin.com/in/danielspurr",
+    "checked": false,
+    "labels": [
+      "LinkedIn"
+    ],
+    "files": null,
+    "fieldPath": "db5e2d65-6a3a-4231-8414-e5fb0e8b8521"
+  },
+  {
+    "id": "e3574b5b-6943-42f6-b9e4-656c7da6ce3c",
+    "name": "e3574b5b-6943-42f6-b9e4-656c7da6ce3c",
+    "type": "textarea",
+    "value": "https://sciencedaniel.ca",
+    "labels": [
+      "GitHub, Portfolio URL, or Other Website"
+    ],
+    "files": null,
+    "fieldPath": "e3574b5b-6943-42f6-b9e4-656c7da6ce3c"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a-labeled-radio-0",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "I require/will require now or in the future Scribd's sponsorship to obtain work authorization in the country in which this position is based (e.g H-1B, TN, F1 etc.)"
+    ],
+    "files": null,
+    "fieldPath": "65e5bf12-2bc3-4b12-a538-88d5eca0680a"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a-labeled-radio-1",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "My status to work in the country in which this position is based is unknown."
+    ],
+    "files": null,
+    "fieldPath": "65e5bf12-2bc3-4b12-a538-88d5eca0680a"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a-labeled-radio-2",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_65e5bf12-2bc3-4b12-a538-88d5eca0680a",
+    "type": "radio",
+    "value": "on",
+    "checked": true,
+    "labels": [
+      "I am authorized to work for any employer in the country in which this position is based"
+    ],
+    "files": null,
+    "fieldPath": "65e5bf12-2bc3-4b12-a538-88d5eca0680a"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0-labeled-radio-0",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0",
+    "type": "radio",
+    "value": "on",
+    "checked": true,
+    "labels": [
+      "Yes - I currently reside in one of them."
+    ],
+    "files": null,
+    "fieldPath": "0569b310-2e26-45ff-8cf1-80cb809045c0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0-labeled-radio-1",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "No - I am open to relocating to an eligible location."
+    ],
+    "files": null,
+    "fieldPath": "0569b310-2e26-45ff-8cf1-80cb809045c0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0-labeled-radio-2",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_0569b310-2e26-45ff-8cf1-80cb809045c0",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "No - I do not reside in an eligible location & relocation is not an option."
+    ],
+    "files": null,
+    "fieldPath": "0569b310-2e26-45ff-8cf1-80cb809045c0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-0",
+    "name": "White or Caucasian",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "White or Caucasian"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-1",
+    "name": "Hispanic",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Hispanic"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-2",
+    "name": "Black or African-American",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Black or African-American"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-3",
+    "name": "Asian",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Asian"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-4",
+    "name": "Indigenous Peoples, First Nations, Native American, or Alaska Native",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Indigenous Peoples, First Nations, Native American, or Alaska Native"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-5",
+    "name": "Native Hawaiian or other Pacific Islander",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Native Hawaiian or other Pacific Islander"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-6",
+    "name": "Middle Eastern or North African",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Middle Eastern or North African"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-7",
+    "name": "Other race, ethnicity, or origin",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Other race, ethnicity, or origin"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_303cceaa-7994-419e-8db0-58477e22b379-labeled-checkbox-8",
+    "name": "I do not wish to disclose",
+    "type": "checkbox",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "I do not wish to disclose"
+    ],
+    "files": null,
+    "fieldPath": "303cceaa-7994-419e-8db0-58477e22b379"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-0",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Female"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-1",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Male"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-2",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Non-binary"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-3",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Agender"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-4",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Other gender identity"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942-labeled-radio-5",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_23738958-fd05-4981-a86f-638a1336e942",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "I do not wish to disclose"
+    ],
+    "files": null,
+    "fieldPath": "23738958-fd05-4981-a86f-638a1336e942"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0-labeled-radio-0",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Yes"
+    ],
+    "files": null,
+    "fieldPath": "f698ec6b-e20c-45ac-9781-719e69cb1eb0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0-labeled-radio-1",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "No"
+    ],
+    "files": null,
+    "fieldPath": "f698ec6b-e20c-45ac-9781-719e69cb1eb0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0-labeled-radio-2",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_f698ec6b-e20c-45ac-9781-719e69cb1eb0",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "I do not wish to disclose"
+    ],
+    "files": null,
+    "fieldPath": "f698ec6b-e20c-45ac-9781-719e69cb1eb0"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b-labeled-radio-0",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "Yes"
+    ],
+    "files": null,
+    "fieldPath": "321b7879-ca4d-4483-904a-b819f6dd335b"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b-labeled-radio-1",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "No"
+    ],
+    "files": null,
+    "fieldPath": "321b7879-ca4d-4483-904a-b819f6dd335b"
+  },
+  {
+    "id": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b-labeled-radio-2",
+    "name": "66b64b49-dcd3-4923-83ba-e8a672ec2c16_321b7879-ca4d-4483-904a-b819f6dd335b",
+    "type": "radio",
+    "value": "on",
+    "checked": false,
+    "labels": [
+      "I do not wish to disclose"
+    ],
+    "files": null,
+    "fieldPath": "321b7879-ca4d-4483-904a-b819f6dd335b"
+  }
+]

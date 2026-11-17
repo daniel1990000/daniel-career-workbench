@@ -1,0 +1,207 @@
+{
+  "uid": "SSJ-20261101-096-UHN744000157149869",
+  "employer": "University Health Network",
+  "requisition": "744000157149869",
+  "destination": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000157149869",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "79a9156100981ea6a27bd7df8acbc3f44b84bb3869fbaf8f2cdeea7f6a189cae",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-1.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "First name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-2.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Last name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-3.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-4.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Confirm your email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-5.txt",
+      "sha256": "fdfccb9e87ea52d4ab6d87170d1c1f6b6a1207d3d6badb08c73ecdda7b3c2461",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Let the company know about your interest working there"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-6.txt",
+      "sha256": "6674e3b52377abb20e13de41a8fa2193356575e04d2108e254c66cc944512032",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Phone number"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-7.txt",
+      "sha256": "5fee30c138b78ff1d31eb518a13b4352a66d8a18f0015d1af5582ad0e381e58f",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage1-source.txt",
+        "sha256": "1c36bc62acb49c1cf632ae7ec25726cd3e8df33b04b6a605aeb108e419792959",
+        "question": "Country code"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-8.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "You declare that you have read and understand the privacy notice of University Health Network."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-9.txt",
+      "sha256": "af31d22c1854911d6f20cb45b45cb6d87a520448076089964a8d36e4ea94f6d9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "If you are eligible to work in Canada on the basis of a work permit, what is the expiry date of your current work permit?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-10.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "Have you ever been convicted of a criminal offence for which a pardon has not been granted? (Note: A criminal record will not necessarily restrict you from employment.)"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-11.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "Are you a current employee of the University Health Network (UHN)?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-12.txt",
+      "sha256": "c69a5b5a29045e71922a24e94a46c8d2aa29cc99609e3346c6e29fb23ba6f5ce",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "Are you legally eligible to work in Canada?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-13.txt",
+      "sha256": "1f23cb593b77b13de38dda35c189a6752c88adba585aec0801df03f92b3a07de",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "I am aware that I must comply prior to my start date with mandatory immunization requirements in order to work at UHN - Including: • 2-step TB skin test (unless previously tested positive) • Evidence of immunity to Measles, Mumps and Rubella (MMR) • Varicella (chicken pox) • Evidence of immunity to Hepatitis B (if working with patients and/or I will be exposed to blood, bodily fluids or infectious waste)."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-14.txt",
+      "sha256": "54acfd7c5424c01d7ed208935cf416770a38dd8a284a3ae4f29446399910dbee",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "In the event that I am considered for employment, I agree to authorize and pay for a third party completion of a Criminal Record Check prior to my employment."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-15.txt",
+      "sha256": "ee2f977ff307adfdc4c281f4d864479c8dda4b14ee7b52d8e20754411286fdea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "I understand that in the event I am offered employment, if I am a member of a registered profession, that I will be required to provide any/all information to confirm that I am registered and in good standing."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-16.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "If you are a member of a registered profession, has your license/registration/certificate ever been revoked/reduced/restricted/limited and/or suspended or have you ever been or are you currently the subject of an investigation or inquiry by a provincial or territorial registering/licensing/regulatory authority?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-17.txt",
+      "sha256": "f15cead850392c78759d4020a390ac01552254e6db255fb338b4af862ced5e9c",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "How many years experience do you have in people/ organizational change management?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-18.txt",
+      "sha256": "8b2bafa802c097ca997da11f30e1116cc1c54d936dd3d59a053e4cc7bb935562",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "Please indicate your minimum annual salary expectations (Non-Union positions only):"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/answers/selected-19.txt",
+      "sha256": "58fada2a3b990576f97094cc9edc7e013ccab1602629c3938226afeba6c77f72",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/UHN744000157149869-v1/final-stage2-source.txt",
+        "sha256": "5750ac4324e9a269e804db8add185aea57dbcb9838b6ee6f2b5fe9a10775f844",
+        "question": "The information I have provided in this application is accurate and true to the best of my knowledge. Any misrepresentation or omission of information by me will be deemed sufficient cause to discontinue with the consideration of my application (which may include withdrawing any potential offers of employment or termination of employment)."
+      }
+    }
+  ]
+}

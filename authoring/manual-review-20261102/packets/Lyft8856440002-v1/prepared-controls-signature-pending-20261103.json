@@ -1,0 +1,257 @@
+[
+  {
+    "id": "first_name",
+    "type": "text",
+    "role": null,
+    "value": "Daniel",
+    "disabled": false
+  },
+  {
+    "id": "last_name",
+    "type": "text",
+    "role": null,
+    "value": "Spurr",
+    "disabled": false
+  },
+  {
+    "id": "email",
+    "type": "text",
+    "role": null,
+    "value": "danielspurr60@gmail.com",
+    "disabled": false
+  },
+  {
+    "id": "country",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "+1"
+  },
+  {
+    "id": "iti-0__search-input",
+    "type": "search",
+    "role": "combobox",
+    "value": "",
+    "disabled": false
+  },
+  {
+    "id": "phone",
+    "type": "tel",
+    "role": null,
+    "value": "(437) 432-1860",
+    "disabled": false
+  },
+  {
+    "id": "candidate-location",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "Toronto, Ontario, Canada"
+  },
+  {
+    "id": "company-name-0",
+    "type": "text",
+    "role": null,
+    "value": "DataAnnotation",
+    "disabled": false
+  },
+  {
+    "id": "title-0",
+    "type": "text",
+    "role": null,
+    "value": "Freelance AI Response Evaluation and Text Revision",
+    "disabled": false
+  },
+  {
+    "id": "start-date-month-0",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "March"
+  },
+  {
+    "id": "start-date-year-0",
+    "type": "text",
+    "role": null,
+    "value": "2026",
+    "disabled": false
+  },
+  {
+    "id": "end-date-month-0",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": true,
+    "selection": "Select..."
+  },
+  {
+    "id": "end-date-year-0",
+    "type": "text",
+    "role": null,
+    "value": "",
+    "disabled": true
+  },
+  {
+    "id": "current-role-0_1",
+    "type": "checkbox",
+    "role": null,
+    "value": "1",
+    "checked": true,
+    "disabled": false
+  },
+  {
+    "id": "company-name-1",
+    "type": "text",
+    "role": null,
+    "value": "Outlier",
+    "disabled": false
+  },
+  {
+    "id": "title-1",
+    "type": "text",
+    "role": null,
+    "value": "Tier 3 Earth Science Specialist / Senior Reviewer | Freelance",
+    "disabled": false
+  },
+  {
+    "id": "start-date-month-1",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "November"
+  },
+  {
+    "id": "start-date-year-1",
+    "type": "text",
+    "role": null,
+    "value": "2024",
+    "disabled": false
+  },
+  {
+    "id": "end-date-month-1",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "September"
+  },
+  {
+    "id": "end-date-year-1",
+    "type": "text",
+    "role": null,
+    "value": "2026",
+    "disabled": false
+  },
+  {
+    "id": "current-role-1_1",
+    "type": "checkbox",
+    "role": null,
+    "value": "1",
+    "checked": false,
+    "disabled": false
+  },
+  {
+    "id": "school--0",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "Select..."
+  },
+  {
+    "id": "degree--0",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "Select..."
+  },
+  {
+    "id": "discipline--0",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "Select..."
+  },
+  {
+    "id": "question_38593774002",
+    "type": "text",
+    "role": null,
+    "value": "",
+    "disabled": false
+  },
+  {
+    "id": "question_38593775002",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "No"
+  },
+  {
+    "id": "question_38593776002",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "I am authorized to work for any employer in the country in which this position is based."
+  },
+  {
+    "id": "question_38593777002",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "I acknowledge that I have read and understood the terms of the Lyft Candidate Privacy Notice."
+  },
+  {
+    "id": "question_38593778002[]",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "Select..."
+  },
+  {
+    "id": "question_38593779002",
+    "type": "text",
+    "role": null,
+    "value": "https://www.linkedin.com/in/danielspurr",
+    "disabled": false
+  },
+  {
+    "id": "question_38593780002",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "No"
+  },
+  {
+    "id": "question_38593781002",
+    "type": "text",
+    "role": null,
+    "value": "M9N1K3",
+    "disabled": false
+  },
+  {
+    "id": "question_38593782002",
+    "type": "text",
+    "role": "combobox",
+    "value": "",
+    "disabled": false,
+    "selection": "I already reside within commutable distance to Toronto and am able to work at an On-site Office."
+  },
+  {
+    "id": "question_38593783002",
+    "type": "text",
+    "role": null,
+    "value": "",
+    "disabled": false
+  }
+]

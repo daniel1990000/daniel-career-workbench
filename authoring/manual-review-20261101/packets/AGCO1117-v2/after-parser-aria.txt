@@ -1,0 +1,135 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "Candidate Info":
+    - img
+    - text: Candidate Info
+  - img
+  - text: Questionnaire
+  - img
+  - text: Submit
+  - separator
+  - heading "Candidate Info" [level=1]
+  - text: Click Import Resume to add this information from your resume. You can also enter the information manually in the fields below.
+  - button "Import Resume"
+  - img "paper-clip"
+  - text: Daniel_Spurr_resume.pdf
+  - button "Delete":
+    - img "Delete"
+  - separator
+  - heading "Personal Information" [level=2]
+  - text: Email Address *
+  - textbox "Email Address *": danielspurr60@gmail.com
+  - text: Confirm Email Address *
+  - textbox "Confirm Email Address *"
+  - text: Prefix
+  - combobox "Prefix"
+  - text: First Name *
+  - textbox "First Name *": Daniel
+  - text: Middle Name
+  - textbox "Middle Name"
+  - text: Last Name *
+  - textbox "Last Name *": Spurr
+  - text: Suffix
+  - combobox "Suffix"
+  - text: LinkedIn Profile
+  - textbox "LinkedIn Profile"
+  - text: Mobile Phone Number *
+  - combobox "Country dialing code"
+  - textbox "Mobile Phone Number *": (437) 432-1860
+  - text: Preferred Contact Method *
+  - combobox "Preferred Contact Method *"
+  - text: Country
+  - combobox "Country"
+  - text: Canada State/Province
+  - combobox "State/Province"
+  - text: Ontario Address Line 1
+  - textbox "Address Line 1": POLICY RESEARCH & PROJECT SUPPORT
+  - text: Address Line 2
+  - textbox "Address Line 2"
+  - text: City
+  - textbox "City": Toronto
+  - text: Zip / Postal Code
+  - textbox "Zip / Postal Code"
+  - text: How did you hear about this job? *
+  - combobox "How did you hear about this job? *"
+  - button "Update"
+  - button "Cancel"
+  - separator
+  - heading "Resume Upload" [level=2]
+  - text: "Attachment:"
+  - button "Import Resume"
+  - img "paper-clip"
+  - text: Daniel_Spurr_resume.pdf
+  - button "Delete":
+    - img "Delete"
+  - separator
+  - heading "Cover Letter" [level=2]
+  - button "Replace Cover Letter"
+  - img "paper-clip"
+  - text: Daniel_Spurr_cover_letter.pdf
+  - button "Delete":
+    - img "Delete"
+  - separator
+  - heading "Additional Documents" [level=2]
+  - button "Add Additional Documents"
+  - separator
+  - heading "Education History" [level=2]
+  - button "Add Education History"
+  - heading "BA (Hons)" [level=3]
+  - button "Edit Record":
+    - img "edit"
+  - button "Delete Record":
+    - img "delete"
+  - text: "University of Greenwich Major: Marketing Management Jan 2023"
+  - separator
+  - heading "MSc" [level=3]
+  - button "Edit Record":
+    - img "edit"
+  - button "Delete Record":
+    - img "delete"
+  - text: "King's College London Major: Climate Change Jan 2025"
+  - separator
+  - heading "Employment History" [level=2]
+  - button "Add Employment History"
+  - heading "Tier 3 Earth Science Specialist / Senior Reviewer" [level=3]
+  - button "Edit Record":
+    - img "edit"
+  - button "Delete Record":
+    - img "delete"
+  - text: "Outlier.AI Nov 2024 - Sep 2026 • 1.8 years Division / Dept: Outlier.AI Freelance • Reviewed scientific and policy AI outputs against source evidence and project criteria; checked citations and numerical consistency. • Explained corrections to project leads while handling concurrent assignments with different specifications and deadlines."
+  - separator
+  - heading "Freelance" [level=3]
+  - button "Edit Record":
+    - img "edit"
+  - button "Delete Record":
+    - img "delete"
+  - text: "DataAnnotation Mar 2026 - Present Division / Dept: DataAnnotation Evaluate AI responses and revise text."
+  - separator
+  - text: "-"
+  - button "Cancel"
+  - button "Next"
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- link "Back to top":
+  - /url: "#main-content"
+  - img "arrow-up"
+- alert
+- alert:
+  - img "check-circle"
+  - text: Your file was uploaded.
+- img "close"

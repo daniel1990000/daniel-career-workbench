@@ -1,0 +1,97 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "0f9c0a68c64faac52ba2176b10bc8c3f821d35ed471cc46aea6fefbb9e08667c",
+  "items": [
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/first-name.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/last-name.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/phone.txt",
+      "sha256": "02c86f3b404bb8710e91e929c322854ed2ac77e0be22cf48c4f7f7ef801f185c",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/country.txt",
+      "sha256": "68ed9eb7f6c5973ed46f3c15cbc48607501042bf4a85e675d563ef1759fbcf80",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/address.txt",
+      "sha256": "604ce66c88de871d64b8b7634d73e2b2e7e39962be4ee4121229930036d30cc8",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/city.txt",
+      "sha256": "ff7eb0afaf878ff5a29c94a62eace53ec5c4dfe76afd3470cc4d7c54c3e12f41",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/province.txt",
+      "sha256": "72d26310062e275b73ea37f236f22fee52ee83a77b4479d5f8574c91a6440413",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/postal-code.txt",
+      "sha256": "9c30d98d38ae44903115e2638096405a4abe31b0b13710f2e26d23dff379dd60",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/source.txt",
+      "sha256": "b3e49785291dfecb9d2ad2ef7d30b6d74b6f63e0a3951a2058fd7f2384a5ebc6",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/start-date.txt",
+      "sha256": "200844347181846924374aff76838999aea531a0e46eb9e34adfc6f0f4e8a265",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/resume-type.txt",
+      "sha256": "13d91ab02e9afb18cd13e764e3ac106ca8db1a2c064406e64e7cefb511023957",
+      "warnings": []
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/answers/cover-type.txt",
+      "sha256": "e676aeb2b25539dbd9c549fbcbaf56584cf123b35911af1660bcdcef05ff5df3",
+      "warnings": []
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "928e84be430186e29d5f5de619786d816dfb229d16c7156004690bb3037b8a25",
+      "warnings": []
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/MNP-ANALY019080-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "e1d89b36f5098975505fe40dfe5a90d09a574643bf90b23ad7624ef215b651b6",
+      "warnings": []
+    }
+  ],
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

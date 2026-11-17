@@ -1,0 +1,28 @@
+{
+  "uid": "SSJ-20261101-018-Suslop-Environment",
+  "employer": "Suslop Inc.",
+  "requisition": "senior-consultant-environment-toronto-2026",
+  "destination": "info@suslop.com",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/email.txt",
+      "sha256": "243037a8cf0a09d977047b3a2c4f185e7fdc274720965deb0afe5f213f6020df"
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "dabaf07b9d42342a2bb57f463129274f4f5debd69c08e6acb884cbaff664438f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "825b154a5e3ac818f720190b431dec08ffabdfccc54d3629a99aa2d3d8bc153d",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Suslop-Environment-v1/qa/independent-review-cover_letter.json"
+    }
+  ]
+}

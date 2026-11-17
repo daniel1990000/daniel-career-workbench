@@ -1,0 +1,11 @@
+{
+  "packetSHA256": "9f4de753fa6f014ac15f9fae84a54bfa8b36c2d1c66da440a505b9b380c01d70",
+  "reviewer": "/root/packet_qa",
+  "evidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/RAPP-R11577-v1/final-form-current.txt",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "notes": "Reviewed all 15 selected items against the final Workday Review page, current RAPP R11577 ad, profile/evidence and exact-payload PDF receipts. Final page matches the selected answers: source OTHER; Omnicom prior employment No; legal name Daniel Spurr; preferred-name No; Toronto address, email and +1 mobile; required current DataAnnotation freelance role in Toronto from March 2026; legally eligible to work in Canada Yes; hybrid work preference; prior interview No; Omnicom contacts No; compensation value 75000. The 75000 figure follows the user's saved figure-only instruction and matches the common lower bound across two conflicting ad ranges ($75,000-$85,000 in the role body; $75,000-$100,000 in the page footer); no unsupported bonus or compensation characterization was added. Optional additional work history, education and website fields are blank, while the attached complete resume includes Outlier and education and does not deny those facts. RAPP requisition R11577 is a distinct Toronto full-time hybrid role from PHD R16827; its requirements for 3+ years professional marketing analytics, advanced SQL, Python, regression/segmentation/forecasting, database marketing, production CRM reporting and client dashboards are not claimed. The exact uploaded resume and cover filenames match the local hash-bound PDFs and prior independent review receipts; both are one page, receipts cover each page, and both rendered pages were visually inspected. Shared Omnicom history preserves three prior accepted applications and current PHD application; RAPP is not recorded as submitted. This is not a claim that no other historical application exists. No all-qualification attestation was present and no Submit action was taken."
+}

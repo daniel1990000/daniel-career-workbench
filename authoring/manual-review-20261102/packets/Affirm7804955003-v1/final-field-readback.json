@@ -1,0 +1,133 @@
+{
+  "fields": [
+    {
+      "id": "first_name",
+      "type": "text",
+      "label": "First Name",
+      "value": "Daniel",
+      "selected": null
+    },
+    {
+      "id": "last_name",
+      "type": "text",
+      "label": "Last Name",
+      "value": "Spurr",
+      "selected": null
+    },
+    {
+      "id": "email",
+      "type": "text",
+      "label": "Email",
+      "value": "danielspurr60@gmail.com",
+      "selected": null
+    },
+    {
+      "id": "country",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "+1"
+    },
+    {
+      "id": "phone",
+      "type": "tel",
+      "label": "Phone",
+      "value": "(437) 432-1860",
+      "selected": null
+    },
+    {
+      "id": "question_31412214003",
+      "type": "text",
+      "label": "LinkedIn Profile",
+      "value": "https://www.linkedin.com/in/danielspurr",
+      "selected": null
+    },
+    {
+      "id": "question_31412215003",
+      "type": "text",
+      "label": "Current Company",
+      "value": "DataAnnotation (freelance)",
+      "selected": null
+    },
+    {
+      "id": "question_31412216003",
+      "type": "text",
+      "label": "Preferred Name",
+      "value": "Daniel",
+      "selected": null
+    },
+    {
+      "id": "question_31412217003",
+      "type": "text",
+      "label": "Name Pronunciation",
+      "value": "",
+      "selected": null
+    },
+    {
+      "id": "question_31412218003",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "I prefer not to say"
+    },
+    {
+      "id": "question_31412219003",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "No"
+    },
+    {
+      "id": "question_31412220003",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "Ontario"
+    },
+    {
+      "id": "question_31412221003",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "Other"
+    },
+    {
+      "id": "question_31412222003",
+      "type": "text",
+      "label": "GitHub",
+      "value": "",
+      "selected": null
+    },
+    {
+      "id": "question_31412223003",
+      "type": "text",
+      "label": " Twitter",
+      "value": "",
+      "selected": null
+    },
+    {
+      "id": "question_31412224003",
+      "type": "text",
+      "label": "Portfolio",
+      "value": "https://sciencedaniel.ca",
+      "selected": null
+    },
+    {
+      "id": "question_31412225003",
+      "type": "textarea",
+      "label": "Other Links",
+      "value": "",
+      "selected": null
+    },
+    {
+      "id": "question_31412226003",
+      "type": "text",
+      "label": null,
+      "value": "",
+      "selected": "I have not previously been employed at Affirm"
+    }
+  ],
+  "countrySelectedAccessibleLabel": "Canada +1",
+  "files": [],
+  "channel": "native visible form UI; normal mouse/keyboard and native file-input upload; no Submit yet"
+}

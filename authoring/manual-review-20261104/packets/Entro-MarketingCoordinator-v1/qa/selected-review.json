@@ -1,0 +1,13 @@
+{
+  "packetSHA256": "77c3fa81dfdc0ae9a500b96d8564c8353183a43ef1a973060838510257853b45",
+  "reviewer": "/root/packet_qa",
+  "reviewedAt": "2026-11-04T21:47:02Z",
+  "evidenceRef": "Structured exact-gmail-payload.json review; not a native Gmail composer/draft inspection. Email source and both independent PDF receipts checked against the selected MIME bytes and Entro-marketing-current-primary.txt SHA-256 0b033aac318be16e883814f3b58b6acc955d4926fa7d22968dfbfecca21e0c14.",
+  "selectedPayloadMatches": true,
+  "roleEvidenceChecked": true,
+  "employerRequestsChecked": true,
+  "resumeCompleteBalanced": true,
+  "allRenderedPagesReviewed": true,
+  "criticalAnswersReviewed": true,
+  "notes": "Recipient careers@entro.com matches designated employer instructions. From is candidate address; subject names role; no CC/BCC. Body HTML is exact paragraph/BR conversion of email.txt, with conditional full-time employee preference and no immigration/work-authorization assertions. Exactly two attachments; decoded PDF SHA-256 values match independently reviewed resume and cover receipts. Role source: primary omits literal hours; exact-title secondary evidence lists full-time. Selection does not claim the employer confirmed hours or borrow the distinct 65\u201375k content-coordinator variant. No send performed."
+}

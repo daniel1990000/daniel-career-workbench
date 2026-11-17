@@ -1,0 +1,45 @@
+- banner:
+  - link "Skip to Content":
+    - /url: "#main-content"
+  - menu:
+    - listitem:
+      - menuitem "AGCO Black Logo":
+        - img "AGCO Black Logo"
+  - link "Sign In":
+    - /url: "#"
+  - button "Open main menu"
+- main:
+  - heading "Advisor, Strategic Planning" [level=1]
+  - text: "Req #1117 90 Sheppard Ave E, North York, ON M2N 2Z8, Canada"
+  - button "check-circle Candidate Info":
+    - img "check-circle"
+    - text: Candidate Info
+  - button "Questionnaire":
+    - img
+    - text: Questionnaire
+  - img
+  - text: Submit
+  - separator
+  - heading "Questionnaire" [level=1]
+  - text: Questionnaire 2 of 3
+  - heading "Candidate Diversity Survey (Optional) - Introduction" [level=2]
+  - list:
+    - listitem: "INTRODUCTION: The AGCO strives to have a workforce that is representative of the diversity of Ontario and to identify and address systemic barriers to recruitment and employment. As such, all candidates are invited to complete a brief diversity survey. The information collected from such surveys is permitted by the Ontario Human Rights Code, as it plays a useful and often essential role in creating strong human resources strategies within an organization."
+    - listitem: "PROTECTING YOUR PRIVACY: Your participation in this survey is completely voluntary, and your privacy will be protected. Access is strictly limited to designated individuals who are responsible for data analysis in the organization. When the designated employee extracts the data from the Human Resources Information System (HRIS), identifying information, such as your name, will not appear anywhere in the document. Survey data will be used for analysis and internal reporting purposes. The data may be used for high-level external reporting. If used externally, it will be limited to aggregated data about the AGCO as a whole. No personal or identifying information will be shared externally. If you have any questions regarding the survey questions or about the collection, use, and reporting process, please contact the AGCO’s Senior Manager of Diversity, Inclusion, and Accessibility at inclusion@agco.ca."
+    - listitem: "COMPLETING THE SURVEY: Please answer the survey questions to the best of your ability. Identities are complex and the questions are not meant to be an exhaustive list. They represent a few key aspects of identity, of which the results can be measured against other demographic benchmarks (such as the federal government’s census). In some sections of the survey, there is an opportunity to provide further self-identification details using the comment box."
+  - text: "-"
+  - button "Cancel"
+  - button "Previous"
+  - button "loading Next":
+    - img "loading"
+    - text: Next
+  - iframe
+- contentinfo:
+  - text: ©2009-2026 Dayforce HCM, Inc. All Rights Reserved.
+  - link "Privacy Policy":
+    - /url: https://help.dayforce.com/r/documents/all_legal_and_faq+en-US+lightMode+Web
+  - button "Cookie Preferences"
+- link "Back to top":
+  - /url: "#main-content"
+  - img "arrow-up"
+- alert: Manual Application | Dayforce Jobs

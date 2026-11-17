@@ -1,0 +1,98 @@
+{
+  "uid": "SSJ-20261101-065-HRASeniorDataAnalyst",
+  "employer": "HR Associates",
+  "requisition": "No public requisition shown; employer-provided rpid1750913/postid6F4ePdw6PFc",
+  "destination": "https://hire.myavionte.com/app/careers/#/jobs/XL-UDYwVudY/R0VUptAWZls/6F4ePdw6PFc/",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "b8949d4ac3f8096a2f0e5a3ea607afb582b4da176c598e860f6ab61e1e37711f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/qa/independent-review-resume.json",
+      "kind": "resume"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "ead1396f0df7f04f7f15ff8ff79acd803c71b82203346198aa89be923cf33d6f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/qa/independent-review-cover_letter.json",
+      "kind": "cover-letter"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/first.txt",
+      "sha256": "68d83e3231f56d9d66cd903775249bc0d7ded79c4de1c7f7d789a99e6232b4b9",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "First Name *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/last.txt",
+      "sha256": "25d5831214997d3d6597d43ca2d283691a102a2ac9f98caafe26a2917f8b396a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "Last Name *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+        "sha256": "b8cda741544a14eed170a6b07bc7cfb915f9e01fcf950f14382c9af88338e20d",
+        "question": "Email *"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-selection/answers/work.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-final-stage.txt",
+        "sha256": "233eecea81266d314434ef14f4c60c8e9e6350c352a245f27d65c0448a0bed31",
+        "question": "Are you legally eligible to work in Canada with no restrictions?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-selection/answers/temporary.txt",
+      "sha256": "39a9269beffd96c0c452a263314dcc79cf60e8b97ba009bf7bb10f9784ca7570",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-final-stage.txt",
+        "sha256": "233eecea81266d314434ef14f4c60c8e9e6350c352a245f27d65c0448a0bed31",
+        "question": "HRA specializes in providing temporary staffing services to our clients in the public and broader public sectors. Are you readily available for temporary full-time employment opportunities?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-selection/answers/acknowledgement.txt",
+      "sha256": "4d5959ea35f770b74eca226918ecd43486dc4e2a0a9368cedc19bc55eb2e9787",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-final-stage.txt",
+        "sha256": "233eecea81266d314434ef14f4c60c8e9e6350c352a245f27d65c0448a0bed31",
+        "question": "I understand that appying for a position, submitting my resume, participating in an interview or being inlcuded in HR Associates' candidate database does not create an employment relationshop with HR Associates or guarantee that I will be submitted to a client or offered an assignment."
+      }
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/CONTINUED-PURSUIT-AUTHORIZATION.json",
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/HR-SeniorDataAnalyst-current-native.txt",
+    "route": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/HR-SeniorDataAnalyst-actual-apply.txt",
+    "currentStage": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-final-stage.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/questions-final-controls.json",
+    "nativeUpload": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/native-file-stage.json",
+    "candidateEvidence": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/evidence.json",
+    "preservedPersonalStage": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-stage.txt",
+    "preservedPersonalControls": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/current-personal-controls.json",
+    "personalStageContinuation": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/HR-SeniorDataAnalyst-v1/personal-selection/continue-attempt-1.json",
+    "candidateFacts": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.1.json",
+    "latestUserReplies": "/workspace/career-recovery-20261101/career-review/authoring/candidate-evidence/required-replies-20261104.json"
+  },
+  "limits": "Eight selected items: 2 exact unchanged reviewed PDFs, 3 saved parsed identity fields from completed PERSONAL stage, 3 current QUESTIONS selections. New user explicitly says no work restrictions listed on open Canadian permit; current eligibilityYes, no indefiniteauthorizationclaim/startdateinference. Temporary fulltimewillingness within existing all-list employee scope; ordinary acknowledgement no guaranteed assignment/automatic employment, no fee/waiver/offer. SaveandContinuepotentiallyfinal; inspectactualnextstage/receipt beforefurtheraction. If furtherform questionsappear review separately. GenericThankyouexistedpubliclybeforeapplication and aloneNOTproof. Nativeupload+completedPERSONALreadback/Continueprovenancebindunchangedfiles/identity; currentstageonlyquestionsvisible. Pay/employeetermsprovisional, coverfulltimeemployeecondition. Original065probableassociationnotprovenalias."
+}

@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Mosaic42977-v1/screening-answer-drafts-after-user-uncertainty/retailer-platform-experience.txt --kind form-answer
+
+{
+  "kind": "form-answer",
+  "totalWords": 37,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Mosaic42977-v1/screening-answer-drafts-after-user-uncertainty/retailer-platform-experience.txt",
+  "sha256": "d4e4053e8d447e279557fc1b9555ecab0685d0db48cbaa109e917d449a315f7e"
+}

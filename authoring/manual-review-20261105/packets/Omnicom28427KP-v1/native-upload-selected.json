@@ -1,0 +1,18 @@
+{
+  "uid": "DISC-20261105-Omnicom-28427-KP",
+  "control": "input[data-automation-id=file-upload-input-ref]",
+  "action": "Native DOM.setFileInputFiles through actual exposed file control, two reviewed paths selected together",
+  "files": [
+    {
+      "name": "Daniel_Spurr_resume.pdf",
+      "bytes": 32741,
+      "sha256": "bfc75e98961ceaeb053be51f274bf9dad225ce097ddc814882e2868f4c6fb317"
+    },
+    {
+      "name": "Daniel_Spurr_cover_letter.pdf",
+      "bytes": 20540,
+      "sha256": "6f79bc75ce905ffde6e6eb8978f86f5bb215ef3379895dbd9a248ff3f41719d4"
+    }
+  ],
+  "uiReadback": "Both successfully uploaded at step2; finalReview shows both exact filenames and31.97KB/20.06KB. No stored-byte backend assertion."
+}

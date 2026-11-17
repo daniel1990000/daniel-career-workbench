@@ -1,0 +1,19 @@
+{
+  "status": "preflight-passed",
+  "packetSHA256": "54e93303dcdf2289d0ad1ca37d25ae5bd082c17b4ab1588df3374299a1d29b1d",
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/email.txt",
+      "sha256": "13adbe7d4abb0fb3c4ea928d10532a3dbdb435ec48e0d9bc91e92588ee9ae0c9",
+      "warnings": []
+    },
+    {
+      "kind": "combined-packet",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/OLTA76857-v1/Daniel_Spurr_application.pdf",
+      "sha256": "1003e164227988762837dd99ea13e6981468d6bc2a96bb7d47df33e1af1b8815",
+      "warnings": []
+    }
+  ],
+  "limits": "Validates supplied review/approval bindings, not authenticity or judgment. No send authority, browser interlock, hold clearance or post-submit proof. Recheck actual composer/form selection immediately before any separately authorized action."
+}

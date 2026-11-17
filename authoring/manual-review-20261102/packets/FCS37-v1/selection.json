@@ -1,0 +1,122 @@
+{
+  "uid": "GW-20261101-76855",
+  "employer": "Farmers for Climate Solutions",
+  "requisition": "37",
+  "destination": "https://fcs.bamboohr.com/careers/37",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "88f3f7f7c700738f667071f8e1725213b607a14c3b531a8ad1d8de88f3c1b250",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fbb4470a1ed6f80ae00bd74c3274603a97a417c9551873195768f2f14c278a6a",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "preserved-sample",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/Daniel_Spurr_dissertation_excerpt.pdf",
+      "sha256": "6a2d774f6e0b238b9fc4e8c00c1845cf1079507df2e35c929733896667bd2fa4",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-Daniel_Spurr_dissertation_excerpt.json",
+      "preservedSource": {
+        "path": "/workspace/career-recovery-20261101/career-review/dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+        "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d"
+      },
+      "sourcePages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "preserved-sample",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/Daniel_Spurr_methods_note.pdf",
+      "sha256": "f16d6543be85fa18ed3a48b4497d27ecdcda81d4b9ec7daada15122283039838",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/qa/independent-review-Daniel_Spurr_methods_note.json",
+      "preservedSource": {
+        "path": "/workspace/career-recovery-20261101/career-review/dist/search-october30/O30-MOVABLE/Daniel_Spurr_two_writing_samples.pdf",
+        "sha256": "46a17d71e1aa3b6e9a0ad65d42354db045362959c5df0243b0620e279ab59f1d"
+      },
+      "sourcePages": [
+        5,
+        6
+      ]
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/first.txt",
+      "sha256": "7297db81c2f7916e25b9593f8c8785e1aa1487fa9f3961c50b7cc5f1a541bc82",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "First Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/last.txt",
+      "sha256": "0a1d62bf91af09441a49406727cc507785532c92206a1d088c27ead664bddf22",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Last Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/email.txt",
+      "sha256": "46c74683be2f7f1c1aa41d0876c76af559c16ce945f208e694240f51ca42f12a",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Email"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/phone.txt",
+      "sha256": "14b9580604764b5454f7f9945daf3b03398398a322494652511dee804c5f8ac5",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/available.txt",
+      "sha256": "c8c39172eb4f8410f319ca89a86539fcaa1f27b6bce9b6803774d1d6303c30d4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Date Available"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/website.txt",
+      "sha256": "6fcf84a87731b4253294627f888a1b67c02a1ff26e551bbd852e143c5f2bc033",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Website, Blog or Portfolio"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/FCS37-v1/answers/source.txt",
+      "sha256": "d43c3fdbbb506ce23a50916d3cc7e401f055b61a7e89b18c77e6ebb96971acfd",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/fcs37-form-current.txt",
+        "sha256": "96ba71ea6b1e696ad044ab98538ea1516f0a90b9d7fe2b376d9dd5f56adf6368",
+        "question": "Please tell us how you heard of this opportunity?"
+      }
+    }
+  ]
+}

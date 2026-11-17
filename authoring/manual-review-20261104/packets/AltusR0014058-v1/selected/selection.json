@@ -1,0 +1,237 @@
+{
+  "uid": "SSJ-20261101-183-Altus-R0014058",
+  "employer": "Altus Group",
+  "requisition": "R0014058",
+  "destination": "https://altusgroup.wd3.myworkdayjobs.com/en-US/AltusGroup/job/Analyst--Advisory--Real-Estate-_R0014058",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "cd6588bc553d92be64c012885bcf499806006b618ac5e4adf6f1a95205bb54cf",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/qa/independent-review-resume.json",
+      "kind": "resume"
+    },
+    {
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fcad77158313da060e4da9cc5c5711375a62c22c57b4d2c801757eb9a0df9727",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/qa/independent-review-cover_letter.json",
+      "kind": "cover-letter"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/source.txt",
+      "sha256": "8014e9134d096b68dba47874ecff90b727038c4281fd5609998585d5bd8a2984",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "How Did You Hear About Us?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/prior.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Please indicate if you have worked with us before."
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/name.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Legal Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/preferred.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "I have a preferred name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/address.txt",
+      "sha256": "b944b5de31b55faa22d97ed9c3f06885dfb88f2f1fdec7dd19e0bf706fa6abea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/phone.txt",
+      "sha256": "429668a00e62312a3dfb7c2a95d4bff0ab8277f4d3331c9c0603785955828917",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/authorized.txt",
+      "sha256": "45bb7cf272dc368fe77bd7ab220719b8bd303367e83cf601d1085b1bd1a978c6",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Are you legally eligible to work in the country in which this position is located?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/permit.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Do you require a work permit or visa to work in the country in which this position is located?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/sponsor.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Will you require employer sponsorship now or in the future?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/relocate.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Are you willing to relocate?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/relocate-preferences.txt",
+      "sha256": "768afc077f71539b41f668614460d6cac8d2dde003e87ea201c75e2c1c94fc36",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Please indicate your relocation preferences.*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/relatives.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Are you related to anyone working at Altus Group? (Your answer will not disqualify you from employment.)*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/salary.txt",
+      "sha256": "e59c973920c256faab3bda711df7ab0a48b35b3be43571db49d5fe1ba1c3defa",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "What are your salary expectations? (Please indicate your desired base salary range, including your local currency, such as CAD, USD, GBP, INR)*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/accessibility.txt",
+      "sha256": "a8f5c02916ba0564a4d8213aa85b45a78e8fe6a4c8647c5756a3b8fdb4840095",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Do you require any form of accessibility accommodations during the hiring process?*"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/ethnicity.txt",
+      "sha256": "4ad8f20f90087a6566fad3ca557d455acb59f072edb92b271f67dee59777b264",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Race/Ethnicity"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/orientation.txt",
+      "sha256": "97db5537820d1654d07f1123fae9ec534931f20badf2010bbbf7dec778d4a6a5",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Sexual Orientation"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/gender.txt",
+      "sha256": "d7b02f2295c0d6208639eae9971218371ed73b766fe079aecdbf329c2a484930",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Gender Self-Identification"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/pronoun.txt",
+      "sha256": "085e04b2e1c9107cc21e0bd627268d78c97ec4ef32c38c8008f9f73e31495004",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Pronoun"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/selected/answers/terms.txt",
+      "sha256": "927580bf287560d4a26a5d6e129f91ffa9cb63031b1a8c772be6ec584e65e82b",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+        "sha256": "93f0b4bc3f13e44a65051fe2c332c5255fa371e9da1ff7bac89616b07c14fa55",
+        "question": "Yes, I have read and agree to the terms and conditions referenced above."
+      }
+    }
+  ],
+  "scopeAuthorization": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/SUITABILITY-FILTER-USER-AUTHORIZATION.json",
+  "currentContinuedInstruction": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-continued-official-reset-authorization.json",
+  "sourceBindings": {
+    "currentAdvert": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/AltusR0014058-current-native-Nov4.txt",
+    "actualReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-current.txt",
+    "currentControls": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-final-review-controls.json",
+    "nativeFiles": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/native-upload-selected.json",
+    "candidateProfile": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.1.json",
+    "providedPrivacySource": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-provided-recruitment-privacy-source.txt",
+    "privacyReview": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-recruitment-privacy-review.json",
+    "authenticatedHistory": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/Altus-authenticated-history-before-application.txt",
+    "accountHistoryReconciliation": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261104/packets/AltusR0014058-v1/history-reconciliation-current.json"
+  },
+  "limits": "22selecteditems:2unchangedreviewednativeuploadedPDFs/20answergroups. CurrentfulltimeTorontohybridjuniorExcel/research/writingroute, priorCREonlyasset/relatedbusinessdegree. NoARGUS/DCF/valuation/underwriting/financialmodellingproficiencyinvented. ActualfullCVcontainswork/education; optionalstructuredhistory/skills/websiteblank. CurrentCanadaworkYes/currentopenpermitrequiredYes/separatefutureCompanysponsorNo explicitfacts. RelocationYesqualifiedinrequiredpreferencesfieldTorontoGTAonly, no worldwidereloclaim. EmployerexplicitlyrequestsbaseRANGE+currency: savedpreferredCAD55000–65000above50000floorandwithin45–75kadvert; noadvertisedminimum45000enteredagainstfloor. FamilyAltusNo exactglobalrelativesfact. OffereddeclinechoicesforallrequiredDEIfieldsandaccessibility, no pronoun/medical/sensitiveidentityinferences; optionaldisability/militaryblank. Ordinaryprovidedcandidateprivacy/internationalprocessingackread; nofee/broadliabilityrelease/offeracceptance. PriorSignInwasnotproofexistingaccount; oneofficialresetgenericifexists, no resetemail/linkused. One normalsameemailCreateAccountsuccess; authenticatedexpandedYouhavenoapplications BEFOREcurrentform. No oldpasswordguess/alternateemail/historyoverwrite. EarlierDotworkersexplicitstopped/noSubmit; existingcanonicalUIDretained. Original183associationprobableonly."
+}

@@ -28,9 +28,9 @@ test('reconciled current dependencies release the hold while superseded file and
  r.formAnswers.push({id:'old-answer',question:'Permit expiry?',answer:'2028-02',claims:[],wordLimit:null,characterLimit:null});assert(C.holds(r,D).length);assert.throws(()=>P.validate(r,job),/Unresolved/);
 });
 test('browser differences and conditional unknowns preserve local values and are carried into setup exports',()=>{
- const settings=clone(D.defaults);settings.profile.workPermitExpiryMonth='2028-02';settings.profile.phone='4160000000';settings.revision=20;settings.updatedAt=stamp;const before=JSON.stringify(settings);
+ const settings=clone(D.defaults);settings.profile.workPermitExpiryMonth='2028-02';settings.profile.workPermitExpiryDate='';settings.profile.phone='4160000000';settings.revision=20;settings.updatedAt=stamp;const before=JSON.stringify(settings);
  const differences=C.differences(settings,D);assert(differences.some(d=>d.factId==='workPermitExpiryMonth'));assert(A.globalHolds(settings,{executor:{verified:true}}).some(h=>h.includes('expiry')));assert.equal(JSON.stringify(settings),before);
- assert(C.unknowns(settings,D).some(q=>q.id==='permit-day'));settings.profile.workPermitExpiryDate='2028-02-20';assert(!C.unknowns(settings,D).some(q=>q.id==='permit-day'));
+ assert(!C.unknowns(settings,D).some(q=>q.id==='permit-day'),'Exact expiry is now sourced; do not ask it again');
  const packet=A.exportBatch(settings,{defaults:D.defaults,sources:D.sources,executor:{verified:true}},[]);assert.equal(packet.candidateProfile.version,D.version);assert(packet.candidateProfile.browserDifferences.length);assert.equal(packet.settings.profile.phone,'4160000000');
  const context=C.context(D);assert(!JSON.stringify(context.facts).includes(D.defaults.profile.email));assert(!JSON.stringify(context.facts).includes(D.defaults.profile.phone));
 });

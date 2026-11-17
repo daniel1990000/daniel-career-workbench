@@ -1,0 +1,349 @@
+{
+  "checked_at_utc": "2026-11-01T18:40:35.713862+00:00",
+  "scope": "Eight new screenshot records; read-only research. No forms, sends, submissions, ledger edits or security changes.",
+  "coverage": {
+    "records": 8,
+    "ready_packets": 0,
+    "existing_do_not_repeat_hold": 1,
+    "qualification_gap_rows": 4,
+    "unresolved_rows": 3
+  },
+  "notes": [
+    "LinkedIn sources were read before parent reported throttle; no subsequent LinkedIn opens.",
+    "IQVIA403 not retried.",
+    "Mattr/Flexpipe observations retained separately; listing identity unresolved.",
+    "No claim current submission total changed."
+  ],
+  "records": [
+    {
+      "id": "SSJ-20261101-083",
+      "source_observation": {
+        "id": "SSJ-20261101-083",
+        "employer": "Bimbo Canada",
+        "role": "Analyst, Revenue Growth Management",
+        "location": "Etobicoke, ON (On-site)",
+        "pay": null,
+        "date": [
+          "3 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "existing_human_verification_hold_do_not_retry",
+      "official_source": "https://canadabread.catsone.com/careers/35472/jobs/16860627-Analyst-Revenue-Growth-Management/apply",
+      "requisition": "16860627",
+      "pay": "Not freshly verified; prior form answer61000 is not an advertised range.",
+      "mandatory_gaps": [
+        "Human verification required after prior ordinary Submit; no confirmed receipt."
+      ],
+      "history": {
+        "uid": "70dcb8b929acdad8f5d7",
+        "state": "human_verification_required",
+        "doNotRepeat": true,
+        "source": "ops/continuation-20261030-tenth/bimbo-outcome.json"
+      },
+      "next_step": "Preserve existing hold; no automatic repeat.",
+      "gmail_dedup": "Not separately searched this pass; active ledger checked."
+    },
+    {
+      "id": "SSJ-20261101-087",
+      "source_observation": {
+        "id": "SSJ-20261101-087",
+        "employer": "Mattr",
+        "role": "International Business Strategy and Planning Analyst - Canada or US based",
+        "location": "Toronto, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "qualification_gaps_and_variant_identity_unresolved",
+      "official_source": "https://careers.mattr.com/job/Vaughan-International-Business-Strategy-and-Planning-Analyst-Canada-based-ON-L4K-4Y1/1403693400/",
+      "requisition": "1403693400 is public listing ID; internal requisition unknown",
+      "pay": "CAD100000–135000 combined base plus target incentive; base alone unknown",
+      "mandatory_gaps": [
+        "Minimum five years directly related strategy/planning/analysis not established.",
+        "Corporate finance, valuation and global business strategy delivery not established.",
+        "20% international travel feasibility unconfirmed."
+      ],
+      "requirements": [
+        "Excel/PowerPoint/Copilot proficiency",
+        "Engineering bachelor plus MBA preferred, not mandatory"
+      ],
+      "duties": [
+        "Market sizing and global business plans",
+        "KPIs, revenue analysis, M&A diligence/integration"
+      ],
+      "identity_note": "Screenshot Canada-or-US variant not proven identical to currently verified Canada-based listing; retain separate from124.",
+      "next_step": "Do not prioritize packet against current five-year requirement.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    },
+    {
+      "id": "SSJ-20261101-088",
+      "source_observation": {
+        "id": "SSJ-20261101-088",
+        "employer": "Sagard",
+        "role": "Associate, Portfolio &amp; Market Intelligence",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "10 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_f740438d90208191ad70cabe81a7ec41"
+        ],
+        "uncertainty": [
+          "Bottom clipped; date readable"
+        ],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "experience_fit_unresolved_and_official_route_unverified",
+      "official_source": null,
+      "employer_posted_source": "https://ca.linkedin.com/jobs/view/associate-portfolio-market-intelligence-at-sagard-4354468273",
+      "requisition": null,
+      "pay": "CAD90000–120000 total cash; base breakdown unverified",
+      "mandatory_gaps": [
+        "At least2–3years work from finance/investing/consulting or strong financial modelling/data analysis; candidate has no established financial modelling/investment delivery.",
+        "Current direct ATS acceptance not verified."
+      ],
+      "duties": [
+        "Portfolio data and quarterly investment reports",
+        "Fintech market/deal research",
+        "Investment data infrastructure and automation"
+      ],
+      "next_step": "Verify direct employer route and whether non-finance analytical evidence qualifies before packet; do not call closed merely because route unknown.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    },
+    {
+      "id": "SSJ-20261101-096",
+      "source_observation": {
+        "id": "SSJ-20261101-096",
+        "employer": "University Health Network",
+        "role": "Business Analyst, Transformation and Innovation",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_e12624f4a8848191b8c61702062f231d"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "mandatory_technical_gaps",
+      "official_source": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000157149869",
+      "requisition": "744000157149869",
+      "pay": "CAD72404–90505",
+      "location": "Toronto General Hospital",
+      "term": "Permanent full-time37.5hours/week",
+      "deadline": "2026-11-05",
+      "mandatory_gaps": [
+        "Working Python and SQL not supported.",
+        "PowerBI/Tableau not supported.",
+        "Hands-on LLM APIs, agentic frameworks/RAG and portfolio of working prototypes not supported."
+      ],
+      "requirements": [
+        "Business/Health Administration/Finance/Engineering or equivalent degree; master asset",
+        "1–3years consulting/strategy/advanced analytics or related",
+        "Statistics modelling and business cases"
+      ],
+      "next_step": "Do not prepare as eligible; paid AI evaluation is not software/agent development.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Not separately searched this pass; active ledger checked."
+    },
+    {
+      "id": "SSJ-20261101-115",
+      "source_observation": {
+        "id": "SSJ-20261101-115",
+        "employer": "TBWA\\Worldwide",
+        "role": "Data Analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "2 weeks ago"
+        ],
+        "sourceIDs": [
+          "libfile_d5b80d298f44819180b5c3ce240e7b62"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "mandatory_technical_gaps",
+      "official_source": null,
+      "employer_posted_source": "https://ca.linkedin.com/jobs/view/data-analyst-at-tbwa-worldwide-4452773170",
+      "requisition": null,
+      "pay": "CAD75000–85000",
+      "location": "Toronto; minimum three office days moving toward five",
+      "mandatory_gaps": [
+        "Must have2–3years data analytics/data science.",
+        "Fluency SQL, Python, Excel and Tableau; only specific Excel skills supported."
+      ],
+      "duties": [
+        "Data pipelines and warehouses",
+        "Marketing mix modelling",
+        "Machine-learning model monitoring and campaign measurement"
+      ],
+      "next_step": "Do not prepare as eligible. Employer ATS ID unverified; LinkedIn not retried after parent throttle.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    },
+    {
+      "id": "SSJ-20261101-122",
+      "source_observation": {
+        "id": "SSJ-20261101-122",
+        "employer": "IQVIA",
+        "role": "Consultant associé, Services de conseil et d’analyse / Associate Consultant, Consulting &amp; Analytics Services",
+        "location": "Mississauga, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_d99020539954819196652fdfe8b63553"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "official_access_denied_requirements_unverified",
+      "official_source": "https://jobs.iqvia.com/en/jobs/R1542004-0",
+      "requisition": "R1542004",
+      "pay": null,
+      "location": "Mississauga",
+      "mandatory_gaps": [
+        "Full mandatory qualifications and pay not verified from accessible official page."
+      ],
+      "access": {
+        "action": "Normal read-only web open",
+        "outcome": "403 Forbidden",
+        "retry": false
+      },
+      "next_step": "No alternate access or retry; retain as unresolved rather than unsuitable. Do not infer bilingual fluency requirement solely from bilingual title.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    },
+    {
+      "id": "SSJ-20261101-124",
+      "source_observation": {
+        "id": "SSJ-20261101-124",
+        "employer": "Flexpipe",
+        "role": "International Business Strategy and Planning Analyst - Canada based",
+        "location": "Concord, ON (Hybrid)",
+        "pay": null,
+        "date": [
+          "3 months ago"
+        ],
+        "sourceIDs": [
+          "libfile_b6b68162a74c81918f8a115035bf242c"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "qualification_gaps_and_variant_identity_unresolved",
+      "official_source": "https://careers.mattr.com/job/Vaughan-International-Business-Strategy-and-Planning-Analyst-Canada-based-ON-L4K-4Y1/1403693400/",
+      "requisition": "1403693400 public listing ID",
+      "pay": "CAD100000–135000 combined base plus target incentive; base unknown",
+      "location": "Vaughan/Calgary; body Toronto/Calgary hybrid",
+      "mandatory_gaps": [
+        "Minimum five years directly related strategy/planning/analysis not established.",
+        "Financial valuation, corporate finance and global planning delivery not established.",
+        "20% international travel unconfirmed."
+      ],
+      "identity_note": "Flexpipe screenshot Canada-based variant potentially related to087 Mattr but no source requisition establishes identity; preserved separately.",
+      "next_step": "Do not prioritize current role; no merger of observations.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    },
+    {
+      "id": "SSJ-20261101-161",
+      "source_observation": {
+        "id": "SSJ-20261101-161",
+        "employer": "Murchison",
+        "role": "junior financial analyst",
+        "location": "Toronto, ON",
+        "pay": null,
+        "date": [
+          "1 week ago"
+        ],
+        "sourceIDs": [
+          "libfile_c64c38f35b508191bffa659297c053e3"
+        ],
+        "uncertainty": [],
+        "jobIDs": null
+      },
+      "confirmedSubmitted": false,
+      "research_only": true,
+      "status": "potential_review_official_details_incomplete",
+      "official_source": "https://www.jobbank.gc.ca/jobsearch/jobposting/50487138",
+      "requisition": "JobBank3694171",
+      "resolved_employer": "MURCHINSON LTD",
+      "identity_note": "Screenshot transcription Murchison preserved; official indexed employer is MURCHINSON LTD.",
+      "pay": "CAD41.60/hour; no annualization without verified hours",
+      "location": "Toronto",
+      "term": "Permanent full-time per indexed posting; hours unverified",
+      "posted": "2026-10-13",
+      "requirements": [
+        "Bachelor degree",
+        "1year to less than2years experience",
+        "English"
+      ],
+      "mandatory_gaps": [
+        "Exact experience field, full duties, hours and live application route remain unverified.",
+        "No demonstrated financial accounting/statements experience established."
+      ],
+      "access": {
+        "action": "Normal read-only web open",
+        "outcome": "URL not accessible via web tool; not labelled403",
+        "retry": false
+      },
+      "next_step": "Best unresolved lead in this batch for parent ordinary supported public verification, not yet eligible or packet-ready; no application started.",
+      "history": {
+        "active_ledger_match": "No matching exact role found in active application-activity records",
+        "limitation": "Absence is not proof no historical application exists."
+      },
+      "gmail_dedup": "Combined employer search Murchinson OR Murchison OR Sagard OR IQVIA OR TBWA OR Mattr OR Flexpipe excluding promotions returned0; not a comprehensive historical identity proof."
+    }
+  ]
+}

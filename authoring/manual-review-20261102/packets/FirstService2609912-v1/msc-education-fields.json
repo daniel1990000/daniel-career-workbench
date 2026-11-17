@@ -1,0 +1,106 @@
+[
+  {
+    "id": "V29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfc3RhcnRfZGF0ZQ==year",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "Year",
+    "required": false,
+    "value": "",
+    "options": null
+  },
+  {
+    "id": "V29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfc3RhcnRfZGF0ZQ==month",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "Month",
+    "required": false,
+    "value": "",
+    "options": []
+  },
+  {
+    "id": "",
+    "type": "checkbox",
+    "tag": "INPUT",
+    "label": "Current",
+    "required": false,
+    "value": false,
+    "options": null
+  },
+  {
+    "id": "V29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfZW5kX2RhdGU=year",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "Year",
+    "required": false,
+    "value": "",
+    "options": null
+  },
+  {
+    "id": "V29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfZW5kX2RhdGU=month",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "Month",
+    "required": false,
+    "value": "",
+    "options": []
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZGVncmVl",
+    "type": "text",
+    "tag": "INPUT",
+    "label": "Degree\u2009*",
+    "required": true,
+    "value": "MSc",
+    "options": null
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfbWFqb3I=",
+    "type": "text",
+    "tag": "INPUT",
+    "label": "Major",
+    "required": false,
+    "value": "Climate Change: Environment, Science & Policy",
+    "options": null
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfaW5zdGl0dXRpb24=",
+    "type": "text",
+    "tag": "INPUT",
+    "label": "School\u2009*",
+    "required": true,
+    "value": "King's College London",
+    "options": null
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfY2l0eQ==",
+    "type": "text",
+    "tag": "INPUT",
+    "label": "City",
+    "required": false,
+    "value": "",
+    "options": null
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfY291bnRyeQ==",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "Country\u2009*",
+    "required": true,
+    "value": "",
+    "options": null
+  },
+  {
+    "id": "fieldV29ya2xldEl0ZW06OkZpZWxkLTE1NzkzMDkyMzZfZmllbGRfZWhfc3RhdGU=",
+    "type": "select-one",
+    "tag": "SELECT",
+    "label": "State/Region",
+    "required": false,
+    "value": "",
+    "options": [
+      {
+        "v": "",
+        "t": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "type": "checkbox",
+    "label": "Full Time",
+    "value": true
+  },
+  {
+    "type": "checkbox",
+    "label": "Part Time",
+    "value": false
+  },
+  {
+    "type": "checkbox",
+    "label": "Days",
+    "value": true
+  },
+  {
+    "type": "checkbox",
+    "label": "Evenings",
+    "value": false
+  },
+  {
+    "type": "checkbox",
+    "label": "Overnights",
+    "value": false
+  },
+  {
+    "type": "checkbox",
+    "label": "Weekends",
+    "value": false
+  },
+  {
+    "type": "select-one",
+    "label": "Do you have reliable transportation to get to work by your scheduled start time?\u2009*",
+    "value": ""
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "uid": "SSJ-20261101-151-TakedaR0193219",
+  "employer": "Takeda",
+  "requisition": "R0193219",
+  "destination": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Insights---Analytics-Manager_R0193219",
+  "channel": "portal",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "65415d7b50eb3fe975fbaa5a235f8ca64b64e9aefe9e9c2adb30766f57b1016f",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "fa84c6786f39ed69515564c0c2764d24e3f4051507848dcb491a89afeb6dde6d",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/qa/independent-review-cover_letter.json"
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/source.txt",
+      "sha256": "53c54c63315eab81e3068d73794d3e129cbf181c84e5054a93baf1cfbac4f7eb",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "How Did You Hear About Us?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/name.txt",
+      "sha256": "65ac64b7dcc85eff86fae68a13935e8fed490fde7482a3043cf586f9f86f4265",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Legal Name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/preferred.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "I have a preferred name"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/address.txt",
+      "sha256": "b944b5de31b55faa22d97ed9c3f06885dfb88f2f1fdec7dd19e0bf706fa6abea",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/email.txt",
+      "sha256": "cb4cf16110e5927883eff3141856a1c39d6185506c595aaf93490145c09cd1d0",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Email Address"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/phone.txt",
+      "sha256": "429668a00e62312a3dfb7c2a95d4bff0ab8277f4d3331c9c0603785955828917",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Phone"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/linkedin.txt",
+      "sha256": "db80e058c4c6a0bd268d9321538f74af948103aeda3e3a2df5edd9a1296bc1e4",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "LinkedIn"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/question1.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Will you require employer sponsorship now or in future for a visa or other work permit in order to be legally authorized to work in the country where this job is located?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/question2.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Do you have any contractual restrictions or restrictive covenants that could impact your ability to fully meet the needs of this position at Takeda (e.g., a non-compete agreement)?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/question3.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Are you currently or have you been employed by, or been assigned to Takeda or any wholly-owned subsidiaries of Takeda, in any capacity (e.g., Contractor, Full-time Employee, Consultant, Intern, etc.)?"
+      }
+    },
+    {
+      "kind": "form-answer",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/answers/question4.txt",
+      "sha256": "31375587f8bedb1f33f6eca3d8cee94ab70845a6dd1a7c7eeb929f4aa7dc10ab",
+      "employerRequest": {
+        "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/TakedaR0193219-v1/final-review-readback.txt",
+        "sha256": "caa35a121f3ae20ac26224a179506def2aee7ecd44f86632c954d68166add593",
+        "question": "Do you participate in outside activities (including secondary employment), have personal financial interests, personal relationships, or receive gifts or hospitality that could pose a conflict of interest or otherwise interfere with your ability to act in the best interest of Takeda?"
+      }
+    }
+  ]
+}

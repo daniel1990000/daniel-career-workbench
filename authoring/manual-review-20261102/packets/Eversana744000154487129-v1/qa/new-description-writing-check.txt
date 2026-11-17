@@ -1,0 +1,14 @@
+
+> daniel-career-workbench@1.0.1 writing:check
+> python authoring/workbench/check-writing.py /workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Eversana744000154487129-v1/answers/selected-19.txt --kind form-answer
+
+{
+  "kind": "form-answer",
+  "totalWords": 35,
+  "failures": [],
+  "warnings": [],
+  "limits": "Pattern checks only; factual, role-specific, human-tone and artifact review still required.",
+  "status": "passed",
+  "file": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/Eversana744000154487129-v1/answers/selected-19.txt",
+  "sha256": "d5be9bf48e37eee766bfd152298b915aabf39d4bc44bad5cc1e8b1af74077a96"
+}

@@ -1,0 +1,44 @@
+{
+  "uid": "GW-20261101-76884",
+  "employer": "Bruce Trail Conservancy",
+  "requisition": "76884",
+  "destination": "hr@brucetrail.org",
+  "channel": "email",
+  "strongFit": false,
+  "requiresOwnerApproval": false,
+  "items": [
+    {
+      "kind": "email",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/email.txt",
+      "sha256": "55638b2caa4d83966177167514344994e4164bb22b677725dda6e10472553181",
+      "exceptions": [
+        {
+          "text": "My salary expectation is CAD 65,000.",
+          "source": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/btc-goodwork-current.txt",
+          "sourceSHA256": "5cf9668028a7f8368f95769f0569b832ba2ceeb5de22d930ef569512324e833f",
+          "question": "Please submit your resume, cover letter and salary expectations to hr@brucetrail.org by November 20, 2026 at 4pm attn: Jackie Randle."
+        }
+      ]
+    },
+    {
+      "kind": "resume",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/Daniel_Spurr_resume.pdf",
+      "sha256": "5c5a57d46c51a075d66d207e7e13fdfa5a23196195052bca34a9c8a34587fd8b",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/independent-review-resume.json"
+    },
+    {
+      "kind": "cover-letter",
+      "path": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/Daniel_Spurr_cover_letter.pdf",
+      "sha256": "0eec4ea8a95ceb63c48ce45f1d27d30b82842360cca32455773cf6b6cb2e06fc",
+      "reviewReceipt": "/workspace/career-recovery-20261101/career-review/authoring/manual-review-20261102/packets/BTC76884-v1/qa/independent-review-cover_letter.json",
+      "exceptions": [
+        {
+          "text": "My salary expectation is CAD\n65,000.",
+          "source": "/workspace/career-recovery-20261101/career-review/ops/target250-20261102/btc-goodwork-current.txt",
+          "sourceSHA256": "5cf9668028a7f8368f95769f0569b832ba2ceeb5de22d930ef569512324e833f",
+          "question": "Please submit your resume, cover letter and salary expectations to hr@brucetrail.org by November 20, 2026 at 4pm attn: Jackie Randle."
+        }
+      ]
+    }
+  ]
+}

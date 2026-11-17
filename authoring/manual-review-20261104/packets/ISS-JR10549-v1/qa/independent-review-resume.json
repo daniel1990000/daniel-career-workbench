@@ -1,0 +1,19 @@
+{
+  "receiptId": "ISS-JR10549-v1-resume-independent-20261104",
+  "uid": "DISC-20261104-ISS-JR10549",
+  "author": "/root",
+  "reviewer": "/root/packet_qa",
+  "independent": true,
+  "reviewedAt": "2026-11-04T22:01:53Z",
+  "pageCount": 1,
+  "pdfPagesInspected": [
+    1
+  ],
+  "factualStatus": "passed",
+  "visualStatus": "passed",
+  "candidateEvidenceRef": "/workspace/career-recovery-20261101/career-review/authoring/candidate-profile/versions/2026-11-04.2.json SHA-256 9fc47338c2285ad1174a8911a5dac159c44a77e87976179c45f68d7db58a7ae3; PROJECT_INSTRUCTIONS_V15.md SHA-256 8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+  "vacancyEvidenceRef": "/workspace/career-recovery-20261101/career-review/ops/continue-20261104/broader-research-editorial/ISS-JR10549-current-primary.txt SHA-256 7eacbc0cc58f200fe51c4a42334de42df4ca42fb3aaaf0dcb6608255da2d457d",
+  "sha256": "53d81b34408f3775980c673913f5fd6293679ba0fa39ad326e3be3bb57e62caf",
+  "notes": "The one-page resume is complete, substantive and balanced for this entry-level research role. It accurately distinguishes MSc governance interviews/NVivo and SPSS coursework from paid scientific AI review. It identifies the Marketing Management BA and does not claim corporate-governance employment, securities-law/accounting/finance expertise or designations. The original \u201cSelected Research\u201d label overlapped the first project title; root changed only the section label to \u201cResearch.\u201d I re-inspected the final render; it is legible without overlap or clipping.",
+  "substantiveResumeStatus": "passed"
+}

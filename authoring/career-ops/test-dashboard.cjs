@@ -49,7 +49,7 @@ q.setView('income16');assert.equal(q.filteredRows().length,0,'Income search is e
 q.setView('skilled');const scope=context.window.CAREER_SCOPE;
 assert(q.filteredRows().length>0);assert(q.filteredRows().every(j=>scope.active_uids.includes(j.uid)&&Number.isInteger(j.teer)&&j.teer>=0&&j.teer<=3));
 assert(q.filteredRows().every(j=>j.route!=='income'&&!/Clipboard|Felix/.test(j.employer)),'Generic support must not be relabelled as skilled work');
-assert(q.filteredRows()[0].id==='O16-001');assert(get('results').innerHTML.includes('Career rank'));
+assert(q.filteredRows().every(j=>!context.window.VacancyAudit.expired(j)),'Current expired listings stay out of the skilled shortlist');assert(get('results').innerHTML.includes('Career rank'));
 q.setView('scopehold');assert(q.filteredRows().some(j=>j.id==='O16-003'));assert(q.filteredRows().every(j=>scope.hold_uids.includes(j.uid)));
 q.setView('scopearchive');assert(q.filteredRows().some(j=>j.route==='income'));assert(q.filteredRows().some(j=>j.id==='O16-004'));
 q.setView('career16');assert(q.filteredRows().every(j=>scope.active_uids.includes(j.uid)));

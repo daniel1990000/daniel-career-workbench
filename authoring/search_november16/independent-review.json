@@ -1,0 +1,2530 @@
+{
+  "createdAt": "2026-11-17",
+  "reviewer": "/root/queue_adverts",
+  "author": "/root",
+  "scope": "Aggregate independent review of69actual finalPDFpages:35original by/root/queue_adverts;34new by/root/jobbank_review. Per-file reviewer identities and exacthashes govern. Prior67findings andreceiptfiles preserved unchanged during finalNCRA2pageappend.",
+  "instructionRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+  "candidateEvidenceRefs": [
+    "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+    "authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09"
+  ],
+  "counts": {
+    "pdfs": 69,
+    "pagesInspected": 69,
+    "passedReceipts": 69,
+    "held": 0
+  },
+  "receipts": [
+    "IR-N16-N16-010-resume-a1682063cc",
+    "IR-N16-N16-011-resume-8c16d05784",
+    "IR-N16-N16-011-cover_letter-53a13c14b2",
+    "IR-N16-N16-012-resume-ee3625e97c",
+    "IR-N16-N16-012-cover_letter-b42e6b1867",
+    "IR-N16-N16-016-resume-0a95b6a987",
+    "IR-N16-N16-016-cover_letter-b14fa778da",
+    "IR-N16-N16-030-resume-e4857f13e2",
+    "IR-N16-N16-030-cover_letter-d6e5c0360f",
+    "IR-N16-N16-090-resume-ccf3ce40c6",
+    "IR-N16-N16-090-cover_letter-cff46a11ad",
+    "IR-N16-N16-108-resume-cd959d324f",
+    "IR-N16-N16-108-cover_letter-4d121d3da0",
+    "IR-N16-N16-113-resume-3112c85611",
+    "IR-N16-N16-113-cover_letter-017c88f438",
+    "IR-N16-N16-126-resume-5020490692",
+    "IR-N16-N16-126-cover_letter-5a86c6a439",
+    "IR-N16-N16-188-resume-fe33591048",
+    "IR-N16-N16-188-cover_letter-7a44d8828c",
+    "IR-N16-N16-213-resume-263d8ffd68",
+    "IR-N16-N16-213-cover_letter-53b6ac97bd",
+    "IR-N16-N16-300-resume-ab9196ce53",
+    "IR-N16-N16-300-cover_letter-b872db3fa4",
+    "IR-N16-N16-308-resume-5d4eb4264f",
+    "IR-N16-N16-308-cover_letter-1e8fb03908",
+    "IR-N16-N16-325-resume-7bd8c27b1b",
+    "IR-N16-N16-325-cover_letter-f9215e103e",
+    "IR-N16-N16-387-resume-80d3e8aac1",
+    "IR-N16-N16-387-cover_letter-dcbd3dcb6f",
+    "IR-N16-N16-388-resume-03fcdd0d97",
+    "IR-N16-N16-388-cover_letter-5c5878062a",
+    "IR-N16-N16-ENV-01-resume-1437e4edb1",
+    "IR-N16-N16-ENV-02-resume-2a391176ea",
+    "IR-N16-N16-ENV-02-cover_letter-dfe6d56313",
+    "IR-N16-N16-010-cover_letter-6d2bfad1c9",
+    "IR-N16-N16-JB-3717583-resume-2d06d03e66",
+    "IR-N16-N16-JB-3717583-cover_letter-343d84cb5f",
+    "IR-N16-N16-JB-3715750-resume-30af6e91e2",
+    "IR-N16-N16-JB-3715750-cover_letter-a8e2ded46c",
+    "IR-N16-N16-JB-3687662-resume-12cd6d5453",
+    "IR-N16-N16-JB-3687662-cover_letter-bc9b49d1bf",
+    "IR-N16-N16-JB-3654691-resume-d2b96b346d",
+    "IR-N16-N16-JB-3654691-cover_letter-2870d99b9a",
+    "IR-N16-N16-JB-3657253-resume-bf941cb78d",
+    "IR-N16-N16-JB-3657253-cover_letter-543f4a3bca",
+    "IR-N16-N16-JB-3679533-resume-cb955c87c4",
+    "IR-N16-N16-JB-3679533-cover_letter-a0892013b1",
+    "IR-N16-N16-JB-3651199-resume-c4711386b2",
+    "IR-N16-N16-JB-3651199-cover_letter-5d9caf1ad2",
+    "IR-N16-N16-JB-3636676-resume-313114cb8e",
+    "IR-N16-N16-JB-3636676-cover_letter-a4439e295c",
+    "IR-N16-N16-ENV-03-resume-a3f3445051",
+    "IR-N16-N16-ENV-03-cover_letter-8d4e68d0d1",
+    "IR-N16-N16-JB-3712209-resume-88935f3a9d",
+    "IR-N16-N16-JB-3712209-cover_letter-5a20ed1ac0",
+    "IR-N16-N16-JB-3651012-resume-84acd134e3",
+    "IR-N16-N16-JB-3651012-cover_letter-3047cb41cf",
+    "IR-N16-N16-JB-3626988-resume-d99a73d563",
+    "IR-N16-N16-JB-3626988-cover_letter-ef64701921",
+    "IR-N16-N16-JB-3714791-resume-dcaf4a84d2",
+    "IR-N16-N16-JB-3714791-cover_letter-0dc935799d",
+    "IR-N16-N16-JB-3704609-resume-ad6d5dea73",
+    "IR-N16-N16-JB-3704609-cover_letter-7c7caa1f54",
+    "IR-N16-N16-JB-3699117-resume-2eed5bfce0",
+    "IR-N16-N16-JB-3699117-cover_letter-133f40dc3b",
+    "IR-N16-N16-Q-006-resume-f694afb9ce",
+    "IR-N16-N16-Q-006-cover_letter-c7567c2253",
+    "IR-N16-N16-Q-057-resume-4c859ef338",
+    "IR-N16-N16-Q-057-cover_letter-4323950425"
+  ],
+  "findings": [
+    {
+      "uid": "a15b0ca09594a5cafba1",
+      "sha256": "a1682063cc2cb10d15adc684e77b0e570b592d5bfaf7c7f0c77c7fddaf45032c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-010.json#sha256:d2bf49584007ec2cf1850fc1a5cc7279bae73735e6dc0358825aae787b3ba8ed",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-010-resume-a1682063cc",
+      "uidRole": "N16-010",
+      "documentKind": "resume",
+      "employer": "Osmow's",
+      "title": "Marketing Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-010-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"a1682063cc2cb10d15adc684e77b0e570b592d5bfaf7c7f0c77c7fddaf45032c\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-010-resume-a1682063cc\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "a15b0ca09594a5cafba1",
+      "sha256": "6d2bfad1c930b477aa0a7be590413926c01179e322961435bb7fdb151a78180b",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-010.json#sha256:d2bf49584007ec2cf1850fc1a5cc7279bae73735e6dc0358825aae787b3ba8ed",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-010-cover_letter-6d2bfad1c9",
+      "uidRole": "N16-010",
+      "documentKind": "cover_letter",
+      "employer": "Osmow's",
+      "title": "Marketing Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-010-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Contact header was confirmed in the current PDF and freshly rendered manifest PNG; role-specific letter claims checked against candidate and vacancy evidence.",
+      "findings": [
+        "Current PDF text and a fresh rendering verified full contact header: name, website, email, phone, Toronto. One page, legible, clear margins and no overlap."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"6d2bfad1c930b477aa0a7be590413926c01179e322961435bb7fdb151a78180b\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-010-cover_letter-6d2bfad1c9\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "639d228ff4a18c538ec6",
+      "sha256": "8c16d057849bd2787d366ae759de0486f819068c0e33ebac76137744193c035d",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-011.json#sha256:2c7741198d9676536de29fb69a999b4d59400bd1cc2a1f7437586cfacee19b11",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-011-resume-8c16d05784",
+      "uidRole": "N16-011",
+      "documentKind": "resume",
+      "employer": "Kenworth Truck Centres",
+      "title": "Social Media & Marketing Coordinator [CONTRACT]",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-011-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"8c16d057849bd2787d366ae759de0486f819068c0e33ebac76137744193c035d\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-011-resume-8c16d05784\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "639d228ff4a18c538ec6",
+      "sha256": "53a13c14b273bcd5aaca4d3367cdf1ce7f59b75b06841dd1d3f395d1f8231324",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-011.json#sha256:2c7741198d9676536de29fb69a999b4d59400bd1cc2a1f7437586cfacee19b11",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-011-cover_letter-53a13c14b2",
+      "uidRole": "N16-011",
+      "documentKind": "cover_letter",
+      "employer": "Kenworth Truck Centres",
+      "title": "Social Media & Marketing Coordinator [CONTRACT]",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-011-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"53a13c14b273bcd5aaca4d3367cdf1ce7f59b75b06841dd1d3f395d1f8231324\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-011-cover_letter-53a13c14b2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "650ab5ef5d98f82ae2bf",
+      "sha256": "ee3625e97c50985aee9f99eb6364b62dee8c89278f8ba8077f9698c1d6753c24",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-012.json#sha256:b356d534cc48ff7838213b77d395e924b69aea0583a152ef3a34634bc85deb90",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-012-resume-ee3625e97c",
+      "uidRole": "N16-012",
+      "documentKind": "resume",
+      "employer": "Society for Canadian Women in Science and Technology",
+      "title": "Marketing & Communications Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-012-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"ee3625e97c50985aee9f99eb6364b62dee8c89278f8ba8077f9698c1d6753c24\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-012-resume-ee3625e97c\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "650ab5ef5d98f82ae2bf",
+      "sha256": "b42e6b18676163c90f4d33c472492d03fc898ce7dee897a775b50d10d648039d",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-012.json#sha256:b356d534cc48ff7838213b77d395e924b69aea0583a152ef3a34634bc85deb90",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-012-cover_letter-b42e6b1867",
+      "uidRole": "N16-012",
+      "documentKind": "cover_letter",
+      "employer": "Society for Canadian Women in Science and Technology",
+      "title": "Marketing & Communications Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-012-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"b42e6b18676163c90f4d33c472492d03fc898ce7dee897a775b50d10d648039d\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-012-cover_letter-b42e6b1867\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "7a61700e807267bbd757",
+      "sha256": "0a95b6a9872e14831c95cbaaea256db1c35698cc8c1e85fa7a4d6a5c8cef8d0f",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-016.json#sha256:adc00e60a35ec2568528ecad1c24995391f65c4afea36a3b3459bdb39fe3a6f8",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-016-resume-0a95b6a987",
+      "uidRole": "N16-016",
+      "documentKind": "resume",
+      "employer": "MinuteBox",
+      "title": "Marketing Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-016-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"0a95b6a9872e14831c95cbaaea256db1c35698cc8c1e85fa7a4d6a5c8cef8d0f\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-016-resume-0a95b6a987\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "7a61700e807267bbd757",
+      "sha256": "b14fa778da5c80faabf98c20f1090e5de5b826e88e026bab542a4728f31e0113",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-016.json#sha256:adc00e60a35ec2568528ecad1c24995391f65c4afea36a3b3459bdb39fe3a6f8",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-016-cover_letter-b14fa778da",
+      "uidRole": "N16-016",
+      "documentKind": "cover_letter",
+      "employer": "MinuteBox",
+      "title": "Marketing Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-016-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"b14fa778da5c80faabf98c20f1090e5de5b826e88e026bab542a4728f31e0113\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-016-cover_letter-b14fa778da\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "dfa9caa278c92dc13f3a",
+      "sha256": "e4857f13e25262c6db9f9e8472e7bc1f96f19685024eb93415af8218f51f5b26",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-030.json#sha256:b94f71bbc364c49afe4d3c5574dd655535d0e0e287310c2ddbf3049fc2046252",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-030-resume-e4857f13e2",
+      "uidRole": "N16-030",
+      "documentKind": "resume",
+      "employer": "Heart & Stroke",
+      "title": "Content Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-030-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"e4857f13e25262c6db9f9e8472e7bc1f96f19685024eb93415af8218f51f5b26\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-030-resume-e4857f13e2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "dfa9caa278c92dc13f3a",
+      "sha256": "d6e5c0360f2491a7808edd973f664150f33586efc5208f95422f998b1b59c300",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-030.json#sha256:b94f71bbc364c49afe4d3c5574dd655535d0e0e287310c2ddbf3049fc2046252",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-030-cover_letter-d6e5c0360f",
+      "uidRole": "N16-030",
+      "documentKind": "cover_letter",
+      "employer": "Heart & Stroke",
+      "title": "Content Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-030-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"d6e5c0360f2491a7808edd973f664150f33586efc5208f95422f998b1b59c300\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-030-cover_letter-d6e5c0360f\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "f1b2ea6126c39733aee0",
+      "sha256": "ccf3ce40c6509efc6ae80d4d7891c4840ef9135318a7251535733cba10e7f041",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-090.json#sha256:d042aeb7cf7c42beeb76250ad473846558e77db66d825caf9715bd6d479a11cb",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-090-resume-ccf3ce40c6",
+      "uidRole": "N16-090",
+      "documentKind": "resume",
+      "employer": "RBC",
+      "title": "Coordinator, Digital Marketing",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-090-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"ccf3ce40c6509efc6ae80d4d7891c4840ef9135318a7251535733cba10e7f041\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-090-resume-ccf3ce40c6\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "f1b2ea6126c39733aee0",
+      "sha256": "cff46a11ad98f38740d5c9b9a70f5d4fb8c2c3f525be86194fa2c397ef6a561e",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-090.json#sha256:d042aeb7cf7c42beeb76250ad473846558e77db66d825caf9715bd6d479a11cb",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-090-cover_letter-cff46a11ad",
+      "uidRole": "N16-090",
+      "documentKind": "cover_letter",
+      "employer": "RBC",
+      "title": "Coordinator, Digital Marketing",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-090-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"cff46a11ad98f38740d5c9b9a70f5d4fb8c2c3f525be86194fa2c397ef6a561e\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-090-cover_letter-cff46a11ad\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "f8fbf290af2c0fed4ba8",
+      "sha256": "cd959d324fc6fa19f3a0b86131551f959ff50730218308ebddfb1a29729d3f86",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-108.json#sha256:d758104234918f84d0009d439185b4ec5604ceee98663899c3a394ce23a29643",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-108-resume-cd959d324f",
+      "uidRole": "N16-108",
+      "documentKind": "resume",
+      "employer": "BuildWell consulting",
+      "title": "Administrative Assistant & Proposal Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-108-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"cd959d324fc6fa19f3a0b86131551f959ff50730218308ebddfb1a29729d3f86\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-108-resume-cd959d324f\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "f8fbf290af2c0fed4ba8",
+      "sha256": "4d121d3da0be1c5cf8c794d07a96e2bcc26e130ff6eb8adcfb3eebfedbcb87bb",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-108.json#sha256:d758104234918f84d0009d439185b4ec5604ceee98663899c3a394ce23a29643",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-108-cover_letter-4d121d3da0",
+      "uidRole": "N16-108",
+      "documentKind": "cover_letter",
+      "employer": "BuildWell consulting",
+      "title": "Administrative Assistant & Proposal Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-108-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"4d121d3da0be1c5cf8c794d07a96e2bcc26e130ff6eb8adcfb3eebfedbcb87bb\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-108-cover_letter-4d121d3da0\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "5b218768cee5b21f5f25",
+      "sha256": "3112c85611e95f73507795f45febf4010d10ad39427bc42eb5081d317244f3a9",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-113.json#sha256:e4015d9e5a87a7b2aec38fad5c21c368144c75ce5042b895c31aebc9f357cc0d",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-113-resume-3112c85611",
+      "uidRole": "N16-113",
+      "documentKind": "resume",
+      "employer": "BTS",
+      "title": "Digital Project Coordinator - CDL & Hive",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-113-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"3112c85611e95f73507795f45febf4010d10ad39427bc42eb5081d317244f3a9\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-113-resume-3112c85611\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "5b218768cee5b21f5f25",
+      "sha256": "017c88f4389b8eaee109e7ce5919b015991d1b1adf99c57e4e187db1423ab0bb",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-113.json#sha256:e4015d9e5a87a7b2aec38fad5c21c368144c75ce5042b895c31aebc9f357cc0d",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-113-cover_letter-017c88f438",
+      "uidRole": "N16-113",
+      "documentKind": "cover_letter",
+      "employer": "BTS",
+      "title": "Digital Project Coordinator - CDL & Hive",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-113-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"017c88f4389b8eaee109e7ce5919b015991d1b1adf99c57e4e187db1423ab0bb\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-113-cover_letter-017c88f438\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "9338d563d60a4dfa4075",
+      "sha256": "502049069254e6e1f72fc111d4f60ec20b97199bd5f190c14ddc1d760b2faffe",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-126.json#sha256:ab46cab2a77eae3453fbf229927f4a3b0ed5fccc7665543413f01addab88e97a",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-126-resume-5020490692",
+      "uidRole": "N16-126",
+      "documentKind": "resume",
+      "employer": "Betstamp Ventures",
+      "title": "Program Coordinator, Growth Programs",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-126-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"502049069254e6e1f72fc111d4f60ec20b97199bd5f190c14ddc1d760b2faffe\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-126-resume-5020490692\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "9338d563d60a4dfa4075",
+      "sha256": "5a86c6a439b43b2064534a4722a612cd387e183f467edaca55b356d5e9af7b5d",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-126.json#sha256:ab46cab2a77eae3453fbf229927f4a3b0ed5fccc7665543413f01addab88e97a",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-126-cover_letter-5a86c6a439",
+      "uidRole": "N16-126",
+      "documentKind": "cover_letter",
+      "employer": "Betstamp Ventures",
+      "title": "Program Coordinator, Growth Programs",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-126-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"5a86c6a439b43b2064534a4722a612cd387e183f467edaca55b356d5e9af7b5d\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-126-cover_letter-5a86c6a439\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "84978757b7d8c962bf9b",
+      "sha256": "fe33591048f5152c814ac68e0dabc93b177450dc7ce3bfd40714203dfcefe49d",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-188.json#sha256:f030bd029dcb7a13b17366b0c6cba33a3c2a1704ab4fef04baf6b57c550296b6",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-188-resume-fe33591048",
+      "uidRole": "N16-188",
+      "documentKind": "resume",
+      "employer": "Harry Rosen",
+      "title": "Digital Content Publisher",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-188-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"fe33591048f5152c814ac68e0dabc93b177450dc7ce3bfd40714203dfcefe49d\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-188-resume-fe33591048\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "84978757b7d8c962bf9b",
+      "sha256": "7a44d8828cf557a0fa1cec0c3492b72ee7f90bebfc1fc1b97ffe70660994c320",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-188.json#sha256:f030bd029dcb7a13b17366b0c6cba33a3c2a1704ab4fef04baf6b57c550296b6",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-188-cover_letter-7a44d8828c",
+      "uidRole": "N16-188",
+      "documentKind": "cover_letter",
+      "employer": "Harry Rosen",
+      "title": "Digital Content Publisher",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-188-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"7a44d8828cf557a0fa1cec0c3492b72ee7f90bebfc1fc1b97ffe70660994c320\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-188-cover_letter-7a44d8828c\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "0d4005c5908af399ec41",
+      "sha256": "263d8ffd68a60352dad706acaacbe39c8e63fd5305e0b89fbb49e5cc0f5301a8",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-213.json#sha256:c36385987883afd1a725cb4bc3db40e63b3442beb17e20c59a4a6fc6c8ab2298",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-213-resume-263d8ffd68",
+      "uidRole": "N16-213",
+      "documentKind": "resume",
+      "employer": "PheedLoop",
+      "title": "Customer Service and Order Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-213-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"263d8ffd68a60352dad706acaacbe39c8e63fd5305e0b89fbb49e5cc0f5301a8\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-213-resume-263d8ffd68\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "0d4005c5908af399ec41",
+      "sha256": "53b6ac97bd87e798ac6b1bcd446643e0190433ad62ca945fec8d9830e5d30250",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-213.json#sha256:c36385987883afd1a725cb4bc3db40e63b3442beb17e20c59a4a6fc6c8ab2298",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-213-cover_letter-53b6ac97bd",
+      "uidRole": "N16-213",
+      "documentKind": "cover_letter",
+      "employer": "PheedLoop",
+      "title": "Customer Service and Order Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-213-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"53b6ac97bd87e798ac6b1bcd446643e0190433ad62ca945fec8d9830e5d30250\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-213-cover_letter-53b6ac97bd\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "2cf857815edc07d619a6",
+      "sha256": "ab9196ce5306e66d879d40b3fcd3428045800f11100de25924609d071c82c7d7",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-300.json#sha256:5fd9b75c06294c71594901cdbf6994ed033ee5aed1c1c95e17151de97723663d",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-300-resume-ab9196ce53",
+      "uidRole": "N16-300",
+      "documentKind": "resume",
+      "employer": "Shoppers Drug Mart",
+      "title": "Specialist, Flyer Production (12+ Month Contract)",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-300-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"ab9196ce5306e66d879d40b3fcd3428045800f11100de25924609d071c82c7d7\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-300-resume-ab9196ce53\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "2cf857815edc07d619a6",
+      "sha256": "b872db3fa4966fb53d7737ce5a733b66797da4100b3ec001cbdcfa55019a91e3",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-300.json#sha256:5fd9b75c06294c71594901cdbf6994ed033ee5aed1c1c95e17151de97723663d",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-300-cover_letter-b872db3fa4",
+      "uidRole": "N16-300",
+      "documentKind": "cover_letter",
+      "employer": "Shoppers Drug Mart",
+      "title": "Specialist, Flyer Production (12+ Month Contract)",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-300-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"b872db3fa4966fb53d7737ce5a733b66797da4100b3ec001cbdcfa55019a91e3\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-300-cover_letter-b872db3fa4\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "ab2d49d87856ba2be7f0",
+      "sha256": "5d4eb4264f4c3854b883e910d84cf77bda69a250798bfaecf486ccaafd5072e5",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-308.json#sha256:c36192937c8261a39f1246ae90c6b39755d103214aa459712b7a3911122120e4",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-308-resume-5d4eb4264f",
+      "uidRole": "N16-308",
+      "documentKind": "resume",
+      "employer": "CBRE",
+      "title": "Administrative Services Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-308-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"5d4eb4264f4c3854b883e910d84cf77bda69a250798bfaecf486ccaafd5072e5\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-308-resume-5d4eb4264f\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "ab2d49d87856ba2be7f0",
+      "sha256": "1e8fb03908c7e8a2622d1d2f49b8d16f5db9838e3c7e15cbf853d9074a82f631",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-308.json#sha256:c36192937c8261a39f1246ae90c6b39755d103214aa459712b7a3911122120e4",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-308-cover_letter-1e8fb03908",
+      "uidRole": "N16-308",
+      "documentKind": "cover_letter",
+      "employer": "CBRE",
+      "title": "Administrative Services Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-308-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"1e8fb03908c7e8a2622d1d2f49b8d16f5db9838e3c7e15cbf853d9074a82f631\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-308-cover_letter-1e8fb03908\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "d8984b2cf82eda97d252",
+      "sha256": "7bd8c27b1b9a088aa7491a84f83d021cd97782ea531b457165f9cca0129e8db6",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-325.json#sha256:5e009bac3d3775622eccb257feedc14dbc83ed2aee7325a3d0e7040cec8af315",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-325-resume-7bd8c27b1b",
+      "uidRole": "N16-325",
+      "documentKind": "resume",
+      "employer": "Creative Clicks",
+      "title": "Jr Campaign Manager",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-325-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Document claims supported by source/profile; application identity/requisition remains held for reconciliation and is not cleared by this artifact review."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"7bd8c27b1b9a088aa7491a84f83d021cd97782ea531b457165f9cca0129e8db6\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-325-resume-7bd8c27b1b\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "d8984b2cf82eda97d252",
+      "sha256": "f9215e103ea6d5f0fba56744f70e0c205cf16bd1cb2b5affcc8eaf263d5a2ca6",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-325.json#sha256:5e009bac3d3775622eccb257feedc14dbc83ed2aee7325a3d0e7040cec8af315",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-325-cover_letter-f9215e103e",
+      "uidRole": "N16-325",
+      "documentKind": "cover_letter",
+      "employer": "Creative Clicks",
+      "title": "Jr Campaign Manager",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-325-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Document claims supported by source/profile; application identity/requisition remains held for reconciliation and is not cleared by this artifact review."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"f9215e103ea6d5f0fba56744f70e0c205cf16bd1cb2b5affcc8eaf263d5a2ca6\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-325-cover_letter-f9215e103e\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "15a944f62f951439b469",
+      "sha256": "80d3e8aac1252711d3030da3c0be323eb6e9f723ab66ea671eaf2acd63eaea4b",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-387.json#sha256:35af2c8da4e08fc718a5ef3260808330c60d67ff3dad71317f7674fd2c8dfc78",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-387-resume-80d3e8aac1",
+      "uidRole": "N16-387",
+      "documentKind": "resume",
+      "employer": "Cargojet Airways Ltd.",
+      "title": "Marketing & Content Specialist (5407)",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-387-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Application packet conditional on separate personal-policy-compliance and event-travel answers."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"80d3e8aac1252711d3030da3c0be323eb6e9f723ab66ea671eaf2acd63eaea4b\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-387-resume-80d3e8aac1\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "15a944f62f951439b469",
+      "sha256": "dcbd3dcb6f2fe82fc5fdab90e9ab58cf957dddf80526537694007e8ba209e059",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-387.json#sha256:35af2c8da4e08fc718a5ef3260808330c60d67ff3dad71317f7674fd2c8dfc78",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-387-cover_letter-dcbd3dcb6f",
+      "uidRole": "N16-387",
+      "documentKind": "cover_letter",
+      "employer": "Cargojet Airways Ltd.",
+      "title": "Marketing & Content Specialist (5407)",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-387-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Application packet conditional on separate personal-policy-compliance and event-travel answers."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"dcbd3dcb6f2fe82fc5fdab90e9ab58cf957dddf80526537694007e8ba209e059\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-387-cover_letter-dcbd3dcb6f\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "0f290f3101d18fce878d",
+      "sha256": "03fcdd0d97ee54d6cf74ada49b3aa2dcebecb3bb21692f2061097a7a972c737d",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-388.json#sha256:f4b8652f56df4b3f2f6730498a69f377e57f65a473cd53ea7efa73f8535b9cda",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-388-resume-03fcdd0d97",
+      "uidRole": "N16-388",
+      "documentKind": "resume",
+      "employer": "FTY Lab",
+      "title": "Marketing & Content Specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-388-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Application packet conditional on required video examples."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"03fcdd0d97ee54d6cf74ada49b3aa2dcebecb3bb21692f2061097a7a972c737d\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-388-resume-03fcdd0d97\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "0f290f3101d18fce878d",
+      "sha256": "5c5878062ac108776976c79c9ce2b3788dfc49d24ae9181926813df32cfe22c8",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-388.json#sha256:f4b8652f56df4b3f2f6730498a69f377e57f65a473cd53ea7efa73f8535b9cda",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-388-cover_letter-5c5878062a",
+      "uidRole": "N16-388",
+      "documentKind": "cover_letter",
+      "employer": "FTY Lab",
+      "title": "Marketing & Content Specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-388-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Application packet conditional on required video examples."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"5c5878062ac108776976c79c9ce2b3788dfc49d24ae9181926813df32cfe22c8\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-388-cover_letter-5c5878062a\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "8ffb0e1fe984cce8ce5d",
+      "sha256": "1437e4edb19a8fd6a1783c423ff2ab418e0ae6ee35218c74df6178ad5f4408d0",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/environment-evidence/taf.txt#sha256:f34efb88be4a4db6f96e9d07c8ac100212a6ee7f7605d6bb64bcfe9fe896ca42",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-ENV-01-resume-1437e4edb1",
+      "uidRole": "N16-ENV-01",
+      "documentKind": "resume",
+      "employer": "The Atmospheric Fund",
+      "title": "Research & Innovation Analyst",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-ENV-01-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Resume-only per employer instructions; no cover letter or AI-written answer included."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"1437e4edb19a8fd6a1783c423ff2ab418e0ae6ee35218c74df6178ad5f4408d0\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-ENV-01-resume-1437e4edb1\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "8916eb1d2d1edbfd7da5",
+      "sha256": "2a391176ea0f0fc19a255c83d88ea4b77b1f7960d83574af2f1a1dba2922ba19",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-ENV-02.json#sha256:629e810dd3b3acc19847f0d20010e378681f2054e467c6344c3f36143294a6e0",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-ENV-02-resume-2a391176ea",
+      "uidRole": "N16-ENV-02",
+      "documentKind": "resume",
+      "employer": "Smurfit Westrock",
+      "title": "Environmental Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-ENV-02-resume-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Travel logistics remain held; document does not imply full driving licence."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"2a391176ea0f0fc19a255c83d88ea4b77b1f7960d83574af2f1a1dba2922ba19\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-ENV-02-resume-2a391176ea\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "8916eb1d2d1edbfd7da5",
+      "sha256": "dfe6d56313063cb8dad68a0ef3bad575aa4c75ffd9a62e6f708634bf846abaef",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-ENV-02.json#sha256:629e810dd3b3acc19847f0d20010e378681f2054e467c6344c3f36143294a6e0",
+      "reviewer": "/root/queue_adverts",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-ENV-02-cover_letter-dfe6d56313",
+      "uidRole": "N16-ENV-02",
+      "documentKind": "cover_letter",
+      "employer": "Smurfit Westrock",
+      "title": "Environmental Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-ENV-02-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Compared role-specific claims to candidate evidence and retained vacancy source; no excluded service work or invented metrics found.",
+      "findings": [
+        "Travel logistics remain held; document does not imply full driving licence."
+      ],
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"dfe6d56313063cb8dad68a0ef3bad575aa4c75ffd9a62e6f708634bf846abaef\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-ENV-02-cover_letter-dfe6d56313\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "419c9c70cf5657aa03bd",
+      "sha256": "2d06d03e66763af435cf3ce3891d2120dfc9c7dd695e4aff4f2d8b37b65be755",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3717583.json#sha256:c6870cd1b12dc9fa1aedffeef94777e7e8332af105a3cf41277e5f32875ba7f6",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3717583-resume-2d06d03e66",
+      "uidRole": "N16-JB-3717583",
+      "documentKind": "resume",
+      "employer": "LAND2AIR IMMIGRATION SERVICES",
+      "title": "Digital marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3717583-resume-page-1.png"
+      ],
+      "sourceReview": "WordPress publishing, research and survey-analysis connections are specific; academic SPSS is labelled as MSc work and no AfterEffects/Illustrator/MailChimp claims were added.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:26.359678+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"2d06d03e66763af435cf3ce3891d2120dfc9c7dd695e4aff4f2d8b37b65be755\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3717583-resume-2d06d03e66\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "419c9c70cf5657aa03bd",
+      "sha256": "343d84cb5f7788ad9996f62f2e464d26bc8bb2aa84b0069c9c4f94828ff642ef",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3717583.json#sha256:c6870cd1b12dc9fa1aedffeef94777e7e8332af105a3cf41277e5f32875ba7f6",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3717583-cover_letter-343d84cb5f",
+      "uidRole": "N16-JB-3717583",
+      "documentKind": "cover_letter",
+      "employer": "LAND2AIR IMMIGRATION SERVICES",
+      "title": "Digital marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3717583-cover_letter-page-1.png"
+      ],
+      "sourceReview": "WordPress publishing, research and survey-analysis connections are specific; academic SPSS is labelled as MSc work and no AfterEffects/Illustrator/MailChimp claims were added.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:26.555448+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"343d84cb5f7788ad9996f62f2e464d26bc8bb2aa84b0069c9c4f94828ff642ef\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3717583-cover_letter-343d84cb5f\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "14fd4b09cecf9f96d1f8",
+      "sha256": "30af6e91e2fa0114434c21c96fd7c900c533ae80b759bb163521d5e581f7cbde",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3715750.json#sha256:580dbd7d1656c7201d31b3772c3bfa1811cc8509bee0632f51f4d6d101cbfc75",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3715750-resume-30af6e91e2",
+      "uidRole": "N16-JB-3715750",
+      "documentKind": "resume",
+      "employer": "KAIZEN HEALTH GROUP",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3715750-resume-page-1.png"
+      ],
+      "sourceReview": "Digital copy and survey/review evidence support preparation; no funding-application, healthcare-sector or spokesperson experience is invented.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:26.759031+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"30af6e91e2fa0114434c21c96fd7c900c533ae80b759bb163521d5e581f7cbde\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3715750-resume-30af6e91e2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "14fd4b09cecf9f96d1f8",
+      "sha256": "a8e2ded46caaf324300d48e5f9121bfa8dc3d1322ab8a8ea586c06d132abd93e",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3715750.json#sha256:580dbd7d1656c7201d31b3772c3bfa1811cc8509bee0632f51f4d6d101cbfc75",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3715750-cover_letter-a8e2ded46c",
+      "uidRole": "N16-JB-3715750",
+      "documentKind": "cover_letter",
+      "employer": "KAIZEN HEALTH GROUP",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3715750-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Digital copy and survey/review evidence support preparation; no funding-application, healthcare-sector or spokesperson experience is invented.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:26.953644+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"a8e2ded46caaf324300d48e5f9121bfa8dc3d1322ab8a8ea586c06d132abd93e\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3715750-cover_letter-a8e2ded46c\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "9f8a4274bbb4326353d9",
+      "sha256": "12cd6d5453458adca8fc04efcdf37e873ab6ce281a791c499fee045ab7ea63d1",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3687662.json#sha256:b49848aaf9dc126f94ffa731ca76e004db6dd2cf56d2848d64f29fcc32a8003c",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3687662-resume-12cd6d5453",
+      "uidRole": "N16-JB-3687662",
+      "documentKind": "resume",
+      "employer": "Severn Hospitality Ltd o/a PUR & SIMPLE",
+      "title": "Advertising and promotions specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3687662-resume-page-1.png"
+      ],
+      "sourceReview": "Advertising/online-promotion connection uses paid web/PPC evidence and explicitly academic survey work. Target hospitality employer is not presented as past candidate employment.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.109831+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"12cd6d5453458adca8fc04efcdf37e873ab6ce281a791c499fee045ab7ea63d1\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3687662-resume-12cd6d5453\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "9f8a4274bbb4326353d9",
+      "sha256": "bc9b49d1bf93763d78304fbc201b1e8ee53a6af715e44c5b4af5bf642bcdac24",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3687662.json#sha256:b49848aaf9dc126f94ffa731ca76e004db6dd2cf56d2848d64f29fcc32a8003c",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3687662-cover_letter-bc9b49d1bf",
+      "uidRole": "N16-JB-3687662",
+      "documentKind": "cover_letter",
+      "employer": "Severn Hospitality Ltd o/a PUR & SIMPLE",
+      "title": "Advertising and promotions specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3687662-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Advertising/online-promotion connection uses paid web/PPC evidence and explicitly academic survey work. Target hospitality employer is not presented as past candidate employment.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.231553+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"bc9b49d1bf93763d78304fbc201b1e8ee53a6af715e44c5b4af5bf642bcdac24\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3687662-cover_letter-bc9b49d1bf\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "17bdae591ae4e196fc08",
+      "sha256": "d2b96b346d5181df38c1536677a4a7003fb39695b40a137e2cafa0b05e9a6aff",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3654691.json#sha256:8964f1dfb2f6786135780ed1659d24a724a552f7e83a44d6d035ee9a2eab82aa",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3654691-resume-d2b96b346d",
+      "uidRole": "N16-JB-3654691",
+      "documentKind": "resume",
+      "employer": "TOOTH CORNER DENTAL OFFICE",
+      "title": "Digital marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3654691-resume-page-1.png"
+      ],
+      "sourceReview": "Digital publishing and evidence-review examples are connected to web copy/marketing materials without invented dental-sector experience.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.345965+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"d2b96b346d5181df38c1536677a4a7003fb39695b40a137e2cafa0b05e9a6aff\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3654691-resume-d2b96b346d\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "17bdae591ae4e196fc08",
+      "sha256": "2870d99b9a784324c78bfa0d4d7915b2e852271d98ab845d8c06767e9c292359",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3654691.json#sha256:8964f1dfb2f6786135780ed1659d24a724a552f7e83a44d6d035ee9a2eab82aa",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3654691-cover_letter-2870d99b9a",
+      "uidRole": "N16-JB-3654691",
+      "documentKind": "cover_letter",
+      "employer": "TOOTH CORNER DENTAL OFFICE",
+      "title": "Digital marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3654691-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Digital publishing and evidence-review examples are connected to web copy/marketing materials without invented dental-sector experience.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.498268+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"2870d99b9a784324c78bfa0d4d7915b2e852271d98ab845d8c06767e9c292359\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3654691-cover_letter-2870d99b9a\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "892d61402011ff8f6c9a",
+      "sha256": "bf941cb78d24ceb51528df43a80a4530a807bbb5fc3ab615b587f0924f58898f",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3657253.json#sha256:8b8d9c8dce3a075a7d483265780e1ba54fb6803aa678fe6eef5a15fba072f175",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3657253-resume-bf941cb78d",
+      "uidRole": "N16-JB-3657253",
+      "documentKind": "resume",
+      "employer": "TRUWAY IMMIGRATION CONSULTING",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3657253-resume-page-1.png"
+      ],
+      "sourceReview": "Business website delivery and independent AI-assisted publication match web/communications duties; no immigration-advice or supervisory claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.646254+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"bf941cb78d24ceb51528df43a80a4530a807bbb5fc3ab615b587f0924f58898f\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3657253-resume-bf941cb78d\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "892d61402011ff8f6c9a",
+      "sha256": "543f4a3bcad40e55e335dc7c69ba7dccd7c8475393b68d3ed29d51d80f98430f",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3657253.json#sha256:8b8d9c8dce3a075a7d483265780e1ba54fb6803aa678fe6eef5a15fba072f175",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3657253-cover_letter-543f4a3bca",
+      "uidRole": "N16-JB-3657253",
+      "documentKind": "cover_letter",
+      "employer": "TRUWAY IMMIGRATION CONSULTING",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3657253-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Business website delivery and independent AI-assisted publication match web/communications duties; no immigration-advice or supervisory claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.798229+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"543f4a3bcad40e55e335dc7c69ba7dccd7c8475393b68d3ed29d51d80f98430f\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3657253-cover_letter-543f4a3bca\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "aae2cd118c82973fce50",
+      "sha256": "cb955c87c4a6fbac080e868a2c117b00fc07c7f406322a7eba5110ffc4ed4328",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3679533.json#sha256:72b807e5576a369cbc05be97355b89bcee355c9845a448a49d5787b56a19e78a",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3679533-resume-cb955c87c4",
+      "uidRole": "N16-JB-3679533",
+      "documentKind": "resume",
+      "employer": "Global Xpress",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3679533-resume-page-1.png"
+      ],
+      "sourceReview": "Marketing-copy/research connection is concrete, using client websites and professional source/numerical checks; no logistics-sector tenure or event ownership claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:27.917977+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"cb955c87c4a6fbac080e868a2c117b00fc07c7f406322a7eba5110ffc4ed4328\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3679533-resume-cb955c87c4\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "aae2cd118c82973fce50",
+      "sha256": "a0892013b189842035b84dd8d419a569637b1bbe04592227205a532d33b82032",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3679533.json#sha256:72b807e5576a369cbc05be97355b89bcee355c9845a448a49d5787b56a19e78a",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3679533-cover_letter-a0892013b1",
+      "uidRole": "N16-JB-3679533",
+      "documentKind": "cover_letter",
+      "employer": "Global Xpress",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3679533-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Marketing-copy/research connection is concrete, using client websites and professional source/numerical checks; no logistics-sector tenure or event ownership claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.023690+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"a0892013b189842035b84dd8d419a569637b1bbe04592227205a532d33b82032\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3679533-cover_letter-a0892013b1\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "3f7b1b94056a4012cb9d",
+      "sha256": "c4711386b2ceb6f8cbe4ab5807a209e7393bb2413bc3e82c20bfcacd7d76451c",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3651199.json#sha256:e738d4a4d5a0f4f36120cf26395d143ef57d669b8754012ac884db2a9eb27638",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3651199-resume-c4711386b2",
+      "uidRole": "N16-JB-3651199",
+      "documentKind": "resume",
+      "employer": "Mama Fatma Turkish Cuisine",
+      "title": "Marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3651199-resume-page-1.png"
+      ],
+      "sourceReview": "Website/audience-research connection uses web/PPC and academic SPSS; no excluded prior hospitality work or restaurant-sector marketing history introduced.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.133696+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"c4711386b2ceb6f8cbe4ab5807a209e7393bb2413bc3e82c20bfcacd7d76451c\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3651199-resume-c4711386b2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "3f7b1b94056a4012cb9d",
+      "sha256": "5d9caf1ad2e4fb18cc35acfd16f09cc2b61b5ed3fea6eb2ef774bd272a5af5db",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3651199.json#sha256:e738d4a4d5a0f4f36120cf26395d143ef57d669b8754012ac884db2a9eb27638",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3651199-cover_letter-5d9caf1ad2",
+      "uidRole": "N16-JB-3651199",
+      "documentKind": "cover_letter",
+      "employer": "Mama Fatma Turkish Cuisine",
+      "title": "Marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3651199-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Website/audience-research connection uses web/PPC and academic SPSS; no excluded prior hospitality work or restaurant-sector marketing history introduced.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.340394+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"5d9caf1ad2e4fb18cc35acfd16f09cc2b61b5ed3fea6eb2ef774bd272a5af5db\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3651199-cover_letter-5d9caf1ad2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "17f6a97bc9e035f5ba40",
+      "sha256": "313114cb8e8089b018d8aea01dcfa390d285b8c2e181b27945a045d9e64c05bc",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3636676.json#sha256:736c61099cefa90a7cd75c60c39819f4584f4232633c4fdd9b74690e289300eb",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3636676-resume-313114cb8e",
+      "uidRole": "N16-JB-3636676",
+      "documentKind": "resume",
+      "employer": "Artisan Aesthetics",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3636676-resume-page-1.png"
+      ],
+      "sourceReview": "Entry-level digital materials connection uses verified website/PPC, Photoshop and content-review work without aesthetics-sector experience or unverified equipment claims.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.473118+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"313114cb8e8089b018d8aea01dcfa390d285b8c2e181b27945a045d9e64c05bc\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3636676-resume-313114cb8e\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "17f6a97bc9e035f5ba40",
+      "sha256": "a4439e295c25c149dc89570560a7e5c6ebe6ef61623122f7d52a06a0f5620cef",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3636676.json#sha256:736c61099cefa90a7cd75c60c39819f4584f4232633c4fdd9b74690e289300eb",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3636676-cover_letter-a4439e295c",
+      "uidRole": "N16-JB-3636676",
+      "documentKind": "cover_letter",
+      "employer": "Artisan Aesthetics",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3636676-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Entry-level digital materials connection uses verified website/PPC, Photoshop and content-review work without aesthetics-sector experience or unverified equipment claims.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.607844+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"a4439e295c25c149dc89570560a7e5c6ebe6ef61623122f7d52a06a0f5620cef\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3636676-cover_letter-a4439e295c\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "6209a362dd751e805a89",
+      "sha256": "a3f34450519581546d42d3d6b5d3acd669f613cb0db07ff01fd8ee5bf5c38e60",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0; authoring/candidate-evidence/sql-powerbi-both-confirmation-20261102.json#sha256:56e377703cfefc06e342e7f439974175a44f843438c4c5e4828926f371fbd44a",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-ENV-03.json#sha256:944dfc2a34493457eb97b0d00842ca43c09b96b9d144fcc45c20349e3893c11c",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-ENV-03-resume-a3f3445051",
+      "uidRole": "N16-ENV-03",
+      "documentKind": "resume",
+      "employer": "ClearBlue Markets",
+      "title": "Junior Analyst, Clean Fuel Regulations & Data",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-ENV-03-resume-page-1.png"
+      ],
+      "sourceReview": "Environmental data-quality and AI-review connection fits the retained full secondary0–2year advert. Academic SPSS/QGIS/GEE remain academic; generic SQL/PowerBI only. No Python, advanced Excel, CFR/carbon-inventory expertise or Vantage experience invented. Employer primary route403/final form and pay remain outside PDF clearance.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.749912+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"a3f34450519581546d42d3d6b5d3acd669f613cb0db07ff01fd8ee5bf5c38e60\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-ENV-03-resume-a3f3445051\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "6209a362dd751e805a89",
+      "sha256": "8d4e68d0d197df20f7c4714c8abca7098108c63a73059be794aceacf7cc6faaf",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0; authoring/candidate-evidence/sql-powerbi-both-confirmation-20261102.json#sha256:56e377703cfefc06e342e7f439974175a44f843438c4c5e4828926f371fbd44a",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-ENV-03.json#sha256:944dfc2a34493457eb97b0d00842ca43c09b96b9d144fcc45c20349e3893c11c",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-ENV-03-cover_letter-8d4e68d0d1",
+      "uidRole": "N16-ENV-03",
+      "documentKind": "cover_letter",
+      "employer": "ClearBlue Markets",
+      "title": "Junior Analyst, Clean Fuel Regulations & Data",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-ENV-03-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Environmental data-quality and AI-review connection fits the retained full secondary0–2year advert. Academic SPSS/QGIS/GEE remain academic; generic SQL/PowerBI only. No Python, advanced Excel, CFR/carbon-inventory expertise or Vantage experience invented. Employer primary route403/final form and pay remain outside PDF clearance.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.871586+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"8d4e68d0d197df20f7c4714c8abca7098108c63a73059be794aceacf7cc6faaf\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-ENV-03-cover_letter-8d4e68d0d1\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "eea45c3265348b019a46",
+      "sha256": "88935f3a9dcb4341222064ea8403086bc4e242d07e727dd585475f7f395e5248",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3712209.json#sha256:ec4aef72ebe4f14c0d8bd9fabefdac07328b76acc9eaf5a97a1b1c8d1b5ef3fd",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3712209-resume-88935f3a9d",
+      "uidRole": "N16-JB-3712209",
+      "documentKind": "resume",
+      "employer": "A LADY'S TOUCH INC.",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3712209-resume-page-1.png"
+      ],
+      "sourceReview": "Website content, comparative research and digital-record duties match the truthful web-project/review evidence. Unconfirmed Dreamweaver/XD are not claimed.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:28.994592+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"88935f3a9dcb4341222064ea8403086bc4e242d07e727dd585475f7f395e5248\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3712209-resume-88935f3a9d\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "eea45c3265348b019a46",
+      "sha256": "5a20ed1ac0a9f7a02895cc9943b08470001ac1572e556224af1ae017cfb44ecb",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3712209.json#sha256:ec4aef72ebe4f14c0d8bd9fabefdac07328b76acc9eaf5a97a1b1c8d1b5ef3fd",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3712209-cover_letter-5a20ed1ac0",
+      "uidRole": "N16-JB-3712209",
+      "documentKind": "cover_letter",
+      "employer": "A LADY'S TOUCH INC.",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3712209-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Website content, comparative research and digital-record duties match the truthful web-project/review evidence. Unconfirmed Dreamweaver/XD are not claimed.",
+      "findings": [
+        "Initial double terminal period was corrected by the author; final PDF text and final rendered page rechecked."
+      ],
+      "reviewedAt": "2026-11-17T11:30:29.110465+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"5a20ed1ac0a9f7a02895cc9943b08470001ac1572e556224af1ae017cfb44ecb\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3712209-cover_letter-5a20ed1ac0\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "8f5472d02e67675c43da",
+      "sha256": "84acd134e3e3ea64c70a2e93dbc5af3a527a1bd690f8e5ea2c17e04b198e1e7b",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3651012.json#sha256:b04902b577cfdf9b935379679240c4b30bc51d8b6dd25a334fca1e5d9ec98721",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3651012-resume-84acd134e3",
+      "uidRole": "N16-JB-3651012",
+      "documentKind": "resume",
+      "employer": "RE/MAX Hallmark Realty Ltd.",
+      "title": "Marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3651012-resume-page-1.png"
+      ],
+      "sourceReview": "Copywriting/web-promotion connection uses paid client projects and labelled independent publication. No real-estate marketing history, Illustrator or MailChimp claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:29.223262+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"84acd134e3e3ea64c70a2e93dbc5af3a527a1bd690f8e5ea2c17e04b198e1e7b\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3651012-resume-84acd134e3\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "8f5472d02e67675c43da",
+      "sha256": "3047cb41cf4430c7a59b3c9933366a8ab77a52ed3de178428b89113c29ca2457",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3651012.json#sha256:b04902b577cfdf9b935379679240c4b30bc51d8b6dd25a334fca1e5d9ec98721",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3651012-cover_letter-3047cb41cf",
+      "uidRole": "N16-JB-3651012",
+      "documentKind": "cover_letter",
+      "employer": "RE/MAX Hallmark Realty Ltd.",
+      "title": "Marketing specialist",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3651012-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Copywriting/web-promotion connection uses paid client projects and labelled independent publication. No real-estate marketing history, Illustrator or MailChimp claim.",
+      "findings": [
+        "Initial double terminal period was corrected by the author; final PDF text and final rendered page rechecked."
+      ],
+      "reviewedAt": "2026-11-17T11:30:29.337499+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"3047cb41cf4430c7a59b3c9933366a8ab77a52ed3de178428b89113c29ca2457\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3651012-cover_letter-3047cb41cf\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "ca60c3ec7bffa35ccaaf",
+      "sha256": "d99a73d56308a150aa88f31349422438e49af70520ad645c63c102ed0e9fa49f",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3626988.json#sha256:29753b5a6ac3785b9419444f866c025b19101e25441066cbf76a756974c6fa5f",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3626988-resume-d99a73d563",
+      "uidRole": "N16-JB-3626988",
+      "documentKind": "resume",
+      "employer": "The Visa Depot Inc.",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3626988-resume-page-1.png"
+      ],
+      "sourceReview": "Web promotions, marketing materials and comparative research linked to verified web/PPC work and generic confirmed analytics/email tools; no immigration-professional claim.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:30:29.456991+00:00",
+      "substantiveReview": "Complete readable one-page resume: relevant paid web projects/independent publication first for marketing roles; academic environmental/data research first for ClearBlue. Both verified freelance roles and both degrees retained with truthful labels. No padding, cramped typography, clipped lines or overlapping sections in the actual rendered page.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"d99a73d56308a150aa88f31349422438e49af70520ad645c63c102ed0e9fa49f\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3626988-resume-d99a73d563\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "ca60c3ec7bffa35ccaaf",
+      "sha256": "ef647019215527c23cb27fa3a4d4b4a8cf0d75cda6fdee2f89ed469633b58456",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; authoring/candidate-evidence/marketing-platforms-20261031.json#sha256:143fa6f526d1a940278114e859d408909d62a3a33dcf887766857baeb30183b3; authoring/candidate-evidence/design-office-tools-20261031.json#sha256:7ed301dd6cf8964791f827d5696f284d9e4e7890932200e02cf4a74a7ac5a7a0",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3626988.json#sha256:29753b5a6ac3785b9419444f866c025b19101e25441066cbf76a756974c6fa5f",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3626988-cover_letter-ef64701921",
+      "uidRole": "N16-JB-3626988",
+      "documentKind": "cover_letter",
+      "employer": "The Visa Depot Inc.",
+      "title": "Marketing coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3626988-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Web promotions, marketing materials and comparative research linked to verified web/PPC work and generic confirmed analytics/email tools; no immigration-professional claim.",
+      "findings": [
+        "Initial double terminal period was corrected by the author; final PDF text and final rendered page rechecked."
+      ],
+      "reviewedAt": "2026-11-17T11:30:29.570422+00:00",
+      "visualReview": "Actual single PDF page opened at full-page render. Contact block, role/employer, paragraphs and exact required closing are readable and within page bounds; no overlap or cutoff.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"ef647019215527c23cb27fa3a4d4b4a8cf0d75cda6fdee2f89ed469633b58456\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3626988-cover_letter-ef64701921\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "c2617749f0e88003d91e",
+      "sha256": "dcaf4a84d2b7e30c6f10e398643cbcd8e1e20088c4e08b374177e4281e18f3f7",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3714791.json#sha256:4acb80ece216cbfa58de0e1bcc0bbf96b8d793e092b4bf7c8e85c2cbe17c3b22",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3714791-resume-dcaf4a84d2",
+      "uidRole": "N16-JB-3714791",
+      "documentKind": "resume",
+      "employer": "401 Heavy Duty Truck Parts Inc.",
+      "title": "Administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3714791-resume-page-1.png"
+      ],
+      "sourceReview": "Full employer-posted advert asks7–12months and lists correspondence, proofreading, information compilation and Office. Packet truthfully uses freelance client delivery and scientific-content checking as transferable evidence, without prior office employment, travel booking, filing or meeting-minute experience claims. January20start, Mississauga commute and final-form checks remain separate.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:06.572354+00:00",
+      "substantiveReview": "Complete readable one-page resume, with verified paid freelance roles, relevant independent/project evidence and both degrees. Administrative packets explain transferable accuracy/client-delivery evidence without inventing office employment; Bond leads with paid scientific review. Actual page has readable typography, sensible spacing and no overlapping/clipped content.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"dcaf4a84d2b7e30c6f10e398643cbcd8e1e20088c4e08b374177e4281e18f3f7\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3714791-resume-dcaf4a84d2\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "c2617749f0e88003d91e",
+      "sha256": "0dc935799d591579afdc5a818943e4895d5bae6a3a3fa0f327015c6fae8e6988",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3714791.json#sha256:4acb80ece216cbfa58de0e1bcc0bbf96b8d793e092b4bf7c8e85c2cbe17c3b22",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3714791-cover_letter-0dc935799d",
+      "uidRole": "N16-JB-3714791",
+      "documentKind": "cover_letter",
+      "employer": "401 Heavy Duty Truck Parts Inc.",
+      "title": "Administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3714791-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Full employer-posted advert asks7–12months and lists correspondence, proofreading, information compilation and Office. Packet truthfully uses freelance client delivery and scientific-content checking as transferable evidence, without prior office employment, travel booking, filing or meeting-minute experience claims. January20start, Mississauga commute and final-form checks remain separate.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:06.735502+00:00",
+      "visualReview": "Opened actual final full-page render with view_image; contact block, title/employer, paragraph flow and exact requested Daniel closing are readable, cleanly spaced and within page bounds.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"0dc935799d591579afdc5a818943e4895d5bae6a3a3fa0f327015c6fae8e6988\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3714791-cover_letter-0dc935799d\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "6b623501e41c5fe31ded",
+      "sha256": "ad6d5dea732b68127a7c2cdd763b0873babf0c578afc7b454a3292064038a161",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3704609.json#sha256:326bec23721bd2459f5d59f06935258c9fcb3425a5b977bc4aa0f592741465a8",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3704609-resume-ad6d5dea73",
+      "uidRole": "N16-JB-3704609",
+      "documentKind": "resume",
+      "employer": "Noble Prime Solutions Ltd.",
+      "title": "Administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3704609-resume-page-1.png"
+      ],
+      "sourceReview": "Full employer-posted advert asks7–12months and lists records, correspondence, filing/data compilation. Packet links only actual web-client delivery, numerical/source checking and confirmed basic Office experience; no office-job tenure or routine filing claim. Brampton transit/shift/weekend and final-form checks remain.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:06.847482+00:00",
+      "substantiveReview": "Complete readable one-page resume, with verified paid freelance roles, relevant independent/project evidence and both degrees. Administrative packets explain transferable accuracy/client-delivery evidence without inventing office employment; Bond leads with paid scientific review. Actual page has readable typography, sensible spacing and no overlapping/clipped content.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"ad6d5dea732b68127a7c2cdd763b0873babf0c578afc7b454a3292064038a161\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3704609-resume-ad6d5dea73\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "6b623501e41c5fe31ded",
+      "sha256": "7c7caa1f540877e9d752f047aeeb959d6566aa848b7e60567c8493fcf5f0c19e",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3704609.json#sha256:326bec23721bd2459f5d59f06935258c9fcb3425a5b977bc4aa0f592741465a8",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3704609-cover_letter-7c7caa1f54",
+      "uidRole": "N16-JB-3704609",
+      "documentKind": "cover_letter",
+      "employer": "Noble Prime Solutions Ltd.",
+      "title": "Administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3704609-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Full employer-posted advert asks7–12months and lists records, correspondence, filing/data compilation. Packet links only actual web-client delivery, numerical/source checking and confirmed basic Office experience; no office-job tenure or routine filing claim. Brampton transit/shift/weekend and final-form checks remain.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:07.016692+00:00",
+      "visualReview": "Opened actual final full-page render with view_image; contact block, title/employer, paragraph flow and exact requested Daniel closing are readable, cleanly spaced and within page bounds.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"7c7caa1f540877e9d752f047aeeb959d6566aa848b7e60567c8493fcf5f0c19e\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3704609-cover_letter-7c7caa1f54\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "bd045880f8f09e0d8f2f",
+      "sha256": "2eed5bfce02c9c26fcf861dcb8f19ca92deadbe544e95dd382e085e12f832521",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3699117.json#sha256:23c752fa4717be2252cdd0e7a55c66afa3ecb9e6ead868f27151e7478a787b4f",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3699117-resume-2eed5bfce0",
+      "uidRole": "N16-JB-3699117",
+      "documentKind": "resume",
+      "employer": "Allingham Machining Inc.",
+      "title": "Office administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3699117-resume-page-1.png"
+      ],
+      "sourceReview": "Full employer advert says experience is an asset. Packet uses truthful transferable client/content evidence; no administrative tenure or established office-procedure experience invented. Role remains Verifyfirst:26.65/hour for35hours is48503 annualized,40hours55432; at least36.1contractedhours/week required for50000 floor. No pay/offer clearance inferred from document pass.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:07.129480+00:00",
+      "substantiveReview": "Complete readable one-page resume, with verified paid freelance roles, relevant independent/project evidence and both degrees. Administrative packets explain transferable accuracy/client-delivery evidence without inventing office employment; Bond leads with paid scientific review. Actual page has readable typography, sensible spacing and no overlapping/clipped content.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"2eed5bfce02c9c26fcf861dcb8f19ca92deadbe544e95dd382e085e12f832521\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3699117-resume-2eed5bfce0\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "bd045880f8f09e0d8f2f",
+      "sha256": "133f40dc3bb4b375e99f072b9b2872c03b300af1e07de9ce958a9fdf53d0ebb6",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-JB-3699117.json#sha256:23c752fa4717be2252cdd0e7a55c66afa3ecb9e6ead868f27151e7478a787b4f",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-JB-3699117-cover_letter-133f40dc3b",
+      "uidRole": "N16-JB-3699117",
+      "documentKind": "cover_letter",
+      "employer": "Allingham Machining Inc.",
+      "title": "Office administrative assistant",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-JB-3699117-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Full employer advert says experience is an asset. Packet uses truthful transferable client/content evidence; no administrative tenure or established office-procedure experience invented. Role remains Verifyfirst:26.65/hour for35hours is48503 annualized,40hours55432; at least36.1contractedhours/week required for50000 floor. No pay/offer clearance inferred from document pass.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:07.249078+00:00",
+      "visualReview": "Opened actual final full-page render with view_image; contact block, title/employer, paragraph flow and exact requested Daniel closing are readable, cleanly spaced and within page bounds.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"133f40dc3bb4b375e99f072b9b2872c03b300af1e07de9ce958a9fdf53d0ebb6\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-JB-3699117-cover_letter-133f40dc3b\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "1b09006bc42f36f3263c",
+      "sha256": "f694afb9ce42c3d08f6f86e5f59170fdcc2b235dd8d7554f82a35c2299bada28",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-Q-006.json#sha256:ed77fc72e859b738334ee5cae84edcbca4bd650e4562d72c142fc81ec5c05cdc",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-Q-006-resume-f694afb9ce",
+      "uidRole": "N16-Q-006",
+      "documentKind": "resume",
+      "employer": "Bond Consulting Group",
+      "title": "Technical Proofreader",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-Q-006-resume-page-1.png"
+      ],
+      "sourceReview": "Full retained Indeed advert requires2years proofreading/editing and WordTrackChanges, with technical-document review as an asset. Packet gives actual scientificAIreview/corrections and labelled independent/academic writing evidence, not a claimed2yearformalproofreaderjob. No SR&ED/legal document, TrackChanges or advancedWord expertise is invented. Explicit Verifyfirst requires TrackChanges demonstration/sample and employee terms/current-office commute.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:07.361868+00:00",
+      "substantiveReview": "Complete readable one-page resume, with verified paid freelance roles, relevant independent/project evidence and both degrees. Administrative packets explain transferable accuracy/client-delivery evidence without inventing office employment; Bond leads with paid scientific review. Actual page has readable typography, sensible spacing and no overlapping/clipped content.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"f694afb9ce42c3d08f6f86e5f59170fdcc2b235dd8d7554f82a35c2299bada28\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-Q-006-resume-f694afb9ce\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "1b09006bc42f36f3263c",
+      "sha256": "c7567c225378dc8bd77ace289330130a829258dbdc9503910f8154d5002f7bd1",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-Q-006.json#sha256:ed77fc72e859b738334ee5cae84edcbca4bd650e4562d72c142fc81ec5c05cdc",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-Q-006-cover_letter-c7567c2253",
+      "uidRole": "N16-Q-006",
+      "documentKind": "cover_letter",
+      "employer": "Bond Consulting Group",
+      "title": "Technical Proofreader",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-Q-006-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Full retained Indeed advert requires2years proofreading/editing and WordTrackChanges, with technical-document review as an asset. Packet gives actual scientificAIreview/corrections and labelled independent/academic writing evidence, not a claimed2yearformalproofreaderjob. No SR&ED/legal document, TrackChanges or advancedWord expertise is invented. Explicit Verifyfirst requires TrackChanges demonstration/sample and employee terms/current-office commute.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:33:07.479436+00:00",
+      "visualReview": "Opened actual final full-page render with view_image; contact block, title/employer, paragraph flow and exact requested Daniel closing are readable, cleanly spaced and within page bounds.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"c7567c225378dc8bd77ace289330130a829258dbdc9503910f8154d5002f7bd1\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-Q-006-cover_letter-c7567c2253\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "58cf8b6e4f3d2213bcbe",
+      "sha256": "4c859ef338c39a1e9d91c1c4e12cca3725ed14de00fcd287d0a6da773b3bfc72",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "passed",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-Q-057.json#sha256:04a77f3e7e54c70a04fdfe6c39c07d2887c1ea353930b2ca2671834ea7fdab70",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-Q-057-resume-4c859ef338",
+      "uidRole": "N16-Q-057",
+      "documentKind": "resume",
+      "employer": "National Campus and Community Radio Association (NCRA/ANREC)",
+      "title": "Learning and Development Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-Q-057-resume-page-1.png"
+      ],
+      "sourceReview": "Full retained NCRA advert accepts other digital content platforms, says Moodle/radio/French are assets and2years ideal. Packet uses actual WordPress client delivery and paid source/content review plus labelled independent publication, without invented instructional-design, learning-program, Moodle or radio employment. Cover includes requested examples and requested WorkInNonProfits.ca source mention. Employer no-AI statement governs its selection process, not applicant writing. Remote35hoursat30/hour annualizes54600 base butJan3–Aug31 2027 is shorter than one year with no extended health/dental benefits. Actual employer email, accessibility/content examples and possibleconference travel remain explicitrolechecks.",
+      "findings": [],
+      "reviewedAt": "2026-11-17T11:34:45.411089+00:00",
+      "substantiveReview": "Complete readable one-page resume, with verified paid freelance roles, relevant independent/project evidence and both degrees. NCRA packet explains transferable content-review and digital-client-delivery evidence without inventing learning-program, instructional-design, Moodle or radio employment. Actual page has readable typography, sensible spacing and no overlapping/clipped content.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"4c859ef338c39a1e9d91c1c4e12cca3725ed14de00fcd287d0a6da773b3bfc72\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-Q-057-resume-4c859ef338\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    },
+    {
+      "uid": "58cf8b6e4f3d2213bcbe",
+      "sha256": "4323950425fa1e78e76882314eb810a70bfbc05dea225f7dac9da3ff79548f38",
+      "pageCount": 1,
+      "pdfPagesInspected": [
+        1
+      ],
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "substantiveResumeStatus": "not_applicable",
+      "candidateEvidenceRef": "authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf; authoring/candidate-evidence/experience-confirmation-20261030.json#sha256:32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09; PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "vacancyEvidenceRef": "authoring/search_november16/sources/N16-Q-057.json#sha256:04a77f3e7e54c70a04fdfe6c39c07d2887c1ea353930b2ca2671834ea7fdab70",
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "receiptId": "IR-N16-N16-Q-057-cover_letter-4323950425",
+      "uidRole": "N16-Q-057",
+      "documentKind": "cover_letter",
+      "employer": "National Campus and Community Radio Association (NCRA/ANREC)",
+      "title": "Learning and Development Coordinator",
+      "renderedPageRefs": [
+        "work/search-november16/pdf-pages/N16-Q-057-cover_letter-page-1.png"
+      ],
+      "sourceReview": "Full retained NCRA advert accepts other digital content platforms, says Moodle/radio/French are assets and2years ideal. Packet uses actual WordPress client delivery and paid source/content review plus labelled independent publication, without invented instructional-design, learning-program, Moodle or radio employment. Cover includes requested examples and requested WorkInNonProfits.ca source mention. Employer no-AI statement governs its selection process, not applicant writing. Remote35hoursat30/hour annualizes54600 base butJan3–Aug31 2027 is shorter than one year with no extended health/dental benefits. Actual employer email, accessibility/content examples and possibleconference travel remain explicitrolechecks.",
+      "findings": [
+        "Requested WorkInNonProfits.ca attribution added byauthor; finalPDFtext andrenderedpage reinspected."
+      ],
+      "reviewedAt": "2026-11-17T11:34:45.544985+00:00",
+      "visualReview": "Opened actual final full-page render with view_image; contact block, title/employer, paragraph flow and exact requested Daniel closing are readable, cleanly spaced and within page bounds.",
+      "validator": {
+        "exitCode": 0,
+        "output": "{\n  \"status\": \"passed\",\n  \"sha256\": \"4323950425fa1e78e76882314eb810a70bfbc05dea225f7dac9da3ff79548f38\",\n  \"pageCount\": 1,\n  \"receiptId\": \"IR-N16-N16-Q-057-cover_letter-4323950425\",\n  \"inspectionClaim\": \"Supplied by the independent reviewer; not proven by this validator.\"\n}",
+        "error": ""
+      }
+    }
+  ],
+  "additionalReviewRounds": [
+    {
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "reviewedAt": "2026-11-17T11:30:29.718169+00:00",
+      "scope": "11JobBankpairs and1ClearBluepair only",
+      "pdfs": 24,
+      "actualPagesInspected": 24,
+      "passed": 24,
+      "held": 0,
+      "originalReceiptHashesPreserved": {
+        "IR-N16-N16-388-cover_letter-5c5878062a.json": "cf9e38be014d1c780f929f86c97ce70c2bec3950ba539b0bd7cb7b204d9bc054",
+        "IR-N16-N16-016-cover_letter-b14fa778da.json": "8ab692a259224a82a809485e43874322c3e68009ae03c0902f767969fcd54a7b",
+        "IR-N16-N16-388-resume-03fcdd0d97.json": "6c0ddb5c082c94e2cffb4b50d8daeb2c7dca56ccc42f9bd41a57040fddb2aa21",
+        "IR-N16-N16-011-cover_letter-53a13c14b2.json": "7e72c36d2ddb5070fffec6047713c1b93ee085c53edc3e1ee68dc163e65fb432",
+        "IR-N16-N16-012-resume-ee3625e97c.json": "54c682feaf01840d2e45fd0a209c22510793195a98a8cf1214b11aeed68db5fe",
+        "IR-N16-N16-188-cover_letter-7a44d8828c.json": "75943218068ea9245554ccbfec038266d71e135e7c655094674d7c0fbea5641b",
+        "IR-N16-N16-113-cover_letter-017c88f438.json": "b256241ac5c035d9d66a5d7d390cb591ae28ca26d1c6452d5c398f12f5c0a30a",
+        "IR-N16-N16-108-cover_letter-4d121d3da0.json": "64e37e3578031b313d0dcc66a1dc7ea0c64be0b832458319a83026ce3d74cd5f",
+        "IR-N16-N16-308-resume-5d4eb4264f.json": "da98156461cda18d4bc25fb34f8882eb34a63ba211ff63e12a86022d104ee215",
+        "IR-N16-N16-108-resume-cd959d324f.json": "3a7b12aa31dc2642e68ee4a6fb6c0672005db2f0d18a1b974d7aa976f83b73b7",
+        "IR-N16-N16-090-resume-ccf3ce40c6.json": "4016d6816927921c3bc81b8d2a829d8cdeef537cbb313dbee4d17d08693f7273",
+        "IR-N16-N16-030-resume-e4857f13e2.json": "b111644a2a5e1b9915314ff4740753afc27f40945e53bd8ba454aedcf38b7b88",
+        "IR-N16-N16-ENV-02-resume-2a391176ea.json": "b8d7a7bfb5e78d8436b000b9f50e8e0a55388f3d681494b271b40c051e0da697",
+        "IR-N16-N16-030-cover_letter-d6e5c0360f.json": "317a303fbb720ae0a9adf1966f4339df15aa5b486230e61a79ca90fbdb3d23e8",
+        "IR-N16-N16-325-cover_letter-f9215e103e.json": "6322e18891fbaff6c862f26fa196be29b766cbf1e6e1b888d6a2294d64e20461",
+        "IR-N16-N16-126-resume-5020490692.json": "850f1cfddf05ee7317654ac406b552e251e99f5de8898cf9f7dbcafdeaa207df",
+        "IR-N16-N16-188-resume-fe33591048.json": "aaaeb9c3f61c37221a689574ad25e6cbb8b2e97638e0ddb9298bd5e4ba05ad9c",
+        "IR-N16-N16-300-resume-ab9196ce53.json": "8cf23e7a6a6a05589d563223cdc3cdca8f68e2506d63e4bca8c230d26fa077cd",
+        "IR-N16-N16-325-resume-7bd8c27b1b.json": "10a752c31c44050fe4f03821986cc17f243ec510820926a18bf8c2b530115b41",
+        "IR-N16-N16-ENV-02-cover_letter-dfe6d56313.json": "3659469fcb41ef41c70daff7a049f468e7d38391033c95c5d4a943a642f68d96",
+        "IR-N16-N16-012-cover_letter-b42e6b1867.json": "8fbb6dbb13bd8350d7ef2b55f99daf3fc782a80bcbc6b955fa76f36349c50795",
+        "IR-N16-N16-113-resume-3112c85611.json": "9698546021332b8f71fb6d7ab0f42e72bcc0b8ef8a737da9cdf99a8d50a9ab20",
+        "IR-N16-N16-300-cover_letter-b872db3fa4.json": "422786a48e0b3422b4c4b70c4215ec3fa389b158f38ed7ce352ed2caa8e433bd",
+        "IR-N16-N16-011-resume-8c16d05784.json": "86747d8f362d95d0bffc5e3ab0ad5c5a1ab458d61704126c87d465d613bcfbfe",
+        "IR-N16-N16-387-resume-80d3e8aac1.json": "965631749e9059f7d2be05324a4d4ad699ace082926cb62636bd31e09185f8f6",
+        "IR-N16-N16-126-cover_letter-5a86c6a439.json": "a91d277575efdcc0676d53d0d00e0d54fc5faf6bfffbd09fd949620cb2f2c755",
+        "IR-N16-N16-ENV-01-resume-1437e4edb1.json": "c92440cb7b9cfd5baeae18688c955fe0e9c5df72ae5e9a6e990a5a7d6fd5f52f",
+        "IR-N16-N16-010-cover_letter-6d2bfad1c9.json": "a2a5111b5a01169892d0a1d2890c815a2d3f7f28c0c7f23614a535cb4203a454",
+        "IR-N16-N16-090-cover_letter-cff46a11ad.json": "d3e6764a8c556ba5c9b2b7a8da1468131ffaa19ae9fed995366b2c4608cf7583",
+        "IR-N16-N16-016-resume-0a95b6a987.json": "43115a49d58e6d34452c10063a4e63d22335746b855f90020ebe577633e6c1f6",
+        "IR-N16-N16-213-resume-263d8ffd68.json": "508ce8a31817db41927d7c995c102df912b802e288a2e06509a5b5b9c5a4d430",
+        "IR-N16-N16-308-cover_letter-1e8fb03908.json": "be69726caf55f303f2d9986bbe7ba1cabfdf97509997dda81fc980df45302024",
+        "IR-N16-N16-010-resume-a1682063cc.json": "019490a25d1eb77d08542db62d8aec8a0e76279fd1a3969187497f7c5764c1b8",
+        "IR-N16-N16-213-cover_letter-53b6ac97bd.json": "710bae54258ef529c7d83fe47a0ee92e59be89b95f4d3598911440677b5d71b8",
+        "IR-N16-N16-387-cover_letter-dcbd3dcb6f.json": "b9257e6bb68d90c774b32daeeb03650fccc75ff787269be4829a39a8329331eb"
+      },
+      "validatorPasses": 24,
+      "method": "Read exact PDF text and role content against retained full vacancy adverts and sourced candidate facts; opened every actual rendered page with view_image. Corrected punctuation covers re-inspected after author regeneration."
+    },
+    {
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "reviewedAt": "2026-11-17T11:33:07.591274+00:00",
+      "scope": "3newadministrativepairs plusBondTechnicalProofreaderpair",
+      "pdfs": 8,
+      "actualPagesInspected": 8,
+      "passed": 8,
+      "held": 0,
+      "priorReceiptHashesPreserved": {
+        "IR-N16-N16-388-cover_letter-5c5878062a.json": "cf9e38be014d1c780f929f86c97ce70c2bec3950ba539b0bd7cb7b204d9bc054",
+        "IR-N16-N16-JB-3687662-cover_letter-bc9b49d1bf.json": "b46b580d781ea1801e555c0771338c8f370ff7d2f8d6d6f702c305a54855722c",
+        "IR-N16-N16-016-cover_letter-b14fa778da.json": "8ab692a259224a82a809485e43874322c3e68009ae03c0902f767969fcd54a7b",
+        "IR-N16-N16-388-resume-03fcdd0d97.json": "6c0ddb5c082c94e2cffb4b50d8daeb2c7dca56ccc42f9bd41a57040fddb2aa21",
+        "IR-N16-N16-011-cover_letter-53a13c14b2.json": "7e72c36d2ddb5070fffec6047713c1b93ee085c53edc3e1ee68dc163e65fb432",
+        "IR-N16-N16-ENV-03-resume-a3f3445051.json": "0a8e207712462a5777e6082fe05b918578da104793597afdf4bbb60e49ce5547",
+        "IR-N16-N16-012-resume-ee3625e97c.json": "54c682feaf01840d2e45fd0a209c22510793195a98a8cf1214b11aeed68db5fe",
+        "IR-N16-N16-188-cover_letter-7a44d8828c.json": "75943218068ea9245554ccbfec038266d71e135e7c655094674d7c0fbea5641b",
+        "IR-N16-N16-JB-3715750-cover_letter-a8e2ded46c.json": "2325b2069c6c0e8ba4d129c30d3d18f6b3fcccf57da85fe92b466d8ab4a34f5a",
+        "IR-N16-N16-JB-3712209-resume-88935f3a9d.json": "cbf8d1a649a92731a08d3133e8208eadde65ed454b36b4d249070ef8f67614be",
+        "IR-N16-N16-113-cover_letter-017c88f438.json": "b256241ac5c035d9d66a5d7d390cb591ae28ca26d1c6452d5c398f12f5c0a30a",
+        "IR-N16-N16-JB-3679533-cover_letter-a0892013b1.json": "a5c231c4d5a2339be8dc856e0995601f717ecf2346a66185b560343ea429c2a3",
+        "IR-N16-N16-JB-3717583-resume-2d06d03e66.json": "26fcc4ebea12c741b2f389bdfa739001ee634b74442f8b8a7bba9538f3252fc7",
+        "IR-N16-N16-108-cover_letter-4d121d3da0.json": "64e37e3578031b313d0dcc66a1dc7ea0c64be0b832458319a83026ce3d74cd5f",
+        "IR-N16-N16-308-resume-5d4eb4264f.json": "da98156461cda18d4bc25fb34f8882eb34a63ba211ff63e12a86022d104ee215",
+        "IR-N16-N16-108-resume-cd959d324f.json": "3a7b12aa31dc2642e68ee4a6fb6c0672005db2f0d18a1b974d7aa976f83b73b7",
+        "IR-N16-N16-JB-3636676-cover_letter-a4439e295c.json": "e4f9e0e6f5564c255b58fc7d1748b5e51369ca82466611c597a94a6bcfca2721",
+        "IR-N16-N16-JB-3654691-cover_letter-2870d99b9a.json": "289f86d31984dad05744d1c77f3d4be08d8018f12d9e08aea4d58847e1ac94f2",
+        "IR-N16-N16-JB-3651012-cover_letter-3047cb41cf.json": "b52e4d055140e9f9e30f31f18517848e6d60fcdaf559e0f8109cf0be34962767",
+        "IR-N16-N16-090-resume-ccf3ce40c6.json": "4016d6816927921c3bc81b8d2a829d8cdeef537cbb313dbee4d17d08693f7273",
+        "IR-N16-N16-030-resume-e4857f13e2.json": "b111644a2a5e1b9915314ff4740753afc27f40945e53bd8ba454aedcf38b7b88",
+        "IR-N16-N16-ENV-02-resume-2a391176ea.json": "b8d7a7bfb5e78d8436b000b9f50e8e0a55388f3d681494b271b40c051e0da697",
+        "IR-N16-N16-030-cover_letter-d6e5c0360f.json": "317a303fbb720ae0a9adf1966f4339df15aa5b486230e61a79ca90fbdb3d23e8",
+        "IR-N16-N16-325-cover_letter-f9215e103e.json": "6322e18891fbaff6c862f26fa196be29b766cbf1e6e1b888d6a2294d64e20461",
+        "IR-N16-N16-JB-3626988-resume-d99a73d563.json": "eb40205e269e6c191983f45931df5b93276a13c38f80d3b09142248698765132",
+        "IR-N16-N16-126-resume-5020490692.json": "850f1cfddf05ee7317654ac406b552e251e99f5de8898cf9f7dbcafdeaa207df",
+        "IR-N16-N16-JB-3651199-resume-c4711386b2.json": "c032af581695d2fa12b6d6810085c365f1708e7f1463567a4b6f83006db07311",
+        "IR-N16-N16-188-resume-fe33591048.json": "aaaeb9c3f61c37221a689574ad25e6cbb8b2e97638e0ddb9298bd5e4ba05ad9c",
+        "IR-N16-N16-ENV-03-cover_letter-8d4e68d0d1.json": "b6d10b87d662ff10d74223eb9c2b4052312ee945c844fbf109373b97f9e2e81c",
+        "IR-N16-N16-JB-3687662-resume-12cd6d5453.json": "3712c70a2c6b975acc5591d0963488f144e38618fe92d1a6ecce6a2d659fc4d2",
+        "IR-N16-N16-300-resume-ab9196ce53.json": "8cf23e7a6a6a05589d563223cdc3cdca8f68e2506d63e4bca8c230d26fa077cd",
+        "IR-N16-N16-JB-3626988-cover_letter-ef64701921.json": "93459abae2ebf5e03267ce3efa46ab733999356f184f2548101a86269e7a5810",
+        "IR-N16-N16-JB-3679533-resume-cb955c87c4.json": "9397a1621d26a58b61a1cf2af900c338e39e4fa4dd910c4a5f9d9ad524f2e6ca",
+        "IR-N16-N16-325-resume-7bd8c27b1b.json": "10a752c31c44050fe4f03821986cc17f243ec510820926a18bf8c2b530115b41",
+        "IR-N16-N16-JB-3657253-cover_letter-543f4a3bca.json": "e14d22a085daa96536541dc6357d3c3cfcfeaff5a48345e7f1f9885a79f8388b",
+        "IR-N16-N16-ENV-02-cover_letter-dfe6d56313.json": "3659469fcb41ef41c70daff7a049f468e7d38391033c95c5d4a943a642f68d96",
+        "IR-N16-N16-JB-3636676-resume-313114cb8e.json": "5bf0c1f7d7b6220eca171b34192aac9d2bcb6b1ec735de95bc66affe9e1560fc",
+        "IR-N16-N16-012-cover_letter-b42e6b1867.json": "8fbb6dbb13bd8350d7ef2b55f99daf3fc782a80bcbc6b955fa76f36349c50795",
+        "IR-N16-N16-113-resume-3112c85611.json": "9698546021332b8f71fb6d7ab0f42e72bcc0b8ef8a737da9cdf99a8d50a9ab20",
+        "IR-N16-N16-JB-3715750-resume-30af6e91e2.json": "0d9c3fcf2fbcdd92e143bcb0f11231e8e4ecc85417f08050726ea05286042b2a",
+        "IR-N16-N16-300-cover_letter-b872db3fa4.json": "422786a48e0b3422b4c4b70c4215ec3fa389b158f38ed7ce352ed2caa8e433bd",
+        "IR-N16-N16-JB-3654691-resume-d2b96b346d.json": "b7a3b99fd7cb8b814f14c436a387429de5282bd2cd6517b459fbdda935f9486d",
+        "IR-N16-N16-011-resume-8c16d05784.json": "86747d8f362d95d0bffc5e3ab0ad5c5a1ab458d61704126c87d465d613bcfbfe",
+        "IR-N16-N16-387-resume-80d3e8aac1.json": "965631749e9059f7d2be05324a4d4ad699ace082926cb62636bd31e09185f8f6",
+        "IR-N16-N16-126-cover_letter-5a86c6a439.json": "a91d277575efdcc0676d53d0d00e0d54fc5faf6bfffbd09fd949620cb2f2c755",
+        "IR-N16-N16-ENV-01-resume-1437e4edb1.json": "c92440cb7b9cfd5baeae18688c955fe0e9c5df72ae5e9a6e990a5a7d6fd5f52f",
+        "IR-N16-N16-010-cover_letter-6d2bfad1c9.json": "a2a5111b5a01169892d0a1d2890c815a2d3f7f28c0c7f23614a535cb4203a454",
+        "IR-N16-N16-090-cover_letter-cff46a11ad.json": "d3e6764a8c556ba5c9b2b7a8da1468131ffaa19ae9fed995366b2c4608cf7583",
+        "IR-N16-N16-016-resume-0a95b6a987.json": "43115a49d58e6d34452c10063a4e63d22335746b855f90020ebe577633e6c1f6",
+        "IR-N16-N16-JB-3651012-resume-84acd134e3.json": "cba973b3eb6cdab50c7c0d0c0ee1a3b75f14aa014de9044bdae929ee8b425e40",
+        "IR-N16-N16-JB-3651199-cover_letter-5d9caf1ad2.json": "9d70b93bc118f4086b60767f4a268904fa0ca75688cc192288d7b9881ff9c9c5",
+        "IR-N16-N16-213-resume-263d8ffd68.json": "508ce8a31817db41927d7c995c102df912b802e288a2e06509a5b5b9c5a4d430",
+        "IR-N16-N16-308-cover_letter-1e8fb03908.json": "be69726caf55f303f2d9986bbe7ba1cabfdf97509997dda81fc980df45302024",
+        "IR-N16-N16-JB-3717583-cover_letter-343d84cb5f.json": "7fac4f9594f03bf55dfe9652f2a9031e82db62483eb5363b7f0d540d90f3a364",
+        "IR-N16-N16-JB-3712209-cover_letter-5a20ed1ac0.json": "408a8519f15d74a3db8d18fab35a2ffe6684386317dfd261bbf8d02ac67c1156",
+        "IR-N16-N16-010-resume-a1682063cc.json": "019490a25d1eb77d08542db62d8aec8a0e76279fd1a3969187497f7c5764c1b8",
+        "IR-N16-N16-JB-3657253-resume-bf941cb78d.json": "cce300f045f62cd8a523877752cfb29413265a78d9724db16b4f36b0b2f36106",
+        "IR-N16-N16-213-cover_letter-53b6ac97bd.json": "710bae54258ef529c7d83fe47a0ee92e59be89b95f4d3598911440677b5d71b8",
+        "IR-N16-N16-387-cover_letter-dcbd3dcb6f.json": "b9257e6bb68d90c774b32daeeb03650fccc75ff787269be4829a39a8329331eb"
+      },
+      "validatorPasses": 8,
+      "method": "Read exactPDFtext/content, full retainedvacancybodies, selectedroleholds and candidateprofile/evidence; opened everyactualrenderedPDFpage withview_image. NoPDFchanges required. Role/pay/formchecks remain separate from PDFqualitypass."
+    },
+    {
+      "reviewer": "/root/jobbank_review",
+      "author": "/root",
+      "reviewedAt": "2026-11-17T11:34:45.669989+00:00",
+      "scope": "NCRA/ANREC learning and development coordinator pair only",
+      "pdfs": 2,
+      "actualPagesInspected": 2,
+      "passed": 2,
+      "held": 0,
+      "priorReceiptHashesPreserved": {
+        "IR-N16-N16-388-cover_letter-5c5878062a.json": "cf9e38be014d1c780f929f86c97ce70c2bec3950ba539b0bd7cb7b204d9bc054",
+        "IR-N16-N16-JB-3687662-cover_letter-bc9b49d1bf.json": "b46b580d781ea1801e555c0771338c8f370ff7d2f8d6d6f702c305a54855722c",
+        "IR-N16-N16-016-cover_letter-b14fa778da.json": "8ab692a259224a82a809485e43874322c3e68009ae03c0902f767969fcd54a7b",
+        "IR-N16-N16-388-resume-03fcdd0d97.json": "6c0ddb5c082c94e2cffb4b50d8daeb2c7dca56ccc42f9bd41a57040fddb2aa21",
+        "IR-N16-N16-JB-3714791-cover_letter-0dc935799d.json": "15409523c76d6e234a20529b24af2724b1f643ff3eca1c4bc12dc371c0355cc0",
+        "IR-N16-N16-011-cover_letter-53a13c14b2.json": "7e72c36d2ddb5070fffec6047713c1b93ee085c53edc3e1ee68dc163e65fb432",
+        "IR-N16-N16-ENV-03-resume-a3f3445051.json": "0a8e207712462a5777e6082fe05b918578da104793597afdf4bbb60e49ce5547",
+        "IR-N16-N16-012-resume-ee3625e97c.json": "54c682feaf01840d2e45fd0a209c22510793195a98a8cf1214b11aeed68db5fe",
+        "IR-N16-N16-188-cover_letter-7a44d8828c.json": "75943218068ea9245554ccbfec038266d71e135e7c655094674d7c0fbea5641b",
+        "IR-N16-N16-JB-3715750-cover_letter-a8e2ded46c.json": "2325b2069c6c0e8ba4d129c30d3d18f6b3fcccf57da85fe92b466d8ab4a34f5a",
+        "IR-N16-N16-JB-3712209-resume-88935f3a9d.json": "cbf8d1a649a92731a08d3133e8208eadde65ed454b36b4d249070ef8f67614be",
+        "IR-N16-N16-113-cover_letter-017c88f438.json": "b256241ac5c035d9d66a5d7d390cb591ae28ca26d1c6452d5c398f12f5c0a30a",
+        "IR-N16-N16-JB-3699117-resume-2eed5bfce0.json": "b0923395865a5b36cfc8e2bd139b9db55b875183a33d2c96983f9568c51dbd8e",
+        "IR-N16-N16-Q-006-resume-f694afb9ce.json": "62b8cf35da7afa6ec835befdca7849094f90db77e548d1844b262aa90944b4d1",
+        "IR-N16-N16-JB-3679533-cover_letter-a0892013b1.json": "a5c231c4d5a2339be8dc856e0995601f717ecf2346a66185b560343ea429c2a3",
+        "IR-N16-N16-JB-3717583-resume-2d06d03e66.json": "26fcc4ebea12c741b2f389bdfa739001ee634b74442f8b8a7bba9538f3252fc7",
+        "IR-N16-N16-108-cover_letter-4d121d3da0.json": "64e37e3578031b313d0dcc66a1dc7ea0c64be0b832458319a83026ce3d74cd5f",
+        "IR-N16-N16-JB-3704609-cover_letter-7c7caa1f54.json": "2bb4b3ce5498d2cdf9cd1208fde673f87917f4fc8716fa6e14f5a6a9dc0c63ee",
+        "IR-N16-N16-308-resume-5d4eb4264f.json": "da98156461cda18d4bc25fb34f8882eb34a63ba211ff63e12a86022d104ee215",
+        "IR-N16-N16-108-resume-cd959d324f.json": "3a7b12aa31dc2642e68ee4a6fb6c0672005db2f0d18a1b974d7aa976f83b73b7",
+        "IR-N16-N16-JB-3636676-cover_letter-a4439e295c.json": "e4f9e0e6f5564c255b58fc7d1748b5e51369ca82466611c597a94a6bcfca2721",
+        "IR-N16-N16-JB-3654691-cover_letter-2870d99b9a.json": "289f86d31984dad05744d1c77f3d4be08d8018f12d9e08aea4d58847e1ac94f2",
+        "IR-N16-N16-JB-3714791-resume-dcaf4a84d2.json": "9b1e3711c83a10aa6bd0eb7c13408bd98cadc72e6f07e1bd69cc20297e82e3f0",
+        "IR-N16-N16-JB-3651012-cover_letter-3047cb41cf.json": "b52e4d055140e9f9e30f31f18517848e6d60fcdaf559e0f8109cf0be34962767",
+        "IR-N16-N16-090-resume-ccf3ce40c6.json": "4016d6816927921c3bc81b8d2a829d8cdeef537cbb313dbee4d17d08693f7273",
+        "IR-N16-N16-030-resume-e4857f13e2.json": "b111644a2a5e1b9915314ff4740753afc27f40945e53bd8ba454aedcf38b7b88",
+        "IR-N16-N16-JB-3704609-resume-ad6d5dea73.json": "dde500362e3f48bd37662576440f338b7097351d7515b9306cdc745e6c50e07a",
+        "IR-N16-N16-ENV-02-resume-2a391176ea.json": "b8d7a7bfb5e78d8436b000b9f50e8e0a55388f3d681494b271b40c051e0da697",
+        "IR-N16-N16-030-cover_letter-d6e5c0360f.json": "317a303fbb720ae0a9adf1966f4339df15aa5b486230e61a79ca90fbdb3d23e8",
+        "IR-N16-N16-325-cover_letter-f9215e103e.json": "6322e18891fbaff6c862f26fa196be29b766cbf1e6e1b888d6a2294d64e20461",
+        "IR-N16-N16-JB-3626988-resume-d99a73d563.json": "eb40205e269e6c191983f45931df5b93276a13c38f80d3b09142248698765132",
+        "IR-N16-N16-126-resume-5020490692.json": "850f1cfddf05ee7317654ac406b552e251e99f5de8898cf9f7dbcafdeaa207df",
+        "IR-N16-N16-JB-3651199-resume-c4711386b2.json": "c032af581695d2fa12b6d6810085c365f1708e7f1463567a4b6f83006db07311",
+        "IR-N16-N16-188-resume-fe33591048.json": "aaaeb9c3f61c37221a689574ad25e6cbb8b2e97638e0ddb9298bd5e4ba05ad9c",
+        "IR-N16-N16-ENV-03-cover_letter-8d4e68d0d1.json": "b6d10b87d662ff10d74223eb9c2b4052312ee945c844fbf109373b97f9e2e81c",
+        "IR-N16-N16-JB-3687662-resume-12cd6d5453.json": "3712c70a2c6b975acc5591d0963488f144e38618fe92d1a6ecce6a2d659fc4d2",
+        "IR-N16-N16-300-resume-ab9196ce53.json": "8cf23e7a6a6a05589d563223cdc3cdca8f68e2506d63e4bca8c230d26fa077cd",
+        "IR-N16-N16-JB-3626988-cover_letter-ef64701921.json": "93459abae2ebf5e03267ce3efa46ab733999356f184f2548101a86269e7a5810",
+        "IR-N16-N16-JB-3679533-resume-cb955c87c4.json": "9397a1621d26a58b61a1cf2af900c338e39e4fa4dd910c4a5f9d9ad524f2e6ca",
+        "IR-N16-N16-325-resume-7bd8c27b1b.json": "10a752c31c44050fe4f03821986cc17f243ec510820926a18bf8c2b530115b41",
+        "IR-N16-N16-JB-3657253-cover_letter-543f4a3bca.json": "e14d22a085daa96536541dc6357d3c3cfcfeaff5a48345e7f1f9885a79f8388b",
+        "IR-N16-N16-ENV-02-cover_letter-dfe6d56313.json": "3659469fcb41ef41c70daff7a049f468e7d38391033c95c5d4a943a642f68d96",
+        "IR-N16-N16-JB-3636676-resume-313114cb8e.json": "5bf0c1f7d7b6220eca171b34192aac9d2bcb6b1ec735de95bc66affe9e1560fc",
+        "IR-N16-N16-012-cover_letter-b42e6b1867.json": "8fbb6dbb13bd8350d7ef2b55f99daf3fc782a80bcbc6b955fa76f36349c50795",
+        "IR-N16-N16-113-resume-3112c85611.json": "9698546021332b8f71fb6d7ab0f42e72bcc0b8ef8a737da9cdf99a8d50a9ab20",
+        "IR-N16-N16-JB-3715750-resume-30af6e91e2.json": "0d9c3fcf2fbcdd92e143bcb0f11231e8e4ecc85417f08050726ea05286042b2a",
+        "IR-N16-N16-300-cover_letter-b872db3fa4.json": "422786a48e0b3422b4c4b70c4215ec3fa389b158f38ed7ce352ed2caa8e433bd",
+        "IR-N16-N16-JB-3654691-resume-d2b96b346d.json": "b7a3b99fd7cb8b814f14c436a387429de5282bd2cd6517b459fbdda935f9486d",
+        "IR-N16-N16-JB-3699117-cover_letter-133f40dc3b.json": "ef54c7ef6f05457c0d5cac8ee23c28bc4dc0200b4848ddbbc8bd0b4f2c953ca6",
+        "IR-N16-N16-011-resume-8c16d05784.json": "86747d8f362d95d0bffc5e3ab0ad5c5a1ab458d61704126c87d465d613bcfbfe",
+        "IR-N16-N16-387-resume-80d3e8aac1.json": "965631749e9059f7d2be05324a4d4ad699ace082926cb62636bd31e09185f8f6",
+        "IR-N16-N16-126-cover_letter-5a86c6a439.json": "a91d277575efdcc0676d53d0d00e0d54fc5faf6bfffbd09fd949620cb2f2c755",
+        "IR-N16-N16-ENV-01-resume-1437e4edb1.json": "c92440cb7b9cfd5baeae18688c955fe0e9c5df72ae5e9a6e990a5a7d6fd5f52f",
+        "IR-N16-N16-Q-006-cover_letter-c7567c2253.json": "ddddf2a0c48e770f1b237954fc8bce2b5ff9b7eb61a45fdb5f1c5a06a5c1be23",
+        "IR-N16-N16-010-cover_letter-6d2bfad1c9.json": "a2a5111b5a01169892d0a1d2890c815a2d3f7f28c0c7f23614a535cb4203a454",
+        "IR-N16-N16-090-cover_letter-cff46a11ad.json": "d3e6764a8c556ba5c9b2b7a8da1468131ffaa19ae9fed995366b2c4608cf7583",
+        "IR-N16-N16-016-resume-0a95b6a987.json": "43115a49d58e6d34452c10063a4e63d22335746b855f90020ebe577633e6c1f6",
+        "IR-N16-N16-JB-3651012-resume-84acd134e3.json": "cba973b3eb6cdab50c7c0d0c0ee1a3b75f14aa014de9044bdae929ee8b425e40",
+        "IR-N16-N16-JB-3651199-cover_letter-5d9caf1ad2.json": "9d70b93bc118f4086b60767f4a268904fa0ca75688cc192288d7b9881ff9c9c5",
+        "IR-N16-N16-213-resume-263d8ffd68.json": "508ce8a31817db41927d7c995c102df912b802e288a2e06509a5b5b9c5a4d430",
+        "IR-N16-N16-308-cover_letter-1e8fb03908.json": "be69726caf55f303f2d9986bbe7ba1cabfdf97509997dda81fc980df45302024",
+        "IR-N16-N16-JB-3717583-cover_letter-343d84cb5f.json": "7fac4f9594f03bf55dfe9652f2a9031e82db62483eb5363b7f0d540d90f3a364",
+        "IR-N16-N16-JB-3712209-cover_letter-5a20ed1ac0.json": "408a8519f15d74a3db8d18fab35a2ffe6684386317dfd261bbf8d02ac67c1156",
+        "IR-N16-N16-010-resume-a1682063cc.json": "019490a25d1eb77d08542db62d8aec8a0e76279fd1a3969187497f7c5764c1b8",
+        "IR-N16-N16-JB-3657253-resume-bf941cb78d.json": "cce300f045f62cd8a523877752cfb29413265a78d9724db16b4f36b0b2f36106",
+        "IR-N16-N16-213-cover_letter-53b6ac97bd.json": "710bae54258ef529c7d83fe47a0ee92e59be89b95f4d3598911440677b5d71b8",
+        "IR-N16-N16-387-cover_letter-dcbd3dcb6f.json": "b9257e6bb68d90c774b32daeeb03650fccc75ff787269be4829a39a8329331eb"
+      },
+      "validatorPasses": 2,
+      "method": "Read exactPDFtext/content, full retainedvacancybodies, selectedroleholds and candidateprofile/evidence; opened everyactualrenderedPDFpage withview_image. Cover source-mention instruction corrected byauthor andfinalrender reinspected. Role/pay/formchecks remain separate from PDFqualitypass."
+    }
+  ]
+}
