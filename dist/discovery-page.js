@@ -12,5 +12,13 @@
  $('discovery-jobs').onclick=async e=>{const b=e.target.closest('[data-dismiss]');if(!b)return;b.disabled=true;try{await C.request({action:'dismiss',key:b.dataset.dismiss});await load();}catch(error){$('discovery-status').textContent=error.message;b.disabled=false;}};
  $('collect').onclick=async()=>{const b=$('collect');b.disabled=true;let cursor=0,checked=0,problems=0;try{do{const r=await C.request({tool:'career_collect_sources',arguments:{cursor}});checked+=r.results.length;problems+=r.results.filter(s=>!['success'].includes(s.state)).length;cursor=r.nextCursor;$('discovery-status').textContent='Checked '+checked+' of '+r.totalSources+' sources…';}while(cursor!==null);await C.request({tool:'career_discovery_run_result',arguments:{runId:'browser-'+crypto.randomUUID(),state:problems?'partial':'success',message:'Public sources checked from the app. '+problems+' sources were partial, unavailable or unsupported. Email alerts were not checked by this button.'}});await load();$('discovery-status').textContent='Public-source check complete. '+problems+' sources need follow-up.';}catch(e){$('discovery-status').textContent=e.message+' Completed source results were retained; retrying will deduplicate imports.';}finally{b.disabled=false;}};
  $('export-discoveries').onclick=()=>{if(!data)return;const blob=new Blob([JSON.stringify({...data,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='Daniel_job_discoveries_'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+ const dateParts = new Intl.DateTimeFormat('en-CA', {timeZone:'America/Toronto', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
+ const getDatePart = type => dateParts.find(part => part.type === type).value;
+ const today = [getDatePart('year'), getDatePart('month'), getDatePart('day')].join('-');
+ const priorityJobs = $('priority-jobs');
+ if (priorityJobs) {
+   for (const job of priorityJobs.querySelectorAll('[data-deadline]')) job.hidden = job.dataset.deadline < today;
+   $('priority-empty').hidden = !!priorityJobs.querySelector('li:not([hidden])');
+ }
  await load();
 })();
