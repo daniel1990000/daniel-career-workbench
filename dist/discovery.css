@@ -15,3 +15,5 @@
 @media(max-width:560px){.priority-queue li{grid-template-columns:1.8rem minmax(0,1fr);gap:8px}.priority-queue li::before{min-height:1.8rem}.priority-queue article{padding:14px}}
 
 .priority-callout{padding:16px 20px;margin:14px 0;background:#e6f0e5;border-left:4px solid #286859}.priority-callout p{margin:5px 0 8px}
+
+.priority-resume{display:inline-block;margin:5px 0 0 10px;padding:5px}
