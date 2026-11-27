@@ -1,0 +1,11 @@
+.application-note{max-width:68ch;color:#455752}
+.application-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.application-links .button{margin:0}
+.application-filter{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0}
+.application-filter label{font-weight:650}
+.application-filter select{max-width:100%;min-height:42px;padding:6px 10px;font:inherit}
+.application-filter span{color:#36514b}
+.application-jumps{margin:8px 0 16px}
+.application-group h2 span{font-size:.58em;color:#36514b}
+.application-group[hidden]{display:none}
+.priority-queue li.application-card::before{content:attr(value)}
