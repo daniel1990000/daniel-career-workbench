@@ -1,16 +1,17 @@
 {
   "schema": 1,
+  "pdfCount": 11,
   "findings": [
     {
       "uid": "wcs109",
       "rank": 1,
       "file": "01-wcs109/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "f36d3ff486846885aa40a2edcf63994466aecd5047b79f63e29837b40d984f0c",
+      "sha256": "59b4e727acc64b65127c5c155932217cee30b72e6ec596408c183210f5783205",
       "pageCount": 1,
       "employer": "Wildlife Conservation Society Canada",
       "title": "Policy Research Assistant",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://maplestack.ca/jobs/wcscanada-org/policy-research-assistant + https://wcscanada.bamboohr.com/careers/109",
       "independent": true,
       "factualStatus": "passed",
@@ -18,20 +19,21 @@
       "pdfPagesInspected": [
         1
       ],
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "field-a-wcs109-resume-f36d3ff48684",
+      "receiptId": "nov27-summary-4-61-59b4e727acc6",
       "renderedPageRefs": [
         "review-a/wcs109-resume-1.png"
       ],
       "sourceReview": "Dissertation subject, stakeholder interviews, NVivo, credentials and freelance role facts checked. Impact assessment and conservation policy are prospective. Vacancy duties substantiated by the MapleStack advertisement and its BambooHR link.",
       "validator": {
         "status": "passed",
-        "sha256": "f36d3ff486846885aa40a2edcf63994466aecd5047b79f63e29837b40d984f0c",
+        "sha256": "59b4e727acc64b65127c5c155932217cee30b72e6ec596408c183210f5783205",
         "pageCount": 1,
-        "receiptId": "field-a-wcs109-resume-f36d3ff48684",
+        "receiptId": "nov27-summary-4-61-59b4e727acc6",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "documentKind": "resume"
     },
     {
       "uid": "wcs109",
@@ -70,11 +72,11 @@
       "rank": 2,
       "file": "02-mott1377745057/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "bde3fa428cbf2826d75998ee7d7113c2d9ea4942f3f132fda8d2886e7e6c00da",
+      "sha256": "c1dd79d413adf5039f5451c38765c3f2d373c8ac6065e441872507f0044a4f1c",
       "pageCount": 1,
       "employer": "Mott MacDonald",
       "title": "Graduate Climate Change and Sustainability Specialist",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://apply.mottmac.com/job/Toronto-Graduate-Climate-Change-and-Sustainability-Specialist-2027-ON/1377745057/ + https://apply.mottmac.com/job/Toronto-Graduate-Climate-Change-and-Sustainability-Specialist-2027-ON/1377745057/",
       "independent": true,
       "factualStatus": "passed",
@@ -82,31 +84,32 @@
       "pdfPagesInspected": [
         1
       ],
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "field-a-mott1377745057-resume-bde3fa428cbf",
+      "receiptId": "nov27-summary-4-62-c1dd79d413ad",
       "renderedPageRefs": [
         "review-a/mott1377745057-resume-1.png"
       ],
       "sourceReview": "Academic policy and SPSS methods, dates, Excel, PowerPoint and paid AI review are supported. The official posting lists research, data and reporting duties. No GHG accounting or retroactive credit for a related undergraduate degree is asserted.",
       "validator": {
         "status": "passed",
-        "sha256": "bde3fa428cbf2826d75998ee7d7113c2d9ea4942f3f132fda8d2886e7e6c00da",
+        "sha256": "c1dd79d413adf5039f5451c38765c3f2d373c8ac6065e441872507f0044a4f1c",
         "pageCount": 1,
-        "receiptId": "field-a-mott1377745057-resume-bde3fa428cbf",
+        "receiptId": "nov27-summary-4-62-c1dd79d413ad",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "documentKind": "resume"
     },
     {
       "uid": "onterris9037",
       "rank": 5,
       "file": "05-onterris9037/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "686a514573f775c927f1eac82b40f78a29ae2f31845eb048a9500687e6aa0ed3",
+      "sha256": "a42a37a5c4434b861700d0040b420bc885124952ebf772c6a54ebc72a7c8c492",
       "pageCount": 1,
       "employer": "Onterris",
       "title": "Junior GIS Analyst",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://mycambridge.ca/jobs/junior-gis-analyst-5882877 + https://onterris.wd1.myworkdayjobs.com/ONT/job/CAN-Alberta-Calgary/Junior-GIS-Analyst_R9037",
       "independent": true,
       "factualStatus": "passed",
@@ -114,31 +117,32 @@
       "pdfPagesInspected": [
         1
       ],
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "field-a-onterris9037-resume-686a514573f7",
+      "receiptId": "nov27-summary-4-63-a42a37a5c443",
       "renderedPageRefs": [
         "review-a/onterris9037-resume-1.png"
       ],
       "sourceReview": "GIS projects and remote-sensing methods match the candidate material, including Halytsyniv Forest, Sentinel-2 dates, and Virunga. Work is presented as academic and the paid experience as AI review. R9037 geospatial duties match the connection drawn in the profile.",
       "validator": {
         "status": "passed",
-        "sha256": "686a514573f775c927f1eac82b40f78a29ae2f31845eb048a9500687e6aa0ed3",
+        "sha256": "a42a37a5c4434b861700d0040b420bc885124952ebf772c6a54ebc72a7c8c492",
         "pageCount": 1,
-        "receiptId": "field-a-onterris9037-resume-686a514573f7",
+        "receiptId": "nov27-summary-4-63-a42a37a5c443",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "documentKind": "resume"
     },
     {
       "uid": "ymca3e862131615bdb7d",
       "rank": 6,
       "file": "06-ymca3e862131615bdb7d/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "c3660b7a3210237f362d3baa5b8d5be67cc907580f481925215bfb68f33d8603",
+      "sha256": "7e0c029ab414c446cf2d800f3b79ea964ef11fc75484010e3fc9ba3474ee8dcf",
       "pageCount": 1,
       "employer": "YMCA of Greater Toronto",
       "title": "Research and Development Analyst",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=3e862131615bdb7d + https://ca.indeed.com/viewjob?jk=3e862131615bdb7d",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -147,18 +151,18 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "reviewer": "/root/pdf_review_middle",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-Field-06-resume-c3660b7a3210",
+      "receiptId": "nov27-summary-4-64-7e0c029ab414",
       "renderedPageRefs": [
         "field_batch/review-b/06-1.png"
       ],
       "sourceReview": "The SPSS cross-tabulations, Pearson chi-square, interviews and NVivo are clearly identified as coursework and dissertation research. The transfer to feedback and program analysis is supported by the YMCA advert. Compared exact PDF extraction to the candidate evidence and vacancy duties. Inspected the actual rendered page for overlap, clipping, missing glyphs and legibility.",
       "validator": {
         "status": "passed",
-        "sha256": "c3660b7a3210237f362d3baa5b8d5be67cc907580f481925215bfb68f33d8603",
+        "sha256": "7e0c029ab414c446cf2d800f3b79ea964ef11fc75484010e3fc9ba3474ee8dcf",
         "pageCount": 1,
-        "receiptId": "IR-Field-06-resume-c3660b7a3210",
+        "receiptId": "nov27-summary-4-64-7e0c029ab414",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
       }
     },
@@ -167,11 +171,11 @@
       "rank": 8,
       "file": "08-barb4495050522/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "ea0dd6ddf0027cc9da4307a63324aa87142b1e7c703c2277118bd07f24b24e5e",
+      "sha256": "736852f0d3a84d984a89c7d83be6719ae96b735aa205f7711ed56692400b9434",
       "pageCount": 1,
       "employer": "BarBurrito",
       "title": "Digital Marketing Coordinator",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.linkedin.com/jobs/view/digital-marketing-coordinator-at-barburrito-restaurants-inc-4495050522 + https://ca.linkedin.com/jobs/view/digital-marketing-coordinator-at-barburrito-restaurants-inc-4495050522",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -180,18 +184,18 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "reviewer": "/root/pdf_review_middle",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-Field-08-resume-ea0dd6ddf002",
+      "receiptId": "nov27-summary-4-65-736852f0d3a8",
       "renderedPageRefs": [
         "field_batch/review-b/08-1.png"
       ],
       "sourceReview": "Paid website delivery and quality review support the role’s site updates and agency quality checks. Limited client campaign work and BA are documented. No agency, loyalty, restaurant or advertising-platform tenure is claimed. Compared exact PDF extraction to the candidate evidence and vacancy duties. Inspected the actual rendered page for overlap, clipping, missing glyphs and legibility.",
       "validator": {
         "status": "passed",
-        "sha256": "ea0dd6ddf0027cc9da4307a63324aa87142b1e7c703c2277118bd07f24b24e5e",
+        "sha256": "736852f0d3a84d984a89c7d83be6719ae96b735aa205f7711ed56692400b9434",
         "pageCount": 1,
-        "receiptId": "IR-Field-08-resume-ea0dd6ddf002",
+        "receiptId": "nov27-summary-4-65-736852f0d3a8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
       }
     },
@@ -200,11 +204,11 @@
       "rank": 9,
       "file": "09-options4495013917/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "f7b488a9fcc6d875d4eb96df4badef9d42b84aac18c3d5f746105915e44371c6",
+      "sha256": "ce077f8f7d8a6b07f18e5927f3702ee888fc2088d1998c8febaabba7baccd9cb",
       "pageCount": 1,
       "employer": "Options Consulting Solutions",
       "title": "Digital Content & Marketing Coordinator",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/options-consulting-solutions/jobs/digital-marketing-coordinator-6979980 + https://ca.linkedin.com/jobs/view/digital-marketing-coordinator-at-options-consulting-solutions-4495013917",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -213,18 +217,18 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "reviewer": "/root/pdf_review_middle",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-Field-09-resume-f7b488a9fcc6",
+      "receiptId": "nov27-summary-4-66-ce077f8f7d8a",
       "renderedPageRefs": [
         "field_batch/review-b/09-1.png"
       ],
       "sourceReview": "The paid WordPress project descriptions support site content upkeep and proofreading. Enterprise CMS and email-platform experience are screening gaps and are not asserted. Compared exact PDF extraction to the candidate evidence and vacancy duties. Inspected the actual rendered page for overlap, clipping, missing glyphs and legibility.",
       "validator": {
         "status": "passed",
-        "sha256": "f7b488a9fcc6d875d4eb96df4badef9d42b84aac18c3d5f746105915e44371c6",
+        "sha256": "ce077f8f7d8a6b07f18e5927f3702ee888fc2088d1998c8febaabba7baccd9cb",
         "pageCount": 1,
-        "receiptId": "IR-Field-09-resume-f7b488a9fcc6",
+        "receiptId": "nov27-summary-4-66-ce077f8f7d8a",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
       }
     },
@@ -233,15 +237,15 @@
       "rank": 10,
       "file": "10-altis31289/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "611b80905406993081e80909073f97eb4d8a4cadd43b99f8aa03f1c9915c6cad",
+      "sha256": "2d230214bf8412c5c813cdac2370f92d71de4af8c29cc4db192c9b84cbc80499",
       "pageCount": 1,
       "employer": "Altis Recruitment",
       "title": "Information Management Administrator",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobportal.altis.com/jobs/31289/administrative-assistant + https://jobportal.altis.com/jobs/31289/administrative-assistant",
       "author": "/root",
-      "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-Field-altis31289-611b809054",
+      "reviewer": "/root/summary_other",
+      "receiptId": "IR-SUMMARY-05-67-2d230214bf84",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -254,26 +258,28 @@
       "sourceReview": "Compared with employer requisition 31289 and current v15 candidate records. Client requests, approvals, revisions, source checks and Excel are substantiated; public-sector approvals are framed as target duties and budget or journal entry experience is not claimed. Inspected the full rendered page for legibility, spacing, reading order, and clipping.",
       "validator": {
         "status": "passed",
-        "sha256": "611b80905406993081e80909073f97eb4d8a4cadd43b99f8aa03f1c9915c6cad",
+        "sha256": "2d230214bf8412c5c813cdac2370f92d71de4af8c29cc4db192c9b84cbc80499",
         "pageCount": 1,
-        "receiptId": "IR-Field-altis31289-611b809054",
+        "receiptId": "IR-SUMMARY-05-67-2d230214bf84",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "inspectionNote": "Independently checked revised summary against candidate and posting evidence and reviewed a raster render of the exact one-page PDF; confirmed body text is preserved from prior version.",
+      "documentKind": "resume"
     },
     {
       "uid": "pharm934de36c2a34063c",
       "rank": 11,
       "file": "11-pharm934de36c2a34063c/Daniel_Spurr_resume.pdf",
       "kind": "resume",
-      "sha256": "5b797d87dde33eacda25641f2723472cc5c3bb7675b529e97687f6e107190c3d",
+      "sha256": "9d234c740afadbe856deb28adc8195aafb447741ae7bf7399f7793698f519307",
       "pageCount": 1,
       "employer": "Pharmasave Markham",
       "title": "Pharmacy Assistant",
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=934de36c2a34063c + https://ca.indeed.com/viewjob?jk=934de36c2a34063c",
       "author": "/root",
-      "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-Field-pharm934de36c2a34063c-5b797d87dd",
+      "reviewer": "/root/summary_other",
+      "receiptId": "IR-SUMMARY-05-68-9d234c740afa",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -286,9 +292,69 @@
       "sourceReview": "Compared with the Pharmasave Markham advert and current v15 facts. The profile relates source and procedure checks to learning prescription processing and inventory without claiming pharmacy, retail, or cash-handling experience. Inspected the full rendered page for legibility, spacing, reading order, and clipping.",
       "validator": {
         "status": "passed",
-        "sha256": "5b797d87dde33eacda25641f2723472cc5c3bb7675b529e97687f6e107190c3d",
+        "sha256": "9d234c740afadbe856deb28adc8195aafb447741ae7bf7399f7793698f519307",
         "pageCount": 1,
-        "receiptId": "IR-Field-pharm934de36c2a34063c-5b797d87dd",
+        "receiptId": "IR-SUMMARY-05-68-9d234c740afa",
+        "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+      },
+      "inspectionNote": "Independently checked revised summary against candidate and posting evidence and reviewed a raster render of the exact one-page PDF; confirmed body text is preserved from prior version.",
+      "documentKind": "resume"
+    },
+    {
+      "file": "04-smurfit69616/Daniel_Spurr_resume.pdf",
+      "uid": "8916eb1d2d1edbfd7da5",
+      "sha256": "cf9abe9a706611bc578ee1afd1347edc81f7623f3463688ba4fa846a640cc9fa",
+      "pageCount": 1,
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "vacancyEvidenceRef": "https://emplois.ca.indeed.com/viewjob?jk=eb5045e3ae9a0351 + authoring/search_november16/selected.json#N16-ENV-02",
+      "author": "/root",
+      "reviewer": "/root/summary_other",
+      "receiptId": "IR-SUMMARY-05-69-cf9abe9a7066",
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "pdfPagesInspected": [
+        1
+      ],
+      "inspectionNote": "Independently checked revised summary against candidate and posting evidence and reviewed a raster render of the exact one-page PDF; confirmed body text is preserved from prior version.",
+      "kind": "resume",
+      "documentKind": "resume",
+      "employer": "Smurfit Westrock",
+      "title": "Environmental Coordinator",
+      "validator": {
+        "status": "passed",
+        "sha256": "cf9abe9a706611bc578ee1afd1347edc81f7623f3463688ba4fa846a640cc9fa",
+        "pageCount": 1,
+        "receiptId": "IR-SUMMARY-05-69-cf9abe9a7066",
+        "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+      }
+    },
+    {
+      "file": "03-clear52267/Daniel_Spurr_resume.pdf",
+      "uid": "6209a362dd751e805a89",
+      "sha256": "dfa7a377397c9c5fe2038bc8d9af2bf4ae00b3ec3e1af3df8e8ab77fc025546f",
+      "pageCount": 1,
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+      "vacancyEvidenceRef": "https://www.clearbluemarkets.com/clearblue-open-positions/junior-analyst-clean-fuel-regulations-data-toronto + authoring/search_november16/selected.json#N16-ENV-03",
+      "author": "/root",
+      "reviewer": "/root/summary_other",
+      "receiptId": "IR-SUMMARY-05-70-dfa7a377397c",
+      "independent": true,
+      "factualStatus": "passed",
+      "visualStatus": "passed",
+      "pdfPagesInspected": [
+        1
+      ],
+      "inspectionNote": "Independently checked revised summary against candidate and posting evidence and reviewed a raster render of the exact one-page PDF; confirmed body text is preserved from prior version.",
+      "kind": "resume",
+      "documentKind": "resume",
+      "employer": "ClearBlue Markets",
+      "title": "Junior Analyst, Clean Fuel Regulations & Data",
+      "validator": {
+        "status": "passed",
+        "sha256": "dfa7a377397c9c5fe2038bc8d9af2bf4ae00b3ec3e1af3df8e8ab77fc025546f",
+        "pageCount": 1,
+        "receiptId": "IR-SUMMARY-05-70-dfa7a377397c",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
       }
     }

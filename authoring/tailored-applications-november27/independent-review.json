@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "pdfCount": 53,
   "findings": [
     {
       "rank": 1,
@@ -8,9 +9,9 @@
       "kind": "resume",
       "employer": "Bluffer’s Park Marina",
       "title": "Administrative Assistant",
-      "sha256": "0e8d5782369f10a58abe64462097b8cc53656303554d07b4112650d86a75dcbb",
+      "sha256": "167012f8e075f26e84dabbe851a7641c6a6c6f67a275eb304a29ac116c98ae95",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=ec198d959ca55b4e",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -21,18 +22,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-01-resume-0e8d5782369f",
+      "receiptId": "summary-1-01-167012f8e075",
       "renderedPageRefs": [
-        "review-a/01-resume-1.png"
+        "review-1/01-1.png"
       ],
-      "sourceReview": "Client enquiries and record handling tied to two paid website projects and freelance documentation.",
+      "sourceReview": "Two paid client projects and review correction records support the office and follow-up emphasis.",
       "validator": {
         "status": "passed",
-        "sha256": "0e8d5782369f10a58abe64462097b8cc53656303554d07b4112650d86a75dcbb",
+        "sha256": "167012f8e075f26e84dabbe851a7641c6a6c6f67a275eb304a29ac116c98ae95",
         "pageCount": 1,
-        "receiptId": "fifty-a-01-resume-0e8d5782369f",
+        "receiptId": "summary-1-01-167012f8e075",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "0e8d5782369f10a58abe64462097b8cc53656303554d07b4112650d86a75dcbb",
+      "summary": "Administrative support candidate with paid experience tracking client enquiries and revisions on two WordPress projects. Gathered missing details, recorded decisions and checked the final pages against what each client approved. Freelance review work adds experience keeping clear correction records and working across different deadlines. Uses Word, Outlook and Excel to organize information and support follow-up.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 2,
@@ -41,9 +48,9 @@
       "kind": "resume",
       "employer": "Shoppers Drug Mart",
       "title": "Pharmacy Assistant, Day",
-      "sha256": "1b09f822ceed91e1654b9d7da98e131e9fc8d215307dfd5290a77904b25c075e",
+      "sha256": "a7f3ab6a77c8b8986372eb31affcc8ec3048d0cbe86f9b908cdecb6a45b9d534",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=6dd48d7326c2574d",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -54,18 +61,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-02-resume-1b09f822ceed",
+      "receiptId": "summary-1-02-a7f3ab6a77c8",
       "renderedPageRefs": [
-        "review-a/02-resume-1.png"
+        "review-1/02-1.png"
       ],
-      "sourceReview": "Documentation and procedure-checking are supported, and profile describes pharmacy workflows as learning goals.",
+      "sourceReview": "Paid review and client project evidence support the procedural and handoff focus relevant to the pharmacy assistant advert.",
       "validator": {
         "status": "passed",
-        "sha256": "1b09f822ceed91e1654b9d7da98e131e9fc8d215307dfd5290a77904b25c075e",
+        "sha256": "a7f3ab6a77c8b8986372eb31affcc8ec3048d0cbe86f9b908cdecb6a45b9d534",
         "pageCount": 1,
-        "receiptId": "fifty-a-02-resume-1b09f822ceed",
+        "receiptId": "summary-1-02-a7f3ab6a77c8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "1b09f822ceed91e1654b9d7da98e131e9fc8d215307dfd5290a77904b25c075e",
+      "summary": "Freelance quality reviewer with experience checking figures, written entries and source information against detailed instructions. Records discrepancies and writes corrections that another reviewer can verify. Managed changes and responded to questions on two paid client website projects. Brings experience in accurate documentation, clear handoffs and learning different procedures across assignments.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 3,
@@ -74,9 +87,9 @@
       "kind": "resume",
       "employer": "Hygge Energy",
       "title": "Administrative Assistant",
-      "sha256": "fc2f7f33d538b461a2e8897aaba7301af547117baef84e73e18cfcd3d7b41f4c",
+      "sha256": "800aa4f7fe8d5fe907062e23d717fbc0bf394018c6bef4746e98f0be51d762a8",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.jobbank.gc.ca/jobsearch/jobposting/50756455",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -87,18 +100,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-03-resume-fc2f7f33d538",
+      "receiptId": "summary-1-03-800aa4f7fe8d",
       "renderedPageRefs": [
-        "review-a/03-resume-1.png"
+        "review-1/03-1.png"
       ],
-      "sourceReview": "The office support profile is grounded in freelance client follow-up, revision tracking and review documentation.",
+      "sourceReview": "The paid client project and Outlier evidence support document review and request tracking. Confirmed Office skills are retained.",
       "validator": {
         "status": "passed",
-        "sha256": "fc2f7f33d538b461a2e8897aaba7301af547117baef84e73e18cfcd3d7b41f4c",
+        "sha256": "800aa4f7fe8d5fe907062e23d717fbc0bf394018c6bef4746e98f0be51d762a8",
         "pageCount": 1,
-        "receiptId": "fifty-a-03-resume-fc2f7f33d538",
+        "receiptId": "summary-1-03-800aa4f7fe8d",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "fc2f7f33d538b461a2e8897aaba7301af547117baef84e73e18cfcd3d7b41f4c",
+      "summary": "Business graduate with paid experience in client correspondence, document review and tracking open requests. Built two WordPress websites, recorded feedback and verified approved changes before publication. At Outlier, checked written work and numerical details against source material and documented issues for project leads. Familiar with Word, Outlook and Excel, including PivotTables and VLOOKUP.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 4,
@@ -107,9 +126,9 @@
       "kind": "resume",
       "employer": "Centurion Asset Management",
       "title": "Junior Project Coordinator",
-      "sha256": "20f68294f0ba18bc543e817e125a0cafba3dcdf001f7cb6ac5951fc65337a4b3",
+      "sha256": "f76447d3bfee42d3d6f4efcc138114edc400359d0f7dc4a4f5a62ffe864888d8",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://vaughanontario.com/jobs/junior-project-coordinator-3263863",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -120,18 +139,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-04-resume-20f68294f0ba",
+      "receiptId": "summary-1-04-f76447d3bfee",
       "renderedPageRefs": [
-        "review-a/04-resume-1.png"
+        "review-1/04-1.png"
       ],
-      "sourceReview": "Project records and follow-up are framed as transferable from paid website projects.",
+      "sourceReview": "The two client project launches and concurrent Outlier assignments support this junior project coordination summary.",
       "validator": {
         "status": "passed",
-        "sha256": "20f68294f0ba18bc543e817e125a0cafba3dcdf001f7cb6ac5951fc65337a4b3",
+        "sha256": "f76447d3bfee42d3d6f4efcc138114edc400359d0f7dc4a4f5a62ffe864888d8",
         "pageCount": 1,
-        "receiptId": "fifty-a-04-resume-20f68294f0ba",
+        "receiptId": "summary-1-04-f76447d3bfee",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "20f68294f0ba18bc543e817e125a0cafba3dcdf001f7cb6ac5951fc65337a4b3",
+      "summary": "Business graduate with experience taking two paid client projects from brief to launch. Tracked requests, approvals and outstanding issues, then checked completed changes against the brief. At Outlier, recorded discrepancies and handled assignments with different deadlines and specifications. Brings practical experience organizing project information, communicating changes and following work through to completion.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 5,
@@ -140,9 +165,9 @@
       "kind": "resume",
       "employer": "Terry Fox Foundation",
       "title": "Coordinator, Marketing and Communications",
-      "sha256": "bd8c465941cd52cb03b3064163bc938909cb8ba32db194503616605c00c1f409",
+      "sha256": "218713cf2457e65009a73922386059eb7aab2643c93e807302c5ca51332afa65",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://cdn.terryfox.org/wp-content/uploads/2026/11/Coordinator-Marketing-Communications-North-York-ON.pdf",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -153,18 +178,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-05-resume-bd8c465941cd",
+      "receiptId": "summary-1-05-218713cf2457",
       "renderedPageRefs": [
-        "review-a/05-resume-1.png"
+        "review-1/05-1.png"
       ],
-      "sourceReview": "WordPress content, client feedback, citation checks and marketing education verified for resume and letter.",
+      "sourceReview": "The confirmed marketing degree, paid website copy and client feedback, and review background support the editorial and campaign transfer.",
       "validator": {
         "status": "passed",
-        "sha256": "bd8c465941cd52cb03b3064163bc938909cb8ba32db194503616605c00c1f409",
+        "sha256": "218713cf2457e65009a73922386059eb7aab2643c93e807302c5ca51332afa65",
         "pageCount": 1,
-        "receiptId": "fifty-a-05-resume-bd8c465941cd",
+        "receiptId": "summary-1-05-218713cf2457",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "bd8c465941cd52cb03b3064163bc938909cb8ba32db194503616605c00c1f409",
+      "summary": "Marketing graduate with paid experience writing and updating WordPress content for two businesses. Worked from client briefs, incorporated feedback and checked approved changes before publication. As a freelance reviewer, verified facts, figures and references and explained required corrections. Combines hands-on web publishing with the editorial checks needed to keep public-facing campaign material accurate.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 5,
@@ -206,9 +237,9 @@
       "kind": "resume",
       "employer": "SimpliCare Medical Clinics",
       "title": "Medical Administrative Assistant",
-      "sha256": "1a934ca96e52a40b023f1a07d2972b2db0e9a8f7e4273166ea2f0589a2e72dbe",
+      "sha256": "b12f84eb54a70b75f93ca397d5ef3dfe021568c8fd5c17f75dd44f8ccaa3e1cb",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=7bbfde126fdeb9cc",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -219,18 +250,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-06-resume-1a934ca96e52",
+      "receiptId": "summary-1-06-b12f84eb54a7",
       "renderedPageRefs": [
-        "review-a/06-resume-1.png"
+        "review-1/06-1.png"
       ],
-      "sourceReview": "Appointment and document work described as prospective, without claiming clinical office experience.",
+      "sourceReview": "The summary emphasizes verified client communication, repeatable review and software comfort for a medical support environment.",
       "validator": {
         "status": "passed",
-        "sha256": "1a934ca96e52a40b023f1a07d2972b2db0e9a8f7e4273166ea2f0589a2e72dbe",
+        "sha256": "b12f84eb54a70b75f93ca397d5ef3dfe021568c8fd5c17f75dd44f8ccaa3e1cb",
         "pageCount": 1,
-        "receiptId": "fifty-a-06-resume-1a934ca96e52",
+        "receiptId": "summary-1-06-b12f84eb54a7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "1a934ca96e52a40b023f1a07d2972b2db0e9a8f7e4273166ea2f0589a2e72dbe",
+      "summary": "Administrative support candidate with paid experience responding to client questions, following up on missing information and tracking changes. As a freelance reviewer, checked written records and figures against source documents and recorded the corrections. Comfortable organizing correspondence in Word and Outlook and keeping spreadsheet information clear for the next person handling a request.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 7,
@@ -239,9 +276,9 @@
       "kind": "resume",
       "employer": "Green Infrastructure Partners",
       "title": "Materials Coordinator",
-      "sha256": "e2d4c733cce9db7a77ee172320c00d50ff4ba07208af2b6b4d8f93b6dc8d8017",
+      "sha256": "bcd97727fbb8000076015d260eaf9f7d1ee83ffe68aee147ace020d577a9a23a",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://gipi.wd3.myworkdayjobs.com/Careers/job/Markham-ON/Materials-Coordinator_R10361",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -252,18 +289,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-07-resume-e2d4c733cce9",
+      "receiptId": "summary-1-07-bcd97727fbb8",
       "renderedPageRefs": [
-        "review-a/07-resume-1.png"
+        "review-1/07-1.png"
       ],
-      "sourceReview": "Revised final profile presents Excel comfort and checking figures against sources in freelance work as separate supported facts.",
+      "sourceReview": "The confirmed figures and discrepancy review are kept distinct from separately confirmed Excel skills.",
       "validator": {
         "status": "passed",
-        "sha256": "e2d4c733cce9db7a77ee172320c00d50ff4ba07208af2b6b4d8f93b6dc8d8017",
+        "sha256": "bcd97727fbb8000076015d260eaf9f7d1ee83ffe68aee147ace020d577a9a23a",
         "pageCount": 1,
-        "receiptId": "fifty-a-07-resume-e2d4c733cce9",
+        "receiptId": "summary-1-07-bcd97727fbb8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "e2d4c733cce9db7a77ee172320c00d50ff4ba07208af2b6b4d8f93b6dc8d8017",
+      "summary": "Operations support candidate with experience checking quantities and figures against reference information in paid review work. Logged discrepancies for project leads and worked across assignments with different instructions and deadlines. On two paid client projects, tracked revisions and checked completed work against approvals. Uses Excel PivotTables and VLOOKUP to organize and compare information.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 8,
@@ -272,9 +315,9 @@
       "kind": "resume",
       "employer": "Junction Collective",
       "title": "Account Coordinator",
-      "sha256": "3770549b2aa8e0c152f46be6174018f859db5d5b6e70422d5acd51aadfd473f7",
+      "sha256": "12acebccb149e2514057b3a4a3e36444b9d15126ce677d342ee089fb9cd34962",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/junction-collective/jobs/account-coordinator-4106540",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -285,18 +328,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-08-resume-3770549b2aa8",
+      "receiptId": "summary-1-08-12acebccb149",
       "renderedPageRefs": [
-        "review-a/08-resume-1.png"
+        "review-1/08-1.png"
       ],
-      "sourceReview": "Agency project support framed through client briefs, edits and approvals on paid website projects.",
+      "sourceReview": "Two paid WordPress projects support coordinating feedback, and paid review supports quality checks for an agency account role.",
       "validator": {
         "status": "passed",
-        "sha256": "3770549b2aa8e0c152f46be6174018f859db5d5b6e70422d5acd51aadfd473f7",
+        "sha256": "12acebccb149e2514057b3a4a3e36444b9d15126ce677d342ee089fb9cd34962",
         "pageCount": 1,
-        "receiptId": "fifty-a-08-resume-3770549b2aa8",
+        "receiptId": "summary-1-08-12acebccb149",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "3770549b2aa8e0c152f46be6174018f859db5d5b6e70422d5acd51aadfd473f7",
+      "summary": "Marketing graduate with hands-on experience coordinating feedback and approvals on two paid WordPress projects. Gathered requirements directly from each client, incorporated content revisions and checked approved changes before launch. Paid review work adds experience spotting inconsistencies and documenting fixes. Brings a practical understanding of how briefs, feedback and quality checks shape the work a client receives.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 9,
@@ -305,9 +354,9 @@
       "kind": "resume",
       "employer": "Shoppers Drug Mart Central Pharmacy Services",
       "title": "Pharmacy Assistant",
-      "sha256": "d162ce2e54c28458ad1c4710bb23588f8925d8a4b321e60c17303843d8dd79e5",
+      "sha256": "99e54e20db783bf34f6f14b2c085a407c29623a3ea3c24868c98ea11c9607257",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.shoppersdrugmart.ca/pharmacy-assistant-cps/job/R2000698477",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -318,18 +367,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-09-resume-d162ce2e54c2",
+      "receiptId": "summary-1-09-99e54e20db78",
       "renderedPageRefs": [
-        "review-a/09-resume-1.png"
+        "review-1/09-1.png"
       ],
-      "sourceReview": "Central Pharmacy Services packaging workflow discussed as prospective work, with verified documentation and procedure skills.",
+      "sourceReview": "Source checking, procedures and documentation are grounded in review and project work for the official afternoon CPS advert.",
       "validator": {
         "status": "passed",
-        "sha256": "d162ce2e54c28458ad1c4710bb23588f8925d8a4b321e60c17303843d8dd79e5",
+        "sha256": "99e54e20db783bf34f6f14b2c085a407c29623a3ea3c24868c98ea11c9607257",
         "pageCount": 1,
-        "receiptId": "fifty-a-09-resume-d162ce2e54c2",
+        "receiptId": "summary-1-09-99e54e20db78",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "d162ce2e54c28458ad1c4710bb23588f8925d8a4b321e60c17303843d8dd79e5",
+      "summary": "Freelance reviewer accustomed to following written procedures, checking records and documenting discrepancies for another person to verify. At Outlier, worked across assignments with different specifications and deadlines. On paid client projects, kept track of requests and checked completed changes against the approved instructions. Uses Excel to organize information and make handoffs clear.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 10,
@@ -338,9 +393,9 @@
       "kind": "resume",
       "employer": "Walmart Canada",
       "title": "Pharmacy Assistant",
-      "sha256": "d27f64adbb5aeaf95ae4532a9f334b8bbb84ea62dc304b23f21adc6fd8c5cf2a",
+      "sha256": "f7490558b963c3e39ca48cc6188c339fced004f801c44e707cda561be25d6124",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.walmart.ca/job/markham/pharmacy-assistant/4853/102857372416",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -351,18 +406,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-10-resume-d27f64adbb5a",
+      "receiptId": "summary-1-10-f7490558b963",
       "renderedPageRefs": [
-        "review-a/10-resume-1.png"
+        "review-1/10-1.png"
       ],
-      "sourceReview": "Copper Creek pharmacy procedures are learning goals, with verified review, source checking and documentation skills.",
+      "sourceReview": "The paid review and website examples substantiate accurate record checks and adapting to written procedures.",
       "validator": {
         "status": "passed",
-        "sha256": "d27f64adbb5aeaf95ae4532a9f334b8bbb84ea62dc304b23f21adc6fd8c5cf2a",
+        "sha256": "f7490558b963c3e39ca48cc6188c339fced004f801c44e707cda561be25d6124",
         "pageCount": 1,
-        "receiptId": "fifty-a-10-resume-d27f64adbb5a",
+        "receiptId": "summary-1-10-f7490558b963",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "d27f64adbb5aeaf95ae4532a9f334b8bbb84ea62dc304b23f21adc6fd8c5cf2a",
+      "summary": "Paid quality review experience checking figures, written entries and reference material, with a focus on ensuring details agree before work is passed on. Logged errors for project leads and explained the corrections. Tracked updates for two business clients and checked the approved changes before launch. Brings careful record checking and experience adapting to written procedures.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 11,
@@ -371,9 +432,9 @@
       "kind": "resume",
       "employer": "Beyond Canada International Consulting",
       "title": "Administrative Assistant",
-      "sha256": "22a4d31f354a2a6ff430de25dc47cf0fcbbd329977c279c569ecb828f080c593",
+      "sha256": "8bdac718eb445b453f915cc069b3b6e258c6323f0b83b70c03db422f781e744a",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=a06a4ee231a252b8",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -384,18 +445,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-11-resume-22a4d31f354a",
+      "receiptId": "summary-1-11-8bdac718eb44",
       "renderedPageRefs": [
-        "review-a/11-resume-1.png"
+        "review-1/11-1.png"
       ],
-      "sourceReview": "File organization and follow-up are supported as transferable from paid project revisions and review documentation.",
+      "sourceReview": "The paid project records, client follow-up and checking figures support administrative file handling.",
       "validator": {
         "status": "passed",
-        "sha256": "22a4d31f354a2a6ff430de25dc47cf0fcbbd329977c279c569ecb828f080c593",
+        "sha256": "8bdac718eb445b453f915cc069b3b6e258c6323f0b83b70c03db422f781e744a",
         "pageCount": 1,
-        "receiptId": "fifty-a-11-resume-22a4d31f354a",
+        "receiptId": "summary-1-11-8bdac718eb44",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "22a4d31f354a2a6ff430de25dc47cf0fcbbd329977c279c569ecb828f080c593",
+      "summary": "Administrative support candidate with paid experience organizing client requests and following up when a file or decision is incomplete. Tracked revisions for two businesses, checked approved changes and kept a written record of outstanding work. At Outlier, checked figures and written information against source material. Comfortable with Word, Outlook, Excel and written correspondence.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 12,
@@ -404,9 +471,9 @@
       "kind": "resume",
       "employer": "Brown & Beattie",
       "title": "Workplace Experience Coordinator",
-      "sha256": "51982cf7566c347a399e80811a9df8983800d72064ffbb4b869006a9bcc01701",
+      "sha256": "fcba9ad83a10f6990eff99b49124e89951fde757eba1d4bcdfd8d7c8592ca742",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=e9e9046144fab14b",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -417,18 +484,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-12-resume-51982cf7566c",
+      "receiptId": "summary-1-12-fcba9ad83a10",
       "renderedPageRefs": [
-        "review-a/12-resume-1.png"
+        "review-1/12-1.png"
       ],
-      "sourceReview": "Office request handling is grounded in client enquiries and following approved website changes.",
+      "sourceReview": "The website project and review work evidence support the workplace request and handoff duties.",
       "validator": {
         "status": "passed",
-        "sha256": "51982cf7566c347a399e80811a9df8983800d72064ffbb4b869006a9bcc01701",
+        "sha256": "fcba9ad83a10f6990eff99b49124e89951fde757eba1d4bcdfd8d7c8592ca742",
         "pageCount": 1,
-        "receiptId": "fifty-a-12-resume-51982cf7566c",
+        "receiptId": "summary-1-12-fcba9ad83a10",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "51982cf7566c347a399e80811a9df8983800d72064ffbb4b869006a9bcc01701",
+      "summary": "Business graduate with paid experience fielding client questions and tracking requests through to completion. On two website projects, clarified what each business needed, recorded changes and checked the final work before launch. Freelance review adds experience documenting issues for handoff and managing overlapping deadlines. Familiar with Word, Outlook and Excel for workplace records and correspondence.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 13,
@@ -437,9 +510,9 @@
       "kind": "resume",
       "employer": "Stantec",
       "title": "Project Coordinator, Telecom",
-      "sha256": "a02ea300b34dd6a0d85f4691ead9b90d3fba53ed73c78ec669cdf673b848ecad",
+      "sha256": "213f931abc5e7e71f14f9da6fcec036cc375f285aadf86dab3ed51452bdfc6b2",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/stantec/jobs/project-coordinator-telecom-6789958",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -450,18 +523,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-13-resume-a02ea300b34d",
+      "receiptId": "summary-1-13-213f931abc5e",
       "renderedPageRefs": [
-        "review-a/13-resume-1.png"
+        "review-1/13-1.png"
       ],
-      "sourceReview": "Telecom coordination framed as an interest, with confirmed revision tracking and concurrent assignments.",
+      "sourceReview": "The brief, revision and launch sequence supports project milestone language and the separate paid review facts are supported.",
       "validator": {
         "status": "passed",
-        "sha256": "a02ea300b34dd6a0d85f4691ead9b90d3fba53ed73c78ec669cdf673b848ecad",
+        "sha256": "213f931abc5e7e71f14f9da6fcec036cc375f285aadf86dab3ed51452bdfc6b2",
         "pageCount": 1,
-        "receiptId": "fifty-a-13-resume-a02ea300b34d",
+        "receiptId": "summary-1-13-213f931abc5e",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "a02ea300b34dd6a0d85f4691ead9b90d3fba53ed73c78ec669cdf673b848ecad",
+      "summary": "Project support candidate with experience tracking client requests, revisions and delivery milestones on two paid WordPress projects. Followed up on open decisions and checked that completed work reflected the latest approvals. At Outlier, handled concurrent assignments with different requirements and recorded discrepancies for project leads. Uses Excel and Word to organize status information.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 14,
@@ -470,9 +549,9 @@
       "kind": "resume",
       "employer": "Randstad",
       "title": "Project Coordinator",
-      "sha256": "7015bbfa34414e3be1bd33e259203c75f742848f0426d776fe4933c7535eef22",
+      "sha256": "f5bee0933b82793d3b7c200c335176d2b960ef15a70382c5b6cc5212d3a5cc84",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.randstad.ca/jobs/project-coordinator_scarborough_47716382/",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -483,18 +562,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-14-resume-7015bbfa3441",
+      "receiptId": "summary-1-14-f5bee0933b82",
       "renderedPageRefs": [
-        "review-a/14-resume-1.png"
+        "review-1/14-1.png"
       ],
-      "sourceReview": "Follow-up and scheduling evidence is grounded in two paid website projects and concurrent review assignments.",
+      "sourceReview": "Two paid project launches and concurrent freelance review work ground the coordination summary.",
       "validator": {
         "status": "passed",
-        "sha256": "7015bbfa34414e3be1bd33e259203c75f742848f0426d776fe4933c7535eef22",
+        "sha256": "f5bee0933b82793d3b7c200c335176d2b960ef15a70382c5b6cc5212d3a5cc84",
         "pageCount": 1,
-        "receiptId": "fifty-a-14-resume-7015bbfa3441",
+        "receiptId": "summary-1-14-f5bee0933b82",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "7015bbfa34414e3be1bd33e259203c75f742848f0426d776fe4933c7535eef22",
+      "summary": "Project coordination candidate with paid experience maintaining a record of changes and following up on outstanding client decisions. Took two business websites from brief through revisions to launch. In a separate review role, handled overlapping deadlines and logged issues for project leads. Uses Word and Excel to structure information and keep written updates useful.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 15,
@@ -503,9 +588,9 @@
       "kind": "resume",
       "employer": "Kelly",
       "title": "Buyer Coordinator",
-      "sha256": "016aa87d87ebc1c8c7b7010234db016238769101b517457a15b1b088842f87dd",
+      "sha256": "39c0fbff97bc1d2114f318fae6c4f2ed28ab5e20ee99517c1f2f0b5938f2af75",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.mykelly.com/job/10431556-buyer-coordinator-markham-on-canada/",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -516,18 +601,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-15-resume-016aa87d87eb",
+      "receiptId": "summary-1-15-39c0fbff97bc",
       "renderedPageRefs": [
-        "review-a/15-resume-1.png"
+        "review-1/15-1.png"
       ],
-      "sourceReview": "Excel and independent supplier sourcing match confirmed facts. The sourcing is listed as a project.",
+      "sourceReview": "Independent supplier comparisons and confirmed Excel skills are appropriate supporting evidence for buyer coordination.",
       "validator": {
         "status": "passed",
-        "sha256": "016aa87d87ebc1c8c7b7010234db016238769101b517457a15b1b088842f87dd",
+        "sha256": "39c0fbff97bc1d2114f318fae6c4f2ed28ab5e20ee99517c1f2f0b5938f2af75",
         "pageCount": 1,
-        "receiptId": "fifty-a-15-resume-016aa87d87eb",
+        "receiptId": "summary-1-15-39c0fbff97bc",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "016aa87d87ebc1c8c7b7010234db016238769101b517457a15b1b088842f87dd",
+      "summary": "Marketing Management graduate with independent experience comparing supplier offers on Alibaba and Taobao and discussing prices and terms through WeChat. Paid quality review work involved checking figures against reference material and explaining discrepancies. Brings comfort with Excel PivotTables and VLOOKUP, written follow-up and keeping comparison records organized for purchasing decisions.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 16,
@@ -536,9 +627,9 @@
       "kind": "resume",
       "employer": "Bayshore HealthCare",
       "title": "Logistic Assistant",
-      "sha256": "e24738d8b383ab5e90dc63db97cb9f12f500f352b00a99feea31a5e7292b1066",
+      "sha256": "e2a29edd3ba855538c565405fc6e57a4ec1cf926e609c72a13e3568af41ee262",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=5a3848017356dc47",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -549,18 +640,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-16-resume-e24738d8b383",
+      "receiptId": "summary-1-16-e2a29edd3ba8",
       "renderedPageRefs": [
-        "review-a/16-resume-1.png"
+        "review-1/16-1.png"
       ],
-      "sourceReview": "Delivery records and courier follow-up are prospective, supported by freelance comparison and discrepancy documentation.",
+      "sourceReview": "Freelance review facts and paid project changes support the records and accuracy focus for logistics.",
       "validator": {
         "status": "passed",
-        "sha256": "e24738d8b383ab5e90dc63db97cb9f12f500f352b00a99feea31a5e7292b1066",
+        "sha256": "e2a29edd3ba855538c565405fc6e57a4ec1cf926e609c72a13e3568af41ee262",
         "pageCount": 1,
-        "receiptId": "fifty-a-16-resume-e24738d8b383",
+        "receiptId": "summary-1-16-e2a29edd3ba8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "e24738d8b383ab5e90dc63db97cb9f12f500f352b00a99feea31a5e7292b1066",
+      "summary": "Operations support candidate with paid review experience checking figures and records against source information, flagging mismatches and explaining corrections. Worked across projects with different delivery deadlines and kept issue notes for project leads. Also handled changes and follow-up on two paid client projects. Uses Excel to help compare information and keep records usable.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 17,
@@ -569,9 +666,9 @@
       "kind": "resume",
       "employer": "Dr. Jazayeri Clinic",
       "title": "Office Administrator and Coordinator",
-      "sha256": "9749db03927bb626c2194bc321598296590f92fa554a0f6055b4f81178f14cc9",
+      "sha256": "2e415f73758543b07ffe5113e495247c0dd7d46a9b30f1d7d2ca7191b6178b2f",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=a5aa7ab7cdd8eb47",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -582,18 +679,24 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review",
       "author": "/root",
-      "receiptId": "fifty-a-17-resume-9749db03927b",
+      "receiptId": "summary-1-17-2e415f737585",
       "renderedPageRefs": [
-        "review-a/17-resume-1.png"
+        "review-1/17-1.png"
       ],
-      "sourceReview": "Scheduling and clinic files are prospective, with confirmed client follow-up and record-checking experience.",
+      "sourceReview": "Verified client requests, revisions and record checks support the clinic administrator focus.",
       "validator": {
         "status": "passed",
-        "sha256": "9749db03927bb626c2194bc321598296590f92fa554a0f6055b4f81178f14cc9",
+        "sha256": "2e415f73758543b07ffe5113e495247c0dd7d46a9b30f1d7d2ca7191b6178b2f",
         "pageCount": 1,
-        "receiptId": "fifty-a-17-resume-9749db03927b",
+        "receiptId": "summary-1-17-2e415f737585",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "9749db03927bb626c2194bc321598296590f92fa554a0f6055b4f81178f14cc9",
+      "summary": "Office support candidate with paid experience organizing requests, clarifying missing information and following up on outstanding client decisions. Kept track of approvals and revisions through two website launches. In freelance review work, checked written records and figures and explained discrepancies for project leads. Brings familiarity with Word, Outlook, Excel and clear correspondence.",
+      "visualComparison": "Final PDF render matches every pixel of the independently inspected page and archived reference PDF at 1.4×.",
+      "textExtractionReview": "Poppler default and layout extraction each contain one candidate header and no obsolete profile or first-person text. The default extraction contains the complete approved summary."
     },
     {
       "rank": 18,
@@ -602,9 +705,9 @@
       "kind": "resume",
       "employer": "Office of Councillor Sara Ehrhardt",
       "title": "Constituency Assistant, Outreach and Communications",
-      "sha256": "3f4812d0d9d5969263f66ba09578f3fa4a47f00967c05827e79a7bbd2bbad66e",
+      "sha256": "38d3b40bc860a6919d619f8d63c53887d480c56c03070b66cec5084f3c7285ea",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.goodwork.ca/jobs/municipal-government-and-public-service-jobs-political-jobs-community-development-76976",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -615,18 +718,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-18-resume-3f4812d0d9d5",
+      "receiptId": "IR-Summary-18-38d3b40bc860",
       "renderedPageRefs": [
-        "fifty_pack/review-b/18-resume-01.png"
+        "summary_revision/review-2/18-final.png"
       ],
-      "sourceReview": "Source-based publishing, policy education and two paid website builds match ward communications duties. The signed letter cites GoodWork. Outreach and media samples are tracked privately. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Connects independent source-based publishing and paid client WordPress work to writing and updating information for residents. Research, paid review and web clients remain separate. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "3f4812d0d9d5969263f66ba09578f3fa4a47f00967c05827e79a7bbd2bbad66e",
+        "sha256": "38d3b40bc860a6919d619f8d63c53887d480c56c03070b66cec5084f3c7285ea",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-18-resume-3f4812d0d9d5",
+        "receiptId": "IR-Summary-18-38d3b40bc860",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 18
     },
     {
       "rank": 18,
@@ -668,9 +773,9 @@
       "kind": "resume",
       "employer": "University Health Network",
       "title": "Research Analyst",
-      "sha256": "7ef313d44b7838f662ad02d0425bab662649b4cea2a89f0cc95ed8a869fde339",
+      "sha256": "d1c2029492e7f7cf32bdf45a01a41a3826b588a28a6c6d8fd5b47631d92cb3ea",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000162807898-research-analyst",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -681,18 +786,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-19-resume-7ef313d44b78",
+      "receiptId": "IR-Summary-19-d1c2029492e7",
       "renderedPageRefs": [
-        "fifty_pack/review-b/19-resume-01.png"
+        "summary_revision/review-2/19-final.png"
       ],
-      "sourceReview": "SPSS coursework, stakeholder interviews and the St Helena Blue Belt dissertation are kept academic. Paid source and data checks map to research quality requirements without asserting clinical work. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Labels the SPSS survey analysis and stakeholder interviews as academic. The evidence supports data checking and scientific write-up for research analysis. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "7ef313d44b7838f662ad02d0425bab662649b4cea2a89f0cc95ed8a869fde339",
+        "sha256": "d1c2029492e7f7cf32bdf45a01a41a3826b588a28a6c6d8fd5b47631d92cb3ea",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-19-resume-7ef313d44b78",
+        "receiptId": "IR-Summary-19-d1c2029492e7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 19
     },
     {
       "rank": 20,
@@ -701,9 +808,9 @@
       "kind": "resume",
       "employer": "WildBrain",
       "title": "Franchise Operations Coordinator",
-      "sha256": "a5ce1dc2625a3b2d7ab3a6d2d07bea47374609d71c3ab78716a4f64864c7cf9b",
+      "sha256": "e663ee0f50bc80784d78811f4a52f4c3046a730638cdc252bfea1db693419fc8",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.smartrecruiters.com/WildBrain/3743990016415045-franchise-operations-coordinator",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -714,18 +821,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-20-resume-a5ce1dc2625a",
+      "receiptId": "IR-Summary-20-e663ee0f50bc",
       "renderedPageRefs": [
-        "fifty_pack/review-b/20-resume-01.png"
+        "summary_revision/review-2/20-final.png"
       ],
-      "sourceReview": "Freelance revisions and numerical checks support accurate franchise records. Accounting software, budgets and invoicing are left as employer requirements. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Connects Excel, discrepancy documentation and follow-up to recordkeeping and franchise approval work. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "a5ce1dc2625a3b2d7ab3a6d2d07bea47374609d71c3ab78716a4f64864c7cf9b",
+        "sha256": "e663ee0f50bc80784d78811f4a52f4c3046a730638cdc252bfea1db693419fc8",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-20-resume-a5ce1dc2625a",
+        "receiptId": "IR-Summary-20-e663ee0f50bc",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 20
     },
     {
       "rank": 21,
@@ -734,9 +843,9 @@
       "kind": "resume",
       "employer": "CAA Club Group",
       "title": "Marketing Operations Coordinator",
-      "sha256": "26bea64000acf53f44be5f250ff0b41671324f70e7bd08a6f9a02a6ed2d795c5",
+      "sha256": "6b090f011b4bdfb69dc99da2c69e4c5821ddb73218b1c51d4a3432f8481d156a",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=e8b1096f99b6a25d",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -747,18 +856,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-21-resume-26bea64000ac",
+      "receiptId": "IR-Summary-21-6b090f011b4b",
       "renderedPageRefs": [
-        "fifty_pack/review-b/21-resume-01.png"
+        "summary_revision/review-2/21-final.png"
       ],
-      "sourceReview": "The Marketing Management degree and tracking client website changes connect to approval and schedule coordination. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Marketing degree, website approvals and deadlines supply evidence of marketing coordination. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "26bea64000acf53f44be5f250ff0b41671324f70e7bd08a6f9a02a6ed2d795c5",
+        "sha256": "6b090f011b4bdfb69dc99da2c69e4c5821ddb73218b1c51d4a3432f8481d156a",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-21-resume-26bea64000ac",
+        "receiptId": "IR-Summary-21-6b090f011b4b",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 21
     },
     {
       "rank": 22,
@@ -767,9 +878,9 @@
       "kind": "resume",
       "employer": "Altis Recruitment",
       "title": "Administrative Coordinator",
-      "sha256": "3915a285ba5feac80945f2738be86b26edba8b765a5c89e660476b621ecb56a6",
+      "sha256": "cc9e2eb825a792137ea809658bf35bbc11031399a8f40bd8eb9e25b99262abf6",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobportal.altis.com/jobs/30526/administrative-coordinator",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -780,18 +891,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-22-resume-3915a285ba5f",
+      "receiptId": "IR-Summary-22-cc9e2eb825a7",
       "renderedPageRefs": [
-        "fifty_pack/review-b/22-resume-01.png"
+        "summary_revision/review-2/22-final.png"
       ],
-      "sourceReview": "Project documentation and client follow-up support HR scheduling work. Prior scheduling is framed prospectively. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Uses paid correspondence, revisions and document checks as evidence for administrative records. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "3915a285ba5feac80945f2738be86b26edba8b765a5c89e660476b621ecb56a6",
+        "sha256": "cc9e2eb825a792137ea809658bf35bbc11031399a8f40bd8eb9e25b99262abf6",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-22-resume-3915a285ba5f",
+        "receiptId": "IR-Summary-22-cc9e2eb825a7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 22
     },
     {
       "rank": 23,
@@ -800,9 +913,9 @@
       "kind": "resume",
       "employer": "Altis Recruitment",
       "title": "Tenant Services Coordinator",
-      "sha256": "f7b1a094fbdd09883424b37f8bf5bb503148bdf2587d693f9815591cbd2f6d0b",
+      "sha256": "7a31ea282eb85d4dd105f339462877fb2afe159101e3269cb194f096ae62b2c1",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobportal.altis.com/jobs/30977/tenant-services-coordinator",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -813,18 +926,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-23-resume-f7b1a094fbdd",
+      "receiptId": "IR-Summary-23-7a31ea282eb8",
       "renderedPageRefs": [
-        "fifty_pack/review-b/23-resume-01.png"
+        "summary_revision/review-2/23-final.png"
       ],
-      "sourceReview": "Freelance client request tracking and follow-up are relevant to tenant enquiries. There are no claims of property management or related systems expertise. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Connects paid request tracking and clarifying issues to tenant service. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "f7b1a094fbdd09883424b37f8bf5bb503148bdf2587d693f9815591cbd2f6d0b",
+        "sha256": "7a31ea282eb85d4dd105f339462877fb2afe159101e3269cb194f096ae62b2c1",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-23-resume-f7b1a094fbdd",
+        "receiptId": "IR-Summary-23-7a31ea282eb8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 23
     },
     {
       "rank": 24,
@@ -833,9 +948,9 @@
       "kind": "resume",
       "employer": "Altis Recruitment",
       "title": "Recruitment Administrator",
-      "sha256": "d98375e14fb6c67ba3beb5d0feb5081573c74cff7dbe0432a083760b0c899b98",
+      "sha256": "0cfbd6e2acb866859fd2e9f258616ab69d5b9a47d14dfefaf92d5c61a9f59587",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobportal.altis.com/jobs/30968/recruitment-administrator",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -846,18 +961,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-24-resume-d98375e14fb6",
+      "receiptId": "IR-Summary-24-0cfbd6e2acb8",
       "renderedPageRefs": [
-        "fifty_pack/review-b/24-resume-01.png"
+        "summary_revision/review-2/24-final.png"
       ],
-      "sourceReview": "Accuracy checks and documented corrections are relevant to candidate records. The resume frames interview scheduling as target work. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Presents document accuracy, request follow-up and Microsoft Office as evidence for recruitment support. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "d98375e14fb6c67ba3beb5d0feb5081573c74cff7dbe0432a083760b0c899b98",
+        "sha256": "0cfbd6e2acb866859fd2e9f258616ab69d5b9a47d14dfefaf92d5c61a9f59587",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-24-resume-d98375e14fb6",
+        "receiptId": "IR-Summary-24-0cfbd6e2acb8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 24
     },
     {
       "rank": 25,
@@ -866,9 +983,9 @@
       "kind": "resume",
       "employer": "Robert Half",
       "title": "Office Administrator",
-      "sha256": "42d3bdbe1f9a95c566197b634948bb1f0f63fff0359727323c662fe10e365a32",
+      "sha256": "de1e8a0fc51723277b60a1f5bddf4253dc3483cba065cc8c9f8ad85080d6a5e6",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.roberthalf.com/ca/en/job/toronto-on/office-administrator/001269844-caen",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -879,18 +996,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-25-resume-42d3bdbe1f9a",
+      "receiptId": "IR-Summary-25-de1e8a0fc517",
       "renderedPageRefs": [
-        "fifty_pack/review-b/25-resume-01.png"
+        "summary_revision/review-2/25-final.png"
       ],
-      "sourceReview": "Client records and review notes map to office files and meeting follow-up without asserting board or executive support experience. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Aligns documented client decisions and correction records with office administration. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "42d3bdbe1f9a95c566197b634948bb1f0f63fff0359727323c662fe10e365a32",
+        "sha256": "de1e8a0fc51723277b60a1f5bddf4253dc3483cba065cc8c9f8ad85080d6a5e6",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-25-resume-42d3bdbe1f9a",
+        "receiptId": "IR-Summary-25-de1e8a0fc517",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 25
     },
     {
       "rank": 26,
@@ -899,9 +1018,9 @@
       "kind": "resume",
       "employer": "Loblaw Central Pharmacy Services",
       "title": "Site Administrator",
-      "sha256": "4b0de4e55ffd71e5ebd28f9649982ee203a4d77e35b69d81d1a9ff41cc3b9441",
+      "sha256": "6177e3f97d4c86ad84d8d4063b25f78afae6e12089fa9f4540075dbcf4bdae0f",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://markhamontario.ca/jobs/site-administrator-4000589",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -912,18 +1031,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-26-resume-4b0de4e55ffd",
+      "receiptId": "IR-Summary-26-6177e3f97d4c",
       "renderedPageRefs": [
-        "fifty_pack/review-b/26-resume-01.png"
+        "summary_revision/review-2/26-final.png"
       ],
-      "sourceReview": "Client revision tracking and written checks support site administration. No pharmacy-system experience is asserted. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Grounds site admin in paid record checks, tracked revisions and Office familiarity. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "4b0de4e55ffd71e5ebd28f9649982ee203a4d77e35b69d81d1a9ff41cc3b9441",
+        "sha256": "6177e3f97d4c86ad84d8d4063b25f78afae6e12089fa9f4540075dbcf4bdae0f",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-26-resume-4b0de4e55ffd",
+        "receiptId": "IR-Summary-26-6177e3f97d4c",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 26
     },
     {
       "rank": 27,
@@ -932,9 +1053,9 @@
       "kind": "resume",
       "employer": "CarltonOne",
       "title": "Client Success Account Coordinator",
-      "sha256": "4bef5a075247eb7b0fe7883938a0b660d588b675aead0b5d6dea044abd2798e6",
+      "sha256": "37ae0aabd0d619c19cee0b09d7e908acdb8a0833bf7bbced4c6864f334fcd31e",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/carltonone-engagement-ulc/jobs/client-success-account-coordinator-4131198",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -945,18 +1066,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-27-resume-4bef5a075247",
+      "receiptId": "IR-Summary-27-37ae0aabd0d6",
       "renderedPageRefs": [
-        "fifty_pack/review-b/27-resume-01.png"
+        "summary_revision/review-2/27-final.png"
       ],
-      "sourceReview": "Directly links freelance client questions and change requests to the role’s program support and first-line ticket duties. Employer platform experience is not asserted. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Ties client correspondence, approval tracking and correction notes to account coordination and status updates. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "4bef5a075247eb7b0fe7883938a0b660d588b675aead0b5d6dea044abd2798e6",
+        "sha256": "37ae0aabd0d619c19cee0b09d7e908acdb8a0833bf7bbced4c6864f334fcd31e",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-27-resume-4bef5a075247",
+        "receiptId": "IR-Summary-27-37ae0aabd0d6",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 27
     },
     {
       "rank": 28,
@@ -965,9 +1088,9 @@
       "kind": "resume",
       "employer": "CBRE",
       "title": "Administrative Services Coordinator",
-      "sha256": "df71d3f6f2eed3fd04d03be6b095c29717285bf72f7aefe4befb41e436d6fc8c",
+      "sha256": "3645d7880ebfc27693ac33dad5c255a055b6acbf97f2e8835482f36fde8b1aaf",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/cbre-hv/jobs/administrative-services-coordinator-5693769",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -978,18 +1101,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-28-resume-df71d3f6f2ee",
+      "receiptId": "IR-Summary-28-3645d7880ebf",
       "renderedPageRefs": [
-        "fifty_pack/review-b/28-resume-01.png"
+        "summary_revision/review-2/28-final.png"
       ],
-      "sourceReview": "Client corrections and document review connect to accurate property listings and office information. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Draws on paid correspondence and accurate record review for office and property listing upkeep. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "df71d3f6f2eed3fd04d03be6b095c29717285bf72f7aefe4befb41e436d6fc8c",
+        "sha256": "3645d7880ebfc27693ac33dad5c255a055b6acbf97f2e8835482f36fde8b1aaf",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-28-resume-df71d3f6f2ee",
+        "receiptId": "IR-Summary-28-3645d7880ebf",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 28
     },
     {
       "rank": 29,
@@ -998,9 +1123,9 @@
       "kind": "resume",
       "employer": "Shoppers Drug Mart",
       "title": "Pharmacy Assistant, Day",
-      "sha256": "1daab964e07183a579f5f4769c036c65ea736466c8aecfa32f73a94947a064e8",
+      "sha256": "7199a618f33e52d45ff7fca96fa751a197bc8f5ac043e6c62e9903a81532d777",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.shoppersdrugmart.ca/pharmacy-assistant-hourly-part-time-day/job/R2000719300",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1011,18 +1136,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-29-resume-1daab964e071",
+      "receiptId": "IR-Summary-29-7199a618f33e",
       "renderedPageRefs": [
-        "fifty_pack/review-b/29-resume-01.png"
+        "summary_revision/review-2/29-final.png"
       ],
-      "sourceReview": "Paid quality review and written procedures support the prospective Port Union pharmacy records work. No drug preparation, certification or pharmacy-system experience is asserted. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Presents checking instructions and documenting errors as transferable to pharmacy work. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "1daab964e07183a579f5f4769c036c65ea736466c8aecfa32f73a94947a064e8",
+        "sha256": "7199a618f33e52d45ff7fca96fa751a197bc8f5ac043e6c62e9903a81532d777",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-29-resume-1daab964e071",
+        "receiptId": "IR-Summary-29-7199a618f33e",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 29
     },
     {
       "rank": 30,
@@ -1031,9 +1158,9 @@
       "kind": "resume",
       "employer": "Eco-Depot",
       "title": "Administrative Assistant",
-      "sha256": "ca62e217e41654fb927a6c2f8ea7da443a2898a1f8e937573a9515d582af0c27",
+      "sha256": "b7d42d8511df08475e7fd21b3adf308258dfdfb02fb54869cbd62b68e06dd929",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=d7a9c0e08a445e4b",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1044,18 +1171,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-30-resume-ca62e217e416",
+      "receiptId": "IR-Summary-30-b7d42d8511df",
       "renderedPageRefs": [
-        "fifty_pack/review-b/30-resume-01.png"
+        "summary_revision/review-2/30-final.png"
       ],
-      "sourceReview": "Client enquiries and proofreading are supported by freelance work. QuickBooks is not represented as a known skill. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Grounds proofreading, enquiries and document organization in paid freelance work. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "ca62e217e41654fb927a6c2f8ea7da443a2898a1f8e937573a9515d582af0c27",
+        "sha256": "b7d42d8511df08475e7fd21b3adf308258dfdfb02fb54869cbd62b68e06dd929",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-30-resume-ca62e217e416",
+        "receiptId": "IR-Summary-30-b7d42d8511df",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 30
     },
     {
       "rank": 31,
@@ -1064,9 +1193,9 @@
       "kind": "resume",
       "employer": "North Strategic · Publicis Groupe",
       "title": "Account Coordinator, Influencer",
-      "sha256": "c989c404f60c0310723430fb109eb90bc3a3c1518e7929b494eaa6f2cb6cb07e",
+      "sha256": "7fb15641ed95348aa0668650d2c18fbf73de0aa63f500a3bb3d5c0812f13d880",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.publicisgroupe.com/jobs/181032?lang=en-US",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1077,18 +1206,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-31-resume-c989c404f60c",
+      "receiptId": "IR-Summary-31-7fb15641ed95",
       "renderedPageRefs": [
-        "fifty_pack/review-b/31-resume-01.png"
+        "summary_revision/review-2/31-final.png"
       ],
-      "sourceReview": "Marketing degree, client briefs, WordPress and content revisions support campaign coordination. Influencer or agency tenure is not asserted. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Aligns marketing education, client briefs and web content approvals with campaign deliverables. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "c989c404f60c0310723430fb109eb90bc3a3c1518e7929b494eaa6f2cb6cb07e",
+        "sha256": "7fb15641ed95348aa0668650d2c18fbf73de0aa63f500a3bb3d5c0812f13d880",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-31-resume-c989c404f60c",
+        "receiptId": "IR-Summary-31-7fb15641ed95",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 31
     },
     {
       "rank": 32,
@@ -1097,9 +1228,9 @@
       "kind": "resume",
       "employer": "Broadridge",
       "title": "Client Production Coordinator",
-      "sha256": "14e3579831643556ff05e8f4a8878e7387680dffbb0c104ddc1491c787cfe869",
+      "sha256": "5de0e0f0e3ded71e974f7659ff7b03657185d0b020ea009c7ad0ef833681b372",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=7fe8d78dc77197f4",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1110,18 +1241,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-32-resume-14e357983164",
+      "receiptId": "IR-Summary-32-5de0e0f0e3de",
       "renderedPageRefs": [
-        "fifty_pack/review-b/32-resume-01.png"
+        "summary_revision/review-2/32-final.png"
       ],
-      "sourceReview": "Freelance delivery, approvals and revisions support transferable production coordination. Digital print experience is flagged separately. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Grounds client project coordination in two paid web launches and checks of approved deliverables. The revised opening identifies the candidate and does not imply print production tenure. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "14e3579831643556ff05e8f4a8878e7387680dffbb0c104ddc1491c787cfe869",
+        "sha256": "5de0e0f0e3ded71e974f7659ff7b03657185d0b020ea009c7ad0ef833681b372",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-32-resume-14e357983164",
+        "receiptId": "IR-Summary-32-5de0e0f0e3de",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 32
     },
     {
       "rank": 33,
@@ -1130,9 +1263,9 @@
       "kind": "resume",
       "employer": "Broadridge",
       "title": "Operations Document Administrator",
-      "sha256": "4123169af38ca08d988a3c0d7804abb7c3d16a1141fbcf19e58bc648e18c8de2",
+      "sha256": "81ee16f057d97f7a94428cc83aa5d9d4c89790c3034a84df6d3b0c9432f3ff6b",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/broadridge/jobs/operations-document-administrator-contract-hybrid-6531804",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1143,18 +1276,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-33-resume-4123169af38c",
+      "receiptId": "IR-Summary-33-81ee16f057d9",
       "renderedPageRefs": [
-        "fifty_pack/review-b/33-resume-01.png"
+        "summary_revision/review-2/33-final.png"
       ],
-      "sourceReview": "Freelance client revisions and paid review records align with processing change requests. Client services tenure is flagged separately. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Connects paid corrections and approval tracking to maintaining operational documents. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "4123169af38ca08d988a3c0d7804abb7c3d16a1141fbcf19e58bc648e18c8de2",
+        "sha256": "81ee16f057d97f7a94428cc83aa5d9d4c89790c3034a84df6d3b0c9432f3ff6b",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-33-resume-4123169af38c",
+        "receiptId": "IR-Summary-33-81ee16f057d9",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 33
     },
     {
       "rank": 34,
@@ -1163,9 +1298,9 @@
       "kind": "resume",
       "employer": "Silk & Snow",
       "title": "Logistics Coordinator",
-      "sha256": "0a3401fd71b71803d7f3c96359be0281e259134bf072711abf9847586b025fc6",
+      "sha256": "10dbba36ecd797197ef29e22770bf17d4dd970eb0c6f1fe7c5d5235eb6fac686",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://vaughanontario.com/jobs/logistics-coordinator-2513202",
       "documentKind": "resume",
       "pdfPagesInspected": [
@@ -1176,18 +1311,20 @@
       "visualStatus": "passed",
       "reviewer": "/root/pdf_review_middle",
       "author": "/root",
-      "receiptId": "IR-Fifty-Nov27-34-resume-0a3401fd71b7",
+      "receiptId": "IR-Summary-34-10dbba36ecd7",
       "renderedPageRefs": [
-        "fifty_pack/review-b/34-resume-01.png"
+        "summary_revision/review-2/34-final.png"
       ],
-      "sourceReview": "Data accuracy and Excel support tracking delivery records. No warehouse, carrier or supply chain tenure is asserted. Compared exact PDF extraction to the vacancy and candidate evidence. Independently inspected the rendered page for overlap, clipping, missing glyphs and legibility.",
+      "sourceReview": "Ties checks of figures across sources, request tracking and Excel to delivery records. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
       "validator": {
         "status": "passed",
-        "sha256": "0a3401fd71b71803d7f3c96359be0281e259134bf072711abf9847586b025fc6",
+        "sha256": "10dbba36ecd797197ef29e22770bf17d4dd970eb0c6f1fe7c5d5235eb6fac686",
         "pageCount": 1,
-        "receiptId": "IR-Fifty-Nov27-34-resume-0a3401fd71b7",
+        "receiptId": "IR-Summary-34-10dbba36ecd7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "sequence": 34
     },
     {
       "rank": 35,
@@ -1196,13 +1333,13 @@
       "kind": "resume",
       "employer": "Klick Health",
       "title": "Media Operations Coordinator",
-      "sha256": "6c41f13f5f45375be6170b20226deefc2e93ac5e4304215f30ad39e539f6b657",
+      "sha256": "1dc30376f8bb7350e79d51d90d2f785e02558062fe0fec94e3a2c79fb9a3252c",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.smartrecruiters.com/Klick1/744000163762829-media-operations-coordinator",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-35-resume-6c41f13f5f",
+      "receiptId": "IR-Summary-35-1dc30376f8",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1210,16 +1347,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/35-klick-health-media-operations-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/35-01.png"
       ],
-      "sourceReview": "Media approvals profile grounded in WordPress briefs and release checks; campaign tagging expertise is not claimed.",
+      "sourceReview": "Verified that the candidate handled real WordPress approvals and fact-checks. The summary relates that evidence to media operations without claiming ad-platform tags or pixels. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "6c41f13f5f45375be6170b20226deefc2e93ac5e4304215f30ad39e539f6b657",
+        "sha256": "1dc30376f8bb7350e79d51d90d2f785e02558062fe0fec94e3a2c79fb9a3252c",
         "pageCount": 1,
-        "receiptId": "IR-50-35-resume-6c41f13f5f",
+        "receiptId": "IR-Summary-35-1dc30376f8",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "6c41f13f5f45375be6170b20226deefc2e93ac5e4304215f30ad39e539f6b657",
+      "summary": "Marketing Management graduate with paid experience checking web content before release and tracking client approvals. Took two WordPress projects from brief to launch, incorporating feedback and checking the published changes. In freelance review, checked references and factual details against written requirements. Brings the experience of documenting issues and catching inconsistencies that supports media operations.",
+      "documentKind": "resume"
     },
     {
       "rank": 36,
@@ -1228,13 +1370,13 @@
       "kind": "resume",
       "employer": "MediOne Physicians",
       "title": "Marketing Coordinator",
-      "sha256": "24e7c6a0fac63bd0ba6366419dfc3ca90d222b72b200bc00086a40d78e0d4427",
+      "sha256": "72fc284f9a3f847a4900df088d6bd926d0e0748ae6470abf5e980aec4e6f1293",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.linkedin.com/jobs/view/marketing-coordinator-at-medione-physicians-4486391415",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-36-resume-24e7c6a0fa",
+      "receiptId": "IR-Summary-36-72fc284f9a",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1242,16 +1384,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/36-medione-physicians-marketing-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/36-01.png"
       ],
-      "sourceReview": "Patient-facing content aim is future work; actual paid website content and editing are grounded.",
+      "sourceReview": "Checked paid site edits and documented fact checks against v15. The summary is relevant to web content upkeep and claims no healthcare or SEO-specific tenure. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "24e7c6a0fac63bd0ba6366419dfc3ca90d222b72b200bc00086a40d78e0d4427",
+        "sha256": "72fc284f9a3f847a4900df088d6bd926d0e0748ae6470abf5e980aec4e6f1293",
         "pageCount": 1,
-        "receiptId": "IR-50-36-resume-24e7c6a0fa",
+        "receiptId": "IR-Summary-36-72fc284f9a",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "24e7c6a0fac63bd0ba6366419dfc3ca90d222b72b200bc00086a40d78e0d4427",
+      "summary": "Marketing graduate with paid experience creating and updating WordPress pages for two businesses. Gathered each client’s requirements, made edits from feedback and verified approved content before publishing. In paid review work, checked facts and sources and documented corrections. Brings practical experience with website upkeep, editing and keeping information accurate across pages.",
+      "documentKind": "resume"
     },
     {
       "rank": 37,
@@ -1260,13 +1407,13 @@
       "kind": "resume",
       "employer": "Elmer Press",
       "title": "Editorial Assistant",
-      "sha256": "8e3cc1e38ed49695641fa539a0f04058b94ca614cac5a024de518c889152d576",
+      "sha256": "28ae0987e79d1a91689f08089419c201b54f0570dc740b2b00f42641aeaf0662",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.linkedin.com/jobs/view/editorial-assistant-at-elmer-press-inc-4490256113",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-37-resume-8e3cc1e38e",
+      "receiptId": "IR-Summary-37-28ae0987e7",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1274,16 +1421,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/37-elmer-press-editorial-assistant__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/37-01.png"
       ],
-      "sourceReview": "Editorial profile and letter map supported citation checks and Sahel Futures editing to submission review; independent publishing is labelled appropriately.",
+      "sourceReview": "Checked source-verification and paid AI review claims as distinct from independently editing and publishing Sahel Futures. No formal editorial employment is implied. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "8e3cc1e38ed49695641fa539a0f04058b94ca614cac5a024de518c889152d576",
+        "sha256": "28ae0987e79d1a91689f08089419c201b54f0570dc740b2b00f42641aeaf0662",
         "pageCount": 1,
-        "receiptId": "IR-50-37-resume-8e3cc1e38e",
+        "receiptId": "IR-Summary-37-28ae0987e7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "8e3cc1e38ed49695641fa539a0f04058b94ca614cac5a024de518c889152d576",
+      "summary": "Editorial assistant candidate with paid experience checking citations, figures and written claims against their sources. Edits and publishes material for Sahel Futures, an independent research project, and keeps the site updated in WordPress. Writes correction notes that explain which statements need further evidence or revision. Brings source verification and careful written follow-up to editorial workflows.",
+      "documentKind": "resume"
     },
     {
       "rank": 37,
@@ -1324,13 +1476,13 @@
       "kind": "resume",
       "employer": "Broadridge",
       "title": "Quality Control Administrator",
-      "sha256": "bd2c7f6be180265a3ca32fca885d8a3b24589e4918e1a8f30db6848a0c1b3306",
+      "sha256": "ab6f792df9fb610499734db31261f445dc83d847a768000f5d3c97cf21db5185",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=7bb2db0d0827021a",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-38-resume-bd2c7f6be1",
+      "receiptId": "IR-Summary-38-ab6f792df9",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1338,16 +1490,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/38-broadridge-quality-control-administrator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/38-01.png"
       ],
-      "sourceReview": "Data consistency and written findings are supported paid review duties; audit or industry credentials are not claimed.",
+      "sourceReview": "Checked individual concurrent Outlier work and written correction notes against candidate evidence. Transferable quality checks and Excel support the role. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "bd2c7f6be180265a3ca32fca885d8a3b24589e4918e1a8f30db6848a0c1b3306",
+        "sha256": "ab6f792df9fb610499734db31261f445dc83d847a768000f5d3c97cf21db5185",
         "pageCount": 1,
-        "receiptId": "IR-50-38-resume-bd2c7f6be1",
+        "receiptId": "IR-Summary-38-ab6f792df9",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "bd2c7f6be180265a3ca32fca885d8a3b24589e4918e1a8f30db6848a0c1b3306",
+      "summary": "Quality review candidate with paid experience checking output against written criteria, recording the discrepancies and explaining the right correction to project leads. Handled concurrent assignments with different instructions and deadlines at Outlier. Client project work also involved checking that approved edits were reflected in the final version. Comfortable with Excel and clear exception records.",
+      "documentKind": "resume"
     },
     {
       "rank": 39,
@@ -1356,13 +1513,13 @@
       "kind": "resume",
       "employer": "Broadridge",
       "title": "Vote Audit Analyst",
-      "sha256": "b7ecd9d72a879a63dbbea2b25eac34e6d5ddef4f3be77f19434323606866759a",
+      "sha256": "3109ac517d3300d5594f91b7ddd5e7ddf1e00a353d5811a8e515d63b97600554",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Markham-ON/Vote-Audit-Analyst--Contract---Hybrid-_JR1087758",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-39-resume-b7ecd9d72a",
+      "receiptId": "IR-Summary-39-3109ac517d",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1370,16 +1527,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/39-broadridge-vote-audit-analyst__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/39-01.png"
       ],
-      "sourceReview": "Numerical checks and discrepancy writing are grounded in paid AI review; proxy-vote work is framed as the target.",
+      "sourceReview": "Checked factual basis for paid numerical and source checks and confirmed Excel skills. The reference to coded records describes transferability to the target role. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "b7ecd9d72a879a63dbbea2b25eac34e6d5ddef4f3be77f19434323606866759a",
+        "sha256": "3109ac517d3300d5594f91b7ddd5e7ddf1e00a353d5811a8e515d63b97600554",
         "pageCount": 1,
-        "receiptId": "IR-50-39-resume-b7ecd9d72a",
+        "receiptId": "IR-Summary-39-3109ac517d",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "b7ecd9d72a879a63dbbea2b25eac34e6d5ddef4f3be77f19434323606866759a",
+      "summary": "Numerical quality reviewer with paid experience checking figures for consistency against source material and recording discrepancies in writing. Worked on assignments with different review criteria and kept notes project leads could use to verify corrections. Uses Excel for comparing and summarizing data. Brings a grounded review process for working through coded records and flagging conflicting information.",
+      "documentKind": "resume"
     },
     {
       "rank": 40,
@@ -1388,13 +1550,13 @@
       "kind": "resume",
       "employer": "Habitat for Humanity GTA",
       "title": "Project Coordinator",
-      "sha256": "7a06d8994bc5ecb178ccb028fc10b91b5eb9fce7eabc15b440a94fc181690c2b",
+      "sha256": "7d2989e9c2afef378bfc99bcfc7a17a7fe59baa512c491108c7d22bb5a1cb392",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.jobs.ca/habitat-for-humanity-gta/jobs/project-coordinator-toronto-on-225c911489d5",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-40-resume-7a06d8994b",
+      "receiptId": "IR-Summary-40-7d2989e9c2",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1402,16 +1564,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/40-habitat-for-humanity-gta-project-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/40-01.png"
       ],
-      "sourceReview": "Project records and follow-up are targeted with actual website changes and review notes; construction experience is not claimed.",
+      "sourceReview": "Client briefs, approval records and revisions support construction project documentation by transfer. No construction management or specialized tools are claimed. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "7a06d8994bc5ecb178ccb028fc10b91b5eb9fce7eabc15b440a94fc181690c2b",
+        "sha256": "7d2989e9c2afef378bfc99bcfc7a17a7fe59baa512c491108c7d22bb5a1cb392",
         "pageCount": 1,
-        "receiptId": "IR-50-40-resume-7a06d8994b",
+        "receiptId": "IR-Summary-40-7d2989e9c2",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "7a06d8994bc5ecb178ccb028fc10b91b5eb9fce7eabc15b440a94fc181690c2b",
+      "summary": "Project support candidate with paid experience tracking revisions and outstanding actions from brief to launch on two client projects. Checked completed changes against approvals and clarified remaining questions with clients. In freelance review, recorded issues and worked to different deadlines and specifications. Brings experience keeping documentation current and making pending decisions easy to identify.",
+      "documentKind": "resume"
     },
     {
       "rank": 41,
@@ -1420,13 +1587,13 @@
       "kind": "resume",
       "employer": "Starbucks",
       "title": "Shift Supervisor, Cliffside Plaza",
-      "sha256": "12881dbe7bd4deae6b07f71601144611a380ce5a12c4f916ca9805a64cd167cf",
+      "sha256": "3f18b718eb228175c8e557c0ba134f8a38db4c4ac87b73de0adc35cab4b8a642",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=ea02ff931e811687",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-41-resume-12881dbe7b",
+      "receiptId": "IR-Summary-41-3f18b718eb",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1434,16 +1601,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/41-starbucks-shift-supervisor-cliffside-plaza__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/41-01.png"
       ],
-      "sourceReview": "Correct Cliffside location, supported Smart Serve, and client follow-up linked to WordPress; shift and supervisory experience are not claimed.",
+      "sourceReview": "Verified Smart Serve and close follow-through on freelance requests and written standards. The summary does not claim prior store work or people management. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "12881dbe7bd4deae6b07f71601144611a380ce5a12c4f916ca9805a64cd167cf",
+        "sha256": "3f18b718eb228175c8e557c0ba134f8a38db4c4ac87b73de0adc35cab4b8a642",
         "pageCount": 1,
-        "receiptId": "IR-50-41-resume-12881dbe7b",
+        "receiptId": "IR-Summary-41-3f18b718eb",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "12881dbe7bd4deae6b07f71601144611a380ce5a12c4f916ca9805a64cd167cf",
+      "summary": "Smart Serve-certified candidate with paid experience keeping track of competing client requests and following written quality standards. On WordPress projects, clarified what clients needed and followed up until agreed changes were complete. At Outlier, recorded discrepancies and explained corrections across concurrent assignments. Brings practical experience setting priorities, communicating issues clearly and working from established procedures.",
+      "documentKind": "resume"
     },
     {
       "rank": 42,
@@ -1452,13 +1624,13 @@
       "kind": "resume",
       "employer": "Starbucks",
       "title": "Shift Supervisor, Danforth",
-      "sha256": "b351eed3380e5168f719105495bf29bdcd35de96141a673b73eddbaa4c4aa3b6",
+      "sha256": "45a020df521b08c4653f158ee2b4aae2897b5f2eeb8d7047a7c92cf4e8d43a69",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=49a16b9b55d84da4",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-42-resume-b351eed338",
+      "receiptId": "IR-Summary-42-45a020df52",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1466,16 +1638,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/42-starbucks-shift-supervisor-danforth__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/42-01.png"
       ],
-      "sourceReview": "Correct 604 Danforth location, supported Smart Serve, and written procedures grounded in actual freelance review.",
+      "sourceReview": "Verified Smart Serve, concurrent Outlier assignments and website client replies. No food service or shift-supervision history is claimed. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "b351eed3380e5168f719105495bf29bdcd35de96141a673b73eddbaa4c4aa3b6",
+        "sha256": "45a020df521b08c4653f158ee2b4aae2897b5f2eeb8d7047a7c92cf4e8d43a69",
         "pageCount": 1,
-        "receiptId": "IR-50-42-resume-b351eed338",
+        "receiptId": "IR-Summary-42-45a020df52",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "b351eed3380e5168f719105495bf29bdcd35de96141a673b73eddbaa4c4aa3b6",
+      "summary": "Smart Serve-certified candidate with experience checking freelance work against written standards and keeping a record of issues needing action. Handled multiple deadlines at Outlier and wrote correction notes for project leads. On two paid websites, answered client questions and checked approved changes before launch. Brings clear communication and experience following through on several requests at once.",
+      "documentKind": "resume"
     },
     {
       "rank": 43,
@@ -1484,13 +1661,13 @@
       "kind": "resume",
       "employer": "Informa",
       "title": "Event Operations Coordinator",
-      "sha256": "7927f01a363f382b89c5bba74069538d07874d8b08ce90b2e5216005f5eaffc9",
+      "sha256": "f9bf7fb16eafdaad6b16f49fac55dc3745d13779c94faf411ada80725c16474f",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163680313-event-operations-coordinator",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-43-resume-7927f01a36",
+      "receiptId": "IR-Summary-43-f9bf7fb16e",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1498,16 +1675,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/43-informa-event-operations-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/43-01.png"
       ],
-      "sourceReview": "Timelines and logistics are targeted using actual client work and task deadlines; event delivery is not claimed.",
+      "sourceReview": "Checked client approvals, requirements and revision history against the paid website evidence and reviewed the link to Informa logistics support. No conduct of professional events is claimed. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "7927f01a363f382b89c5bba74069538d07874d8b08ce90b2e5216005f5eaffc9",
+        "sha256": "f9bf7fb16eafdaad6b16f49fac55dc3745d13779c94faf411ada80725c16474f",
         "pageCount": 1,
-        "receiptId": "IR-50-43-resume-7927f01a36",
+        "receiptId": "IR-Summary-43-f9bf7fb16e",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "7927f01a363f382b89c5bba74069538d07874d8b08ce90b2e5216005f5eaffc9",
+      "summary": "Project support candidate with paid experience tracking briefs, client decisions and revisions across changing deadlines. Took two business websites through approval and launch and checked the final work against written requirements. Freelance quality review adds experience keeping clear records of errors and corrections. Uses Excel, Outlook and written notes to keep actions and deadlines organized.",
+      "documentKind": "resume"
     },
     {
       "rank": 44,
@@ -1516,13 +1698,13 @@
       "kind": "resume",
       "employer": "Gowling WLG",
       "title": "Events Coordinator",
-      "sha256": "d9ce4b3b5f4d9a667297f2a42728eba351b89dd917b75d0726e13fb3a9199425",
+      "sha256": "2bd4b2bb1c22b214fd7bb09b6023a90fce9fb0d009243d547d0d54bb3ee7f3e9",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/gowling-wlg/jobs/events-coordinator-2954037",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-44-resume-d9ce4b3b5f",
+      "receiptId": "IR-Summary-44-2bd4b2bb1c",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1530,16 +1712,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/44-gowling-wlg-events-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/44-01.png"
       ],
-      "sourceReview": "Registration and calendars are future duties supported by actual client revisions and concurrent work.",
+      "sourceReview": "Checked paid client work from requirements through final approval and tied written follow-ups to the role. No professional event coordination is claimed. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "d9ce4b3b5f4d9a667297f2a42728eba351b89dd917b75d0726e13fb3a9199425",
+        "sha256": "2bd4b2bb1c22b214fd7bb09b6023a90fce9fb0d009243d547d0d54bb3ee7f3e9",
         "pageCount": 1,
-        "receiptId": "IR-50-44-resume-d9ce4b3b5f",
+        "receiptId": "IR-Summary-44-2bd4b2bb1c",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "d9ce4b3b5f4d9a667297f2a42728eba351b89dd917b75d0726e13fb3a9199425",
+      "summary": "Project support candidate with paid experience tracking approvals and arranging follow-up as priorities changed. Maintained a record of revisions and checked approved content before two website launches. In paid review work, checked written details and recorded discrepancies. Brings experience organizing requests and deadlines, documenting changes and checking information that others will use.",
+      "documentKind": "resume"
     },
     {
       "rank": 45,
@@ -1548,13 +1735,13 @@
       "kind": "resume",
       "employer": "Levata",
       "title": "Project Coordinator",
-      "sha256": "814e0d1f254d30ac2af23d672920480b04bbcef7466235a5c0c247e41517a5b5",
+      "sha256": "7c8ca9878e498e4d4c549f6d1f90d21ee089378ee5a14fe8f84dc6b885fb76e3",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.jobvite.com/barcodesinc/job/oVW2Afwd",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-45-resume-814e0d1f25",
+      "receiptId": "IR-Summary-45-7c8ca9878e",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1562,16 +1749,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/45-levata-project-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/45-01.png"
       ],
-      "sourceReview": "Implementation follow-up is targeted using two paid website launches; professional field-services duties are not claimed.",
+      "sourceReview": "Checked paid WordPress requirements, revisions and deadlines. Field-services implementation is the target context rather than a past experience claim. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "814e0d1f254d30ac2af23d672920480b04bbcef7466235a5c0c247e41517a5b5",
+        "sha256": "7c8ca9878e498e4d4c549f6d1f90d21ee089378ee5a14fe8f84dc6b885fb76e3",
         "pageCount": 1,
-        "receiptId": "IR-50-45-resume-814e0d1f25",
+        "receiptId": "IR-Summary-45-7c8ca9878e",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "814e0d1f254d30ac2af23d672920480b04bbcef7466235a5c0c247e41517a5b5",
+      "summary": "Business graduate with paid project experience taking two WordPress builds from client requirements to launch. Logged change requests, followed up for decisions and verified that the final pages reflected approvals. At Outlier, monitored competing deadlines and recorded issues in writing. Brings practical experience keeping implementation steps and client follow-ups visible throughout a project.",
+      "documentKind": "resume"
     },
     {
       "rank": 46,
@@ -1580,13 +1772,13 @@
       "kind": "resume",
       "employer": "Bond Brand Loyalty",
       "title": "Event Coordinator",
-      "sha256": "f9b2e3ac2c413a6f347eafd3a8eebc02fba4688f21387e576317f4dc766b34b3",
+      "sha256": "0569b4e3a6edfdbd0e543e6f925df7a9e96eec8ad9da45da4b8cf24ddf4d91f6",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://www.jobs.ca/bond-brand-loyalty/jobs/event-coordinator-toronto-on-51bfef741863",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-46-resume-f9b2e3ac2c",
+      "receiptId": "IR-Summary-46-0569b4e3a6",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1594,16 +1786,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/46-bond-brand-loyalty-event-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/46-01.png"
       ],
-      "sourceReview": "Registration and event information are framed as target duties; actual website updates and accuracy checks are supported.",
+      "sourceReview": "Paid website updates, source checks and Excel are evidenced. Registration work is the target duties the summary relates the evidence to, not a prior event claim. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "f9b2e3ac2c413a6f347eafd3a8eebc02fba4688f21387e576317f4dc766b34b3",
+        "sha256": "0569b4e3a6edfdbd0e543e6f925df7a9e96eec8ad9da45da4b8cf24ddf4d91f6",
         "pageCount": 1,
-        "receiptId": "IR-50-46-resume-f9b2e3ac2c",
+        "receiptId": "IR-Summary-46-0569b4e3a6",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "f9b2e3ac2c413a6f347eafd3a8eebc02fba4688f21387e576317f4dc766b34b3",
+      "summary": "Project support candidate with paid experience updating public-facing client websites and checking information against approved client information. Tracked changes and client responses before publishing, and logged inconsistencies during freelance review work. Uses WordPress and Excel to keep details organized. Brings relevant experience for checking registration information and keeping updates accurate across channels.",
+      "documentKind": "resume"
     },
     {
       "rank": 47,
@@ -1612,13 +1809,13 @@
       "kind": "resume",
       "employer": "Senior Persons Living Connected",
       "title": "Facilities and Projects Coordinator",
-      "sha256": "3805a2076f610429f3302d62d8e23481ab23655217b69c98508075268d86124e",
+      "sha256": "d148ba8bc792a5fae9950ac24d01165334902815951acc31125365d54e90f450",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/senior-persons-living-connected/jobs/facilities-and-projects-coordinator-full-time-3138167",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-47-resume-3805a2076f",
+      "receiptId": "IR-Summary-47-d148ba8bc7",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1626,16 +1823,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/47-senior-persons-living-connected-facilities-and-projects-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/47-01.png"
       ],
-      "sourceReview": "Facilities records are targeted using supported client and review work; regulatory and building experience are not claimed.",
+      "sourceReview": "Checked the link from client decisions and written issues to facilities records. The summary makes no statement of prior facilities work or regulatory experience. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "3805a2076f610429f3302d62d8e23481ab23655217b69c98508075268d86124e",
+        "sha256": "d148ba8bc792a5fae9950ac24d01165334902815951acc31125365d54e90f450",
         "pageCount": 1,
-        "receiptId": "IR-50-47-resume-3805a2076f",
+        "receiptId": "IR-Summary-47-d148ba8bc7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "3805a2076f610429f3302d62d8e23481ab23655217b69c98508075268d86124e",
+      "summary": "Project support candidate with paid experience tracking open items, revisions and deadlines across client projects. Worked from written briefs, clarified outstanding decisions and verified that approved changes were completed. In freelance review, checked documents and recorded issues so project leads could act on them. Familiar with Word and Excel for maintaining orderly records and follow-up lists.",
+      "documentKind": "resume"
     },
     {
       "rank": 48,
@@ -1644,13 +1846,13 @@
       "kind": "resume",
       "employer": "University Health Network",
       "title": "Clinical Research Study Assistant",
-      "sha256": "94095f3eb22bb15a78955b0abaa211215001175959f2f176a80a8170dc547a32",
+      "sha256": "ba01d190dd1ca920accf3784802cc9c383cb79df9546990d991f37e91420fb2d",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/university-health-network/jobs/clinical-research-study-assistant-5583866",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-48-resume-94095f3eb2",
+      "receiptId": "IR-Summary-48-ba01d190dd",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1658,16 +1860,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/48-university-health-network-clinical-research-study-assistant__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/48-01.png"
       ],
-      "sourceReview": "St Helena literature and stakeholder work and SPSS analysis are properly distinguished as academic; clinical research experience is not claimed.",
+      "sourceReview": "Verified that literature, stakeholder interviews and SPSS work are academic and distinct from paid scientific AI review. Clinical or participant recruitment experience is not claimed. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "94095f3eb22bb15a78955b0abaa211215001175959f2f176a80a8170dc547a32",
+        "sha256": "ba01d190dd1ca920accf3784802cc9c383cb79df9546990d991f37e91420fb2d",
         "pageCount": 1,
-        "receiptId": "IR-50-48-resume-94095f3eb2",
+        "receiptId": "IR-Summary-48-ba01d190dd",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "94095f3eb22bb15a78955b0abaa211215001175959f2f176a80a8170dc547a32",
+      "summary": "Research support candidate with an MSc and project experience reviewing literature, interviewing stakeholders and documenting research findings. Used IBM SPSS for survey analysis in coursework. Paid scientific AI review involved checking figures and references against source material and explaining discrepancies. Brings relevant experience with evidence review and written documentation for study materials and data.",
+      "documentKind": "resume"
     },
     {
       "rank": 49,
@@ -1676,13 +1883,13 @@
       "kind": "resume",
       "employer": "Villa Charities",
       "title": "Marketing and Creative Coordinator",
-      "sha256": "ad0b7ff8d0229e0ec0b74231f77e81278b626bdb7f0a39185d31aac6a70fb645",
+      "sha256": "dc34d63c7379ba5a7ceedae9f526fd4777deec331136fe820b498df35ad76887",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://movojobs.ca/villa-charities-inc/jobs/marketing-and-creative-coordinator-3869175",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-49-resume-ad0b7ff8d0",
+      "receiptId": "IR-Summary-49-dc34d63c73",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1690,16 +1897,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/49-villa-charities-marketing-and-creative-coordinator__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/49-01.png"
       ],
-      "sourceReview": "Campaign-content aim relies on supported website content and Marketing Management degree; advanced design software is not claimed.",
+      "sourceReview": "Verified marketing degree, publishing client content and source checking. No advanced Adobe or campaign-production tenure stated. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "ad0b7ff8d0229e0ec0b74231f77e81278b626bdb7f0a39185d31aac6a70fb645",
+        "sha256": "dc34d63c7379ba5a7ceedae9f526fd4777deec331136fe820b498df35ad76887",
         "pageCount": 1,
-        "receiptId": "IR-50-49-resume-ad0b7ff8d0",
+        "receiptId": "IR-Summary-49-dc34d63c73",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "ad0b7ff8d0229e0ec0b74231f77e81278b626bdb7f0a39185d31aac6a70fb645",
+      "summary": "Marketing graduate with paid experience producing and updating WordPress content for two businesses. Interpreted client briefs, revised pages from feedback and checked approved changes before publication. Freelance review work adds experience proofreading and verifying source material. Brings hands-on web publishing and organized revision tracking to keeping campaign materials accurate and current.",
+      "documentKind": "resume"
     },
     {
       "rank": 50,
@@ -1708,13 +1920,13 @@
       "kind": "resume",
       "employer": "University of Toronto",
       "title": "Events and Administrative Assistant",
-      "sha256": "0ce42f956caeb2bb5f219cc3f149c8b4914621564a299b4979f2d98d0bedf09c",
+      "sha256": "1903ab721c5d1a11c6f45dacce09dc4bfebb9e8eb4d5f6add4d8f773b791bd22",
       "pageCount": 1,
-      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://jobs.utoronto.ca/job/Toronto-Events-and-Administrative-Assistant-ON/608309417/",
       "author": "/root",
       "reviewer": "/root/pdf_review_last",
-      "receiptId": "IR-50-50-resume-0ce42f956c",
+      "receiptId": "IR-Summary-50-1903ab721c",
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
@@ -1722,16 +1934,21 @@
         1
       ],
       "renderedPageRefs": [
-        "fifty_pack/review-last/50-university-of-toronto-events-and-administrative-assistant__Daniel_Spurr_resume-1.png"
+        "summary_revision/review-3/50-01.png"
       ],
-      "sourceReview": "Event logistics are future work; actual client requests and concurrent paid review are clearly described.",
+      "sourceReview": "Verified client approvals and concurrent individual review assignments; the summary relates supported Office and records work to events administration without claiming prior events employment. Checked extracted text against the source PDF and visually inspected the full revised page. Final PDF rendered pixel-identically to the independently inspected revision at both 1.05× and 1.5×. Checked Poppler text extraction for one header and the exact revised summary, with no old profile or first-person text.",
       "validator": {
         "status": "passed",
-        "sha256": "0ce42f956caeb2bb5f219cc3f149c8b4914621564a299b4979f2d98d0bedf09c",
+        "sha256": "1903ab721c5d1a11c6f45dacce09dc4bfebb9e8eb4d5f6add4d8f773b791bd22",
         "pageCount": 1,
-        "receiptId": "IR-50-50-resume-0ce42f956c",
+        "receiptId": "IR-Summary-50-1903ab721c",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "batch": "fifty",
+      "zipFile": "Daniel_Spurr_50_Tailored_Applications.zip",
+      "priorSHA256": "0ce42f956caeb2bb5f219cc3f149c8b4914621564a299b4979f2d98d0bedf09c",
+      "summary": "Project and administrative support candidate with paid experience keeping client briefs, changes and approvals organized across two website projects. Followed up on outstanding requests and checked final deliverables before launch. In freelance review, managed concurrent assignments and wrote clear correction notes. Brings Word, Excel and Outlook skills for records, schedules and coordination.",
+      "documentKind": "resume"
     }
   ]
 }

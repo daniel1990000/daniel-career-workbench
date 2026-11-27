@@ -1,6 +1,5 @@
 {
   "schema": 1,
-  "reviewer": "/root/pdf_review",
   "pdfCount": 11,
   "findings": [
     {
@@ -10,7 +9,7 @@
       "employer": "Starbucks",
       "title": "Shift Supervisor",
       "file": "01_Starbucks_The_Beaches/Daniel_Spurr_resume.pdf",
-      "sha256": "94130e9fde8097899a0347b4c2e5df9fbc58055ab651f84b1963cd3acc3a9803",
+      "sha256": "f877ebb53000995949d451eeb2a0e57df7dc226f93bb48f63418d1d7239caebb",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -18,22 +17,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=cddd750c42922cf0 and https://apply.starbucks.com/careers/job/481077756878; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-01-resume-94130e9fde",
+      "receiptId": "nov27-summary-4-51-f877ebb53000",
       "renderedPageRefs": [
         "east_end_pack/qa/01_Starbucks_The_Beaches.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "94130e9fde8097899a0347b4c2e5df9fbc58055ab651f84b1963cd3acc3a9803",
+        "sha256": "f877ebb53000995949d451eeb2a0e57df7dc226f93bb48f63418d1d7239caebb",
         "pageCount": 1,
-        "receiptId": "IR-East-End-01-resume-94130e9fde",
+        "receiptId": "nov27-summary-4-51-f877ebb53000",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "R2000717467",
@@ -42,7 +42,7 @@
       "employer": "Shoppers Drug Mart",
       "title": "Pharmacy Assistant",
       "file": "02_Shoppers_Pape_Pharmacy/Daniel_Spurr_resume.pdf",
-      "sha256": "727d2a5279d2520fa84aa3d1e68a52652653ce6d2e5ae182ef230395f2c89e4d",
+      "sha256": "6f48278ac4aff75a5743d45a0192e147946d514f0b20e48fa8a59e96baa3bff8",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -50,22 +50,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.shoppersdrugmart.ca/pharmacy-assistant-hourly-full-time-evening/job/R2000717467; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-02-resume-727d2a5279",
+      "receiptId": "nov27-summary-4-52-6f48278ac4af",
       "renderedPageRefs": [
         "east_end_pack/qa/02_Shoppers_Pape_Pharmacy.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "727d2a5279d2520fa84aa3d1e68a52652653ce6d2e5ae182ef230395f2c89e4d",
+        "sha256": "6f48278ac4aff75a5743d45a0192e147946d514f0b20e48fa8a59e96baa3bff8",
         "pageCount": 1,
-        "receiptId": "IR-East-End-02-resume-727d2a5279",
+        "receiptId": "nov27-summary-4-52-6f48278ac4af",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "4da5542cba04b5c1",
@@ -74,7 +75,7 @@
       "employer": "Shoppers Drug Mart",
       "title": "Pharmacy Assistant",
       "file": "03_Shoppers_Queen_East_Pharmacy/Daniel_Spurr_resume.pdf",
-      "sha256": "243eada4a1a1a28c979cea8e5272de1d67953087e077c36f750e125c906adec9",
+      "sha256": "a9327a1d804793e4bfc125bf5a884ccce10c02335858367b80c06959963c5f3d",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -82,22 +83,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=4da5542cba04b5c1; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-03-resume-243eada4a1",
+      "receiptId": "nov27-summary-4-53-a9327a1d8047",
       "renderedPageRefs": [
         "east_end_pack/qa/03_Shoppers_Queen_East_Pharmacy.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "243eada4a1a1a28c979cea8e5272de1d67953087e077c36f750e125c906adec9",
+        "sha256": "a9327a1d804793e4bfc125bf5a884ccce10c02335858367b80c06959963c5f3d",
         "pageCount": 1,
-        "receiptId": "IR-East-End-03-resume-243eada4a1",
+        "receiptId": "nov27-summary-4-53-a9327a1d8047",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "R2000737800",
@@ -106,7 +108,7 @@
       "employer": "Shoppers Drug Mart / Sahham Pharmacy",
       "title": "Pharmacy Assistant",
       "file": "04_Shoppers_Main_Danforth_Pharmacy/Daniel_Spurr_resume.pdf",
-      "sha256": "d2576c82bbe20b29e2b2e88b93bee2646d6f540fcb0622f16eef82a015b9b238",
+      "sha256": "0759820746c74bf12fd3d8ea363d737a5de242987cbcc38732290d49d9faaf8f",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -114,22 +116,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://myrichmondhillontario.ca/jobs/pharmacy-assistant-hourly-full-time-day-greenlight-requisition-6888276 and https://myview.wd3.myworkdayjobs.com/sdm_paradox_careers/job/2494-Danforth-Ave-Toronto-ON/Pharmacy-Assistant--Hourly-Full-Time-Day-Greenlight-Requisition_R2000737800; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-04-resume-d2576c82bb",
+      "receiptId": "nov27-summary-4-54-0759820746c7",
       "renderedPageRefs": [
         "east_end_pack/qa/04_Shoppers_Main_Danforth_Pharmacy.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "d2576c82bbe20b29e2b2e88b93bee2646d6f540fcb0622f16eef82a015b9b238",
+        "sha256": "0759820746c74bf12fd3d8ea363d737a5de242987cbcc38732290d49d9faaf8f",
         "pageCount": 1,
-        "receiptId": "IR-East-End-04-resume-d2576c82bb",
+        "receiptId": "nov27-summary-4-54-0759820746c7",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "c7148d3187b7e890",
@@ -138,7 +141,7 @@
       "employer": "Kennedy House",
       "title": "Administrative Assistant",
       "file": "05_Kennedy_House_Admin/Daniel_Spurr_resume.pdf",
-      "sha256": "85530ed1555f7512c4ed863a77293acc1e4cacbe6f3fef54287f9d585648ca21",
+      "sha256": "e0b54f89fd344c9c31c398d3fb721f2ef8d5b96745d77583f4441ee7358edd83",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -146,22 +149,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=c7148d3187b7e890; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-05-resume-85530ed155",
+      "receiptId": "nov27-summary-4-55-e0b54f89fd34",
       "renderedPageRefs": [
         "east_end_pack/qa/05_Kennedy_House_Admin.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "85530ed1555f7512c4ed863a77293acc1e4cacbe6f3fef54287f9d585648ca21",
+        "sha256": "e0b54f89fd344c9c31c398d3fb721f2ef8d5b96745d77583f4441ee7358edd83",
         "pageCount": 1,
-        "receiptId": "IR-East-End-05-resume-85530ed155",
+        "receiptId": "nov27-summary-4-55-e0b54f89fd34",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "5629",
@@ -170,7 +174,7 @@
       "employer": "The Burger’s Priest",
       "title": "Hourly Supervisor",
       "file": "06_Burgers_Priest_The_Beaches/Daniel_Spurr_resume.pdf",
-      "sha256": "481128f7401a12698a208ce4c92bbb4728708c496d828f4f39557ad0f691b43c",
+      "sha256": "7275f2e47533631d6eb24c347519d59c0ace81cb7bbac90134fd40c739152fdd",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -178,22 +182,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=a3353ef375515933 and https://jobs.dayforcehcm.com/recipe/theburgerspriestcareers/jobs/5629; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-06-resume-481128f740",
+      "receiptId": "nov27-summary-4-56-7275f2e47533",
       "renderedPageRefs": [
         "east_end_pack/qa/06_Burgers_Priest_The_Beaches.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "481128f7401a12698a208ce4c92bbb4728708c496d828f4f39557ad0f691b43c",
+        "sha256": "7275f2e47533631d6eb24c347519d59c0ace81cb7bbac90134fd40c739152fdd",
         "pageCount": 1,
-        "receiptId": "IR-East-End-06-resume-481128f740",
+        "receiptId": "nov27-summary-4-56-7275f2e47533",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "R2000725000",
@@ -202,7 +207,7 @@
       "employer": "Shoppers Drug Mart",
       "title": "Front Store Supervisor",
       "file": "07_Shoppers_Danforth_Supervisor/Daniel_Spurr_resume.pdf",
-      "sha256": "f084eb09259a2d0fa10966cfacae2e00afaa697f0eebee118cc63f775946219c",
+      "sha256": "fd86b48c3c583758c05ebafe7eeab83e82e66fcbccde7dc73a5dc1e14ce27434",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -210,22 +215,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://careers.shoppersdrugmart.ca/front-store-supervisor-hourly-part-time-day/job/R2000725000; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-07-resume-f084eb0925",
+      "receiptId": "nov27-summary-4-57-fd86b48c3c58",
       "renderedPageRefs": [
         "east_end_pack/qa/07_Shoppers_Danforth_Supervisor.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "f084eb09259a2d0fa10966cfacae2e00afaa697f0eebee118cc63f775946219c",
+        "sha256": "fd86b48c3c583758c05ebafe7eeab83e82e66fcbccde7dc73a5dc1e14ce27434",
         "pageCount": 1,
-        "receiptId": "IR-East-End-07-resume-f084eb0925",
+        "receiptId": "nov27-summary-4-57-fd86b48c3c58",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "ef0c65043e77a948",
@@ -234,7 +240,7 @@
       "employer": "Shoppers Drug Mart",
       "title": "Pharmacy Assistant",
       "file": "08_Shoppers_Victoria_Park_Pharmacy/Daniel_Spurr_resume.pdf",
-      "sha256": "fc38da9e5e2cda27741e25eb6ed4fb7e89ad61d497d997640c85e211b98e7b40",
+      "sha256": "b501b44ae3034aae9004b7d18e6fa55feb5bc084dc90e2f58a2c10f71b3dbff4",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -242,22 +248,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=ef0c65043e77a948; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-08-resume-fc38da9e5e",
+      "receiptId": "nov27-summary-4-58-b501b44ae303",
       "renderedPageRefs": [
         "east_end_pack/qa/08_Shoppers_Victoria_Park_Pharmacy.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "fc38da9e5e2cda27741e25eb6ed4fb7e89ad61d497d997640c85e211b98e7b40",
+        "sha256": "b501b44ae3034aae9004b7d18e6fa55feb5bc084dc90e2f58a2c10f71b3dbff4",
         "pageCount": 1,
-        "receiptId": "IR-East-End-08-resume-fc38da9e5e",
+        "receiptId": "nov27-summary-4-58-b501b44ae303",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "cc2327ce99e99813",
@@ -266,7 +273,7 @@
       "employer": "Balsam Dental",
       "title": "Dental Receptionist",
       "file": "09_Balsam_Dental_The_Beaches/Daniel_Spurr_resume.pdf",
-      "sha256": "ea0aed1e683dec33dab48502779e2485dd0b2f6590d1f1042b6ae7088ed9974c",
+      "sha256": "04fbeedadb05942b462280ee4445f8e03917c00318628446668b98bb3c44314e",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -274,22 +281,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=cc2327ce99e99813; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-09-resume-ea0aed1e68",
+      "receiptId": "nov27-summary-4-59-04fbeedadb05",
       "renderedPageRefs": [
         "east_end_pack/qa/09_Balsam_Dental_The_Beaches.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "ea0aed1e683dec33dab48502779e2485dd0b2f6590d1f1042b6ae7088ed9974c",
+        "sha256": "04fbeedadb05942b462280ee4445f8e03917c00318628446668b98bb3c44314e",
         "pageCount": 1,
-        "receiptId": "IR-East-End-09-resume-ea0aed1e68",
+        "receiptId": "nov27-summary-4-59-04fbeedadb05",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "08a0f838d1cdc637",
@@ -298,7 +306,7 @@
       "employer": "East End Community Health Centre",
       "title": "Medical Administrative Assistant",
       "file": "10_East_End_CHC_Medical_Admin/Daniel_Spurr_resume.pdf",
-      "sha256": "fb16be582d1b49a7e70bd27d855368733762264fdc6acbb2a2e5d588531e2493",
+      "sha256": "4ae84a4d27614f9e9ca1ebedc58562df1f70314494ec29f13351a064f3ff7ee3",
       "pageCount": 1,
       "pdfPagesInspected": [
         1
@@ -306,22 +314,23 @@
       "independent": true,
       "factualStatus": "passed",
       "visualStatus": "passed",
-      "candidateEvidenceRef": "authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d; authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98; authoring/candidate-profile/versions/2026-11-05.1.json#sha256:5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf",
+      "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
       "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=08a0f838d1cdc637; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
-      "reviewer": "/root/pdf_review",
+      "reviewer": "/root/summary_beaches_field",
       "author": "/root",
-      "receiptId": "IR-East-End-10-resume-fb16be582d",
+      "receiptId": "nov27-summary-4-60-4ae84a4d2761",
       "renderedPageRefs": [
         "east_end_pack/qa/10_East_End_CHC_Medical_Admin.png"
       ],
       "sourceReview": "Compared extracted text to role and candidate records. Inspected the rendered page and verified the render matches the exact PDF in the ZIP. The check concerns application document accuracy and layout. Employer requirements and availability remain as recorded in the application guide.",
       "validator": {
         "status": "passed",
-        "sha256": "fb16be582d1b49a7e70bd27d855368733762264fdc6acbb2a2e5d588531e2493",
+        "sha256": "4ae84a4d27614f9e9ca1ebedc58562df1f70314494ec29f13351a064f3ff7ee3",
         "pageCount": 1,
-        "receiptId": "IR-East-End-10-resume-fb16be582d",
+        "receiptId": "nov27-summary-4-60-4ae84a4d2761",
         "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
-      }
+      },
+      "kind": "resume"
     },
     {
       "uid": "08a0f838d1cdc637",
