@@ -16,7 +16,7 @@ const rows = jobs.map(({key, documents, has_cover, combined, ...job}) => {
     ...job, ...links, uid,
     id: job.requisition || key, checked, checked_date: checked,
     mode: job.location.includes('hybrid') ? 'Hybrid' : undefined,
-    lane: job.current_track === 'income' ? 'Immediate income' : 'Career',
+    lane: ['east','income','markham'].includes(job.current_track) ? 'Immediate income' : 'Career',
     source_type: 'Current vacancy review',
     priority: job.current_track === 'check' ? 'Verify first' : 'Consider',
     ...(job.current_track === 'check' ? {scope_decision: 'hold', scope_reason: job.gap} : {}),
