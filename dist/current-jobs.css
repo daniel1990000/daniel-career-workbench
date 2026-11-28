@@ -8,6 +8,8 @@
 .current-group { padding: .625rem clamp(.875rem, 3vw, 1.5rem) 1.25rem; }
 .current-group + .current-group { border-top: 1px solid var(--line); padding-top: 1.25rem; }
 .current-group h3 { font: 1.65rem/1.2 Newsreader, Georgia, serif; margin: .25rem 0 .75rem; }
+.current-secondary > summary { cursor: pointer; font: 1.25rem/1.2 Newsreader, Georgia, serif; padding-block: .375rem; }
+.current-secondary[open] > summary { margin-bottom: .75rem; }
 .current-deck { display: grid; gap: .625rem; }
 .current-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(145px, 24%); align-items: start; gap: .625rem 1.25rem; padding: 1rem; border: 1px solid var(--line); border-radius: .5rem; }
 .current-card h4 { font-size: 1.075rem; line-height: 1.4; margin: .125rem 0; }

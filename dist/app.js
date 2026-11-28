@@ -175,10 +175,13 @@ function renderCurrent(rows){
   return;
  }
  const groups=[['east','East York and the Danforth'],['income','Toronto income roles'],['career','Climate, research and related work'],['check','Verify before applying'],['markham','Markham backups']];
+ const expanded=new Set([...$('results').querySelectorAll('.current-secondary[open]')].map(group=>group.dataset.group));
  $('results').innerHTML=groups.map(([key,label])=>{
   const jobs=rows.filter(job=>job.current_track===key);
   if(!jobs.length)return '';
-  return `<section class="current-group"><h3>${label}</h3><div class="current-deck">${jobs.map(job=>{
+  const secondary=key==='check'||key==='markham';
+  const section=secondary?`<details class="current-group current-secondary" data-group="${key}" ${expanded.has(key)?'open':''}><summary>${label} (${jobs.length})</summary>`:`<section class="current-group"><h3>${label}</h3>`;
+  return `${section}<div class="current-deck">${jobs.map(job=>{
    const url=safeURL(job.application_url||job.url), advert=safeURL(job.url);
    const date=job.vacancy_audit?.checked_date||job.checked;
    const deadline=job.vacancy_audit?.deadline||job.deadline;
@@ -192,7 +195,7 @@ function renderCurrent(rows){
     ${advert?`<p><a href="${esc(advert)}" target="_blank" rel="noopener noreferrer">Read posting</a></p>`:''}<button class="text-button" data-open="${esc(job.uid)}">Full job record</button> ${closedControl(job)} ${doneControl(job)}</details></div>
     <div class="current-actions">${url?`<a class="button primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${key==='check'?'Check opening':'Open application'}</a>`:''}
     ${docLinks(job)}${checkControl(job,true)}</div></article>`;
-  }).join('')}</div></section>`;
+  }).join('')}</div>${secondary?'</details>':'</section>'}`;
  }).join('');
 }
 function renderJobs(rows){

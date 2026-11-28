@@ -359,5 +359,89 @@
     "visualStatus": "passed",
     "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md and authoring/current_preferences.md",
     "vacancyEvidenceRef": "https://jvstoronto.applytojob.com/apply/eaI8kcOz1Q/Program-Assistant-Job-ID-5053"
+  },
+  {
+    "file": "east-end-november26/05_Kennedy_House_Admin/Daniel_Spurr_resume.pdf",
+    "uid": "11af618a519f7aa0e4b3",
+    "sha256": "e0b54f89fd344c9c31c398d3fb721f2ef8d5b96745d77583f4441ee7358edd83",
+    "pageCount": 1,
+    "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+    "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=c7148d3187b7e890; east_end_pack/roles.json#sha256:4d1a43936aeb7b8f953e67b2be3d66f65b139e69ea05a7a5339344492af722f6",
+    "independent": true,
+    "author": "/root",
+    "reviewer": "/root/summary_beaches_field",
+    "receiptId": "nov27-summary-4-55-e0b54f89fd34",
+    "pdfPagesInspected": [
+      1
+    ],
+    "factualStatus": "passed",
+    "visualStatus": "passed"
+  },
+  {
+    "uid": "430308ef379b0976ab41",
+    "file": "tailored-applications-november27/19-university-health-network-research-analyst/Daniel_Spurr_resume.pdf",
+    "batch": "fifty",
+    "employer": "University Health Network",
+    "title": "Research Analyst",
+    "sha256": "d1c2029492e7f7cf32bdf45a01a41a3826b588a28a6c6d8fd5b47631d92cb3ea",
+    "pageCount": 1,
+    "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md#sha256:8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000 + authoring/current_preferences.md#sha256:eb76694a2cf7890aa5c27b83ef1fe19d6d8889d90e4d7521d3075a97cfe9522d + authoring/Daniel_Spurr_Project_Instructions_v15.md#sha256:87dcf821581481b508493bf936180ebe8e6fe5bae1384610d9977f4cf67dfe98",
+    "vacancyEvidenceRef": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000162807898-research-analyst",
+    "documentKind": "resume",
+    "sequence": 19,
+    "independent": true,
+    "factualStatus": "passed",
+    "visualStatus": "passed",
+    "pdfPagesInspected": [
+      1
+    ],
+    "reviewer": "/root/pdf_review_middle",
+    "author": "/root",
+    "receiptId": "IR-Summary-19-d1c2029492e7",
+    "renderedPageRefs": [
+      "summary_revision/review-2/19-final.png"
+    ],
+    "sourceReview": "Labels the SPSS survey analysis and stakeholder interviews as academic. The evidence supports data checking and scientific write-up for research analysis. Independently inspected the full rendered page. Compared the revised PDF to the cited evidence, and confirmed extraction outside the summary and hyperlinks match the prior PDF. Final file render verified pixel-for-pixel against independently inspected page. Poppler extraction verified clean with no superseded profile text.",
+    "validator": {
+      "status": "passed",
+      "sha256": "d1c2029492e7f7cf32bdf45a01a41a3826b588a28a6c6d8fd5b47631d92cb3ea",
+      "pageCount": 1,
+      "receiptId": "IR-Summary-19-d1c2029492e7",
+      "inspectionClaim": "Supplied by the independent reviewer; not proven by this validator."
+    }
+  },
+  {
+    "file": "current-applications/sales-dynamics-railsiderd/Daniel_Spurr_resume.pdf",
+    "uid": "eb90695ede70df59c819",
+    "reviewer": "Independent application reviewer",
+    "author": "Career dashboard editor",
+    "receiptId": "20261128-sales-dynamics-railsiderd-resume",
+    "independent": true,
+    "sha256": "ecc19d5a85693d3d8a13375ba84fb4bee8d703bb93215c6dbc34025fb9c5d4c9",
+    "pageCount": 1,
+    "pdfPagesInspected": [
+      1
+    ],
+    "factualStatus": "passed",
+    "visualStatus": "passed",
+    "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md and authoring/current_preferences.md",
+    "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=c801c6e1e42a069d"
+  },
+  {
+    "file": "current-applications/eco-depot-admin/Daniel_Spurr_resume.pdf",
+    "uid": "dba39f9a340f8fa3ace3",
+    "reviewer": "Independent application reviewer",
+    "author": "Career dashboard editor",
+    "receiptId": "20261128-eco-depot-admin-resume",
+    "independent": true,
+    "sha256": "07f2fcaf5098011fcc6fc66595914e663f84880f04bcca22c79c71be6096ff42",
+    "pageCount": 1,
+    "pdfPagesInspected": [
+      1
+    ],
+    "factualStatus": "passed",
+    "visualStatus": "passed",
+    "candidateEvidenceRef": "PROJECT_INSTRUCTIONS_V15.md and authoring/current_preferences.md",
+    "vacancyEvidenceRef": "https://ca.indeed.com/viewjob?jk=d7a9c0e08a445e4b"
   }
 ]
