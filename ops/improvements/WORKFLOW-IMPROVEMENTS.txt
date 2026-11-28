@@ -1138,3 +1138,14 @@ candidate evidence, publish pay and eligibility gaps, and hide roles after a
 stated local closing date. The queue is a reviewed snapshot. The daily discovery
 feed continues independently. Completion check: both entry points reach the
 same ranked queue, with all application records and historical files intact.
+
+IMP-042 | 2026-11-28 | High | Implemented
+The main dashboard opened with a four-figure backlog and showed several dated
+searches and static shortcuts in primary navigation. The checked queue now uses
+the existing tracker, shows dated vacancy evidence and role-specific files, and
+leaves previous batches available in the archive. Closing-date calculations use
+Toronto time for date-only adverts. Explicit closures and application history
+remain separate. Keep only reviewed, recent adverts in the main queue.
+Completion: verify the mobile homepage, application and PDF links, expiry
+boundary, duplicate matching and Applied/Closed histories. See
+authoring/current-jobs/observations.json and independent-review.json.

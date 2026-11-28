@@ -1,0 +1,35 @@
+.tracker-settings { position: relative; font-size: .875rem; }
+.tracker-settings > summary { cursor: pointer; padding: .5rem; }
+.tracker-settings .top-actions { position: absolute; z-index: 2; top: 100%; right: 0; min-width: max-content; background: white; padding: .5rem; border: 1px solid var(--line); border-radius: .375rem; }
+.today-view #stats, .today-view .intro { display: none; }
+.today-view .workspace { margin: 1rem 0 2rem; }
+.today-view .workspace-heading h2 { font-size: clamp(2rem, 4vw, 3rem); }
+.today-view .view-help { margin-bottom: 1rem; }
+.current-group { padding: .625rem clamp(.875rem, 3vw, 1.5rem) 1.25rem; }
+.current-group + .current-group { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.current-group h3 { font: 1.65rem/1.2 Newsreader, Georgia, serif; margin: .25rem 0 .75rem; }
+.current-deck { display: grid; gap: .625rem; }
+.current-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(145px, 24%); align-items: start; gap: .625rem 1.25rem; padding: 1rem; border: 1px solid var(--line); border-radius: .5rem; }
+.current-card h4 { font-size: 1.075rem; line-height: 1.4; margin: .125rem 0; }
+.current-card p { margin: .35rem 0 0; }
+.current-primary, .current-actions { min-width: 0; }
+.current-card .current-meta { font-size: .875rem; color: var(--muted); overflow-wrap: anywhere; }
+.current-card .current-note { font-size: .9rem; }
+.current-card .current-source { margin: .375rem 0 0; font-size: .875rem; }
+.current-card .current-source summary { cursor: pointer; color: var(--teal); }
+.current-actions { display: grid; gap: .25rem; align-items: start; }
+.current-actions > .button { justify-self: start; }
+.current-actions .doc-links { padding: .125rem 0; }
+.current-actions .apply-check { min-height: 38px; }
+.current-actions .apply-check input { width: 22px; height: 22px; }
+.current-card .badge { font-size: .875rem; }
+.current-empty { padding: 1rem 1.5rem; }
+.today-view #live-discovery-status { display: none; }
+@media (max-width: 700px) {
+  .sidebar .main-nav > .nav-item { font-size: .875rem; }
+  .current-card { grid-template-columns: minmax(0, 1fr); }
+  .current-actions { margin-top: .25rem; }
+  .current-actions .doc-links { gap: .25rem .875rem; }
+  .current-actions .apply-check { min-height: 44px; }
+  .today-view .workspace-heading { align-items: center; }
+}

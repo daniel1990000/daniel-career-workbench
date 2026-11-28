@@ -48,12 +48,13 @@ class Journeys(unittest.TestCase):
         self.assertEqual(response.status, 200)
 
     def test_application_tracking_backup_restore_and_download(self):
-        self.visit('/index.html')
+        self.visit('/index.html?view=pending')
         expect(self.page.locator('.to-apply-row').first).to_be_visible()
         first = self.page.locator('input[data-applied]').first
         uid = first.get_attribute('data-applied'); self.assertTrue(uid)
         self.page.locator('input[data-applied="' + uid + '"]').click()
         self.assertTrue(self.page.evaluate('(uid)=>JSON.parse(localStorage.getItem("daniel-career-search-records-v1"))[uid].applied', uid))
+        self.page.locator('.tracker-settings summary').click()
         with self.page.expect_download() as pending:
             self.page.locator('#backup').click()
         backup = json.loads(Path(pending.value.path()).read_text())
@@ -71,9 +72,38 @@ class Journeys(unittest.TestCase):
         self.assertEqual(response.status, 200); self.assertTrue(response.body().startswith(b'%PDF'))
         self.assertEqual(self.errors, [])
 
+    def test_current_queue_mobile_and_expiry(self):
+        from datetime import datetime
+        self.page.clock.install(time=datetime.fromisoformat('2026-11-28T10:00:00+00:00'))
+        self.page.set_viewport_size({'width': 390, 'height': 844})
+        self.visit('/index.html')
+        expect(self.page.get_by_role('heading', name='Apply next')).to_be_visible()
+        job = self.page.locator('.current-card').filter(has_text='ForYou')
+        expect(job).to_be_visible()
+        expect(self.page.locator('.current-card').filter(has_text='Writer/Editor, Correspondence')).to_be_visible()
+        self.assertLessEqual(self.page.evaluate('document.documentElement.scrollWidth'), 391)
+        self.assertTrue(self.page.evaluate("""() => {
+          const vacancy = {deadline: '2026-11-27'};
+          const audit = window.VacancyAudit;
+          return !audit.expired(vacancy, new Date('2026-11-28T04:59:00Z'))
+            && audit.expired(vacancy, new Date('2026-11-28T05:01:00Z'))
+            && !audit.expired({deadline: '2026-11-27', vacancy_audit: {deadline: '2026-12-08'}});
+        }"""))
+        pdf = job.get_by_role('link', name='Resume')
+        response = self.context.request.get(self.origin + '/' + pdf.get_attribute('href'))
+        self.assertEqual(response.status, 200)
+        self.assertTrue(response.body().startswith(b'%PDF'))
+        uid = job.get_attribute('data-current-job')
+        job.get_by_role('checkbox').click()
+        expect(job).to_have_count(0)
+        self.page.locator('.main-nav [data-view="applied"]').click()
+        expect(self.page.locator(f'[data-applied="{uid}"]')).to_be_checked()
+        self.assertEqual(self.errors, [])
+
     def test_october30_documents_and_preserved_treow_history(self):
         self.visit('/index.html')
-        expect(self.page.get_by_role('link', name='30 Oct application packs')).to_be_visible()
+        self.page.get_by_text('Tools & earlier batches', exact=True).click()
+        expect(self.page.get_by_role('link', name='30 October master list')).to_be_visible()
         self.page.evaluate("localStorage.setItem('daniel-career-search-records-v1',JSON.stringify({'f41ccc0d6640a4ddae0c':{applied:true,submitted_date:'2026-10-06',document_version:'historical sent version'}}))")
         self.page.reload()
         before = self.page.evaluate("localStorage.getItem('daniel-career-search-records-v1')")

@@ -10,7 +10,8 @@ const nodes=new Map(),listeners=new Map(),windowListeners=new Map();let stored='
 function node(){return {innerHTML:'',textContent:'',value:'',hidden:false,checked:false,disabled:false,open:false,tagName:'DIV',dataset:{},parentElement:{hidden:false},children:[],classList:{add(){},remove(){},toggle(){}},addEventListener(k,fn){this.events??={};this.events[k]=fn;},appendChild(n){this.children.push(n);},querySelectorAll(){return [];},querySelector(){return null;},contains(){return false;},setAttribute(){},removeAttribute(){},showModal(){this.open=true;},close(){this.open=false;},focus(){}};}
 function get(id){if(id.startsWith('nav-')&&!ids.has(id))return null;assert(ids.has(id)||['close-detail','detail-title'].includes(id),'Missing HTML element '+id);if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);}
 const document={getElementById:get,querySelectorAll(){return [];},addEventListener(k,fn){listeners.set(k,fn);},createElement:node,activeElement:node()};
-const context={window:{CareerTracker:T,PRTracker:require(root+'/pr-tracking.js'),CareerRanking:require(root+'/ranking.js'),location:{search:'',href:'https://example.com/'},history:{replaceState(_state,_title,url){context.window.location.href=url.href;}},addEventListener(k,fn){windowListeners.set(k,fn);},matchMedia(){return {matches:false};}},document,URL,URLSearchParams,Intl,Date,Blob,console,setTimeout(){},clearTimeout(){},localStorage:{getItem(key){return key===T.KEY?stored:prStored;},setItem(key,value){if(failSave)throw Error('Quota exceeded');assert.equal(key,T.KEY);stored=value;}}};
+class HistoricalDate extends Date{constructor(...args){super(...(args.length?args:['2026-10-18T12:00:00Z']));}static now(){return Date.parse('2026-10-18T12:00:00Z');}}
+const context={window:{CareerTracker:T,PRTracker:require(root+'/pr-tracking.js'),CareerRanking:require(root+'/ranking.js'),location:{search:'',href:'https://example.com/'},history:{replaceState(_state,_title,url){context.window.location.href=url.href;}},addEventListener(k,fn){windowListeners.set(k,fn);},matchMedia(){return {matches:false};}},document,URL,URLSearchParams,Intl,Date:HistoricalDate,Blob,console,setTimeout(){},clearTimeout(){},localStorage:{getItem(key){return key===T.KEY?stored:prStored;},setItem(key,value){if(failSave)throw Error('Quota exceeded');assert.equal(key,T.KEY);stored=value;}}};
 vm.createContext(context);for(const f of ['data.js','availability-data.js','search-october06-data.js','search-october06-overlay.js','search-october10-data.js','search-october10-overlay.js','search-october13-data.js','search-october13-overlay.js','search-october16-data.js','search-october16-overlay.js','search-october17-data.js','search-october17-overlay.js','career-ops-data.js','career-ops-overlay.js','availability.js','career-scope-data.js','search-october17-overlay.js','ranked-jobs-data.js','to-apply-matches.js','to-apply-core.js','priority-scores-data.js','priority-score-core.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context);
 let script=fs.readFileSync(path.join(root,'app.js'),'utf8');
 assert(!/<form\b|record-form|formInput|cohort-from|mature-only|name="submitted_date"/.test(html+script));
@@ -20,9 +21,10 @@ vm.runInContext(script,context);const q=context.window.QA,D=context.window.CAREE
 
 
 
-assert.equal(q.state.view,'pending');
-assert(get('results').innerHTML.includes('class="priority-score"'),'Each default row displays its score');
-const backlog=q.filteredRows();assert(backlog.length>1000,'All pending is the discoverable default, including research and lower-fit roles');
+assert.equal(q.state.view,'today');
+q.setView('pending');
+assert(get('results').innerHTML.includes('class="priority-score"'),'Each saved lead displays its score');
+const backlog=q.filteredRows();assert(backlog.length>1000,'Saved leads include research and lower-fit roles');
 q.state.view='recommended';const actionable=q.filteredRows();assert(actionable.length>0&&actionable.length<backlog.length,'Recommended is a separate smaller shortlist');assert(actionable.every(j=>!context.window.CareerJobList.queueReason(j)),'Recommended respects practical preferences');
 q.state.view='allleads';assert(q.filteredRows().length>1000,'All saved leads remain accessible');q.state.view='pending';
 const all=[...q.byUID.values()];assert.equal(all.length,786+(D.october06||[]).length+(D.october10||[]).length+(D.october13||[]).length+(D.october16||[]).length+(D.october17||[]).length+(D.reviewed||[]).length);
@@ -54,7 +56,7 @@ q.setView('scopehold');assert(q.filteredRows().some(j=>j.id==='O16-003'));assert
 q.setView('scopearchive');assert(q.filteredRows().some(j=>j.route==='income'));assert(q.filteredRows().some(j=>j.id==='O16-004'));
 q.setView('career16');assert(q.filteredRows().every(j=>scope.active_uids.includes(j.uid)));
 assert(html.includes('Daniel_Spurr_Career_TEER_2026-10-16.zip'));assert(!html.includes('data-view="income16"'));
-console.log('PASS: combined To apply default, separate provisional TEER 0–3 gate, separate holds/archive, superseded income view blocked, new career download and all history controls preserved.');
+console.log('PASS: current homepage, full saved leads, separate provisional TEER 0–3 gate, separate holds/archive, superseded income view blocked, new career download and all history controls preserved.');
 
 // New employer-direct cohort remains visible without claiming a NOC classification.
 q.setView('october17');

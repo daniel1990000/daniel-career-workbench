@@ -20,7 +20,7 @@ try:
     context=browser.new_context(viewport={'width':1440,'height':1000});page=context.new_page();cdp=context.new_cdp_session(page);cdp.send('Network.enable');cdp.send('Network.emulateNetworkConditions',{'offline':False,'latency':80,'downloadThroughput':1250000,'uploadThroughput':1250000});cdp.send('Emulation.setCPUThrottlingRate',{'rate':4})
     for temperature in ['cold','warm']:
      started=time.perf_counter()
-     if temperature=='cold':page.goto(origins[name]+'/index.html')
+     if temperature=='cold':page.goto(origins[name]+'/index.html?view=pending')
      else:page.reload()
      page.locator('.to-apply-row').first.wait_for();page.evaluate('document.fonts.ready');elapsed=time.perf_counter()-started
      metrics=page.evaluate('()=>({resources:performance.getEntriesByType("resource").map(e=>({name:new URL(e.name).pathname,decoded:e.decodedBodySize,encoded:e.encodedBodySize,transferred:e.transferSize})),cards:document.querySelectorAll(".to-apply-row").length})')

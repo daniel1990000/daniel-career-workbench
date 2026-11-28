@@ -15,7 +15,8 @@ const allowed=new Set(['dist/index.html','dist/career-ops.html','dist/pr.html'])
 // candidate/application datasets, browser stores and documents stay immutable.
 // The current-packet ZIP handler adds an exact-folder route; legacy ZIP and
 // all historical asset bytes remain checked by the retained and packet tests.
-const discoveryUI=new Set(['dist/career-ops.js','dist/app.js','dist/pair-zip.js','dist/direct-employer-search-october17.html']);
+// The vacancy helper applies closing dates to presentation and leaves stored outcomes intact.
+const discoveryUI=new Set(['dist/career-ops.js','dist/app.js','dist/availability.js','dist/pair-zip.js','dist/direct-employer-search-october17.html']);
 const savedScan=new Set(['dist/career-ops-data.js','dist/career-ops-report.json']);
 let unchanged=0,changed=0,scanChanges=0,uiChanges=0,packedHistoricalChanges=0;
 for(const [name,digest]of Object.entries(baseline.files)){

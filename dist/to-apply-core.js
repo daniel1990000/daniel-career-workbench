@@ -62,12 +62,39 @@ function queue(jobs,hunt,scope,matches,handled,activity,options={}){
  function tracked(j,lead){const rank=matches.rankings?.[j.uid]||j.priority_review;return {...j,hunt_review:lead?.review,browseDecision:rank?.decision||lead?.review?.decision||j.priority||'Verify first',browsePriority:rank?.fitRank||lead?.review?.priority||j.scope_rank||9999,browseReason:rank?.reason||lead?.review?.reason||j.reason||j.summary,browseGap:rank?.gap||lead?.review?.biggestGap||j.gap,browseKey:j.uid};}
  for(const j of jobs)if((options.allTracked||selected.has(j.uid))&&!handled(j)&&!protectedActivity(j,activity))rows.set(j.uid,tracked(j));
  for(const lead of hunt.leads||[]){
-  if(lead.review?.decision==='Archive'||emailActivity(lead,activity)||protectedActivity(lead,activity))continue;
+  if(lead.review?.decision==='Archive'||options.unavailable?.(lead)||emailActivity(lead,activity)||protectedActivity(lead,activity))continue;
   const known=byUID.get(matches.byKey?.[lead.key]);
   if(known){if(!handled(known)&&!protectedActivity(known,activity))rows.set(known.uid,tracked(known,lead));continue;}
-  rows.set(lead.key,{hunt_lead:lead,browseKey:lead.key,browseDecision:lead.review?.decision||'Verify first',browsePriority:lead.review?.priority??9999,browseReason:lead.review?.reason,browseGap:lead.review?.biggestGap,title:lead.title,employer:lead.employer,location:lead.location,url:lead.url,application_url:lead.employerUrl||lead.url,priority:lead.review?.decision,eligibility:lead.review?.decision,reason:lead.review?.reason,gap:lead.review?.biggestGap,kind:'discovery',cohort:'Saved job leads',checked:lead.checkedAt?.slice(0,10)});
+  rows.set(lead.key,{hunt_lead:lead,browseKey:lead.key,browseDecision:lead.review?.decision||'Verify first',browsePriority:lead.review?.priority??9999,browseReason:lead.review?.reason,browseGap:lead.review?.biggestGap,title:lead.title,employer:lead.employer,location:lead.location,deadline:lead.deadline||undefined,url:lead.url,application_url:lead.employerUrl||lead.url,priority:lead.review?.decision,eligibility:lead.review?.decision,reason:lead.review?.reason,gap:lead.review?.biggestGap,kind:'discovery',cohort:'Saved job leads',checked:lead.checkedAt?.slice(0,10)});
  }
  return [...rows.values()].sort(compare);
 }
-return {queue,queueReason,compare,emailActivity,withEmailActivity,reconcileEmails};
+function postingKey(value){
+ try{
+  const url=new URL(value),host=url.hostname,path=url.pathname;
+  const workday=/\.myworkdayjobs\.com$/.test(host)&&path.match(/_([A-Z]+-?[A-Z0-9-]+)(?:\/apply)?\/?$/i)?.[1];
+  if(workday)return 'workday:'+host.split('.')[0]+':'+workday.toLowerCase();
+  const jobBank=/(^|\.)jobbank\.gc\.ca$/.test(host)&&path.match(/\/jobsearch\/jobposting\/(\d+)/)?.[1];
+  if(jobBank)return 'jobbank:'+jobBank;
+  const indeed=/(^|\.)indeed\.com$/.test(host)&&url.searchParams.get('jk');
+  if(indeed)return 'indeed:'+indeed;
+  const linkedin=/(^|\.)linkedin\.com$/.test(host)&&path.match(/\/jobs\/view\/(?:[^/]+-)?(\d+)\/?$/)?.[1];
+  if(linkedin)return 'linkedin:'+linkedin;
+  return normalizeURL(value);
+ }catch{return null;}
+}
+function distinct(jobs,handled=[]){
+ const keys=job=>[...new Set([job.url,job.application_url].map(postingKey).filter(Boolean))];
+ const seen=new Set(handled.flatMap(keys));
+ const ordered=[...jobs].sort((a,b)=>(a.current_priority||9999)-(b.current_priority||9999)||Number(Boolean(a.hunt_lead))-Number(Boolean(b.hunt_lead)));
+ const keep=new Set();
+ for(const job of ordered){
+  const ids=keys(job);
+  if(ids.some(key=>seen.has(key)))continue;
+  ids.forEach(key=>seen.add(key));
+  keep.add(job);
+ }
+ return jobs.filter(job=>keep.has(job));
+}
+return {queue,queueReason,compare,emailActivity,withEmailActivity,reconcileEmails,distinct,protectedActivity};
 });

@@ -22,3 +22,11 @@
  }
  await load();
 })();
+
+window.addEventListener('hashchange', openEarlierDiscovery);
+openEarlierDiscovery();
+function openEarlierDiscovery(){
+ const section = document.getElementById(window.location.hash.slice(1));
+ const earlier = section?.closest('.earlier-discovery');
+ if(earlier){ earlier.open = true; section.scrollIntoView(); }
+}

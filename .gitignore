@@ -123,3 +123,10 @@ authoring/career-ops/runs/2026-11-17T00-17-06-085Z/*
 !authoring/career-ops/runs/2026-11-17T00-17-06-085Z/screening-decisions.json.gz
 !authoring/career-ops/runs/2026-11-17T00-17-06-085Z/result.json
 !authoring/career-ops/runs/2026-11-17T00-17-06-085Z/checkpoint.json
+
+# November 28 refresh: retain normalized evidence and its completed receipt.
+authoring/career-ops/runs/2026-11-28T09-55-14-243Z/*
+!authoring/career-ops/runs/2026-11-28T09-55-14-243Z/boards.json.gz
+!authoring/career-ops/runs/2026-11-28T09-55-14-243Z/screening-decisions.json.gz
+!authoring/career-ops/runs/2026-11-28T09-55-14-243Z/result.json
+!authoring/career-ops/runs/2026-11-28T09-55-14-243Z/checkpoint.json
