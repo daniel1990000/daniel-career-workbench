@@ -87,6 +87,7 @@ class Journeys(unittest.TestCase):
         expect(self.page.locator('.current-card').filter(has_text='People Corporation')).to_contain_text('February start')
         expect(self.page.locator('.current-card').filter(has_text='Kennedy House')).to_be_visible()
         expect(self.page.locator('.current-card').filter(has_text='Sales Dynamics')).to_be_visible()
+        expect(self.page.locator('.current-card').filter(has_text='ClearBlue Markets')).to_have_count(0)
         job = self.page.locator('.current-card').filter(has_text='ForYou')
         expect(job).to_be_hidden()
         self.page.locator('.current-secondary[data-group="markham"] > summary').click()
@@ -109,6 +110,8 @@ class Journeys(unittest.TestCase):
         expect(job).to_have_count(0)
         self.page.locator('.main-nav [data-view="applied"]').click()
         expect(self.page.locator(f'[data-applied="{uid}"]')).to_be_checked()
+        self.page.locator('#search').fill('Junior Analyst, Clean Fuel Regulations')
+        expect(self.page.locator('[data-applied="6209a362dd751e805a89"]')).to_be_checked()
         self.assertEqual(self.errors, [])
 
     def test_october30_documents_and_preserved_treow_history(self):
