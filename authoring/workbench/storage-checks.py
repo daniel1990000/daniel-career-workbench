@@ -61,7 +61,7 @@ class Storage(unittest.TestCase):
    options={'headless':True,'args':['--no-sandbox']}
    if os.environ.get('CAREER_BROWSER_EXECUTABLE'):options['executable_path']=os.environ['CAREER_BROWSER_EXECUTABLE']
    browser=p.chromium.launch(**options);context=browser.new_context(extra_http_headers={'oai-authenticated-user-id':user,**owner});page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
-   page.goto(self.origin+'/index.html');expect(page.locator('#live-discovery-status')).to_contain_text('1 new leads');page.locator('#search').fill('Discovery fixture policy analyst');expect(page.locator('.job-row')).to_have_count(1);expect(page.locator('.job-row')).to_contain_text('Unreviewed discovery')
+   page.goto(self.origin+'/index.html?view=pending');expect(page.locator('#live-discovery-status')).to_contain_text('1 new leads');page.locator('#search').fill('Discovery fixture policy analyst');expect(page.locator('.job-row')).to_have_count(1);expect(page.locator('.job-row')).to_contain_text('Unreviewed discovery')
    page.goto(self.origin+'/discovery.html');expect(page.locator('#discovery-jobs')).to_contain_text(job['title']);page.get_by_text('Source excerpt and evidence',exact=True).click();expect(page.locator('blockquote')).to_contain_text('Fixture advert');page.get_by_role('button',name='Dismiss lead',exact=True).click();expect(page.locator('#discovery-count')).to_contain_text('1 dismissed');self.assertEqual(errors,[])
    page.reload();expect(page.locator('#discovery-count')).to_contain_text('1 dismissed');context.close();browser.close()
   self.assertEqual(self.call('/api/career/discovery',user=user,method='POST',value=op,headers=owner)[0],200)
@@ -73,7 +73,7 @@ class Storage(unittest.TestCase):
    if os.environ.get('CAREER_BROWSER_EXECUTABLE'):options['executable_path']=os.environ['CAREER_BROWSER_EXECUTABLE']
    browser=p.chromium.launch(**options);context=browser.new_context(extra_http_headers={'oai-authenticated-user-id':'lazy-fixture'});page=context.new_page();requests=[];errors=[]
    page.on('request',lambda r:requests.append(r.url));page.on('pageerror',lambda e:errors.append(str(e)))
-   page.goto(self.origin+'/index.html');expect(page.locator('.job-row')).to_have_count(40);self.assertFalse(any('/browse-details/' in r for r in requests))
+   page.goto(self.origin+'/index.html?view=pending');expect(page.locator('.job-row')).to_have_count(40);self.assertFalse(any('/browse-details/' in r for r in requests))
    uid=self.uid;failed=[False]
    def fail_once(route):
     if not failed[0]:failed[0]=True;route.abort()
@@ -81,7 +81,7 @@ class Storage(unittest.TestCase):
    page.route('**/browse-details/**',fail_once);page.goto(self.origin+'/index.html?job='+uid)
    expect(page.get_by_role('button',name='Retry full details')).to_be_visible();page.get_by_role('button',name='Retry full details').click();expect(page.locator('#detail .detail-body')).to_be_visible();page.get_by_label('Close role details').click()
    page.goto(self.origin+'/index.html?view=history');page.wait_for_function('()=>window.CAREER_DATA.history.length>0');self.assertTrue(any('/browse-details/' in r for r in requests))
-   page.goto(self.origin+'/index.html');page.locator('#search').fill('research');page.wait_for_timeout(250);page.reload();expect(page.locator('#search')).to_have_value('research');self.assertEqual(errors,[])
+   page.goto(self.origin+'/index.html?view=pending');page.locator('#search').fill('research');page.wait_for_timeout(250);page.reload();expect(page.locator('#search')).to_have_value('research');self.assertEqual(errors,[])
    context.close();browser.close()
   RESULT.append({'test':'no eager details, deep-link failure/retry, lazy archive, retained filter','passed':True})
  def test_old_device_reconciles_online_deletion(self):
@@ -106,7 +106,7 @@ class Storage(unittest.TestCase):
   status,actual,_=self.call('/'+item['path'],headers={'Range':'bytes=0-15'});self.assertEqual(status,206);self.assertEqual(actual,content[:16]);self.assertEqual(self.call('/'+item['path'],headers={'Range':'bytes=9999999999-'})[0],416)
   RESULT.append({'test':'exact R2 document checksum, existing URL and byte ranges','passed':True})
  def test_new_batch_bundled_document_delivery(self):
-  paths=['/search-october22/O22-EPIC/Daniel_Spurr_resume.pdf','/Daniel_Spurr_22_October_2026_application_packs.zip','/search-october24/O24-GD/Daniel_Spurr_resume.pdf','/search-october24/all-conditional-pairs.zip']
+  paths=['/search-october22/O22-EPIC/Daniel_Spurr_resume.pdf','/Daniel_Spurr_22_October_2026_application_packs.zip','/search-october24/O24-GD/Daniel_Spurr_resume.pdf','/search-october24/all-conditional-pairs.zip','/current-applications/ops-251453/Daniel_Spurr_application.pdf']
   for path in paths:
    entry=self.manifest['entries'][path];self.assertFalse(entry['offload'])
    status,content,headers=self.call(path);self.assertEqual(status,200);self.assertEqual(headers.get('X-Career-Asset-Source'),'bundled');self.assertEqual(hashlib.sha256(content).hexdigest(),entry['sha256'])
