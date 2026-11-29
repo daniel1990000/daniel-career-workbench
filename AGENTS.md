@@ -1,3 +1,20 @@
+Latest search continuation — 29 November 2026 UTC (28 November in Toronto)
+
+Read authoring/search_november29/summary.json, coverage.json, deadline-audit.json
+and independent-review.json before older checkpoints. Seven new candidates:
+three closer (Rodan energy markets, Glass Lewis research, Arvaaq editorial),
+four conditional (Sunnybrook degree field, Polaron and March of Dimes pay,
+HelloFresh production tools). Three refreshed reference pairs are existing roles.
+Ainsworth c06831989a66f1d342d5 and N49 ce25f081f9b661104346 already have confirmed
+applications in application-activity.json; do not apply again. E&C keeps UID
+6e6252afa784cd6aec92. Preserve all November 26–28 source and application work,
+including ClearBlue’s acknowledgement. Twenty new reference PDFs receive exact
+independent review. Twelve recorded deadlines passed; no employer rejection is
+inferred. New observation counts are not suitable-vacancy counts. The original
+100-new-suitable-role target is still unfulfilled. No applications, employer
+contacts, owner-browser records, schedules or access changes in this refresh.
+Canonical history has 444 records and 161 amendments, not all confirmed submits.
+
 Latest restart refresh — 17 November 2026
 
 Read authoring/search_november16/summary.json, integration.json, preservation.json

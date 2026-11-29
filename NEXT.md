@@ -1,3 +1,13 @@
+Continuation after 29 November UTC refresh
+
+Use the current owner browser handoff and canonical application-activity.json
+before further discovery; vacancy lists alone omit submitted-only identities.
+Continue the original target of at least 100 new suitable roles without counting
+reposts, already-applied roles or unresolved conditional candidates as strong fits.
+Read authoring/search_november29/summary.json, coverage.json, content.json and
+independent-review.json. Retain current template and actual sent versions. The
+new source/PDF references do not authorize sending or repeating applications.
+
 Latest restart refresh — 17 November 2026
 
 Read authoring/search_november16/summary.json, integration.json, preservation.json

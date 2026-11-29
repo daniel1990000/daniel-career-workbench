@@ -1,0 +1,55 @@
+{
+  "checked": "2026-11-29",
+  "candidate": [
+    {
+      "reference": "PROJECT_INSTRUCTIONS_V15.md",
+      "sha256": "8ce3e9cd6d795f2fc77bc2cb37cded92f984152f273dcee7a3eeee6a3dd88000"
+    },
+    {
+      "reference": "authoring/candidate-profile/versions/2026-11-05.1.json",
+      "sha256": "5892852bdfa3f35f5d6a8fc91d9f73edefd0e20986268873494d26173424f6cf"
+    },
+    {
+      "reference": "authoring/candidate-evidence/experience-confirmation-20261030.json",
+      "sha256": "32333257d267e4711a4517bd9df646a5696257c3f753d288f1469e83eb65ec09"
+    },
+    {
+      "reference": "authoring/candidate-evidence/salary-minimum-inclusive-confirmation-20261105.json",
+      "sha256": "4fe1ca38a70ca6b94bb25d28bcbb92aa4799e6c7859bf902b1759553d0eb30c1"
+    },
+    {
+      "reference": "authoring/candidate-evidence/cira-tools-brc-overtime-20261101.json",
+      "sha256": "4ae469e5929646ebddcf2352e978a372d9eabf082fafbc36d7ad797dc4f38761"
+    }
+  ],
+  "vacancy": [
+    {
+      "reference": "authoring/search_november29/sources/ec-offers.json",
+      "sha256": "6dc59b7ab123ad3c3e41630a87a9568550c4ab99c129d37f5410a745b1b0e22a"
+    },
+    {
+      "reference": "authoring/search_november29/sources/ecform.html",
+      "sha256": "55e13bdc83966f7a6563d2c4159f17f4c66bff1d5cbfba9db991a79024bdbc8f"
+    },
+    {
+      "reference": "authoring/search_november29/sources/hello.html",
+      "sha256": "ba5b4edb3245b197ccbcd65c0d496fe78ddd5562e968ee49420554bb5658d703"
+    },
+    {
+      "reference": "authoring/search_november29/sources/prior-identities.json",
+      "sha256": "6983d57ffaf5fe085453dffeb77d1c3122081620df9ae021b20c4b05a3394833"
+    },
+    {
+      "reference": "authoring/search_november29/sources/search-observations.json",
+      "sha256": "41e121fe531bf05b8e53546024a156752298e2cfa494b8e5def02eb91e875f69"
+    },
+    {
+      "reference": "authoring/search_november29/sources/sunnybrook.html",
+      "sha256": "8c733a66d44e6ad5f956605c50e3d18414efadd6184b7c27dd87cd5fe739ba7a"
+    }
+  ],
+  "applicationHistory": {
+    "reference": "authoring/workbench/application-activity.json",
+    "sha256": "44adb97077bf6a7625f2235a65e50461d81352c396173e11952e0699acac887f"
+  }
+}

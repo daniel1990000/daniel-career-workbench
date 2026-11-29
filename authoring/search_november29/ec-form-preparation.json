@@ -1,0 +1,26 @@
+{
+  "uid": "6e6252afa784cd6aec92",
+  "requisition": "770586",
+  "checkedAt": "2026-11-29T01:44:54Z",
+  "source": "authoring/search_november29/sources/ec-offers.json",
+  "form": "https://ecconsultants.recruitee.com/o/energy-cost-analyst/c/new",
+  "status": "Prepared answers only. No application or account write.",
+  "questions": [
+    {
+      "question": "Are you either a citizen, resident, or  work permit holder for Canada?",
+      "answer": "Yes",
+      "basis": "Current open Canadian work permit through 23 February 2029. Do not claim citizenship or permanent residence."
+    },
+    {
+      "question": "How soon are you available?",
+      "answer": "Immediately",
+      "basis": "Current sourced candidate-profile answer; reconfirm if circumstances change."
+    },
+    {
+      "question": "What is your desired salary? (gross annual salary in CAD)",
+      "suggestedAnswer": "CAD 65,000 gross annual base salary",
+      "basis": "Suggested application figure within stated candidate target; not an employer offer or a new confirmed personal fact."
+    }
+  ],
+  "salarySourceLimit": "Employer structured salary lists CAD65000\u2013100000 with a monthly period. Confirm the unit rather than silently representing it as annual."
+}

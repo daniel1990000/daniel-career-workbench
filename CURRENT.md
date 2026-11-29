@@ -1,3 +1,11 @@
+Current source checkpoint: 29 November 2026 UTC
+
+See authoring/search_november29/summary.json and independent-review.json.
+Seven new candidates, 3 closer and 4 conditional; 3 existing reference pairs;
+20 independently reviewed PDFs. Ainsworth/N49 are already applied, do not repeat.
+The 100-new-suitable-role request remains unmet. Preserve later November 26–28
+work and all outcomes. Publication status belongs to the exact native release.
+
 Latest restart refresh — 17 November 2026
 
 Read authoring/search_november16/summary.json, integration.json, preservation.json
